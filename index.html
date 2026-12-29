@@ -258,11 +258,6 @@
 
   <!-- BOTTOM: everything for the Explore screen -->
   <div class="bottom" id="bottom">
-    <div class="credits-row">
-      <button type="button" class="glass credits" id="creditsBtn" aria-expanded="false" aria-controls="creditsPanel">
-        © OpenStreetMap <span class="credits-more">· Credits</span>
-      </button>
-    </div>
     <div class="glass credits-panel" id="creditsPanel" data-no-translate hidden>
       <p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>.
       Map tiles from <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>,
@@ -400,14 +395,16 @@
 
 
     <nav class="dock" aria-label="Main">
-      <div class="glass tabbar" role="tablist">
-        <button type="button" class="tab" role="tab" aria-selected="true" data-tab="explore"><svg aria-hidden="true"><use href="#i-explore"/></svg><span>Explore</span></button>
-        <button type="button" class="tab" role="tab" aria-selected="false" data-tab="saved"><svg aria-hidden="true"><use href="#i-saved"/></svg><span>Saved</span></button>
+      <div class="credits-row">
+        <button type="button" class="glass credits" id="creditsBtn" aria-expanded="false" aria-controls="creditsPanel">
+          © OpenStreetMap <span class="credits-more">· Credits</span>
+        </button>
       </div>
-      <!-- Elara, above the Routes button -->
-      <button type="button" class="glass round elara-fab elara-btn" id="elaraFab" aria-label="Ask Elara" title="Elara"><svg aria-hidden="true"><use href="#i-star"/></svg></button>
-      <!-- Your recent routes: a round button in the bottom-right corner -->
-      <button type="button" class="glass round routes-fab" id="routesFab" aria-label="Routes: your recent trips" title="Routes"><svg aria-hidden="true"><use href="#i-routes"/></svg></button>
+      <!-- Elara, right beside your recent trips, in the bottom-right corner -->
+      <div class="fabs">
+        <button type="button" class="glass round elara-fab elara-btn" id="elaraFab" aria-label="Ask Elara" title="Elara"><svg aria-hidden="true"><use href="#i-star"/></svg></button>
+        <button type="button" class="glass round routes-fab" id="routesFab" aria-label="Recent trips" title="Recent trips"><svg aria-hidden="true"><use href="#i-routes"/></svg></button>
+      </div>
     </nav>
   </div>
 
@@ -528,6 +525,11 @@
              placeholder="Search places, addresses, towns" aria-label="Search places">
       <button type="button" class="search-clear" id="searchClear" aria-label="Clear search" hidden><svg aria-hidden="true"><use href="#i-close"/></svg></button>
     </label>
+    <!-- Recent trips page: your trips, and your saved places -->
+    <div class="seg page-tabs" id="tripTabs" role="tablist" hidden>
+      <button type="button" role="tab" id="tabTrips" aria-selected="true" aria-controls="resultList"><svg aria-hidden="true"><use href="#i-routes"/></svg><span>Trips</span><b id="tabTripsN"></b></button>
+      <button type="button" role="tab" id="tabSaved" aria-selected="false" aria-controls="resultList"><svg aria-hidden="true"><use href="#i-saved"/></svg><span>Saved</span><b id="tabSavedN"></b></button>
+    </div>
     <div class="sheet-status" id="searchStatus" role="status" aria-live="polite" hidden></div>
     <ul class="results" id="resultList"></ul>
   </section>

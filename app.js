@@ -2406,6 +2406,7 @@
 
   function openSearch(mode, title, items, purpose) {
     search.purpose = purpose || null;
+    closePanels();
     const sheet = $("searchSheet");
     if (sheet.hidden) {
       try { history.pushState({ elagoSheet: true }, ""); } catch (e) { /* ignore */ }
@@ -2415,8 +2416,7 @@
     $("sheetTitle").textContent = title || tr("Where to?");
     search.mode = mode || "search";
     const listOnly = search.mode === "trips" || search.mode === "saved";
-    sheet.classList.toggle("list-only", listOnly);
-    setTab(search.mode === "saved" ? "saved" : "explore");
+    setPage(listOnly);
     if (listOnly) { setStatus(null); return; }
     if (search.mode === "category") {
       $("searchInput").value = "";
@@ -2431,12 +2431,33 @@
     }
   }
 
+  // Recent trips and Saved: a page of their own, under the profile button and the search bar
+  function setPage(on) {
+    $("searchSheet").classList.toggle("page", on);
+    $("searchSheet").setAttribute("aria-modal", String(!on));
+    $("tripTabs").hidden = !on;
+    document.body.classList.toggle("page-open", on);
+    if (!on) return;
+    $("resultList").scrollTop = 0;
+    $("tabTrips").setAttribute("aria-selected", String(search.mode === "trips"));
+    $("tabSaved").setAttribute("aria-selected", String(search.mode === "saved"));
+    pageTop();
+  }
+  function pageTop() {
+    document.documentElement.style.setProperty("--page-top", Math.round($("searchBtn").getBoundingClientRect().bottom) + "px");
+  }
+  function countTabs() {
+    $("tabTripsN").textContent = store.get("trips", []).length || "";
+    $("tabSavedN").textContent = (savedList().length + (getHome() ? 1 : 0)) || "";
+  }
+
   function closeSearch(fromBackButton) {
     const sheet = $("searchSheet");
     if (sheet.hidden) return;
     sheet.hidden = true;
     document.body.classList.remove("sheet-open");
-    setTab("explore");
+    setPage(false);
+    closePanels();
     $("searchInput").blur();
     clearTimeout(search.timer);
     if (search.abort) search.abort.abort();
@@ -3006,7 +3027,7 @@
      thick clear glass. Each shape gets a small "bend map" (made here, on the device) used by an SVG
      filter behind it. Only Chrome-based browsers (Android, Windows, Mac) can do this; elsewhere,
      and on modest phones, the glass looks the same but without the bending. */
-  const LIQUID_SEL = ".glass.round, .glass.chip, .glass.search-bar, .glass.tabbar, .glass.zoom, .glass.credits";
+  const LIQUID_SEL = ".glass.round, .glass.chip, .glass.search-bar, .glass.zoom, .glass.credits";
   const liquid = { on: false, defs: null, made: new Map(), blur: 5, ro: null, nodes: new Set(), timer: 0 };
   function liquidSupported() {
     if (/[?&]liquid\b/.test(location.search)) return true;                      // for testing
@@ -4143,9 +4164,6 @@
 
   /* ---------- Stage 5: Saved and Routes screens (everything stays on this device) ---------- */
 
-  function setTab(name) {
-    document.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-selected", String(t.dataset.tab === name)));
-  }
   function fmtAgo(t) {
     if (!t) return "";
     const s = (Date.now() - t) / 1000;
@@ -4168,6 +4186,7 @@
   }
   function renderTrips() {
     const trips = store.get("trips", []);
+    countTabs();
     renderList(trips, {
       header: trips.length ? tr("Tap a trip to go again") : null,
       headerAction: trips.length > 1 ? { label: tr("Clear all"), run: () => {
@@ -4196,11 +4215,12 @@
   // Saved: Home first, then your saved places
   let savedSort = store.get("savedSort", "recent");
   function openSaved() {
-    openSearch("saved", tr("Saved"));
+    openSearch("saved", tr("Saved places"));
     renderSaved();
   }
   function renderSaved() {
     const home = getHome();
+    countTabs();
     let list = savedList().slice();
     if (savedSort === "near" && loc.fix) {
       const me = [loc.fix.lon, loc.fix.lat];
@@ -8061,6 +8081,7 @@
     }
     const topEl = nav.on ? $("navBanner") : pick.on ? $("pickHint") : top;
     document.documentElement.style.setProperty("--top-h", Math.round(topEl.getBoundingClientRect().bottom) + "px");
+    if (document.body.classList.contains("page-open")) pageTop();
     fitSideButtons(bottomTop);
     if (nav.on) document.documentElement.style.setProperty("--nav-bar-h", Math.round(h - navBarTop()) + "px");
     if (!map) return;
@@ -8298,6 +8319,7 @@
       selectMode(m, true);
     }));
     document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && document.body.classList.contains("page-open")) { if (!closePanels()) closeSearch(); return; }
       if (e.key !== "Escape" || !$("searchSheet").hidden) return;
       if (nav.on || pick.on) return;
       if (route.open) closeRoute();
@@ -8330,11 +8352,9 @@
       if (cat.items.length) openSearch("category", CATS[cat.key].title, cat.items);
     });
     $("catClear").addEventListener("click", clearCategory);
-    document.querySelectorAll(".tab").forEach((b) =>
-      b.addEventListener("click", () => {
-        if (b.dataset.tab === "saved") openSaved();
-        else if (b.dataset.tab === "explore") closeSearch();
-      }));
+    $("tabTrips").addEventListener("click", openTrips);
+    $("tabSaved").addEventListener("click", openSaved);
+    $("searchSheet").addEventListener("pointerdown", closePanels);      // the profile menu can be open over the page
     $("routesFab").addEventListener("click", openTrips);
 
     window.addEventListener("online", updateOnline);

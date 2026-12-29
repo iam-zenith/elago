@@ -166,7 +166,7 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
   display: grid;
   place-items: center;
 }
-.round:active, .chip:active, .tab:active, .zoom button:active { transform: scale(0.95); }
+.round:active, .chip:active, .zoom button:active { transform: scale(0.95); }
 
 /* ---------- Top ---------- */
 .top {
@@ -407,7 +407,7 @@ button:not(.maplibregl-marker) {
   transition: transform 0.16s var(--ease-out), background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
 }
 :where(button:not(.maplibregl-marker):not(:disabled)):active { transform: scale(0.95); }
-.chip, .tab, .seg button, .mode, .row-btn { transition: transform 0.16s var(--ease-out), background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease; }
+.chip, .seg button, .mode, .row-btn { transition: transform 0.16s var(--ease-out), background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease; }
 /* Light/Dark switch cross-fades */
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.38s; animation-timing-function: ease; }
 
@@ -821,30 +821,13 @@ body.route-open .chips { display: none; }
 .chip svg { width: 20px; height: 20px; }
 .chip[aria-pressed="true"] { background: var(--pink); color: #fff; border-color: rgba(255,255,255,0.5); }
 
-/* Tab bar */
-.dock { display: flex; align-items: center; gap: var(--gap); }
-.tabbar {
-  flex: 1;
-  min-width: 0;
-  height: 62px;
-  border-radius: 31px;
-  padding: 5px;
-  display: flex;
-}
-.tab {
-  flex: 1;
-  min-width: 0;
-  border-radius: 26px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 2px;
-  font-size: 11.5px;
-  font-weight: 600;
-  color: var(--ink-2);
-}
-.tab svg { width: 23px; height: 23px; }
+/* Bottom line: the credits on the left, Elara and your recent trips on the right */
+.dock { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--gap); }
+.bottom > .dock { pointer-events: none; }
+.dock .credits-row { min-width: 0; }
+.dock .credits { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fabs { display: flex; align-items: center; gap: 8px; flex: none; margin-left: auto; }
+.fabs > * { pointer-events: auto; }
 /* Routes: round button at the bottom right */
 .routes-fab {
   flex: none; width: 62px; height: 62px; border-radius: 50%;
@@ -853,9 +836,8 @@ body.route-open .chips { display: none; }
 .routes-fab svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 @media (min-width: 900px) {
   /* Wide screens: the corner of the window, away from the cards on the left */
-  .routes-fab { position: fixed; right: calc(var(--safe-r) + var(--edge) + 4px); bottom: calc(var(--safe-b) + var(--edge)); z-index: 5; }
+  .fabs { position: fixed; right: calc(var(--safe-r) + var(--edge) + 4px); bottom: calc(var(--safe-b) + var(--edge)); z-index: 5; }
 }
-.tab[aria-selected="true"] { color: var(--pink); background: rgba(227,18,92,0.10); }
 
 /* ---------- Category result bar ---------- */
 .cat-bar {
@@ -961,7 +943,7 @@ body.sheet-open .bottom, body.sheet-open .side, body.sheet-open .top, body.sheet
 .result-text strong { font-size: 15.5px; font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .result-text span { font-size: 13px; color: var(--ink-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 /* List screens (Saved, Routes): no search field, rows with small action buttons */
-.sheet.list-only .search-field { display: none; }
+.sheet.page .search-field { display: none; }
 .results li.has-actions { display: flex; align-items: center; gap: 2px; }
 .results li.has-actions .result { flex: 1; min-width: 0; }
 .row-act {
@@ -978,10 +960,41 @@ body.sheet-open .bottom, body.sheet-open .side, body.sheet-open .top, body.sheet
 .result-hint { padding: 10px 8px; font-size: 13px; color: var(--ink-3); }
 .result-hint:has(.btn-small) { display: flex; flex-wrap: wrap; gap: 8px; }
 
+/* Recent trips: a page over the whole screen, with the profile button and the search bar kept on top */
+section.sheet.page {
+  inset: 0; max-width: none; margin: 0; border: 0; border-radius: 0; box-shadow: none;
+  padding: calc(var(--page-top, 72px) + 18px) max(14px, calc(50% - 280px)) 0;
+  background: var(--page-bg);
+}
+.sheet.page::before { display: none; }
+:root { --page-bg: #F3F5F8; --row-bg: #FFFFFF; --row-line: rgba(14,27,44,0.08); }
+.theme-dark { --page-bg: #101824; --row-bg: #1B2534; --row-line: rgba(255,255,255,0.08); }
+.page .sheet-title { font-size: 28px; }
+.page-tabs { flex: none; }
+.page-tabs button { gap: 7px; }
+.page-tabs button b { font-weight: 700; font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.page-tabs button b:empty { display: none; }
+.page-tabs button[aria-selected="true"] { background: var(--row-bg); color: var(--ink); box-shadow: 0 1px 4px rgba(14,27,44,0.15); }
+.page-tabs button[aria-selected="true"] svg { color: var(--pink); }
+.theme-dark .page-tabs button[aria-selected="true"] { background: rgba(255,255,255,0.18); }
+.theme-dark .page-tabs button[aria-selected="true"] svg { color: #FF5C93; }
+.page .results { padding-bottom: calc(var(--safe-b) + 20px); }
+.page .results li.has-actions { margin-bottom: 8px; padding-right: 4px; border-radius: 20px; background: var(--row-bg); border: 1px solid var(--row-line); }
+.page .result { min-height: 72px; padding: 10px 4px 10px 12px; border-radius: 20px; }
+.page .result-badge { width: 46px; height: 46px; border-radius: 15px; }
+.page .sheet-status:not([hidden]) { padding: 18px; border-radius: 20px; background: var(--row-bg); border: 1px solid var(--row-line); }
+body.page-open .top { visibility: visible; z-index: 11; }
+body.page-open .chips { visibility: hidden; }
+body.page-open .panel { z-index: 12; top: calc(var(--page-top, 72px) + 10px); max-height: calc(100dvh - var(--page-top, 72px) - 30px - var(--safe-b)); }
+
 @media (min-width: 900px) {
   .sheet { right: auto; width: 420px; margin: 0; }
+  section.sheet.page {
+    inset: calc(var(--page-top, 72px) + 12px) auto calc(var(--safe-b) + var(--edge)) calc(var(--safe-l) + var(--edge));
+    padding: 16px 14px 0; border-radius: 26px; box-shadow: var(--glass-shadow);
+  }
   body.sheet-open .top, body.sheet-open .side, body.sheet-open .notice-wrap { visibility: visible; }
-  body.sheet-open .search-bar, body.sheet-open .chips { visibility: hidden; }
+  body.sheet-open:not(.page-open) .search-bar, body.sheet-open .chips { visibility: hidden; }
   /* keep messages clear of the search panel */
   body.sheet-open .notice-wrap { left: calc(var(--safe-l) + var(--edge) + 440px); }
 }
@@ -994,7 +1007,7 @@ body.sheet-open .bottom, body.sheet-open .side, body.sheet-open .top, body.sheet
   left: calc(var(--safe-l) + var(--edge) + 58px);
   right: calc(var(--safe-r) + var(--edge));
   max-width: 360px;
-  /* Stops above the bottom bar and the credits, so it never covers Explore, Saved, Routes or the credits */
+  /* Stops above the bottom bar and the credits, so it never covers Elara, Recent trips or the credits */
   max-height: calc(100dvh - var(--top-h) - 10px - var(--safe-b) - var(--edge) - 62px - 30px - 2*var(--gap));
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -1483,20 +1496,15 @@ body.navigating :is(.ask-card, .toast)::before { display: none; }
 .ask-form input:focus { outline: 2px solid var(--route); outline-offset: 0; }
 .ask-send { width: 40px; height: 40px; flex: none; border: 0; border-radius: 50%; display: grid; place-items: center; color: #fff; background: linear-gradient(145deg, #1A6FE8, #7B3FE4); cursor: pointer; }
 .ask-send svg { width: 20px; height: 20px; }
-/* Elara: a star above the Routes button */
+/* Elara: a star beside the recent trips button */
 .elara-fab {
-  /* Always just above whatever is at the bottom (the tab bar, or a card above it) */
-  position: fixed; right: calc(var(--safe-r) + var(--edge) + 4px); bottom: calc(var(--bottom-h) + 12px);
-  width: 54px; height: 54px; border-radius: 50%;
-  display: grid; place-items: center; z-index: 5; transition: bottom 0.28s var(--ease-out);
+  flex: none; width: 62px; height: 62px; border-radius: 50%;
+  display: grid; place-items: center;
 }
 .elara-fab svg { width: 30px; height: 30px; fill: url(#g-elara); filter: drop-shadow(0 1px 3px rgba(90,70,220,0.35)); }
 .elara-fab.listening { animation: ask-pulse 1.1s ease-in-out infinite; }
 .elara-fab svg, .ask-btn svg, .ask-dot svg { stroke: none; }
 .ask-btn svg, .ask-dot svg { fill: #fff; }
-@media (min-width: 900px) {
-  .elara-fab { position: fixed; right: calc(var(--safe-r) + var(--edge) + 8px); bottom: calc(var(--safe-b) + var(--edge) + 62px + 12px); }
-}
 .ask-list { max-height: none; }
 .ask-note { margin: 6px 2px 0; font-size: 12px; color: var(--ink-3); }
 @media (min-width: 900px) { .ask-card { right: auto; width: 440px; } }
@@ -1610,7 +1618,7 @@ g.me-arrow-shape { stroke: none; }
     transition-duration: 0.001ms !important;
   }
   .me-halo { display: none; }
-  :where(button):active, .round:active, .chip:active, .tab:active, .zoom button:active, .search-bar:active, .nav-end:active { transform: none !important; }
+  :where(button):active, .round:active, .chip:active, .zoom button:active, .search-bar:active, .nav-end:active { transform: none !important; }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
 }
 
@@ -1640,13 +1648,12 @@ g.me-arrow-shape { stroke: none; }
 .theme-dark #map { background: radial-gradient(120% 90% at 50% 40%, #1A2C44 0%, #0B1422 60%, #060B14 100%); }
 .theme-dark .sheet, .theme-dark .panel { background: var(--sheet-bg); }
 /* On dark glass the pink and blue need to be lighter to stand out */
-.theme-dark .tab[aria-selected="true"], .over-space .tab[aria-selected="true"] { color: #FF5C93; background: rgba(255,92,147,0.14); }
 .theme-dark .chip-home svg, .over-space .chip-home svg { color: #6FA8FF; }
 .theme-dark .routes-fab, .over-space .routes-fab { color: #5E9DFF; }
 
 /* Light mode, zoomed out until dark space shows round the Earth (space.js): the buttons on the map
    turn to night glass with light text. Cards and panels stay light. */
-.over-space:not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .credits, .tabbar, .elara-fab, .routes-fab, .scale-bar) {
+.over-space:not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .credits, .elara-fab, .routes-fab, .scale-bar) {
   --ink: #EAF0F7;
   --ink-2: #C6D0DD;
   --ink-3: #A9B6C6;
@@ -1832,7 +1839,7 @@ html.solid.theme-dark {
   --glass-hairline: rgba(255,255,255,0.13);
   --glass-shadow: 0 1px 2px rgba(0,0,0,0.35), 0 4px 14px rgba(0,0,0,0.38);
 }
-html.solid.over-space:not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .credits, .tabbar, .elara-fab, .routes-fab, .scale-bar) {
+html.solid.over-space:not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .credits, .elara-fab, .routes-fab, .scale-bar) {
   --surface: #1D2736; --glass-bg: #1D2736; --glass-glow: 0 0 0 0 transparent; --glass-halo: none; --glass-hairline: rgba(255,255,255,0.13);
 }
 html.solid.over-space:not(.theme-dark) { --card-bg: #FFFFFF; }
@@ -1842,8 +1849,6 @@ html.solid.over-space:not(.theme-dark) { --card-bg: #FFFFFF; }
 .solid .glass.round:not(.profile-btn, .compass, .nav-btn, .nav-recenter, .ask-close) { border-radius: 16px; }
 .solid .chip { border-radius: 13px; }
 .solid .credits { border-radius: 9px; }
-.solid .tabbar { border-radius: 20px; }
-.solid .tab { border-radius: 15px; }
 .solid :is(.card, .panel, .gps-card, .notice, .ask-card, .credits-panel) { border-radius: 20px; }
 .solid .sheet { border-radius: 22px; }
 .solid :is(.pa-ic, .btn-go) { border-radius: 16px; }
@@ -1863,9 +1868,8 @@ html.solid.over-space:not(.theme-dark) { --card-bg: #FFFFFF; }
 .solid .chip[data-cat]:not([aria-pressed="true"]) svg { color: var(--k2, var(--k)); }
 .solid .chip[data-cat][aria-pressed="true"] { background: var(--k); }
 /* The things you do most are filled */
-.solid .tab[aria-selected="true"] { background: var(--pink); color: #FFFFFF; }
 .solid .routes-fab.glass { border-radius: 20px; background: #1A73E8; color: #FFFFFF; }
-.solid .elara-fab.glass { border-radius: 18px; background: linear-gradient(145deg, #1A6FE8, #7B3FE4); }
+.solid .elara-fab.glass { border-radius: 20px; background: linear-gradient(145deg, #1A6FE8, #7B3FE4); }
 .solid .elara-fab svg { fill: #FFFFFF; filter: none; }
 .solid .locate:is([data-state="follow"], [data-state="heading"]) { background: #1A73E8; color: #FFFFFF; }
 .solid .locate:is([data-state="follow"], [data-state="heading"]) svg { fill: #FFFFFF; }
