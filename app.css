@@ -821,17 +821,11 @@ body.route-open .chips { display: none; }
 .chip svg { width: 20px; height: 20px; }
 .chip[aria-pressed="true"] { background: var(--pink); color: #fff; border-color: rgba(255,255,255,0.5); }
 
-/* Bottom line: the credits on the left, Elara on the right */
+/* Bottom line: the credits */
 .dock { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--gap); }
 .bottom > .dock { pointer-events: none; }
 .dock .credits-row { min-width: 0; }
 .dock .credits { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.fabs { display: flex; align-items: center; gap: 8px; flex: none; margin-left: auto; }
-.fabs > * { pointer-events: auto; }
-@media (min-width: 900px) {
-  /* Wide screens: the corner of the window, away from the cards on the left */
-  .fabs { position: fixed; right: calc(var(--safe-r) + var(--edge) + 4px); bottom: calc(var(--safe-b) + var(--edge)); z-index: 5; }
-}
 
 /* ---------- Category result bar ---------- */
 .cat-bar {
@@ -1233,7 +1227,7 @@ body.page-open .panel { z-index: 12; top: calc(var(--page-top, 72px) + 10px); ma
 @media (max-height: 720px) {
   .zoom, .zoom button { width: 44px; }
   .zoom button { height: 44px; }
-  .round.locate, .round.compass { width: 44px; height: 44px; }
+  .round.locate, .round.compass, .round.elara-fab { width: 44px; height: 44px; }
   .side { gap: 8px; }
   .mode { min-height: 84px; padding: 6px 4px; }
 }
@@ -1490,12 +1484,10 @@ body.navigating :is(.ask-card, .toast)::before { display: none; }
 .ask-form input:focus { outline: 2px solid var(--route); outline-offset: 0; }
 .ask-send { width: 40px; height: 40px; flex: none; border: 0; border-radius: 50%; display: grid; place-items: center; color: #fff; background: linear-gradient(145deg, #1A6FE8, #7B3FE4); cursor: pointer; }
 .ask-send svg { width: 20px; height: 20px; }
-/* Elara: a star in the bottom-right corner */
-.elara-fab {
-  flex: none; width: 62px; height: 62px; border-radius: 50%;
-  display: grid; place-items: center;
-}
-.elara-fab svg { width: 30px; height: 30px; fill: url(#g-elara); filter: drop-shadow(0 1px 3px rgba(90,70,220,0.35)); }
+/* Elara: a star under the location button, the same size as it */
+.elara-fab { display: grid; place-items: center; }
+.elara-fab.up { position: absolute; left: calc(100% + var(--gap)); top: 0; }
+.elara-fab svg { width: 26px; height: 26px; fill: url(#g-elara); filter: drop-shadow(0 1px 3px rgba(90,70,220,0.35)); }
 .elara-fab.listening { animation: ask-pulse 1.1s ease-in-out infinite; }
 .elara-fab svg, .ask-btn svg, .ask-dot svg { stroke: none; }
 .ask-btn svg, .ask-dot svg { fill: #fff; }
@@ -1861,7 +1853,7 @@ html.solid.over-space:not(.theme-dark) { --card-bg: #FFFFFF; }
 .solid .chip[data-cat]:not([aria-pressed="true"]) svg { color: var(--k2, var(--k)); }
 .solid .chip[data-cat][aria-pressed="true"] { background: var(--k); }
 /* The things you do most are filled */
-.solid .elara-fab.glass { border-radius: 20px; background: linear-gradient(145deg, #1A6FE8, #7B3FE4); }
+.solid .elara-fab.glass { border-radius: 16px; background: linear-gradient(145deg, #1A6FE8, #7B3FE4); }
 .solid .elara-fab svg { fill: #FFFFFF; filter: none; }
 .solid .locate:is([data-state="follow"], [data-state="heading"]) { background: #1A73E8; color: #FFFFFF; }
 .solid .locate:is([data-state="follow"], [data-state="heading"]) svg { fill: #FFFFFF; }

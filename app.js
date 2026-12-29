@@ -8103,6 +8103,10 @@
   // On short screens, map buttons that would sit under the bottom cards step aside
   function fitSideButtons(bottomTop) {
     const groups = document.querySelectorAll(".side > *");
+    // No room for Elara under the location button (a card is open): she steps up beside the layers button
+    const elara = $("elaraFab");
+    elara.classList.remove("up");
+    if (elara.getBoundingClientRect().bottom > bottomTop - 6) elara.classList.add("up");
     groups.forEach((g) => { g.style.visibility = ""; });
     groups.forEach((g) => {
       const r = g.getBoundingClientRect();
