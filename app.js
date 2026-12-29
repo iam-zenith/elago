@@ -8355,7 +8355,6 @@
     $("tabTrips").addEventListener("click", openTrips);
     $("tabSaved").addEventListener("click", openSaved);
     $("searchSheet").addEventListener("pointerdown", closePanels);      // the profile menu can be open over the page
-    $("routesFab").addEventListener("click", openTrips);
 
     window.addEventListener("online", updateOnline);
     window.addEventListener("offline", updateOnline);

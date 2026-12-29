@@ -821,19 +821,13 @@ body.route-open .chips { display: none; }
 .chip svg { width: 20px; height: 20px; }
 .chip[aria-pressed="true"] { background: var(--pink); color: #fff; border-color: rgba(255,255,255,0.5); }
 
-/* Bottom line: the credits on the left, your recent trips on the right */
+/* Bottom line: the credits on the left, Elara on the right */
 .dock { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--gap); }
 .bottom > .dock { pointer-events: none; }
 .dock .credits-row { min-width: 0; }
 .dock .credits { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .fabs { display: flex; align-items: center; gap: 8px; flex: none; margin-left: auto; }
 .fabs > * { pointer-events: auto; }
-/* Routes: round button at the bottom right */
-.routes-fab {
-  flex: none; width: 62px; height: 62px; border-radius: 50%;
-  display: grid; place-items: center; color: var(--route, #1A6FE8);
-}
-.routes-fab svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 @media (min-width: 900px) {
   /* Wide screens: the corner of the window, away from the cards on the left */
   .fabs { position: fixed; right: calc(var(--safe-r) + var(--edge) + 4px); bottom: calc(var(--safe-b) + var(--edge)); z-index: 5; }
@@ -1007,7 +1001,7 @@ body.page-open .panel { z-index: 12; top: calc(var(--page-top, 72px) + 10px); ma
   left: calc(var(--safe-l) + var(--edge) + 58px);
   right: calc(var(--safe-r) + var(--edge));
   max-width: 360px;
-  /* Stops above the bottom bar and the credits, so it never covers Elara, Recent trips or the credits */
+  /* Stops above the bottom bar and the credits, so it never covers Elara or the credits */
   max-height: calc(100dvh - var(--top-h) - 10px - var(--safe-b) - var(--edge) - 62px - 30px - 2*var(--gap));
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -1496,9 +1490,9 @@ body.navigating :is(.ask-card, .toast)::before { display: none; }
 .ask-form input:focus { outline: 2px solid var(--route); outline-offset: 0; }
 .ask-send { width: 40px; height: 40px; flex: none; border: 0; border-radius: 50%; display: grid; place-items: center; color: #fff; background: linear-gradient(145deg, #1A6FE8, #7B3FE4); cursor: pointer; }
 .ask-send svg { width: 20px; height: 20px; }
-/* Elara: a star right on top of the recent trips button (above the card, while one is open) */
+/* Elara: a star in the bottom-right corner */
 .elara-fab {
-  position: absolute; right: 0; bottom: calc(100% + 8px); width: 62px; height: 62px; border-radius: 50%;
+  flex: none; width: 62px; height: 62px; border-radius: 50%;
   display: grid; place-items: center;
 }
 .elara-fab svg { width: 30px; height: 30px; fill: url(#g-elara); filter: drop-shadow(0 1px 3px rgba(90,70,220,0.35)); }
@@ -1649,11 +1643,10 @@ g.me-arrow-shape { stroke: none; }
 .theme-dark .sheet, .theme-dark .panel { background: var(--sheet-bg); }
 /* On dark glass the pink and blue need to be lighter to stand out */
 .theme-dark .chip-home svg, .over-space .chip-home svg { color: #6FA8FF; }
-.theme-dark .routes-fab, .over-space .routes-fab { color: #5E9DFF; }
 
 /* Light mode, zoomed out until dark space shows round the Earth (space.js): the buttons on the map
    turn to night glass with light text. Cards and panels stay light. */
-.over-space:not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .credits, .elara-fab, .routes-fab, .scale-bar) {
+.over-space:not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .credits, .elara-fab, .scale-bar) {
   --ink: #EAF0F7;
   --ink-2: #C6D0DD;
   --ink-3: #A9B6C6;
@@ -1839,7 +1832,7 @@ html.solid.theme-dark {
   --glass-hairline: rgba(255,255,255,0.13);
   --glass-shadow: 0 1px 2px rgba(0,0,0,0.35), 0 4px 14px rgba(0,0,0,0.38);
 }
-html.solid.over-space:not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .credits, .elara-fab, .routes-fab, .scale-bar) {
+html.solid.over-space:not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .credits, .elara-fab, .scale-bar) {
   --surface: #1D2736; --glass-bg: #1D2736; --glass-glow: 0 0 0 0 transparent; --glass-halo: none; --glass-hairline: rgba(255,255,255,0.13);
 }
 html.solid.over-space:not(.theme-dark) { --card-bg: #FFFFFF; }
@@ -1868,7 +1861,6 @@ html.solid.over-space:not(.theme-dark) { --card-bg: #FFFFFF; }
 .solid .chip[data-cat]:not([aria-pressed="true"]) svg { color: var(--k2, var(--k)); }
 .solid .chip[data-cat][aria-pressed="true"] { background: var(--k); }
 /* The things you do most are filled */
-.solid .routes-fab.glass { border-radius: 20px; background: #1A73E8; color: #FFFFFF; }
 .solid .elara-fab.glass { border-radius: 20px; background: linear-gradient(145deg, #1A6FE8, #7B3FE4); }
 .solid .elara-fab svg { fill: #FFFFFF; filter: none; }
 .solid .locate:is([data-state="follow"], [data-state="heading"]) { background: #1A73E8; color: #FFFFFF; }
