@@ -53,6 +53,7 @@ ElagoI18n.add("ms", {
   "Direction appears once your compass wakes up or you start moving.": "Arah dipaparkan apabila kompas anda aktif atau anda mula bergerak.",
   "This device has no compass.": "Peranti ini tiada kompas.",
   "Unnamed place": "Tempat tanpa nama",
+  "Dropped pin": "Pin yang diletak",
   "Looking up the address…": "Mencari alamat…",
   "from you": "dari anda",
   "Address needs the internet.": "Alamat memerlukan internet.",

@@ -53,6 +53,7 @@ ElagoI18n.add("ja", {
   "Direction appears once your compass wakes up or you start moving.": "コンパスが起動するか移動を始めると向きが表示されます。",
   "This device has no compass.": "この端末にはコンパスがありません。",
   "Unnamed place": "名前のない場所",
+  "Dropped pin": "ドロップしたピン",
   "Looking up the address…": "住所を検索中…",
   "from you": "現在地から",
   "Address needs the internet.": "住所の表示にはインターネットが必要です。",

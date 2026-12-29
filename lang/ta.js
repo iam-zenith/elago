@@ -53,6 +53,7 @@ ElagoI18n.add("ta", {
   "Direction appears once your compass wakes up or you start moving.": "திசைகாட்டி இயங்கியதும் அல்லது நீங்கள் நகரத் தொடங்கியதும் திசை தெரியும்.",
   "This device has no compass.": "இந்தச் சாதனத்தில் திசைகாட்டி இல்லை.",
   "Unnamed place": "பெயரில்லாத இடம்",
+  "Dropped pin": "வைக்கப்பட்ட பின்",
   "Looking up the address…": "முகவரியைத் தேடுகிறது…",
   "from you": "உங்களிடமிருந்து",
   "Address needs the internet.": "முகவரிக்கு இணையம் தேவை.",

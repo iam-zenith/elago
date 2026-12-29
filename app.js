@@ -216,7 +216,8 @@
     });
 
     // Tap a place to open its card; tap empty map to close it
-    map.on("click", onMapTap);
+    map.on("click", (e) => { if (press.done) { press.done = false; return; } onMapTap(e); });
+    wireLongPress();
     map.on("mousemove", (e) => {
       const hit = placesNear(e.point, 4).length > 0 || !!areaNameAt(e.point, 3);
       map.getCanvas().style.cursor = hit ? "pointer" : "";
@@ -1080,6 +1081,64 @@
     });
   }
 
+  /* ---------- Hold a spot on the map: a pin for directions ----------
+     Works with a finger or the mouse. The pin is never kept: not in recent places, not in recent trips. */
+  const press = { timer: null, at: null, done: false, place: null, lastUp: 0 };
+  function wireLongPress() {
+    const HOLD = 500, MOVE = 10;
+    const cancel = () => { clearTimeout(press.timer); press.timer = null; };
+    let touchAt = 0, from = null;
+    const start = (e, touch) => {
+      if (touch) touchAt = Date.now();
+      else if (Date.now() - touchAt < 1000) return;                     // the browser's own mouse copy of a touch
+      cancel();
+      press.done = false;
+      const o = e.originalEvent;
+      if (o.target !== map.getCanvas()) return;                         // on a pin or a marker of ours
+      if (touch ? o.touches.length !== 1 : o.button !== 0 || o.ctrlKey || o.shiftKey) return;
+      if (Date.now() - press.lastUp < 350) return;                      // double tap and hold is zooming
+      press.at = e.point;
+      from = touch ? o.touches[0] : o;
+      press.timer = setTimeout(() => { press.timer = null; longPress(press.at); }, HOLD);
+    };
+    const moved = (e) => {
+      if (!press.timer) return;
+      const p = e.touches ? e.touches[0] : e;
+      if (!p || Math.hypot(p.clientX - from.clientX, p.clientY - from.clientY) > MOVE) cancel();
+    };
+    const end = (e) => {
+      cancel();
+      if (e.originalEvent) touchAt = Date.now();
+      press.lastUp = Date.now();
+      const pl = press.place;
+      press.place = null;
+      if (pl && place === pl && !route.open && !nav.on) showPlaceOnMap(pl);   // the map waits until you let go
+    };
+    map.on("touchstart", (e) => start(e, true));
+    map.on("mousedown", (e) => start(e, false));
+    // Straight from the page: the map keeps these to itself while it is being dragged
+    window.addEventListener("touchmove", moved, { capture: true, passive: true });
+    window.addEventListener("mousemove", moved, true);
+    ["touchend", "touchcancel"].forEach((n) => map.on(n, end));
+    window.addEventListener("mouseup", (e) => { if (press.timer || press.place) end(e); }, true);
+    ["zoomstart", "rotatestart", "pitchstart"].forEach((n) => map.on(n, (e) => { if (e.originalEvent) cancel(); }));
+  }
+  function longPress(point) {
+    if (pick.on || nav.on || route.open) return;
+    const at = map.unproject(point), back = map.project(at);
+    if (Math.hypot(back.x - point.x, back.y - point.y) > 4) return;     // the sky around the globe
+    press.done = true;                                                  // letting go isn't a tap too
+    closePanels();
+    if (!$("gpsCard").hidden) toggleGpsCard(false);
+    // On a place or a name: that place, the same as a tap
+    if (placesNear(point, 1).length || areaNameAt(point, 1)) { onMapTap({ point }); return; }
+    const lon = at.wrap().lng, lat = at.lat;
+    if (navigator.vibrate) { try { navigator.vibrate(15); } catch (e) { /* ignore */ } }
+    const pl = { id: "pin:" + lat.toFixed(6) + "," + lon.toFixed(6), name: tr("Dropped pin"), kind: plusCode(lat, lon), cls: "", lon, lat, dropped: true };
+    press.place = pl;
+    openPlace(pl);
+  }
+
   /* ---------- The outline of the open area ----------
      Only areas get one, and only of their own kind: a country its country, a state its state, a city its city,
      an area (district, neighbourhood, postcode) that area. Shops, malls, streets and addresses get none.
@@ -1241,7 +1300,11 @@
     card.hidden = false;
     $("bottom").classList.add("has-place");
     stopFollowing();
-    addRecent(pl);
+    if (!pl.dropped) addRecent(pl);
+    if (press.place === pl) requestAnimationFrame(updateLayout);
+    else showPlaceOnMap(pl);
+  }
+  function showPlaceOnMap(pl) {
     requestAnimationFrame(() => {
       updateLayout();
       const dur = reduceMotion.matches ? 0 : 600;
@@ -4058,12 +4121,13 @@
     stats().trips += 1;
     saveStats();
     const d = route.dest;
+    store.set("mode", route.mode);
+    if (d.dropped) return;                     // a pin you dropped is never kept
     const trip = { id: d.id, name: d.name, cls: d.cls, subclass: d.subclass, kind: d.kind, addr: d.addr,
                    lon: d.lon, lat: d.lat, mode: route.mode, t: Date.now() };
     const trips = store.get("trips", []).filter((t) => t.id !== trip.id);
     trips.unshift(trip);
     store.set("trips", trips.slice(0, 20));
-    store.set("mode", route.mode);
   }
 
 

@@ -53,6 +53,7 @@ ElagoI18n.add("ar", {
   "Direction appears once your compass wakes up or you start moving.": "يظهر الاتجاه عندما تعمل البوصلة أو تبدأ بالتحرك.",
   "This device has no compass.": "لا يحتوي هذا الجهاز على بوصلة.",
   "Unnamed place": "مكان بلا اسم",
+  "Dropped pin": "دبوس على الخريطة",
   "Looking up the address…": "جارٍ البحث عن العنوان…",
   "from you": "منك",
   "Address needs the internet.": "العنوان يحتاج إلى الإنترنت.",

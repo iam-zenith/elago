@@ -53,6 +53,7 @@ ElagoI18n.add("zh", {
   "Direction appears once your compass wakes up or you start moving.": "指南针唤醒或您开始移动后将显示方向。",
   "This device has no compass.": "此设备没有指南针。",
   "Unnamed place": "未命名地点",
+  "Dropped pin": "已放置的图钉",
   "Looking up the address…": "正在查找地址…",
   "from you": "距您",
   "Address needs the internet.": "查看地址需要联网。",

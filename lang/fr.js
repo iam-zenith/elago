@@ -53,6 +53,7 @@ ElagoI18n.add("fr", {
   "Direction appears once your compass wakes up or you start moving.": "La direction s’affiche dès que la boussole s’active ou que vous bougez.",
   "This device has no compass.": "Cet appareil n’a pas de boussole.",
   "Unnamed place": "Lieu sans nom",
+  "Dropped pin": "Repère placé",
   "Looking up the address…": "Recherche de l’adresse…",
   "from you": "de vous",
   "Address needs the internet.": "L’adresse nécessite internet.",

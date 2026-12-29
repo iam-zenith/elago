@@ -53,6 +53,7 @@ ElagoI18n.add("es", {
   "Direction appears once your compass wakes up or you start moving.": "La dirección aparece cuando la brújula se activa o empiezas a moverte.",
   "This device has no compass.": "Este dispositivo no tiene brújula.",
   "Unnamed place": "Lugar sin nombre",
+  "Dropped pin": "Marcador colocado",
   "Looking up the address…": "Buscando la dirección…",
   "from you": "de ti",
   "Address needs the internet.": "La dirección necesita internet.",

@@ -53,6 +53,7 @@ ElagoI18n.add("hi", {
   "Direction appears once your compass wakes up or you start moving.": "कम्पास जागने या आपके चलने पर दिशा दिखेगी।",
   "This device has no compass.": "इस डिवाइस में कम्पास नहीं है।",
   "Unnamed place": "बिना नाम की जगह",
+  "Dropped pin": "लगाया गया पिन",
   "Looking up the address…": "पता ढूँढ रहे हैं…",
   "from you": "आपसे",
   "Address needs the internet.": "पते के लिए इंटरनेट चाहिए।",
