@@ -913,5 +913,8 @@ ElagoI18n.add("ms", {
   "No road to {place} from here": "Tiada jalan ke {place} dari sini",
   "It's {distance} away in a straight line. You need a flight or a ferry to get there.": "Jaraknya {distance} secara garis lurus. Anda perlu menaiki kapal terbang atau feri untuk ke sana.",
   "Crosses a border: check your passport, visa and vehicle papers": "Merentas sempadan: semak pasport, visa dan dokumen kenderaan anda",
-  "Here is {place}. Tap Directions to go to {city}.": "Ini {place}. Ketik “Arah” untuk arah ke {city}."
+  "Here is {place}. Tap Directions to go to {city}.": "Ini {place}. Ketik “Arah” untuk arah ke {city}.",
+  "Clear glass that bends the map at its edges": "Kaca jernih yang membengkokkan peta di tepinya",
+  "Needs Android 15 or newer": "Memerlukan Android 15 atau lebih baharu",
+  "Liquid Glass": "Liquid Glass"
 });

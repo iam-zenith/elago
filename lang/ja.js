@@ -913,5 +913,8 @@ ElagoI18n.add("ja", {
   "No road to {place} from here": "ここから{place}への道路はありません",
   "It's {distance} away in a straight line. You need a flight or a ferry to get there.": "直線距離で{distance}です。飛行機かフェリーが必要です。",
   "Crosses a border: check your passport, visa and vehicle papers": "国境を越えます：パスポート、ビザ、車の書類を確認してください",
-  "Here is {place}. Tap Directions to go to {city}.": "{place}です。{city}へのルートは “経路” をタップしてください。"
+  "Here is {place}. Tap Directions to go to {city}.": "{place}です。{city}へのルートは “経路” をタップしてください。",
+  "Clear glass that bends the map at its edges": "縁で地図が屈折して見える透明なガラス",
+  "Needs Android 15 or newer": "Android 15 以降が必要です",
+  "Liquid Glass": "Liquid Glass"
 });

@@ -2902,7 +2902,42 @@
      5% = almost clear, 100% = Liquid Glass (clear, lightly blurred), 155% = solid frosted glass.
      Kept on this device. */
   const GLASS_DEFAULT = 100;
+
+  /* Liquid Glass on or off (Settings → Glass). On Android it needs Android 15 (API 35) or newer; older
+     phones get the simple frosted glass and the switch is grey. Other devices can always choose. */
+  let liquidAllowed = (() => {
+    if (window.ElagoAndroid) { try { return ElagoAndroid.sdk() >= 35; } catch (e) { return false; } }
+    return !/Android/.test(ua) || store.get("android15", false) === true;
+  })();
+  const liquidWanted = () => liquidAllowed && store.get("liquidGlass", true) !== false;
+  function renderLiquidSwitch() {
+    $("liquidSwitch").disabled = !liquidAllowed;
+    $("liquidSwitch").checked = liquidWanted() && store.get("plainGlass", false) !== true;
+    $("liquidRow").classList.toggle("is-off", !liquidAllowed);
+    $("liquidNote").textContent = liquidAllowed ? tr("Clear glass that bends the map at its edges") : tr("Needs Android 15 or newer");
+  }
+  function refreshLiquid() {
+    applyGlass(store.get("glass", GLASS_DEFAULT));
+    if (liquidWanted()) initLiquid(); else if (liquid.on) liquidOff();
+    renderLiquidSwitch();
+  }
+  function setLiquid(on) {
+    store.set("liquidGlass", on);
+    if (on) store.set("plainGlass", false);                 // try the real glass again, also after it was too slow
+    refreshLiquid();
+  }
+  // Android browsers hide the version in their name, but tell it when asked
+  function askAndroidVersion() {
+    const d = navigator.userAgentData;
+    if (window.ElagoAndroid || !/Android/.test(ua) || !d || !d.getHighEntropyValues) return;
+    d.getHighEntropyValues(["platformVersion"]).then((v) => {
+      const ok = parseInt(v.platformVersion, 10) >= 15;
+      store.set("android15", ok);
+      if (ok !== liquidAllowed) { liquidAllowed = ok; refreshLiquid(); }
+    }).catch(() => { /* stays as it was */ });
+  }
   function glassLook(v) {
+    if (!liquidWanted()) return { tint: 0.5 + (v - 5) / 150 * 0.44, blur: 14 };        // simple frosted glass
     const up = Math.max(0, (v - 100) / 55);
     return {
       tint: v <= 100 ? 0.01 + (v - 5) / 95 * 0.15 : 0.16 + Math.pow(up, 1.3) * 0.78,   // how milky
@@ -3031,9 +3066,10 @@
     });
   }
   function initLiquid() {
-    if (!liquidSupported()) return;
+    if (liquid.on || !liquidWanted() || !liquidSupported()) return;
     liquid.on = true;
     document.documentElement.classList.add("liquid");
+    if (liquid.defs) { liquidWatch(); return; }              // switched on again
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
     svg.setAttribute("width", "0"); svg.setAttribute("height", "0"); svg.setAttribute("aria-hidden", "true");
     svg.style.cssText = "position:absolute;width:0;height:0;overflow:hidden";
@@ -3058,6 +3094,7 @@
   }
 
   function syncPanels() {
+    renderLiquidSwitch();
     document.querySelectorAll(".type-card").forEach((b) => {
       b.setAttribute("aria-checked", String(b.dataset.type === prefs.type));
       if (b.dataset.type === "satellite") b.hidden = !CFG.satellite;
@@ -3296,6 +3333,7 @@
     // Live preview while dragging; saved when you let go
     $("glassRange").addEventListener("input", (e) => applyGlass(e.target.value));
     $("glassRange").addEventListener("change", (e) => setGlass(e.target.value));
+    $("liquidSwitch").addEventListener("change", (e) => setLiquid(e.target.checked));
     $("glassReset").addEventListener("click", () => { setGlass(GLASS_DEFAULT); toast(tr("Glass reset")); });
     $("clearRecentBtn").addEventListener("click", () => { store.set("recent", []); toast(tr("Recent places cleared")); });
     $("aboutCreditsBtn").addEventListener("click", () => {
@@ -8324,6 +8362,8 @@
   setTheme(wantedTheme());
   applyGlass(store.get("glass", 100));
   initLiquid();
+  renderLiquidSwitch();
+  askAndroidVersion();
   renderAvatars();
   renderTrafficText();
   applyAvatar();

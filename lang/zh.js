@@ -913,5 +913,8 @@ ElagoI18n.add("zh", {
   "No road to {place} from here": "从这里没有公路通往{place}",
   "It's {distance} away in a straight line. You need a flight or a ferry to get there.": "直线距离{distance}。需要乘飞机或渡轮前往。",
   "Crosses a border: check your passport, visa and vehicle papers": "需要过境：请检查护照、签证和车辆证件",
-  "Here is {place}. Tap Directions to go to {city}.": "这是{place}。点按 “路线” 获取前往{city}的路线。"
+  "Here is {place}. Tap Directions to go to {city}.": "这是{place}。点按 “路线” 获取前往{city}的路线。",
+  "Clear glass that bends the map at its edges": "透明玻璃，边缘会折射地图",
+  "Needs Android 15 or newer": "需要 Android 15 或更高版本",
+  "Liquid Glass": "Liquid Glass"
 });

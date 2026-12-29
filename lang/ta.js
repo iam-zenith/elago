@@ -913,5 +913,8 @@ ElagoI18n.add("ta", {
   "No road to {place} from here": "இங்கிருந்து {place}-க்கு சாலை இல்லை",
   "It's {distance} away in a straight line. You need a flight or a ferry to get there.": "நேர்கோட்டில் {distance} தொலைவில் உள்ளது. அங்கு செல்ல விமானம் அல்லது படகு தேவை.",
   "Crosses a border: check your passport, visa and vehicle papers": "எல்லையைக் கடக்கிறது: கடவுச்சீட்டு, விசா, வாகன ஆவணங்களைச் சரிபார்க்கவும்",
-  "Here is {place}. Tap Directions to go to {city}.": "இதோ {place}. {city}-க்கு வழி காண “வழிகாட்டல்” ஐத் தட்டவும்."
+  "Here is {place}. Tap Directions to go to {city}.": "இதோ {place}. {city}-க்கு வழி காண “வழிகாட்டல்” ஐத் தட்டவும்.",
+  "Clear glass that bends the map at its edges": "ஓரங்களில் வரைபடத்தை வளைத்துக் காட்டும் தெளிவான கண்ணாடி",
+  "Needs Android 15 or newer": "Android 15 அல்லது புதியது தேவை",
+  "Liquid Glass": "Liquid Glass"
 });

@@ -913,5 +913,8 @@ ElagoI18n.add("es", {
   "No road to {place} from here": "No hay carretera a {place} desde aquí",
   "It's {distance} away in a straight line. You need a flight or a ferry to get there.": "Está a {distance} en línea recta. Necesitas un vuelo o un ferry para llegar.",
   "Crosses a border: check your passport, visa and vehicle papers": "Cruza una frontera: revisa tu pasaporte, visado y papeles del vehículo",
-  "Here is {place}. Tap Directions to go to {city}.": "Aquí está {place}. Toca “Cómo llegar” para ir a {city}."
+  "Here is {place}. Tap Directions to go to {city}.": "Aquí está {place}. Toca “Cómo llegar” para ir a {city}.",
+  "Clear glass that bends the map at its edges": "Cristal transparente que curva el mapa en los bordes",
+  "Needs Android 15 or newer": "Requiere Android 15 o posterior",
+  "Liquid Glass": "Liquid Glass"
 });

@@ -913,5 +913,8 @@ ElagoI18n.add("hi", {
   "No road to {place} from here": "यहाँ से {place} तक कोई सड़क नहीं है",
   "It's {distance} away in a straight line. You need a flight or a ferry to get there.": "सीधी रेखा में यह {distance} दूर है। वहाँ जाने के लिए उड़ान या फ़ेरी चाहिए।",
   "Crosses a border: check your passport, visa and vehicle papers": "सीमा पार होती है: पासपोर्ट, वीज़ा और वाहन के कागज़ जाँच लें",
-  "Here is {place}. Tap Directions to go to {city}.": "यह रहा {place}। {city} के रास्ते के लिए “दिशा-निर्देश” दबाएँ।"
+  "Here is {place}. Tap Directions to go to {city}.": "यह रहा {place}। {city} के रास्ते के लिए “दिशा-निर्देश” दबाएँ।",
+  "Clear glass that bends the map at its edges": "साफ़ ग्लास जो किनारों पर नक्शे को मोड़ता है",
+  "Needs Android 15 or newer": "Android 15 या नया वर्शन चाहिए",
+  "Liquid Glass": "Liquid Glass"
 });

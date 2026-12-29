@@ -733,5 +733,8 @@ ElagoI18n.add("ar", {
   "No road to {place} from here": "لا يوجد طريق بري إلى {place} من هنا",
   "It's {distance} away in a straight line. You need a flight or a ferry to get there.": "يبعد {distance} في خط مستقيم. تحتاج إلى طائرة أو عبّارة للوصول إليه.",
   "Crosses a border: check your passport, visa and vehicle papers": "يعبر حدودًا: تحقق من جواز السفر والتأشيرة وأوراق المركبة",
-  "Here is {place}. Tap Directions to go to {city}.": "هذا {place}. اضغط “الاتجاهات” للحصول على الاتجاهات إلى {city}."
+  "Here is {place}. Tap Directions to go to {city}.": "هذا {place}. اضغط “الاتجاهات” للحصول على الاتجاهات إلى {city}.",
+  "Clear glass that bends the map at its edges": "زجاج شفاف يثني الخريطة عند حوافه",
+  "Needs Android 15 or newer": "يتطلب Android 15 أو أحدث",
+  "Liquid Glass": "Liquid Glass"
 });

@@ -1104,6 +1104,15 @@ body.sheet-open .bottom, body.sheet-open .side, body.sheet-open .top, body.sheet
 }
 .toggle input:checked + .switch { background: var(--good); }
 .toggle input:checked + .switch::after { transform: translateX(20px); }
+/* Not available on this phone: dark grey, can't be switched */
+.toggle.is-off { cursor: not-allowed; --c: #6B7280 !important; }
+.toggle.is-off .toggle-icon { --c: #6B7280 !important; }
+.toggle.is-off .toggle-text strong, .toggle.is-off .toggle-text small { color: #6B7280; }
+.toggle.is-off input + .switch { background: #4B5563; }
+.toggle.is-off .switch::after { background: #9CA3AF; box-shadow: none; }
+.theme-dark .toggle.is-off .toggle-text strong, .theme-dark .toggle.is-off .toggle-text small { color: #8B95A3; }
+.theme-dark .toggle.is-off input + .switch { background: #374151; }
+.theme-dark .toggle.is-off .switch::after { background: #6B7280; }
 .toggle input:focus-visible + .switch { outline: 2.5px solid var(--blue); outline-offset: 2px; }
 
 .seg { display: flex; padding: 3px; border-radius: 16px; background: rgba(14,27,44,0.07); }
