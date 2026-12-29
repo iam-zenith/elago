@@ -229,6 +229,10 @@
     map.on("sourcedata", whenRoads);
     map.once("load", () => setTimeout(startShade, 1500));
     setTimeout(startShade, 6000);
+    map.once("load", () => {                    // the credit on the map: 6 seconds with the map in view, then it fades
+      setTimeout(() => $("creditNote").classList.add("gone"), 6000);
+      setTimeout(() => { $("creditNote").hidden = true; }, 6700);
+    });
     map.on("load", () => { mapLoaded = true; hideNotice("mapdown"); updateScale(); });
     map.on("move", updateScale);
     // Far out, the globe floats in real space (space.js, loaded the first time you zoom out that far)
@@ -3027,7 +3031,7 @@
      thick clear glass. Each shape gets a small "bend map" (made here, on the device) used by an SVG
      filter behind it. Only Chrome-based browsers (Android, Windows, Mac) can do this; elsewhere,
      and on modest phones, the glass looks the same but without the bending. */
-  const LIQUID_SEL = ".glass.round, .glass.chip, .glass.search-bar, .glass.zoom, .glass.credits";
+  const LIQUID_SEL = ".glass.round, .glass.chip, .glass.search-bar, .glass.zoom";
   const liquid = { on: false, defs: null, made: new Map(), blur: 5, ro: null, nodes: new Set(), timer: 0 };
   function liquidSupported() {
     if (/[?&]liquid\b/.test(location.search)) return true;                      // for testing
@@ -3290,7 +3294,7 @@
 
   // Only one panel open at a time; tapping the map closes it
   let openPanelId = null;
-  const PANEL_BUTTONS = { layersPanel: "layersBtn", settingsPanel: "profileBtn", profileMenu: "profileBtn" };
+  const PANEL_BUTTONS = { layersPanel: "layersBtn", settingsPanel: "profileBtn", profileMenu: "profileBtn", creditsPanel: "profileBtn" };
   function togglePanel(id) {
     if (openPanelId === id) { closePanels(); return; }
     closePanels();
@@ -3320,14 +3324,15 @@
 
   function wirePanels() {
     $("layersBtn").addEventListener("click", () => togglePanel("layersPanel"));
-    $("profileBtn").addEventListener("click", () => togglePanel(openPanelId === "settingsPanel" ? "settingsPanel" : "profileMenu"));
+    $("profileBtn").addEventListener("click", () => togglePanel(openPanelId && PANEL_BUTTONS[openPanelId] === "profileBtn" ? openPanelId : "profileMenu"));
     $("settingsBack").addEventListener("click", () => togglePanel("profileMenu"));
     $("menuSettings").addEventListener("click", () => togglePanel("settingsPanel"));
     $("menuLanguage").addEventListener("click", () => openSettingsAt("langSection"));
     $("menuVoice").addEventListener("click", () => openSettingsAt("voiceSection"));
     $("menuSaved").addEventListener("click", () => { closePanels(); openSaved(); });
     $("menuTrips").addEventListener("click", () => { closePanels(); openTrips(); });
-    $("menuCredits").addEventListener("click", () => $("aboutCreditsBtn").click());
+    ["menuCredits", "aboutCreditsBtn", "creditNote"].forEach((id) => $(id).addEventListener("click", () => { togglePanel("creditsPanel"); $("creditsPanel").scrollTop = 0; }));
+    $("creditsBack").addEventListener("click", () => togglePanel("profileMenu"));
     $("menuInstall").addEventListener("click", async () => {
       if (!installPrompt) return;
       closePanels();
@@ -3392,12 +3397,6 @@
       b.addEventListener("click", () => setUnits(b.dataset.units)));
     $("liquidSwitch").addEventListener("change", (e) => setLiquid(e.target.checked));
     $("clearRecentBtn").addEventListener("click", () => { store.set("recent", []); toast(tr("Recent places cleared")); });
-    $("aboutCreditsBtn").addEventListener("click", () => {
-      closePanels();
-      $("creditsPanel").hidden = false;
-      $("creditsBtn").setAttribute("aria-expanded", "true");
-      requestAnimationFrame(updateLayout);
-    });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") closePanels(); });
     if (darkQuery.addEventListener) darkQuery.addEventListener("change", followSystemTheme);
     else if (darkQuery.addListener) darkQuery.addListener(followSystemTheme);
@@ -8197,12 +8196,6 @@
     $("zoomOut").addEventListener("click", () => map && map.zoomOut({ duration: reduceMotion.matches ? 0 : 250 }));
     $("compassBtn").addEventListener("click", () => map && map.easeTo({ bearing: 0, pitch: 0, duration: reduceMotion.matches ? 0 : 400 }));
 
-    $("creditsBtn").addEventListener("click", () => {
-      const panel = $("creditsPanel");
-      panel.hidden = !panel.hidden;
-      $("creditsBtn").setAttribute("aria-expanded", String(!panel.hidden));
-      requestAnimationFrame(updateLayout);
-    });
 
     $("placeClose").addEventListener("click", closePlace);
     $("placeSave").addEventListener("click", toggleSave);

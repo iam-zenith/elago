@@ -258,9 +258,14 @@
     <button type="button" class="row-btn" id="aboutCreditsBtn">Map credits</button>
   </section>
 
-  <!-- BOTTOM: everything for the Explore screen -->
-  <div class="bottom" id="bottom">
-    <div class="glass credits-panel" id="creditsPanel" data-no-translate hidden>
+  <!-- Map credits, opened from the profile menu and from Settings -->
+  <section class="glass panel" id="creditsPanel" role="dialog" aria-labelledby="creditsTitle" hidden>
+    <div class="panel-head">
+      <button type="button" class="round panel-back" id="creditsBack" aria-label="Back to profile"><svg aria-hidden="true"><use href="#i-back"/></svg></button>
+      <h2 id="creditsTitle">Map credits</h2>
+      <button type="button" class="round panel-close" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="credits-text" data-no-translate>
       <p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>.
       Map tiles from <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>,
       using the <a href="https://openmaptiles.org" target="_blank" rel="noopener">OpenMapTiles</a> layout.
@@ -287,6 +292,14 @@
       <span id="tomtomCredit" hidden>Live traffic © <a href="https://www.tomtom.com" target="_blank" rel="noopener">TomTom</a>.</span></p>
       <p class="privacy-line">Your saved and recent places stay on this device. No accounts, ads or tracking.</p>
     </div>
+  </section>
+
+  <!-- OpenStreetMap asks to be credited on the map for at least 5 seconds when the app starts.
+       After that the credits are in the profile menu. -->
+  <button type="button" class="credit-note" id="creditNote" data-no-translate>© OpenStreetMap</button>
+
+  <!-- BOTTOM: everything for the Explore screen -->
+  <div class="bottom" id="bottom">
 
     <!-- PLACE: opens when you tap a place on the map -->
     <section class="glass card place" id="placeCard" aria-label="Place" hidden>
@@ -393,16 +406,6 @@
       <button type="button" class="btn-small" id="catList">List</button>
       <button type="button" class="round cat-clear" id="catClear" aria-label="Clear nearby results"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
     </div>
-
-
-
-    <nav class="dock" aria-label="Main">
-      <div class="credits-row">
-        <button type="button" class="glass credits" id="creditsBtn" aria-expanded="false" aria-controls="creditsPanel">
-          © OpenStreetMap <span class="credits-more">· Credits</span>
-        </button>
-      </div>
-    </nav>
   </div>
 
   <!-- NAVIGATE: turn-by-turn guidance -->

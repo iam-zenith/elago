@@ -145,7 +145,7 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
   -webkit-mask-composite: xor;
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
 }
-.card.glass, .toast, .notice, .ask-card, .credits-panel, .pick-hint, .cat-bar {
+.card.glass, .toast, .notice, .ask-card, .pick-hint, .cat-bar {
   background: var(--card-bg);
   -webkit-backdrop-filter: var(--card-blur);
   backdrop-filter: var(--card-blur);
@@ -356,32 +356,22 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
 }
 .bottom > * { pointer-events: auto; }
 
-/* Leave room for the right-hand buttons on narrow screens */
-.credits-row { display: flex; pointer-events: none; }
-/* Small to look at, but easy to tap: the touch area reaches 44px */
-.credits::after, .route-bubble-pin::after { content: ""; position: absolute; inset: -8px -4px; }
-.credits {
-  pointer-events: auto;
-  min-height: 30px;
-  padding: 4px 12px;
-  border-radius: 15px;
-  font-size: 11.5px;
-  font-weight: 500;
-  color: var(--ink-2);
-  position: relative;
+.route-bubble-pin::after { content: ""; position: absolute; inset: -8px -4px; }
+/* The map credit when the app starts, in the bottom-right corner */
+.credit-note {
+  position: fixed; z-index: 4;
+  right: calc(var(--safe-r) + var(--edge)); bottom: calc(var(--bottom-h, 0px) + 6px);
+  padding: 4px 9px; border-radius: 9px;
+  font-size: 12px; font-weight: 600; color: #1B2838; background: rgba(255,255,255,0.9);
+  transition: opacity 0.6s ease;
 }
-.credits-more { color: var(--ink-3); }
-.credits-panel {
-  border-radius: 20px;
-  padding: 12px 14px;
-  font-size: 13px;
-  color: var(--ink-2);
-  user-select: text;
-  -webkit-user-select: text;
-}
-.credits-panel p { margin: 0; }
-.credits-panel a { color: var(--blue); }
-.credits-panel .privacy-line { margin-top: 6px; color: var(--ink-3); }
+.credit-note.gone { opacity: 0; pointer-events: none; }
+.theme-dark .credit-note { color: #EAF0F7; background: rgba(20,29,43,0.9); }
+body.navigating .credit-note, body.picking .credit-note { display: none; }
+.credits-text { padding: 4px 4px 2px; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); user-select: text; -webkit-user-select: text; }
+.credits-text p { margin: 0; }
+.credits-text a { color: var(--blue); }
+.credits-text .privacy-line { margin-top: 10px; color: var(--ink-3); }
 
 /* ---------- Smooth movement ---------- */
 :root { --ease-out: cubic-bezier(.2,.8,.2,1); --ease-spring: cubic-bezier(.2,.9,.25,1.15); }
@@ -821,11 +811,6 @@ body.route-open .chips { display: none; }
 .chip svg { width: 20px; height: 20px; }
 .chip[aria-pressed="true"] { background: var(--pink); color: #fff; border-color: rgba(255,255,255,0.5); }
 
-/* Bottom line: the credits */
-.dock { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--gap); }
-.bottom > .dock { pointer-events: none; }
-.dock .credits-row { min-width: 0; }
-.dock .credits { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 /* ---------- Category result bar ---------- */
 .cat-bar {
@@ -995,8 +980,7 @@ body.page-open .panel { z-index: 12; top: calc(var(--page-top, 72px) + 10px); ma
   left: calc(var(--safe-l) + var(--edge) + 58px);
   right: calc(var(--safe-r) + var(--edge));
   max-width: 360px;
-  /* Stops above the bottom bar and the credits, so it never covers Elara or the credits */
-  max-height: calc(100dvh - var(--top-h) - 10px - var(--safe-b) - var(--edge) - 62px - 30px - 2*var(--gap));
+  max-height: calc(100dvh - var(--top-h) - 10px - var(--safe-b) - var(--edge));
   overflow-y: auto;
   overscroll-behavior: contain;
   border-radius: 26px;
@@ -1210,7 +1194,6 @@ body.page-open .panel { z-index: 12; top: calc(var(--page-top, 72px) + 10px); ma
   :root { --edge: 18px; }
   .bottom { left: calc(var(--safe-l) + var(--edge)); right: auto; width: 420px; margin: 0; }
   .scale-bar { left: calc(var(--bottom-r, 440px) + 16px); bottom: calc(var(--safe-b) + var(--edge) + 4px); }
-  .credits-row { padding-right: 0; }
   .notice-wrap { justify-content: center; }
   .top { flex-wrap: nowrap; }
   .search-bar { flex: 0 0 420px; }
@@ -1638,7 +1621,7 @@ g.me-arrow-shape { stroke: none; }
 
 /* Light mode, zoomed out until dark space shows round the Earth (space.js): the buttons on the map
    turn to night glass with light text. Cards and panels stay light. */
-.over-space:not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .credits, .elara-fab, .scale-bar) {
+.over-space:not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .elara-fab, .scale-bar) {
   --ink: #EAF0F7;
   --ink-2: #C6D0DD;
   --ink-3: #A9B6C6;
@@ -1665,7 +1648,7 @@ g.me-arrow-shape { stroke: none; }
 .theme-dark .result:hover { background: rgba(255,255,255,0.05); }
 .theme-dark .result:active { background: rgba(255,255,255,0.10); }
 .theme-dark .switch { background: rgba(255,255,255,0.18); }
-.theme-dark .row-btn, .theme-dark .credits-panel a, .theme-dark .link-btn { color: #6FA8FF; }
+.theme-dark .row-btn, .theme-dark .credits-text a, .theme-dark .link-btn { color: #6FA8FF; }
 .theme-dark .needle-s { fill: #8C9BAE; }
 .theme-dark .mode { background: rgba(255,255,255,0.07); }
 .theme-dark .mode[aria-checked="true"] { background: rgba(79,149,255,0.20); --route: #4F95FF; }
@@ -1824,7 +1807,7 @@ html.solid.theme-dark {
   --glass-hairline: rgba(255,255,255,0.13);
   --glass-shadow: 0 1px 2px rgba(0,0,0,0.35), 0 4px 14px rgba(0,0,0,0.38);
 }
-html.solid.over-space:not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .credits, .elara-fab, .scale-bar) {
+html.solid.over-space:not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .elara-fab, .scale-bar) {
   --surface: #1D2736; --glass-bg: #1D2736; --glass-glow: 0 0 0 0 transparent; --glass-halo: none; --glass-hairline: rgba(255,255,255,0.13);
 }
 html.solid.over-space:not(.theme-dark) { --card-bg: #FFFFFF; }
@@ -1833,8 +1816,7 @@ html.solid.over-space:not(.theme-dark) { --card-bg: #FFFFFF; }
 .solid .search-bar, .solid .zoom, .solid .cat-bar { border-radius: 16px; }
 .solid .glass.round:not(.profile-btn, .compass, .nav-btn, .nav-recenter, .ask-close) { border-radius: 16px; }
 .solid .chip { border-radius: 13px; }
-.solid .credits { border-radius: 9px; }
-.solid :is(.card, .panel, .gps-card, .notice, .ask-card, .credits-panel) { border-radius: 20px; }
+.solid :is(.card, .panel, .gps-card, .notice, .ask-card) { border-radius: 20px; }
 .solid .sheet { border-radius: 22px; }
 .solid :is(.pa-ic, .btn-go) { border-radius: 16px; }
 .solid .seg { border-radius: 13px; }
