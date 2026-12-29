@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ElaGo!</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="description" content="ElaGo! — maps and turn-by-turn directions. Your places stay on your device.">
+  <meta name="theme-color" content="#EEF3EA">
+  <meta name="color-scheme" content="light">
+
+  <!-- Install to home screen -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="icons/favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="ElaGo!">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <!-- MAP LIBRARY: MapLibre GL JS 5.24.2, kept in the "maplibre" folder next to this file
+       (loading it from unpkg.com was sometimes very slow and made the app look frozen) -->
+  <link rel="stylesheet" href="maplibre/maplibre-gl.css">
+  <!-- "defer": the library (about 1 MB) downloads while the page draws, instead of holding it up.
+       The app's own files at the bottom are "defer" too, so they still run after it, in order. -->
+  <script src="maplibre/maplibre-gl.js" defer></script>
+  <!-- Say hello to the map and traffic servers early, so the first map pieces arrive sooner -->
+  <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
+  <link rel="preconnect" href="https://api.tomtom.com" crossorigin>
+  <!-- Languages: words for each language are in the "lang" folder -->
+  <script src="i18n.js"></script>
+
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <!-- The map fills the whole screen -->
+  <div id="map" aria-label="Map" role="region"></div>
+
+  <!-- TOP: search bar, GPS accuracy, and the category buttons -->
+  <header class="top" id="top">
+    <button type="button" class="glass round profile-btn" id="profileBtn" aria-label="Profile and settings" aria-expanded="false" aria-controls="profileMenu">
+      <span class="avatar" id="profileAvatar" aria-hidden="true"><svg><use href="#i-user"/></svg></span>
+    </button>
+    <button type="button" class="glass search-bar" id="searchBtn" aria-label="Search: where to?">
+      <svg aria-hidden="true"><use href="#i-search"/></svg>
+      <span>Where to?</span>
+    </button>
+    <div class="chips" id="chips" role="toolbar" aria-label="Home and nearby places">
+      <button type="button" class="glass chip chip-home" id="homeChip"><svg aria-hidden="true"><use href="#i-home"/></svg><span id="homeChipText">Home</span></button>
+      <button type="button" class="glass chip" data-cat="food"><svg aria-hidden="true"><use href="#i-food"/></svg>Food</button>
+      <button type="button" class="glass chip" data-cat="coffee"><svg aria-hidden="true"><use href="#i-coffee"/></svg>Coffee</button>
+      <button type="button" class="glass chip" data-cat="transit"><svg aria-hidden="true"><use href="#i-transit"/></svg>Transit</button>
+      <button type="button" class="glass chip" data-cat="parks"><svg aria-hidden="true"><use href="#i-park"/></svg>Parks</button>
+      <button type="button" class="glass chip" data-cat="culture"><svg aria-hidden="true"><use href="#i-culture"/></svg>Culture</button>
+      <button type="button" class="glass chip" data-cat="fuel"><svg aria-hidden="true"><use href="#i-fuel"/></svg>Fuel</button>
+      <button type="button" class="glass chip" data-cat="parking"><svg aria-hidden="true"><use href="#i-parking"/></svg>Parking</button>
+      <button type="button" class="glass chip" data-cat="prayer"><svg aria-hidden="true"><use href="#i-prayer"/></svg>Prayer</button>
+    </div>
+  </header>
+
+  <!-- Problem messages appear here, always with a next step -->
+  <div class="gps-card-wrap">
+    <section class="glass gps-card" id="gpsCard" role="dialog" aria-labelledby="gpsCardTitle" hidden>
+      <div class="gps-card-head">
+        <span class="gps-dot" id="gpsDot"></span>
+        <div class="gps-card-titles"><strong id="gpsCardTitle">Your location</strong><span id="gpsText">Location off</span></div>
+        <button type="button" class="gps-card-close" id="gpsCardClose" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <dl class="gps-rows" id="gpsRows"></dl>
+      <p class="gps-note" id="gpsNote" hidden></p>
+      <div class="gps-card-actions">
+        <button type="button" class="btn-small ghost" id="gpsCopy"><svg aria-hidden="true"><use href="#i-copy"/></svg><span id="gpsCopyText">Copy coordinates</span></button>
+        <button type="button" class="btn-small" id="gpsCentre"><svg aria-hidden="true"><use href="#i-locate"/></svg><span id="gpsCentreText">Centre on me</span></button>
+      </div>
+    </section>
+  </div>
+  <div class="notice-wrap" id="noticeWrap">
+    <div class="glass notice" id="notice" role="alert" hidden>
+      <svg class="notice-icon" aria-hidden="true"><use id="noticeIcon" href="#i-alert"/></svg>
+      <div class="notice-body">
+        <strong id="noticeTitle"></strong>
+        <p id="noticeText"></p>
+        <ol class="notice-steps" id="noticeSteps" hidden></ol>
+        <div class="notice-actions">
+          <button type="button" class="btn-small" id="noticeAction"></button>
+          <button type="button" class="btn-small ghost" id="noticeClose">Dismiss</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LEFT: map buttons (layers, settings, zoom, locate) -->
+  <div class="scale-bar" id="scaleBar" aria-hidden="true" hidden><span id="scaleText"></span><i id="scaleLine"></i></div>
+  <div class="side" id="side">
+    <div class="glass zoom">
+      <button type="button" id="layersBtn" aria-label="Map layers" aria-expanded="false" aria-controls="layersPanel"><svg aria-hidden="true"><use href="#i-layers"/></svg></button>
+    </div>
+    <div class="glass zoom">
+      <button type="button" id="zoomIn" aria-label="Zoom in"><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
+      <span class="zoom-rule" aria-hidden="true"></span>
+      <button type="button" id="zoomOut" aria-label="Zoom out"><svg aria-hidden="true"><use href="#i-minus"/></svg></button>
+    </div>
+    <div class="locate-row">
+      <button class="glass round locate" id="locateBtn" type="button" aria-label="Show my location" data-state="off">
+        <svg aria-hidden="true"><use id="locateIcon" href="#i-locate"/></svg>
+      </button>
+      <button class="glass round compass" id="compassBtn" type="button" aria-label="Point the map north" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" id="compassNeedle"><use href="#i-needle"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- MAP LAYERS -->
+  <section class="glass panel" id="layersPanel" role="dialog" aria-labelledby="layersTitle" hidden>
+    <div class="panel-head">
+      <h2 id="layersTitle">Map layers</h2>
+      <button type="button" class="round panel-close" data-close aria-label="Close map layers"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <h3 class="panel-sub">Map type</h3>
+    <div class="type-grid" role="radiogroup" aria-label="Map type">
+      <button type="button" class="type-card" data-type="default" role="radio" aria-checked="true"><span class="type-thumb thumb-default" aria-hidden="true"></span><span>Default</span></button>
+      <button type="button" class="type-card" data-type="satellite" role="radio" aria-checked="false"><span class="type-thumb thumb-satellite" aria-hidden="true"></span><span>Satellite</span></button>
+      <button type="button" class="type-card" data-type="terrain" role="radio" aria-checked="false"><span class="type-thumb thumb-terrain" aria-hidden="true"></span><span>Terrain</span></button>
+    </div>
+    <h3 class="panel-sub">Map details</h3>
+    <div class="toggle-list">
+      <label class="toggle"><span class="toggle-icon" style="--c:#16968A"><svg aria-hidden="true"><use href="#i-transit"/></svg></span>
+        <span class="toggle-text"><strong>Public transport</strong><small>Rail, metro and tram lines</small></span>
+        <input type="checkbox" data-pref="transit"><span class="switch" aria-hidden="true"></span></label>
+      <label class="toggle"><span class="toggle-icon" style="--c:#2E9E5B"><svg aria-hidden="true"><use href="#i-bike"/></svg></span>
+        <span class="toggle-text"><strong>Bike lanes</strong><small>Bike paths (solid) and shared paths (dashed)</small></span>
+        <input type="checkbox" data-pref="cycling"><span class="switch" aria-hidden="true"></span></label>
+      <label class="toggle"><span class="toggle-icon" style="--c:#E5483B"><svg aria-hidden="true"><use href="#i-traffic"/></svg></span>
+        <span class="toggle-text"><strong>Traffic</strong><small id="trafficSub">Thin coloured lines on the roads you've driven</small></span>
+        <input type="checkbox" data-pref="traffic"><span class="switch" aria-hidden="true"></span></label>
+      <div class="traffic-legend" id="trafficLegend" aria-label="Traffic colours">
+        <span><i class="tl-green"></i>No traffic</span>
+        <span><i class="tl-yellow"></i>Busy, still moving</span>
+        <span><i class="tl-red"></i>Slow</span>
+      </div>
+      <label class="toggle"><span class="toggle-icon" style="--c:#5D7FA8"><svg aria-hidden="true"><use href="#i-building"/></svg></span>
+        <span class="toggle-text"><strong>3D buildings</strong><small>Rise up when you tilt the map</small></span>
+        <input type="checkbox" data-pref="b3d"><span class="switch" aria-hidden="true"></span></label>
+      <label class="toggle"><span class="toggle-icon" style="--c:#8A6A43"><svg aria-hidden="true"><use href="#i-mountain"/></svg></span>
+        <span class="toggle-text"><strong>Mountain shading</strong><small>Soft shadows on hills</small></span>
+        <input type="checkbox" data-pref="shade"><span class="switch" aria-hidden="true"></span></label>
+      <label class="toggle"><span class="toggle-icon" style="--c:#7C67C9"><svg aria-hidden="true"><use href="#i-cube"/></svg></span>
+        <span class="toggle-text"><strong>3D landscape</strong><small>Real hills and valleys. Uses more battery.</small></span>
+        <input type="checkbox" data-pref="terrain3d"><span class="switch" aria-hidden="true"></span></label>
+    </div>
+    <p class="panel-note" id="trafficNote">Traffic is made only from your own GPS while you drive with ElaGo!, and stays on this device. Live traffic from other drivers would need a company collecting everyone's location, so ElaGo! doesn't have it.</p>
+    <button type="button" class="row-btn" id="clearTrafficBtn">Clear your traffic</button>
+  </section>
+
+  <!-- PROFILE: a small menu under the profile button -->
+  <section class="glass panel menu-panel" id="profileMenu" role="dialog" aria-label="Profile" hidden>
+    <div class="profile-card">
+      <button type="button" class="avatar big avatar-pick" id="profileAvatarBig" aria-label="Choose a profile photo"><svg aria-hidden="true"><use href="#i-user"/></svg></button>
+      <input type="file" id="photoInput" accept="image/*" hidden>
+      <div class="profile-id">
+        <input id="profileName" class="profile-name" maxlength="30" placeholder="Add your name" aria-label="Your name" autocomplete="off" spellcheck="false">
+        <small>On this device only · no account</small>
+        <button type="button" class="link-btn" id="photoRemove" hidden>Remove photo</button>
+      </div>
+    </div>
+    <div class="profile-stats">
+      <div><strong id="statTrips">0</strong><small>Trips</small></div>
+      <div><strong id="statSaved">0</strong><small>Saved</small></div>
+      <div><strong id="statDist">0</strong><small id="statDistUnit">km travelled</small></div>
+    </div>
+    <div class="menu-list">
+      <button type="button" class="menu-row" id="menuSettings"><svg aria-hidden="true"><use href="#i-settings"/></svg><span>Settings</span><svg class="menu-chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+      <button type="button" class="menu-row" id="menuLanguage"><svg aria-hidden="true"><use href="#i-globe"/></svg><span>Language</span><small id="menuLangValue" data-no-translate></small></button>
+      <button type="button" class="menu-row" id="menuVoice"><svg aria-hidden="true"><use href="#i-sound"/></svg><span>Voice</span><small id="menuVoiceValue"></small></button>
+      <button type="button" class="menu-row" id="menuSaved"><svg aria-hidden="true"><use href="#i-saved"/></svg><span>Saved places</span></button>
+      <button type="button" class="menu-row" id="menuTrips"><svg aria-hidden="true"><use href="#i-routes"/></svg><span>Recent trips</span></button>
+      <button type="button" class="menu-row" id="menuInstall" hidden><svg aria-hidden="true"><use href="#i-download"/></svg><span>Install ElaGo!</span></button>
+      <button type="button" class="menu-row" id="menuBackup"><svg aria-hidden="true"><use href="#i-download"/></svg><span>Back up my data</span></button>
+      <button type="button" class="menu-row" id="menuRestore"><svg aria-hidden="true"><use href="#i-upload"/></svg><span>Restore from backup</span></button>
+      <input type="file" id="restoreInput" accept=".json,application/json" hidden>
+      <button type="button" class="menu-row" id="menuCredits"><svg aria-hidden="true"><use href="#i-info"/></svg><span>Map credits</span></button>
+    </div>
+    <p class="panel-note">No accounts, ads or tracking.</p>
+  </section>
+
+  <!-- SETTINGS -->
+  <section class="glass panel" id="settingsPanel" role="dialog" aria-labelledby="settingsTitle" hidden>
+    <div class="panel-head">
+      <button type="button" class="round panel-back" id="settingsBack" aria-label="Back to profile"><svg aria-hidden="true"><use href="#i-back"/></svg></button>
+      <h2 id="settingsTitle">Settings</h2>
+      <button type="button" class="round panel-close" data-close aria-label="Close settings"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <h3 class="panel-sub" id="langSection">Language</h3>
+    <label class="select-row"><svg aria-hidden="true"><use href="#i-globe"/></svg><select id="langSelect" aria-label="Language" data-no-translate></select></label>
+    <div class="seg" role="radiogroup" aria-label="Map labels">
+      <button type="button" role="radio" data-maplabels="local" aria-checked="true">Local names</button>
+      <button type="button" role="radio" data-maplabels="mine" aria-checked="false">My language</button>
+    </div>
+    <p class="panel-note">Place names on the map: as written locally, or in your language where the map has them.</p>
+    <h3 class="panel-sub">Appearance</h3>
+    <div class="seg" role="radiogroup" aria-label="Appearance">
+      <button type="button" role="radio" data-appearance="light" aria-checked="false"><svg aria-hidden="true"><use href="#i-sun"/></svg>Light</button>
+      <button type="button" role="radio" data-appearance="dark" aria-checked="false"><svg aria-hidden="true"><use href="#i-moon"/></svg>Dark</button>
+      <button type="button" role="radio" data-appearance="auto" aria-checked="true"><svg aria-hidden="true"><use href="#i-auto"/></svg>Auto</button>
+    </div>
+    <p class="panel-note">Auto follows your phone's light or dark setting.</p>
+    <h3 class="panel-sub">Navigation map</h3>
+    <div class="seg" role="radiogroup" aria-label="Navigation map">
+      <button type="button" role="radio" data-navlook="day" aria-checked="false"><svg aria-hidden="true"><use href="#i-sun"/></svg>Day</button>
+      <button type="button" role="radio" data-navlook="night" aria-checked="false"><svg aria-hidden="true"><use href="#i-moon"/></svg>Night</button>
+      <button type="button" role="radio" data-navlook="auto" aria-checked="true"><svg aria-hidden="true"><use href="#i-auto"/></svg>Auto</button>
+    </div>
+    <p class="panel-note">While navigating. Automatic uses day colours from sunrise and night colours from sunset, where you are.</p>
+    <h3 class="panel-sub">Road alerts</h3>
+    <div class="seg" role="radiogroup" aria-label="Road alerts">
+      <button type="button" role="radio" data-roadalerts="all" aria-checked="true">All</button>
+      <button type="button" role="radio" data-roadalerts="nocam" aria-checked="false">No cameras</button>
+      <button type="button" role="radio" data-roadalerts="off" aria-checked="false">Off</button>
+    </div>
+    <p class="panel-note">While driving: heavy traffic, accidents, closed roads, roadworks, floods and speed cameras on the road ahead. Traffic and incidents come from TomTom, speed cameras from OpenStreetMap.</p>
+    <div class="glass-head">
+      <h3 class="panel-sub" id="glassLabel">Glass</h3>
+      <span class="glass-value" id="glassValue" aria-hidden="true">100%</span>
+    </div>
+    <div class="glass-slider">
+      <span aria-hidden="true">See-through</span>
+      <input type="range" id="glassRange" min="5" max="155" step="5" value="100" aria-labelledby="glassLabel">
+      <span aria-hidden="true">Solid</span>
+    </div>
+    <div class="panel-note glass-note"><span>How see-through the buttons and cards are.</span><button type="button" class="glass-reset" id="glassReset">Reset</button></div>
+    <h3 class="panel-sub" id="voiceSection">Voice</h3>
+    <label class="select-row"><svg aria-hidden="true"><use href="#i-sound"/></svg><select id="voiceSelect" aria-label="Voice for spoken directions" data-no-translate></select></label>
+    <div class="seg" role="radiogroup" aria-label="Speaking speed">
+      <button type="button" role="radio" data-rate="0.85" aria-checked="false">Slower</button>
+      <button type="button" role="radio" data-rate="1" aria-checked="true">Normal</button>
+      <button type="button" role="radio" data-rate="1.15" aria-checked="false">Faster</button>
+    </div>
+    <div class="panel-note glass-note"><span id="voiceNote">Voices come from your phone or computer.</span><button type="button" class="glass-reset" id="voiceTest">Test voice</button></div>
+    <h3 class="panel-sub">Distances</h3>
+    <div class="seg" role="radiogroup" aria-label="Distance units">
+      <button type="button" role="radio" data-units="km" aria-checked="false">Kilometres</button>
+      <button type="button" role="radio" data-units="mi" aria-checked="false">Miles</button>
+      <button type="button" role="radio" data-units="auto" aria-checked="true">Auto</button>
+    </div>
+    <h3 class="panel-sub">Home</h3>
+    <div class="home-row">
+      <span class="home-icon" aria-hidden="true"><svg><use href="#i-home"/></svg></span>
+      <span class="home-text"><strong id="homeName">Not set</strong><small id="homeAddr">Set your Home to get directions there in one tap.</small></span>
+    </div>
+    <button type="button" class="row-btn row-icon" id="homeSetBtn"><svg aria-hidden="true"><use href="#i-search"/></svg>Search for an address</button>
+    <button type="button" class="row-btn row-icon" id="homePickBtn"><svg aria-hidden="true"><use href="#i-pin-drop"/></svg>Choose on the map</button>
+    <button type="button" class="row-btn row-icon row-danger" id="homeRemoveBtn" hidden><svg aria-hidden="true"><use href="#i-close"/></svg>Remove Home</button>
+    <h3 class="panel-sub">Privacy</h3>
+    <button type="button" class="row-btn" id="clearRecentBtn">Clear recent places</button>
+    <p class="panel-note">Home, saved and recent places, trips and your traffic stay on this device. ElaGo! has no accounts, ads or tracking.</p>
+    <h3 class="panel-sub">About</h3>
+    <button type="button" class="row-btn" id="aboutCreditsBtn">Map credits</button>
+  </section>
+
+  <!-- BOTTOM: everything for the Explore screen -->
+  <div class="bottom" id="bottom">
+    <div class="credits-row">
+      <button type="button" class="glass credits" id="creditsBtn" aria-expanded="false" aria-controls="creditsPanel">
+        © OpenStreetMap <span class="credits-more">· Credits</span>
+      </button>
+    </div>
+    <div class="glass credits-panel" id="creditsPanel" data-no-translate hidden>
+      <p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>.
+      Map tiles from <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>,
+      using the <a href="https://openmaptiles.org" target="_blank" rel="noopener">OpenMapTiles</a> layout.
+      Mountain shading from <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Terrain Tiles</a>
+      (<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">Mapzen, NASA SRTM, USGS and others</a>).
+      Satellite photos: <a href="https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9" target="_blank" rel="noopener">Esri World Imagery</a>
+      (Esri, Maxar, Earthstar Geographics, and the GIS User Community).
+      More places in Malaysia: <a href="https://docs.overturemaps.org/attribution/" target="_blank" rel="noopener">Overture Maps Foundation</a> (Meta, Microsoft, Foursquare, AllThePlaces and others).
+      Countries: <a href="https://www.naturalearthdata.com" target="_blank" rel="noopener">Natural Earth</a>.
+      Search by <a href="https://photon.komoot.io" target="_blank" rel="noopener">Photon</a>.
+      Opening hours and contact details from <a href="https://nominatim.org" target="_blank" rel="noopener">Nominatim</a>.
+      Search along route and speed cameras by <a href="https://overpass.private.coffee" target="_blank" rel="noopener">Overpass by Private.coffee</a>. Road alerts by TomTom.
+      3D driving avatars drawn with <a href="https://threejs.org" target="_blank" rel="noopener">three.js</a> (MIT).
+      Elara listens through your browser's speech service (in Chrome, Google's).
+      Elara's voice: <a href="https://github.com/OHF-Voice/piper1-gpl" target="_blank" rel="noopener">Piper</a> voices from <a href="https://huggingface.co/rhasspy/piper-voices" target="_blank" rel="noopener">rhasspy/piper-voices</a> (each voice keeps its own licence, listed there), run with <a href="https://onnxruntime.ai" target="_blank" rel="noopener">ONNX Runtime</a> (MIT) and <a href="https://github.com/diffusion-studio/piper-wasm" target="_blank" rel="noopener">piper-wasm</a> (MIT) with <a href="https://github.com/espeak-ng/espeak-ng" target="_blank" rel="noopener">eSpeak NG</a> (GPL-3.0, source at that link).
+      Place photos and descriptions from <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>,
+      <a href="https://www.wikipedia.org" target="_blank" rel="noopener">Wikipedia</a> and <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (photos by their authors; tap a photo’s credit for its licence).
+      Directions by <a href="https://project-osrm.org" target="_blank" rel="noopener">OSRM</a>
+      and, for motorbikes, <a href="https://valhalla.github.io/valhalla/" target="_blank" rel="noopener">Valhalla</a>,
+      both hosted by <a href="https://www.fossgis.de" target="_blank" rel="noopener">FOSSGIS</a>.
+      Map display by <a href="https://maplibre.org" target="_blank" rel="noopener">MapLibre</a>.
+      Space view: the Sun, Moon and stars are calculated on your device from the current time; the International Space Station's position from <a href="https://wheretheiss.at" target="_blank" rel="noopener">Where the ISS at?</a>; asteroids passing near the Earth from NASA's <a href="https://api.nasa.gov" target="_blank" rel="noopener">NeoWs</a> (JPL). Neither is sent your location.
+      GPS satellites overhead: worked out on your device from orbit data by <a href="https://tle.ivanstanojevic.me" target="_blank" rel="noopener">TLE API</a> (from CelesTrak). It is not sent your location.
+      <span id="tomtomCredit" hidden>Live traffic © <a href="https://www.tomtom.com" target="_blank" rel="noopener">TomTom</a>.</span></p>
+      <p class="privacy-line">Your saved and recent places stay on this device. No accounts, ads or tracking.</p>
+    </div>
+
+    <!-- PLACE: opens when you tap a place on the map -->
+    <section class="glass card place" id="placeCard" aria-label="Place" hidden>
+      <button type="button" class="place-grip" id="placeGrip" aria-expanded="false" aria-label="Show more"><span></span></button>
+      <button type="button" class="glass round place-close" id="placeClose" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+      <div class="place-scroll" id="placeScroll">
+        <figure class="place-hero" id="placeHero" hidden>
+          <img id="placeHeroImg" alt="" decoding="async" referrerpolicy="no-referrer">
+          <a class="place-hero-credit" id="placeHeroCredit" target="_blank" rel="noopener noreferrer">Photo: Wikimedia Commons</a>
+        </figure>
+        <div class="place-head">
+          <span class="place-badge" id="placeBadge" aria-hidden="true"><svg viewBox="0 0 24 40"><use href="#pin-shape"/></svg><img id="placeLogo" alt="" hidden referrerpolicy="no-referrer"></span>
+          <div class="place-title">
+            <h2 id="placeName">—</h2>
+            <p class="place-sub"><span id="placeType">Place</span><span class="place-dist" id="placeDist"></span></p>
+          </div>
+        </div>
+        <p class="place-status" id="placeStatus" hidden></p>
+        <div class="place-acts" id="placeActs">
+          <button type="button" class="pa pa-go" id="placeGo"><span class="pa-ic"><svg aria-hidden="true"><use href="#i-directions"/></svg></span><span class="pa-lb">Directions</span></button>
+          <button type="button" class="pa" id="placeSave" aria-pressed="false"><span class="pa-ic"><svg aria-hidden="true"><use href="#i-saved"/></svg></span><span class="pa-lb" id="placeSaveLb">Save</span></button>
+          <button type="button" class="pa pa-home" id="placeHome" aria-pressed="false"><span class="pa-ic"><svg aria-hidden="true"><use href="#i-home"/></svg></span><span class="pa-lb">Home</span></button>
+          <button type="button" class="pa" id="placeNearby"><span class="pa-ic"><svg aria-hidden="true"><use href="#i-explore"/></svg></span><span class="pa-lb">Nearby</span></button>
+          <a class="pa" id="placeCall" hidden><span class="pa-ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><span class="pa-lb">Call</span></a>
+          <button type="button" class="pa" id="placeShare"><span class="pa-ic"><svg aria-hidden="true"><use href="#i-share"/></svg></span><span class="pa-lb">Share</span></button>
+        </div>
+        <div class="place-tabs" id="placeTabs" role="tablist" hidden>
+          <button type="button" role="tab" id="tabOverview" aria-selected="true" aria-controls="placeOverview">Overview</button>
+          <button type="button" role="tab" id="tabAbout" aria-selected="false" aria-controls="placeAbout">About</button>
+        </div>
+        <div class="place-panel" id="placeOverview" role="tabpanel" aria-labelledby="tabOverview">
+          <div class="place-desc" id="placeDesc" hidden></div>
+          <ul class="place-checks" id="placeChecks" hidden></ul>
+          <div class="place-rows">
+            <button type="button" class="info-row" id="placeAddrRow"><svg aria-hidden="true"><use href="#i-pin-drop"/></svg><span class="info-text info-wrap" id="placeAddr"></span></button>
+            <div class="place-info" id="placeInfo" hidden></div>
+            <button type="button" class="info-row" id="placePlus"><svg aria-hidden="true"><use href="#i-grid"/></svg><span class="info-text"><span id="placePlusCode"></span> <small>Plus Code</small></span><svg class="info-chev" aria-hidden="true"><use href="#i-copy"/></svg></button>
+            <a class="info-row" id="placeEdit" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-edit"/></svg><span class="info-text">Suggest an edit on OpenStreetMap</span></a>
+          </div>
+        </div>
+        <div class="place-panel" id="placeAbout" role="tabpanel" aria-labelledby="tabAbout" hidden></div>
+      </div>
+    </section>
+
+    <!-- ROUTE: Walk, Cycle, Motorbike and Drive to the chosen place -->
+    <section class="glass card route" id="routeCard" aria-label="Directions" hidden>
+      <div class="route-head">
+        <button type="button" class="glass round route-back" id="routeBack" aria-label="Back"><svg aria-hidden="true"><use href="#i-back"/></svg></button>
+        <div class="route-title">
+          <span class="eyebrow" id="routeFrom">From your location to</span>
+          <h2 id="routeName">—</h2>
+        </div>
+      </div>
+      <div class="modes" id="modes" role="radiogroup" aria-label="How you travel">
+        <button type="button" class="mode" role="radio" data-mode="foot" aria-checked="false">
+          <span class="mode-top"><svg aria-hidden="true"><use href="#i-walk"/></svg><span class="mode-label">Walk</span></span>
+          <strong class="mode-time">–</strong>
+          <span class="mode-dist"></span>
+          <span class="mode-eta"></span>
+        </button>
+        <button type="button" class="mode" role="radio" data-mode="bike" aria-checked="false">
+          <span class="mode-top"><svg aria-hidden="true"><use href="#i-bike"/></svg><span class="mode-label">Cycle</span></span>
+          <strong class="mode-time">–</strong>
+          <span class="mode-dist"></span>
+          <span class="mode-eta"></span>
+        </button>
+        <button type="button" class="mode" role="radio" data-mode="moto" aria-checked="false">
+          <span class="mode-top"><svg aria-hidden="true"><use href="#i-moto"/></svg><span class="mode-label">Motorbike</span></span>
+          <strong class="mode-time">–</strong>
+          <span class="mode-dist"></span>
+          <span class="mode-eta"></span>
+        </button>
+        <button type="button" class="mode" role="radio" data-mode="car" aria-checked="false">
+          <span class="mode-top"><svg aria-hidden="true"><use href="#i-car"/></svg><span class="mode-label">Drive</span></span>
+          <strong class="mode-time">–</strong>
+          <span class="mode-dist"></span>
+          <span class="mode-eta"></span>
+        </button>
+      </div>
+      <div class="route-alts" id="routeAlts" role="radiogroup" aria-label="Choose a route" hidden></div>
+      <div class="route-status" id="routeStatus" role="status" aria-live="polite" hidden></div>
+      <div class="route-actions">
+        <div class="route-sum">
+          <strong id="routeVia"></strong>
+          <span id="routeNote"></span>
+        </div>
+        <button type="button" class="btn-go route-go" id="routeGo" disabled>Go!</button>
+      </div>
+    </section>
+
+    <!-- Asks for location only when you tap "Turn on" -->
+    <section class="glass card turn-on" id="turnOnCard" hidden>
+      <div class="turn-on-icon" aria-hidden="true"><svg><use href="#i-locate"/></svg></div>
+      <div class="turn-on-text">
+        <strong>See where you are</strong>
+        <p>Your position stays on this device. It is only sent to look up places and routes.</p>
+      </div>
+      <button type="button" class="btn-blue" id="turnOnBtn">Turn on</button>
+    </section>
+
+    <!-- Shown after tapping a category: how many were found, a list and a clear button -->
+    <div class="glass cat-bar" id="catBar" hidden>
+      <span id="catText" aria-live="polite"></span>
+      <button type="button" class="btn-small" id="catList">List</button>
+      <button type="button" class="round cat-clear" id="catClear" aria-label="Clear nearby results"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+
+
+
+    <nav class="dock" aria-label="Main">
+      <div class="glass tabbar" role="tablist">
+        <button type="button" class="tab" role="tab" aria-selected="true" data-tab="explore"><svg aria-hidden="true"><use href="#i-explore"/></svg><span>Explore</span></button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-tab="saved"><svg aria-hidden="true"><use href="#i-saved"/></svg><span>Saved</span></button>
+      </div>
+      <!-- Elara, above the Routes button -->
+      <button type="button" class="glass round elara-fab elara-btn" id="elaraFab" aria-label="Ask Elara" title="Elara"><svg aria-hidden="true"><use href="#i-star"/></svg></button>
+      <!-- Your recent routes: a round button in the bottom-right corner -->
+      <button type="button" class="glass round routes-fab" id="routesFab" aria-label="Routes: your recent trips" title="Routes"><svg aria-hidden="true"><use href="#i-routes"/></svg></button>
+    </nav>
+  </div>
+
+  <!-- NAVIGATE: turn-by-turn guidance -->
+  <section class="nav-banner" id="navBanner" aria-live="polite" hidden>
+    <div class="nav-main">
+      <div class="nav-turn">
+        <svg class="nav-arrow" id="navArrow" aria-hidden="true"><use id="navArrowUse" href="#t-straight"/></svg>
+        <strong class="nav-dist" id="navDist">—</strong>
+      </div>
+      <span class="nav-instr" id="navInstr">Starting…</span>
+    </div>
+    <div class="nav-then" id="navThen" hidden>
+      <span>Then</span>
+      <svg id="navThenArrow" aria-hidden="true"><use id="navThenUse" href="#t-left"/></svg>
+      <span id="navThenText"></span>
+    </div>
+  </section>
+  <div class="nav-side" id="navSide" hidden>
+    <button type="button" class="round nav-btn" id="navCompass" aria-pressed="false" aria-label="North up"><svg viewBox="0 0 24 24" aria-hidden="true" id="navNeedle"><path class="needle-n" d="M12 3.5 15 12H9z" stroke="none"/><path class="needle-s" d="M12 20.5 9 12h6z" stroke="none"/></svg></button>
+    <button type="button" class="round nav-btn" id="navMute" aria-pressed="false" aria-label="Mute spoken directions"><svg aria-hidden="true"><use id="navMuteIcon" href="#i-sound"/></svg></button>
+    <button type="button" class="round nav-btn" id="navAlongBtn" aria-label="Search along route"><svg aria-hidden="true"><use href="#i-search"/></svg></button>
+    <button type="button" class="round nav-btn" id="navOverview" aria-label="Preview route"><svg aria-hidden="true"><use href="#i-routes"/></svg></button>
+  </div>
+  <button type="button" class="nav-recenter" id="navRecenter" hidden><svg aria-hidden="true"><use href="#i-heading"/></svg>Re-centre</button>
+  <div class="road-pill" id="roadPill"><span id="roadPillText"></span></div>
+  <div class="nav-solid nav-speed" id="navSpeed" aria-label="Your speed" hidden><strong id="navSpeedVal">--</strong><small id="navSpeedUnit">km/h</small></div>
+  <section class="nav-solid road-alert" id="roadAlert" role="status" aria-live="polite" hidden>
+    <span class="ra-icon" aria-hidden="true"><svg viewBox="0 0 24 24" id="raIcon"></svg></span>
+    <span class="ra-text"><strong id="raTitle"></strong><span id="raSub"></span></span>
+    <button type="button" class="ra-close" id="raClose" aria-label="Close alert"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    <span class="ra-timer" id="raTimer" aria-hidden="true"></span>
+  </section>
+  <section class="nav-solid nav-bar" id="navBar" hidden>
+    <button type="button" class="nav-grip" id="navGrip" aria-expanded="false" aria-controls="navMore" aria-label="More options"><span></span></button>
+    <div class="nav-row" id="navRow">
+      <button type="button" class="round nav-btn elara-btn" id="navAsk" aria-label="Ask Elara"><svg aria-hidden="true"><use href="#i-star"/></svg></button>
+      <div class="nav-eta">
+        <strong><span id="navLeft">—</span></strong>
+        <span id="navMeta"></span>
+      </div>
+      <button type="button" class="nav-end" id="navEnd" aria-label="Exit"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="nav-more" id="navMore" hidden>
+      <div class="nav-menu" id="navMenu">
+        <button type="button" class="nav-item" id="navShare"><svg aria-hidden="true"><use href="#i-share"/></svg><span>Share arrival time</span></button>
+        <button type="button" class="nav-item" id="navAlongItem"><svg aria-hidden="true"><use href="#i-search"/></svg><span>Search along route</span></button>
+        <button type="button" class="nav-item" id="navPreview"><svg aria-hidden="true"><use href="#i-routes"/></svg><span>Preview route</span></button>
+        <button type="button" class="nav-item" id="navStepsBtn"><svg aria-hidden="true"><use href="#i-list"/></svg><span>Directions</span></button>
+        <button type="button" class="nav-item" id="navAvatarItem"><svg aria-hidden="true"><use href="#i-car"/></svg><span>Driving avatar</span></button>
+        <button type="button" class="nav-item" id="navSettings"><svg aria-hidden="true"><use href="#i-settings"/></svg><span>Settings</span></button>
+      </div>
+      <div class="nav-steps" id="navSteps" hidden>
+        <button type="button" class="nav-item nav-back" id="navStepsBack"><svg aria-hidden="true"><use href="#i-back"/></svg><span>Directions</span></button>
+        <ol class="nav-step-list" id="navStepList"></ol>
+      </div>
+      <div class="nav-along" id="navAlong" hidden>
+        <button type="button" class="nav-item nav-back" id="navAlongBack"><svg aria-hidden="true"><use href="#i-back"/></svg><span>Search along route</span></button>
+        <div class="along-stop" id="alongStop" hidden><svg aria-hidden="true"><use href="#i-pin-drop"/></svg><span id="alongStopName"></span><button type="button" class="along-remove" id="alongRemove">Remove stop</button></div>
+        <div class="along-chips" id="alongChips" role="toolbar" aria-label="Search along route">
+          <button type="button" class="along-chip" data-along="fuel" aria-pressed="false"><svg aria-hidden="true"><use href="#i-fuel"/></svg>Fuel</button>
+          <button type="button" class="along-chip" data-along="food" aria-pressed="false"><svg aria-hidden="true"><use href="#i-food"/></svg>Food</button>
+          <button type="button" class="along-chip" data-along="coffee" aria-pressed="false"><svg aria-hidden="true"><use href="#i-coffee"/></svg>Coffee</button>
+          <button type="button" class="along-chip" data-along="prayer" aria-pressed="false"><svg aria-hidden="true"><use href="#i-prayer"/></svg>Prayer</button>
+          <button type="button" class="along-chip" data-along="toilets" aria-pressed="false"><svg aria-hidden="true"><use href="#i-toilet"/></svg>Toilets</button>
+          <button type="button" class="along-chip" data-along="parking" aria-pressed="false"><svg aria-hidden="true"><use href="#i-parking"/></svg>Parking</button>
+        </div>
+        <p class="along-status" id="alongStatus" role="status">Pick what you need. ElaGo! looks along the road ahead of you.</p>
+        <ol class="nav-step-list along-list" id="alongList"></ol>
+      </div>
+    </div>
+  </section>
+  <section class="glass ask-card" id="askCard" aria-live="polite" hidden>
+    <div class="ask-head">
+      <span class="ask-dot" id="askDot" aria-hidden="true"><svg><use href="#i-star"/></svg></span>
+      <strong id="askState">Elara</strong>
+      <button type="button" class="glass round ask-close" id="askClose" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <p class="ask-heard" id="askHeard" hidden></p>
+    <p class="ask-reply" id="askReply"></p>
+    <form class="ask-form" id="askForm" autocomplete="off">
+      <input type="text" id="askInput" enterkeyhint="send" placeholder="Type to Elara" aria-label="Type to Elara">
+      <button type="submit" class="ask-send" aria-label="Send"><svg aria-hidden="true"><use href="#i-arrow-up"/></svg></button>
+    </form>
+    <ol class="nav-step-list along-list ask-list" id="askList"></ol>
+    <p class="ask-note">Elara works inside ElaGo!. Your browser turns speech into words.</p>
+  </section>
+  <section class="nav-solid avatar-sheet" id="avatarSheet" role="dialog" aria-labelledby="avatarTitle" hidden>
+    <div class="panel-head">
+      <h2 id="avatarTitle">Driving avatar</h2>
+      <button type="button" class="glass round panel-close" id="avatarClose" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="avatar-preview"><canvas id="avatarCanvas" aria-hidden="true" hidden></canvas><svg viewBox="0 0 64 64" aria-hidden="true" id="avatarPreview"></svg></div>
+    <div class="avatar-shapes" id="avatarShapes" role="radiogroup" aria-label="Shape"></div>
+    <h3 class="avatar-h">Emoji</h3>
+    <div class="avatar-emojis" id="avatarEmojis" role="radiogroup" aria-label="Emoji"></div>
+    <h3 class="avatar-h">Colour</h3>
+    <div class="avatar-colors" id="avatarColors" role="radiogroup" aria-label="Colour"></div>
+    <p class="avatar-note">Only on this device. Shown while you navigate.</p>
+    <button type="button" class="btn-small avatar-done" id="avatarDone">Done</button>
+  </section>
+  <section class="nav-solid nav-arrive" id="navArrive" role="dialog" aria-labelledby="navArriveTitle" hidden>
+    <div class="arrive-pin" aria-hidden="true"><svg viewBox="0 0 24 40"><use href="#pin-shape"/></svg></div>
+    <h2 id="navArriveTitle">You're here!</h2>
+    <p id="navArriveName"></p>
+    <button type="button" class="btn-small" id="navDone">Done</button>
+  </section>
+
+  <!-- SEARCH: "Where to?" -->
+  <section class="glass sheet" id="searchSheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+    <div class="sheet-head">
+      <h1 class="sheet-title" id="sheetTitle">Where to?</h1>
+      <button type="button" class="glass round sheet-close" id="searchClose" aria-label="Close search"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <label class="search-field">
+      <svg aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="searchInput" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocorrect="off" spellcheck="false"
+             placeholder="Search places, addresses, towns" aria-label="Search places">
+      <button type="button" class="search-clear" id="searchClear" aria-label="Clear search" hidden><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </label>
+    <div class="sheet-status" id="searchStatus" role="status" aria-live="polite" hidden></div>
+    <ul class="results" id="resultList"></ul>
+  </section>
+
+  <div class="toast glass" id="toast" role="status" aria-live="polite" hidden><span id="toastText"></span><button type="button" class="toast-action" id="toastAction" hidden></button></div>
+
+  <!-- Choose Home on the map: move the map, the pin stays in the middle -->
+  <div class="pick-pin" id="pickPin" hidden aria-hidden="true">
+    <span class="pick-pin-head"><svg><use href="#i-home"/></svg></span>
+    <span class="pick-pin-stem"></span>
+    <span class="pick-pin-dot"></span>
+  </div>
+  <div class="glass pick-hint" id="pickHint" hidden>Move the map to put the pin on your Home</div>
+  <section class="glass card pick-bar" id="pickBar" role="dialog" aria-labelledby="pickTitle" hidden>
+    <div class="pick-text">
+      <h2 id="pickTitle">Set Home here?</h2>
+      <p id="pickAddr">Move the map to choose.</p>
+    </div>
+    <div class="pick-actions">
+      <button type="button" class="btn-small ghost pick-cancel" id="pickCancel">Cancel</button>
+      <button type="button" class="btn-blue pick-ok" id="pickOk">Set Home here</button>
+    </div>
+  </section>
+
+  <!-- Icons -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <!-- The ElaGo! pin: a tapered drop with a separate dot below. The dot is the exact spot. -->
+      <symbol id="pin-shape" viewBox="0 0 24 40">
+        <path d="M12 1.5c5.3 0 9 3.6 9 8.6 0 4.6-4.6 12.6-7.6 18.4a1.6 1.6 0 0 1-2.8 0C7.6 22.7 3 14.7 3 10.1 3 5.1 6.7 1.5 12 1.5z"/>
+        <circle cx="12" cy="35.5" r="3.6"/>
+      </symbol>
+      <symbol id="i-food" viewBox="0 0 24 24"><path d="M7 3v18M4.5 3v5.5a2.5 2.5 0 0 0 5 0V3M17 21V3c-2.4 1.3-3.5 4-3.5 7.5V13H17"/></symbol>
+      <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M4 9.5h12V14a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9.5zM16 11h1.5a2.5 2.5 0 0 1 0 5H16M8 3.5c-.8 1 .8 2 0 3.2M12 3.5c-.8 1 .8 2 0 3.2"/></symbol>
+      <symbol id="i-transit" viewBox="0 0 24 24"><path d="M7 3.5h10a2.5 2.5 0 0 1 2.5 2.5v9A2.5 2.5 0 0 1 17 17.5H7A2.5 2.5 0 0 1 4.5 15V6A2.5 2.5 0 0 1 7 3.5zM4.5 11h15M8 17.5 6.5 21M16 17.5l1.5 3.5"/><circle cx="8.3" cy="14.3" r=".6"/><circle cx="15.7" cy="14.3" r=".6"/></symbol>
+      <symbol id="i-park" viewBox="0 0 24 24"><path d="M12 21v-5M12 3 6.5 11h2.8L6 16h12l-3.3-5h2.8z"/></symbol>
+      <symbol id="i-fuel" viewBox="0 0 24 24"><path d="M5 20.5V5.5A1.5 1.5 0 0 1 6.5 4h6A1.5 1.5 0 0 1 14 5.5v15M3.5 20.5h12M5 10h9M14 9h1.5a1.5 1.5 0 0 1 1.5 1.5v5a1.5 1.5 0 0 0 3 0V8l-2.5-2.5"/></symbol>
+      <symbol id="i-parking" viewBox="0 0 24 24"><path d="M6 3.5h12a2.5 2.5 0 0 1 2.5 2.5v12a2.5 2.5 0 0 1-2.5 2.5H6A2.5 2.5 0 0 1 3.5 18V6A2.5 2.5 0 0 1 6 3.5zM9.5 17V7h3.5a3 3 0 0 1 0 6H9.5"/></symbol>
+      <symbol id="i-prayer" viewBox="0 0 24 24"><path d="M3.5 20.5h17M5.5 20.5v-7h13v7M12 4.5c-3.3 1.6-5 4.2-5 7v2h10v-2c0-2.8-1.7-5.4-5-7zM12 4.5v-2M10 20.5v-3a2 2 0 0 1 4 0v3"/></symbol>
+      <symbol id="i-toilet" viewBox="0 0 24 24"><path d="M7 3.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3zM17 3.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3zM5 21v-6H3.8l1.4-6.5h3.6L10.2 15H9v6M15 21v-7.5h-1V10a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 20 10v3.5h-1V21M12 3v18"/></symbol>
+      <symbol id="i-culture" viewBox="0 0 24 24"><path d="M3.5 9 12 4l8.5 5h-17zM6 9.5v8M10 9.5v8M14 9.5v8M18 9.5v8M3.5 20h17"/></symbol>
+      <symbol id="i-explore" viewBox="0 0 24 24"><path d="M9 4 3.5 6.3v13.4L9 17.4l6 2.3 5.5-2.3V4L15 6.3 9 4zM9 4v13.4M15 6.3v13.4"/></symbol>
+      <symbol id="i-routes" viewBox="0 0 24 24"><circle cx="6" cy="18.5" r="2.2"/><circle cx="18" cy="5.5" r="2.2"/><path d="M8.2 18.5H16a3.3 3.3 0 0 0 0-6.6H8a3.3 3.3 0 0 1 0-6.6h7.8"/></symbol>
+      <symbol id="i-directions" viewBox="0 0 24 24"><path d="M12 2.6 21.4 12 12 21.4 2.6 12z"/><path d="M9.2 15.2v-2.6a1.6 1.6 0 0 1 1.6-1.6h4.4M13.2 8.6l2.4 2.4-2.4 2.4"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.6" r="3.9"/><path d="M4.6 20.2c.9-3.9 3.9-6 7.4-6s6.5 2.1 7.4 6"/></symbol>
+      <symbol id="i-moto" viewBox="0 0 24 24"><circle cx="5.2" cy="16.4" r="3.1"/><circle cx="18.8" cy="16.4" r="3.1"/><path d="M5.2 16.4 9 10.6h4.6l2.2 2.6M18.8 16.4l-3-7.2h-2.6M9.6 13.6h4.6l1.6-1.6M6.8 10.6H11"/></symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m10 7 5 5-5 5"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.2M12 7.7v.1"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.8 12 15.3l4.5-4.5M5 19.5h14"/></symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 15.3V4.3M7.5 8.8 12 4.3l4.5 4.5M5 19.5h14"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.3V12l3.2 2"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.8h2.6l1.5 4-1.9 1.4a11 11 0 0 0 6 6l1.4-1.9 4 1.5v2.6a2 2 0 0 1-2.1 2A15.8 15.8 0 0 1 4.6 5.9a2 2 0 0 1 2-2.1z"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+      <symbol id="i-pin-drop" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></symbol>
+      <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 14.5v-11M8 7.2l4-3.7 4 3.7M8 10.5H6.5A1.5 1.5 0 0 0 5 12v7a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-7a1.5 1.5 0 0 0-1.5-1.5H16"/></symbol>
+      <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6.5h11M9 12h11M9 17.5h11M4.5 6.5h.1M4.5 12h.1M4.5 17.5h.1"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7"/></symbol>
+      <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4.5 19.5h4l10-10a2.8 2.8 0 0 0-4-4l-10 10zM13 7l4 4"/></symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24"><path d="M9.5 4v16M14.5 4v16M4 9.5h16M4 14.5h16"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 8.5V6A1.5 1.5 0 0 0 14 4.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></symbol>
+      <symbol id="i-menu-book" viewBox="0 0 24 24"><path d="M4 5.5c3-1 5.5-.8 8 1 2.5-1.8 5-2 8-1v13c-3-1-5.5-.8-8 1-2.5-1.8-5-2-8-1zM12 6.5v13"/></symbol>
+      <symbol id="i-saved" viewBox="0 0 24 24"><path d="M6.5 3.5h11v17L12 16.6l-5.5 3.9z"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 5 5"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3.5 3 8.3l9 4.8 9-4.8-9-4.8zM3 12.3l9 4.8 9-4.8M3 16.3l9 4.8 9-4.8"/></symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h8.5M16.5 7H20M4 17h3.5M11.5 17H20"/><circle cx="14.5" cy="7" r="2"/><circle cx="9.5" cy="17" r="2"/></symbol>
+      <symbol id="i-walk" viewBox="0 0 24 24"><circle cx="13.6" cy="4.3" r="1.9"/><path d="M12.3 8.2 10 14.2l3.1 2.7.8 4.6M12.3 8.2l2.4 3.2 3 1.1M12.3 8.2 9.2 9.9 7.8 13.2M10 14.2l-2.1 6.3"/></symbol>
+      <symbol id="i-car" viewBox="0 0 24 24"><path d="M3.8 17V12.6l1.9-5a2 2 0 0 1 1.9-1.3h8.8a2 2 0 0 1 1.9 1.3l1.9 5V17zM3.8 12.6h16.4M6.6 17v2.2M17.4 17v2.2"/><circle cx="7.4" cy="14.8" r=".7"/><circle cx="16.6" cy="14.8" r=".7"/></symbol>
+      <symbol id="i-back" viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.8 11.2 12 4.2l8.2 7M6.3 9.3V20h11.4V9.3M10 20v-5.3h4V20"/></symbol>
+      <symbol id="i-traffic" viewBox="0 0 24 24"><rect x="8" y="2.8" width="8" height="18.4" rx="3.2"/><circle cx="12" cy="7.4" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="12" cy="16.6" r="1.3"/></symbol>
+      <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.8v12.4l-4.5-3.7H4zM15.6 9.2a4 4 0 0 1 0 5.6M18.2 6.6a7.6 7.6 0 0 1 0 10.8"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <linearGradient id="g-elara" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F8DFF"/><stop offset=".55" stop-color="#7B5CF0"/><stop offset="1" stop-color="#D9659B"/></linearGradient>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 1.5C12.7 7.2 16.8 11.3 22.5 12 16.8 12.7 12.7 16.8 12 22.5 11.3 16.8 7.2 12.7 1.5 12 7.2 11.3 11.3 7.2 12 1.5Z"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3c.6 4.4 2.6 6.4 7 7-4.4.6-6.4 2.6-7 7-.6-4.4-2.6-6.4-7-7 4.4-.6 6.4-2.6 7-7zM18.5 15.5c.3 1.7 1 2.4 2.5 2.7-1.5.3-2.2 1-2.5 2.7-.3-1.7-1-2.4-2.5-2.7 1.5-.3 2.2-1 2.5-2.7z"/></symbol>
+      <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 3.5a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0v-5a3 3 0 0 1 3-3zM6 11a6 6 0 0 0 12 0M12 17v3.5M9 20.5h6"/></symbol>
+      <symbol id="i-sound-alert" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.8v12.4l-4.5-3.7H4zM18 6.5v7M18 17.3v.2"/></symbol>
+      <symbol id="i-sound-off" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.8v12.4l-4.5-3.7H4zM16 9.5l5 5M21 9.5l-5 5"/></symbol>
+      <symbol id="t-straight" viewBox="0 0 24 24"><path d="M12 21V4.5M6.5 10 12 4.5l5.5 5.5"/></symbol>
+      <symbol id="t-turn" viewBox="0 0 24 24"><path d="M17 21v-7.5a4.5 4.5 0 0 0-4.5-4.5H5.5M9.5 5l-4 4 4 4"/></symbol>
+      <symbol id="t-slight" viewBox="0 0 24 24"><path d="M16 21v-7.2L8 5.8M7.6 11.3V5.4h5.9"/></symbol>
+      <symbol id="t-sharp" viewBox="0 0 24 24"><path d="M16 21V8.5a4 4 0 0 0-7.4-2.1L5.6 15M5 9.5l.6 5.5 5.2-1.9"/></symbol>
+      <symbol id="t-uturn" viewBox="0 0 24 24"><path d="M16.5 21V9.5a4.5 4.5 0 0 0-9 0V17M4 13.5l3.5 3.5 3.5-3.5"/></symbol>
+      <symbol id="t-roundabout" viewBox="0 0 24 24"><circle cx="12" cy="11.5" r="3.6"/><path d="M12 21v-5.9M9.4 8.9 5.8 5.3M5.6 9.6V5.1h4.5"/></symbol>
+      <symbol id="t-merge" viewBox="0 0 24 24"><path d="M7.5 21v-4.5l4.5-4.5V4.5M16.5 21v-4.5L12 12M8.5 8 12 4.5 15.5 8"/></symbol>
+      <symbol id="t-arrive" viewBox="0 0 24 40"><path d="M12 1.5c5.3 0 9 3.6 9 8.6 0 4.6-4.6 12.6-7.6 18.4a1.6 1.6 0 0 1-2.8 0C7.6 22.7 3 14.7 3 10.1 3 5.1 6.7 1.5 12 1.5z" fill="currentColor" stroke="none"/><circle cx="12" cy="35.5" r="3.6" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-bike" viewBox="0 0 24 24"><circle cx="5.5" cy="16.5" r="3.5"/><circle cx="18.5" cy="16.5" r="3.5"/><path d="M5.5 16.5 9 9h7l2.5 7.5M9 9l3 7.5L16 9M7.5 6h3"/></symbol>
+      <symbol id="i-building" viewBox="0 0 24 24"><path d="M5 21V5.5L12 3v18M12 8l7 2.5V21M3 21h18M8.5 8v.5M8.5 12v.5M8.5 16v.5M15.5 13.5v.5M15.5 17v.5"/></symbol>
+      <symbol id="i-mountain" viewBox="0 0 24 24"><path d="M2.5 19.5 9 8.5l4 6.5 2.5-3.5 6 8z"/></symbol>
+      <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12 4 7.5"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+      <symbol id="i-auto" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+      <symbol id="i-locate" viewBox="0 0 24 24"><path d="M20 4 4 10.8l7 2.2 2.2 7z"/></symbol>
+      <symbol id="i-heading" viewBox="0 0 24 24"><path d="M12 2.8 18.5 20 12 16.3 5.5 20z"/></symbol>
+      <symbol id="i-needle" viewBox="0 0 24 24"><path class="needle-n" d="M12 3 15 12H9z"/><path class="needle-s" d="M12 21 9 12h6z"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.2v.3"/></symbol>
+      <symbol id="i-offline" viewBox="0 0 24 24"><path d="M3 3l18 18M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 4.2-2.4M19 13a10 10 0 0 0-2.4-1.6M2 9.5a15 15 0 0 1 4.5-2.9M22 9.5A15 15 0 0 0 11 5.6"/><circle cx="12" cy="20" r=".6"/></symbol>
+      <symbol id="i-nogps" viewBox="0 0 24 24"><path d="M20 4 4 10.8l7 2.2 2.2 7z"/><path d="M3 3l18 18"/></symbol>
+      <symbol id="i-map-off" viewBox="0 0 24 24"><path d="M9 4 3.5 6.3v13.4L9 17.4l6 2.3 5.5-2.3V4L15 6.3 9 4z"/><path d="M3 3l18 18"/></symbol>
+    </defs>
+  </svg>
+
+  <script src="config.js" defer></script>
+  <script src="theme.js" defer></script>
+  <script src="map-style.js" defer></script>
+  <!-- Does nothing unless the address ends in ?test -->
+  <script src="test-mode.js" defer></script>
+  <script src="cameras-my.js" defer></script>
+  <script src="countries-list.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
