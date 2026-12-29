@@ -42,8 +42,7 @@
   --font-text: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro", "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
   --font-round: ui-rounded, "SF Pro Rounded", "Nunito", -apple-system, "Inter", system-ui, sans-serif;
 
-  /* Liquid Glass. Settings → Glass sets these (app.js):
-     --gk strength (0.05 see-through … 1 normal … 1.55 solid), --gt how milky the glass is, --gb its blur */
+  /* Liquid Glass: --gk strength, --gt how milky the glass is, --gb its blur */
   --gk: 1;
   --gt: 0.16;
   --gb: 5px;
@@ -152,8 +151,8 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
   text-shadow: none;
 }
 .sheet.glass, .panel.glass, .chip[aria-pressed="true"] { text-shadow: none; }
-/* Nearly solid glass, or a phone that can't keep up: no blur (see applyGlass in app.js) */
-.no-blur *, .no-blur *::before, .no-blur *::after { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+/* The solid design never blurs: lighter for the phone (see the end of this file) */
+.solid *, .solid *::before, .solid *::after { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
 /* No blur available: use a nearly solid panel so text stays readable */
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .glass { background: rgba(248,250,247,0.96); }
@@ -625,32 +624,6 @@ button:not(.maplibregl-marker) {
 .info-muted .btn-small { min-height: 32px; }
 
 /* Settings → Glass slider */
-.glass-head { display: flex; align-items: baseline; justify-content: space-between; }
-.glass-value { font-family: var(--font-round); font-weight: 800; font-size: 15px; color: var(--ink); margin-right: 4px; }
-.glass-slider { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 4px; font-size: 13px; font-weight: 600; color: var(--ink-3); }
-.glass-slider input[type="range"] {
-  flex: 1; min-width: 0; height: 44px; margin: 0; background: transparent; cursor: pointer;
-  -webkit-appearance: none; appearance: none;
-}
-.glass-slider input[type="range"]::-webkit-slider-runnable-track {
-  height: 8px; border-radius: 4px;
-  background: linear-gradient(90deg, rgba(10,102,255,0.15), var(--blue));
-  box-shadow: inset 0 0 0 1px rgba(14,27,44,0.08);
-}
-.glass-slider input[type="range"]::-moz-range-track {
-  height: 8px; border-radius: 4px;
-  background: linear-gradient(90deg, rgba(10,102,255,0.15), var(--blue));
-}
-.glass-slider input[type="range"]::-webkit-slider-thumb {
-  -webkit-appearance: none; appearance: none; width: 28px; height: 28px; margin-top: -10px; border-radius: 50%;
-  background: #fff; border: 0.5px solid rgba(14,27,44,0.12);
-  box-shadow: 0 3px 8px rgba(14,27,44,0.28), 0 0 0 0.5px rgba(14,27,44,0.06);
-}
-.glass-slider input[type="range"]::-moz-range-thumb {
-  width: 28px; height: 28px; border-radius: 50%; background: #fff; border: 0.5px solid rgba(14,27,44,0.12);
-  box-shadow: 0 3px 8px rgba(14,27,44,0.28);
-}
-.glass-slider input[type="range"]:focus-visible { outline: 2.5px solid var(--blue); outline-offset: 2px; border-radius: 8px; }
 .glass-note { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: -4px; }
 .glass-reset { flex: none; min-height: 44px; padding: 0 6px; font-size: 13.5px; font-weight: 600; color: var(--blue); background: none; }
 .chip-home svg { color: var(--blue); }
@@ -1838,3 +1811,60 @@ g.me-arrow-shape { stroke: none; }
 .me.stale .av { filter: grayscale(1); opacity: 0.6; }
 @media (prefers-reduced-motion: reduce) { .nav-more, .nav-menu, .nav-steps, .nav-along { animation: none !important; } }
 .theme-dark .swatch:not([aria-checked="true"]):not(.on) { box-shadow: inset 0 0 0 1.5px rgba(255,255,255,0.28); }
+
+/* ---------- Solid design (Settings → Glass → Liquid Glass off, and phones below Android 15) ----------
+   Opaque surfaces, squarer corners, colour on what matters. app.js puts "solid" on <html>. */
+html.solid {
+  --surface: #FFFFFF;
+  --glass-bg: var(--surface);
+  --card-bg: var(--surface);
+  --sheet-bg: #FFFFFF;
+  --glass-rim: none;
+  --glass-glow: 0 0 0 0 transparent;
+  --glass-halo: none;
+  --glass-hairline: rgba(14,27,44,0.14);
+  --glass-shadow: 0 1px 2px rgba(14,27,44,0.10), 0 4px 12px rgba(14,27,44,0.13);
+}
+html.solid.theme-dark {
+  --surface: #1D2736;
+  --sheet-bg: #17202D;
+  --glass-hairline: rgba(255,255,255,0.13);
+  --glass-shadow: 0 1px 2px rgba(0,0,0,0.35), 0 4px 14px rgba(0,0,0,0.38);
+}
+html.solid.over-space:not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .credits, .tabbar, .elara-fab, .routes-fab, .scale-bar) {
+  --surface: #1D2736; --glass-bg: #1D2736; --glass-glow: 0 0 0 0 transparent; --glass-halo: none; --glass-hairline: rgba(255,255,255,0.13);
+}
+html.solid.over-space:not(.theme-dark) { --card-bg: #FFFFFF; }
+.solid .glass::before { display: none; }
+/* Shapes */
+.solid .search-bar, .solid .zoom, .solid .cat-bar { border-radius: 16px; }
+.solid .glass.round:not(.profile-btn, .compass, .nav-btn, .nav-recenter, .ask-close) { border-radius: 16px; }
+.solid .chip { border-radius: 13px; }
+.solid .credits { border-radius: 9px; }
+.solid .tabbar { border-radius: 20px; }
+.solid .tab { border-radius: 15px; }
+.solid :is(.card, .panel, .gps-card, .notice, .ask-card, .credits-panel) { border-radius: 20px; }
+.solid .sheet { border-radius: 22px; }
+.solid :is(.pa-ic, .btn-go) { border-radius: 16px; }
+.solid .seg { border-radius: 13px; }
+.solid .seg button { border-radius: 10px; }
+.solid :is(.panel-close, .panel-back, .sheet-close, .cat-clear) { border-radius: 13px; }
+/* Each kind of place has its own colour */
+.solid .chip[data-cat="food"] { --k: #E06A00; }
+.solid .chip[data-cat="coffee"] { --k: #8F5B2E; }
+.solid .chip[data-cat="transit"] { --k: #12877C; }
+.solid .chip[data-cat="parks"] { --k: #2A8F52; }
+.solid .chip[data-cat="culture"] { --k: #A97A00; }
+.solid .chip[data-cat="fuel"] { --k: #D0342C; }
+.solid .chip[data-cat="parking"] { --k: #1A73E8; }
+.solid .chip[data-cat="prayer"] { --k: #7258C8; }
+.solid.theme-dark .chip[data-cat], .solid.over-space .chip[data-cat] { --k2: color-mix(in srgb, var(--k) 62%, #FFFFFF); }
+.solid .chip[data-cat]:not([aria-pressed="true"]) svg { color: var(--k2, var(--k)); }
+.solid .chip[data-cat][aria-pressed="true"] { background: var(--k); }
+/* The things you do most are filled */
+.solid .tab[aria-selected="true"] { background: var(--pink); color: #FFFFFF; }
+.solid .routes-fab.glass { border-radius: 20px; background: #1A73E8; color: #FFFFFF; }
+.solid .elara-fab.glass { border-radius: 18px; background: linear-gradient(145deg, #1A6FE8, #7B3FE4); }
+.solid .elara-fab svg { fill: #FFFFFF; filter: none; }
+.solid .locate:is([data-state="follow"], [data-state="heading"]) { background: #1A73E8; color: #FFFFFF; }
+.solid .locate:is([data-state="follow"], [data-state="heading"]) svg { fill: #FFFFFF; }

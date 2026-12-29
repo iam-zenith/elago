@@ -129,13 +129,11 @@ ElagoI18n.add("ar", {
   "No {what} within {distance}. Move or zoom out the map, then tap again.": "لا توجد {what} ضمن {distance}. حرّك الخريطة أو صغّرها، ثم اضغط مرة أخرى.",
   "{n} {what} nearby": "{n} {what} قريبة",
   "Nearby search isn't answering. Tap the button again in a moment.": "البحث القريب لا يستجيب. اضغط الزر مرة أخرى بعد قليل.",
-  "{n}% glass": "زجاج {n}%",
   "Profile and settings: {name}": "الملف الشخصي والإعدادات: {name}",
   "Profile and settings": "الملف الشخصي والإعدادات",
   "mi travelled": "ميل مقطوع",
   "km travelled": "كم مقطوع",
   "Change the language after your trip.": "غيّر اللغة بعد انتهاء رحلتك.",
-  "Glass reset": "أُعيد ضبط الزجاج",
   "Recent places cleared": "مُسحت الأماكن الأخيرة",
   "Walk": "مشي",
   "Cycle": "دراجة",
@@ -387,7 +385,6 @@ ElagoI18n.add("ar", {
   "Auto follows your phone's light or dark setting.": "يتبع الوضع التلقائي إعداد الفاتح أو الداكن في هاتفك.",
   "Glass": "الزجاج",
   "Frosted": "مُصنفر",
-  "How see-through the buttons and cards are.": "مدى شفافية الأزرار والبطاقات.",
   "Reset": "إعادة ضبط",
   "Slower": "أبطأ",
   "Normal": "عادي",
@@ -506,7 +503,6 @@ ElagoI18n.add("ar", {
   "Hairdresser": "صالون حلاقة",
   "Car repair": "إصلاح سيارات",
   "Charging station": "محطة شحن",
-  "See-through": "شفاف",
   "Live traffic on every road, from TomTom": "حركة مرور مباشرة على كل الطرق، من TomTom",
   "Live traffic comes from TomTom: it sees which part of the map you're looking at, never your GPS position. Your own drives still improve arrival times and stay on this device.": "تأتي حركة المرور المباشرة من TomTom: لا تعرف إلا جزء الخريطة الذي تشاهده، ولا تعرف موقع GPS الخاص بك أبدًا. ما زالت رحلاتك تحسّن أوقات الوصول وتبقى على هذا الجهاز.",
   "Speed camera alerts aren't answering right now. Other road alerts still work.": "تنبيهات كاميرات السرعة لا تستجيب الآن. تنبيهات الطريق الأخرى ما زالت تعمل.",
@@ -736,5 +732,6 @@ ElagoI18n.add("ar", {
   "Here is {place}. Tap Directions to go to {city}.": "هذا {place}. اضغط “الاتجاهات” للحصول على الاتجاهات إلى {city}.",
   "Clear glass that bends the map at its edges": "زجاج شفاف يثني الخريطة عند حوافه",
   "Needs Android 15 or newer": "يتطلب Android 15 أو أحدث",
-  "Liquid Glass": "Liquid Glass"
+  "Liquid Glass": "Liquid Glass",
+  "Liquid Glass is off now: it was too slow on this device": "تم إيقاف Liquid Glass: كان بطيئًا جدًا على هذا الجهاز"
 });

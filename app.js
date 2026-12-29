@@ -2898,13 +2898,9 @@
   // The phone switched between light and dark
   function followSystemTheme() { if (appearance === "auto") fadeToTheme(); }
 
-  /* ---------- Glass strength (Settings → Glass) ----------
-     5% = almost clear, 100% = Liquid Glass (clear, lightly blurred), 155% = solid frosted glass.
-     Kept on this device. */
-  const GLASS_DEFAULT = 100;
-
-  /* Liquid Glass on or off (Settings → Glass). On Android it needs Android 15 (API 35) or newer; older
-     phones get the simple frosted glass and the switch is grey. Other devices can always choose. */
+  /* ---------- Liquid Glass on or off (Settings → Glass) ----------
+     On: one fixed look, like iOS. Off: the solid design ("solid" in app.css). On Android it needs
+     Android 15 (API 35) or newer; older phones get the solid design and the switch is grey. Other devices can always choose. */
   let liquidAllowed = (() => {
     if (window.ElagoAndroid) { try { return ElagoAndroid.sdk() >= 35; } catch (e) { return false; } }
     return !/Android/.test(ua) || store.get("android15", false) === true;
@@ -2917,7 +2913,7 @@
     $("liquidNote").textContent = liquidAllowed ? tr("Clear glass that bends the map at its edges") : tr("Needs Android 15 or newer");
   }
   function refreshLiquid() {
-    applyGlass(store.get("glass", GLASS_DEFAULT));
+    applyGlass();                                             // first: the shapes differ between the two designs
     if (liquidWanted()) initLiquid(); else if (liquid.on) liquidOff();
     renderLiquidSwitch();
   }
@@ -2936,31 +2932,11 @@
       if (ok !== liquidAllowed) { liquidAllowed = ok; refreshLiquid(); }
     }).catch(() => { /* stays as it was */ });
   }
-  function glassLook(v) {
-    if (!liquidWanted()) return { tint: 0.5 + (v - 5) / 150 * 0.44, blur: 14 };        // simple frosted glass
-    const up = Math.max(0, (v - 100) / 55);
-    return {
-      tint: v <= 100 ? 0.01 + (v - 5) / 95 * 0.15 : 0.16 + Math.pow(up, 1.3) * 0.78,   // how milky
-      blur: v <= 100 ? 0.5 + (v - 5) / 95 * 4.5 : 5 + up * 19                         // px
-    };
+  // The solid design is also used where the glass turned out to be too slow (liquidGuard)
+  function applyGlass() {
+    document.documentElement.classList.toggle("solid", !liquidWanted() || store.get("plainGlass", false) === true);
+    if (map) requestAnimationFrame(updateLayout);
   }
-  function applyGlass(v) {
-    v = Math.max(5, Math.min(155, Math.round(Number(v)) || GLASS_DEFAULT));
-    const look = glassLook(v), root = document.documentElement.style;
-    // Blurring what's behind the glass costs more than drawing the map. Nearly solid glass hides the blur
-    // anyway, so it's left out there; and on a phone that can't keep up, the glass is made solid.
-    const plain = store.get("plainGlass", false) === true;
-    document.documentElement.classList.toggle("no-blur", plain || look.tint >= 0.8);
-    root.setProperty("--gk", (v / 100).toFixed(2));
-    root.setProperty("--gt", (plain ? Math.max(0.88, look.tint) : look.tint).toFixed(3));
-    root.setProperty("--gb", look.blur.toFixed(1) + "px");
-    liquidBlur(look.blur);
-    const range = $("glassRange"), out = $("glassValue");
-    if (range) { range.value = String(v); range.setAttribute("aria-valuetext", tr("{n}% glass", { n: v })); }
-    if (out) out.textContent = v + "%";
-    return v;
-  }
-  function setGlass(v) { store.set("glass", applyGlass(v)); }
 
   /* ---------- Liquid Glass refraction ----------
      Like iOS 26: the map bends at the rounded edges of buttons, chips and bars, as if seen through
@@ -2978,7 +2954,7 @@
   }
   // If the map stutters while it moves (under 40 frames a second), the bending is switched off for this
   // visit; if it still stutters, the blur goes too, and that is remembered on this device.
-  const glassIsPlain = () => document.documentElement.classList.contains("no-blur");
+  const glassIsPlain = () => document.documentElement.classList.contains("solid");
   function liquidGuard() {
     if (!map) return;
     let frames = 0, start = 0, raf = 0, slow = 0;
@@ -2992,7 +2968,11 @@
       if (slow < 3) return;
       slow = 0;
       if (liquid.on) liquidOff();
-      else { store.set("plainGlass", true); applyGlass(store.get("glass", 100)); }
+      else {
+        store.set("plainGlass", true);
+        refreshLiquid();
+        toast(tr("Liquid Glass is off now: it was too slow on this device"));
+      }
     });
   }
   function liquidOff() {
@@ -3052,10 +3032,6 @@
     const v = "url(#" + liquidFilter(w, h, r) + ") brightness(" + (theme === "dark" ? 0.92 : 1.05) + ")";
     node.style.backdropFilter = v;
     node.style.webkitBackdropFilter = v;
-  }
-  function liquidBlur(px) {
-    liquid.blur = px;
-    liquid.made.forEach((f) => f.blur.setAttribute("stdDeviation", (px / 2).toFixed(2)));
   }
   function liquidWatch() {
     if (!liquid.on) return;
@@ -3330,11 +3306,7 @@
     });
     document.querySelectorAll("[data-units]").forEach((b) =>
       b.addEventListener("click", () => setUnits(b.dataset.units)));
-    // Live preview while dragging; saved when you let go
-    $("glassRange").addEventListener("input", (e) => applyGlass(e.target.value));
-    $("glassRange").addEventListener("change", (e) => setGlass(e.target.value));
     $("liquidSwitch").addEventListener("change", (e) => setLiquid(e.target.checked));
-    $("glassReset").addEventListener("click", () => { setGlass(GLASS_DEFAULT); toast(tr("Glass reset")); });
     $("clearRecentBtn").addEventListener("click", () => { store.set("recent", []); toast(tr("Recent places cleared")); });
     $("aboutCreditsBtn").addEventListener("click", () => {
       closePanels();
@@ -8360,7 +8332,7 @@
   }
   I18N.translateDom();
   setTheme(wantedTheme());
-  applyGlass(store.get("glass", 100));
+  applyGlass();
   initLiquid();
   renderLiquidSwitch();
   askAndroidVersion();
