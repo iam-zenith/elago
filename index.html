@@ -21,6 +21,8 @@
 
   <!-- MAP LIBRARY: MapLibre GL JS 5.24.2, kept in the "maplibre" folder next to this file
        (loading it from unpkg.com was sometimes very slow and made the app look frozen) -->
+  <!-- The map measures itself when it starts: on iPhone that can be before app.css is ready -->
+  <style>body { margin: 0; } #map { position: fixed; inset: 0; }</style>
   <link rel="stylesheet" href="maplibre/maplibre-gl.css">
   <!-- "defer": the library (about 1 MB) downloads while the page draws, instead of holding it up.
        The app's own files at the bottom are "defer" too, so they still run after it, in order. -->

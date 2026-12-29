@@ -307,8 +307,24 @@
       catMoved();
     });
 
+    keepMapSize();
     trackGestures();
     return true;
+  }
+
+  // The map must always fill its space. The map library skips the first size change it hears of, so when
+  // the page settles just after the start (seen in Safari), the map would stay a small box.
+  function keepMapSize() {
+    const check = () => {
+      const box = map.getContainer(), c = map.getCanvas();
+      if (box.clientWidth && box.clientHeight && (Math.abs(parseFloat(c.style.width) - box.clientWidth) > 1 || Math.abs(parseFloat(c.style.height) - box.clientHeight) > 1)) map.resize();
+    };
+    const soon = () => requestAnimationFrame(check);
+    if ("ResizeObserver" in window) new ResizeObserver(soon).observe(map.getContainer());
+    ["load", "pageshow", "resize", "orientationchange"].forEach((n) => window.addEventListener(n, () => { soon(); setTimeout(check, 400); }));
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) soon(); });
+    map.once("load", check);
+    [300, 1500].forEach((ms) => setTimeout(check, ms));
   }
 
   function showMapDown() {
