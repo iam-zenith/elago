@@ -821,7 +821,7 @@ body.route-open .chips { display: none; }
 .chip svg { width: 20px; height: 20px; }
 .chip[aria-pressed="true"] { background: var(--pink); color: #fff; border-color: rgba(255,255,255,0.5); }
 
-/* Bottom line: the credits on the left, Elara and your recent trips on the right */
+/* Bottom line: the credits on the left, your recent trips on the right */
 .dock { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--gap); }
 .bottom > .dock { pointer-events: none; }
 .dock .credits-row { min-width: 0; }
@@ -1496,9 +1496,9 @@ body.navigating :is(.ask-card, .toast)::before { display: none; }
 .ask-form input:focus { outline: 2px solid var(--route); outline-offset: 0; }
 .ask-send { width: 40px; height: 40px; flex: none; border: 0; border-radius: 50%; display: grid; place-items: center; color: #fff; background: linear-gradient(145deg, #1A6FE8, #7B3FE4); cursor: pointer; }
 .ask-send svg { width: 20px; height: 20px; }
-/* Elara: a star beside the recent trips button */
+/* Elara: a star right on top of the recent trips button (above the card, while one is open) */
 .elara-fab {
-  flex: none; width: 62px; height: 62px; border-radius: 50%;
+  position: absolute; right: 0; bottom: calc(100% + 8px); width: 62px; height: 62px; border-radius: 50%;
   display: grid; place-items: center;
 }
 .elara-fab svg { width: 30px; height: 30px; fill: url(#g-elara); filter: drop-shadow(0 1px 3px rgba(90,70,220,0.35)); }
