@@ -305,7 +305,7 @@ ElagoI18n.add("zh", {
   "This browser can't speak.": "此浏览器无法朗读。",
   "In {distance}, turn right onto {road}.": "{distance}后，右转进入{road}。",
   "Waiting for your position…": "正在等待您的位置…",
-  "Starting route to {place}.": "开始前往{place}。",
+  "Head towards {road}": "朝{road}方向行驶",
   "Keep your screen on yourself: this browser can't stop it from sleeping.": "请自行保持屏幕常亮：此浏览器无法阻止屏幕休眠。",
   "Turn spoken directions on": "开启语音导航",
   "Mute spoken directions": "关闭语音导航",

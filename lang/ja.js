@@ -305,7 +305,7 @@ ElagoI18n.add("ja", {
   "This browser can't speak.": "このブラウザは音声に対応していません。",
   "In {distance}, turn right onto {road}.": "{distance}先、右折して{road}へ。",
   "Waiting for your position…": "現在地を待っています…",
-  "Starting route to {place}.": "{place}への案内を開始します。",
+  "Head towards {road}": "{road}方面へ進む",
   "Keep your screen on yourself: this browser can't stop it from sleeping.": "画面が消えないようにしてください。このブラウザはスリープを防げません。",
   "Turn spoken directions on": "音声案内をオン",
   "Mute spoken directions": "音声案内をミュート",

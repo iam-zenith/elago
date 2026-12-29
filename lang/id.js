@@ -305,7 +305,7 @@ ElagoI18n.add("id", {
   "This browser can't speak.": "Browser ini tidak bisa berbicara.",
   "In {distance}, turn right onto {road}.": "Dalam {distance}, belok kanan ke {road}.",
   "Waiting for your position…": "Menunggu posisi Anda…",
-  "Starting route to {place}.": "Memulai rute ke {place}.",
+  "Head towards {road}": "Menuju ke {road}",
   "Keep your screen on yourself: this browser can't stop it from sleeping.": "Jaga layar tetap menyala sendiri: browser ini tidak bisa mencegahnya tidur.",
   "Turn spoken directions on": "Aktifkan petunjuk suara",
   "Mute spoken directions": "Bisukan petunjuk suara",

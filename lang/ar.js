@@ -305,7 +305,7 @@ ElagoI18n.add("ar", {
   "This browser can't speak.": "لا يستطيع هذا المتصفح التحدث.",
   "In {distance}, turn right onto {road}.": "بعد {distance}، انعطف يمينًا إلى {road}.",
   "Waiting for your position…": "في انتظار موقعك…",
-  "Starting route to {place}.": "بدء المسار إلى {place}.",
+  "Head towards {road}": "اتجه نحو {road}",
   "Keep your screen on yourself: this browser can't stop it from sleeping.": "أبقِ الشاشة مضاءة بنفسك: لا يستطيع هذا المتصفح منعها من السكون.",
   "Turn spoken directions on": "تشغيل الاتجاهات الصوتية",
   "Mute spoken directions": "كتم الاتجاهات الصوتية",

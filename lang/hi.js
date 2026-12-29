@@ -305,7 +305,7 @@ ElagoI18n.add("hi", {
   "This browser can't speak.": "यह ब्राउज़र बोल नहीं सकता।",
   "In {distance}, turn right onto {road}.": "{distance} बाद, दाएँ मुड़कर {road} पर जाएँ।",
   "Waiting for your position…": "आपकी स्थिति का इंतज़ार…",
-  "Starting route to {place}.": "{place} का रास्ता शुरू।",
+  "Head towards {road}": "{road} की ओर चलें",
   "Keep your screen on yourself: this browser can't stop it from sleeping.": "स्क्रीन खुद चालू रखें: यह ब्राउज़र उसे सोने से नहीं रोक सकता।",
   "Turn spoken directions on": "बोलकर दिशा-निर्देश चालू करें",
   "Mute spoken directions": "बोलकर दिशा-निर्देश म्यूट करें",

@@ -305,7 +305,7 @@ ElagoI18n.add("ta", {
   "This browser can't speak.": "இந்த உலாவியால் பேச முடியாது.",
   "In {distance}, turn right onto {road}.": "{distance}-இல், வலதுபுறம் திரும்பி {road}-இல் செல்லுங்கள்.",
   "Waiting for your position…": "உங்கள் நிலைக்காகக் காத்திருக்கிறது…",
-  "Starting route to {place}.": "{place}-க்கு வழி தொடங்குகிறது.",
+  "Head towards {road}": "{road} நோக்கிச் செல்லுங்கள்",
   "Keep your screen on yourself: this browser can't stop it from sleeping.": "திரையை நீங்களே இயக்கத்தில் வையுங்கள்: இந்த உலாவியால் அது உறங்குவதைத் தடுக்க முடியாது.",
   "Turn spoken directions on": "குரல் வழிகாட்டலை இயக்கு",
   "Mute spoken directions": "குரல் வழிகாட்டலை முடக்கு",

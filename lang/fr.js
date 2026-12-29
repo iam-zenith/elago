@@ -305,7 +305,7 @@ ElagoI18n.add("fr", {
   "This browser can't speak.": "Ce navigateur ne peut pas parler.",
   "In {distance}, turn right onto {road}.": "Dans {distance}, tournez à droite sur {road}.",
   "Waiting for your position…": "En attente de votre position…",
-  "Starting route to {place}.": "Départ vers {place}.",
+  "Head towards {road}": "Dirigez-vous vers {road}",
   "Keep your screen on yourself: this browser can't stop it from sleeping.": "Gardez l’écran allumé vous-même : ce navigateur ne peut pas l’empêcher de se mettre en veille.",
   "Turn spoken directions on": "Activer le guidage vocal",
   "Mute spoken directions": "Couper le guidage vocal",

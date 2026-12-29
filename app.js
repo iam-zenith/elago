@@ -5322,6 +5322,22 @@
       default: return onto(mod && mod !== "straight" ? turnWord : tr("Continue"));
     }
   }
+  // The first words of a trip: sometimes the compass direction, sometimes the first road before your first turn
+  function startWords() {
+    const first = nav.steps[0] && nav.steps[0].st;
+    let road = "";
+    for (let i = 0; i < nav.steps.length && !road; i++) {
+      const st = nav.steps[i].st, m = st.maneuver || {};
+      const same = m.type === "depart" || m.type === "new name" || (m.type === "continue" && (!m.modifier || m.modifier === "straight"));
+      if (!same) break;                                   // the first turn
+      road = speakableRoad(st);
+    }
+    if (road && Math.random() < 0.5) return tr("Head towards {road}", { road });
+    const b = first && first.maneuver ? first.maneuver.bearing_after : null;
+    const next = nav.cum.findIndex((d) => d > 15);        // no direction on record: from the line itself
+    const deg = b != null ? b : nav.coords.length > 1 ? bearingDeg(nav.coords[0], nav.coords[next > 0 ? next : nav.coords.length - 1]) : 0;
+    return tr("Head {direction}", { direction: compass((deg + 360) % 360) });
+  }
   // Which side of the road people drive on here. The OSRM directions service answers "right" even
   // in Malaysia, so the phone's time zone decides (it follows the country you're in, also offline).
   const LEFT_ZONES = new RegExp("^(Australia/.+|Asia/(Kuala_Lumpur|Kuching|Singapore|Brunei|Jakarta|Pontianak|Makassar|Jayapura|Bangkok|Dili|" +
@@ -5837,7 +5853,7 @@
     nav.aheadTimer = setInterval(fetchRoadAhead, 15000);
     applyMapPrefs();
     keepAwake();
-    speak(tr("Starting route to {place}.", { place: nav.dest.name }));   // inside the tap, so phones allow speech
+    speak(startWords() + ".");   // inside the tap, so phones allow speech
     updateLayout();
     clearInterval(nav.lostTimer);
     nav.lostTimer = setInterval(updateNavUi, 2000);
