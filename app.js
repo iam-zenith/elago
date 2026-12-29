@@ -5463,7 +5463,7 @@
     const q = talk.queued;
     if (!q) { clearInterval(talk.timer); talk.timer = 0; return; }
     const age = Date.now() - q.at;
-    if (!isTalking() || (q.urgent && age > 1200)) {
+    if (!isTalking() || (q.urgent && age > 1200 && Date.now() > (talk.startUntil || 0))) {
       talk.queued = null;
       if (q.urgent || age < 6000) talkNow(q.text); // an old, unimportant message is dropped
     }
@@ -5853,6 +5853,7 @@
     nav.aheadTimer = setInterval(fetchRoadAhead, 15000);
     applyMapPrefs();
     keepAwake();
+    talk.startUntil = Date.now() + 6000;   // a turn right at the start waits until these words are finished
     speak(startWords() + ".");   // inside the tap, so phones allow speech
     updateLayout();
     clearInterval(nav.lostTimer);

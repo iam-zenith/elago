@@ -4,7 +4,7 @@
    search or directions answers.
 
    When you upload a new version, raise the number below by one. */
-const VERSION = "elago-v133";
+const VERSION = "elago-v134";
 const VOICE_ENGINE = "voice-engine-1";   // Elara's voice: see the fetch handler below
 
 const APP_FILES = [
