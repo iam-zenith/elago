@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ElaGo! car map</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- The live map on the car's screen (Android Auto, Apple CarPlay). The phone app draws this page
+     behind the car's own cards and buttons, and feeds it the position, route and auto-zoom from the app's
+     navigation (nav-state.js), once a second. In between, everything here glides. -->
+<link rel="stylesheet" href="../maplibre/maplibre-gl.css">
+<style>
+  html, body, #map { margin: 0; height: 100%; width: 100%; overflow: hidden; background: #EEF3EA; }
+  .dark, .dark body, .dark #map { background: #1D2C3A; }
+  #credit { position: fixed; left: 6px; bottom: 3px; font: 500 10px system-ui, sans-serif; color: #3D4C5F; opacity: 0.8; }
+  .dark #credit { color: #B9C5D4; }
+</style>
+<script src="../maplibre/maplibre-gl.js"></script>
+<script src="../config.js"></script>
+<script src="../theme.js"></script>
+<script src="../map-style.js"></script>
+<script src="../nav-camera.js"></script>
+</head>
+<body>
+<div id="map"></div>
+<div id="credit">© OpenStreetMap · Traffic © TomTom</div>
+<script>
+(function () {
+  "use strict";
+  var dark = /[?&]dark=1/.test(location.search), follow = true, zoomBy = 0, last = null, ready = false;
+  var at = null, from = null, cut = -1, drawn = null, t0 = 0, span = 1000, raf = 0, frameAt = 0;       // the arrow: where it's drawn, and its way to the newest position
+  var g = {}, off = null;                                                     // the camera's gliding values; off: on its way back to the arrow
+  var route = [], traffic = null, pins = null, pad = { top: 0, right: 0, bottom: 0, left: 0 };
+  var fc = function (f) { return { type: "FeatureCollection", features: f || [] }; };
+  document.documentElement.classList.toggle("dark", dark);
+  var map = new maplibregl.Map({
+    container: "map", style: ElagoStyle.build(dark ? "dark" : "light"), center: [101.7, 3.14], zoom: 5,
+    attributionControl: false, interactive: false, fadeDuration: 0, maxPitch: 70, pixelRatio: Math.min(window.devicePixelRatio || 1, 1.5)
+  });
+  map.on("styleimagemissing", function (e) {
+    if (map.hasImage(e.id)) return;
+    var img = ElagoStyle.makeImage(e.id);
+    if (img) map.addImage(e.id, img.data, img.options);
+  });
+  function arrowImage() {
+    var S = 112, c = document.createElement("canvas"), g = c.getContext("2d");
+    c.width = c.height = S;
+    // Same puck as on the phone: white disc, soft shadow, blue arrow, all around the exact centre
+    g.shadowColor = "rgba(4,18,48,0.5)"; g.shadowBlur = 10;
+    g.beginPath(); g.arc(56, 56, 42, 0, 7); g.fillStyle = "#FFFFFF"; g.fill();
+    g.shadowColor = "transparent";
+    g.beginPath(); g.moveTo(56, 28); g.lineTo(77.9, 78.8); g.lineTo(56, 69.1); g.lineTo(34.1, 78.8); g.closePath();
+    g.lineJoin = "round"; g.lineWidth = 4.4; g.strokeStyle = g.fillStyle = "#1A73E8"; g.fill(); g.stroke();
+    return { width: S, height: S, data: new Uint8Array(g.getImageData(0, 0, S, S).data.buffer) };
+  }
+  map.on("style.load", function () {
+    var W = ["interpolate", ["linear"], ["zoom"], 5, 4, 13, 7, 18, 14], C = ["interpolate", ["linear"], ["zoom"], 5, 7, 13, 11, 18, 20];
+    var round = { "line-join": "round", "line-cap": "round" }, under = map.getLayer("road-shield") ? "road-shield" : undefined;
+    map.addImage("me", arrowImage(), { pixelRatio: 2 });
+    ["route", "near", "traffic", "pins", "me"].forEach(function (id) { map.addSource(id, { type: "geojson", data: fc() }); });
+    // Both borders first, then both blue lines, so the two parts of the route look like one
+    ["route", "near"].forEach(function (s) { map.addLayer({ id: s + "-case", type: "line", source: s, layout: round, paint: { "line-color": ElagoTheme[dark ? "dark" : "light"].route.casing, "line-width": C } }, under); });
+    ["route", "near"].forEach(function (s) { map.addLayer({ id: s + "-line", type: "line", source: s, layout: round, paint: { "line-color": ElagoTheme[dark ? "dark" : "light"].route.line, "line-width": W } }, under); });
+    map.addLayer({ id: "route-traffic", type: "line", source: "traffic", layout: round,
+      paint: { "line-color": ["match", ["get", "cls"], 1, "#F5921E", 2, "#E5383B", "#8E1020"], "line-width": W } }, under);
+    map.addLayer({ id: "pins", type: "circle", source: "pins", paint: { "circle-radius": 9, "circle-stroke-width": 3, "circle-stroke-color": "#fff",
+      "circle-color": ["match", ["get", "kind"], "camera", "#2563EB", "works", "#EE7B00", "lanes", "#EE7B00", "hazard", "#D99400", "flood", "#1A7ED4", "object", "#8A4FE0", "#D0103A"] } });
+    map.addLayer({ id: "pin-text", type: "symbol", source: "pins", layout: { "text-field": ["get", "label"], "text-font": ["Noto Sans Bold"],
+      "text-size": 15, "text-anchor": "left", "text-offset": [1.1, 0], "text-optional": true }, paint: { "text-color": "#C8102E", "text-halo-color": "#fff", "text-halo-width": 2 } });
+    map.addLayer({ id: "me", type: "symbol", source: "me", layout: { "icon-image": "me", "icon-rotate": ["get", "b"], "icon-size": 1,
+      "icon-rotation-alignment": "map", "icon-pitch-alignment": "map", "icon-allow-overlap": true, "icon-ignore-placement": true } });
+    ready = true;
+    if (last && last.nav) ElagoStyle.wideRoads(map, true);
+    draw();
+  });
+  function set(id, data) { var s = map.getSource(id); if (s) s.setData(data); }
+  function draw() {
+    if (!ready) return;
+    // Only the way still ahead of you. The part near you shrinks with the arrow; the long rest is
+    // handed to the map again only now and then
+    var c = Math.min(route.length - 1, (Math.floor((at && at.i || 0) / 40) + 2) * 40);
+    if (c !== cut || route !== drawn) { cut = c; drawn = route; set("route", line(route.slice(cut))); }
+    drawMe();
+    if (traffic) { set("traffic", traffic); traffic = null; }
+    if (pins) { set("pins", pins); pins = null; }
+  }
+  function line(p) { return fc(p.length > 1 ? [{ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: p } }] : []); }
+  // The next corner of the route in front of the arrow as it's drawn
+  function nextCorner(k) {
+    var i = at.i || 0;
+    if (from) for (var dx = last.p[0] - from.p[0], dy = last.p[1] - from.p[1], d = dx * dx + dy * dy; i < (last.i || 0) && i + 1 < route.length; i++)
+      if (d && ((route[i + 1][0] - from.p[0]) * dx + (route[i + 1][1] - from.p[1]) * dy) / d > k) break;
+    return i + 1;
+  }
+  function drawMe(k) {
+    if (!ready || !at) return;
+    set("near", line(route.length ? [at.p].concat(route.slice(nextCorner(k || 0), cut + 1)) : []));
+    set("me", fc([{ type: "Feature", properties: { b: at.b }, geometry: { type: "Point", coordinates: at.p } }]));
+  }
+
+  /* The camera: the phone's auto-zoom (closer and flatter near a turn, wider when fast) with the phone's own
+     smooth moves. zoomBy is what the driver added with + and -, and stays. Dragging the map stops
+     the camera completely until the driver taps the re-centre button. */
+  var turnBy = function (a, b) { return ((b - a) % 360 + 540) % 360 - 180; };
+  var clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
+  function goal() {
+    var h = innerHeight - pad.top - pad.bottom;
+    return { zoom: clamp(last.z + zoomBy, 3, 19.5), pitch: last.nav ? (last.t == null ? 50 : last.t) : 0, north: last.nav ? 0 : 1,
+             left: pad.left, right: pad.right, bottom: pad.bottom, top: pad.top + (last.nav ? Math.max(0, h * 0.4) : 0), back: 0 };
+  }
+  function snap() {
+    var w = goal();
+    for (var k in w) g[k] = { x: w[k], v: 0 };
+    off = null;
+  }
+  function look() {
+    var c = at.p, b = at.b * (1 - g.north.x);
+    if (g.north.x > 0.001 && g.north.x < 0.999) b = turnBy(0, at.b) * (1 - g.north.x);   // the short way round to north up
+    if (off) { c = [c[0] + off.x * g.back.x, c[1] + off.y * g.back.x]; b += off.b * g.back.x; }
+    map.jumpTo({ center: c, zoom: g.zoom.x, bearing: b, pitch: clamp(g.pitch.x, 0, 70),
+      padding: { left: Math.max(0, g.left.x), right: Math.max(0, g.right.x), top: Math.max(0, g.top.x), bottom: Math.max(0, g.bottom.x) } });
+  }
+  function frame(now) {
+    raf = 0;
+    if (!last || !at) return;
+    var dt = clamp((now - frameAt) / 1000, 0, 0.1), k = clamp((now - t0) / span, 0, 1), moving = k < 1;
+    frameAt = now;   // (a slow car screen may skip pictures: the camera then takes a little longer instead of jumping)
+    if (from) {
+      at.p = [from.p[0] + (last.p[0] - from.p[0]) * k, from.p[1] + (last.p[1] - from.p[1]) * k];
+      at.b = (from.b + turnBy(from.b, last.b) * k + 360) % 360;
+      if (k === 1) { from = null; at.i = last.i; }
+      drawMe(k);
+    }
+    if (follow) {
+      var w = goal();
+      for (var n in w) {
+        var s = g[n] = ElagoNavCam.glide(g[n], w[n], dt), eps = n === "zoom" || n === "north" || n === "back" ? 0.001 : 0.1;
+        if (Math.abs(s.x - w[n]) > eps || Math.abs(s.v) > eps) moving = true; else g[n] = { x: w[n], v: 0 };
+      }
+      if (off && !g.back.x) off = null;
+      look();
+    }
+    if (moving) run();
+  }
+  function run() {
+    if (raf) return;
+    if (performance.now() - frameAt > 100) frameAt = performance.now();   // it was resting: don't count that time
+    raf = requestAnimationFrame(frame);
+  }
+  // Further than this at once isn't driving (a new trip, GPS back after a tunnel): go there without the trip
+  function tooFar(p) {
+    var a = map.project(p), b = map.project(at.p);
+    return Math.hypot(a.x - b.x, a.y - b.y) > ElagoNavCam.TUNE.farScreens * innerHeight;
+  }
+  window.car = {
+    update: function (m) {
+      var was = last, now = performance.now();
+      if (m.route) route = m.route;
+      if (m.traffic) traffic = m.traffic;
+      if (m.pins) pins = m.pins;
+      if (ready && map.getLayer("poi") && (!was || was.nav !== m.nav || m.route))
+        map.setLayoutProperty("poi", "visibility", m.nav ? "none" : "visible"); // less to look at while driving
+      if (ready && (!was || !!was.nav !== !!m.nav)) ElagoStyle.wideRoads(map, !!m.nav); // same thick roads as the phone
+      if (!m.p && at) m.p = was.p;
+      last = m;
+      if (!m.p) return;
+      if (!at) { at = { p: m.p, b: m.b, i: m.i }; snap(); look(); }
+      else if (tooFar(m.p)) { at = { p: m.p, b: m.b, i: m.i }; from = null; if (follow) { snap(); look(); } }
+      else {
+
+        // It takes as long as the readings are apart, so the arrow never waits or jumps
+        span = clamp(now - t0, 700, 1500);
+        from = { p: at.p, b: at.b };
+        if (was && was.p) at.i = m.route ? m.i : was.i;
+      }
+      t0 = now;
+      draw();
+      run();
+    },
+    // The part of the screen the car's cards don't cover, in pixels of the page
+    area: function (l, t, r, b) { pad = { left: l, top: t, right: Math.max(0, innerWidth - r), bottom: Math.max(0, innerHeight - b) }; run(); },
+    pan: function (dx, dy) { follow = false; map.panBy([dx, dy], { duration: 0 }); },
+    zoom: function (d, x, y) {
+      if (follow) { zoomBy = clamp(zoomBy + d, -6, 4); run(); }
+      else map.easeTo({ zoom: map.getZoom() + d, around: x >= 0 ? map.unproject([x, y]) : undefined, duration: x >= 0 ? 0 : 250 });
+    },
+    recenter: function () {
+      zoomBy = 0;
+      if (follow || !at) { follow = true; run(); return; }
+      map.stop();
+      follow = true;
+      var c = map.getCenter(), far = tooFar([c.lng, c.lat]);
+      if (far) snap();
+      else {
+        g.zoom = { x: map.getZoom(), v: 0 };
+        g.pitch = { x: map.getPitch(), v: 0 };
+        off = { x: c.lng - at.p[0], y: c.lat - at.p[1], b: turnBy(at.b * (1 - g.north.x), map.getBearing()) };
+        g.back = { x: 1, v: 0 };
+      }
+      run();
+    },
+    get following() { return follow; },
+    get map() { return map; }
+  };
+})();
+</script>
+</body>
+</html>

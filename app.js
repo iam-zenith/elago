@@ -6091,7 +6091,7 @@
     }
     const away = mini.hiddenAt ? Date.now() - mini.hiddenAt : 0;
     mini.hiddenAt = 0;
-    if (!nav.on || nav.arrived || window.ElagoAndroid) return;
+    if (!nav.on || nav.arrived || window.ElagoAndroid || window.ElagoIOS) return;
     if (Date.now() - loc.lastFixAt > 4000) watchLocation();         // some phones don't start the GPS again by themselves
     if (isMobile && away > 8000) toast(tr("Phones pause websites in the background. Directions are running again."), 4500);
   }
@@ -8689,8 +8689,10 @@
 
   // For testing in the browser console only
   window.ElaGo = { get map() { return map; }, loc, route, nav, ask, own, alerts: al, av3 };
-  // The Android app shows navigation on the car's screen (Android Auto) with these same functions,
-  // so there is only one navigation engine. Used by elago-car.js, which is only in the Android app.
-  if (window.ElagoAndroid) window.ElaGo.car = { nextSteps, instruction, roadOf, arrowFor, remainingSeconds, routeTrafficFC, searchPlaces,
-    openRoute, closeRoute, startNav, endNav, startLocation, getHome, renderMute, stopSpeech, useMiles, currentHeading, pointAt, store, tr, NO_ADDR };
+  // The phone apps show navigation on the car's screen (Android Auto, Apple CarPlay) with these same functions,
+  // so there is only one navigation engine. Used by nav-state.js and car/car-link.js.
+  if (window.ElagoAndroid || window.ElagoIOS) window.ElaGo.car = { nextSteps, instruction, roadOf, arrowFor, remainingSeconds, routeTrafficFC, searchPlaces,
+    openRoute, closeRoute, startNav, endNav, startLocation, getHome, renderMute, stopSpeech, useMiles, currentHeading, pointAt, store, tr, NO_ADDR,
+    shownAlert: () => ({ title: $("raTitle").textContent, sub: $("raSub").textContent }) };
+  if (window.ElaGo.car && window.ElagoNavState) window.ElaGo.state = ElagoNavState.create({ nav, loc, alerts: al, fn: window.ElaGo.car });
 })();
