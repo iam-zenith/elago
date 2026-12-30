@@ -72,7 +72,9 @@ window.ELAGO_CONFIG = {
     bike: "https://routing.openstreetmap.de/routed-bike",
     car:  "https://routing.openstreetmap.de/routed-car",
     // Motorbike routes: Valhalla, also run by FOSSGIS (no key). OSRM has no motorbike profile.
-    moto: "https://valhalla1.openstreetmap.de"
+    moto: "https://valhalla1.openstreetmap.de",
+    // Backup for cars: OSRM's own free server, run by other people than the ones above
+    carBackup: "https://router.project-osrm.org"
   },
 
   // Live traffic (TomTom). Free: 200,000 traffic tiles a month, no credit card.

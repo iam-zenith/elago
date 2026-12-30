@@ -3466,7 +3466,7 @@
     car:  { label: tr("Drive"), maxKm: Infinity }
   };
   const MODE_KEYS = ["foot", "bike", "moto", "car"];
-  const ROUTE_TIMEOUT_MS = 15000;
+  const ROUTE_TIMEOUT_MS = 25000;     // a slow connection still gets its answer
   const route = {
     open: false,
     dest: null,          // the place you're going to
@@ -3577,10 +3577,75 @@
       if (straight / 1000 > MODES[m].maxKm) { route.results[m] = { state: "far" }; return; }
       // While refreshing, keep showing the old answer until the new one arrives
       route.results[m] = keep[m] && keep[m].state === "ok" ? Object.assign({}, keep[m], { refreshing: true }) : { state: "loading" };
-      fetchRoute(m, from, to, seq, straight);
     });
     if (!route.picked && route.results[route.mode].state === "far") route.mode = "car";
+    // The way you're travelling first, the others a second apart: these are free services, and many
+    // questions at once get refused
+    MODE_KEYS.filter((m) => route.results[m].state !== "far").sort((a, b) => (b === route.mode) - (a === route.mode))
+      .forEach((m, i) => { if (!i) fetchRoute(m, from, to, seq, straight); else setTimeout(() => { if (seq === route.seq && route.open) fetchRoute(m, from, to, seq, straight); }, i * 1000); });
     renderRoute();
+  }
+
+  /* Directions services, best first; the next one is a backup. OSRM and Valhalla at FOSSGIS, and OSRM's own
+     server (run by others, cars only). One that failed goes to the back of the queue for five minutes. */
+  const VALHALLA_AS = { foot: "pedestrian", bike: "bicycle", car: "auto", moto: "motorcycle" };
+  const failedAt = {};
+  function routeServices(mode) {
+    const osrm = (base) => base && { id: base, kind: "osrm", base }, valhalla = { id: CFG.routing.moto + mode, kind: "valhalla" };
+    const list = mode === "moto" ? [valhalla, osrm(CFG.routing.car), osrm(CFG.routing.carBackup)]
+      : [osrm(CFG.routing[mode]), mode === "car" && osrm(CFG.routing.carBackup), valhalla];
+    const down = (s) => (Date.now() - (failedAt[s.id] || 0) < 300000 ? 1 : 0);
+    return list.filter(Boolean).sort((a, b) => down(a) - down(b));
+  }
+  async function askService(s, mode, pts, o, signal) {
+    const usable = (d) => d && (d.code === "NoRoute" || d.code === "NoSegment" || (d.code === "Ok" && d.routes && d.routes[0]));
+    let data;
+    if (s.kind === "valhalla") {
+      const vo = { costing: VALHALLA_AS[mode], alternates: o.alternates ? 2 : 0 };
+      data = await valhallaRoute(pts, Object.assign({ heading: o.heading }, vo), signal);
+      if (o.heading != null && data.code !== "Ok") data = await valhallaRoute(pts, vo, signal);
+      if (data.code === "TooFar" && mode === "moto") return data;
+    } else {
+      const url = s.base + "/route/v1/driving/" + pts.map((p) => p.join(",")).join(";") + "?" + o.query;
+      const get = async (u) => { const res = await fetch(u, { signal }); return res.json().catch(() => null); };
+      const facing = o.heading != null ? "&bearings=" + Math.round(o.heading) + ",60" + ";".repeat(pts.length - 1) : "";
+      data = await get(url + facing);
+      // No road matches the direction you're facing (e.g. in a car park): ask again without it
+      if (facing && (!data || data.code !== "Ok")) data = await get(url);
+    }
+    if (!usable(data)) throw new Error("no answer");
+    return data;
+  }
+  // The first good answer. A service that fails, or takes longer than "patience", brings in the next one.
+  function askRoute(mode, pts, o, signal) {
+    const list = routeServices(mode);
+    return new Promise((ok, no) => {
+      let at = 0, open = 0, timer = 0, over = false;
+      const asked = [];
+      const stop = () => { over = true; clearTimeout(timer); asked.forEach((a) => a.ctrl.abort()); signal.removeEventListener("abort", quit); };
+      const quit = () => { if (over) return; stop(); no(new DOMException("stopped", "AbortError")); };
+      const next = () => {
+        clearTimeout(timer);
+        if (over || at >= list.length) return;
+        const s = list[at++], ctrl = new AbortController();
+        asked.push({ s, ctrl }); open++;
+        if (at < list.length) timer = setTimeout(next, o.patience);
+        askService(s, mode, pts, o, ctrl.signal).then((data) => {
+          if (over) return;
+          delete failedAt[s.id];
+          asked.forEach((a) => { if (a.s !== s && asked.indexOf(a) < asked.findIndex((b) => b.s === s)) failedAt[a.s.id] = Date.now(); });   // too slow
+          stop();
+          ok({ data, kind: s.kind, main: s.kind === "osrm" && s.base === CFG.routing[mode] });
+        }, (err) => {
+          if (over) return;
+          failedAt[s.id] = Date.now(); open--;
+          if (at < list.length) next(); else if (!open) { stop(); no(err); }
+        });
+      };
+      if (signal.aborted) { quit(); return; }
+      signal.addEventListener("abort", quit);
+      next();
+    });
   }
 
   // Motorbike routes come from Valhalla (FOSSGIS), which can answer in the same shape as OSRM.
@@ -3641,28 +3706,22 @@
     let timedOut = false;
     const timer = setTimeout(() => { timedOut = true; ctrl.abort(); }, straight > 300000 ? 40000 : ROUTE_TIMEOUT_MS);   // long trips are big answers
     const overview = straight > 300000 ? "simplified" : "full";
-    const url = CFG.routing[mode] + "/route/v1/driving/" + from.join(",") + ";" + to.join(",") +
-      "?overview=" + overview + "&geometries=geojson&steps=true&alternatives=" + (straight > 1000000 ? "false" : "3") +
+    const query = "overview=" + overview + "&geometries=geojson&steps=true&alternatives=" + (straight > 1000000 ? "false" : "3") +
       (overview === "full" ? "&annotations=duration" : "");
     let result;
     try {
-      let res = { ok: true, status: 200 }, data = null;
-      if (mode === "moto") data = await valhallaRoute([from, to], { alternates: 2 }, ctrl.signal);
-      else {
-        res = await fetch(url, { signal: ctrl.signal });
-        try { data = await res.json(); } catch (e) { /* not JSON */ }
-      }
-      if (data && data.code === "TooFar") result = { state: "far" };
-      else if (data && (data.code === "NoRoute" || data.code === "NoSegment")) result = { state: "none" };
-      else if (!res.ok || !data || data.code !== "Ok" || !data.routes || !data.routes[0]) throw new Error("HTTP " + res.status);
+      const { data, kind, main } = await askRoute(mode, [from, to], { query, alternates: true, patience: straight > 300000 ? 12000 : 3500 }, ctrl.signal);
+      const whole = kind === "valhalla" || overview === "full";
+      if (data.code === "TooFar") result = { state: "far" };
+      else if (data.code === "NoRoute" || data.code === "NoSegment") result = { state: "none" };
       else {
         const routes = data.routes.slice(0, 3);
-        if (mode !== "moto" && overview !== "full") routes.forEach(detailFromSteps);
+        if (!whole) routes.forEach(detailFromSteps);
         if (mode === "car") routes.forEach(withMyTraffic);
         const wp = data.waypoints || [];
         // Start on the quickest option (Valhalla doesn't always list it first)
         const fastest = routes.reduce((b, r, i) => (routeSecs(r) < routeSecs(routes[b]) ? i : b), 0);
-        result = { state: "ok", routes, alt: fastest, r: routes[fastest], full: mode === "moto" || overview === "full",
+        result = { state: "ok", routes, alt: fastest, r: routes[fastest], full: whole, detours: !main,     // other ways to go are asked from the main service only
                    snapStart: wp[0] ? wp[0].distance : 0, snapEnd: wp[1] ? wp[1].distance : 0 };
       }
     } catch (err) {
@@ -3673,6 +3732,10 @@
     }
     if (seq !== route.seq || !route.open) return;
     route.results[mode] = result;
+    if (result.state !== "error") { if (mode === route.mode) route.retries = 0; }
+    else if (!result.offline && mode === route.mode && (route.retries = (route.retries || 0) + 1) <= 3) {
+      setTimeout(() => { if (seq === route.seq && route.open && route.results[route.mode].state === "error") requestRoutes(); }, 8000);   // try again by itself
+    }
 
     // First answers: if the mode we guessed has no route, show one that works
     const allDone = MODE_KEYS.every((m) => !["loading"].includes(route.results[m].state));
@@ -3911,9 +3974,7 @@
       add("strong", sel && sel.offline ? tr("You're offline") : tr("Directions aren't answering"));
       add("p", sel && sel.offline
         ? tr("Directions need the internet. Turn on mobile data or Wi-Fi, then try again.")
-        : route.mode === "moto"
-          ? tr("The Valhalla directions service (valhalla1.openstreetmap.de) didn't answer. It may be busy, or your connection may be weak.")
-          : tr("The OSRM directions service (routing.openstreetmap.de) didn't answer. It may be busy, or your connection may be weak."));
+        : tr("ElaGo! asked its main and backup directions services, and none answered. Your connection may be weak. It tries again by itself."));
       button(tr("Try again"), requestRoutes);
     }
     st.hidden = !problem;
@@ -6771,37 +6832,24 @@
     nav.offCount = 0;
     updateNavUi();
     if (!quiet) speak(tr("Rerouting."), false, { alert: true, urgent: true });
-    const from = fix.lon.toFixed(5) + "," + fix.lat.toFixed(5);
-    const to = nav.dest.lon.toFixed(5) + "," + nav.dest.lat.toFixed(5);
-    const via = nav.via ? nav.via.lon.toFixed(5) + "," + nav.via.lat.toFixed(5) + ";" : "";
+    const pts = [[+fix.lon.toFixed(5), +fix.lat.toFixed(5)], [+nav.dest.lon.toFixed(5), +nav.dest.lat.toFixed(5)]];
+    if (nav.via) pts.splice(1, 0, [+nav.via.lon.toFixed(5), +nav.via.lat.toFixed(5)]);
     // Tell the service which way you're heading, so it doesn't send you into a U-turn
-    const bearing = fix.course != null && !isNaN(fix.course) && (fix.speed || 0) > 2
-      ? "&bearings=" + Math.round(fix.course) + ",60;" + (nav.via ? ";" : "") : "";
-    const base = CFG.routing[nav.mode] + "/route/v1/driving/" + from + ";" + via + to +
-      "?overview=full&geometries=geojson&steps=true";
+    const heading = fix.course != null && !isNaN(fix.course) && (fix.speed || 0) > 2 ? fix.course : null;
     const ctrl = new AbortController();
-    const timer = setTimeout(() => ctrl.abort(), 12000);
+    const timer = setTimeout(() => ctrl.abort(), 14000);
     try {
-      let res = { status: 200 }, data;
-      // Motorbikes, and cars avoiding tolls, are routed by Valhalla (OSRM can't avoid tolls)
-      if (nav.mode === "moto" || (nav.mode === "car" && nav.noTolls)) {
-        const pts = [[+fix.lon.toFixed(5), +fix.lat.toFixed(5)], [+nav.dest.lon.toFixed(5), +nav.dest.lat.toFixed(5)]];
-        if (nav.via) pts.splice(1, 0, [+nav.via.lon.toFixed(5), +nav.via.lat.toFixed(5)]);
-        const vo = { costing: nav.mode === "car" ? "auto" : "motorcycle", noTolls: !!nav.noTolls };
-        data = await valhallaRoute(pts, Object.assign({ heading: bearing ? fix.course : null }, vo), ctrl.signal);
-        if (bearing && data.code !== "Ok") data = await valhallaRoute(pts, vo, ctrl.signal);
+      let data;
+      // Avoiding tolls: only Valhalla can (OSRM can't)
+      if (nav.noTolls && (nav.mode === "car" || nav.mode === "moto")) {
+        const vo = { costing: VALHALLA_AS[nav.mode], noTolls: true };
+        data = await valhallaRoute(pts, Object.assign({ heading }, vo), ctrl.signal);
+        if (heading != null && data.code !== "Ok") data = await valhallaRoute(pts, vo, ctrl.signal);
       } else {
-        res = await fetch(base + bearing, { signal: ctrl.signal });
-        data = await res.json().catch(() => null);
-        // No road matches the direction you're facing (e.g. in a car park): ask again without it
-        if (bearing && (!data || data.code !== "Ok")) {
-          res = await fetch(base, { signal: ctrl.signal });
-          data = await res.json().catch(() => null);
-        }
+        data = (await askRoute(nav.mode, pts, { query: "overview=full&geometries=geojson&steps=true", heading, patience: 3000 }, ctrl.signal)).data;
       }
       if (!nav.on) return;
-      if (!data) throw new Error("HTTP " + res.status);
-      if (data.code !== "Ok" || !data.routes || !data.routes[0]) throw new Error(data.code || "HTTP " + res.status);
+      if (data.code !== "Ok" || !data.routes || !data.routes[0]) throw new Error(data.code || "no answer");
       loadNavRoute(mergeLegs(data.routes[0]), true);
       if (nav.via) {
         const hit = nearestOnRoute([nav.via.lon, nav.via.lat], 0, nav.coords.length);
