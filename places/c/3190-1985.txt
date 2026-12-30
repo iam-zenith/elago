@@ -816,7 +816,7 @@ Defleur Comely zone	17300	55672	73	82	1	No 42, Jalan Kampung Benggali, Butterwor
 Fit & Well Hub -Coach Fion	44697	10011	188	82	1	Jalan Usahawan 2, Kepala Batas, 13200	+60123088348
 Forest Gump 520	32767	61280	27	82	0	No.1485 Jln Sg Dua, Sg Lokan, Butterworth, 13800	
 Hawa Nasi Campur	43485	19541	16	82	0	1892, Jalan Datuk Haji Ahmad Badawi, Kepala Batas, 13200	
-Hospital Sultanah Bahyah Alor Star	27261	56690	275	82	1		
+Hospital Sultanah Bahyah Alor Star	27261	56690	275	0	0		
 Inap De Bendang	26993	3289	17	82	1	Seberang Perai, 13200	+60125111825
 JL Smart Car Auto Service	8715	35147	143	82	1	6 Jalan Bayu Aman, Taman Bayu Aman, Butterworth, 13050	+6043325008
 JS Colours Supplier	43929	11910	72	82	1	TBP1343, Jalan Datuk Haji Ahmad Badawi, Kepala Batas, 13200	+60195122811
@@ -1820,8 +1820,8 @@ Lala Garden Food	39554	62108	28	59	0	Jln Sungai Dua, Butterworth, 13800	+6043561
 Moko Moko Supply	15405	64497	68	59	0	7286, Jalan Kampung Baru, Jalan Sungai Puyu, Butterworth, 13400	+601110679333
 Muhammad Mee Roda 3	43981	63756	74	59	0	No.8911, Jln Sungai Dua, Butterworth, 13800	+60164665161
 My Sweet Bakery	44663	9925	68	59	0	Dato Kailan, 5 G, Jalan Usahawan 2, Kepala Batas, 13200	+601112566461
-Pasar Basah	42530	17019	13	59	0	Kepala Batas, 13200	
-Pasar Malam Padang Benggali	8414	30937	16	59	0	Butterworth	
+Pasar Basah	42530	17019	13	0	0	Kepala Batas, 13200	
+Pasar Malam Padang Benggali	8414	30937	16	0	0	Butterworth	
 Pasti Intanku	21891	30629	106	59	0	197, Permatang Tok Gelam, Penaga, 13100	+6043514568
 Permatang Bertam Kepala Batas	40738	8218	188	59	0	Jalan Perak, Kepala Batas, 13200	+60194131786
 Permatang Bertam Kepala Batas	43423	13542	188	59	0	Jalan Perak, Kepala Batas, 13200	+60194131786
@@ -1845,7 +1845,7 @@ Bumbung Biru Cafe	57730	8259	28	58	0	Jalan Dagangan 3, Kepala Batas, 13200	+6010
 Caltex Jalan Permatang Sireh	42934	24219	41	58	0	Lot 1580, Mukim 8, Permatang Sireh, Kepala Batas, 13200	
 Diana Pendidik EMAS Fizikal	40971	62871	49	58	0	1 Lorong Sungai Dua Utama 14, Butterworth, 13800	+60124956864
 Falisha Homestay Penaga	8044	5021	70	58	0	1198  Permatang Tok Labu, Jalan Permatang Bendahari, Penaga, 13100	+60195503361
-Felda Ijok	35942	52211	64	58	0	Butterworth	
+Felda Ijok	35942	52211	64	0	0	Butterworth	
 Iman n Gaza Homestay	46859	7312	1	58	0	26 Lorong Bertam Indah 1/4, Kepala Batas, 13200	+60123645539
 Kedai Emas Cendana	58908	8459	228	58	0	3, Jalan Dagangan 7, Kepala Batas, 13200	+60164396048
 Kit Car Tinted and Accessories	51638	55001	72	58	0	Merbau Jaya Apartment, 1, 104-G,Lorong, Tasek Gelugor, 13800	+60195551476
@@ -1891,8 +1891,8 @@ My Golden Home trading	8083	65132	6	57	0	19 Jalan Terbilang, Butterworth, 13000	
 Nurul Homestay	59334	3694	1	57	0	8, Pinggiran Bertam 23, Kepala Batas, 13200	+60195945869
 Obk Venture Sdn.Bhd.	9392	37848	507	57	0	Ground Floor, 1603, Jalan Teluk Air Tawar, Butterworth, 13050	+6043513248
 Perpustakaan Desa PNM Taman Haji Abdullah Fahim	42097	16032	232	57	0	Taman Haji Abdullah Fahim, Kepala Batas, 13200	
-Perpustakaan Kepala batas	51427	10176	137	57	0	Kepala Batas	
-Pos Mini Teluk Air Tawar (Caltex)	52781	8512	82	57	0	Caltex, Kepala Batas	
+Perpustakaan Kepala batas	51427	10176	137	0	0	Kepala Batas	
+Pos Mini Teluk Air Tawar (Caltex)	52781	8512	82	0	0	Caltex, Kepala Batas	
 S&J JAYA Mutiara ENT	47274	23587	462	57	0	Lot 713 D, 950 Pongsu Seribu, Kepala Batas, 13200	+60124162019
 SKY Realtors Group	57463	9724	243	57	0	10-1 Persiaran bertam 6 Pusat Bandar Bertam Perdana, Kepala Batas, 13200	+60135224501
 Santai Salai by UC Kafe	41716	27685	28	57	0	1756 Jalan Datuk Hj Ahmad Badawi, Taman Seri Indah Fasa2, Kepala Batas, 13200	+60177925164
@@ -1913,13 +1913,13 @@ CeRasa Penang	64215	42554	68	56	0	1038A Jalan Lubuk Meriam 2, Tasek Gelugor, 133
 Chat Tea Kepala Batas	43599	16549	242	56	0	1608 Jalan Haji Ahmad Badawi, Kepala Batas, 13200	+60164600717
 DK Photografix Empire	46381	6115	45	56	0	36, Jalan Bertam Indah 3, Kepala Batas, 13200	+60182261535
 DMC kepala batas	44509	17815	2	56	0	12a Jalan Seri Serdang, Kepala Batas, 13200	+601139485782
-Dewan Kuliah 6, Kolej Matrikulasi Pulau Pinang	46802	23883	63	56	0	Kepala Batas	
+Dewan Kuliah 6, Kolej Matrikulasi Pulau Pinang	46802	23883	63	0	0	Kepala Batas	
 Hashtag Gadget Store	6115	64540	144	56	0	A-G-11,Jalan Pantai Bersih Seksyen 1,Taman Pantau Bersih, Butterworth, 13000	+60184000369
 Ika Optometry	64341	2221	327	56	0	2, 36G, lorong wawasan 1, Kepala Batas, 13200	+60184079342
 Jatt Garage Autopart	61946	26944	150	56	0	Lot 3398d, Jln Pokok Sena, Kepala Batas, 13220	+60147462050
 Kein Chuan Motor Workshop	63265	45064	150	56	0	3090, P205, Tasek Gelugor, 13800	+60124709036
 Nanostix Vapestore Bertam	57906	9929	286	56	0	3g, 12, Persiaran Dagangan, Kepala Batas, 13200	+60193215857
-Pos Mini Teluk Air Tawar (Caltex)	9858	30763	82	56	0	Caltex, Kepala Batas	
+Pos Mini Teluk Air Tawar (Caltex)	9858	30763	82	0	0	Caltex, Kepala Batas	
 Public Watch Sunshine Bertam	58800	9037	228	56	0	Public Watch Sunshine Mall Bertam, Kepala Batas, 13200	+6045760100
 Pusat Pengajian Al-Quran Teknik	44572	9469	287	56	0	17-1, Jalan Usahawan 4, Kepala Batas, 13100	+60195723370
 Pusat rawatan bekam utara	44180	9589	295	56	0	1/1, Jalan Usahawan 1, Kepala Batas, 13100	+60124604991
@@ -1936,7 +1936,7 @@ Aerie Maryam Boutique	57690	9039	239	55	0	78, Jalan Dagangan 4, Kepala Batas, 13
 BKE Station Bertam	57173	8406	45	55	0	13 Jalan Dagangan 3, Kepala Batas, 13200	+60124957326
 Bertam Hardware Sdn Bhd	35714	9428	71	55	0	1133, Jalan Butterworth, Kepala Batas, 13100	+6045790688
 CNT creation hair saloon	9381	38154	111	55	0	1596, Jalan Teluk Air Tawar, Butterworth, 13050	+6043512822
-Caltex	18728	54007	41	55	0	Permatang Tok Jaya, Butterworth	+6043561812
+Caltex	18728	54007	41	0	0	Permatang Tok Jaya, Butterworth	+6043561812
 Cendol pulut pisang & laksa ,permatang berah,PENAGA.	8931	11007	2	55	0	3960 Permatang Berah, 13100 Penaga, Seberang Perai Utara.	+601159197272
 Empayar Prisma Ventures	48663	18292	45	55	0	2 Lorong Seri Serdang 1/6, Kepala Batas, 13200	+601132688551
 Energetic Martial Arts & Sports Supplies Sdn.Bhd.	23267	64054	317	55	0	6828 Jalan Sungai Puyu, Butterworth, 13400	+60124219665
@@ -1961,7 +1961,7 @@ SK Magic Kepala Batas	57452	8327	12	55	0	Bandar Putra Bertam, 13200 Kepala Batas
 Shaas dale	57975	9406	74	55	0	69 Jalan Dagangan 2, Kepala Batas, 13200	+60124947811
 Sophies garden	57793	9406	73	55	0	83, Jalan Dagangan 4, Kepala Batas, 13200	+60175089338
 Surau Lebai Haji Awang Pemangkat Kerai Kecil	56166	37067	36	55	0	Kampung Permatang Kerai, Seberang Perai	
-Surau Permatang Sireh	42996	23970	36	55	0	Kepala Batas	
+Surau Permatang Sireh	42996	23970	36	0	0	Kepala Batas	
 Surau Sunshine Bertam	54994	6307	145	55	0	Jalan Bertam Perdana, Kepala Batas, 13200	
 Tealive & Bask Bear	64148	28433	10	55	0	Pusat Perniagaan, 77, Persiaran Pokok Sena, Jln Pokok Sena, Kepala Batas, 13200	+60135512984
 Ue Optometry Sdn Bhd	44401	9463	258	55	0	dekat kompleks kailan, 11 G, Jalan Usahawan 4, Kepala Batas, 13200	+60149852203
@@ -1985,11 +1985,11 @@ KOVRA HQ	56831	10154	372	54	0	5-G, Jalan Dagangan 13, Kepala Batas, 13200	+60457
 Kedai Kain Gaya & Curtains	39896	8172	434	54	0	17, 19, Lorong Aman Putera 1, Kepala Batas, 13200	+6045741095
 Khairiah's Collection	57475	9032	25	54	0	93, Jalan Dagangan 4, Kepala Batas, 13200	+60194117875
 Kim Eng Machinery Assembly Sdn. Bhd.	17601	55822	603	54	0	891 Jalan Kampung Benggali, Butterworth, 13020	+6043315049
-Klinik Kesihatan Kepala Batas SPU	56467	6066	295	54	0	Klinik Kesihatan Kepala Batas, Kepala Batas, 13200, Pulau Pinang	+6045753355
+Klinik Kesihatan Kepala Batas SPU	56467	6066	295	0	0	Klinik Kesihatan Kepala Batas, Kepala Batas, 13200, Pulau Pinang	+6045753355
 M&Y Auto Accessories and Tinted	46580	58815	87	54	0	1889 Jalan Merbau Indah Taman Merbau Indah, Butterworth, 13800	+60125689565
 Minori Kids	48173	1753	287	54	0	No.2, Lorong Bertam Indah 4/4, Taman Bertam Indah, Kepala Batas, 13200	+60139471054
 NENA Kosmetik Diva BERTAM	59920	8481	96	54	0	No 10g, Jalan Dagangan 10, Kepala Batas, 13200	+60102422066
-PIBK SJKC Sin Chung 威北峇东仙托新中小学	25224	11151	40	54	0	PERMATANG SINTOK, Penaga, 13100	+6045756312
+PIBK SJKC Sin Chung 威北峇东仙托新中小学	25224	11151	40	0	0	PERMATANG SINTOK, Penaga, 13100	+6045756312
 PP tomyam kepala BATAS	43736	22229	2	54	0	Jalan Dato Haji Ahmad Badawi, Kepala Batas, 13200	+60175076722
 Pembekal Kopi Buah Kulim Penaga	43986	8847	6	54	0	2322 Jalan Bawah Penaga S Perai P Pinang, Kepala Batas, 13100	+601110700968
 Pertubuhan Peduli Insan Malaysia - Wilayah Utara	55238	5963	30	54	0	36 Jalan Dagangan 3, Kepala Batas, 13200	+60177444595
@@ -1997,7 +1997,7 @@ Pusat Tuisyen Taman Ilmu	40857	63207	287	54	0	30, Lorong Sungai Dua Utama 1, But
 Scofi	15980	64089	360	54	0	11 Jalan Industri, Taman Industri, Butterworth, 13400	+60102684133
 Sky Interior Design Auto City	10671	63238	187	54	0	F09, Lot 03, AUto City, Butterworth, 13000	+60123589160
 TV PSS sakba	44344	8572	50	54	0	Jalan Tun Hamdan Sheikh Tahir, Kepala Batas, Pulau Pinang, 13200	+6045751592
-Universiti Pendidikan Sultan Idris	41619	61193	56	54	0	Butterworth	
+Universiti Pendidikan Sultan Idris	41619	61193	56	0	0	Butterworth	
 Walter Barbershop	57850	8923	110	54	0	81 Jalan Dagangan 4, Kepala Batas, 13200	+60173830031
 Wardrobe Ummi HQ	49123	20067	6	54	0	3 Jalan Seri Serdang, Kepala Batas, 13200	+60127375224
 Workshop Kereta DIN R.A	41506	62489	150	54	0	Jln Sungai Dua, Butterworth, 13800	+60194756641
@@ -2066,7 +2066,7 @@ MNAhomes (Private Pool)	61058	27784	17	51	0	LOT 20501, LORONG SENA, 1, Jln Pokok
 Olive House Bertam	60035	9398	304	51	0	47, JALAN DAGANGAN 10, Kepala Batas, 13200	+60194485733
 Pesona Orkid Travel and Tours	57059	8679	8	51	0	17-1, Jalan Dagangan 10, Kepala Batas, 13200	+6045770771
 Satay Che Mad Resepi Turun Temurun	8140	61671	74	51	0	927, Taman, Jalan Emas Indah, Butterworth, 13000	+60142473654
-Surau Taman Seri Serdang	45869	17848	36	51	0	Kepala Batas	
+Surau Taman Seri Serdang	45869	17848	36	0	0	Kepala Batas	
 THL Global Marketing	20337	59970	72	51	0	8, Jalan Seri Pinang 1, Butterworth, 13020	+60124882383
 Tuahvet Medical Center (formerly known as Tuahvet Bertam)	59944	8475	282	51	0	25, Jalan Dagangan 10, Kepala Batas, 13200	+60183894407
 VMWTM Enterprise	19797	59845	87	51	0	22, Jalan Seri Pinang, Butterworth, 13020	+6043140769
@@ -2076,7 +2076,7 @@ Ayam Ory Sungai Dua	44418	60862	13	50	0	NK 11, 1570, Jln Permatang Sungai Dua, B
 Block B Insurance Agency	44390	61723	270	50	0	3831 Jalan Seri Murni, Jln Sungai Dua, Butterworth, 13800	+60174415567
 Creator ArtSpace	47109	17193	46	50	0	66, Jalan Serdang 1, Kepala Batas, 13100	+60125883869
 D'Aji Saji	46580	58867	2	50	0	20, Jalan Merbau Indah, Taman Merbau Indah, 13800 Tasek Gelugor, Pulau Pinang, Malaysia, Butterworth	+60194243424
-Hentian Rehat Bagan Ajam	9050	36548	22	50	0	Butterworth	
+Hentian Rehat Bagan Ajam	9050	36548	22	0	0	Butterworth	
 KINA KEK LAPIS Homemade	44532	8510	68	50	0	9 Jalan Bertam, Kepala Batas, 13200	+60177358424
 Kedai Makanan Bersemangat 77饮食中心	8328	64977	10	50	0	G-14, Jalan Terbilang, Butterworth, 13000	+60164655666
 MC GOLD -Macro Century	39372	63492	206	50	0	1 Lorong Sungai Dua Utama 6, Butterworth, 13800	+60124686417
@@ -2085,7 +2085,7 @@ Minihub Mamasab Penaga	5637	2991	45	50	0	No 29, Lorong 16, Penaga, 13100	+601079
 Reca Kitchen & Design Studio	41147	62982	187	50	0	19, 1st Floor, Jalan Sungai Dua Utama 1, Butterworth, 13800	+60196159900
 Spring Motel	44259	10074	83	50	0	Kompleks Dato' Kailan, 8, Jalan Usahawan 2, Kepala Batas, 13200	+6045758898
 Tadika Alif Ba TA	59500	5452	106	50	0	Persiaran Bertam 5, Kepala Batas, 13200	+60179013007
-Tanah Perkuburan Islam Masjid Bagan Ajam	8999	63076	36	50	0	Butterworth, 13000	
+Tanah Perkuburan Islam Masjid Bagan Ajam	8999	63076	36	0	0	Butterworth, 13000	
 Warisan Akmal Auto	60069	9464	150	50	0	57-G, Jalan Dagangan 10, Kepala Batas, 13200	+60124324521
 Yang Guang Furniture	12600	59764	86	50	0	857, Jalan Permatang Tengah Taman Perkasa, Butterworth, 13000	+6043316825
 Butik Koleksi Pesona Rubya	44641	9458	310	49	0	23, Jalan Perusahaan 4, Kepala Batas, 13200	+60175645492
@@ -2095,5 +2095,5 @@ Chun Kooi Motor	44286	7044	150	46	0	Kepala Batas, 13200	+60125336316
 Klinik Harmoni	64187	29850	188	43	0	No. 17, Pusat Perushaan Pokok Sena, Kepala Batas, 13220	+60125779110
 Pusat Perniagaan Seri Bertam	49537	14934	135	42	0	6518, Jalan Dua, Kepala Batas, 13100	
 IKA Houseware Super Mart	39805	8233	241	34	0	1, 11-13, Lorong Aman Putera 1, Kepala Batas, 13200	+6045752630
-Bertam	56997	8181	45	33	0	Bertam, Kepala Batas, 13200	+6045756035
-Kampung Permatang Che Tak	33274	56818	64	32	0	Butterworth, 13800	
+Bertam	56997	8181	45	0	0	Bertam, Kepala Batas, 13200	+6045756035
+Kampung Permatang Che Tak	33274	56818	64	0	0	Butterworth, 13800	

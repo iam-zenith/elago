@@ -84,8 +84,8 @@
   const FAMILIES = [
     ["food",    "#E3203F", "Food & drink", ["restaurant", "fast_food", "bar", "beer", "ice_cream"]],
     ["cafe",    "#8F5038", "Café",         ["cafe"]],
-    ["shop",    "#C22F8A", "Shop",         ["shop", "grocery", "clothing_store", "bakery", "alcohol_shop", "convenience", "hairdresser", "jewelry", "mobile_phone", "furniture", "hardware", "laundry"]],
-    ["transit", "#1259E8", "Transit",      ["bus", "railway", "ferry_terminal", "aerialway", "airport", "car", "bicycle_rental"]],
+    ["shop",    "#C22F8A", "Shop",         ["shop", "car", "grocery", "clothing_store", "bakery", "alcohol_shop", "convenience", "hairdresser", "jewelry", "mobile_phone", "furniture", "hardware", "laundry"]],
+    ["transit", "#1259E8", "Transit",      ["bus", "railway", "ferry_terminal", "aerialway", "airport", "bicycle_rental"]],
     ["fuel",    "#DA560B", "Fuel",         ["fuel"]],
     ["parking", "#2540D6", "Parking",      ["parking"]],
     ["park",    "#14934C", "Outdoors",     ["park", "garden", "campsite", "playground", "zoo", "golf", "swimming", "stadium", "pitch"]],

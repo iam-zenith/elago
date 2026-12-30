@@ -321,7 +321,7 @@ De Manggo Seafood 3	36977	8505	2	77	0	Jalan Intekma 1, Taman Intekma, Lendu, Alo
 Familymart Caltex	56206	64661	31	77	0	Family Mart Caltex, Melaka, 76450	
 Familymart Caltex AMJ	64944	53406	31	77	0	No 5062, Paya Rumput, 76450	
 Hillmen Hair Studio Sungai Udang	2634	63973	110	77	0	HILLMEN HAIRSTUDIO, Malacca, 4 Jalan Pahlawan 7, Sungai Udang	+60176700636
-Hospital Kangar	5182	62776	275	77	1	Sungai Udang	
+Hospital Kangar	5182	62776	275	0	0	Sungai Udang	
 J&T Express Alor Gajah	64830	5095	82	77	0	SP 30, Taman Sg Petai Permai Alor Gajah, 78000	
 Julie's Home	57048	7350	529	77	0	AG 876, Alor Gajah Industrial, 78000	+6065561401
 KB electric	60034	26799	358	77	0	Sp13,14,15, Jln SG.petai permai 1 utama, Alor Gajah, 78000	+6065585177
@@ -596,8 +596,8 @@ M.Rafiq Engineering Sdn.Bhd	8982	60597	227	59	0	26, Jln Kerambit 4, Sungai Udang
 Q'Sara Agro Farm	57747	64261	1	59	0	Lorong Ciku Permai 2, Tanjung Kling, 76400	+60196156293
 R V Enterprise MA0216829-v	63897	1773	419	59	0	3250 Jalan Sutera 9, Kelemak, 78000	+60196271957
 Sawanah WOW Melaka	58015	61197	304	59	0	20 Jalan Pe 19, Paya Rumput, 76450	+60136303461
-TNB Pmu Kelemak	59579	5840	243	59	0	Alor Gajah, Melaka, Sungai Petai	
-TNB Pmu Kelemak	61684	5017	243	59	0	Alor Gajah, Melaka, Sungai Petai	
+TNB Pmu Kelemak	59579	5840	243	0	0	Alor Gajah, Melaka, Sungai Petai	
+TNB Pmu Kelemak	61684	5017	243	0	0	Alor Gajah, Melaka, Sungai Petai	
 Teratak Srikandi Maternity Spa	60592	8514	605	59	0	37 Jalan Sungei Petai Bahagia 2, Sungai Petai, 78000	+60133450502
 Teratak Srikandi Maternity Spa	58732	24657	605	59	0	37 Jalan Sungei Petai Bahagia 2, Sungai Petai, 78000	+60133450502
 Ultra Phone Garage	9711	61235	380	59	0	ECONSAVE, Jalan Kerambit 3, Sungai Udang, 76300	+60196919190
@@ -619,7 +619,7 @@ Bangsal station	6934	14319	74	57	0	Jalan Bangsar Rebah, Masjid Tanah, 78300	+601
 Body In Balance	3396	57360	72	57	0	ST 118 ,1st Floor, Jln TH 1, Sungai Udang, 76300	+60193223126
 Islamic Boutique Hajj & Umrah	9335	60588	23	57	0	4 Jalan Kerambit 4, Sungai Udang, 76300	+60196778685
 Kittycat	8493	60400	142	57	0	32 Jalan Kerambit 4, Sungai Udang, 76300	+60182496500
-Kolej Tun Hamzah, UiTM Alor Gajah	45442	57288	80	57	0	Tanjung Minyak	
+Kolej Tun Hamzah, UiTM Alor Gajah	45442	57288	80	0	0	Tanjung Minyak	
 Nasi Ayam Penyet Sukabumi	34633	59593	108	57	0	99 speedmart tanjung minyak perdana, 76450	+601133139884
 Nor's Homestay Melaka	11531	61214	84	57	0	Taman Indah, Sungai Udang, 76300	+60166721423
 SK Magic Lendu	32301	8906	12	57	0	UiTM Lendu, Alor Gajah, Jalan Lendu, Melaka, 78000 Alor Gajah	+60146713630
@@ -633,7 +633,7 @@ GMH Health & Beauty	9813	61103	23	56	0	11 Jalan Kerambit 3, Sungai Udang, 76300	
 HEP UiTM Cawangan Melaka-FB Rasmi	52479	1394	56	56	0	26 Jalan Lendu Ilmu 2, Sungai Petai, 78000	+6065582000
 Homestay Melaka Alor Gajah	63237	1302	1	56	0	KM 3206 , Jalan Sutera 1,Taman Sutera, Kelemak, 78000	+60172372025
 Kingkote	61001	59211	430	56	0	NO. 12 & 14, Jln. IKS PR, 1, Jalan Iks Paya Rumput 1, 76450	+6063163677
-Kolej Tun Fatimah	36448	4302	69	56	0	UiTM, Kelemak, 78000	
+Kolej Tun Fatimah	36448	4302	69	0	0	UiTM, Kelemak, 78000	
 MDQ Event Melaka	65149	57296	72	56	0	418,Lebuh AMJ, Kampung Paya Rumput, 76450	+60137733500
 Realme	2684	63111	53	56	0	1a Jalan DTS 2, Sungai Udang, 75400	+6062880208
 Zedd Resources	8976	10365	72	56	0	Lot 759, Batu 32 1/2, Kampung Sungai Jerneh, Masjid Tanah, 78100	+601121656500
@@ -666,7 +666,7 @@ Cendol dan Laksa Alor Gajah	59289	1076	6	53	0	Lot 15, No. 33, Jalan Besar (AGRM 
 Center for Islamic Philanthropy and Social Finance	35777	3357	287	53	0	UiTM Cawangan Melaka, KM 26, Jalan Lendu, Kelemak, 78000	+6065582273
 GPC Tanah Merah Masjid Tanah	921	52888	74	53	0	Kampung Baru Tanah Merah, Sungai Baru Ulu, 78300	+60126142747
 Homestay Cheng Tmn Paya Emas Sg Udang Alor Gajah Paya Rumput	57975	60603	1	53	0	30 Jalan Pe 20, Paya Rumput, 76450	+60136304499
-Kolej Tun Senaja	37922	4570	98	53	0	UiTM Alor Gajah, Kelemak	
+Kolej Tun Senaja	37922	4570	98	0	0	UiTM Alor Gajah, Kelemak	
 Maahad Ad Dirasatil Islamiyyah	40106	9664	52	53	0	Jalan Dimensi 4, Sungai Petai, 78000	+60129055209
 Mr. Absorber Melaka | Sungai Udang - Sport Spring, Lower Arm, Adjustable & Mounting	8254	60466	150	53	0	16, Jalan Kerambit 5, Sungai Udang, 76300	+601154258680
 Jus Al-Wiqoyah Melaka	58248	31098	395	52	0	7814, Jalan Melaka Rumah Awam Rumbia, Sungai Petai, 78000	+60147579241

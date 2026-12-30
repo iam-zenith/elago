@@ -111,7 +111,7 @@ Charcoal Grill Uo-Sho	41551	64570	95	99	0	N-1, 4, Jalan Sri Hartamas 1, Batu, 50
 ChatTea Kopitiam	20724	41151	44	99	1	25, Jalan 3/62a, Batu, 52200	+60105141081
 Chef Tam Cantonese Cuisine	52064	23359	11	99	0	Eco Sky Lot 1-30 1st Flr 61/2 Jln Ipoh, Batu, 68100	+60362418938
 Chef Yong's Recipe	22778	42147	2	99	1	62a Jalan 9, Batu, 52100	+60122050371
-Chew Jetty Penang Chiak	10666	30401	11	99	1	Jalan Desa 2/4, Kepong, 52100	+60362632391
+Chew Jetty Penang Chiak	10666	30401	11	0	0	Jalan Desa 2/4, Kepong, 52100	+60362632391
 Chica Bonita	48986	59098	166	99	0	Lot 34, Level G2, Block C5, Publika Shopping Gallery, Batu, 50480	+60174052279
 Chirozone Family Chiropractic	43343	56738	550	99	1	11-1, Jalan Solaris, Batu, 50480	+60172616842
 Chocoloco Caffe	48514	59317	28	99	1	A4-G2-03, Jln Dutamas 1, Batu, 50480	+60358860689
@@ -4588,7 +4588,7 @@ MAF Burgers	28478	28429	1116	89	1	1, Jalan Metro Prima, Batu, 52100	+60182823354
 MINDT Training and Certification	2502	46519	482	89	1	18, Jalan Tanjung SD 13/2, Petaling Jaya, 52200	+60362803448
 MRC JSP Jinjang Utara	42547	29561	287	89	1	3423, Jalan Jinjang Aman, Batu, 52000	+601110945487
 MYBEST INTERNATIONAL Sdn Bhd | 中国代运集运公司 | 中马进出口运输 | 中国到马来西亚双向空运海运	45471	19555	547	89	1	146, Jalan Benteng Timor, KUALA LUMPUR, 52000	+60163438897
-Majlis Perbandaran Kluang	12941	39409	133	89	1	Persiaran Utama Bandar Primer, Petaling Jaya, 86000	+6077081111
+Majlis Perbandaran Kluang	12941	39409	133	0	0	Persiaran Utama Bandar Primer, Petaling Jaya, 86000	+6077081111
 Malaysia Productivity Corporation (MPC)	48571	54253	133	89	1	East Wing, Menara Matrade, Jalan Sultan Haji Ahmad Shah, Batu, 50480	+60379557266
 Manchester Language Center- Learn English in Mont Kiara and Kuala Lumpur	38428	63040	427	89	1	Premier Suite, Office, No: 21.02, Menara 1, Kuala Lumpur, 50480	+601111015154
 Masjid Selayang Indah	45340	2181	36	89	1	Batu Caves	
@@ -6890,7 +6890,7 @@ Little Giants Collection-One Stop Back to School 小巨人学生用品专卖店	
 Lucky Frozen Sdn. Bhd	55978	44853	13	80	1	3 Jalan 1/57B, Batu, 51200	+60362528866
 MB Motorsports Sdn Bhd	52036	18517	61	80	0	No 40 & 42 Jalan Sri Utara 1, Sri Utara Off Jalan Ipoh, Jalan Kuching Main Road, 68100 Kuala Lumpur.	
 MainVest Properties	26265	26973	410	80	1	112-2, Jln Kepong, Batu, 52100	+60108484996
-Masjid Nabawi,Madinah Saudi Arabia	52366	39670	36	80	1	madinah al munawwarah, Batu	
+Masjid Nabawi,Madinah Saudi Arabia	52366	39670	36	0	0	madinah al munawwarah, Batu	
 Mastiara KSBS Battery Sdn Bhd	54789	34952	87	80	0	11, Jalan Kampung Batu, 51200	+60122756766
 Materialise	7720	62688	236	80	1	4 Jalan PJU 8/3A, Petaling Jaya, 47820	+60392127334
 McCafé	32205	9462	10	80	0	Lot B.44, Selayang Mall Shopping Centre, Jalan SU 9, Taman Selayang Utama, 68100, Selayang, Selangor, Malaysia	
@@ -7231,7 +7231,7 @@ Armour Security Systems	64813	20813	45	78	1	1, Jalan 33/10a, Batu, 68100	+603618
 Ayam Gepuk Ori Selayang	54175	3261	108	78	1	No 9 (Sebelah SpeedMart dan Klinik Rakyat Jalan Sungai Tua, Batu 7 1/4, Mukim, Batu Caves, 68100	+60122875786
 Ayam Golek Mesra	53003	2016	152	78	1	Jalan Besar Selayang Baru, Batu Caves, 68100	+60193247442
 B Auto Service	9841	48163	150	78	1	25-G JALAN ARA SD 7/3B BANDAR SRI DAMANSARA 52200 KUALA LUMPUR MALAYSIA, Petaling Jaya	+60123370506
-Batu Maung Pulau Pinang	45453	4680	64	78	0	Batu Caves	
+Batu Maung Pulau Pinang	45453	4680	64	0	0	Batu Caves	
 Bespoke Arms Sdn. Bhd.	11429	63969	914	78	1	Lot 2766-LG2, Block C, Jalan Damansara, Off, Jalan Bukit Lanjan, Petaling Jaya, 60000	+60377338458
 Bina Puri Properties Sdn Bhd	47690	5496	243	78	1	1 Jalan Bukit Bintang, Bandar Kuala Lumpur, 50200	+60361363333
 Brazilian Pro-Waxing Salon	19370	47250	661	78	1	FF-11, The Waterfront @ 5, Persiaran Residen, Batu, 52200	+60162901511
@@ -9677,7 +9677,7 @@ Sri Saujana	6729	29772	123	77	0	Jalan Wangsa 2/6, Kuala Lumpur, 52200
 Sri Thandayuthapany Temple, Jalan Ipoh.	64079	55034	347	77	1	Bandar Kuala Lumpur	
 Sri Valli Deivanai Murugan	61554	10103	347	77	0	10, Subramanyam St, Batu Caves, 68100	
 Stadium Astro	45528	47785	458	77	0	Jalan 18/38A, Kuala Lumpur, 51200	
-Stadium Indera Mulia, Ipoh.	10040	26071	6	77	0	Kuala Lumpur	
+Stadium Indera Mulia, Ipoh.	10040	26071	6	0	0	Kuala Lumpur	
 Standard Chartered Bank	28603	26524	328	77	1	Jalan Metro Perdana Barat 1, Kepong, 52000	
 Star Grocer	7355	40210	13	77	0	No GF-01, Pusat Kornersil Flo, Kuala Lumpur, 52200	
 Star Iman Women's Specialist Clinic | Dr Adilah Ahmat | Pakar Sakit Puan	40351	65416	623	77	1	D-G-03A (Ground Floor, Dorsett Residences, 63, Jalan Sri Hartamas 1, Kuala Lumpur, 50480	+60147221883
@@ -14007,7 +14007,7 @@ Amycatz Petshop	1740	54099	273	59	0	22 Jalan PJU 8/12 B, Petaling Jaya, 47820	+6
 Arika Home Facial Spa	28051	19334	224	59	0	9-1, Jalan 2/1a, Batu, 52100	+60182566629
 Attic House	41096	64507	25	59	0	L-1-11 & L-1-16, No.60, Jalan Sri Hartamas 1, Kuala Lumpur, 50480	+60136666921
 BEAUTYMATE	56837	46609	23	59	0	3 Jalan Segambut Pusat, Batu, 51200	+60362531111
-BHPetrol Bandar Sri Damansara	19637	33165	41	59	0	Pesiaran Dagang, Bandar Sri Damansara, 52200 Kuala Lumpur, Selangor, Petaling Jaya, 52100	
+BHPetrol Bandar Sri Damansara	19637	33165	41	0	0	Pesiaran Dagang, Bandar Sri Damansara, 52200 Kuala Lumpur, Selangor, Petaling Jaya, 52100	
 BMW KL Malaysia - MunEe 014-671 4943	51148	46050	61	59	0	Jalan 13/4, Seksyen 13, Batu, 46200	+60146714943
 Bengkel motorsikal	65353	16242	189	59	0	Jalan Taman Batu Muda, Batu Caves, 68100	+601136065711
 Bestotel Hotel	63084	54122	1	59	0	368, 21/2 Miles, Jalan Ipoh, Bandar Kuala Lumpur, 51200	+60340431888
@@ -14111,14 +14111,14 @@ Malu Wilz Malaysia	37318	63346	224	59	0	Plaza Mont Kiara, 2 Jalan Kiara, Batu, 5
 Manzibar Integrated Technologies SB	37558	63343	357	59	0	Plaza Mont Kiara-Parking, 8 Jalan Kiara, Batu, 50480	+60379725186
 Marrybrown	42489	30407	32	59	0	Ground Floor, Brem Mall, Jalan Kepong, Batu, 52000	+60362417503
 Mars Hair & Saloon	54306	6922	238	59	0	Jalan 10, Batu Caves, 68100	+60146307660
-Masjid Kampung Sungai Penchala	36152	65477	36	59	0	Kuala Lumpur	
+Masjid Kampung Sungai Penchala	36152	65477	36	0	0	Kuala Lumpur	
 Master Globe Sdn Bhd	51262	42039	87	59	0	10, Jalan Selingsing 7, Batu, 51200	+60362598000
 Medifeet - Selayang	36414	2747	289	59	0	18 Jalan PS 8/1, Batu Caves, 68100	+60361279775
 Medplus Pharmacy & Baby	36260	29328	181	59	0	55G, Jalan Rimbunan Raya 1 Laman Rimbunan, Batu, 52100	+601126217108
 Messrs Sarinah Mustafa, Ambiga Pandian & Associates	56206	50483	342	59	0	Suite 01-14, 1st Floor, TKS Business Centre, Menara TKSS, 206, Jalan Segambut, Batu, 51200	+60362420917
 Miracle Telecommunication	3999	42297	53	59	0	No. 12-G, Jalan Cempaka Sd 12/1, Bandar Sri Damansara, Petaling Jaya, 52200	+60163834323
 Mitsubishi 3S Kepong	36180	29269	61	59	0	Jalan Kepong, Batu, 52000	+6073591699
-Morning Wet Market Aman Puri, Pasar Pagi	6928	30141	129	59	0	Aman Puri, Kepong, 52200	
+Morning Wet Market Aman Puri, Pasar Pagi	6928	30141	129	0	0	Aman Puri, Kepong, 52200	
 Mou Lat Pat Fun	31630	23776	28	59	0	Lot G-05 , Residensi Perdana, Jalan Metro Perdana Barat, Batu, 52100	+60362433386
 Mr Lighting And Fan Sdn Bhd	30344	22723	358	59	0	THE HENGE, G11, RESIDENSI KEPONGMAS.7, JALAN METRO PERDANA BARAT TAMAN METROPOLITAN, Batu, 52100	+601133197966
 Mr.Paper & Mrs.Pen	29144	27661	222	59	0	3 Jalan Prima 1, Batu, 52100	+60123924439
@@ -14160,9 +14160,9 @@ Sambal Bilis Heaven MZY	55659	10327	6	59	0	9 Jalan Amaniah Mulia 3, Batu Caves, 
 Sate Rojak Tanjong	28819	16400	16	59	0	57, Jalan 8/1a, Batu, 52100	+60196115576
 Saujati Auto Detailing	35237	28314	274	59	0	102A Jalan Rimbunan Matahari 2, Batu, 52100	+60122626978
 Segambut	46704	47641	6	59	0	Kuala Lumpur, Batu, 51200	+60133522323
-Sekolah Agama Al-Ehsan	62691	28021	50	59	0	Batu	
+Sekolah Agama Al-Ehsan	62691	28021	50	0	0	Batu	
 Sekolah Memandu Hamzah	42234	48085	296	59	0	563, Jalan Kelapa Gading, Batu, 51200	+60123255670
-Sekolah Rendah Agama Al-Qurtubi	39737	42215	50	59	0	Batu	
+Sekolah Rendah Agama Al-Qurtubi	39737	42215	50	0	0	Batu	
 Semaian & Penternak K L Syarikat	15797	22419	45	59	0	Jalan E 3/9, Kepong, 52100	+60362761924
 Seng Heng	36852	2509	26	59	0	Lot2457, Jalan PS 10, Batu Caves, 68100	+60361387833
 Seoul Acupuncture Centre	36249	65476	866	59	0	12-1, 1st Floor, Jalan 25-70A, Desa Sri Hartamas, 50480, Wilayah, Persekutuan, Kuala Lumpur	+60362110391
@@ -14191,7 +14191,7 @@ Time Galerie	31493	26596	228	59	0	2 Jalan Metro Perdana Barat 3, Batu, 52100	+60
 Urban Designs Studio	65115	55557	187	59	0	3rd Floor, 301-303, Jln Sultan Azlan Shah, Bandar Kuala Lumpur, 51200	+60196701413
 VANTO Auto Care Malaysia	29843	25331	157	59	0	6 Jalan Metro Perdana Barat 7, Batu, 52100	+60124033112
 VDD Beauty	31499	23775	224	59	0	Lot 1-05, Residensi Perdana,Jalan Metro Perdana Barat Taman Usahawan, Batu, 52100	+60168412926
-X-ray room Hospital sungai buloh	13209	42285	275	59	0	Sungai Buloh, Petaling Jaya	
+X-ray room Hospital sungai buloh	13209	42285	275	0	0	Sungai Buloh, Petaling Jaya	
 Xin Learning Center	29763	46478	287	59	0	39, Ground & First Floor, Jalan Seri Bintang 3, Batu, 52100	+601111229788
 Yau Li Restaurant	12390	27206	11	59	0	restoran Yau li, lot 153, Jalan 19, Kepong, 52100	+60123617709
 YebengShoes YB	35857	217	289	59	0	7 Jalan Ipoh, Batu Caves, 68100	+60361202987
@@ -14212,10 +14212,10 @@ Zafran Kunci, Benz Autoparts	59215	1649	4	59	0	3 Jalan Laksamana 8, Batu Caves, 
 甲洞卫理公会青年团契 Kepong MYF	32238	46613	145	59	0	37 Jalan 44/38A, Batu, 52100	+60362767812
 知粥满意银鱼仔瓦煲鸡饭Nourish Congee Licious Restaurant	15752	40641	2	59	0	27 Jalan 11/62, Batu, 52200	+60176863681
 神来一锅publika	48389	58745	11	59	0	1 Jalan Solaris 1, Batu, 50480	+60172778950
-马来西亚龙母庙 Mother of Dragon Temple	13164	59680	90	59	0	Kuala Lumpur	
+马来西亚龙母庙 Mother of Dragon Temple	13164	59680	90	0	0	Kuala Lumpur	
 高渊 猪肉粉与海鲜粥	36744	9668	44	59	0	63 Jalan SJ 17, Batu Caves, 68100	+601136100726
 3 Kai Auto Trading	18756	28751	87	58	0	78 Jalan Sri Ehsan 4, Kepong, 52100	+60126651232
-7-Eleven Jalan Miri, Taman Beringin	47911	22217	45	58	0	Batu	+60362579176
+7-Eleven Jalan Miri, Taman Beringin	47911	22217	45	0	0	Batu	+60362579176
 8print Sdn Bhd	23700	31291	149	58	0	9 Jalan 11, Batu, 52100	+60176136376
 8trium	6109	39075	72	58	0	Jalan Cempaka SD 12/5, Kepong, 52200	+60362798000
 99 Residence KL North	50882	15726	243	58	1	123, jalan wahyu, Batu, 40400	+60123262663
@@ -14280,7 +14280,7 @@ HSR GROUP	46751	59250	243	58	0	B1-3-3, 1, Jln Dutamas 1, Batu, 50480	+6036207877
 HWA's Shrimp	16230	21790	390	58	0	1610A, JALAN E3/6, Kepong, 52100	+60123179008
 Haizan Choo & Co	1814	63396	342	58	0	23 Jalan PJU 8/7, Petaling Jaya, 47820	+60163177806
 Henry Machinery Marketing	16628	21761	71	58	0	547-541, Jalan E 3/7, Kepong, 52100	+60362724099
-Hentian Shell MRR2	11713	33032	388	58	0	Gombak, Kuala Lumpur, Petaling Jaya	
+Hentian Shell MRR2	11713	33032	388	0	0	Gombak, Kuala Lumpur, Petaling Jaya	
 HiCharm Technology Sdn Bhd	23700	31508	438	58	0	3 Jalan 11, Batu, 52100	+60362618282
 Hing Lai Trading	36630	245	116	58	0	11 Jalan 2/3A, Batu Caves, 68100	+60122609328
 Honey Bee Cafe 小蜜蜂	37199	29481	28	58	0	11 Jalan Rimbunan Raya 1, Batu, 52100	+60123101515
@@ -14378,7 +14378,7 @@ Ryu LK auto enterprise	20815	20095	87	58	0	5 Jalan 6, Batu, 52100	+60169032352
 SBH Electrical-M SDN BHD	29047	27295	144	58	0	7 Jalan Kenari 7, Puchong, 47170	
 SK Magic Balok	27670	27231	12	58	0	1 Jalan Metro Prima, Batu, 52100	+60183230119
 SK Magic Kepong	25776	27040	12	58	0	1 Jalan Metro Prima, Batu, 52100	+60199241755
-SMK路边云吞面	40527	19892	11	58	0	Batu	
+SMK路边云吞面	40527	19892	11	0	0	Batu	
 SPBT SMKTE	15957	22045	50	58	0	SMK Taman Ehsan, Kepong, 52100	+60362762618
 SZ Design Headquarter(HQ)	51803	20197	545	58	0	B-1-5, Menara KIP, Jalan Seri Utara 1, Off, Jalan Ipoh, Batu, 52100	+60132020912
 Sai Vaanis	52451	3294	239	58	0	1, Jalan 16, Batu Caves, 68100	+60361277140
@@ -14408,8 +14408,8 @@ Steamboat King	60148	51637	2	58	0	485 Jalan Ipoh, Bandar Kuala Lumpur, 51100	+60
 Sublimation center	28569	29032	135	58	0	1 Jalan AWF 3A, Ampang, 68000	+601115435323
 SuccessConcepts.biz	43577	56112	341	58	0	1 Jalan Solaris, Batu, 50480	+60362040113
 Super Fast Clean	26208	21541	100	58	0	KEPONG KEPONG KEPONG, No.17GF, Jalan Daya 14, 52100	+601126113831
-Surau Al-Ibtida'iah Kg Bendahara	57924	7792	36	58	0	Batu Caves, 68100	
-Surau Al-Ikhwan	43167	10715	36	58	0	Batu	
+Surau Al-Ibtida'iah Kg Bendahara	57924	7792	36	0	0	Batu Caves, 68100	
+Surau Al-Ikhwan	43167	10715	36	0	0	Batu	
 Surau Nurhidayah KMF Rasmi	24849	15182	36	58	0	9826 Jalan 2/1, Batu, 52100	+60123207542
 Suria Sunshade Sdn. Bhd.	37193	3183	135	58	0	No. 20, Jalan PS 9, Batu Caves, 68100	+60361388666
 Sutera Bridal Beauty & Makeup	62424	54244	224	58	0	1st Floor, 41-1, Jalan Supiah Pillay, Bandar Kuala Lumpur, 51200	+60162574709
@@ -14425,7 +14425,7 @@ Theyansbeauty	25196	47151	224	58	0	2 Jalan Intisari Perdana, Batu, 52200	+601133
 Tmn. Sri Kuching	52218	40075	64	58	0	5 Jalan Selingsing, Batu, 51200	
 Torco Advanced Lubricants- Malaysia	10092	35638	87	58	0	No 8,Jalan Gangsa SD5/3E,Sri Damansara, Petaling Jaya, 52200	+60123034378
 Toys Box Marketing	56746	46744	356	58	0	23, Jalan Segambut Pusat, Batu, 51200	+60362590271
-True Jesus Church Kepong	33530	27874	145	58	0	Batu	
+True Jesus Church Kepong	33530	27874	145	0	0	Batu	
 U Mobile by Star Hill	33285	28454	53	58	0	62 Jalan Ambong Kiri 1, Batu, 52100	+60126033138
 Uek Malaysia	32773	24464	386	58	0	68-2 JALAN METRO PERDANA TIMUR 10, OFF, Jln Kepong, Batu, 52100	+60102369220
 Unity Hall at Aihmsa Multipurpose Hall	53623	14121	129	58	0	20 Jalan Medan Selayang 1, Batu Caves, 68100	+60132253566
@@ -14582,7 +14582,7 @@ OS Home	11844	40622	243	57	0	3 Jalan Bangsar, Bandar Kuala Lumpur, 59200	+601268
 Onn & Chia Marketing	55301	47135	87	57	0	No. 17 & 19, Jalan 3/57b, Batu, 51200	+60362529328
 PPMD Gemilang 翰嶠教育中心 Jalan Ipoh	57537	38581	50	57	0	2 Jalan Ipoh, Bandar Kuala Lumpur, 50400	+60167184925
 Pajak Gadai Garisan Selayang	37649	4910	361	57	0	B-G-9, Emerald Avenue, Jalan PS 11, Batu Caves, 68100	+60361278698
-Pasar Seloka Raya	48127	59003	252	57	0	Batu	
+Pasar Seloka Raya	48127	59003	252	0	0	Batu	
 Perniagaan Logam PLS	10643	29338	71	57	0	Jalan Desa 1/1, Kepong, 52100	+60362779019
 Perniagaan Tembikar Selayang Emas	50386	1801	13	57	0	B-G-30,SELAYANG CENTRE POINT, Jalan 19a, Batu Caves, 68100	+60176961586
 Persatuan PPR Beringin,Jinjang Utara	47616	22618	98	57	0	Ppr Beringin, Jalan Miri Off , 52100 Jinjang Utara, Batu, 51100	+601127196685
@@ -14594,7 +14594,7 @@ Polyclinic And Surgery Foo	10592	28874	159	57	0	1-35, Jalan Desa 1/3, Kepong, 52
 Printing tshirt sulam cenderahati	33359	26571	239	57	0	3 Jalan Metro Perdana, Batu, 52100	+60132089500
 Printing-Idea Cahaya	44970	43268	222	57	0	10 Jalan Keramat, Bandar Kuala Lumpur, 54000	+60182516064
 Pro-nes Skin Beauty	27630	26213	224	57	0	26-1 jalan rimbunam jaya ,laman rimbunam \n521000 kepong kuala lumpur\n	+60162228752
-Proeyes Studio 1 Mont Kiara	38001	63561	258	57	0	Kuala Lumpur	
+Proeyes Studio 1 Mont Kiara	38001	63561	258	0	0	Kuala Lumpur	
 RFF Sdn Bhd	26629	21189	45	57	0	No 5&7, Jalan Daya 11, Taman Daya, Batu, 52100	+60143444933
 RT Groups	25650	47388	6	57	0	Taman Industri, 48000 Rawang, Selangor, Batu	+60327106695
 Reborn Express Auto Parts Trading	60894	12401	87	57	0	12, Lorong Perusahaan 3, Batu Caves, 68100	+60122029296
@@ -14616,7 +14616,7 @@ Soon Huat Car Service	33809	24472	150	57	0	No.26, Jalan Metro Perdana Timur 10, 
 Space Art Drawing & Art HQ	29730	46082	535	57	0	First Floor, 1, Jalan Seri Bintang 2, Batu, 52100	+60193661119
 Specialist clinic level 4@Hospital Selayang	31630	7905	275	57	0	Lebuhraya Selayang Kepong, Batu Caves	
 Stahls’ Malaysia	30561	41373	262	57	0	2 Jalan Helang Bukit, Batu, 52100	
-Stesen KTM Kampar	63715	64850	4	57	0	Stesen KTM Kampar, Bandar Kuala Lumpur	
+Stesen KTM Kampar	63715	64850	4	0	0	Stesen KTM Kampar, Bandar Kuala Lumpur	
 Success Concepts Life Planners	43577	56112	341	57	0	J-06-01 Block J, Jalan Solaris, Batu, 50480	+60186880128
 Suhaila Motorsports	52400	11545	61	57	0	312 Jalan Sungai Besi, Bandar Kuala Lumpur, 57100	+60183753788
 Suhufi Trading	45801	4120	13	57	0	Wisma Yap Tieh, Pasar  Borong NSK, Batu Caves, 68100	+60182053002
@@ -14625,7 +14625,7 @@ Syam and Co.	43457	55129	355	57	0	Block L, Level 5, 3A, Jalan Solaris, Batu, 504
 TL Shoes Trading	64261	54794	289	57	0	337, Jln Sultan Azlan Shah, Bandar Kuala Lumpur, 52100	+60193766668
 TLY Stainless Steel Works	17874	27983	522	57	0	19, Jalan Sri Ehsan 1, Kepong, 52100	+60123167372
 Taman Kok Lian Home Care	54585	35727	314	57	0	5 Jalan Padang Rengas, Batu, 51200	+60122968009
-Tandas Petronas (Bilik No 1)	53657	9053	98	57	0	Kuala Lumpur	
+Tandas Petronas (Bilik No 1)	53657	9053	98	0	0	Kuala Lumpur	
 TeamMathics Kepong	22340	42000	287	57	0	27, 1st Floor, Jln 5/62a, Batu, 52200	+60192703665
 Tearoomkl	23085	27744	242	57	0	4 Jalan Kepong, Batu, 52100	+60362631058
 The Butcher Shop	47462	4445	6	57	0	1 Jalan Selayang Segar 1, Batu Caves, 68100	+60133699664
@@ -14667,7 +14667,7 @@ Acp awning kuala Selangor	25924	26952	71	56	0	Jalan Sungai buloh  47000 Kuala Lu
 Acwe Consulting Engineers	3828	41776	233	56	0	22-G, Jalan Cempaka SD 12/2, Petaling Jaya, 52200	+60362749398
 Adib Ct Burger	34952	25891	203	56	0	5 Jalan Rimbun Melor 5, Batu, 52100	+60175500629
 Ahti Enterprise	36238	2795	477	56	0	10, Jalan PS 8/1, Batu Caves, 68100	+60361368050
-Air Terjun F.R.I.M	18005	9050	103	56	0	Selayang, Kepong	
+Air Terjun F.R.I.M	18005	9050	103	0	0	Selayang, Kepong	
 Alee 88 Enterprise	32893	26847	135	56	0	3 Jalan Metro Perdana 7, Batu, 52100	+60123281688
 Alisan Golden Coach & Travel Sdn Bhd/ New Alisan Golden Coach Express& Tour	21504	30304	4	56	0	17 Jalan Kepong, Batu, 52100	+60122806663
 Aljazeerarestaurantdp مطعم الجزيرة	3305	62986	75	56	0	18 Jalan PJU 8/5E, Petaling Jaya, 47820	+60374944220
@@ -14724,7 +14724,7 @@ INFO Unimaiwp	52804	11328	6	56	0	31 Jalan Batu Caves, 68100	+60125704997
 Ian Intellectual Property	25122	46987	342	56	0	Block A-3, 5, Batu, 52200	+60327004993
 Inazma Garage Autoparts 2	15946	22045	87	56	0	Taman ehsan 8487, Kepong, 52100	+60125789321
 Inzz Sdn Bhd	2315	35546	222	56	0	No. 135, Jalan Kip 8, Taman Perindustrial Kip, Kepong, 52200	+60123515889
-JULIE VILLA PLAZA DAMAS SUITES RESIDENCES KUALA LUMPUR - Superior Studio	41249	65211	70	56	0	Batu	+60126024673
+JULIE VILLA PLAZA DAMAS SUITES RESIDENCES KUALA LUMPUR - Superior Studio	41249	65211	70	0	0	Batu	+60126024673
 JZ Oriental Delight Sdn Bhd	35845	33533	135	56	0	28, Jalan 12/32b, Batu, 52000	+60362418840
 JimatGo	23574	42486	150	56	0	3 Jalan 4/62A, Batu, 52200	+601136044399
 Jounique Studio Makeup & Beauty	34588	28025	224	56	0	132, Jalan Rimbunan Raya, Laman Rimbunan, Kepong, Batu, 52100	+60126325286
@@ -14763,7 +14763,7 @@ Mahkota Club Cheras	26418	22823	129	56	0	1-1, Jalan Temenggung Seksyen 9, Bandar
 Makeover Paris Malaysia	48622	33880	96	56	0	21 Jalan PJU 8/5A, Petaling Jaya, 47820	+60127174934
 Malaysia Printers Association	25656	27146	98	56	0	7, Jln Silang, Batu, 52000	+60362512187
 Marhaba Restaurant	48441	59317	75	56	0	Solaris Dutamas,No 1 Jalan Dutamas, Batu, 50480	+60362078222
-Masjid Kayu Sri Damansara	20872	30319	36	56	0	Kepong	
+Masjid Kayu Sri Damansara	20872	30319	36	0	0	Kepong	
 Maths Lab Tuition Centre	4539	48923	287	56	0	15-3, Jalan Damar SD 15/1, Petaling Jaya, 52200	+60169758829
 Matis Zahra	33689	29544	11	56	0	14 Jalan Sibu 8, Batu, 68100	+60199786914
 Matis Zahra	51126	29260	11	56	0	14 Jalan Sibu 8, Batu, 68100	+60199786914
@@ -14787,7 +14787,7 @@ Newage Marketing Sdn. Bhd.	45425	23906	71	56	0	1700, Jalan Tebing Timor, Batu, 5
 Nezod Pools Products Sdn Bhd | Best Price Guaranteed | Pool Repair With Warranty	20883	43112	516	56	0	72, Jln 8/62a, Batu, 52200	+601126718988
 Onexox 5G WiFi Home - Free Apps Topup Komisen Tinggi	31590	9476	452	56	0	Jalan SU 10 Taman Selayang Utama, Batu Caves, 68100	+60103358957
 Only Laser	25327	46897	224	56	0	Unit D-G-8, Perdana, Plaza Arkadia, 3, Jalan Intisari, Batu, 52200	+60184090037
-Pasar Ramadhan Bdr Sri Damansara	1029	43625	16	56	0	Petaling Jaya	
+Pasar Ramadhan Bdr Sri Damansara	1029	43625	16	0	0	Petaling Jaya	
 Pasar Segar Sabena	47519	3612	13	56	0	Lot 291, Jalan Besar, Batu Caves, 68100	+60173099518
 Percetakan Soon Lee Heng	50534	3580	222	56	0	15, Jalan Besar, Selayang Baru, 68100, Batu Caves, Selangor	+60361385672
 Percetakan Sri Raya	3106	36082	124	56	0	82 & 83, Jalan Kip 9, Kepong, 52200	+60367348272
@@ -14822,7 +14822,7 @@ Scape A1 Academy	62247	44904	51	56	0	39, Lengkungan Vethavanam, Bandar Kuala Lum
 Seal-Pac Enterprise	27551	25295	87	56	0	99, Jalan Metro Perdana Barat 12 Kaw. Perindustrian Sri Edaran, Kepong, Batu, 52100	+60362588899
 Sekolah Menengah Kebangsaan Segambut	49373	47118	50	56	0	Jalan Segambut, Segambut, Batu, 51200	+60362570950
 Selayang Bowl	31783	10070	368	56	0	Selayang Mall, 06B-08A, Jalan SU 9, Batu Caves, 68100	+60166127098
-Selayang baru	50886	376	74	56	0	Batu Caves	+60136380461
+Selayang baru	50886	376	74	0	0	Batu Caves	+60136380461
 Serenity Hair & Nails Salon	58971	45906	224	56	0	Lot 1-45, Mutiara Complex, Batu complex business, 51200	+60182119717
 Shan Li 山里有居	19882	44912	70	56	0	Lot 32, ladang bukit lagong, Batu Caves, 48050	+60122999338
 Sheng Wai Dragon and Lion Dance	14017	26774	72	56	0	2A, Jalan 6, Perindustrian Ehsan Jaya, Kepong, 52100	+60106616888
@@ -14842,13 +14842,13 @@ TNT Car Auto Parts	38081	31658	87	56	0	16, Jalan Kepong Usaha, Batu, 52100	+6017
 Taman Bukit Maluri Community Hall	23062	34212	64	56	0	49, Jalan Burung Cenuk, Batu, 52100	
 Taska Lolipop	31505	33644	50	56	0	1, Jln Bidara 46, Batu, 52100	+60132506838
 Tectona Furniture HQ	63305	60070	86	56	0	No.11 Jalan Kuching, Bandar Kuala Lumpur, 51200	+60135030680
-Terminal bas temerloh	55847	12085	388	56	0	Kuala Lumpur	
+Terminal bas temerloh	55847	12085	388	0	0	Kuala Lumpur	
 The Battery Shop	32773	63007	150	56	0	1 Jalan Kiara, Batu, 50480	+601800180010
 The Chambers of Queenie Hoh Li Chian	41091	64508	272	56	0	P-2, 16, Jalan Sri Hartamas 1, Batu, 50480	+60328567676
 The Milestone Academy	2912	60788	605	56	0	C103A, Perdana Exclusive Condo, Jalan PJU 8/1, Petaling Jaya, 47820	+60173366757
 The Smile Bar	37336	61206	1115	56	0	LG 1-10 Arcoris, Jalan Kiara, Batu, 50480	+60105959999
 Tip Express	58857	50484	244	56	0	Jalan Kasipillay Off Jalan Ipoh, Bandar Kuala Lumpur, 51200	+6287783900452
-Tmn Wilayah, KL (near Pasar Borong, Selayang)	45818	7916	64	56	0	Batu Caves	
+Tmn Wilayah, KL (near Pasar Borong, Selayang)	45818	7916	64	0	0	Batu Caves	
 Top One Academy - Cambridge	7025	49147	50	56	0	17 Jalan Damar SD 15/1, Petaling Jaya, 52200	+601131411415
 Top Secret Studio Malaysia	37928	62563	619	56	0	Jalan Kiara, Kuala Lumpur, 50480	+60364113913
 Topman	8726	39873	239	56	0	C52 & 53, Petaling Jaya, 50088	+60320780661
@@ -14874,7 +14874,7 @@ Zeck barbershop	26578	25734	110	56	0	Jalan Silang, Batu, 52100	+60129237433
 娘惹卷卷蛋糕屋 Yy Nyonya Cake House	36147	8064	68	56	0	56987, Jalan SJ 4, Batu Caves, 68100	+60196157682
 客家人My Hakka Private Kitchen	37837	45666	11	56	0	No 70, Jalan Batu7 1/2, Kepong 52100  Kuala lumpur\n	+60178463780
 客家酿豆腐	43491	24970	11	56	0	2167, Jalan Tebing Selatan, Batu, 52000	+60166609884
-帝沙Pasar	22305	24600	664	56	0	Kepong	
+帝沙Pasar	22305	24600	664	0	0	Kepong	
 康轩保健足疗坊 Pusat Refleksologi Health Excel	20963	41224	23	56	0	31 Jalan 3/62A, Batu, 52200	+60362742228
 甲洞好吃小炒麵家	33422	29685	6	56	0	15 Jalan Ambong, Batu, 52100	+60166622907
 礼物城 LWC Mall	40209	8923	228	56	0	5 Jalan Indah 4, Batu Caves, 68100	+60177965119
@@ -14922,7 +14922,7 @@ De Malaysian Concept - KL Sdn Bhd	22545	29424	135	55	0	No 3, Jalan 5/32A, Off Ba
 Demaree Nails & Lashes	11007	61249	224	55	0	C-07-03, Colonial loft Empire city, Empire City @ Damansara, Jalan PJU 8/3a, Petaling Jaya, 47820	+60146665699
 Desa Mentari Shop Lot	62242	59451	243	55	0	Jalan Kuching, 51200 Kuala Lumpur, Malaysia, Bandar Kuala Lumpur	+60182271799
 Destino Caffe	7964	62334	2	55	0	G11, Empire Damansra, Heritage Lane, Jaan PJU8/8, Damansara Perdana, Petaling Jaya, 47820	+60377321626
-Dewan Kolej Unikop	52389	37090	72	55	0	Batu	
+Dewan Kolej Unikop	52389	37090	72	0	0	Batu	
 Dim Sum Halal & Pau	45574	1612	138	55	0	55 Jalan Indah 9, Batu Caves, 68100	+60133517989
 Donaldson filter	27676	23942	419	55	0	49 Jalan Metro Perdana Barat 12, Batu, 52100	+60192220309
 Dr. Lale Merlet Clinical Psychologist and Psychotherapist	35185	61207	795	55	0	Global Doctors Hospital, 18, Jln Kiara 3, Batu, 50480	+60178718121
@@ -14993,7 +14993,7 @@ MRSS Beauty & Wellness	36107	29283	224	55	0	61-1, Jln Rimbunan Raya 1, Batu, 521
 Maju Jaya Stainless Steel Works 繁荣白钢工程	10757	33360	6	55	0	233/29 pns industri,taman sri damansara, Petaling Jaya, 52200	
 Makcik Mimi Guesthouse	47513	2425	1	55	0	15 Jalan Indah, Batu Caves, 68100	+60193107973
 Maryam Nakhaee - آرایشگر حرفه ای مالزی	43525	56176	224	55	0	Kiaraville, Blonde Studio, B-B2-3, 2, Changkat Duta Kiara, Mont Kiara, 50480 Kuala Lumpur, Batu	+60176223432
-Masjid Tengku Abu Bakar	56632	12239	36	55	0	Batu Caves	
+Masjid Tengku Abu Bakar	56632	12239	36	0	0	Batu Caves	
 Masnies Stitches Boutique Spa	43201	46851	23	55	0	4 Jalan Kelapa Muda, Batu, 51200	+60166220769
 Medan Putra Business Centre	10985	26471	72	55	0	31-2-2, Jalan 3/62D, Bandar Manjalara, Kepong, 52200	+60362803142
 Mediqclinics KL City Clinic	55369	1525	188	55	0	NO 370D&E, Jalan Laksamana, Batu Caves, 68100	+60193430048
@@ -15010,18 +15010,18 @@ NGE Machinery & Services Sdn. Bhd	62168	11575	136	55	0	No. 3, Jalan Sbc 7, Taman
 OCA Household Specialist	35612	7	360	55	0	Kompleks Selayang, Lot 22A&M and 23A&M, Batu 8 1/2, Jalan Ipoh, Batu Caves, 68100	+60124941618
 Obp Lubetech Sdn Bhd	39008	34429	124	55	0	15, Jalan 4/32a, Batu, 52000	+60362511133
 Open Heavens International Christian Ministries	36710	29581	90	55	0	31 Jalan Rimbunan Raya 1, Batu, 52100	+60123033721
-P/E Balai Polis Jinjang Kuala Lumpur	43093	27675	243	55	0	Batu	
+P/E Balai Polis Jinjang Kuala Lumpur	43093	27675	243	0	0	Batu	
 PASTI AL-Furqan	60791	110	50	55	0	Jalan nakhoda kiri, Batu Caves, 68100	+60136689744
 PASTI AL-Furqan	64694	780	50	55	0	Jalan nakhoda kiri, Batu Caves, 68100	+60136689744
-PMU TNB Segambut	42660	46365	243	55	0	Segambut, Batu	
+PMU TNB Segambut	42660	46365	243	0	0	Segambut, Batu	
 Padang SMK St John	34064	29189	458	55	0	Jalan Bukit Nanas, Batu	
 Parcon Timbered	36169	33000	4	55	0	No 21 Jalan 12/32B TSI Business Industrial Park Batu 6 1/2 Off Jalan Kepong, 52000	+601300880803
 Pasaraya Okay	45755	4220	13	55	0	NO 1A, LOT 4887, BT 7 3/4, JLN IPOH, SELAYANG, Batu Caves, 68100	+60361203067
 Patin Tempoyak Ibunda	15001	22769	2	55	0	1, Jalan E3/12, Kepong, 52100	+60197779467
 Pecca Leather Sdn. Bhd.	14341	24980	45	55	0	Jalan E 1/2, Batu, 52100	+60362765618
-Pejabat Pos Tesco	38257	47209	82	55	0	Bandar manjalara, Batu	
+Pejabat Pos Tesco	38257	47209	82	0	0	Bandar manjalara, Batu	
 Perabot Yu Yu	43400	7825	86	55	0	18 Jalan 11/2A, Batu, 68100	+60175008226
-Perah Camp	18204	13963	375	55	0	Kepong	
+Perah Camp	18204	13963	375	0	0	Kepong	
 Perfect Companion	37512	62928	273	55	0	Ste E-12-19, Plaza Mont Kiara, 2, Jalan Kiara, Batu, 50480	+60362035896
 Pertubuhan Amal Rawatan Kanser Cina & Barat Malaysia	30827	26614	16	55	0	3 Jalan Metro Perdana 7, Batu, 52100	+60361792622
 Pesuruhjaya Sumpah Kuala Lumpur (Bukit Tunku)	61525	65216	272	55	0	Chambers Twenty-Five, 25, Jalan Tunku, Bandar Kuala Lumpur, 50480	+601169689055
@@ -15074,15 +15074,15 @@ SportsGenz	30344	46011	109	55	0	Jalan Sri Bintang, Batu, 52100	+60172824611
 Sporty Unicorn Care Centre a.k.a Lip Kah Consultancy & Services	29792	42359	287	55	0	1 Jalan Lang Hitam 5, Batu, 52100	+60176224668
 Sri Saheb Production Sdn Bhd	48093	38938	791	55	0	17/42 Taman Lawa Off Jalan Kuching, Batu, 52100	
 Star Icon Auto Marketing	41483	32599	87	55	0	28, Jalan 10/32, Batu, 52000	+60162337713
-Stesen Bas Mutiara Complex	59267	45501	388	55	0	Mutiara, Batu	
+Stesen Bas Mutiara Complex	59267	45501	388	0	0	Mutiara, Batu	
 Stickerworks Sdn Bhd	4073	62414	463	55	0	7 Jalan PJU 8/5I, Petaling Jaya, 47820	+60377315431
 Summer Kool Tinting	20394	30032	157	55	0	28 Jalan Puncak Kiara 1, Kuala Lumpur, 50480	+60186612263
 Super Star Thousand Smile	62020	11722	87	55	0	15G & 17G, Jalan SBC 2, Taman Sri Batu Caves, 68100	+60361892752
-Surau taman beringin	51677	21672	145	55	0	Batu, 52000	
+Surau taman beringin	51677	21672	145	0	0	Batu, 52000	
 Swissline Kepong Baru	34537	30485	224	55	0	No G 27 jalan vista mutiara 1,first residence, Batu, 52100	+60122121587
 TNB PENCAWANG PEMBAHAGIAN UTAMA 33 kV ISTANA NEGARA, KUALA LUMPUR	46125	64764	243	55	0	Jalan Duta, Batu	
 Tadika Pintar Khaliph Selayang Baru	60416	11829	106	55	0	10-2,Jln BCU 1, Taman Perindustrian Batu caves Utara, 68100	+60149311514
-Taman Batu Muda, jalan 2/10b	59272	18537	64	55	0	Batu	
+Taman Batu Muda, jalan 2/10b	59272	18537	64	0	0	Batu	
 Team Matsumoto	46245	20175	299	55	0	2 Jalan Jinjang Setia, Batu, 52000	+60126646275
 Techkon Machinery Sdn. Bhd	38314	45374	72	55	0	No. 38-1, Jalan 6/38D, Taman Sri Sinar, Batu, 51200	+60362778998
 Tenggara Global Marketing	41716	64772	188	55	0	No. 60, 3rd Floor, Plaza Damas, Jalan Sri Hartamas 1, Kuala Lumpur, 50480	+60362035831
@@ -15150,7 +15150,7 @@ Barber Shop & Hair Dressing • Plaza Damas	41892	64086	110	54	0	Plaza Damas, Bl
 Batu Caves Sea Fresh Food	59147	18012	55	54	0	22, Jalan 2/10b, Batu, 68100	+60361889989
 Best Mastery	10974	39885	45	54	0	B-7-3, Block B Ativo Plaza, Jalan PJU 9/1 Damansara Avenue, Petaling Jaya, 52200	+601139965225
 Birchcom Construction Sdn Bhd	31783	7019	156	54	0	48s Jalan Bidara 2/5, Batu Caves, 68100	+60361201227
-Bluecube Publika	47513	59326	135	54	0	Batu	
+Bluecube Publika	47513	59326	135	0	0	Batu	
 Body & Fitness	30896	27444	49	54	0	Block A, 2nd Floor, No. 14 & 16, Vista Magna, Jalan Prima, Metro Prima, Batu, 52100	+60362588108
 Bridgenet Solutions Sdn. Bhd	38303	61467	259	54	0	Kompleks 1 Mont Kiara, Unit 10-5, No. 1, Jalan Kiara, Batu, 50480	+60364110338
 Car Lovers Washing Centre	22579	27030	404	54	0	1, Jalan 53, Desa Jaya Kepong, 52100 selangor	+601128925436
@@ -15197,10 +15197,10 @@ Impiana Land And Development	53839	13823	243	54	0	East Wing, Wisma Rohas Perkasa
 Inaka sushi	23085	41808	175	54	0	wilayah Persekutuan, Lot 44681, Jalan 7/62a, Batu, 52200	+60148499927
 Ins. Legend Corporation Sdn Bhd	37131	30574	270	54	0	11 Jalan Kepong Baru, Batu, 52000	+60362592999
 Jacob Singing World	30890	26704	266	54	0	43-3-C, Jalan Metro Perdana 7, Batu, 52100	+60173656238
-Jalan Kapit Jinjang Utara Temple	46256	19840	90	54	0	Batu	
+Jalan Kapit Jinjang Utara Temple	46256	19840	90	0	0	Batu	
 Jesus My Rock Church	5001	49160	145	54	0	Petaling Jaya	
 Jimmy’s barbershop	54294	33166	110	54	0	Batu 8, Kampung Sungai Chinchin, Jalan Gombak, 54200	+60192227325
-Jln Ipoh Kari Mee	62168	53860	64	54	0	Bandar Kuala Lumpur, 51200	
+Jln Ipoh Kari Mee	62168	53860	64	0	0	Bandar Kuala Lumpur, 51200	
 Joweld Iron Work	47462	43929	522	54	0	34, Jalan Santan, Batu, 51200	+60148191985
 Juneny Bak Brun	31317	32042	2	54	0	Jalan antoi,kepong Baru,52100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur	+60166145896
 KL Selangor Paper Recycle recycling 回收废纸服务	30247	35245	505	54	0	2 Jalan Helang Hindik, Batu, 52100	+60163219677
@@ -15300,7 +15300,7 @@ Sri Saga Children's World	9687	46280	50	54	0	1 Jalan Saga SD 8/5, Petaling Jaya,
 Star Bistro	36738	63464	32	54	0	7-1-1 Cafeteria,Kiaramas Sutera Condominium,Jalan Desa Kiara,Mont Kiara 50480, Batu	+60172034288
 Streats Cafe	6155	39116	28	54	0	5 Jalan Cempaka Sd 12/5, Pju 9, Kepong, 52200	+60362870888
 Sung Fung Meng Cantonese Opera	31903	35638	633	54	0	No. 53, Lorong Bangau 1, Batu, 51200	+60129723763
-Surau Al Imam As Syafie PSB	55307	4677	90	54	0	Pangsapuri Sri Batu, Batu Caves	
+Surau Al Imam As Syafie PSB	55307	4677	90	0	0	Pangsapuri Sri Batu, Batu Caves	
 Surau an-Nur	61132	50611	36	54	0	4 Jalan Merak, Bandar Kuala Lumpur, 51100	
 Surmount Property Group	22909	40906	243	54	0	No2 Level 9 Wisma Menjalara Jalan 7a/62a, Batu, 52200	+60126033126
 TF Auto Parts Supply	9995	48132	135	54	0	13, Jalan Usahawan 2/1, 47000 Sungai Buloh, Selangor	+60182277702
@@ -15433,7 +15433,7 @@ Hok Li Hing Hardware Sdn Bhd	31112	6466	45	53	0	20 Jalan Bidara 2/1, Batu Caves,
 Hom Design Service - Stone Expert 石材专家	50170	3710	475	53	0	2 Jalan 3, Batu Caves, 68100	+60179494373
 Hong Adv	32261	26601	45	53	0	No.53, Jln Metro Perdana Barat 12, Kepong, 52100	+60362531133
 Hui Hui 烘焙厨艺教室 Baking Class	7452	27886	50	53	0	B-5-25 ATIVO PLAZA DAMANSARA AVENUE JLN PJU 9/1, BANDAR SRI DAMANSARA,52200 KUALA LUMPUR, Kepong	+60176344613
-ICL - Makmal Invasif Kardiologi Hospital Serdang	40692	40567	159	53	0	Batu	
+ICL - Makmal Invasif Kardiologi Hospital Serdang	40692	40567	159	0	0	Batu	
 ILHAM Durian Stall	32841	10296	74	53	0	Jalan SU 11, Batu Caves, 68100	+60142359617
 IOLS' CAFE	60723	10223	28	53	0	surau al abror,taman selayang, Batu Caves, 68100	+60102861386
 ITRD Motorcraft	49612	47654	135	53	0	NO 27 JALAN TIB 1/21, TAMAN INDUSTRI BOLTON, Batu	
@@ -15469,12 +15469,12 @@ MG Lactation Specialist	31744	24060	710	53	0	1-12, Fortune Perdana Jalan Metro P
 MRC JSP Jalan Ipoh 怡保路读书乐	58060	40268	287	53	0	5 Jalan Ipoh, Batu, 51200	+60167184925
 Maahad Tahfiz Yaakubiah	55676	27	50	53	0	12, Jalan Nakhoda Kiri, Batu Caves, 68100	+60123777824
 Madam Aireen Food	34230	30290	2	53	0	1 Jalan Bubut, Batu, 52100	+60102007553
-Mahkamah Rayuan Kuasa-Kuasa Khas	51717	55296	345	53	0	Makamah, Batu	
+Mahkamah Rayuan Kuasa-Kuasa Khas	51717	55296	345	0	0	Makamah, Batu	
 Majlis Belia Kawasan Segambut	44646	47415	133	53	0	menara tkss, jalan segambut, Batu, 51200	+60133563986
 Makkal Osai	58874	49566	415	53	0	19 Jalan Murai, Batu, 51200	+60362505689
 Malaysian Hindu Youth Council	62002	11295	16	53	0	5-2A, Jalan SBC 1 , Taman Seri Batu Caves, 68100	
 Malsic Technology Sdn. Bhd.	33257	25448	262	53	0	46, Jalan Metro Perdana Timur 8, Batu, 52100	+60106050101
-Mamak Caltex	23330	27918	60	53	0	Kepong	
+Mamak Caltex	23330	27918	60	0	0	Kepong	
 Manggung Samudera SDN BHD	56769	50992	45	53	0	163 Lorong Segambut Dalam, Batu, 51200	+60149398508
 Marinex Global Seafood Sdn Bhd	59704	19784	55	53	0	Selangor MY, 67, Jalan 5/10b, Batu, 68100	+60182541491
 Master Siang Noodle House	22181	42234	6	53	0	96 Jalan 8/62A, Batu, 52200	+60146169482
@@ -15501,8 +15501,8 @@ Om Sri Jada Jada 18 Jada Maha Muniswaran	56655	52246	264	53	0	Jalan Segambut, Ba
 One Depot Distributors	9449	36335	360	53	0	24, Jalan Gangsa SD 5/3g, Petaling Jaya, 52200	+60173372425
 PTWO Marketing Sdn Bhd	32483	12506	945	53	0	27 Jalan SU 9, Batu Caves, 68100	+60122041155
 Pakar Gearbox Batu Caves	65518	11736	150	53	0	Jalan Sri Batu Caves, 68100	+60132733077
-Pasar Malam Kg Penchala	22317	57175	252	53	0	Batu	
-Pasar Ramadhan Taman Ehsan	21094	23161	147	53	0	Kepong	
+Pasar Malam Kg Penchala	22317	57175	252	0	0	Batu	
+Pasar Ramadhan Taman Ehsan	21094	23161	147	0	0	Kepong	
 Passion Hot Bun	29843	46536	68	53	0	jalan burung garuda, taman bukit maluri 52100,kepong, Batu	+60122629912
 Payot Bandar Sri Damansara Nature Care Solution	5046	40906	224	53	0	Wisma K.S.C.H, No. 1-2, No. 3, Jalan Cempaka SD 12/1A Bandar Sri Damansara, PJU 9, Selangor, Petaling Jaya, 52200	+60162559989
 Perkasa International Sdn Bhd	43861	55502	199	53	0	J Music House, 2 Jalan Solaris 4, Batu, 50480	+60177151565
@@ -15526,13 +15526,13 @@ Relaxing Car Wash	3527	62963	274	53	0	12 Jalan PJU 8/5E, Petaling Jaya, 47820	+6
 Royal Toys World	58561	5969	356	53	0	08-01, Residensi Amara, Jln Raintree Utama, Batu Caves, 68100	+60137927229
 Russ Consulting Sdn Bhd	35202	65442	936	53	0	No. 26-3, Jalan 28/70A, Desa Sri Hartamas, Kuala Lumpur, 50450	+60323000795
 Ruzz Gahara	41346	64980	239	53	0	B-i-16, Batu, 50480	+60326300036
-S.b Tung Yik Sdn Bhd	56262	36285	135	53	0	Batu	
+S.b Tung Yik Sdn Bhd	56262	36285	135	0	0	Batu	
 SC Lighting	35049	6909	358	53	0	Lot S2.71, 2nd Floor, Selayang Capitol Shopping Complex, Batu Caves, 68100	+60361311180
 SHAM BABA	60250	61783	152	53	0	jalan 1 taman len sen, Bandar Kuala Lumpur, 56000	+60192653619
 SUPER Finger FAST Center	17476	43151	50	53	0	20 Jalan Manja 4, Batu, 52200	+60126508637
 Sam Kee Ulu Yam Mee Restaurant	33724	26684	11	53	0	No. 45, Jalan Metro Perdana Timur 3, Batu, 52100	+60122727118
 Saudagar Mimpi	20076	24151	239	53	0	21 Jalan 20, Kepong, 52100	+60166774724
-Sayur Anak Sekolah	49982	966	135	53	0	Batu Caves, 68100	+60182014594
+Sayur Anak Sekolah	49982	966	135	0	0	Batu Caves, 68100	+60182014594
 Scalescape (M) Sdn Bhd	16526	43372	135	53	0	Al Taxation Services Sdn Bhd, 7 Jalan Medan Putra 1, Batu, 52200	+60362773338
 ShangHai商海	14199	38180	421	53	0	Wisma SBS No. C7, Jalan Dataran SD 1, Petaling Jaya, 52200	+60126563810
 Shiny Hair and Beauty Studio	62378	53946	224	53	0	01/07, Block B, Viva Residency, Bandar Kuala Lumpur, 53100	+601110992015
@@ -15612,7 +15612,7 @@ BJ Sumber	36414	48079	45	52	0	1 Jalan 20/38A, Batu, 52100	+60123993618
 Baby Jumper Gym	48435	59513	106	52	0	Publika, Lot G4 - 2, Level G4, No. 1, Jalan Dutamas 1, Solaris Dutamas, Wilayah Persekutuan, Batu, 50480	+60362116658
 Backdrop KL	30270	24771	45	52	0	17, Jalan TK2/1C, Taman Kinrara, Kepong, 58200	+60125025810
 BambooRianz	4096	42012	2	52	0	2998, Petaling Jaya, 47000	+60172001345
-Bank Rakyat Selayang, Jalan Kuching	51979	19535	72	52	0	KIP Corporate Tower, Batu Caves	+60362596809
+Bank Rakyat Selayang, Jalan Kuching	51979	19535	72	0	0	KIP Corporate Tower, Batu Caves	+60362596809
 BenVy Hair & EyeLash Studio	11941	25384	224	52	0	24 Jalan Lang Perut Putih 8, Batu, 52100	+601112391671
 Betta Fish Wonderland 斗鱼玩得靓	43229	22262	390	52	0	1169 Jalan Jinjang Damai 1, Batu, 52000	+60162082063
 Bites n' Beans Cafe	52036	4704	28	52	0	23, Jalan 10, Batu Caves, 68100	+60125447226
@@ -15692,7 +15692,7 @@ MFH Motorpart	57002	50611	383	52	0	1a Persiaran Segambut Dalam, Batu, 51200	+601
 MI Wheels	58993	32824	150	52	0	No 12 seksyen 81, Setapak, 51200	+601139168513
 MJKphotography	51757	37440	424	52	0	F-3-8, Pusat Komersial Jalan Kuching No.115, Jalan Kepayang, off, Jln Kuching, Batu, 51200	+60193260268
 MX Global	9676	61679	355	52	0	8 Jalan Damansara, Petaling Jaya, 47820	
-Mahkamah Tinggi Sivil 3, Aras 3 Kompleks Mahkamah Kuala Lumpur	49971	41729	345	52	0	Batu	
+Mahkamah Tinggi Sivil 3, Aras 3 Kompleks Mahkamah Kuala Lumpur	49971	41729	345	0	0	Batu	
 Maiu Japanese Restaurant	3436	63039	164	52	0	18-1, Jalan PJU 8/5E, Damansara Perdana, Petaling Jaya, 47820	+60377290015
 Malaysia International Education Centre	46740	58462	287	52	0	D1-1-6, Block D1 No.1, Jln Dutamas 1, Batu, 50480	+60123450381
 Malaysia Nanban Tamil Daily மலேசியா நண்பன் தமிழ் தினசரி	59329	49324	647	52	0	No. 544-1 Batu Complex Off Jalan Ipoh, Batu 3 1/4, Bandar Kuala Lumpur, 51200	+60362425981
@@ -15735,7 +15735,7 @@ SENTA Academy	47337	58795	50	52	0	1 Jalan Dutamas 1, Batu, 50480	+60177560611
 SES Polymer Extrusion Industries Sdn Bhd	57628	15590	262	52	0	No, Batu Caves, 68100	+60361842140
 ST Fueltechresources	33109	12616	135	52	0	No.10 Jalan SU28 , Taman Perindustrian Selayang Utama , 68100 Batu Caves	+60174771861
 Salaf Healthcare Academy	64858	54240	482	52	0	22, Jalan Kovil Hilir, Bandar Kuala Lumpur, 51100	+60129396580
-Sekolah Agama Rakyat FRIM	21441	11687	50	52	0	Kepong	
+Sekolah Agama Rakyat FRIM	21441	11687	50	0	0	Kepong	
 Shahdan Anuar & Jamaludin	26310	27564	926	52	0	NO. 57-5, 5TH FLOOR, METRO CENTRE, Batu	+60390572786
 Shankar Govinth Advocates & Solicitors	40470	64614	272	52	0	C-3-8, Block C, Plaza Damas, Jalan Sri Hartamas 1, Kuala Lumpur, 50480	+60364202928
 Shell	7048	41775	41	52	0	Persiaran Margosa, Petaling Jaya, 52200	+60362750708
@@ -15874,8 +15874,8 @@ PC3 Venture Sdn Bhd	23239	40884	135	51	0	1 Jalan 9/62A, Batu, 52200
 Pak.Tao.Lou (Uncle Popiah Seremban) Kepong Bandar Menjalara	20241	41832	74	51	0	2, Jalan 4/62a, Batu, 52200	+60126498798
 Pamitran Sdn Bhd	56120	47082	124	51	0	49, Jalan Segambut Selatan, Batu, 51200	+60362525316
 Parts-Mall	50978	48915	87	51	0	No 7C, Lot 3, Jalan 1/57D, Batu, 51200	+60362501047
-Pasar Malam Taman Intan Baiduri	35020	12116	196	51	0	Batu Caves	
-Pasar Pagi Jinjang	38576	30380	252	51	0	Jinjang, Batu	
+Pasar Malam Taman Intan Baiduri	35020	12116	196	0	0	Batu Caves	
+Pasar Pagi Jinjang	38576	30380	252	0	0	Jinjang, Batu	
 Perniagaan Buah-buahan Sang Kee	49447	11138	13	51	0	73, Jalan 6/3a, Kuala Lumpur, 68100	+60123060543
 Petico.my HQ Sri Damansara	13397	34770	273	51	0	No. 1, Jalan Emas SD 5/1 Bandar Sri Damansara, Petaling Jaya, 52200	+60172613752
 Pinbe Auto Sdn. Bhd.	50671	40189	72	51	0	102A, Jalan Kepayang, Batu, 51200	+60362599963
@@ -15912,7 +15912,7 @@ Shahrzad Restaurant	7025	63815	2	51	0	E105, Metropolitan Square, Jalan PJU 8, Da
 Siken Jaya Sdn. Bhd.	13926	37900	904	51	0	Alamat: B-1-12A, Jalan Dataran SD 2, Jalan PJU 9, Petaling Jaya, 52200	+60362752697
 Simebest Corporation Sdn Bhd	47854	59765	233	51	0	D1-1-13, 1, Jln Dutamas 1, Batu, 50480	+60362055880
 Singular Asset Management	37506	62856	373	51	0	B-06-01, Plaza Mont Kiara, 2, Jalan Kiara, Batu, 50480	+60362016208
-Siruthonda Nayanar temple	64631	55376	90	51	0	Bandar Kuala Lumpur	
+Siruthonda Nayanar temple	64631	55376	90	0	0	Bandar Kuala Lumpur	
 Song & Partners	38678	62984	342	51	0	27-7, menara 1mk, 1, Jalan Kiara, Kuala Lumpur, 50480	+60362031977
 Soon Ho Bak Kut Teh	33143	30935	2	51	0	Jalan Kepong Baru, Batu, 52100	+60183738425
 Speecom Toastmasters Club (Public Speaking & Leadership Training)	2912	46462	98	51	0	19 Level, 3, Jalan Tanjung SD 13/1, Petaling Jaya, 52200	+60126866517
@@ -16072,7 +16072,7 @@ Sprout by SoTipsy	43287	56199	168	50	0	3A-1, Jalan Solaris 3, Batu, 50480	+60163
 Sri Damansara	8265	40828	80	50	0	Jalan Margosa 10/1, Petaling Jaya, 52200	+60142699082
 Stamp2u	36380	48066	6	50	0	12, Jalan 20/38a, Taman Sri Sinar, Batu, 51200	+60193395669
 Statepets Sdn. Bhd.	21731	41124	273	50	0	55, Jalan 3/62a, Batu, 52200	+60362727775
-Stesen Minyak Petronas	52098	8474	41	50	0	Batu Caves, 68100	
+Stesen Minyak Petronas	52098	8474	41	0	0	Batu Caves, 68100	
 Subture	43348	56665	320	50	0	K-8, 13, Jalan Solaris, Batu, 50480	+60364193362
 Swanee Florist Sdn. Bhd.	17237	43041	73	50	0	Plaza Medan Putra, A-2-22, Medan Putra Business Centre, Wilayah Persekutuan, Batu, 52200	+60123553565
 TL Pro Industrial Supplies	17681	44044	124	50	0	No. 70-1-1, Jalan Medan Putra 3 Medan Putra Business Centre, Batu, 52200	+60362768158
@@ -16099,7 +16099,7 @@ Enjoyce Yoga & Fitness Publika	47445	59447	411	49	0	A2-G1-05, Kuala Lumpur, 5048
 Jaya Car Repair and Cushion	43732	31835	150	49	0	34, Jln Kepong, Batu, 52000	+60123803772
 Nguang Chan	57013	38123	247	49	0	768 & 770, 4 1/2 Mile, Batu, 51200	+60136217507
 Unifi Store Kepong	28136	26542	156	49	0	67, Jalan Metro Perdana Barat 1, Batu, 52100	+60362612262
-Batu 3 Jalan Ipoh Stall	59761	49993	64	48	0	Bandar Kuala Lumpur	
+Batu 3 Jalan Ipoh Stall	59761	49993	64	0	0	Bandar Kuala Lumpur	
 DL Hydraulic Sdn Bhd	32123	27915	150	48	0	337, Jalan 1/32a, Batu, 52100	+60123093397
 SJK (C) Desa Jaya, Selangor, students 05'	17777	25431	40	48	0	JALAN 31, DESA JAYA, KEPONG 52100 KUALA LUMPUR Kuala Lumpur Malaysia	
 Yuen Hing Trading	54255	33810	239	48	0	57, Jln Sultan Azlan Shah, Batu, 51200	+60362512346
@@ -16112,20 +16112,20 @@ Dc Access Communication - 168 Park Mall	35424	1223	53	46	0	Lot LG40, Lower Groun
 Luckin Coffee - Damansara Perdana	4164	64074	10	46	0	7, Jalan PJU 8/3b, Petaling Jaya, 47820	+60127375133
 Samsung Selayang Mall	31886	9926	53	46	0	G19 ground floor, Selayang Mall, Batu Caves, 68100	+60162444881
 Taman Ehsan 炒板面	16270	21520	64	46	0	Taman Ehsan, Kepong, 52100	
-Taman Tun (TTDI)	21026	29787	64	46	0	Kepong	+60377291126
+Taman Tun (TTDI)	21026	29787	64	0	0	Kepong	+60377291126
 The Nail Artist Publika - Best Nail Salon in Mont Kiara	48030	59927	214	46	0	A4-UG1-09, 1, Jln Dutamas 1, Batu, 50480	+601129049293
 Yapsifu TCM Treatments	58934	45693	281	46	0	568-3-81, 3rd Floor, Kompleks Mutiara, Batu 3 1, 2, Jln Sultan Azlan Shah, 51200	+601172652158
 D'Deen Seafood	48998	34684	44	45	0	Grai 1 jln jambu tmn sri delima , 52000, Kuala Lumpur, Batu	+601116950833
 Pizza Duo - Bamboo Hills	54004	42487	47	45	0	Lot P10, Bamboo Hills, Batu, 51200	+60125992980
 Xi TCM Centre, 1 Mont Kiara (by Xing Lin TCM)	38439	63039	281	45	0	L2-21A, 1 Mont' Kiara, Shopping Mall, Kuala Lumpur, 50480	+60362062688
-Bukit Tunku, KL	60552	57056	64	44	0	Bukit Tunku, 50480 Kuala Lumpur, Federal Territory of Kuala Lumpur, Bandar Kuala Lumpur	+60176293456
+Bukit Tunku, KL	60552	57056	64	0	0	Bukit Tunku, 50480 Kuala Lumpur, Federal Territory of Kuala Lumpur, Bandar Kuala Lumpur	+60176293456
 Shern Yang Trading	55051	34580	632	44	0	941, Taman Wilayah Selayang, 5, Jln Ipoh, Batu, 51200	+60146428895
 Steam boat Petronas	48844	33690	74	44	0	Brem Mall, Batu, 52000	
 Union Strength Kepong	32978	23220	49	44	0	Lot G-6-1, Keponggi Square, Jalan Rimbunan Teratai 4, Batu, 52100	+60122178706
 Best World Stone Sdn Bhd	46108	32145	301	42	0	Jln Kepong, Batu, 52000	+60193835079
 Flat Taman Bidara Batu Caves	28660	5044	64	42	0	9, Jalan Bidara 1, Batu Caves, 68100	
 Malaysian Thanavaisya Association	65276	56413	98	42	0	23 Jalan Pinggir, Bandar Kuala Lumpur, 50300	+60340440452
-Brem Mall Opps Nail	49282	33983	559	41	0	Batu	+60163886915
+Brem Mall Opps Nail	49282	33983	559	0	0	Batu	+60163886915
 Fikcles @ Publika	47621	59436	162	41	0	Jalan Dutamas 1, Batu, 50480	+60362116161
 Home Joy	45365	32051	241	41	0	491-B, Jalan Jambu Air Mawar, Batu, 52000	+60328585582
 KeyWash - Jalan Kepong	36477	30311	404	41	0	15, Jalan 2/33b, Batu, 52100	+601111953666
@@ -16135,11 +16135,11 @@ Ancient City Coffee	54221	34002	28	40	0	74, Jalan Kepong Lama, Batu, 51200	+6016
 Kawasan Perusahaan Kepong	38066	33948	72	40	0	18, Jalan 3/32a, Batu, 52000	
 Kin Peun Trading	51674	17622	86	40	0	69 & 71, jalan Sri Utara 1, OFF, Jalan Ipoh, Batu, 68100	+60362582188
 Pang Wellness DIY & Gifts Centre	51171	29247	651	40	0	No. 14, 1, Jalan Sibu 8, Batu, 68100	+60362579441
-Jalan 2 Taman Selayang Baru	43923	2919	64	39	0	Batu Caves	
+Jalan 2 Taman Selayang Baru	43923	2919	64	0	0	Batu Caves	
 Marrybrown Rimbunan Kepong	34372	28296	32	39	0	No 141,& 141 -1, Jalan Rimbunan Raya 1 Laman Rimbunan, Batu, 52100	+60362436638
-Jalan Residen 3, 52200 Kuala Lumpur	25946	50914	64	38	0	Batu	
+Jalan Residen 3, 52200 Kuala Lumpur	25946	50914	64	0	0	Batu	
 The Right Fit Malaysia @ Hextar World Empire City	10706	60636	322	38	0	LOT LG-123A, HEXTAR WORLD, Hextar Mall, Petaling Jaya, 47820	+60182021348
-Wafel @ Selayang Capitol Kompleks	34832	7028	229	38	0	Selayang-Kepong Expressway, Batu Caves, 68100	+60122232260
+Wafel @ Selayang Capitol Kompleks	34832	7028	229	0	0	Selayang-Kepong Expressway, Batu Caves, 68100	+60122232260
 Burger Bakar Abang Burn Selayang	31920	6979	203	37	0	2 Jalan Indah 2, Batu, 68100	+60182228617
 Pusat Pendidikan Komuniti Desa Temuan Bukit Lanjan	1710	60647	254	37	0	30, Jalan PJU 8/7, Petaling Jaya, 47820	+60172712143
 Sameva Fashion Trading	43011	29313	514	37	0	3486, Jalan Jinjang Utama, Batu, 52000	+60362511091

@@ -26,7 +26,7 @@ window.ELAGO_CONFIG = {
   satelliteMaxZoom: 19,
   satelliteCredit: "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
 
-  // About 900,000 places in Malaysia kept inside the Android app (Overture Maps, December 2026):
+  // About 559,000 places in Malaysia, kept with ElaGo! (Overture Maps, December 2026):
   // more pins on the map, and search and the nearby buttons find them without internet.
   // Set to false to leave them out.
   morePlaces: true,

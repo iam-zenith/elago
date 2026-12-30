@@ -1321,7 +1321,7 @@ PST6 SMK Bandar Bintulu	39515	40771	137	73	1	Pusat Sumber Tingkatan 6 SMK Bandar
 Park city mall	7242	52330	135	73	0	bintulu city	+60198888888
 Pasar Utama Bintulu, pub	9682	59188	62	73	0	97000 Bintulu	
 River side restaurant	12822	61307	1	73	1	No.483, kapuwarala,  alawwa, Bintulu, 60280	+94719730169
-Sk Sungai Bakas,bakong,miri	23972	33453	50	73	1	Bintulu	
+Sk Sungai Bakas,bakong,miri	23972	33453	50	0	0	Bintulu	
 Soon Seng Brothers Industries	19319	47058	150	73	1	Lot 658, Bintulu Light Serv. Industrial Estate, P.O. Box 494, Sarawak, 97008	+60168921180
 Taiwan Bubble House	10729	52453	44	73	0	3rd Floor, Park City Mall, Bintulu, 97000	
 Twenty-1 Beauty Centre	17049	42314	224	73	1	Mont Vape Kiosk Ibraco Town Square, 3 Jalan Tun Ahmad Zaidi, Bintulu, 97000	+60172209210
@@ -1339,7 +1339,7 @@ GRAVY Bintulu	17310	42412	202	72	0	Tapak niaga kampung assyakirin fasa 1, Bintul
 Genn Fusion Restaurant	8499	44066	2	72	0	Jalan Tun Razak, Bintulu, 97000	+60128366450
 Happy Valley Chicken Rice	6746	52136	95	72	1	No. 525, Parkcity Commercial Square Jalan Tun Ahmad Zaidi 97000 Bintulu,  Sarawak.	+6086344362
 Hicojaya Sdn Bhd	49533	2536	870	72	1	Lot1596, Jln Kidurong, Bintulu, 97000	+6086254588
-Hospital Umum Kuching	13300	61749	275	72	1	Bintulu	
+Hospital Umum Kuching	13300	61749	275	0	0	Bintulu	
 Hs Little Shop	10268	50148	205	72	1	Lot 3326, No.40, 1st Floor, phase 1, Bintulu, 97000	+601136066286
 Jtm Mookata	7702	52770	11	72	1	Jalan Tun Ahmad Zaidi, Ground floor, survey lot no.209, shoplot 15 parent lot 3756, Bintulu, 97000	+60143333397
 Kadir Wong and Lin & Associate	8038	52630	342	72	1	No. 3751, 2nd Floor, Jalan Tun Ahmad Zaidi, Bintulu, 97000	+6086318995
@@ -1790,7 +1790,7 @@ Meet up early cafe	13243	43986	10	58	0	776, Jln Kuini, Bintulu, 97000	+601131790
 Pejabat FAMA Bahagian Bintulu	8260	51990	133	58	0	241 Jalan Tun Ahmad Zaidi, Bintulu, 97000	+60360332471
 SKA Logistic Sdn. Bhd.	50050	3937	244	58	0	Lot 1582, Blok 26, Jalan Tanjung Kidurong, Kidurong Light Industrial Estate, Bintulu, 97000	+6086254350
 Sky77 Bar & Bistro	21532	37990	199	58	0	Shoplot 102, lot 7532 ground floor, medan Central Commercial centre, phase 2, Bintulu, 97000	+601125141694
-Surau Kastam	23392	43856	90	58	0	Bintulu	
+Surau Kastam	23392	43856	90	0	0	Bintulu	
 TG Batu Smoke House	14216	38455	5	58	0	Ground Floor 229,Jalan Tanjung Batu,Kemena Commercial Centre, Bintulu, 97000	+601129111707
 TMS Stationery and Trading	22073	39686	6	58	0	No. 202, (Lot 7764, Assyakirin Commerce Square, Jln Sultan Iskandar, Bintulu, 97000	+6086338827
 The Seoul Bbq and Steamboat	33040	38879	6	58	0	ibraco Bintulu lot 8498level 2, 97000	+601112345535
@@ -1827,7 +1827,7 @@ Hair Station	22277	40379	110	56	0	Jln Sultan Iskandar, 1st floor, no.148 assyaki
 Ji Soon Electrical Trading	24604	34024	144	56	0	Jalan Kidurong, Bintulu, 97000	+6086344778
 Keresa Plantations Sdn Bhd	11058	55764	450	56	0	Lot 1, Block 17, Lavang Land District, Tubau, 97008 Bintulu, Sarawak	+60128855870
 Kkbwctjv-09	32700	46220	227	56	0	1st floor, No 16, Bintulu City Mall Commercial Centre Jln Johari Sunam, Sibiew, 97000	+6086343762
-Klinik Kesihatan	44401	8562	34	56	0	Keningau, Bintulu, 97300	+6087743002
+Klinik Kesihatan	44401	8562	34	0	0	Keningau, Bintulu, 97300	+6087743002
 LJ Workshop	45101	12028	45	56	0	Lot 1437, Lorong 6, Bintulu, 97000	+601155859998
 Lady's Choice Malaysia	7441	52392	135	56	0	New World Mart, Park City Mall, 1st Floor, Jalan Tun Ahmad Zaidi, ParkCity Commerce Square, 97000, Bintulu, Sarawak	+601800881315
 Meeting Room Bistro	7060	57283	2	56	0	Lot 4301, Bintulu town district, No 100, lot 4650, lebuh raya, Jln Abang Galau, 97000	+601119758888
@@ -1836,11 +1836,11 @@ Pak Amit Cafe Bintulu	16651	41732	44	56	0	Lot 65, Survey Lot 8518, Town Square B
 Panthera Onca Studio	9892	48118	281	56	0	Ground Floor, Shoplot 3(4403, Jalan Kambar Bubin, Bintulu, 97000	+601163418988
 Perwira Glass and Aluminium Works	18562	62891	293	56	0	Lot 4909, 423, Lorong 1, Kampung Baru, P. O. Box 2724, Bintulu, 97011, Bintulu, Sarawak, 97000	+6086331154
 Pink Boutique	11548	59131	239	56	0	01-05 Ground FloorCity Point MY Sarawak Bintulu 98 Keppel Road, 97000	+60128793696
-Shell Out - Rasa Rasa Restaurant	13983	31711	2	56	0	Tanjung Batu, Bintulu, 97000	+60194730954
+Shell Out - Rasa Rasa Restaurant	13983	31711	2	0	0	Tanjung Batu, Bintulu, 97000	+60194730954
 Taman Pelita	47957	52397	64	56	0	Jalan Sibiyu, Bintulu, 97000	
 Taska penyayang Mama	17778	55895	106	56	0	Lot No. 284B Jalan Sultan Iskandar, Bintulu Town District, Taman Bukit Orang , Sarawak, 97000	+60138375521
 Tasti Al-Falah	20821	63765	106	56	0	No. 708B, 708, Jln Kampung Baru, Bintulu, 97000	+60138130703
-Terminal Passenger Bintulu	10387	59489	690	56	0	Bintulu, 97000	
+Terminal Passenger Bintulu	10387	59489	690	0	0	Bintulu, 97000	
 Wong's Drug Store	12151	60402	181	56	0	Jln Abang Galau, Bintulu, 97000	+6086333626
 ZS Car Wash	8470	51077	404	56	0	184, Jalan Tun Ahmad Zaidi, Bintulu, 97000	+60168698503
 海乐城美食	14483	40375	2	56	0	Jln Mempelam, Bintulu, 97000	+60198357308
@@ -1866,7 +1866,7 @@ Pejabat Lembaga Pemasaran Pertanian Persekutuan (FAMA) Bahagian Bintulu	11645	49
 Persafe Engineering Sdn Bhd	48992	42546	301	55	0	Lot 4049, Kemena Land District, Kidurong Industrial Area, Bintulu, 97000	+6086313950
 Sacofa Sdn. Bhd.	23734	37736	156	55	0	No. 4, 1st Floor, Jalan Tun Hussein Onn, Bintulu, 97000	+6086312633
 Sarawak Fertilizer Sdn Bhd	11058	55764	303	55	0	Lot 611, KM18, Block 20, Kemena Land District (KINDA), Tanjung Kidurong, Bintulu, 97007	+60138465852
-Surau Smk Btu	22545	41395	102	55	0	Bintulu	
+Surau Smk Btu	22545	41395	102	0	0	Bintulu	
 Tenunan KARAP Iban	39435	39275	633	55	0	114 Jalan Tun Hussein Onn, Bintulu, 97000	+601126800633
 Tip Top Engineering Sdn Bhd	8715	48591	227	55	0	465 Shoplot 4228 Lot 3804 1st Floor, Phase 6, Bintulu, 97000	+6086316542
 Tonny Car Wash	8800	53442	274	55	0	Jalan Pisang Emas, Bintulu, 97000	+60128558774
@@ -1878,7 +1878,7 @@ Coway Bintulu	5984	46363	12	54	0	714 Jalan Tun Razak, Bintulu, 97000	+6016771536
 Coway Bintulu Authorized Agent - Ckin	16719	46298	12	54	0	pasar utama, 24, Jln Abang Galau, Berjaya Commercial Centre, Bintulu, 97000	+601140297246
 D Hair Studio	18090	40731	111	54	0	No.20, Ground Floor, Ibraco Town Square, Bintulu, 97000	+60168285000
 Delta Star	13232	59931	982	54	0	1st floor,Jalan Masjid Taman Sri Dagang 97000,Bintulu Sarawak	
-Dr Thomas - Baby and Children Specialist Kemena Pacific Hospital Bintulu	17180	57084	275	54	0	Paediatric Clinic, Kemena Pacific Hospital, Bintulu, 97000	+60133421558
+Dr Thomas - Baby and Children Specialist Kemena Pacific Hospital Bintulu	17180	57084	275	0	0	Paediatric Clinic, Kemena Pacific Hospital, Bintulu, 97000	+60133421558
 Evi Healthcare Sdn Bhd	7702	52377	281	54	0	Jalan Tun Ahmad Zaidi, Bintulu, 97000	+60128700893
 Fir Dauz Empire Florist & Gift	8732	49911	73	54	0	NO.2,LEVEL 1,COMMERCE SQUARE MALL, Jalan Tun Ahmad Zaidi, Bintulu, 97000	+601131823534
 France Beauty Studio	8977	50022	224	54	0	MALL ALONG, NO. 36, LEVEL 1, FRANCE BEAUTY STUDIO, Jalan Diwarta, Bintulu, 97001	+60198272048
@@ -1914,7 +1914,7 @@ Beribu Sakti Sdn Bhd Bintulu	29411	16325	279	53	0	55 Jalan Abang Man, Bintulu, 9
 Borneo Media Solutions	39094	9265	702	53	0	299 Lorong 1, Bintulu, 97000	+60135755769
 Borneo Media Solutions	33206	13498	702	53	0	299 Lorong 1, Bintulu, 97000	+60135755769
 CAM - Bintulu, Sarawak	15661	38514	61	53	0	Lot 3503, Jalan Tg. Batu ( Tun Razak), Bintulu	+60192705170
-Dataran C, Kolej Sri Rajang	48094	30875	307	53	0	Bintulu	
+Dataran C, Kolej Sri Rajang	48094	30875	307	0	0	Bintulu	
 Hua Kong Medical Hall	10268	58972	188	53	0	Pusat Taman Medan Sepadu, No. 88, Ground Floor, Jln Abang Galau, Sarawak, Bintulu, 97000	+6086333450
 J Auto	24758	64590	150	53	0	No.8, LOT 8797, NYIGU INDUSTRIAL ESTATE, JALAN SG, Jalan Nyigu, Bintulu, 97000	+60138019970
 JL Tint's Work	10063	50313	157	53	0	Ground Floor, No 45, Lot 3060 Bintulu Town District Parkcity Commerce Square, Jalan Tun Ahmad Zaidi, 97000	+60104085833
@@ -1933,7 +1933,7 @@ Activeye Security Solution	46631	39360	489	52	0	NO.35, 1ST FLOOR, LOT 16444 OF P
 Cressa Living Concept Collection	8663	43484	86	52	0	Wisma Cressa, Lot 1786, Jalan Tanjung Batu, Jalan Tun Razak, Bintulu, 97000	+60163235351
 Dolphin Spring Water (Btu) Sdn Bhd	26208	65151	260	52	0	NO.20, LOT 8751, BLOCK 32, KEMENA LAND DISTRICT, Jalan Nyigu, Bintulu, 97000	+60139311722
 Douglas Proton Supernau	6491	45339	61	52	0	lot 4401 block 31 jalan tun razak tanjung batu, Bintulu, 97000	+60168617632
-Emanuel Church	14694	37443	145	52	0	Bintulu	
+Emanuel Church	14694	37443	145	0	0	Bintulu	
 Gribbles Pathology	12162	59845	389	52	0	18, Jln Keppel, Bintulu, 97000	+6086314437
 Huashing Holdings Sdn Bhd.	28399	37330	489	52	0	Jalan Bougainvillea 1, Bintulu, 97000	+6086333588
 Jaz Design Artwork Studio	19911	47250	222	52	0	No 646, Light Industrial Estate, Jalan Belimbing, Bintulu, 97100	+6086334487
@@ -1962,7 +1962,7 @@ Eye Level Bintulu Sentral	21595	35351	287	51	0	Sublot 18 of Lot 7668, Block 32, 
 Gt Automobile Services	17629	42619	45	51	0	Shoplot 34, Bintulu Office Building, Town Square, 97000	+60168873237
 Huawei Authorized Experience Store	5677	51307	53	51	0	LOT NO.F19A,FIRST FLOOR,THE SPRING, Bintulu, 97000	+6086343620
 Jaini Robert & Lau	11514	49690	72	51	0	356, 1st Floor, Bintulu, 97000	+6086313122
-Kafe KK1 , Kolej Sri Rajang	48367	40068	211	51	0	Bintulu	
+Kafe KK1 , Kolej Sri Rajang	48367	40068	211	0	0	Bintulu	
 Kumpulan Wang Simpanan Pekerja	9306	58343	133	51	0	Lot No. 6 & 7, Jalan Court, Bintulu, 97000	+60389226000
 Living Vine Bookstore	9864	44183	194	51	0	Jln Durian Belanda, Bintulu, 97000	+6086360963
 Min Sing Co	52605	48631	71	51	0	Lot 694, Light Industrial Estate, Bintulu., 97000	+970407662694
@@ -1989,7 +1989,7 @@ Restoran Mooo Egypt Cuisine	11678	59007	2	41	0	27, Jln Sommerville, Bintulu, 970
 Magnum 4D BDA Shahida Commercial Centre	8937	57185	498	40	0	43-G, Jln Abang Galau, Bintulu, 97000	+60392122800
 Solid Equip Sdn. Bhd.	50568	48080	87	37	0	Lot 4 &5, Bintulu - Miri Hwy, 97000	+6086337973
 BMECH Engineering SDN BHD	60286	47100	227	35	0	1 Jalan Sibiyu, Bintulu, 97000	+601116223689
-Nurul Cafe	11747	58911	16	34	0	Bintulu	+60138114590
+Nurul Cafe	11747	58911	16	0	0	Bintulu	+60138114590
 Chicwan Inn	7469	51987	1	33	0	Lot 299, Parkcity Commercial Centre (Phase 4), Bintulu, 97000	+60138338925
 Sangkaya The Spring Bintulu	4983	51895	167	33	0	Kiosk KG11, Ground Floor, The Spring Shopping Mall, Jalan Tun Razak, Bintulu, 97000	+60163289904
 Coway Boulevard Bintulu By Agent Farhana	15496	36915	80	31	0	714 Jalan Tun Razak, Bintulu, 97000	+601149682428

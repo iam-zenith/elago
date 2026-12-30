@@ -401,7 +401,7 @@ Scandal Couture (BUTIK)	53896	26419	239	72	1	Business Centre, 490, (Ground & Fir
 V2 Cafe UTP	51786	1764	211	72	0	Universiti Teknologi PETRONAS, Bota, 31750	
 Bandar SIDEC, Sri Iskandar, Perak	52366	24476	64	71	0	Bota	
 Blok Bidara, Kolej Indera Sakti, UiTM Perak Seri Iskandar	41494	26390	80	71	0	Bota	
-Bukit MertAjam Pulau Pinang	47274	23961	64	71	0	Bota	
+Bukit MertAjam Pulau Pinang	47274	23961	64	0	0	Bota	
 ChemE Simulation Laboratory	47376	25619	63	71	0	1 Jalan 12, Bota, 32610	
 Empayar Wrap Tinted Seri Iskandar	53748	26888	87	71	1	481, Persiaran SIBC 20, Bota, 32610	+601156363230
 IceLy Seri Iskandar	63334	20825	55	71	1	18, susur bandar u1, Bota, 32610	+60133738781
@@ -516,14 +516,14 @@ Farm Fresh Mart	59335	20685	135	57	0	Jln PP 5, Bota, 31750	+60195123210
 Homestay Akid Tuhfah Sri Iskandar, Perak	50079	26061	1	57	0	12 Persiaran Iskandar 12/2, Bota, 32610	+60198158335
 Pusat Dialisis Mutiara Seri Iskandar	39008	19157	188	57	0	No. 7 & 8, Jalan Gemilang 3/6, Taman Gemilang, Seri Iskandar, Bota, 32610	+6056888685
 Stokis Tasneem Naturel	50818	32379	386	57	0	No 29, 44, Persiaran Iskandar Perdana, Bota, 32610	+60162668001
-Bandar Universiti	50830	30447	8	56	0	Bota	
+Bandar Universiti	50830	30447	8	0	0	Bota	
 Nafisa Home	51666	24034	431	56	0	13 Persiaran Sibc 2, Bota, 32610	+60175296288
 Pemborong & pembekal jalanan	29206	43873	135	56	0	No, 70 Felcra Nasaruddin ( B ) Km, 37 Jalan Tronoh, Bota, 32610	+601155071534
 Razin Zain Professional Photographer	51729	24884	424	56	0	NO.118 PSRN, Persiaran SIBC 5, Bota, 32610	+60109150211
 Roti Khair	48168	23137	28	56	0	Persiaran Dataran 4, Bota, 32600	+60125003844
-Sekolah Kebangsaan Seri Iskandar	42211	18332	50	56	0	Bota	
-Stadium Nasional Bukit Jalil	52155	2069	371	56	0	Bota	
-Anggerik 1, Kolej Cempaka Sari	42945	26217	80	55	0	Bota	
+Sekolah Kebangsaan Seri Iskandar	42211	18332	50	0	0	Bota	
+Stadium Nasional Bukit Jalil	52155	2069	371	0	0	Bota	
+Anggerik 1, Kolej Cempaka Sari	42945	26217	80	0	0	Bota	
 Kedai Runcit Wak Lan	36892	20240	13	55	0	26, Jln Gemilang 1, Bota, 32600	+60164941060
 Nasi Briyani Muar	59511	20934	2	55	0	75 Jalan PP 7, Bota, 32610	+60193679239
 Pusat Memancing Udang L5	59903	20972	42	55	0	75285 Jalan Besar Kg Bali, Bota, 31750	+60164506318
@@ -534,9 +534,9 @@ Fizahousewife Butik Pengantin & Makeup Artist	51217	23852	412	54	0	No 2, Tingkat
 Hotel Putra Iskandar	49481	25806	1	54	0	25 Persiaran Iskandar 12/2, Bota, 32610	+6053713800
 Ngeleywor	49265	25672	2	54	0	56 Persiaran Iskandar Perdana 8, Bota, 32610	+60196566366
 Sakan Multi Trading	47405	21878	222	54	0	no 22, jalan 1b1, Bota, 32610	+601132093518
-Ward 6 KPJ Ipoh Specialist Hospital	48077	3981	275	54	0	Bota	
+Ward 6 KPJ Ipoh Specialist Hospital	48077	3981	275	0	0	Bota	
 Abc Sempoi Dan Burger Leleh Cw	36784	18116	147	53	0	130, Jln Gemilang 2/4, Bota, 32610	+601135696994
-Afifah Beta (Cafe V1)	53583	1805	2	53	0	UTP, Bota, 31560	
+Afifah Beta (Cafe V1)	53583	1805	2	0	0	UTP, Bota, 31560	
 Burger Lebai Leleh	36392	17465	32	53	0	224, Jalan Gemilang 5/2 Taman Gemilang, Bota, 32610	+60138051276
 Centre of Research in Enhanced Oil Recovery UTP	52991	4352	601	53	0	Block 15 University Technology PETRONAS (UTP), Bota, 32600	+6053687072
 Coway Seri Iskandar	51905	28902	359	53	0	1 Persiaran Iskandar Perdana 22, Bota, 32610	+60189578104
@@ -560,7 +560,7 @@ Kedai Servis Aircond & Elektrik PERAK	51381	27115	233	52	0	377 Persiaran Sibc 14
 Nurasyura Puncak GuestHouse	49720	24288	45	52	0	2c Persiaran Iskandar Perdana 6, Bota, 32610	+60167408276
 Pembekal Biskut Raya Seri Iskandar	47268	21895	13	52	0	19 Jalan IB 1, Bota, 32610	+60109414058
 SSF Garage and Autoparts	53794	25767	150	52	0	Plot 416, Persiaran SIBC 16, Bota, 32610	+60105425793
-Sekolah Menengah Raja Dr Nazrin Shah	42649	26492	102	52	0	Bota	
+Sekolah Menengah Raja Dr Nazrin Shah	42649	26492	102	0	0	Bota	
 Super Pet Seri Iskandar	52690	24842	273	52	0	144, Persiaran SIBC 9, Bota, 32600	+601155819371
 Uni Optometry	59300	18923	31	52	0	8, Jalan PP 1, Bota, 32610	+60165583376
 I Codecp HOTEL	51069	23795	1	51	0	23 Persiaran Sibc 2, Bota, 32610	+60198768160
@@ -574,7 +574,7 @@ Koza Autopart	44049	13443	150	50	0	No 67, Persiaran Puncak Iskandar 2B/10, Bota,
 Mahligai Tempayan Antik	23927	12818	80	50	0	2787, Jalan Damai 4, Seri Iskandar, 32600	+60195514511
 Noamaira Butik	53566	26939	239	50	0	Persiaran SIBC 20 Bandar Seri Iskandar, Bota, 32600	+601139270137
 Wide Agro Ventures Sdn Bhd	53850	25841	131	50	0	No. 435A, Persiaran SIBC 18, Bota, 32610	+6053711156
-Block 5 UTP	51831	7666	63	49	0	Bota, 32610	
-Pekan Jumaat Felcra Nasaruddin	7844	28616	64	41	0	Bota	
-Kamsis Siswi KPMSI	35014	11862	80	36	0	Seri Iskandar, Bota	
+Block 5 UTP	51831	7666	63	0	0	Bota, 32610	
+Pekan Jumaat Felcra Nasaruddin	7844	28616	64	0	0	Bota	
+Kamsis Siswi KPMSI	35014	11862	80	0	0	Seri Iskandar, Bota	
 Proton Deals Utara	55131	21905	61	32	0	Persiaran Seri Iskandar Prima 1, Bota, 32610	+60167102193

@@ -378,7 +378,7 @@ Farley Mall Cafe	22704	7360	2	84	1	Farley Mall Cafe, Kuching, 93250	+60102791267
 Fresh & Carry	35038	135	62	84	1	GF Sublot 8, Lot 659, 660, Jalan Lapangan Terbang, Kuching, 93250	+60168920949
 Haw Electrical Trading Sdn Bhd	21150	2610	144	84	0	17 Jalan Kuching-Serian, 93250	+601165611228
 I Kids Happy Land	22351	19810	50	84	1	46 Jalan Stakan, Kuching, 93250	+60168786566
-Masjid Nabawi, Madinah Al Munawarah	15126	13815	36	84	1	Kuching	
+Masjid Nabawi, Madinah Al Munawarah	15126	13815	36	0	0	Kuching	
 Merriton Residences	39060	569	6	84	0	Jln Stutong Baru, Kuching, 93250	+601116298723
 Ppd Samarahan	35049	41185	133	84	1	Kota Samarahan	
 Premier Echo Sound & Light System Sdn Bhd	16788	1272	405	84	1	210 Jalan Semaba, Kuching, 93250	+601126047118
@@ -908,7 +908,7 @@ Imprint Event	11599	20147	72	59	0	Lot 2387, Block 233, Jalan Batu Kitang, Kuchin
 Joon Hin Motor	20889	15119	134	59	0	79A, 7th Mile, Jalan Penrissen, Kuching, 93250	+6082613075
 LY Enterprise	20769	29539	124	59	0	sl10 block 35, lot 893, gassan industrial park, 7 1/2 miles, Jalan Liu Shan Bang, Kota Samarahan, 93250	+60165095234
 SJK Chung Hua Sg. Lubak	13061	3272	50	59	0	Lorong 6, Jalan Semaba, Kuching, 93250	+6082572720
-Surau Al-Muhajirin	13613	28502	36	59	0	Kem Penrissen, Kota Samarahan, 93250	
+Surau Al-Muhajirin	13613	28502	36	0	0	Kem Penrissen, Kota Samarahan, 93250	
 Syarikat L.C. Makmur	20781	4515	41	59	0	Lot 550, Block 233, Batu 5 1/2, Jalan Penrissen, Sarawak, Kuching, 93250	+6082626515
 Syarikat Pertama Kimia	19780	19606	131	59	0	7th Mile Bazaar,No 113, Jalan Penrissen, Kuching, 93250	+6082616295
 Teck Li Huat Furniture	18863	19300	86	59	0	Ground Floor,Lot 1322 BLK 46 Kuching Central LD,216 Greenville park, 93250	+60168958262
@@ -920,7 +920,7 @@ A&B Seafood Fried & Cook - Tapah Sentral	18984	16250	2	58	0	Jalan Kuching Serian
 AGRO Terminal	47206	42461	131	58	0	Pengkalan Kuap Figs and Grapevine Garden, No 15, Lot 281, Kampung Pengkalan Kuap, Jalan Dato Mohd Musa, 94300 Kota Samarahan, Sarawak., Kuching	
 Chin Soon Auto Parts	19336	16500	87	58	0	Jalan Penrissen, Kuching, 93250	+60198892447
 Eyework Centre	20138	18124	124	58	0	177G, Lorong Liu Shan Bang 4a1, Kuching, 93250	+6082629978
-Kolej Kesihatan Awam Kuching	19797	24159	826	58	0	Kuching, 93250	
+Kolej Kesihatan Awam Kuching	19797	24159	826	0	0	Kuching, 93250	
 QEM Enterprise	12828	15619	45	58	0	167 Jalan Green, Kuching, 93400	+60128725868
 SZ Burger Bajet MTP	57207	34938	203	58	0	Lorong 3B6A Taman Muara Tuang ,Jalan Datuk Mohd Musa, Kota Samarahan, 94300	+60168561979
 SaraNest	14125	2863	124	58	0	Lot 4193, Block 233 Knld, Jalan Semaba, Kuching, 93250	+60143283495
@@ -936,7 +936,7 @@ Fresh Air-Cond	21555	17709	189	57	0	No.28 lorong liu shang bang 3b, kota sentosa
 Golden Land Food Centre	17589	23982	10	57	0	3 Jalan Kuching-Serian, 93250	+60168900735
 LMW 4X4 Trading S/B	9778	5408	6	57	0	2 Lorong 1, Kuching, 93250	+60198872215
 Lee and Li Insurance Services	26078	63883	270	57	0	SL 9, Ground Floor, Eden Centre, Batu 11, Jalan Kuching - Serian, Siburan, 93250	+60123458966
-Majlis Daerah Samarahan	59158	36145	331	57	0	Kota Samarahan, 94300	+6082671023
+Majlis Daerah Samarahan	59158	36145	331	0	0	Kota Samarahan, 94300	+6082671023
 PC E	18136	46955	259	57	0	Sublot 23, Ground Floor, Lot 56, Block 71 KCLD, Batu 10, Jalan Penrissen, Siburan, 93250	+60168657269
 PMG Pharmacy Siburan	20918	12711	188	57	0	17 Jalan Kuching-Serian, 93250	+60169331993
 Pos Malaysia Penrissen Kem	14034	34931	82	57	0	Jalan Penrissen, 93250 Kuching, Kota Padawan	+6082612168
@@ -966,10 +966,10 @@ Katech Enterprise	29332	14894	227	55	0	99 Jalan Sungai Tapang, Kuching, 93250	+6
 Kuching Fa Yuan Vihara	21561	4045	257	55	0	97, Jalan Ketek, Kuching, 93250	+60162290126
 MCL Auto Service	49886	33670	150	55	0	31 Lorong Sentoria 3D, Kota Samarahan, 94300	+60198663360
 ProVision Refractionist Optician	21077	2455	135	55	0	Lot 759 Block 218 EverriseShopping Mall 4th Mile Penrissen Road, Kuching, 93250	+6082460288
-S.K. Cafe	18573	44035	2	55	0	Siburan, 93250	
+S.K. Cafe	18573	44035	2	0	0	Siburan, 93250	
 Sensha Automobiles Car Rental	17664	31519	107	55	0	Jalan Penrissen, Kuching, 93250	+60146899944
 Surau	9380	7877	36	55	0	148 Lorong 10, Kuching, 93250	
-Surau At Tarbiyah	16651	6605	36	55	0	Kuching, 93250	
+Surau At Tarbiyah	16651	6605	36	0	0	Kuching, 93250	
 小农夫	8726	9839	454	55	0	135 Lorong 10, Kuching, 93250	+60102170960
 沐胶虾饼 Keropok Mukah - 古晋 Kuching	21429	16705	6	55	0	7 Lorong Batu, Kuching, 93200	+60124876603
 AHD Services Sdn Bhd	45880	25868	4	54	0	22 Jalan Kampung Semaba, Kuching, 93250	+60198335114
@@ -1019,7 +1019,7 @@ Dé.Anna Floris	37034	44722	73	51	0	154, Jln Sebisak, Kota Samarahan, 94300	+601
 Fendy Yaya Enterprise	17766	24995	404	51	0	No. 597, Batu 7½, Jalan Penrissen, Kuching, 93250	+60168714645
 Lavender Closet	19274	15292	26	51	0	1st Floor, Lot. 1419, No. 366F, Jalan Penrissen, Kuching, 93250	+60168705145
 Marzuqah Trading	21089	14500	96	51	0	No 7, Jalan Penrissen & Batu 7, Kuching, 93250	+6082617372
-Perodua Vendoria 3S - Tat	21180	2419	6	51	0	Kuching	+60148699166
+Perodua Vendoria 3S - Tat	21180	2419	6	0	0	Kuching	+60148699166
 Stampin Confectionary	48901	31995	68	51	0	Lot 3722, Muara Tuang Land District, Lorong Stakan Light Industrial Estate, Kota Samarahan, 94300	+6082455644
 19 J.C Car Services Tyre & Battery	25070	64520	150	50	0	Eden Field, No. 247 Taman, Batu 11, Jalan Kuching - Serian, Siburan, 93250	+60189611195
 Ah Seng Welding & Construction Works	13118	3931	522	50	0	294, Jalan Semaba, Kuching, 93250	+60128879393
@@ -1028,10 +1028,10 @@ Borneo Kedai Serbaneka	21247	15970	31	50	0	Lorong Liu Shan Bang 3b, Kuching, 932
 K.T Phone Shop	17100	50539	156	50	0	Ground Floor, Lot 2395, Block 71, KCLD, No. 101a Pekan Batu 10, Jalan Penrissen, Siburan, 93250	+60163900060
 King Yok Barbershop	55256	37333	224	50	0	Ground Floor Sublot 29, Lot 6928, Jalan Datuk Mohd Musa, Kota Samarahan, 94300	+60142893282
 MForce Best Shop Borneo by Borneo Wei Chiang Sdn Bhd	20514	25361	268	50	0	46 Jalan Liu Shan Bang, Kuching, 93250	+601112628848
-Pasar Malam Stutong	32933	15254	252	50	0	Kuching	
+Pasar Malam Stutong	32933	15254	252	0	0	Kuching	
 Yuki Nails Studio	22505	20677	23	50	0	4 Jalan Stakan, Kuching, 93250	+60162290782
 Bong Jee Nyan Enterprise	20001	35989	71	48	0	28 Jalan Penrissen, Kuching, 93250	+60128879118
-Ellyton Homestay - Beautiful, comfy near to airport - Three-Bedroom House	59477	1977	70	41	0	Kuching	+60198712625
+Ellyton Homestay - Beautiful, comfy near to airport - Three-Bedroom House	59477	1977	70	0	0	Kuching	+60198712625
 La Jolie Home	20667	5206	520	38	0	Grd Floor SL2065 Sarmax Park 6th Mile, Jalan Penrissen, Kuching, 93250	+60124642359
 Hong Mobile Enterprise	17839	49807	53	36	0	No 41, Lorong 1, Ground floor, Kota Padawan, 10th Miles Bazaar, Opposite Padawan Municipal, Jalan Kuching - Serian, Siburan, 93250	
 Super Pet Kingdom	16546	51091	273	36	0	10B, Jalan Kota Padawan, Siburan, 93250	+60166111206

@@ -636,7 +636,7 @@ Bundlepc Kuala Selangor	16520	12028	6	59	0	1 Jalan Medan Niaga 7, Kuala Selangor
 Eu Eng Unisex Saloon	42791	60011	110	59	0	264a, Jalan Sasaran, Jeram, 45800	+60123878365
 Jaya Tan Hardware	4534	5266	430	59	0	84 Jalan Melati 3/6, Kuala Selangor, 45000	+60380683448
 Kedai Makan Vasu	41773	56624	20	59	0	Taman Muara Esbee, Jeram, 45800	+60122395065
-Masjid Ahmadiah Kampung Ujung Permatang	31060	30992	36	59	0	Bukit Rotan	
+Masjid Ahmadiah Kampung Ujung Permatang	31060	30992	36	0	0	Bukit Rotan	
 Medan Niaga Kuala Selangor	15904	13344	72	59	1	Kuala Selangor	
 Pejabat Penerangan Daerah Kuala Selangor	3896	3824	243	59	0	16 Jalan Semarak 1/3, Kuala Selangor, 45000	+60332897949
 Purrfect Palace Hotel & Grooming	16031	14264	142	59	0	21-G, Jalan Medan Niaga 6, Kuala Selangor, 45000	+60182640379
@@ -649,7 +649,7 @@ Elshadaai Welfare Society Kuala Selangor,selangor	10581	7203	98	58	0	39 Jalan La
 Hijrah Selangor Tanjung Karang	9750	14874	279	58	0	NO G-02 TINGKAT BAWAH KOMPLEKS PKNS KUALA SELANGOR, TAMAN IKS PKNS, 45000	+60163378392
 Home Sweet Home Sasaran	42934	60766	17	58	0	235, Jln Besar, Jeram, 45800	+60102206363
 Nine Six Gadgets	15900	12746	6	58	0	2A, Jalan Medan Niaga 5, Kuala Selangor, 45000	+60186699182
-Stadium Kuala Selangor	4136	13711	959	58	0	Kuala Selangor	
+Stadium Kuala Selangor	4136	13711	959	0	0	Kuala Selangor	
 TAMAN Perwira at Kuala Selangor	16440	11811	77	58	0	111 Jalan Medan Niaga 2, Kuala Selangor, 45000	+60102293993
 Tadika Suria Intelek	8373	11283	106	58	0	22A, Lorong Teratai 2/12, Kuala Selangor, 45000	+60133178899
 The LadyCharms	2497	7494	224	58	0	17 Jalan Yayasan 1, Kuala Selangor, 45000	+60193341051
@@ -660,7 +660,7 @@ D'Bayu Homestay	1695	9400	70	57	0	No 8, Jln Bayu Malawati 6, Kuala Selangor, 450
 LetzGo Travel 乐思Go旅游	6775	5843	8	57	0	Taman Temenggung, Kuala Selangor, 45000	+601111189833
 Patin Poyok Pepalih	14813	19746	267	57	0	7, Jalan Cengal 2/1, Kuala Selangor, 45000	+60133725747
 Sekolah Agama Rakyat Sri Al-Ain	8106	11546	50	57	0	Jalan Stadium, Kuala Selangor, 45000	
-Sekolah Memandu Istimewa	43656	57991	50	57	0	Jeram	
+Sekolah Memandu Istimewa	43656	57991	50	0	0	Jeram	
 TacabSPRAYgaragE	32312	32798	274	57	0	lot 259 batu 24, Bukit Rotan, 45700	+60192900851
 Wsy Tyre & Auto Services-SA 0544699-W	49948	28348	104	57	0	24 Jalan 1, Bukit Rotan, 45700	+60173564726
 Zaiha Consultancy	15467	12997	45	57	0	1 57, Jalan Medan Niaga 2, Kuala Selangor, 45000	+60186678457
@@ -693,7 +693,7 @@ Radiance Manufacturing SDN BHD	9893	14941	96	55	0	2 Jalan Perusahaan 4, Kuala Se
 Realme	5205	5943	53	55	0	44 Jalan Melati 3/1, Kuala Selangor, 45000	+60333593489
 Restoran Selera D' Buloh	26584	18408	16	55	0	LOT 1040-D, JALAN KERETAPI LAMA, Kuala Selangor, 45700	+60139838120
 Ristech Computer Shop	11735	7733	357	55	0	22 Jalan Laksamana 2, Kuala Selangor, 45000	+60176224945
-Sekolah Rendah Agama Kampung Api-Api	37148	39421	50	55	0	Bukit Rotan, 45700	
+Sekolah Rendah Agama Kampung Api-Api	37148	39421	50	0	0	Bukit Rotan, 45700	
 Speedzone Store	40681	57087	134	55	0	229, JALAN BESAR, SASARAN, Jeram, 45800	+60123870280
 The LadyCharms	5643	5465	224	55	0	17 Jalan Yayasan 1, Kuala Selangor, 45000	+60193341051
 郑兄弟渔业 Tee Brothers Fishery	36721	47654	62	55	0	4 Jalan Impian 1, Bukit Rotan, 45700	+60104330758
@@ -707,13 +707,13 @@ Long Tong Wholesale - F&B Supplier	5023	6984	360	54	0	No 22 Jalan 3/3 Bandar Mal
 Ms Miracle Beauty Center	4437	5102	224	54	0	80A Tingkat, Satu, Jalan Melati 3/1, Kuala Selangor, 45000	+60129796772
 Nippon Paint Malaysia	40789	57164	135	54	0	Sasaran Tasoon, 70 Jalan Jati, Jeram, 45800	+60332649748
 Pisang goreng cheese kuala selangor	4351	5837	74	54	0	Jalan Melati 3/3, Bandar Melawati, Kuala Selangor, 45000	+60126808600
-Sekolah Jenis Kebangsaan Bukit Rotan Baru	60188	22357	50	54	0	Bukit Rotan	
+Sekolah Jenis Kebangsaan Bukit Rotan Baru	60188	22357	50	0	0	Bukit Rotan	
 Set Blok Bangunan Kayu - STEAM	6036	13777	6	54	0	No 1 Jalan Buah Melaka 36/G Off Jalan Desa Latania 40470 Shah Alam Selangor Malaysia, Kuala Selangor, 40000	+601128081456
 Sinar Telekomunikasi Jeram	42547	59766	53	54	0	254A, Jalan Sasaran, Jeram, 45800	+60172020686
 Smart Households	14973	11787	244	54	0	Dobulo Holding, Jalan Melaka 47400 Shah Alam Selangor, Kuala Selangor, 68100	+601172482289
-Smk Agama Kuala Selangor	10274	10255	102	54	0	Smk Agama Kuala, Kuala Selangor, 45000	
+Smk Agama Kuala Selangor	10274	10255	102	0	0	Smk Agama Kuala, Kuala Selangor, 45000	
 Soon Sin Hin Development Sdn Bhd 順新興發展有限公司	16770	12728	243	54	0	Medan Niaga Kuala Selangor, 1 Jalan Medan Niaga 7, 45000	+60332898827
-Surau Ar Rahman IPD Kuala Selangor	11019	12318	36	54	0	Kuala Selangor, 45000	
+Surau Ar Rahman IPD Kuala Selangor	11019	12318	36	0	0	Kuala Selangor, 45000	
 Bright Wire Supply	37888	53189	71	53	0	23, Jalan Aman 1, Jeram, 45700	+60163737646
 Comeil	9659	14320	386	53	0	G19, TINGKAT BAWAH MENARA PKNS, Kuala Selangor, 45000	+60106508804
 Happy Bundle Kuala Selangor	16509	14372	239	53	0	Unnamed Road, Kuala Selangor, 45000	+60133754481
@@ -721,9 +721,9 @@ Hehe Mart	14643	13320	304	53	0	12 Lorong Perusahaan 1B, Kuala Selangor, 45000	+6
 Krishnan Pottery	18944	16358	38	53	0	17, Jalan Rhu 1, Taman Rhu Permai, Kuala Selangor, 45000	+60126270580
 M.R.V Heavy Machinery Enterprise	14404	4418	45	53	0	Lot 182 ,Jalan Rawang,Taman Sri Kota, Kuala Selangor, 45600	+60166887043
 Mazda Kuala Selangor	15599	13400	61	53	0	Jln Bendahara 1A jln Kapar, Kuala Selangor, 45000	+60132933509
-Pasar basah sg buloh jeram	41852	56718	44	53	0	Jeram	
+Pasar basah sg buloh jeram	41852	56718	44	0	0	Jeram	
 Pasaraya Ku	11315	10899	239	53	0	Jalan Bendahara 2, Taman Bendahara, Kuala Selangor, 45000	+60332897863
-Surau Al-Ma'ruf (SK Bandar Baru Kuala Selangor)	8721	11191	36	53	0	SK BANDAR BARU KUALA SELANGOR	
+Surau Al-Ma'ruf (SK Bandar Baru Kuala Selangor)	8721	11191	36	0	0	SK BANDAR BARU KUALA SELANGOR	
 Vendor Cat Village	57241	49843	2	53	0	Jalan Dato' Husin Kampung Bukit Kuching, Jeram, 45800	+60182523880
 太岁殿	45698	57207	6	53	0	7 Jalan 2/1, Jeram, 45800	+60122805539
 Just y mobile	8368	11253	144	52	0	10, Lorong Teratai 2/12, Kuala Selangor, 45000	
