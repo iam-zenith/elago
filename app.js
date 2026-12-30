@@ -5428,10 +5428,11 @@
   /* ---------- Voice for spoken directions (Settings → Voice) ----------
      Elara's own voice (below) when your language has one; otherwise, or if you choose,
      a voice from the phone or computer: ElaGo! picks the nicest one, or the one you chose. */
-  // Elara speaks with the device's voice unless you pick another: on Android that's Google's voice
-  // (like Google Maps), in Chrome on a computer "Google US English". Choosing "Elara" keeps her own voice.
-  const voice = { rate: store.get("voiceRate", 1), uri: store.get("voice", "device") };
-  if (voice.uri === "cloud") voice.uri = "device";            // the old Google voice setting
+  // Until you pick a voice ("auto"): Google's voice where the device has it (on Android the one Google Maps
+  // speaks with, in Chrome on a computer "Google US English"), and Elara's own voice everywhere else
+  // (iPhone, Safari, Firefox, Edge), so those all sound the same. "device" = you chose this device's voice.
+  const voice = { rate: store.get("voiceRate", 1), uri: store.get("voice", "auto") };
+  if (voice.uri === "cloud") voice.uri = "auto";              // the old Google voice setting
   const voiceBase = (v) => String(v.lang || "").toLowerCase().replace("_", "-").split("-")[0];
   function voicesForLanguage() {
     if (!("speechSynthesis" in window)) return [];
@@ -5528,8 +5529,12 @@
     if (!(speechSynthesis.getVoices() || []).length) return Date.now() - voiceListFrom < 4000;
     return voicesForLanguage().length > 0;
   };
-  // Elara's own voice: chosen, or "Automatic" on a device with no voice for this language
-  const ownWanted = () => !window.__elagoCarOn && ownAvailable() && (voice.uri === "" || voice.uri === "elara" || (voice.uri === "device" && !deviceSpeaks()));
+  // Google's voice is on this device. Only Android and Chrome have it; Chrome needs a moment to list it.
+  const googleSpeaks = () => deviceSpeaks() && (IS_ANDROID || (/Chrome\//.test(navigator.userAgent) &&
+    (!speechSynthesis.getVoices().length || voicesForLanguage().some((v) => /google/i.test(v.name)))));
+  // Elara's own voice: chosen, or nothing chosen and no Google voice, or no voice at all for this language
+  const ownWanted = () => !window.__elagoCarOn && ownAvailable() && (voice.uri === "" || voice.uri === "elara" ||
+    (voice.uri === "auto" && !googleSpeaks()) || (voice.uri === "device" && !deviceSpeaks()));
   const ownSize = () => tr("{n} MB", { n: ((ownModel() && ownModel().mb) || 65) + 30 });   // the voice, plus the speech engine
 
   function ownStart() {
@@ -5662,7 +5667,12 @@
         if (my !== own.seq) return;
       }
       own.speaking = 0;
+      iphoneSound("auto");
     })();
+  }
+  // iPhone: speak even with the ring switch on silent. Only while speaking, so the microphone works after.
+  function iphoneSound(type) {
+    try { if (navigator.audioSession) navigator.audioSession.type = type; } catch (e) { /* older iPhone */ }
   }
   function ownPlay(buf, my) {
     return new Promise((resolve) => {
@@ -5674,13 +5684,14 @@
       src.connect(ctx.destination);
       src.onended = () => { if (own.src === src) own.src = null; resolve(); };
       own.src = src;
+      iphoneSound("playback");
       src.start();
     });
   }
   function ownStop() {
     own.seq++;
     own.speaking = 0;
-    if (own.src) { try { own.src.stop(); } catch (e) { /* ignore */ } own.src = null; }
+    if (own.src) { try { own.src.stop(); } catch (e) { /* ignore */ } own.src = null; iphoneSound("auto"); }
   }
   // Make the next sentences early, so "Turn left now" plays without a wait
   function ownPrefetch(text) {
@@ -5749,7 +5760,7 @@
       return;
     }
     sel.disabled = false;
-    sel.append(new Option(best && (!voice.uri || voice.uri === "device") ? tr("Automatic ({voice})", { voice: shortVoiceName(best) }) : tr("Automatic"), ""));
+    sel.append(new Option(best && (!voice.uri || voice.uri === "auto" || voice.uri === "device") ? tr("Automatic ({voice})", { voice: shortVoiceName(best) }) : tr("Automatic"), ""));
     list.forEach((v) => sel.append(new Option(v.name + (v.localService ? "" : " · " + tr("online")), v.voiceURI)));
     sel.value = list.some((v) => v.voiceURI === voice.uri) ? voice.uri : "";
     note.textContent = list.length
