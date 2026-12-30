@@ -124,7 +124,7 @@ Liloland Pets Kingdom	25685	2927	273	97	1	No. 66, Jalan PPMP 7, Pusat Perniagaan
 Majlis Perbandaran Pulau Pangkor	21862	14161	133	97	1	Majlis Daerah, Sitiawan, 32200	
 Manjung Badminton Club	24650	48	265	97	1	MBC, ppmp3 2/1, Lumut, 32040	+601111469397
 Masjid An-Nasriyah	44813	495	36	97	0	Jln Raja Omar, Sitiawan, 32000	+60389259017
-Masjid Hj. Isa	64972	52809	36	97	1	125, 5, Sitiawan, 32000	+60175823247
+Masjid Hj. Isa	64972	52809	36	97	0	125, 5, Sitiawan, 32000	+60175823247
 Masjid Jamek Al-Ikhwan	6980	5040	36	97	0	Desa Manjung Raya, Perak, Lumut, 32200	+60388864000
 Maxiview Optometrist	23910	11310	327	97	1	47, Persiaran Pm 3/2, Sitiawan, 32040	+6056886339
 Maybank	29474	6778	178	97	0	Ground & 1st Floor, Sitiawan Branch, 5, Persiaran Pm 2/2, 32040	+6056886510
@@ -204,7 +204,7 @@ Manjung 3S Electronic Centre	24086	11399	250	95	1	55, Persiaran Pm 3/2, Sitiawan
 Maxwheel Auto Care	37978	990	104	95	1	1, Jln Sentosa 1, Sitiawan, 32000	+60143388601
 Moki Sushi	36863	1390	164	95	1	14, Taman Sentosa, 2, Jalan Lumut, Sitiawan, 32000	+60105299636
 OYO 89629 Hotel Kuang Hua	46961	6563	1	95	1	PT 33211, Jln Raja Omar, Sitiawan, 32000	+6056913297
-OYO 90369 Safari Hotel Lumut	12651	12235	1	95	1	Jalan Melati 1, Taman Melati, lumut, Perak., Manjung	
+OYO 90369 Safari Hotel Lumut	12651	12235	1	95	0	Jalan Melati 1, Taman Melati, lumut, Perak., Manjung	
 Pulau Sembilan	25286	29520	22	95	1	Lumut	
 Restoran Liu Xiao Fu	48423	15893	11	95	1	No 1 Jalan Medan Bauhinia 1, Taman Bauhinia, Kampung Koh, 32000, Sitiawan, PerK	+6054861350
 Restoran Manara Mekah Sitiawan	33439	2817	2	95	1	43 Jalan Sejati 2, Sitiawan, 32000	+601111125005
@@ -258,7 +258,7 @@ Soga Restaurant (一家海鲜楼)	45693	2802	2	94	1	Sitiawan, 32000	+6056915362
 Surau Madah	29035	9591	36	94	0	Jalan Sm1a/9, Sitiawan, 32200	
 Sushi Wafu - Sitiawan, Perak	34531	2945	164	94	1	103, Jalan Sejahtera 2, Sitiawan, 32000	+6056980357
 TH Dental	37091	1794	6	94	0	No6, Jalan Leo, Sitiawan, 32000	+60107655580
-Taman Emas 2	33689	12572	77	94	1	Lorong Emas 2/5 Taman Emas 2, Sitiawan	
+Taman Emas 2	33689	12572	77	94	0	Lorong Emas 2/5 Taman Emas 2, Sitiawan	
 The Resident & Co. Barbershop	27921	7328	23	94	1	Lot 7, Bazaar Mara Lumut, 32200	+60162142591
 Unicutz Hair Studio	36681	1065	111	94	1	2, 80, Lorong Ss2/2, Sitiawan, 32000	+6056916998
 Vale Malaysia Minerals Sdn Bhd	415	32213	307	94	1	Teluk Rubiah, Lumut, 32200	
@@ -442,7 +442,7 @@ Char Kuey Teow Kebun	28791	7869	44	89	1	CHAR KUEY TEOW KEBUN, 1269, Lorong Gelam
 Dr Loh Child Specialist Clinic 罗医生儿科诊所	32193	2832	188	89	1	KPJ Sri Manjung Specialist Hospital, Lot 14777&14778, Jalan Lumut, Sitiawan, 32000	+6056918369
 Esplanade Bowl Kg. Koh	49453	6316	42	89	1	PT 34229 (PASAR BASAH # PUSAT BOWLING TAMAN BUNGA RAYA, Sitiawan, 32000	+60106501989
 Euro Houz	18079	12566	135	89	1	Lot 5260 & 5261, Jalan Lumut, Sitiawan, 32040	+6056887962
-Ford Sitiawan - Sales & After Sales	28564	7173	61	89	1	NO.52 & 54, Jalan Haji Ali, 32000 Sitiawan, Perak Darul Ridzuan	+6056919595
+Ford Sitiawan - Sales & After Sales	28564	7173	61	0	0	NO.52 & 54, Jalan Haji Ali, 32000 Sitiawan, Perak Darul Ridzuan	+6056919595
 Four Square Food Court	48452	10597	11	89	1	Lot Pt 19940, Jln Raja Omar, Sitiawan, 32000	
 Hatyai Seafood	24547	14919	3	89	1	1, Jalan SM 1c/12, Sitiawan, 32040	+601128083261
 Hock Seng Hin	49203	16103	241	89	1	910, Medan Bauhinia 2, Sitiawan, 32000	+6056913045
@@ -550,7 +550,7 @@ Taman pelangi	39293	4226	243	87	1	42, Jalan Pelangi 2, Sitiawan, 32000
 Taman sentosa 2/4	36664	169	64	87	0	187, Lorong SS 2/11, Sitiawan, 32000	
 Taska Alam Ria	11742	6723	106	87	1	423, Persiaran Venice Intan 5, Lumut, 32200	+60182641345
 The Garage Cabin	3765	5475	2	87	1	Lot 6961, Lumut, 32200	+60122573369
-Tnb Power Plant Janamanjung Perak	5068	40486	437	87	1	Malaysia, Lumut, 32040	
+Tnb Power Plant Janamanjung Perak	5068	40486	437	87	0	Malaysia, Lumut, 32040	
 Unit Forensik Hospital Manjung	19558	22960	275	87	1	Sitiawan	
 Vivo Concept Store	18386	12626	53	87	1	GF 13, Billion Shopping Centre, Lumut, 32040	+60165580868
 Xin He Long Enterprise	46381	3923	13	87	1	6A, Jln Raja Omar, Sitiawan, 32000	+60165620645
@@ -629,14 +629,14 @@ Restoran Manjung Utara	24644	2391	3	85	1	Depan MP3 Sports Centre, Lumut
 Restoran Putra	24650	12556	2	85	1	Jalan SM 1C/2, Sitiawan, 32200	+60103997401
 Restoran Seri Manjung	26504	10716	32	85	1	Jalan Ciku, Sitiawan, 32200	+60125419485
 Ria Money Transfer	45869	545	94	85	1	9, Jalan Raja Omar, Sitiawan, 32000	+601800882077
-SGS Malaysia Sdn Bhd- Petrotechnical	3168	29110	26	85	1	Jalan Semarak Api, Teluk Rubiah, Seri Manjung, 32040	+6056909649
+SGS Malaysia Sdn Bhd- Petrotechnical	3168	29110	26	85	0	Jalan Semarak Api, Teluk Rubiah, Seri Manjung, 32040	+6056909649
 SGS Malaysia Sdn Bhd- Petrotechnical	48344	4299	26	85	1	NO. 20, JALAN ACHEH 2, MEDAN ACHEH, Sitiawan, 32000	+6056926204
 SJK Uk Ing	37558	16016	40	85	0	No. 1, Kampung Cina, 32000, Sitiawan, Perak	+6056912352
 SK Seri Sitiawan	16458	5064	50	85	0	No. 1, Manjung Raya, Lumut, 32200	+6056882087
 Sekolah Agama Rakyat An-Najah	23819	6721	52	85	1	Lorong Gelama 6, Sitiawan, 32040	+6056884032
 Shell	52787	19342	41	85	1	LOT 263, SIMPANG AMPAT VILLAGE, MANJUNG, 32000	
 Sofia Tomyam & Seafood	30407	4369	3	85	1	Taman Berpadu, Sitiawan, 32000	
-Tok Wan Homestay	27938	9929	70	85	1	Lot 4509, Teluk Nipah, 32300 Pulau Pangkor, Perak, Sitiawan	+60174064663
+Tok Wan Homestay	27938	9929	70	85	0	Lot 4509, Teluk Nipah, 32300 Pulau Pangkor, Perak, Sitiawan	+60174064663
 Top Wheel Auto Enterprise (Branch 3)	30463	7922	61	85	1	Persiaran Pusat, Sitiawan, 32040	+601128138836
 TotalEnergies Quartz Auto Services - Wai Lung Auto Service	20217	4890	189	85	1	39, Pusat Bandar Sri Manjung, Seri Manjung, 32040	+60175858562
 VIVO Services Centre Sitiawan	52058	6895	156	85	1	Sitiawan	+601159522486
@@ -738,7 +738,7 @@ Nanoto Garage	36039	12451	87	82	1	13 Jalan Seri Mawar 2/1, Sitiawan, 32040	+6017
 Pejabat Belia Dan Sukan Daerah Manjung	24712	12049	133	82	1	Bangunan Persekutuan, Perak, Sitiawan, 32040	+6056881699
 Pusat Bertauliah Invictus Skill Training Academy - ISTA	3544	816	620	82	1	25 Jalan Lumut Mutiara 2, 32200	+6056803837
 Pusat Tuisyen Intelek Progresif	27579	8731	287	82	1	No 112A, Tingkat 1, Persiaran PM4 Pusat Perniagaan, Sitiawan, 32040	+60122149839
-Restoran Nasi Kandar Sri Sentosa	39890	339	2	82	1	45, Jln Sentosa 1, Sitiawan, 34300	+6056981213
+Restoran Nasi Kandar Sri Sentosa	39890	339	2	0	0	45, Jln Sentosa 1, Sitiawan, 34300	+6056981213
 Sigma Accessories & Air-Cond Services	38502	1230	87	82	1	No. 1 & 2, Taman Sitiawan Jaya, Jalan Lumut, 32000, Sitiawan, Perak	+6056917200
 Sk Seri Samudera	22431	4880	102	82	1	Lumut	+60125929756
 Steady Boom Bi Bi Tinted Shop	30520	7549	150	82	1	64 Persiaran PM 2/4, Sitiawan, 32000	+60182301676
@@ -785,7 +785,7 @@ Sekolah Kebangsaan Seri Samudera	18813	4824	50	81	1	183, 173, Lorong Manjung Poi
 Sjkc Uk Dih	51859	20858	50	81	1	Kg koh, Sitiawan, 32000	
 Surau Al-Makmur IKM Lumut	16207	16146	36	81	0	Institut Kemahiran MARA Lumut, Sitiawan, 32040	
 Surau Nurul Hasanah	53304	14202	36	81	0	A1, Taman Mas, Sitiawan, 32000	+6073326644
-Tnb Power Plant Janamanjung Perak	4738	34469	437	81	1	Malaysia, Lumut, 32040	
+Tnb Power Plant Janamanjung Perak	4738	34469	437	81	0	Malaysia, Lumut, 32040	
 Yang Yang Hong Restaurant	47354	8074	11	81	1	Sitiawan, 32000	+60165554713
 kg.koh pasar, sitiawan	52087	15440	399	81	1	Sitiawan	
 福州面线寿 Hock Chew So Mee Shua Konpian	35595	21748	147	81	1	kc 117 kampung cina 32000 sitiawan perak	+60125649061
@@ -1064,7 +1064,7 @@ Mega Bundle	22982	11514	25	75	0	1 Persiaran PM 3/2, Sitiawan, 32040
 Mf Mart Seri Manjung	26072	2603	321	75	1	Jalan Ppmp 7, Pusat Perniagaan Manjung Point 1, Sitiawan, 32040	
 Nasi Lemak Cik Gayah	4920	8345	16	75	0	35 Lorong Seroja, Lumut, 32200	
 Pasar Pagi	48986	6591	13	75	1	19, Jalan Kim Joo 2, Sitiawan, 32000	
-Pasti Istiqamah Batu 7 Lekir	61639	42161	106	75	1	193, Laluan Seri Lekir 11, 32000	+60135838687
+Pasti Istiqamah Batu 7 Lekir	61639	42161	106	75	0	193, Laluan Seri Lekir 11, 32000	+60135838687
 Poliklinik Chandran	27397	8180	159	75	1	74, Jalan Pm/1, Sitiawan, 32200	+6056889163
 Poliklinik Tang / Klinik Pakar Keluarga	47763	8135	159	75	1	114, Tmn Bunga Raya, Kg Koh, Sitiawan, 32000	+6056911598
 Pusat Sumber SK St Francis	46438	4261	261	75	1	Jalan Raja Omar, Sitiawan, 32000	
@@ -1116,7 +1116,7 @@ iTworld	23313	5799	135	74	0	Pusat Perniagaan Manjung Point 3, 32040 Seri Manjung
 实兆远德教会振兴阁 - Sitiawan	37933	2275	98	74	0	BATU 1, JALAN LUMUT, TAMAN BAHAGIA, 32000 SITIAWAN, MANJUNG, PERAK.	
 AMMAR Homestay Seri Manjung	22073	16832	1	73	1	10 Jalan SM 1E/1, Sitiawan, 32040	+601118700955
 APRIL CAFE	47496	8366	28	73	0	43 Lorong Ria Jaya 2, Sitiawan, 32000	
-Ayesha Wellness Spa	63567	11912	172	73	1	16 Lorong Bakti 8, Teluk Intan, 36000	+60174170393
+Ayesha Wellness Spa	63567	11912	172	0	0	16 Lorong Bakti 8, Teluk Intan, 36000	+60174170393
 Butik maziah enterprise	32995	4292	239	73	1	14, Jalan Lumut, Sitiawan, 32000	+60176223662
 Crust & Flame Pizzeria	52713	15591	2	73	1	7 Jalan Desa Aman 1, Sitiawan, 32000	+60174929586
 Cy88 Aquarium Centre	55022	15490	142	73	0	Jalan Desa Aman 5\n, Sitiawan	+60108756619
@@ -1226,7 +1226,7 @@ Sekolah Menengah Kebangsaan Seri Samudera	16827	5677	50	70	1	Manjung Raya, Lumut
 Sekolah Rendah Agama Rakyat Al-Maarif Addiniah	21031	16400	50	70	1	Fasa 1-e3, Sitiawan, 32200	+6056884444
 Smart Little Beans Early Reading Centre	42888	6475	287	70	1	No. 51, tingkat bawah, Jalan Suria 2/3, Sitiawan, 32000	+6056911921
 Surau Al-Hidayah	18648	4273	36	70	1	Lumut, 32040	
-Surau Taman Seri Lekir	62418	42887	36	70	1	Laluan Seri Lekir 7, 32000	
+Surau Taman Seri Lekir	62418	42887	36	70	0	Laluan Seri Lekir 7, 32000	
 Taman Sitiawan Jaya	39167	3810	64	70	0	Sitiawan	
 tior wellness and beauty sitiawan	53162	1757	224	70	1	No 452, Persiaran setia 20, Sitiawan, 32000	+60182422899
 Agrowbest Gallery North Sdn Bhd	40095	863	46	69	0	Taman Sitiawan 1, 32000	+60196242682
@@ -1260,7 +1260,7 @@ A Print	40362	47	222	67	0	2 Jalan Lumut, Sitiawan, 32000	+60194500033
 Al-Ikhsan Manjung	27687	7713	246	67	0	131, Jalan Pm/6, Sitiawan, 32040	+60197078776
 Aroma Village Station Warung and Cafe	17322	29050	267	67	0	Lot 1631, Jalan Kampung Pencalang, Sitiawan, 32200	+60183622069
 CBM Tuition Centre	18084	19037	287	67	0	513 Persiaran SM 2B/23, Sitiawan, 32040	+60125164933
-Coway Lumut - Authorized Agent Ahmad Teddy	671	5243	12	67	0	1 Jalan Lumat Indah, Lumut, 32200	+60142255866
+Coway Lumut - Authorized Agent Ahmad Teddy	671	5243	12	0	0	1 Jalan Lumat Indah, Lumut, 32200	+60142255866
 D'Venice Restaurant	8317	3653	2	67	0	72, Persiaran Venice Sutera 1, Lumut, 32200	+60125297720
 Farmasi CMZ JAYA	24485	1763	181	67	0	194, Jalan Ppmp 10, Sitiawan, 32040	+60195242089
 Jasa Tax & Accounting Services	34434	2873	349	67	0	No.91, 1st Floor, Jalan Sejahtera 2, Sitiawan, 32000	+6056917037
@@ -1519,7 +1519,7 @@ Homestay Sitiawan - Tmn Hijau 1	45710	11935	1	57	0	233 Lorong Hijau 1/3, Sitiawa
 Izzabell Wedding Planner	27568	8024	72	57	0	248 Tingkat Atas, Jln PPMP 3/4, Pusat Perniagaan Manjung Point 3, 32040 Seri Manjung, Perak, Lumut	+60189669419
 Kampung Batu 8 Lekir	62964	50924	64	0	0	Sitiawan	+601120629844
 Kedai Emas Zaitun	18693	10389	228	57	0	Jalan Dato Yu Neh Huat, Sitiawan, 32040	+6056886227
-Keong Hin - Roof Leak Repair 维修屋顶漏水	30054	6575	430	57	0	19 Jalan Menglembu Impiana 19, Ipoh, 31450	+60103965685
+Keong Hin - Roof Leak Repair 维修屋顶漏水	30054	6575	430	0	0	19 Jalan Menglembu Impiana 19, Ipoh, 31450	+60103965685
 Lee Electric Setiawan	46472	4327	144	57	0	7&8, Jln Raja Omar, Sitiawan, 32000	+6056913325
 Lekir Bulk Terminal Teluk Rubiah	1751	43807	206	0	0	Lumut Port, Sitiawan	
 Limcons Construction	50335	18509	187	57	0	No, 36 (BWH) Kedai Jalan Lekir, Sitiawan, 32000	+60165546366

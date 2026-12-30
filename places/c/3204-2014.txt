@@ -102,7 +102,7 @@ Klinik Medinna	46432	4450	88	99	1	NO 15-G, Block A, Pusat Perniagaan The Atmosph
 Klinik Pergigian Dental Republik Cyberjaya	40533	45998	35	99	1	A-2A, BLOK A, Jalan GC 1, Cyberjaya, 63000	+60196161092
 Klinik Pergigian Dr Feeliz Putra Perdana Puchong	12868	29248	35	99	0	67, Jalan Putra Perdana 2/1, Puchong, 47130	+601111882787
 Klinik Pergigian Dr Smile	45038	2450	35	99	0	Jalan Atmosphere 7, Seri Kembangan, 43400	+60183221005
-Klinik Pergigian Dr. Smile	57855	45813	35	99	1	No 3, Jalan P8G1, Putrajaya, 62050	+60127113365
+Klinik Pergigian Dr. Smile	57855	45813	35	99	0	No 3, Jalan P8G1, Putrajaya, 62050	+60127113365
 Klinik Pergigian IZRA Putrajaya	60706	35244	35	99	1	Blok A-T.01-U, 07, Jalan P8c/2, Putrajaya, 62250	+60135303221
 Klinik Pergigian Qistina	47690	3007	35	99	1	29, Jalan Bpp 5/1, Seri Kembangan, 43300	+60123622576
 Klinik Pergigian Sparkle	1558	3007	35	99	1	15-1, Prima Bizwalk, Jalan Tasik Prima 6/2, Puchong, 47150	+60127330474
@@ -292,7 +292,7 @@ Canton Boy	36664	48154	2	98	1	UG 20, Dpulze Shopping Centre, Lingkaran Cyber Poi
 Chennai Spice	40325	45429	60	98	0	10, Jalan GC 9, Cyberjaya, 63000	+60383251221
 Chery Flagship Service & Spare-Parts Centre Bukit Puchong (Lesydear Automobile Sdn Bhd)	19512	619	6	98	0	2, Jalan BP 4, Puchong, 47120	+601700829956
 Chong Wei Auto and Tire Services	48048	3610	104	98	1	2, Jalan Bpp 5/3, Seri Kembangan, 43300	+60143865882
-Chop D'Stop Cafe	47121	3472	2	98	1	Bazaar Rakyat PKPS, Seri Kembangan, 43100	+60183155956
+Chop D'Stop Cafe	47121	3472	2	98	0	Bazaar Rakyat PKPS, Seri Kembangan, 43100	+60183155956
 DAISO Dpulze Shopping Mall	37426	48107	31	98	1	UG11, Dpulze Shopping Centre,, Lingkaran Cyber Point Timur, Cyberjaya, 63000	+60383225782
 DDF Car Accessories	199	31428	87	98	1	Perdana Industrial Park, 22A-1, Jalan PP 16/2, Puchong, 47130	+60142386315
 DF Pet Grocery	3953	5601	273	98	1	No.115G ,Block G ,Tanming Boulevard, Jalan Meranti Jaya 3/1, Puchong, 47120	+60146742638
@@ -551,7 +551,7 @@ Primary Guard - Managed Cybersecurity and Cloud Services Malaysia	36994	46430	77
 Print Here Studio	25600	49063	222	97	1	A.02.01 Tamarind Square, Cyberjaya, 63000	+601156437149
 Prospek Cemerlang Daycare and Tuition Centre	7173	3034	278	97	1	1, Jalan PU 10/8, Puchong, 47100	+60380519553
 ProtectHealth Corporation	45101	46019	355	97	1	F01 & F02, 1st Floor, Block 2300 Century Square, Jalan Usahawan, Cyberjaya, 63000	+60386872525
-Pullman Putrajaya Lakeside	53606	35296	1	97	1	2,Jalan 5/5,Presint 5, Putrajaya, 62200	+60388900000
+Pullman Putrajaya Lakeside	53606	35296	1	0	0	2,Jalan 5/5,Presint 5, Putrajaya, 62200	+60388900000
 Putra Perdana Lake	5051	29825	416	97	1	Jalan Putra Perdana, Puchong	
 Putrajaya Food Truck Hotspot	60615	48905	2	97	1	Jalan Tuanku Abdul Rahman, Putrajaya, 62000	+60388886633
 Radzs Hair Studio Cyberjaya	25946	49452	224	97	1	D1-03-05, Tamarind Square, Persiaran Multimedia, Cyberjaya, 63000	+601112180256
@@ -596,7 +596,7 @@ Universiti Malaya	39247	42589	56	97	1	Main Building, 3410, Jalan Teknokrat 3, Cy
 VBEST Tuition Centre 补习中心	42194	10425	554	97	1	No 5, 2nd floor, Jalan Sierra 10/1, Puchong, 47120	+60163523188
 Vebo Auto Service	22277	51103	150	97	1	10, Jalan Autoville 1, Autoville, Persiaran Multimedia, Cyberjaya, 63000	+60166802020
 Vstyle Hair and Makeup Studio	41113	45460	111	97	1	No.10-G ,Block I,Jalan GC11 Glomac, Cyberjaya, 63000	+60166322910
-Warong Wak Joe	36608	53408	2	97	1	Lingkaran Cyber Point Barat, Cyberjaya, 68000	+60182583886
+Warong Wak Joe	36608	53408	2	97	0	Lingkaran Cyber Point Barat, Cyberjaya, 68000	+60182583886
 WordsWorth Language Centre	37102	45398	427	97	1	Blok 4810-03-42 CBD Perdana, 2, Persiaran Flora, Cyberjaya, 63000	+60383220907
 Xing Zhu Chinese Restaurant	49624	46546	2	97	1	Persiaran Multimedia, Cyberjaya, 63000	+60383127000
 YT Network (M) Sdn Bhd	36380	3462	156	97	1	15 Jalan Suria Puchong 2, Seri Kembangan, 47110	+60389401680
@@ -675,7 +675,7 @@ Ministry of Housing and Local Government	59648	62993	133	96	1	51, Persiaran Perd
 Motor Part	881	4482	134	96	1	No 29-1B, Jalan Tasik Prima 5/ 2, Block C, Prima Biz Hub, Puchong, 47150	+60163503579
 Mr. Kabab and Biryani	36010	53398	251	96	0	93-G, B12 Avenue, Lingkaran Cyber Point Barat, Cyberjaya, 63000	+60383209993
 Neutone Graphic Sdn Bhd	7259	11657	124	96	1	30, Jalan Meranti Jaya 11, Puchong, 47100	+60380682116
-Nonno Coffee Cafe	52821	65228	10	96	1	Unit 9, Promenade Floor, Jalan Venna P5/2, Putrajaya, 62150	+60383282120
+Nonno Coffee Cafe	52821	65228	10	96	0	Unit 9, Promenade Floor, Jalan Venna P5/2, Putrajaya, 62150	+60383282120
 POSLAJU National Courier	61963	51173	82	96	1	Pusat Perkhidmatan Poslaju Putrajaya,Lot R19, Bangunan Auditoriu,No 24, Persiaran Perdana,Kompleks P, 62675	+60388902489
 PPAM Melinjau	49083	15062	6	96	0	Jalan P11E/1, Putrajaya, 62300	+60388903950
 Pasar Presint 8	60245	35032	135	96	1	Putrajaya, 62250	
@@ -692,7 +692,7 @@ RBC Investor Services	41124	53906	72	96	1	Wisma RBC, Cyberjaya, 63000	+603868638
 Raihana One Bistro	28677	56682	60	96	1	Persiaran Bestari, Cyberjaya, 63000	+60383223786
 Restoran Arinee Ikan Bakar Tomyam&seafood	46500	4388	95	96	1	The Atmosphere bandar putra permai, Seri Kembangan, 43300	+60172488404
 Restoran Shahnaz Maju	57719	45501	2	96	0	NO 13, Jalan P8G1/Fasa 8C3, Putrajaya, 62250	+60388617565
-Restoran Thai Tom Yam King	58476	45660	3	96	1	8, Jalan Diplomatik 2, Presint 15, Putrajaya, 62550	+60126032247
+Restoran Thai Tom Yam King	58476	45660	3	96	0	8, Jalan Diplomatik 2, Presint 15, Putrajaya, 62550	+60126032247
 Restoran Wai Wai	2759	5603	11	96	1	149-G, Jalan Meranti Jaya 3/1, Puchong, 47120	+60380689611
 Rizz Autoworks	47939	3164	150	96	1	17, Jalan Bpp 5/3, Seri Kembangan, 43300	+60389590530
 SK Putrajaya Presint 111	47746	18577	50	96	1	Jalan P11j1, Putrajaya, 62300	+60388884220
@@ -721,7 +721,7 @@ Taman Prima Tropika	48503	6023	77	96	1	Taman Prima Tropika, Seri Kembangan, 4330
 Tamara Residence	58863	44842	6	96	0	Blok B, Jalan Temoleh P8/4, Putrajaya, 62250	+60198886938
 Tealive Menara KPDNHEP Presint 2	63357	49420	58	96	0	Aras G (Menara), No, Koperasi Warga KPDNHEP Bhd, Kementerian Perdagangan Dalam Negeri Hal Ehwal Pengguna, 13, Persiaran Perdana, Putrajaya, 62623	
 Tech Mahindra	42258	54353	72	96	1	12122, Persiaran APEC, Cyberjaya, 63000	+60388828000
-Technology Depository Agency	61149	52666	133	96	1	Level 17, Tower 6, Sky Park@Cyberjaya, 47100 Cyberjaya, Selangor Darul Ehsan, Malaysia, Putrajaya	+60383224422
+Technology Depository Agency	61149	52666	133	96	0	Level 17, Tower 6, Sky Park@Cyberjaya, 47100 Cyberjaya, Selangor Darul Ehsan, Malaysia, Putrajaya	+60383224422
 Thai Tomyam Kung Ayer 8	58350	45930	3	96	1	Jalan P8G, Putrajaya, 62000	+60132831259
 The ARC Cyberjaya	26151	45943	80	96	1	persiaran bestari, Cyberjaya, 63000	+60133909969
 Topaz Landscape and Nursery	44987	5014	480	96	1	Lot 32537, Jln Atmosphere Utama 2, Seri Kembangan, 43300	+60122332298
@@ -730,7 +730,7 @@ Unit Xray Hospital Putrajaya	54209	43057	275	96	0	Putrajaya
 WOW Supplies Sdn Bhd (formerly Wengseng oa sales & services)	15246	1112	402	96	1	8A Jalan BP 6/13, bandar bukit puchong, 47100	+60380638100
 Waynum hardware sdn bhd	22431	3487	71	96	1	8, Jalan BP 4/2, Puchong, 47100	+60380616611
 mamu pakar char kuay tiaw	7225	33507	2	96	1	48, Jalan Putra Perdana 5/1, Puchong, 47100	+60122603394
-10 gram	41892	47893	28	95	1	Tamarind Square, Cyberjaya, 43200	+60390110500
+10 gram	41892	47893	28	95	0	Tamarind Square, Cyberjaya, 43200	+60390110500
 7-Eleven	44191	48024	31	95	0	2350 Persiaran Multimedia Cyber 6, Cyberjaya, 63000	
 99 Speedmart	8834	30466	31	95	0	Ground Floor, No: 68, Lingkungan Putra Perdana, Puchong, 47100	+60333626863
 99 Speedmart Permai Square	47445	3953	31	95	0	No: 1 & 3, Jln BPP 5/7, Seri Kembangan, 43300	+60333626863
@@ -809,7 +809,7 @@ Nori Property | Putrajaya	35845	51930	28	95	1	G-11, Block B Lingkaran Cyber Poin
 Olala Music Centre	3117	5607	266	95	1	137-1, block H, Tanming boulevard, Jalan Meranti Jaya 3/1, Puchong, 47100	+60167778337
 PEKEMA	37245	55196	98	95	1	Persiaran Cyber Point Selatan, Cyberjaya, 63000	+60383227311
 PIXLJAYA | LED Virtual Production Studio	30503	45033	791	95	0	Multimedia University - MMU Cyberjaya, Faculty of Cinematic Arts, 63000	+60168230708
-PIZZA HUT XPRESS DPULZE	37028	48320	47	95	1	Lot No. LGK 05, DPULZE Shopping Centre, 68000 Cyberjaya, Selangor	
+PIZZA HUT XPRESS DPULZE	37028	48320	47	95	0	Lot No. LGK 05, DPULZE Shopping Centre, 68000 Cyberjaya, Selangor	
 PUSPAL	59631	62815	6	95	0	28 Persiaran Perdana, Putrajaya, 62100	+60389115356
 Pak Tam Cafe Hospital Putrajaya	54692	43510	275	95	0	Putrajaya	
 Pasar Ekonomi Econsave Menara Paragon	26800	46639	13	95	0	GF-13A, Menara Paragon, Persiaran Bestari, Cyber 11, Cyberjaya, 63000	
@@ -832,7 +832,7 @@ Restoran War Roda Baru	16719	2407	16	95	1	Jalan BP 6/2, Puchong, 47100	+60146231
 S P Setia	24280	34025	77	95	1	Persiaran Setia Eco Glades, Setia Eco Glades, Cyber 1, Cyberjaya, 63000	+60380082228
 Samudra Communication Sdn Bhd	21811	2046	156	95	1	5 Jalan BP 4/5, Puchong, 47120	
 Sanderling Lakefront Cyberjaya	22977	39672	77	95	1	Persiaran Semarak Api, Cyberjaya, 63000	+60172488789
-Sandy Beach Putrajaya	49953	64256	22	95	1	pullman-Parking Garage, 4 Jalan Conlay, Bandar Kuala Lumpur, 50450	
+Sandy Beach Putrajaya	49953	64256	22	95	0	pullman-Parking Garage, 4 Jalan Conlay, Bandar Kuala Lumpur, 50450	
 Sau Seng Lum 修成林展览中心(五百罗汉)	278	42046	257	95	1	Pusat Pameran, Jalan Putra Perdana 10, Taman Putra Perdana, 47100 Puchong, Selangor Darul Ehsan, Malaysia.	+60166879119
 Sekolah Rendah Agama Al-Najah	54137	36153	52	95	0	Jalan P9a, Putrajaya, 62000	+60199845323
 Sekolah Seri Puteri	46608	56610	102	95	0	Persiaran Tasik, Cyberjaya, 63000	+60383192414
@@ -845,7 +845,7 @@ Soon Seng Klang Bah Kut Teh 顺成肉骨茶	39804	54864	2	95	1	Cyberjaya, 63000	
 Sopoong Dpulze Mall	37080	48546	177	95	1	UG 21, Persiaran Multimedia, Cyberjaya, 63000	+60383226661
 Suite Derma Darah Puspanitapuri Putrajaya	64176	32605	188	95	1	Putrajaya, 62000	
 Sukhothai Cuisine Cyberjaya	26026	49195	2	95	1	A-03-07, Tamarind Square, Persiaran Multimedia, Cyberjaya, 63000	+60173466380
-Surau Al Mubarak	7600	10727	36	95	1	Jalan meranti 6, Puchong	+601128515257
+Surau Al Mubarak	7600	10727	36	95	0	Jalan meranti 6, Puchong	+601128515257
 Surau Dpulze	36835	48434	145	95	1	TimurCyber 1263000, Level UG, Dpulze Cyberjaya, DPulze Lingkaran Cyberjaya Point	
 Surau Flora Rosa Presint 11 (Surau Kariah)	55722	25084	145	95	1	Jalan P11, Putrajaya, 62300	
 TSI Sports Arena Cyberjaya	44191	44790	458	95	0	Lot PT 12068, Jalan Usahawan 2, Cyberjaya, 63000	+60102482944
@@ -993,7 +993,7 @@ Aufa Laundry Puchong	10438	1872	100	93	1	39, Jalan PU 9/1, Puchong, 47100	+60192
 Bestinet Sdn Bhd	37279	55755	72	93	1	Block 5, Corporate Park, Star Central, Lingkaran Cyber Point Timur, Cyberjaya, 63000	+60388007000
 Blok 8A2, Fasa 8	57076	38167	80	93	1	Presint 9, Putrajaya	
 Century Square	44726	46185	72	93	1	Jalan Usahawan, Cyberjaya, 63000	
-Chan Mari Chan	34884	41372	139	93	1	Lot 224, Jalan Tun Mutahir, Kampung Morten, Cyberjaya, 75300	+6062811169
+Chan Mari Chan	34884	41372	139	93	0	Lot 224, Jalan Tun Mutahir, Kampung Morten, Cyberjaya, 75300	+6062811169
 Coffea Coffee Prima Avenue Cyberjaya	40994	49016	10	93	1	prima avenue, Cyberjaya	+60102421270
 Cubixi Worldwide (M) Sdn Bhd	25600	49357	438	93	1	D3-05-18, Tamarind Square, Persiaran Multimedia, Cyber 9, Cyberjaya, 63000	+60383208197
 DELL Cyberjaya Malaysia	42029	56326	72	93	1	Persiaran Rimba Permai, Cyberjaya, 63000	+6042873066
@@ -1045,7 +1045,7 @@ Pasaraya Rakan Seri Kembangan	50016	2058	13	93	0	Unit 5, Lot 49053, Jln Putra Pe
 Poké Village	25890	50089	418	93	1	03-01 & 03-01A Tamarind Square, Persiaran Multimedia, Cyberjaya, 63000	+60167859411
 Pop Meals	37091	48297	267	93	1	Lot LG-22, DPULZE Shopping Centre, Persiaran Multimedia, Cyberjaya, 63000	+60383280169
 Pro Office Technology	37285	45825	72	93	1	4811-1-43A Jalan Perdana CBD2, Persiaran Flora, Cyberjaya, 63000	+60383227868
-Pusat Bimbingan Az Zuhdi	13073	36194	63	93	1	No 12, Jalan Putra Perdana 3/23, Puchong, 47100	+60383222565
+Pusat Bimbingan Az Zuhdi	13073	36194	63	93	0	No 12, Jalan Putra Perdana 3/23, Puchong, 47100	+60383222565
 Pusat Khidmat Kontraktor	62168	49045	133	93	1	Aras 5, Blok Menara, Putrajaya, 62100	+60388805653
 Putra Bikers Network	47155	4282	268	93	1	Jln BPP 5/8, Seri Kembangan, 43300	+60127849544
 Rebana Kebab Cafe Cyberjaya	40749	49926	292	93	1	Galleria Cyberjaya, Unit 3-1 Jalan Teknokrat 6, Cyber 5, Galleria, 63000	
@@ -1071,7 +1071,7 @@ Tealive Ayer@8	58766	45904	28	93	1	Unit A2-G-5C, Ayer@8, Jalan P8G, Putrajaya, 6
 The Cyber Skyclinic	44521	47999	188	93	1	9th Floor iTech Tower, Jalan Impact, Cyberjaya, 63000	+60129822019
 The Tarik Corner	36351	46344	2	93	1	Malakat Mall, 65 Lingkaran Cyber Point Timur, Cyberjaya, 63000	+60162189530
 The Vape Apes Putrajaya	59107	40955	286	93	1	No C20-A, First Floor, Jalan Seluang P8/7, Putrajaya, 62250	+601159985100
-UniSZA Putrajaya	56063	60160	56	93	1	K-3A-01 Conezion Commercial, Persiaran IRC 3, IOI Resort City, Putrajaya, 62502	+60386901084
+UniSZA Putrajaya	56063	60160	56	93	0	K-3A-01 Conezion Commercial, Persiaran IRC 3, IOI Resort City, Putrajaya, 62502	+60386901084
 Uptown Equin Park	46017	3647	92	93	1	Jalan Putra Permai, Seri Kembangan, 43300	
 Warisan Ambo Seafood	52530	2774	95	93	1	Seri Kembangan, 43400	+60389574495
 YDI Synergy Sdn Bhd	15223	2190	233	93	1	No. 12B, Jalan BP 6/6, Puchong, 47100	+60380661122
@@ -1161,7 +1161,7 @@ Seroja Apartments	148	39828	6	92	0	Jalan Putra Perdana 10, Puchong, 47130	+60383
 Simple Box Food	25622	49546	72	92	1	Unit D3-05-15. Tamarind Square, Persiaran Multimedia, Cyberjaya, 63000	+60123070778
 Sterling Prima Sdn Bhd	35823	51614	474	92	1	No 5G & 6G, Neocyber,Lingkaran Cyber Point Barat, Cyberjaya, 63000	+60383221329
 Surau An-Nur MCMC	45312	47845	36	92	1	Level 5, MCMC Tower, 1, Jalan Impact, Cyberjaya, 63000	
-Suruhanjaya syarikat malaysia Putrajaya	63584	49502	133	92	1	Jalan RU 3/9a, Seksyen 3, 40000 Shah Alam, Selangor, Malaysia, Putrajaya, 62623	+6044485130
+Suruhanjaya syarikat malaysia Putrajaya	63584	49502	133	0	0	Jalan RU 3/9a, Seksyen 3, 40000 Shah Alam, Selangor, Malaysia, Putrajaya, 62623	+6044485130
 Taalam Event Studio	40857	8271	127	92	1	Bandar 16 Sierra, Puchong, 47110	+60125052534
 Tadika Al Baghdadi Cyberjaya	21902	64708	106	92	1	No.26-01, Macreca 19, Jalan 19, 1, Persiaran Rimba Permai, Cyberjaya, 63000	+60123269854
 Taman Pancarona, Presint 18	65115	53725	27	92	0	Presint 18, Putrajaya, 62150	+60133200362
@@ -1172,7 +1172,7 @@ Uncle K Kopitiam	41005	48975	60	92	1	Prima Avenue , Jalan Teknorat 5, Cyberjaya,
 Uni Smart Pest Control	14933	2275	464	92	1	93, Jalan BP 6/3, Puchong, 47120	+60129879936
 Warung Che Mat Fu	21208	63951	16	92	1	30A, Jalan 19/1, Masreca 19, Persiaran Rimba Permai, Cyberjaya, 63000	+60194110748
 World Health Organization Global Service Centre - Malaysia	41932	49845	98	92	1	4th Floor, Prima Avenue 8, Block 3508, Jalan Teknokrat 6, Cyberjaya, 63000	+60388717111
-Ztec Resources Sdn Bhd	33860	13573	124	92	1	No. 3, Lot 11131, Jalan MU1/6R, Seksyen 7, Lot 11131, Jalan MU 1/6R, Puchong, 47120	+60380668436
+Ztec Resources Sdn Bhd	33860	13573	124	92	0	No. 3, Lot 11131, Jalan MU1/6R, Seksyen 7, Lot 11131, Jalan MU 1/6R, Puchong, 47120	+60380668436
 68 Restaurant	40544	7053	11	91	1	10, JALAN D'ALPINIA 10 TAMAN D'ALPINIA Sepang, Puchong, 47120	+601112818611
 A Raa Thai Tomyam	52707	36331	2	91	1	15a, Jalan P9 B/1, Putrajaya, 62250	+60388935030
 AJ Wellness Centre Putrajaya	48798	17761	49	91	0	12 Jalan Jati Bukit P11/9, Putrajaya, 62300	+601115113656
@@ -1192,7 +1192,7 @@ Blue Window Child Care Centre	26476	50292	278	91	1	C-02-03, Tamarind Square, Per
 Bobbio Design	36755	3795	86	91	1	32A, Jalan Suria Puchong 1, Seri Kembangan, 47110	+60389576096
 Chalks Technology Sdn. Bhd.	15684	929	380	91	1	21A, Jalan BP 6/11, Puchong, 47120	+60380610090
 Char Kway Teow Pak Teh	983	6223	2	91	1	66G, Jalan Putra Impiana 1, Puchong, 47120	+60168128812
-Cicah	46000	4399	2	91	1	37 Jalan Alam Suria 15/1/4, Puncak Alam, 42300	+601168682396
+Cicah	46000	4399	2	0	0	37 Jalan Alam Suria 15/1/4, Puncak Alam, 42300	+601168682396
 Cyberia clubhouse cafe	28330	47857	28	91	1	Clubhouse Cyberia, Cyberjaya, 63000	+60182841548
 D'Tandoor Restaurant	58510	46322	60	91	1	Lot A1- LG - 1, Ayer@8, Jalan P8G, Putrajaya, 62250	+60378802020
 DHL Express Service Point	41016	48294	461	91	1	East Wing AP Info. Services S/B, 3509 & 3511, Jln Teknokrat 5, Cyberjaya, 63000	+60167191153
@@ -1203,7 +1203,7 @@ Dras Engineering Sdn. Bhd.	34047	13720	233	91	1	No 6, Lot 11131, Jalan Meranti 1
 D’Meranti	14888	21456	2	91	1	Lot No. 3602, Jalan Meranti 1, Kampung Pulau Meranti, Puchong, 47120	+60183789659
 E2 Power Sdn Bhd	41818	48924	72	91	1	3rd Floor, Prima Avenue, 3506, Jalan Teknokrat 5, Cyberjaya, 63000	+60320345034
 Energy Commission	64927	50580	133	91	1	12, Jalan Tun Hussein, Putrajaya, 62100	+60388708500
-Everlife-Medigene	14984	2148	603	91	1	20 Jalan SS 2/66, Petaling Jaya, 47300	+60378726000
+Everlife-Medigene	14984	2148	603	0	0	20 Jalan SS 2/66, Petaling Jaya, 47300	+60378726000
 Explorer Marine Centre	10939	20468	309	91	1	5, Jalan Ptp 1/2, Puchong, 47120	+60380521111
 FR Garage	48008	490	150	91	1	34 Jalan BPP 8/3, Seri Kembangan, 43300	+60193714959
 Fatimah Grand Hall	29332	13915	302	91	1	10 Jalan Meranti 4, Puchong, 47120	+601121899092
@@ -1223,7 +1223,7 @@ Jabatan Pakar Bedah Mulut & Maksilofasial Hospital Putrajaya	54659	43425	275	91	
 Jhin Key Locksmith (Tukang Kunci) Cyberjaya & Putrajaya	35953	51913	558	91	1	10, Neo Cyber, Lingkaran Cyber Point Barat, Cyberjaya, 63000	+60193198362
 Kafa SRI Al Falah Bestari	46478	4351	52	91	1	pusat perniagaan, 12-1,Blok A, Jalan Atmosphere 2, Seri Kembangan, 43300	+60139184557
 Kebayan Coner	25144	14570	16	91	1	Sport arena cyberjaya\n\n, 47120	+60122253842
-Kediaman Rasmi Perdana Menteri	65063	26617	133	91	1	Kompleks Seri Perdana, Putrajaya, 62502	
+Kediaman Rasmi Perdana Menteri	65063	26617	133	91	0	Kompleks Seri Perdana, Putrajaya, 62502	
 Klinik Pergigian Dental Place	44105	47456	35	91	1	P1-33-A, (1st Floor) Shaftsbury Square, Persiaran Multimedia, Cyberjaya, 63000	+60382138822
 Kumon Taman Putra Perdana	11753	27604	287	91	1	No. 1-28B, 30B, 32B, Jalan Putra Perdana 1/3, Taman Putra Perdana, 47100, Puchong, Selangor, 47130	+60123075010
 Let's Peekaboo Childcare Centre	59551	46397	106	91	1	Ayer@8, Lot C1-1-3a, Putrajaya, 62250	+60138335113
@@ -1275,7 +1275,7 @@ aldar.lounge	26675	46753	28	91	1	L1-02, Tower A, Paragon@Pan'gaea, Persiaran Bes
 A&W Malaysia - Official	39924	54408	32	90	1	Kanvas@Prima 15, Cyberjaya, No. G-8 (Retail Space), Kanvas@Prima 15, Jalan Teknokrat 6, Cybejaya, 63000	+60383222816
 A&W Malaysia - Official	10330	61378	32	90	1	Lot No. 15, KM24.3, ELITE Highway, Dengkil Rest & Service Area Southbound, Dengkil, Cyberjaya, 43800	+601117009640
 AJ Fitness Centre	49123	17802	49	90	1	No.12b, Jln Jati Bukit P11/25, Putrajaya, 62250	+60196499636
-Adwrap Specialist	14620	1656	150	90	1	1 Jalan PJS 8/2, Petaling Jaya, 46150	+60169663369
+Adwrap Specialist	14620	1656	150	0	0	1 Jalan PJS 8/2, Petaling Jaya, 46150	+60169663369
 Affin Bank Putrajaya	65524	43005	178	90	0	Bangunan Jabatan Akauntan Negara, KEMENTERIAN KEWANGAN, 1, Persiaran Perdana, Putrajaya, 62594	+60382302222
 Al Baghdadi Playtime Centre	57781	46001	106	90	1	Putrajaya, 62250	+60173704931
 Amanah Saham Nasional Berhad (Putrajaya)	61803	51727	45	90	1	Putrajaya	+60388904880
@@ -1322,7 +1322,7 @@ PLT Scientific Sdn Bhd	20030	1275	262	90	1	10, Jalan BP 4, Bandar Bukit, Puchong
 Pasar Tani Putrajaya	57818	59596	235	90	0	Presint 2, Putrajaya, 62000	
 Pejabat Pos Bandar Bukit Puchong	14950	603	82	90	1	1, Jalan BP 7/13, Puchong, 47100	+601300300300
 Pet Kingdom	42826	10416	315	90	1	2-2, Sierra Zentro, 1, Jalan Sierra 10/2, Puchong, 47120	+601158553605
-Petron Elite Highway	10524	63298	41	90	1	REHAT & RAWAT DENGKIL SELATAN, KM 23, KAW, ELITE, Cyberjaya, 63000	+60387606204
+Petron Elite Highway	10524	63298	41	90	0	REHAT & RAWAT DENGKIL SELATAN, KM 23, KAW, ELITE, Cyberjaya, 63000	+60387606204
 Petronas PUCHONG GATEWAY	35578	3742	41	90	0	Lot PT 48733, Mukim Petaling (LDP Puchong Gateway), Seri Kembangan, 47100	+60389457187
 Physiogo Cyberjaya	37381	46161	284	90	1	4812 - 0 - 51, CBD Perdana, 2, Persiaran Flora, Cyberjaya, 63000	+60196871510
 PjHomes	63152	46747	77	90	1	Menara PjH No. 2, Jalan Tun Abdul Razak, Presint 2, Putrajaya, 62100	+601117225773
@@ -1337,7 +1337,7 @@ Sarcom Technology Sdn Bhd	40840	49523	384	90	1	Unit 16-1, Galleria Cyberjaya, Ja
 Sauna Luxe Malaysia	6928	9630	23	90	1	No.18, Jalan MJ14, Taman Industri Meranti Jaya, Puchong, 47120	+60380630760
 Sekolah Rendah Abedeen	51683	30062	50	90	0	Cyberjaya, 63000	+60162612846
 Sfera Residensi Seri Kembangan	45852	3017	6	90	0	5, Jln Atmosphere Utama 1, Seri Kembangan, 43300	+60321637700
-Shotokan Budokai Putrajaya Presint 11	48372	18018	317	90	1	Jalan Tun Perak 5, Taman Tun Perak, Putrajaya, 43200	+60108003656
+Shotokan Budokai Putrajaya Presint 11	48372	18018	317	90	0	Jalan Tun Perak 5, Taman Tun Perak, Putrajaya, 43200	+60108003656
 Smoked Kingdom	58146	46337	76	90	1	B1, G-1, Jalan P8G, Putrajaya, 62000	+60198569140
 Surau Istiqamah (Surau Solat Jumaat)	65377	55346	36	90	1	Putrajaya, 62100	
 Tadika Sri Pelangi Putrajaya	63703	28154	106	90	0	JALAN P17A,PUSAT KOMUNITI PARCEL 17 RK1,PRESINT 17, 62150 PUTRAJAYA. WILAYAH PERSEKUTUAN.	+60123180276
@@ -1475,7 +1475,7 @@ Hijrah Station	13704	4724	44	88	1	Puchong, 47100	+60192561928
 Indo Cafe	40522	46632	2	88	1	Parcelhub, 6 Jalan GC 3, Cyberjaya, 63000	
 IndoBowl	26487	49084	108	88	1	8-05A Persiaran Multimedia, Cyberjaya, 63000	+601111583528
 Institute of Labour Market Information and Analysis - ILMIA	43941	46205	133	88	1	G07-G12 Ground Floor, Right Wing, Block 2320, Century Square, Jalan Usahawan, Cyberjaya, 63000	+60338182433
-Jabatan Pengurusan Sisa Pepejal Negara	59767	62862	307	88	1	24, Persiaran Perdana, Putrajaya, 50490	+60388914501
+Jabatan Pengurusan Sisa Pepejal Negara	59767	62862	307	88	0	24, Persiaran Perdana, Putrajaya, 50490	+60388914501
 Just Shawarma	45101	3331	160	88	1	No. 7-G, Block C, Jalan Atmosphere 6, The Atmosphere Business Centre, Seri Kembangan, 43300	+60389570140
 Kampung Curry Fish Restaurant (甘榜咖喱鱼)	734	6205	11	88	1	56g Jalan Putra Impiana 6, Puchong, 47120	+60176996311
 Kantan Cafe	51427	41462	28	88	1	putrajaya sentral, 62250	+60168547830
@@ -1569,7 +1569,7 @@ Opah Freshmart	10297	31180	62	87	1	GM9A, Jalan Putra Perdana 5c/2, Puchong, 4713
 Oxford Business College Malaysia	13465	958	6	87	0	62 Jalan BP 6/8, Puchong, 47120	+601121005541
 Pak Long Bihun Sup Kaki Ayam Utara	53043	2809	16	87	1	Seri Kembangan, 43400	+60187637590
 Perdana Lake Jogging Track	50676	53787	416	87	1	Persiaran Tasik, Cyberjaya, 63000	
-Perodua Sales Advisor Connie Chiam Sunway Subang	22067	1752	189	87	1	Lot 4881, Jalan SS13/2, Subang Jaya Industrial Estate, 47500 Subang Jaya, Selangor, Puchong	+60122962332
+Perodua Sales Advisor Connie Chiam Sunway Subang	22067	1752	189	0	0	Lot 4881, Jalan SS13/2, Subang Jaya Industrial Estate, 47500 Subang Jaya, Selangor, Puchong	+60122962332
 Poliklinik Gomez	36790	49600	188	87	1	Lot U, Street Mall, Cyberjaya, 63000	+60383181916
 Pop Meals	41153	49252	267	87	1	Block 3503, Prima 3, Jalan Teknokrat 5, Cyberjaya, 63000	+60183667943
 Radius Business Park by Emkay Group	39879	38883	77	87	1	Radius Business Park, Jalan Teknokrat 2, 1, Radius, Cyberjaya, 63000	+60126602973
@@ -1651,7 +1651,7 @@ Super Poly Industries	20093	1207	632	86	1	5, Jalan BP 4/8, Puchong, 47100	+60380
 Surau Al-Islah Fasa 7 Presint 9	55905	39654	36	86	1	Pangsapuri Penjawat Awam, Fasa 7, Jln P9c/1, Putrajaya, 62250	+601163260400
 Surau Amaniah Ipd Putrajaya	55022	41764	36	86	0	Ibu Pejabat Polis, Putrajaya, 62500	
 Surau Dar (Surau Solat Jumaat)	47866	16095	145	86	1	Jln P11G, Putrajaya, 62300	
-Tadika Muhammad Al Fateh	58066	35457	106	86	1	Blok E1, Fasa, 12, Jln P9c/1, Putrajaya, 62050	+60388615297
+Tadika Muhammad Al Fateh	58066	35457	106	86	0	Blok E1, Fasa, 12, Jln P9c/1, Putrajaya, 62050	+60388615297
 Taman Suria Tropika - TST	57725	8418	64	86	0	Seri Kembangan	+60167464769
 Tamarind Suites By Subhome	26379	49812	70	86	1	Cyberjaya	+60382136279
 Unihub Auto Sdn. Bhd	2839	13384	150	86	1	5, Jalan Meranti Permai 6, Puchong, 47100	+60380626633
@@ -1662,7 +1662,7 @@ Wisma Shell, Shell Business Service Centre, Cyberjaya	39247	44503	72	86	1	Jalan 
 Woodfire Cyberjaya	41221	47055	203	86	1	63200, F-G-12, Blok F, Jalan GC 3, Glomac, Cyberjaya, 63000	+601121444300
 ZEN Computer Systems Sdn Bhd	36937	44687	380	86	1	4808-1-28, CBD Perdana 2, Persiaran Flora, Cyberjaya, 63000	+60386862268
 Zen PC	36915	48539	259	86	1	Lot P09, Level P1, Dpulze Shopping Centre, Lingkaran Cyber Point Timur, Cyberjaya, 63000	+60386882378
-Zero93 motorworks	57491	707	417	86	1	Residensi Idaman Abadi, off tropicana Height 2, Kajang 2, Semenyih, 43500	+60148787829
+Zero93 motorworks	57491	707	417	86	0	Residensi Idaman Abadi, off tropicana Height 2, Kajang 2, Semenyih, 43500	+60148787829
 今东方 Chinese Restaurant	5438	5579	11	86	1	Jalan meranti jaya, Puchong	+60380516917
 25 Startups	37705	54936	637	85	1	Block 19, Star Central, Lingkaran Cyber Point Timur, Cyberjaya, 63000	
 A-Park Puchong	21219	14811	127	85	1	3275, Jalan Pulau Meranti, Kampung Pulau Meranti, Selangor, Puchong, 47100	+601110285151
@@ -1694,7 +1694,7 @@ Cuckoo Putrajaya	65115	50198	45	85	1	9.6M . 27-4 Cuckoo Putrajaya Agent, 62675	+
 Cyberjaya, Kuala Lumpur	41477	50372	222	85	1	Kuala Lumpur, Petaling Jaya	
 D'Island Residence	1046	20330	243	85	1	Puchong, 47100	+60194116899
 DNC Automation (M) Sdn Bhd	4539	12627	233	85	1	No 5, Jalan Meranti Jaya, Jalan MJ 13, Puchong, 47120	+60380513881
-DP10-Expatriates Services Division-Immigration Msia	64324	50411	133	85	1	Packet Hub, 159 Jalan Templer, Petaling Jaya, 46050	+60378397171
+DP10-Expatriates Services Division-Immigration Msia	64324	50411	133	85	0	Packet Hub, 159 Jalan Templer, Petaling Jaya, 46050	+60378397171
 Deluxe Ingredients Sdn Bhd	26623	46381	1093	85	1	persiaran bestari, cyber 11, Cyberjaya, 63000	
 EV World Hotel Cyberjaya	37285	45466	1	85	1	5 Persiaran Flora, Cyberjaya, 63000	+60193121134
 Early Impression Childcare Centre	39185	39348	287	85	1	H1-1, H1-2 & H2-3, Block H, Jalan Radius 1/1E, Cyberjaya, 63000	+601110611006
@@ -1714,7 +1714,7 @@ IQOS Corner, 7-Eleven Tanming Boulevard	6189	5548	31	85	0	Block C, 49-G, Jln Mer
 IQOS Partner - Pods & Tobacco	40584	46156	339	85	1	No. 6-G, (Block C), Jalan BC 1 Clomac, Cyber 12, at Pods & Tobacco Cyberjaya, 63200	+60193076211
 Ikan Bakar - Terminal	37500	49158	95	85	1	Cyberjaya	
 J Gelato Coffee Dessert	40948	49045	167	85	1	No. A2 Prima 4, Jalan Technokrat 5, Cyberjaya, 63000	+60102421270
-Juiceking Tasty Foods	36101	52517	202	85	1	1 Jalan Laman Orkid 3/1, Nilai, 71800	+60146055300
+Juiceking Tasty Foods	36101	52517	202	0	0	1 Jalan Laman Orkid 3/1, Nilai, 71800	+60146055300
 Kelas Latihan Putrajaya - Silat Cekak Malaysia	59619	33298	98	85	1	Fasa 4, Blok 4D, Presint 9, Putrajaya, 62250	+60178801157
 Kementerian Wilayah Persekutuan Dan Kesejahteraan Bandar	64716	44794	133	85	1	Aras 1-4, Blok 2 Menara PJH, Presint 2, Putrajaya, 62100	+60388897888
 Ketua Pengarah JPPKK	61576	50033	6	85	0	Pejabat Ketua Pengarah Pendidikan Politeknik & Kolej Komuniti Aras 5, Galeria PjH, Jalan P4W, Persiaran Perdana, Putrajaya, 62100	
@@ -1750,7 +1750,7 @@ Plaza TERRA	57579	47979	6	85	1	Jalan P8H, Presint 8, Putrajaya, 62000	+601944947
 Plaza Tol Puchong Selatan	25890	4228	307	85	1	Lebuhraya Damansara, Puchong	
 Plaza Tol Putrajaya	37341	27597	8	85	1	Maju Expressway , Kuala Lumpur - Putrajaya Highway, Cyberjaya, 63000	+60383159000
 Proton Lesydear Bukit Puchong	19370	534	1004	85	1	2 Jalan BP 4, Puchong, 47100	
-Putrajaya Persint 2	61690	43990	80	85	1	Jalan P 11j, Putrajaya	
+Putrajaya Persint 2	61690	43990	80	85	0	Jalan P 11j, Putrajaya	
 Qattleya Langkawi Homestay	2634	28774	70	85	1	Puchong	+60104326782
 Red Abstract Hair Studio Sierra Fresco	37603	9727	111	85	1	Lot 5-3, Sierra fresco, jalan Sierra 10/1 Bandar 16 sierra puchong,47110 Selangor	+60389591439
 Rimburgs SDN BHD	37256	22975	6	85	0	No. 12, Jalan IMP 1/3, Pusat Teknologi Sinar Meranti, Puchong, 47120	+60122886759
@@ -1775,7 +1775,7 @@ Taman Industri Meranti Puchong	4192	12966	27	85	1	Puchong
 Taman Industri Meranti Puchong	4943	11627	27	85	1	Puchong	
 Tupperware Brands Studio Cyberjaya	37922	51218	45	85	1	Plaza Crystalville, Cyberjaya, 63000	+60192214456
 USANA	2292	6492	395	85	1	16, Jalan Meranti Jaya 2/4, Puchong, 47120	+601159366876
-Upstream BPO Sdn Bhd	37165	46435	336	85	1	Menara Manulife, Floor 13-A, Jalan Gelenggang, Kuala Lumpur, 50490	+60327744041
+Upstream BPO Sdn Bhd	37165	46435	336	85	0	Menara Manulife, Floor 13-A, Jalan Gelenggang, Kuala Lumpur, 50490	+60327744041
 VBEST Tuition Centre	36397	52786	554	85	1	30-1, BZI AVENUE 1 @ NEOCYBER, Lingkaran Cyber Point Barat, Cyberjaya, 63000	+60163523188
 VPS Malaysia	45038	52144	496	85	1	Computer Exchange 2 Datacenter, 7118 Jalan Impact, Cyberjaya, 63000	+60321499314
 Value Bazaar	41329	46968	13	85	1	F-8, block F, Jalan GC3, Glomac Cyber 12, Cyberjaya, 63000	+60383220380
@@ -1801,9 +1801,9 @@ Cempaka Laundry	47616	4044	100	84	1	6, Jln BPP 5/7, Seri Kembangan, 43300	+60176
 Dewan Kompleks Kejiranan, Presint 9	55165	34881	232	84	1	Jalan P9 C/7, Presint 9, Putrajaya, 62250	+60126979861
 Dewan Tun Canselor Mmu Cyberjaya	30224	43255	56	84	1	Multimedia University Jalan Multimedia, 63000 Cyberjaya, Selangor, Malaysia, Cyberjaya, 63100	+60977376863
 Earthly Treasures	44947	5029	480	84	1	Lot 32537, Jln Atmosphere Utama 2, Seri Kembangan, 43300	+60162108611
-Empire Sushi	58470	7812	175	84	1	LG-K14, Lower Ground Floor, IOI City Mall, Lebuh IRC, IOI Resort City, Seri Kembangan, 62502	+60380800273
+Empire Sushi	58470	7812	175	84	0	LG-K14, Lower Ground Floor, IOI City Mall, Lebuh IRC, IOI Resort City, Seri Kembangan, 62502	+60380800273
 Farmasi Pharmart Cyberjaya	45067	47372	181	84	1	P1-18, Persiaran Multimedia 6, Cyberjaya, 63000	+60147533657
-Fourbest Tile S/B	37011	4002	419	84	1	42, Jalan Suria 1, Pusat perniagaan suria, Puchong	+60192174817
+Fourbest Tile S/B	37011	4002	419	84	0	42, Jalan Suria 1, Pusat perniagaan suria, Puchong	+60192174817
 Hazzana Boutique Hotel	44441	2904	1	84	1	13, Block D, Jalan Atmosphere 7, The Atmosphere, Bandar Putra Permai, Jln Putra Permai, Seri Kembangan, 43300	+60389571155
 Herbina Restaurant	40436	45031	139	84	1	PROPERTY 1G, JALAN GC 9, GLOMAC, Cyberjaya, 63000	+60146313421
 Hi-Tech Instruments	20042	2936	124	84	1	19, Jalan BP 4/8, Puchong, 47120	+60380612228
@@ -1839,7 +1839,7 @@ Restoran MAN Ayam Kampung, Seri Kembangan	48417	65	2	84	1	54 Jalan BPP 8/4, Seri
 Scienotech Sdn Bhd	60615	35791	72	84	0	Jalan P8/C-1, Putrajaya, 62250	
 Sierra 1	37381	9151	80	84	0	4 Persiaran Sierra Mas Utama, Sungai Buloh, 47000	
 Sitimurni	46113	3755	6	84	0	BUTIK SITIMURNI\n\n28-G, Blok A, Jalan Atmosphere 3, Jalan Putra Permai, Pusat Perniagaan Atmosphere, 43300 Seri Kembangan, Selangor\n\n	+60196924522
-SkyProp Real Estate	57440	45538	485	84	1	130 Jalan Warisan Sentral 4, Dengkil, 43900	+60109335948
+SkyProp Real Estate	57440	45538	485	0	0	130 Jalan Warisan Sentral 4, Dengkil, 43900	+60109335948
 Surau Abu Talhah	1786	37996	145	84	1	9, Surau abu talhah, Rosanavilla 2B, Jalan, Puchong, 47130	+60145921987
 Surau Al-Aziz	49367	16134	36	84	1	Surau Al-Aziz, Apartment PR1MA, Jalan P11E/5, Putrajaya, 62300	
 Suruhanjaya Komunikasi dan Multimedia Malaysia	45459	48172	98	84	1	Alamat Ibu Pejabat, MCMC Tower 1, Jalan Impact, Cyber 6, Cyberjaya, 63000	+60386888000
@@ -1884,7 +1884,7 @@ Markas SMART, NADMA	30282	22078	133	83	1	Jalan Pulau Meranti, Puchong, 47120	+60
 Marlo and Friends Pet Shop	28245	56725	142	83	1	Kenwingston Business Centre Kenwingston Square Garden, 01-3A, Persiaran Bestari, Cyberjaya, 63000	+60123729090
 Masjid Putra Presint 1	58988	42791	36	83	1	Dataran Putra, Putrajaya	
 Mcentury Lubricants and Chemicals Sdn Bhd	18960	2046	72	83	1	4, Jalan BP 5/9, Puchong, 47100	+60358895063
-Miebizenterprise	4499	13609	45	83	1	2 Jalan Imam Ayob 2, Kapar, 42200	+60123941383
+Miebizenterprise	4499	13609	45	83	0	2 Jalan Imam Ayob 2, Kapar, 42200	+60123941383
 Neotech Solutions	1547	2872	463	83	1	17-4, Prima Bizwalk, Jalan Tasik Prima 6/2, Puchong, 47150	+60163308767
 Nr Laundry And Tailors	37688	51176	283	83	1	C-G-03 plaza crystavill Vita 2 cyber 12 Cyberjaya, 63000	+60172370513
 Om Sri Maha Aathi Nageswari Amman Puchong Gateway	30839	3732	264	83	0	PERSATUAN PENGANUT OM SRI MAHA AATHI NAGESWARI AMMAN PUCHONG, Pt 111145, Jln Suria Puchong 6, Seri Kembangan, 47110	+60162163024
@@ -1945,11 +1945,11 @@ Fella Design	36755	3875	86	82	1	32a, Jalan Suria Puchong 1, Seri Kembangan, 4711
 FixerLab Solutions - Gadget Repair & Service Specialist	60074	34942	380	82	1	1 Jalan P8A, Putrajaya, 62250	+60177007650
 Formeniaga Training Centre	47678	3343	298	82	1	6 Jalan BPP 5/4, Seri Kembangan, 43300	+601174855776
 GET GEARED Bikers MotoExpert - 1st Bengkel Tayar Motor Cyberjaya	22402	51129	417	82	1	Persiaran Multimedia, GET GEARED Bikers MotoExpert, 3, Jalan Autoville 1, Cyberjaya, 63000	+60382308915
-Garden Stand and Nursery	29485	24085	298	82	1	Lot 4071, Jalan Meranti Perdana 2, Puchong, 47180	+60126653372
+Garden Stand and Nursery	29485	24085	298	82	0	Lot 4071, Jalan Meranti Perdana 2, Puchong, 47180	+60126653372
 Goreng Pisang Perindu	35999	53408	74	82	1	93G, Lingkaran Cyber Point Barat, Cyberjaya, 63000	+60162830354
 Green Eagle Agri 1936	20502	3318	413	82	1	6 Jalan BP 4/7, Puchong, 47120	+60380609921
 Ibu Pejabat Jpj Putrajaya	62259	55770	133	82	0	Aras 3-5 No 26 Jalan Tun Hussein Presint 4, Putrajaya, 62100	
-Immigration Office Putra Jeya	63402	50380	133	82	1	88 Jalan Perdana, Bandar Kuala Lumpur, 50480	
+Immigration Office Putra Jeya	63402	50380	133	82	0	88 Jalan Perdana, Bandar Kuala Lumpur, 50480	
 Iqram Tomyam	7292	33319	3	82	0	48, Jalan Putra Perdana 5e, Puchong, 47100	
 JQ Automotive Service Centre	42979	9977	150	82	1	Jalan Sierra 10/3, Puchong, 47120	+60195806180
 JQ Automotive Service Centre	36010	13333	150	82	1	NO12-G, JALAN SIERRA 10/3, BANDAR 16 SIERRA, Puchong, 47120	+60195806180
@@ -1957,7 +1957,7 @@ Jackson recond station	11195	19015	383	82	1	3 Jalan PTP 1/3, Puchong, 47120	+601
 Kafe Rampai Sari Perbadanan Putrajaya	61258	51706	2	82	0	Perbadanan Putrajaya, KOMPLEKS PERBADANAN PUTRAJAYA KAFETERIA, Persiaran Perdana, 62675	+60192121407
 Klinik Alam Medic	1473	4425	159	82	1	Jalan Tasik Prima 5/1, Puchong, 47100	+60380651729
 Leann Aesthetic	6872	13841	224	82	1	38-1, Jalan TTP 1, Puchong, 47120	+60168221992
-Lemang Tok Bakar Lejen	12510	36159	147	82	1	Simpang empat, Jln Aman Putra, Bandar Nusaputra, Puchong, 47100	+60183989359
+Lemang Tok Bakar Lejen	12510	36159	147	82	0	Simpang empat, Jln Aman Putra, Bandar Nusaputra, Puchong, 47100	+60183989359
 MBA by Anglia Ruskin University with FTMS Cyberjaya	40942	43771	56	82	1	Cyberjaya	+60193859956
 Ma'alimut Tanzeel	57593	45903	287	82	1	10A, Jalan P8G1, Putrajaya, 62250	+60388810677
 Masayu Putrajaya Homestay	50836	19141	70	82	1	80, Jalan P11f/3, Putrajaya, 62300	+60193713005
@@ -1972,7 +1972,7 @@ Proton Cyberjaya Putrajaya - Aiman Ismail	22829	50478	61	82	1	9 Jalan Autoville 
 Puchong 向阳安亲班及补习中心Smart Home Tuition & Daycare Center	11338	1349	106	82	1	7b Jalan Utama 2/8, Puchong, 47140	+60380683188
 Restoran Al Azad	26589	47313	2	82	1	GF 03, Paragon Pangaea, Persiaran Bestari, Cyberjaya, 63000	+60178928840
 Restoran Robien Maju	59323	40708	3	82	1	Precinct 8, Dengkil, 62250	+60135211105
-Revowood Sdn Bhd	18722	3622	338	82	1	13 Jalan TPP 5/6, Puchong, 47160	+60175688696
+Revowood Sdn Bhd	18722	3622	338	0	0	13 Jalan TPP 5/6, Puchong, 47160	+60175688696
 Rimau Cafe	61952	54551	28	82	1	Menara KBS, Lorong seni, Putrajaya, 62000	+60133807010
 Royal Bank of Canada Data Center, Cyberjaya	40971	50881	178	82	1	Cyberjaya	
 Royal Butter Chicken	26310	50055	147	82	1	Level 3, Port 1964, Tamarind Square, Lot 8, Tamarind Bldg Rd, Cyberjaya, 63000	+60172647417
@@ -1985,7 +1985,7 @@ Seroja Cyberjaya	21924	64780	111	82	1	62 (Ground Floor) Jalan 19/1 Persiaran Rim
 Sierra 6	36858	10985	77	82	0	Jln Sierra 6/2, Puchong, 47120	
 SoyaDer Putra Perdana	7770	33730	45	82	1	Jalan PP 5D, Taman Putra Perdana, Puchong, 47130	+60142234087
 Surau As Sakinah, TPP	15303	29110	98	82	1	Jalan Putra Perdana 3A, Puchong	+60137422211
-Syahmi Nissan Cyberjaya (sales)	23011	50778	61	82	1	Cyberjaya, 63000	+601123802481
+Syahmi Nissan Cyberjaya (sales)	23011	50778	61	0	0	Cyberjaya, 63000	+601123802481
 Tactical Communications HQ	56888	1057	124	82	1	Taman Pinggiran Putra, Seri Kembangan	+60193349271
 Taska Qaseh Suri	37552	51566	106	82	1	1, Jalan Vita, Cyberjaya, 63000	+60196152029
 Taska Sweet Kinders	50107	17416	106	82	1	33, Jalan P11f/13, Putrajaya, 62300	+60193257151
@@ -2002,7 +2002,7 @@ AF Manufacturing Services	19250	2543	619	81	1	No. 18, Jalan BP 4, Bandar Bukit, 
 Aadhira Textiles	41062	44641	319	81	1	No 3A-G Block J Jalan GC11, Glomac, Cyberjaya, 63000	+60129011665
 Abadi Heights Veria	25537	9468	77	81	1	Jalan Abadi 1/9, Puchong, 47100	
 Alam Perdana Industrial Park	989	36486	77	81	1	Industrial Park, Jalan PP 11/3, Alam Perdana, Puchong, 47130	+60126892286
-Autoworks Continental Car Specialist	23091	50726	150	81	1	2 Jalan P/10, Bandar Baru Bangi, 43650	+60193257959
+Autoworks Continental Car Specialist	23091	50726	150	0	0	2 Jalan P/10, Bandar Baru Bangi, 43650	+60193257959
 B&B Lookbook	38309	4656	239	81	1	D'Alpinia Business Park, BP-G-23A, Jalan BPD 1, 47100 Puchong, Selangor D'ALPINIA BUSINESS PARK (Orange Block	+60163658837
 Brother Kitchen厨房仔	42091	9829	2	81	0	33 Jalan Sierra 11/2, Puchong, 47120	
 Cobay D'Pulze Cyberjaya	36755	48768	312	81	1	Persiaran Multimedia, Cyberjaya, 63000	+60142506152
@@ -2043,17 +2043,17 @@ Plaza Desaria Villa Condominium	28108	7304	211	81	0	Jalan Desaria 1, Puchong
 Poney @ Dpulze Shopping Centre	37142	48472	386	81	0	G19, Dpulze Shopping Centre, Lingkaran Cyber Point Timur, Cyberjaya, 63000	+60383221381
 Proline Motor Garage Bangi	36704	53004	152	81	1	1 Jalan 1, Kajang, 43000	+60182779433
 Pusat Komunikasi Strategik Umt, Putrajaya	58646	46084	56	81	1	Putrajaya	
-R.E.A.L Kids	60325	40108	63	81	1	8 Jalan BPU 1, Puchong, 47100	+60389407718
+R.E.A.L Kids	60325	40108	63	0	0	8 Jalan BPU 1, Puchong, 47100	+60389407718
 RG Racing Store	14444	929	268	81	1	48, Jalan BP 7/11, Puchong, 47100	+60162422553
 RN Cafe	4340	3717	16	81	1	BLOCK F-G-4, PANGSAPURI SERI UTAMA, Jalan Puchong Utama 6, 47100	+60103041183
 Restoran Ar Bistro	40351	7316	2	81	1	1, Jalan D Alpinia 10, Puchong, 47120	+60389385766
 Roti Canai Uncle Jef	13073	29794	2	81	0	Roti Canai Uncle Jef, 17 Jalan Putra Perdana 2/2, Puchong, 47130	
 San Glass Sdn Bhd	2150	12631	479	81	1	4 Jalan Meranti Perma 7, Puchong, 47120	+60193296192
 Santai Dessert Puchong	10877	32413	229	81	1	GM-10B (Tingkat Atas, Jalan Putra Perdana 5d/1, Puchong, 47130	+60173183837
-Selera Aokme	15621	36156	2	81	1	JALAN SUKEPI 4/6, TAMAN SRIKANDI, Jenjarom, 42600	+60132566264
+Selera Aokme	15621	36156	2	0	0	JALAN SUKEPI 4/6, TAMAN SRIKANDI, Jenjarom, 42600	+60132566264
 Sierra 12 N'dira	43025	14009	243	81	1	Jln Sierra 12/1A, Puchong, 47100	+60139684626
 Specialist clinics, Putrajaya Hospital	54459	43391	275	81	0	Putrajaya	
-Sunshine Marble Sdn. Bhd.	19507	879	338	81	1	No. 6, Jalan TPP 5/7, Taman Perindustrian Puchong,Selangor, 47160	+60122372208
+Sunshine Marble Sdn. Bhd.	19507	879	338	0	0	No. 6, Jalan TPP 5/7, Taman Perindustrian Puchong,Selangor, 47160	+60122372208
 Surau Al Mustoffa	59625	32387	145	81	1	BLOK, Fasa 4 Presint 9, 1, Jalan P9b1/4, Putrajaya, 62250	
 Surau Saidina Ali	56166	34821	145	81	1	Jalan P9f, Putrajaya, 62250	+60133683864
 The Bike Spa	43850	283	274	81	0	5 Jalan KP 4/8, Seri Kembangan, 43300	
@@ -2066,7 +2066,7 @@ Wisma VKids Trend	14955	2703	72	81	1	38, Jalan BP 6/6, Puchong, 47120	+601027756
 XTS Technologies Sdn Bhd	5694	11700	318	81	1	Taman Industry, 21, Jln MJ 14, Puchong, 47100	+60380662496
 AOB Group	6519	11542	420	80	1	45 Jalan Meranti Jaya 2/11, Puchong, 47120	
 ASNB Putrajaya	61985	51442	133	80	1	Putrajaya	+60388904880
-ATN Travel	36072	45528	8	80	1	25 Jalan Ampang, Bandar Kuala Lumpur, 50450	+601161113113
+ATN Travel	36072	45528	8	80	0	25 Jalan Ampang, Bandar Kuala Lumpur, 50450	+601161113113
 Anytime Fitness	26043	49911	49	80	1	Lot 3M-01, Level 3M, Persiaran Multimedia, Cyver II (Tamarind Square), Cyberjaya, 63000	
 Apitt Men Spa	25258	12404	23	80	1	21 Jalan Abadi 1/1, Puchong, 47120	+60107647856
 Asia 小炒	17311	4522	11	80	0	8 Jalan BP 5/11, Puchong, 47120	
@@ -2076,7 +2076,7 @@ Bank Gen Agromakanan Kebangsaan - Mygenebank	64631	6200	133	80	1	Persiaran MARDI
 Basis Bay Cyberjaya	38098	60470	243	80	0	Lot 7041, Cyberjaya	
 Burger King	24462	41396	32	80	1	D3-03-07, Tamarind Square, Persiaran Multimedia, Cyber 11, 63000 Cyberjaya, Selangor	
 Burger King	15422	49289	32	80	1	Unit B1, Block B, Garden Valley, Jalan Cyber Valley 1A/1, Pusat Perniagaan Cyber Valley, Dengkil, Selangor Darul Ehsan.	
-ChooChii Car Wash & Detailing Centre ioi Conezion	28626	56911	274	80	1	Level 1, Conezion ioi, Dengkil, 62502	+60124358184
+ChooChii Car Wash & Detailing Centre ioi Conezion	28626	56911	274	80	0	Level 1, Conezion ioi, Dengkil, 62502	+60124358184
 Collection O Meta City Residences	44174	3192	1	80	1	Jln Atmosphere Utama 2, Pusat Bandar Putra Permai, Seri, Kuala Lumpur	
 CyberSecurity Malaysia	44066	51575	438	80	1	Level 7 Tower 1, Menara Cyber Axis, Jalan Impact, Cyberjaya, 63000	+60388007999
 Cyberia Condominium	27693	45710	6	80	0	Jalan Cyberia 4, Cyberjaya, 63000	+60172858727
@@ -2114,7 +2114,7 @@ MKAZ	37910	51469	107	80	1	1, Plaza Crystalville, E-G-08 Jalan Vita, Lingkaran Cy
 Madison Skin Laboratory	37233	44797	224	80	1	4809-0-30 GF, Block 4809, CBD Perdana 2, Cyberjaya, 63000	+60193809366
 Mafioso Shellaut	8897	5567	95	80	1	Uptown Puchong Night Bazaar, 47120	+60175659525
 Mamak Cyberia	28080	47992	60	80	0	Persiaran Multimedia, Cyberjaya, 63000	
-Mawar Sepakat Venture	12760	28408	354	80	1	1 Jalan Lombong Timah 2, Shah Alam, 42450	+60192861140
+Mawar Sepakat Venture	12760	28408	354	0	0	1 Jalan Lombong Timah 2, Shah Alam, 42450	+60192861140
 McCafé	34890	3878	10	80	0	Lot No. 48733, Mukim Petaling LDP Puchong Gateway, 47100, Puchong, Selangor, Malaysia	
 McCafé	40493	49100	10	80	0	Prima 5-B, Jalan Teknorat 5, 63000, Cyberjaya, Selangor Darul Ehsan	
 McCafé	11628	2506	10	80	0	2, Jalan BP 7/1 Sierra 7, Bandar Bukit Puchong, 47120 Puchong, Selangor	
@@ -2220,7 +2220,7 @@ klang Valley Distribution Terminal - KVDT	44731	20564	316	79	0	18 Jalan Lestari 
 Al-Baghdadi Playtime Center APC Presint 11	53674	16732	287	78	1	Jalan P11d/19, Putrajaya, 62300	+60123473837
 Alfred Import and Export	18238	2008	135	78	1	30, Jalan BP 5/9, Puchong, 47100	+60358785335
 Amway It Services Sdn Bhd	42075	44471	355	78	1	Address 43000, Jalan Apec, Cyberjaya, 63000	+60379645222
-Auditorium LKIM	28279	11256	133	78	1	Wisma Kim Man, 512 Jalan Pudu, Bandar Kuala Lumpur, 55100	
+Auditorium LKIM	28279	11256	133	78	0	Wisma Kim Man, 512 Jalan Pudu, Bandar Kuala Lumpur, 55100	
 Aurora Chemicals Sdn. Bhd.	6172	10605	26	78	1	PT55650 & PT 556511, Jalan Meranti Jaya 9, Puchong, 47100	+60380623110
 CIC	1444	4389	106	78	1	No. 5-2 & 6-2, The Wharf, Jalan Tasik Prima 5/1, Puchong, 47150	+60380667357
 CIC Where Leaders Are Born Glomac, Cyberjaya	41375	46620	106	78	1	F-1-03 Block F, Jln GC 3, Cyberjaya, 63000	+60386876999
@@ -2360,7 +2360,7 @@ Andalusia Travel & Tours	59141	46199	81	77	0	Ayer 8, Putrajaya, 62250
 Ani Orkid Tomyam Thai	11	30917	3	77	0	Jalan PP 16/2, Puchong, 47100	
 Anis Sup Utara Xpress	57872	59011	211	77	0	Jalan P4 H, Putrajaya, 63000	
 Apartment Fasa 10 Presint 9	56007	36027	123	77	0	Jalan Merpati P9C, Putrajaya, 62250	
-Apartment Fasa 12 Presint 9	58333	35433	123	77	0	Jalan P9 C/1, Putrajaya, 62050	+60192927641
+Apartment Fasa 12 Presint 9	58333	35433	123	0	0	Jalan P9 C/1, Putrajaya, 62050	+60192927641
 Apartment Fasa 4A, Presint 8	60410	35181	123	77	0	Jalan P8D, Presint 8, Putrajaya, 62250	
 Apartment Fasa 4B	58060	41208	123	77	0	Jalan P8, Putrajaya, 62250	
 Apartment Fasa 7	56109	39536	123	77	0	Jalan P9C/1, Presint 9, Putrajaya, 62250	
@@ -2394,7 +2394,7 @@ Ayers Rock Butcher &Grill Cyberjaya	41091	49343	203	77	0	Prima Avenue, Cyber 5, 
 Az Smart Barbershop	46489	18343	110	77	1	C-G-04-1 Jalan P11 E,Presint 11, Putrajaya, 62300	+60192520993
 Az-Zain Putrajaya Halal Mart	48861	17355	55	77	1	1A Jalan Jati Bukit P11/25, Putrajaya, 62300	+60149645134
 BARA NGOPI HOUSE	44855	2596	2	77	0	D-5G JALAN ATMOSPHERE 7, Seri Kembangan, 43300	+60128187754
-BIT Group Sdn Bhd	37177	44649	26	77	1	Block 4809-3A-29, Jalan Perdana, Cyberjaya, 52200	+60383200100
+BIT Group Sdn Bhd	37177	44649	26	77	0	Block 4809-3A-29, Jalan Perdana, Cyberjaya, 52200	+60383200100
 BMW Group Malaysia	38883	49077	26	77	1	3501, Jalan Teknokrat 5, Cyberjaya, 63000	+60388873888
 Badminton court	40743	48964	265	77	0	Jalan Teknokrat 5, Cyberjaya, 63000	
 Bahagian Dasar Saraan, Wang Awam dan Khidmat Pengurusan (Kementerian Kewangan)	64551	47454	26	77	0	Aras 3 Selatan, Perbendaharaan, Putrajaya, 62592	
@@ -2459,7 +2459,7 @@ Cafe Puffy Buffy	37245	44835	28	77	0	Cyberjaya Business District Perdana 2, 6300
 Cafe Warisan Station	57412	45716	28	77	0	No. 20, Jalan P8G1, Putrajaya, 62250	
 Cakoi Legend Hj Hamid	47826	3747	74	77	0	Jalan Prima Tropika, Seri Kembangan, 43300	
 Caltex	19848	52699	122	77	0	Persiaran Multimedia, Cyberjaya, 63000	
-Cambridge Education	56081	20374	586	77	0	No.10 Jalan Diplomatik 3, Presint Diplomatik, 62050	+60388811020
+Cambridge Education	56081	20374	586	0	0	No.10 Jalan Diplomatik 3, Presint Diplomatik, 62050	+60388811020
 Car Wash 1881	40527	45330	404	77	0	Jalan GC 13, Cyberjaya, 63000	
 Car Wash Polish & Wax	7765	33519	404	77	0	Jalan Putra Perdana 5e, Puchong, 47100	
 Caring Pharmacy	6411	5636	181	77	0	Jalan Meranti Jaya, Puchong, 47100	
@@ -2489,7 +2489,7 @@ Cleanpro Express	11673	29797	115	77	0	No.13, Jalan Putra Perdana 2/1, Puchong, 4
 Cleanpro Ibu Sayang Self Service Laundry	26601	49633	100	77	0	B.01.06, Tamarind Square, Cyberjaya, 63000	
 Clinic Mediviron	11178	30875	159	77	1	1 Jalan Putra Perdana 5c/1, Puchong, 47100	+60383192291
 Cluck'nCone	26919	39948	32	77	0	Jalan Atelier 3, Cyberjaya, 63000	
-Compuzone	47263	52256	259	77	1	Lot 2.45, Second Floor, IOI City Mall, Lebuh IRC, IOI Resort City, Cyberjaya, 62502	+60389586641
+Compuzone	47263	52256	259	77	0	Lot 2.45, Second Floor, IOI City Mall, Lebuh IRC, IOI Resort City, Cyberjaya, 62502	+60389586641
 Constant Pharmacy	36881	47787	181	77	0	22A, Jalan Desa Jaya, Cyberjaya, 58100	+60379802018
 Cool Blog	11701	29611	58	77	0	Jalan Putra Perdana 2/1, Puchong, 47130	
 Corner 33	41108	48999	74	77	0	Jalan Teknokrat 5, Cyberjaya, 63000	
@@ -2568,7 +2568,7 @@ Eclipse Residence @ Pan'gaea	25583	47095	123	77	0	Persiaran Multimedia, Cyberjay
 Eco Group International Sdn Bhd	20360	4151	26	77	0	No 5, Jalan BP 4/9, Bandar Bukit Puchong, 47120	
 Eco-Shop Putra Perdana	11314	20183	31	77	0	JALAN PTP 1/2, Putra Perdana, 47120	
 Eco-Shop Taman Myra Meranti	30464	14617	31	77	0	Kampung Pulau Meranti, Puchong, 47120	
-Edmark Industries Sdn Bhd	8846	12845	124	77	1	7, Jalan Tpk 2/3, Taman Perindustrian Kinrara, Section 2, 8Th Miles Jalan Puchong, Kuala Lumpur, 58200	+60380752233
+Edmark Industries Sdn Bhd	8846	12845	124	0	0	7, Jalan Tpk 2/3, Taman Perindustrian Kinrara, Section 2, 8Th Miles Jalan Puchong, Kuala Lumpur, 58200	+60380752233
 Empire Kopihouse	25758	50141	10	77	0	D3-01, Persiaran Multimedia, Cyberjaya, 63000	
 Emraz Travel & Tours Sdn. Bhd	59380	46270	107	77	0	Block D level 1, ayer @ 8, jalan P&G, putrajaya, 62550	
 Equinix KL1	37086	61606	380	77	0	Jalan Cyber Point 4, Cyberjaya, 63000	
@@ -2771,7 +2771,7 @@ MR.D.I.Y. Express	9824	33068	71	77	0	Taman Putra Perdana, Puchong, 47100
 MRT 16 Sierra Station	39748	16546	446	77	0	Jalan 16 Sierra, Puchong, 47110	
 MSC Malaysia Innovation Centre	40738	47619	26	77	0	Block 3440 (EB1), Cyberjaya, 63000	
 MTC - Metro Transport College	18300	20672	56	77	1	Lot 3579, Jalan Akademi, Pulau Meranti, Puchong, 47120	+60126866709
-Maahad Tahfiz Darul Izzah	44544	50176	52	77	1	6441 Jalan Makmur Teras Jernang, Cyberjaya, 43650	+60129158069
+Maahad Tahfiz Darul Izzah	44544	50176	52	77	0	6441 Jalan Makmur Teras Jernang, Cyberjaya, 43650	+60129158069
 Machiato coffee station	46204	3294	10	77	0	1, Jln Atmosphere Utama 1, Seri Kembangan, 43300	
 Madah Xtra	62322	49673	31	77	0	Jalan Pembangunan, Putrajaya, 62250	
 Madam Kwan’s	44953	47451	2	77	0	P3A-13A shaftsbury square, Cyberjaya, 63000	
@@ -3289,7 +3289,7 @@ Malaysia Microelectronic Solutions	42399	47192	45	76	1	Suite S01, 2nd Floor, 230
 Move Robotic Sdn. Bhd.	45522	44452	603	76	1	A-G-08 , CoPlace 2, 2260, Jalan Usahawan 1, Cyberjaya, 63000	+60174914200
 My Homestory Puchong Branch	39139	4677	430	76	1	12 Jalan D'Alpinia 3, Puchong, 47110	+60126022996
 Nasi Lemak 3 Periuk	5478	2499	147	76	1	Pot Makan Utama, 15D, Jln PU 13/2, Puchong, 47140	+60126150792
-Parking	37097	4580	24	76	1	Lebuhraya Damansara - Puchong, Seri Kembangan, 47500	+60356221045
+Parking	37097	4580	24	76	0	Lebuhraya Damansara - Puchong, Seri Kembangan, 47500	+60356221045
 Perdana Lakeview West	50135	56056	243	76	0	Jln Sri Tasik Barat, Cyberjaya, 63000	
 Perpustakaan Istana Kehakiman	64034	52048	137	76	1	Istana Kehakiman, Putrajaya	
 Perpustakaan KPKM - Putrajaya	60131	58572	137	76	1	Persiaran Perdana, Presint 4, Putrajaya, 62624	+60388701772
@@ -3299,7 +3299,7 @@ Proku AutoSpa	35572	53383	274	76	1	83A-G, Biz Avenue 2@NEOcyber,Lingkaran Cyber 
 Pusat Perkhidmatan Audiologi Hospital Putrajaya	54544	43305	275	76	0	Putrajaya, 62250	
 Pustaka Rawang	48930	17561	194	76	1	No.3, Jln Jati Bukit P11/25, Putrajaya, 62300	+60388936808
 Putra Klasik Kafe	64244	35121	2	76	1	Putrajaya Lake, Jalan P8, 62250	+60388895008
-Putra Mosque	65348	37969	36	76	1	Persiaran Persekutuan, Putrajaya, 62502	+60388885678
+Putra Mosque	65348	37969	36	76	0	Persiaran Persekutuan, Putrajaya, 62502	+60388885678
 Quill 18 Management Office	39235	46773	72	76	1	Grd Floor, Block C, Quill 18 Building, Lingkaran Teknokrat 3 Barat, Cyberjaya, 63000	+60383186835
 RB Meat	50716	2140	538	76	1	LOT 2, DAGING, Seri Kembangan, 43300	+60122737051
 Reca Clinic	21907	64039	88	76	1	45-G Jalan 19/1 Masreca 19, Persiaran Rimba Permai, Cyberjaya, 63000	+60108031323
@@ -3355,7 +3355,7 @@ Kids Clinic	48121	1130	159	75	0	No. 33, Jalan Bpp 8/1, Seri Kembangan, 43300	+60
 Kitchen Solutions Consolidate	7566	10414	6	75	0	3a Jalan Meranti Jaya 9, Puchong, 47120	+60380518598
 Klinik Medik Perdana Cyberjaya	37330	47852	506	75	1	8-05A Persiaran Multimedia, Cyberjaya, 63000	+60123664536
 Kopiesatu	61098	53750	58	75	1	Wisma Tani, Lot 4G1, Putrajaya, 62000	+60361280955
-LAC Malaysia Stores	56905	12331	304	75	1	Lot LG-22, Lower Ground Floor, IOI City Mall, IOI Resort, Putrajaya, 62502	+60389399835
+LAC Malaysia Stores	56905	12331	304	75	0	Lot LG-22, Lower Ground Floor, IOI City Mall, IOI Resort, Putrajaya, 62502	+60389399835
 Laundrybar PutraWalk near Equine	55403	1715	100	75	0	10 Jalan BPP 1/3, Seri Kembangan, 43300	+60172600206
 Litec Machinery Sdn Bhd - HQ	18608	2468	136	75	1	No. 17 & 19, Jalan BP 5/8, Puchong, 47100	+60173729061
 Masjid Tunku Mizan Zainal Abidin (Masjid Besi)	62429	50129	36	75	1	Putrajaya	
@@ -3388,7 +3388,7 @@ Tea Amo	36505	46414	28	75	1	Malakat Mall, Cyberjaya, 63000	+60192681450
 The English Studio	26418	49223	287	75	1	B.04.02, Tamarind Square, Persiaran Multimedia, Cyberjaya, 63000	+60193531983
 Toilet Plaza Tol SKVE Ayer Hitam	38121	7482	476	75	1	31, Jalan D Alpinia 9, Seri Kembangan, 47120	+60331202515
 Ts Bd Enterprises Sdn Bhd	10763	31996	236	75	1	30b Jalan Putra Perdana 5D/1, Puchong, 47130	+60383180449
-Wengspack Sdn Bhd	34155	13763	72	75	1	7, LOT 11131, Jalan MU 1/6R, Puchong, 47120	+60162027262
+Wengspack Sdn Bhd	34155	13763	72	75	0	7, LOT 11131, Jalan MU 1/6R, Puchong, 47120	+60162027262
 Xania Reflexion	16685	34087	77	75	1	Xania @ Reflexion, Jalan Nusaputra, Puchong, 47130	+60125106619
 YH Auto Tyre & Service Enterprise	48344	1147	104	75	1	No.41 G, Jalan Bpp 8/1, Seri Kembangan, 43300	+60179937393
 myNEWS at Maru Kafe	26180	49837	31	75	0	UNIT D2-03-10, TAMARIND SQUARE, Persiaran Multimedia, Cyberjaya, 63000	
@@ -3426,7 +3426,7 @@ Laksa Kuah Pekat	64523	44655	2	74	1	Lot Kiosk No K11, Kiosk Merah, Persiaran Per
 Lembaga Perancang Bandar Malaysia - LPBM	63601	49485	133	74	1	Lembaga Perancang Bandar Malaysia, d/a Jabatan Perancangan Bandar dan Desa (PLANMalaysia), Aras 6, Blok F5, Kompleks F, Presint 1, Pusat Pentadbiran Kerajaan Persekutuan, Putrajaya, 62675	+60380910461
 Luxton Rex Property Associates	37666	9510	243	74	1	1-2 Jalan Sierra 1, Puchong, 47120	+60185709445
 MEASAT Satellite Systems	42393	38331	384	74	1	Jalan Teknokrat 1/2, Cyberjaya, 63000	+60382132188
-MLILY Malaysia	43348	11422	151	74	1	A-G03,A-G04,A-G05, Ground Floor Block A Jalan Persiaran Surian Palm Spring @ Damansara, Kota Damansara, Petaling Jaya, 47810	+601156301315
+MLILY Malaysia	43348	11422	151	74	0	A-G03,A-G04,A-G05, Ground Floor Block A Jalan Persiaran Surian Palm Spring @ Damansara, Kota Damansara, Petaling Jaya, 47810	+601156301315
 MMU Executive Apartments EAA2	29718	46790	56	74	0	Multimedia University, Persiaran Multimedia, Cyberjaya, 63100	
 Maze Concept Tech Wood Panels	2924	9545	45	74	1	11 Jalan Meranti Jaya 1/6, Puchong, 47120	+60164328943
 Mitsubishi Heavy Industries, Ltd. -Malaysia	22260	3507	6	74	0	Jalan BP 4/2, Bandar Bukit Puchong, 47100	+60380623030
@@ -3485,7 +3485,7 @@ Kampung Pulau Meranti, Sepang	29587	13073	64	73	0	Puchong
 Kebun Komuniti 3 Presint 9	51211	34659	131	73	0	Jalan P9b/2, Putrajaya, 62000	
 Kojie Auto Services Sdn Bhd	46950	3991	150	73	1	No.1-1, Jalan BPP 5/8, Pusat Bandar Putra Permai, Seri Kembangan, 43300	+60389598977
 Kumon Presint 9 Putrajaya	55005	34111	63	73	1	T.03-U.06, NCC-1, Jalan P9e/1, Putrajaya, 62250	+60139720883
-Leao plastic surgery	62782	48645	699	73	1	10 Jalan PJU 6A/3, Petaling Jaya, 47400	+60164266808
+Leao plastic surgery	62782	48645	699	0	0	10 Jalan PJU 6A/3, Petaling Jaya, 47400	+60164266808
 Library.unimy	39435	44344	137	73	0	Block 12, Star Central, Lingkaran Cyber Point Timur, Cyberjaya, 63000	+60383137187
 Limkokwing English International	44959	35710	50	73	1	Inovasi 1-1, Jalan Teknokrat 1/1, Cyberjaya, 63000	+60383178855
 M6 Metal	13539	623	441	73	1	84, Jln BP 7/8, Puchong, 47120	+60179219439
@@ -3617,7 +3617,7 @@ Buddies Optometry 16 Sierra	42041	9862	258	71	1	28-G, Jalan Sierra 10/2, Puchong
 CGY	48281	3149	72	71	1	17-2, Jln BPP 5/2, Seri Kembangan, 43300	+60389422600
 CelebrityKids Toycars	36061	52254	356	71	1	18-G, Lingkaran Cyber Point Barat, Cyberjaya, 63000	+60168764979
 Citarasa Istimewa	48042	3222	2	71	1	No. 16, Jalan Bpp 5/3, Seri Kembangan, 43300	+60139388686
-DaGate	28467	56739	554	71	1	M-01-8 , M-02-08 Conezion Commercial, Persiaran IRC, IOI Resort City, 62502 Putrajaya, Wilayah Persekutuan Putrajaya	+60176900570
+DaGate	28467	56739	554	71	0	M-01-8 , M-02-08 Conezion Commercial, Persiaran IRC, IOI Resort City, 62502 Putrajaya, Wilayah Persekutuan Putrajaya	+60176900570
 Dapur Andak	5939	13699	6	71	0	444,Jalan Puchong , Taman Puchong Utama ,47150 ,Puchong Prima , Selangor (Bersebelahan SWC Puchong Prima)	+60137883739
 Delicious Sudanese Restaurant	26550	46667	2	71	1	L1-13A, Paragon @ Pangaea, Persiaran Bestari, Cyberjaya, 63000	+60184043725
 Dermatology Clinic, Hospital Putrajaya	54226	42986	275	71	0	Putrajaya	
@@ -3648,7 +3648,7 @@ Pasaraya Hero	61058	50009	116	71	0	Presint 2, Putrajaya
 Perkeb Blok 4D, Presint 9, Putrajaya	56439	40064	80	71	0	Fasa 4, Putrajaya, 62250	
 Perkeb Blok 4D, Presint 9, Putrajaya	57913	42342	80	71	0	Fasa 4, Putrajaya, 62250	
 Pickle Garden CVR	49163	51051	109	71	1	The Lodge, Persiaran Multimedia, Cyber 7, Cyberjaya, 63000	+60383127000
-Proton Sales Firdaus	16503	42160	318	71	1	18 Jalan BK 1/12, Puchong, 47180	+601188887473
+Proton Sales Firdaus	16503	42160	318	0	0	18 Jalan BK 1/12, Puchong, 47180	+601188887473
 Pusat Siber JFAI	52662	36424	467	71	1	Presint 9, Putrajaya	+60388811889
 Putrajaya Sentral Parking Place_Express Rail Train to Airport	51029	41508	6	71	0	Lebuh Perdana Barat, Presint 7, Putrajaya	+60380008000
 RADUNO Cyberjaya	40965	46589	139	71	1	2A & 5G, Block D, Jalan GC 7, Cyberjaya, 63000	+60105132118
@@ -3658,7 +3658,7 @@ SN Auto Service Centre	1046	4318	150	71	0	32-1B, Block C, Jalan Tasik Prima 5/2,
 SURIA 4 U - Centre for Individual with Special Need	42809	9792	50	71	0	18 Jalan Sierra 11/3, Puchong, 47120	+60173279389
 Scha Dessert	11775	27749	229	71	1	24, Jalan Putra Perdana 1/3, Puchong, 47100	+60169329871
 Soleh Mini Mart	14330	33286	31	71	1	Jalan Putra Perdana 3/2, Puchong, 47130	+60383184852
-Summit signature	9705	5008	1	71	1	58 Jalan Puchong Mesra 1, 47180	+60172440664
+Summit signature	9705	5008	1	0	0	58 Jalan Puchong Mesra 1, 47180	+60172440664
 Surgical Daycare, Hospital Pengajar Universiti Putra Malaysia	56655	9040	275	71	1	Seri Kembangan	
 Suria Data Center (SDC)	39440	53393	452	71	1	Jalan Teknokrat 6, Cyberjaya, 63000	+60166171288
 Taman Lestari Permai, Sri Kembangan, Selangor	54800	5911	64	71	0	Seri Kembangan	
@@ -3724,7 +3724,7 @@ Nasi Kerabu KB	6439	33469	74	70	1	Jalan 7, Taman, Jalan Putra Perdana, Puchong, 
 Nur AlMadeenah Mart - نور المدينة مارت	36323	52747	13	70	1	28G, Lingkaran Cyber Point Barat, Cyberjaya, 63000	+601121100664
 ORIDE E-Bike Company	14245	304	91	70	1	33 Jalan BP 7/13, Puchong, 47120	
 Orthopedic Ward - Hospital Putrajaya	50403	43952	275	70	1	Cyberjaya	
-Pasti Az-Zuhdi	13090	36140	106	70	1	No 10, Jalan Putra Perdana 3/23, Puchong, 47100	+60182428198
+Pasti Az-Zuhdi	13090	36140	106	70	0	No 10, Jalan Putra Perdana 3/23, Puchong, 47100	+60182428198
 Perumahan Penjawat Awam Fasa 4A	55875	21539	64	70	0	Jalan P11/B, Putrajaya	
 Pesuruhjaya Sumpah	61167	49608	331	70	0	Presint 2, Putrajaya	
 Petronas	61741	26608	41	70	1	P11 Petronas, Putrajaya	
@@ -3749,8 +3749,8 @@ Taekwondo Putrajaya Presint 11	48986	18158	317	70	1	Jalan P11, Presint 11, Putra
 Tapak Projek Hospital Endokrin, P7 Putrajaya	54698	43176	275	70	0	Putrajaya	
 Terminal Bas putrajaya	51040	41584	388	70	1	Putrajaya	
 Terminal Bas putrajaya	56132	39448	388	70	1	Putrajaya	
-Trusted agent Coway Cyberjaya	36340	46635	430	70	1	65 Lingkaran Cyber Point Timur, Cyberjaya, 63000	+601126331138
-Trusted agent Coway Cyberjaya	37193	51174	430	70	1	65 Lingkaran Cyber Point Timur, Cyberjaya, 63000	+601126331138
+Trusted agent Coway Cyberjaya	36340	46635	430	0	0	65 Lingkaran Cyber Point Timur, Cyberjaya, 63000	+601126331138
+Trusted agent Coway Cyberjaya	37193	51174	430	0	0	65 Lingkaran Cyber Point Timur, Cyberjaya, 63000	+601126331138
 TuneTalk Lagend Putrajaya	46489	17025	100	70	1	BLOK F PANGSAPURI PUTRA DAMAI JALAN P11G PRESINT 11, Putrajaya	+60149699667
 Unit Integriti LKIM	27972	11101	133	70	1	Unit Integriti, Aras 2, Wisma LKIM, Jalan Desaria, Pulau Meranti, Puchong, 47120	+60380649000
 Xsocio Markets Education Centre Cyberjaya	36289	53727	72	70	0	69-1 Neo Cyberjaya	
@@ -3802,7 +3802,7 @@ Smart Reader Kids Tamarind Square, Cyberjaya	26294	50395	50	69	0	8-05A Persiaran
 Storm Bodykits Studio	47997	276	87	69	0	39, Jalan Bpp 8/3, Seri Kembangan, 43300	+60122298166
 Syira Honda Cyberjaya	23023	50560	318	69	0	Honda Cyberjaya, Jalan Autoville 2, 63000	+60194585768
 Teratai Maya Sdn. Bhd.	46068	4380	384	69	0	Block B, Business Center, 12-1, Jalan Atmosphere 3, Seri Kembangan, 43300	+60389571091
-Wisma Shell	48662	3157	6	69	0	Jalan Teknokrat 3, Seri Kembangan, 63000	
+Wisma Shell	48662	3157	6	0	0	Jalan Teknokrat 3, Seri Kembangan, 63000	
 Xpert Engineering	16327	1633	233	69	0	No. 22, Jalan BP 6/8, Puchong, 47120	+60199899393
 جامعة ماليزيا للهندسة وعلوم الحاسوب	36653	48044	554	69	0	Block 12, Star Central @ Cyberjaya,  Lingkaran Cyber Point Timur, Cyber 12, 63000	+60176440425
 Aik Huat Hardware	40345	45138	71	68	0	No. 3A & 5, Block G, Glomac, Jalan GC 9, Cyberjaya, 63000	+60122728348
@@ -3951,7 +3951,7 @@ K Matrix PLT	13181	28700	72	66	0	1-64A, 1-64A, Jalan Putra Perdana 1/1, Puchong,
 Kayra Event Space	44822	37356	72	66	0	B-02-01, The Place, Jalan Teknokrat 1, Cyberjaya, 63000	+60102102166
 Kementerian Digital	64318	50327	98	66	0	10 Persiaran Perdana, Putrajaya, 62100	
 Koperasi Pegawai-Pegawai Melayu Jabatan Pertanian Berhad	63272	36934	413	66	0	21a Jalan P8A, Putrajaya, 62250	+60136907769
-Kukimon - Chocolate Chip Cookies	13932	33321	28	66	0	20 Jalan Mawar 2, Rawang, 48000	+60192717192
+Kukimon - Chocolate Chip Cookies	13932	33321	28	0	0	20 Jalan Mawar 2, Rawang, 48000	+60192717192
 MUBIN	36954	45518	98	66	0	2 Persiaran Flora, Cyberjaya, 63000	+60386010936
 Madness In Machine Vape & Garage	47576	4209	339	66	0	13 Jalan BPP 5/3, Seri Kembangan, 43300	+601133045827
 Masjid Putra Permai	52536	1940	24	66	0	Equine park, Seri Kembangan	
@@ -3982,7 +3982,7 @@ Viamed	44219	3087	159	66	0	Pusat Perniagaan 18, 2-D, Jalan Atmosphere 7, Seri Ke
 Volten Asiaemall Sdn Bhd	14717	2595	72	66	0	75A, Jalan BP 6/3, Puchong, 47120	+60355247746
 Wafada Technic & Consult	37324	45103	233	66	0	No. 4809-3, 33, CBD Perdana 2, Cyberjaya, 63000	+60386010460
 Wan Homestay Putrajaya	52121	36645	1	66	0	Blok B-T1-U14,Pangsapuri Putra Harmoni, Jalan P9B/1,Putrajaya	+60102824992
-Wysen	23409	3441	86	66	0	No. 9, Jalan OP 1/1, Pusat Perdagangan One, Puchong, 47160	+60162299199
+Wysen	23409	3441	86	0	0	No. 9, Jalan OP 1/1, Pusat Perdagangan One, Puchong, 47160	+60162299199
 XVAPE Cyberjaya	40663	46275	6	66	0	Xulatech Enterprise, k-11, block k, glomac cyberjaya, jalan gc14, 63000 cyberjaya	+601158931220
 Xsistech Sdn Bhd	8163	12160	440	66	0	3, Jalan Meranti Jaya 12, Puchong, 47120	+60380623040
 klinik_pergigian_azman_ncyber	35697	51455	35	66	0	2 Lingkaran Cyber Point Barat, Cyberjaya, 63000	+60386837015
@@ -4026,7 +4026,7 @@ Mcare Clinic Cyberjaya (Mcare 诊所 )	28649	56695	188	65	0	01-12, Kenwingston B
 Mfcm Solution	48247	2955	380	65	0	MFCM SOLUTION, Jalan Bpp 5/1, Seri Kembangan, 43300	+60193423100
 Myangkasa Optikal -Seri Kembangan	48088	1445	258	65	0	Lot No. F27, Giant Hypemarket Seri Kembangan, 43300	+60389598986
 Nahawand restaurant	25964	50784	2	65	0	block F, tamarind suite, tamarind square, Beside Quick mart, LOT 10 L4, Persiaran Multimedia, Cyberjaya, 63000	+60182528357
-Nasi Kukus Farisha Original Recipe-warung farisha	12924	52330	16	65	0	25 Jalan BPP 8/1, Seri Kembangan, 43300	+60163332073
+Nasi Kukus Farisha Original Recipe-warung farisha	12924	52330	16	0	0	25 Jalan BPP 8/1, Seri Kembangan, 43300	+60163332073
 Nasi lemak kukus ajaib	10245	32736	2	65	0	Jalan Putra Perdana 5d/1, Puchong, 47100	+60187744478
 Patin.com at Putrajaya	61195	53518	44	65	0	Wisma Tani, 28 Persiaran Perdana, Putrajaya, 62100	+60132410888
 Pejabat Pos Cyberjaya	44646	47393	82	65	0	P5-06 Shaftsbury Square, Persiaran Multimedia, Cyberjaya, 63000	+601300300300
@@ -4055,7 +4055,7 @@ University Malaysia of Computer Science & Engineering	35862	51964	56	65	0	Block 
 UrbanSpot Co-working space	45886	4012	45	65	0	B-8-3, Block B, Commercial Park, Jalan Atmosphere 3, Seri Kembangan, 43300	+601154398109
 Yakin Melia Sdn. Bhd.	20354	3973	262	65	0	3, Jln BP 4/9, Puchong, 47100	+60380600801
 A.I. Advance Interior	17652	3115	301	64	0	44, Jalan BP 5/6, Puchong, 47120	+60358797497
-Advanced Event Management	870	8463	72	64	0	JALAN PJS 7/13, Bandar Sunway, Puchong, 47500	+60374975086
+Advanced Event Management	870	8463	72	0	0	JALAN PJS 7/13, Bandar Sunway, Puchong, 47500	+60374975086
 Akademi NUNJI	40550	7068	482	64	0	No. 11-1 Jalan D'Alpinia 10 Taman, Puchong, 47120	+60358888899
 Anmol Beauty Parlour and Tailoring	1479	3511	224	64	0	4 Jalan Tasik Prima 2/2, Puchong, 47150	+60162430703
 Atfaal Bestari Cyberjaya Nadayu Branch	27227	49361	106	64	0	3-1, Persiaran Bestari, Cyberjaya, 63000	+60192472450
@@ -4135,7 +4135,7 @@ E-island Lake View Puchong	8027	11486	416	63	0	Jalan Puchong, 47120	+60111621660
 Eei garage	16286	1796	87	63	0	16, Jalan BP 6/8, Puchong, 47100	+60123546834
 Gee-Ja's Kitchen	44914	47419	2	63	0	P5-09, Cempaka Sari Florist, Shaftsbury Square, Persiaran Multimedia, Cyberjaya, 63000	+60105377313
 HTH Industrial Supplies	19006	1438	441	63	0	67, Jalan BP 5, Puchong, 47120	+60380618303
-HWUM SOLID	57628	20568	56	63	0	Bakeology Express, 2 Jalan P 5/2, Putrajaya, 62200	
+HWUM SOLID	57628	20568	56	0	0	Bakeology Express, 2 Jalan P 5/2, Putrajaya, 62200	
 Hamidiye Spring Water Malaysia HQ	36084	53689	260	63	0	Block 4, Star Central, Lingkaran Cyber Point Timur, Cyberjaya, 63000	+60383227808
 Hayat Homestay	26567	45796	1	63	0	A-21-06 (Menara A), The Arc, Persiaran Bestari, Cyberjaya, 63000	+60123146246
 Infokall Solutions Sdn Bhd	37171	47674	426	63	0	Suite 4800-02-02, CBD Perdana, 1, Persiaran Flora, Cyberjaya, 63000	+60386893869
@@ -4181,7 +4181,7 @@ Burung Birds Seler	44248	483	273	62	0	Jalan KP 4/8, Seri Kembangan, 43300	+60133
 Centric Soft Tech Sdn Bhd	699	2723	438	62	0	27-5 (1, Prima Bizwalk Business Park, Jalan Tasik Prima 6/2, Puchong, 47150	+60350211544
 Chicken chop RM5 & Nasi kukus ayam berempah RM5 Putra Perdana 9/2	4079	37102	152	62	0	Jalan Putra Perdana 9/2,Taman Putra Perdana, Puchong, 47100	+60165199069
 Chomel Cupcakes	1273	7665	68	62	0	Jalan Putra Impiana 7, Puchong, 47100	+60122629484
-Ck Max Motorcycles	11838	27601	268	62	0	2 Jalan Utama 2/1, Puchong, 47140	+601160543736
+Ck Max Motorcycles	11838	27601	268	0	0	2 Jalan Utama 2/1, Puchong, 47140	+601160543736
 Cyberia Badminton Court	28034	46859	265	62	0	Cyberjaya	
 Exotic World Pet Store	14472	867	142	62	0	48A, Jalan BP 7/11, Puchong, 47100	+60177107110
 Flexxo Malaysia	11024	18231	402	62	0	9 Jalan PTP 1/6, Puchong, 47120	+6082240115
@@ -4234,7 +4234,7 @@ Wonder Internation Sdn. Bhd.	20907	1498	150	62	0	No. 11, Jalan BP 4/5, Puchong, 
 XTrack Gate Specialist	11303	19053	557	62	0	3 Jalan PTP 1/3, Puchong, 47120	+60162403060
 ZANV Home Living	44925	47498	86	62	0	P2-15 & 16 Shaftsbury Square, Persiaran Multimedia, Cyberjaya, 63000	+60122401675
 جامعة ليمكوكوينج ماليزيا	45101	35844	56	62	0	Address: Inovasi 1-1, Jalan Teknokrat 1/1, 63000 Cyberjaya, Selangor, Malaysia	+60383178751
-樂老师-九宫学	36682	3462	554	62	0	6-2 Jalan PJU 5/11, Petaling Jaya, 47810	+60166668287
+樂老师-九宫学	36682	3462	554	0	0	6-2 Jalan PJU 5/11, Petaling Jaya, 47810	+60166668287
 APT Evolution SEA	4801	11531	61	61	0	8 Jalan Meranti Jaya 9, Puchong, 47120	+60173413434
 Albatross Coffee Official	47519	4184	6	61	0	11 Jalan BPP 5/3, Seri Kembangan, 43300	+60182494470
 Amos Hair Care	48247	48776	224	61	0	LG18A D'Pulze Shopping Centre, Cyberjaya, 63000	+60386885989
@@ -4298,7 +4298,7 @@ Ureka DIY Hardware | Puchong	7054	33500	71	61	0	52-G, Jalan Putra Perdana 5F, Ta
 WW Car Aircond Service	14387	1183	150	61	0	40, Jalan BP 7/11, Puchong, 47120	+60189792346
 Yang Bao Trading Sdn Bhd	55307	2810	293	61	0	B-21-18, Block B, 3 Elements, Persiaran Putra Permai Selesa., Seri Kembangan, 43300	+601159786892
 3S Equestrian Cyberjaya	35475	42073	677	60	0	Persiaran Semarak Api, Cyberjaya, 63000	+60194228711
-CALLMARK Solutions Sdn Bhd	37279	47559	45	60	0	10 Jalan SS 6/3, Petaling Jaya, 47301	
+CALLMARK Solutions Sdn Bhd	37279	47559	45	0	0	10 Jalan SS 6/3, Petaling Jaya, 47301	
 Cawangan Pengiktirafan Taraf Bumiputera, BPKU	62486	48928	133	60	0	Tingkat 5, Menara Usahawan, Presint 2, Putrajaya, 62100	+60388805202
 Chantique Beauty & SPA	54971	34225	23	60	0	1 Jalan P9 E/1, Putrajaya, 62250	+60182134854
 Chill Suite At Eclipse Pangea	23796	49187	1	60	0	Persiaran Multimedia, Cyber 11, Selangor, Cyberjaya, 63000	
@@ -4337,7 +4337,7 @@ Nona Manis Kitchen	40203	54391	2	60	0	10-1 Galleria, Jalan Teknokrat 6, Cyber 5,
 Paramount Property	29212	55156	77	60	0	Sejati Residences, No.1, Jalan Sejati 1, Persiaran Bestari, Cyber 9, Cyberjaya, 63000	+60186056000
 Parseh PPC	37063	47328	1009	60	0	4801 Persiaran Flora, Cyberjaya, 63000	+601112806935
 Perintis	12720	28842	194	60	0	No. 50G, Jalan Putra Perdana 1/1, Taman Putra Perdana, Puchong, 47130	+60383224442
-Perodua Sales Puchong	20775	4097	61	60	0	1 Jalan BP 4/9, Puchong, 47120	+60182110252
+Perodua Sales Puchong	20775	4097	61	0	0	1 Jalan BP 4/9, Puchong, 47120	+60182110252
 Powerdrift Auto	47337	1088	61	60	0	2 Jalan BPP 8/2, Seri Kembangan, 43300	+60173477729
 Print8 | Graphic Studio & Printing	60000	35077	222	60	0	K14, Tingkat Atas, Pasar Awam P8, Jalan P8d, Putrajaya, 62250	+60129900461
 Proview pages	15371	1043	438	60	0	12 Jalan BP 6/13, Puchong, 47120	+60195175868
@@ -4367,7 +4367,7 @@ Yayasan Hijau Malaysia	63152	46747	98	60	0	Unit 1419, Level 14, Dpulze, Lingkara
 Zest Frozen Food Sdn Bhd-Seri Kembangan	47485	2770	135	60	0	35 Jalan BPP 5/1, Seri Kembangan, 43300	+60189799378
 itelligence Outsourcing	44652	49363	45	60	0	CX2 Computer Exchange, Suite 1.25 7118, Jalan IMPACT, Cyberjaya, 63000	+60383126200
 شعبيات ابو زيد cyberjaya	26470	47456	75	60	0	G-01, Paragon@Pan’gaea, Cyberjaya, 63000	+60109556650
-华记杂饭	14609	1690	74	60	0	14 Jalan 14/24, Petaling Jaya, 46100	+60186699469
+华记杂饭	14609	1690	74	0	0	14 Jalan 14/24, Petaling Jaya, 46100	+60186699469
 涵承 HC Workshop	16736	1298	604	60	0	41 Jalan BP 6/7, Puchong, 47120	+601111314543
 AMEC & MCMC Postal Forum	45044	47768	98	59	0	Level 3A, MCMC Tower, 2, Jalan Impact, Cyberjaya, 63000	+60386809965
 Agensi Pekerjaan Faz Group Sdn. Bhd. (Jtksm 1103) Malaysia Leading Manpower Supply Company	40459	44886	45	59	0	No 8 , Level 2 , Block H, Jalan GC 9, Cyberjaya, 63000	+60124949267
@@ -4494,7 +4494,7 @@ Warung Tawau	10018	32708	16	58	0	Jalan Putra Perdana 1A, Taman Putra Perdana, Pu
 Watsons	14455	5008	224	58	0	14 Jalan BP 1/1, Puchong, 47120	+60380600428
 Yully AG	2952	28549	107	58	0	No217, The Lake Residence, Jalan Putra Pe 16, Puchong, 47130	+601126992284
 Yusoff Deli	35914	51897	494	58	0	12G, Biz Avenue, 2, Lingkaran Cyber Point Barat, Cyberjaya, 63000	+601123024232
-吃福大炒 Sek Fook Restaurant	45568	8192	11	58	0	2, Jalan 7/155, Taman Industri Bukit OUG, 58200 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia, Seri Kembangan	+60183962033
+吃福大炒 Sek Fook Restaurant	45568	8192	11	0	0	2, Jalan 7/155, Taman Industri Bukit OUG, 58200 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia, Seri Kembangan	+60183962033
 海 天 樓 飯 店	47234	733	11	58	0	9 Jalan BPP 8/2, Seri Kembangan, 43300	+60389435002
 Agensi Pekerjaan Simplex	41540	9809	45	57	0	28, Jalan Sierra 10/2, Puchong, 47110	+60389572899
 Albacore Technology	48309	3001	380	57	0	7, Jalan Bpp 5/1, Seri Kembangan, 43300	+60389399889
@@ -4506,7 +4506,7 @@ Bas Smart Selangor MPSepang	32830	39792	307	57	0	Persiaran Semarak Api, Cyberjay
 Beltiston Sdn Bhd	11730	27043	45	57	0	No. 10 Jalan MJ14, Taman Industries Meranti Jaya, Puchong, 47130	+60128994394
 CM Machinery Sdn Bhd - CHESO	19683	4153	262	57	0	2a Jalan BP 4/9, Puchong, 47120	+60380682800
 COZY Duplex THIRD Avenue	39435	44344	45	57	0	\tT2-23A-06 Jalan Teknokrat, Cyber 4, Cyberjaya, 63000	+60178469230
-Coway Cyberjaya - Trusted Agent Zahidah	43809	47596	12	57	0	P1-13, Shaftsbury Square, Lot No. 2350, Cyber 6, Persiaran Multimedia,, Cyber 6, 63000 Cyberjaya, Selangor	+60173741250
+Coway Cyberjaya - Trusted Agent Zahidah	43809	47596	12	0	0	P1-13, Shaftsbury Square, Lot No. 2350, Cyber 6, Persiaran Multimedia,, Cyber 6, 63000 Cyberjaya, Selangor	+60173741250
 Datasonic Smart Solutions	40186	38684	233	57	0	A1-1 , A1-2 , A1-3 & A1-4 , Block A , Radius Business Park, Jalan Teknokrat 2, Cyberjaya, 63000	+60388008000
 Edxapay Sdn Bhd	39310	38835	426	57	0	1G, Radius Business Park, F3-2, Jalan Radius 1, Cyberjaya, 63000	+601111201447
 Harfaz Homestay - Muslim Only	28831	684	70	57	0	96 Jalan Cempaka, Ampang, 68000	+60133545373
@@ -4538,7 +4538,7 @@ Rice Dumpling/Kuih Chang Siti - HALAL	63703	28154	2	57	0	5R6, Jalan P5A, Presint
 Roadtax & Insuran Am Putrajaya/Cyberjaya	52701	36400	270	57	0	B-G-R17 BLOK B SUASANA PJH JALAN TUN ABDUL RAZAK PRESINT 2, Putrajaya, 62100	+60189855098
 SK Barbershop	40396	45380	110	57	0	No 7G Basement, Jalan GC 13, Cyberjaya, 63000	+601117531900
 SK Magic Seri Kembangan	48491	2193	12	57	0	Persiaran Mardi, Seri Kembangan, 43400	+60175993969
-Sausage Sizzle Cyberjaya	47621	28203	6	57	0	Jalan Teknokrat 5, Cyberjaya, 68000	+601123851153
+Sausage Sizzle Cyberjaya	47621	28203	6	0	0	Jalan Teknokrat 5, Cyberjaya, 68000	+601123851153
 Senii Empire	26123	49199	554	57	0	8-05A Persiaran Multimedia, Cyberjaya, 63000	+601137946282
 Seri Cafe	39782	58136	28	57	0	Rekascape, Persiaran Apec, Cyberjaya, 63000	+60162174515
 Sjo Kingdom Sdn.Bhd.	45129	3386	619	57	0	8-G BLOCK C,PUSAT PERNIAGAAN THE ATMOSPHERE, Jln Atmosphere 6, Seri Kembangan, 43300	+60192448156
@@ -4715,7 +4715,7 @@ Sate Master	41210	46932	2	55	0	10 Jalan GC 3, Cyberjaya, 63000	+60122776578
 SharifaShifa Urutan Nusantara	11736	27639	172	55	0	No.1, 28A, Jalan Putra Perdana 1/3, Puchong, 47130	+601162298131
 Siakap Keli Sdn Bhd	36374	45585	421	55	0	C2-3-6, CBD Perdana, 3, Persiaran Cyberpoint Timur, Cyberjaya, 63000	+60376142733
 Taska Fatin Genius	50364	19067	84	55	0	1, Jalan P11F/15, Putrajaya, 62300	+60182070547
-Taska Qaseeh Durrani	9306	36479	106	55	0	28, Jalan Putra Perdana 6/19, Puchong, 47100	+60132350001
+Taska Qaseeh Durrani	9306	36479	106	0	0	28, Jalan Putra Perdana 6/19, Puchong, 47100	+60132350001
 Wedding_lavahall	45630	3148	302	55	0	jalan atmosphere 5, sri kembangan, Seri Kembangan, 43300	+60194764064
 Werit Contec	17556	2258	6	55	0	23 Jalan BP 5/7, Puchong, 47120	+60125109475
 With us by AR Garage	10575	2014	274	55	0	47 Jalan Pu 9/1, Puchong, 47140	+60183784416
@@ -4774,7 +4774,7 @@ Pasar Tani Putrajaya Selasa	64352	52567	235	0	0	Putrajaya
 Pejabat Rela Daerah Putrajaya	55682	30742	45	54	0	Pusat Pentadbiran Kerajaan Persekutuan, Lot No. 2, 2a, 2b, Jalan 9b1/2 Presint 9, Putrajaya, 62546	+60388902792
 Pondok Budak2 Ponteng Sekolah	8413	2441	27	0	0	Puchong	
 Pondok Mad Cafe	36471	53263	291	54	0	Lot 47G Biz Avenue Neocyber, Lingkaran Cyber Point Barat, Cyberjaya, 63000	+60122702214
-Poseidon Coffee Shah Alam	36090	62259	10	54	0	Block A-3A-13, Kelana Square, Jalan SS7/26, Kelana Jaya, 47301 Petaling Jaya, Selangor, Malaysia.	
+Poseidon Coffee Shah Alam	36090	62259	10	0	0	Block A-3A-13, Kelana Square, Jalan SS7/26, Kelana Jaya, 47301 Petaling Jaya, Selangor, Malaysia.	
 Puding Karamel Sedap Sengoti	57532	9736	6	54	0	Hadapan Shell SKVE, Jalan Suria Tropika Utama, Taman Suria Tropika, Seri Kembangan, 43300	+60193841091
 ROMEO	35788	53747	224	54	0	32G Lingkaran Cyber Point Barat, Cyberjaya, 63000	+60173112696
 Rasa Suri Malaya	37233	47059	135	54	0	1 Persiaran Flora, Cyberjaya, 63000	+60176286965
@@ -4809,7 +4809,7 @@ Ameen96 bakri	15502	33960	135	53	0	22 Lorong 2A, Puchong, 47100	+60136044706
 Atialliance Sdn Bhd	44577	51710	438	53	0	Level 9, MCMC Tower 2 ,Jalan Impact ,Cyber 6, Cyberjaya, 63000	
 Badal Haji Nuzha Travel	45562	4023	59	53	0	25-1, Block B, 1st Floor, Jalan The Atmosphere 4, Pusat Perniagaan The Atmosphere, Seri Kembangan, 43300	+60102261695
 Bekam Asy syifa puchong	631	4740	617	53	0	22-2C,Blok B,PRIMA BIZ HUB, Jalan Tasik Prima 5/1, Puchong, 47150	+601114210949
-Bina Jasa Corporation Sdn Bhd, One Puchong Business Park,	22653	338	27	53	0	Jalan OP 1/2, Off Jalan Puchong, 47160	+60193937016
+Bina Jasa Corporation Sdn Bhd, One Puchong Business Park,	22653	338	27	0	0	Jalan OP 1/2, Off Jalan Puchong, 47160	+60193937016
 Cheminent Sustainable Solutions	10524	18224	143	53	0	17 Jalan PTP 1/6, Puchong, 47120	+60380689238
 College of Obstetricians and Gynaecologists' AMM	56217	48512	188	53	0	Unit 3.8, 3rd Floor, Medical Academies Building, No. 5, Jalan Kepimpinan P8H,  Presint 8, Putrajaya, 62250	
 Constant Cafe	12173	29953	28	53	0	No4, Puchong, 47130	+60162858291
@@ -4883,7 +4883,7 @@ Comdelta Technologies	41312	46573	915	52	0	2 Jalan GC 3, Cyberjaya, 63000	+60383
 Coway Mattress Putrajaya	61832	50523	151	52	0	Promosi Terbaru Tilam Coway Putrajaya Nabila@ciknabcoway LG05-08 Festival Putrajaya, Jalan P3c, Presint 3, 62100, Wilayah Persekutuan Putrajaya, 62000	+60172452235
 Cyber Intelligence Sdn. Bhd.	45801	45812	357	52	0	Unit B-G-03, CoPlace 2, 2260, Jalan Usahawan 1, Cyberjaya, 63000	+60383224622
 Dietliciouss HQ	44094	47448	147	52	0	Shaftbury Square, Persiaran Multimedia, Cyberjaya, 63000	+60126180886
-Dorsata Honey	49055	5863	304	52	0	9a Jalan SS 26/16, Petaling Jaya, 47301	+60172598983
+Dorsata Honey	49055	5863	304	0	0	9a Jalan SS 26/16, Petaling Jaya, 47301	+60172598983
 Dr. Glass	9921	30985	683	52	0	28 Jalan Putra Perdana 5D/1, Puchong, 47130	+601169309394
 Eizee laundry Putrajaya	58339	35363	283	52	0	tkt bawah, blok E2 fasa 12 Presint 9, Putrajaya, 62050	+60172865087
 Garden Shop at Putrajaya Anjung Floria	57685	55959	135	52	0	Jalan P4n, Putrajaya, 62100	+601155807110
@@ -4896,7 +4896,7 @@ Lorate Cafe	51021	41231	28	52	0	Putrajaya Sentral
 Maszlynn Boutique	59397	46186	25	52	0	D-2-01, Level 2, Ayer@8, Jalan P8G, Putrajaya, 62250	+60123540578
 Max DPI Sdn Bhd	17794	3014	222	52	0	33, Jalan BP 5/6, Puchong, 47100	+60103548800
 Media Monitors	37091	45424	72	52	0	Suite 3-16, Block 4807, CBD Perdana 2, Persiaran Flora, Cyberjaya, 63000	+60383192600
-Mellsitech 妙旭科技	51171	1449	233	52	0	13 Jalan Tiara 2B, Kapar, 41150	+60333621798
+Mellsitech 妙旭科技	51171	1449	233	0	0	13 Jalan Tiara 2B, Kapar, 41150	+60333621798
 Phat Adam Factory	444	31064	6	52	0	16-G Jalan Eco Santuari 8/1A, Persiaran Eco Santuari, Puchong, 42500	+60123128302
 Ppki Smk Pp9-2	56587	33448	50	52	0	3 Jalan P9, Putrajaya, 62250	
 Pro Builders Evolution Technology	15996	1760	303	52	0	8 Jalan BP 6/9, Puchong, 47120	+60173483168

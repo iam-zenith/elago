@@ -33,11 +33,11 @@ Pantai kempadang	39958	19189	22	95	1	Kuantan, 26060	+60194246678
 Patin U-Turn	38866	7490	2	95	1	Lot 30525B, Kuantan, 26060	+60189497525
 Petronas Bandar Kuantan Putri	26339	30023	41	95	0	No. 2A, Jalan Pekan-Kuantan, 25150	+6095345450
 SMK Sungai Soi	33285	33478	50	95	1	Kuantan, 26060	+6095341837
-Smart Tahfiz	35936	1280	287	95	1	3°46'29. 103°19'10., 7E, 1, Kuantan, 25300	+6095343999
+Smart Tahfiz	35936	1280	287	95	0	3°46'29. 103°19'10., 7E, 1, Kuantan, 25300	+6095343999
 Hentian Aneka	26760	29084	2	94	1	Lot 6017, Off Jalan Perkampungan Kempadang Aman Sungai Soi, Bandar Baru Kuantan Putri, 26060	+601110633876
 Kampung Razali	5785	2847	314	94	1	Batu 4, Kuantan, 25150	
 Keedsflix	35265	3425	106	94	1	1, Lorong Bandar Putra 3/8, Jalan Tanjung Lumpur, Kuantan, 26060	+601110777274
-Kupi	739	37845	10	94	1	No A5, Lorong IPJ 2, Kuantan, 25050	+60134249361
+Kupi	739	37845	10	94	0	No A5, Lorong IPJ 2, Kuantan, 25050	+60134249361
 SMK Tanjung Lumpur	34696	8625	50	94	1	Smk Tanjung Lumpur, Kuantan, 25150	+6095341416
 Sekolah Rendah Islam Tahfiz Integrasi Al-Furqan	34019	19120	40	94	1	Perkampungan Peramu Maju, B20, Lorong Kempadang Maju 11, Kuantan, 26060	+60169844434
 Taman Berjaya Permai	31971	34249	77	94	1	Kuantan	+60174046634
@@ -54,7 +54,7 @@ Homestay de Pantai Sepat	51347	64691	22	92	1	Jalan Kampung Kuala Penor, 26060	+6
 Keropok CM115	40237	3989	28	92	1	Lot 1100 Kg Anak Air, Kuantan, 26060	+60199266999
 Laundry Hub Kempadang Aman	24917	30847	100	92	1	Kuantan, 26060	+60163119863
 Masjid Kampung Sungai Soi	19462	37983	36	92	0	Masjid, Kuantan, 26060	
-Periuk Ali Russia	6137	14799	28	92	1	2 Jalan Besar, Kuantan, 25000	
+Periuk Ali Russia	6137	14799	28	92	0	2 Jalan Besar, Kuantan, 25000	
 Pertubuhan Kebajikan Anak Yatim dan Miskin Nur Iman Tanjung Lumpur Kuantan	29866	27607	98	92	1	Lot 20436, Kuantan, 25150	+6095349051
 Restoran Mat Kilau	36221	11874	44	92	1	1a Lorong Anak Air Jaya 4, Kuantan, 26060	+60193878737
 Surau Al-Hikmah	2326	4004	36	92	1	Kuantan, 25150	
@@ -102,7 +102,7 @@ Tabika Kemas Lorong Pak Mahat	29212	15608	106	85	1	TABIKA KEMAS, Kg, Jln Pak Mah
 Bandar Baru Kuantan Putri Taman Jack	34765	7711	27	84	1	28 Lorong Bandar Putra 4/7, Kuantan, 26060	+601112183804
 Cempaka Beach Resort	42444	39760	1	84	1	Lot 746, Lorong Cempaka 1, Kg. Seri Cempaka Pantai Cempaka, Penor, 26060	+60192776956
 DNAR Corner	33621	8691	28	84	1	Kuantan, Pahang, Malaysia, 25200	+60137756521
-DNAR Corner	32751	17983	28	84	1	Kuantan, Pahang, Malaysia, 25200	+60137756521
+DNAR Corner	32751	17983	28	84	0	Kuantan, Pahang, Malaysia, 25200	+60137756521
 Keropok Moksu Tanjung Lumpur	33205	7778	13	84	1	Jalan Teluk Baharu 1, 26060 Kuantan, Pahang	+60179790719
 MR.DIY	33598	33153	71	84	1	A25 G & 1St Floor, 1, Lorong Berjaya Permai 39, Kuantan, 26060	+60389611338
 MRF Autotech	29473	26951	150	84	1	Unnamed Road, Kuantan, 26060	+60143026411
@@ -116,7 +116,7 @@ D'Yong Tau Foo	28136	37343	74	83	1	Padang bola, Jalan Taman Ujana,Bkp Sg.Soi Tep
 Kampung Cempaka	40914	38495	64	83	0	Lorong Cempaka 1, Kuantan, 25150	
 Kampung Pak Mahat,kuantan	14216	34788	64	83	0	Kuantan	
 Masjid Pantai Sepat, Kuantan	48179	56199	72	83	1	Pantai Sepat, Penor	
-Miny talib	27539	33395	77	83	1	6-2 Jalan Haji Ahmad 3, Kuantan, 25300	
+Miny talib	27539	33395	77	0	0	6-2 Jalan Haji Ahmad 3, Kuantan, 25300	
 Nasi Lemak Thr	34428	32694	2	83	1	Kuantan, 26060	+60135397850
 coming soon (new management)	44521	53280	2	83	1	DJ 2 Lot 4, Penor, 26060	+60146262714
 Ain Homestay A @ Tanjung Lumpur, Kuantan	29730	10566	70	82	1	Lorong D'Marina 3, Kuantan, 26060	+60122589919
@@ -283,7 +283,7 @@ Bandar Kuantan Puteri	32887	45674	64	70	0	Kuantan
 Deen ThreeKay Homestay	30583	20362	70	70	1	No.16 Lrg Pinggiran Putra 4/88, Taman Kempadang Makmur, Kuantan	+60189849455
 Delima Hardware Supply -Kempadang branch	25310	30661	71	70	1	LOT 42453, JALAN SG SOI, Kampung Kempadang, 26060 , Pahang, Kuantan	+601125424950
 Health Lane Family Pharmacy Tanjung Lumpur	34423	7225	181	70	1	No A3, Jalan Bandar Putra 1A, Bandar Putra, 26060 Kuantan, Pahang	+601110572951
-Kedai Penapis Air El Fatih Pahang	29588	21686	45	70	1	jalan kempadan - kuantan, 25350	+60133666038
+Kedai Penapis Air El Fatih Pahang	29588	21686	45	70	0	jalan kempadan - kuantan, 25350	+60133666038
 Pondok D'Rimba	19711	39397	16	70	0	Lot 6004 Lorong Permatang Tebu Kg Sungai Soi, Kuantan, 26060	+60179713305
 Restoran SiangHari	36158	5865	2	70	1	22 Lorong Bandar Putra 1/9, Kuantan, 26060	+60149381760
 Sungai Soi Car Wash	19734	36211	274	70	0	Jalan Tanjung Lumpur, Kuantan	
@@ -307,7 +307,7 @@ FaNa Homestay Tanjung Lumpur	19956	19842	70	67	0	5, Lorong Pinggiran Putra 3/114
 Nami Kitchen	22095	29964	121	67	0	4 Lorong Sungai Soi 22, Kuantan, 26060	+60132224631
 Pantai Sepat	50238	59570	22	67	0	Penor, 26060	
 Rekaukir Exclusive	33569	2115	73	67	0	B-30 Ground Floor, Village, Astaka Village, Jalan Kempadang Utama 1, Kuantan, 26060	+601137979723
-TM Unifi Semambu	39884	577	156	67	0	Jalan Industri Semambu 6, Kawasan Perindustrian Semambu, 25350 Kuantan, Pahang	+60178786424
+TM Unifi Semambu	39884	577	156	0	0	Jalan Industri Semambu 6, Kawasan Perindustrian Semambu, 25350 Kuantan, Pahang	+60178786424
 Teja Skills	37330	6979	72	67	0	20 Jalan Bandar Putra 4, Kuantan, 26060	+601166161760
 Hana Curtains & Blinds Kuantan	36374	6388	431	66	0	30 Lorong Bandar Putra 4/1, Kuantan, 26060	+60189000480
 Homestay at Kempadang	26652	28336	70	66	0	7, 83, Lor Kempadang Aman 9, Kuantan, 26060	+60129429645
@@ -365,7 +365,7 @@ Pasar Malam Kempadang Perdana	34082	30749	196	58	0	Lorong Kempadang Perdana 47, 
 Purnama Bersatu Sdn Bhd	33126	27470	6	58	0	Lot 11, Kawasan IKS PPD Kg. Soi, Kuantan, 25150	+60169213157
 Akademi Kecemerlangan Imtiaz- AKI	35942	3563	287	57	0	13 Lorong Bandar Putra 4/2, Kuantan, 26060	+60188742944
 Atok Mr.Daddy Snow Wash	3066	1494	404	57	0	234 Jalan Teluk Sisek, Kuantan, 25050	+60139225002
-Butik Pengantin Dhameia Kuantan	7418	1594	302	57	0	No 16,lorong 12,taman balok permai, kuantan, pahang, 26100	+60189052959
+Butik Pengantin Dhameia Kuantan	7418	1594	302	0	0	No 16,lorong 12,taman balok permai, kuantan, pahang, 26100	+60189052959
 Kaki Travel Kuantan	26174	30699	59	57	0	B16 1st Flr Lorong Bandar Kuantan Putri 2, Taman Jack, Jalan Kempadang Soi, Kuantan. Pahang. Malaysia, 26060	+60129575448
 Laman Pesona Resort & Spa	20616	30398	1	57	0	Lot 3 & 4, Seksyen 4, Kampung Baru Cheroh, 27620 Raub, 27620 Raub, Kuantan, 27600	+6093697892
 Nursery hentian hijau gelang patah	42774	43355	298	57	0	2215 Lorong Cempaka 3, Penor, 26060	+60179370932

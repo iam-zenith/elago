@@ -1,8 +1,8 @@
 42 House Cafe	20417	60510	28	99	1	42, Jln Besar, Sepang, 43950	+60102393513
-HL Restaurant & Cafe	39668	31821	2	99	1	Lot 7608, Jalan Besar Batu Satu, Sepang, 43900	+60178736913
+HL Restaurant & Cafe	39668	31821	2	99	0	Lot 7608, Jalan Besar Batu Satu, Sepang, 43900	+60178736913
 KFC	18983	61390	32	99	0	93-8, Jalan Besar, Sungai Pelek, Sepang, 43950	+60331412728
 Klinik Careclinics Sri Singam	20274	60602	295	99	1	32, Jln Besar, Sepang, 43950	+60125337704
-Masjid Pekan Sepang	44498	21651	36	99	1	Jalan Kelab, Sepang, 43900	+60122325868
+Masjid Pekan Sepang	44498	21651	36	99	0	Jalan Kelab, Sepang, 43900	+60122325868
 Mica Cafe	19615	60193	28	99	1	462a Jalan Pasar, Sepang, 43950	
 Public Bank Berhad	19558	61373	178	99	0	24, Jln Besar, Sepang, 43950	+60331411236
 Sepang Chinese Methodist Church	20298	60781	145	99	0	155, Jln Besar, Sepang, 43950	+60331411609
@@ -31,7 +31,7 @@ Ming Xing Noodle Shop	16202	60230	399	97	1	30, Jln Kampung Baru, Sepang, 43950
 Pejabat Pos Sungai Pelek	21743	59643	82	97	0	JKR 1579, Jln Besar, Sepang, 43950	+601300300300
 Poliklinik Penawar Sg.Pelek	17777	62993	188	97	1	No.1, Jalan Tenteram 1, Sg.Pelek, Sepang, 43900	+601111457840
 Restoran E.P.Hoon	19683	59478	11	97	1	Jalan Pasar, Sepang, 43950	+60331412124
-Tadika Dzul Iman Desa Pinggiran Putra	18227	65328	50	97	1	3 Jalan Pinggiran Putra 1/1, Dengkil, 43000	+60389268435
+Tadika Dzul Iman Desa Pinggiran Putra	18227	65328	50	0	0	3 Jalan Pinggiran Putra 1/1, Dengkil, 43000	+60389268435
 Bateriku Sungai Pelek	17282	64152	396	96	1	No.55 Ground Floor Jalan Tenteram 1, Taman Tenteram, Sepang, 43950	+60139196009
 Klinik Kesihatan Sg. Pelek	21828	58869	295	96	1	Sepang	+60331411242
 Restoran K. Muniandy	20980	60047	60	96	1	Grand Union, 18 Jalan Sungai Pelek, Sepang, 43950	+60192069220
@@ -60,12 +60,12 @@ Perniagaan Jin Chew	18626	61650	135	93	0	63 Jalan Pasar, Sepang, 43950	+60129281
 Petron	23455	58120	41	93	0	Kampung Batu 4, Sepang, 45950	+60331414700
 Restoran Aiman	17561	63584	2	93	1	25, Jalan Tenteram 1, Sepang, 43950	
 Taman Sri Sungai Pelek	13164	63492	64	93	0	Sepang	+60148263927
-Bread Idea Bakery	45078	29049	68	92	1	Jalan Murni 5, 27, Sepang, 43900	+60123901257
+Bread Idea Bakery	45078	29049	68	0	0	Jalan Murni 5, 27, Sepang, 43900	+60123901257
 FU EYEWEAR	19120	61216	258	92	1	Lot 92A, jalan besar 43950 Sungai Pelek, Selangor sungai pelek, Sepang	+60136871622
 Feng Cook Restaurant	16401	57486	2	92	0	Jalan Lapis 1, Sepang, 43950	+60176535535
-HL Dragon Fruit Eco Farm	39634	31747	101	92	1	Lot 7608, Jalan Besar Batu Satu, Sepang, 43900	+601135287687
+HL Dragon Fruit Eco Farm	39634	31747	101	92	0	Lot 7608, Jalan Besar Batu Satu, Sepang, 43900	+601135287687
 Klinik Pergigian Sungai Pelek	21475	59770	35	92	1	Klinik Pergigian Jawmax, 32 Jalan Sungai Pelek, Sepang, 43950	+60331411500
-Leo Kee Farm	39367	31808	116	92	1	Lot 7609, Jalan Besar Batu 1, Sepang, 43900	+60123658022
+Leo Kee Farm	39367	31808	116	92	0	Lot 7609, Jalan Besar Batu 1, Sepang, 43900	+60123658022
 Petronas - SG PELEK (STESYEN MINYAK BONDA)	22288	58339	41	92	0	Sepang, 43950	+60127782267
 Surau Al-Hidayah	28063	56149	36	92	1	43950 Sungai Pelek, Selangor, Sepang, 45950	
 新田記隔離	19410	59152	2	92	1	28, Lrg Lapis 2, Sepang, 43950	+60166658957
@@ -73,16 +73,16 @@ Surau Al-Hidayah	28063	56149	36	92	1	43950 Sungai Pelek, Selangor, Sepang, 45950
 929 - 顺顺Restoran 929	14540	65416	32	91	1	20 Jalan 2, Sepang, 43950	+60123634313
 Airbus Customer Services	24655	2204	124	91	1	Lot PT16 Southern Support Zone, Jalan Klia S7, Sepang	+60387786500
 Anggun selera enterprise	46626	23186	2	91	1	Gerai no5 Medan Selera, Sepang	+60107989856
-Balai Bomba dan Penyelamat	45556	26151	133	91	1	Jalan Klia 1, Sepang, 43900	+60331421333
+Balai Bomba dan Penyelamat	45556	26151	133	0	0	Jalan Klia 1, Sepang, 43900	+60331421333
 BeauTea	18995	61084	58	91	1	Lot 92G, Jln Besar, Sepang, 43950	+60199292633
 Bigboss Cafe	23734	56776	292	91	1	2 Jalan Sungai Pelek, Sepang, 43950	
 Little Caliphs SalakTinggi	45994	24375	106	91	0	Sepang, 43900	+60133196684
 Sara Hair Studio	23307	57084	111	91	1	Jln PPH 2, Sepang, 43950	+601121697518
 TERMINAL 9 restaurant & bar	42438	57665	2	91	1	PT 1, Jimah, 71960	+60136714986
 Wedrink Sungai Pelek	20053	60989	68	91	1	77 Jalan Sungai Pelek, Sepang, 43950	+60169699960
-丹A华小	50602	35340	40	91	1	SJKC KAMPUNG BARU TANAH MERAH SITE A, Jimah, 43900	+6066674115
+丹A华小	50602	35340	40	91	0	SJKC KAMPUNG BARU TANAH MERAH SITE A, Jimah, 43900	+6066674115
 AKB Services Sdn Bhd	42643	61911	101	90	1	No 1b Jalan kg Sawah, lot 1541, Bukit pelandok, Jimah, 71960	+601151456883
-Institut Memandu Azimat Bertaut	45056	23200	296	90	1	Lot 135541, Jalan Kajang-Dengkil, 43800 Dengkil Selangor Darul Ehsan., Sepang	+60125084766
+Institut Memandu Azimat Bertaut	45056	23200	296	90	0	Lot 135541, Jalan Kajang-Dengkil, 43800 Dengkil Selangor Darul Ehsan., Sepang	+60125084766
 SARA HAIR Studio 莎拉髮型室	22960	57973	224	90	1	1 Jalan Harmoni Indah 3, Sepang, 43950	+60331422105
 Sekolah Rendah Agama Sungai Pelek	24471	57856	40	90	0	SRA Sg Pelek, Sepang, 43950	+60331412758
 TYoga	20207	59674	411	90	1	64, Jalan Pasar, Sepang, 43950	+60172918458
@@ -103,7 +103,7 @@ SJK(C) Wah Lian	18528	60446	63	88	0	Sepang, 43950	+60331411267
 SP Guest House	20656	60357	17	88	1	jalan besar Sungai Pelek, Sepang, 43950	+60136848865
 京都酒家福州风味	45170	27757	2	88	1	Jalan 2, Sepang, 43900	+60331421740
 天運海鲜小厨	19780	60368	95	88	1	484, Jalan Pasar, Sepang, 43950	+60173823718
-Multi Rich Pitaya dragon fruit farm/ 雪邦日热红仙蜜果园 (MR)	39190	26824	101	87	1	Lorong 3, Sepang, 43900	+60182333907
+Multi Rich Pitaya dragon fruit farm/ 雪邦日热红仙蜜果园 (MR)	39190	26824	101	0	0	Lorong 3, Sepang, 43900	+60182333907
 Sungai pelek guest house / homestay	20770	60276	1	87	1	49 Jalan Sungai Pelek, Sepang, 43950	
 kampung sawah,bukit pelandok	52758	62823	129	87	1	Jimah	+6066581659
 刘苑	43405	58423	121	87	1	PT26, Taman Bukit Pelandok, Jimah	
@@ -129,7 +129,7 @@ Continental Hwa Seng Tyres Battery Service Centre	21221	59496	104	83	0	LOT 55-59
 KLIA Landing Sight Area	16730	5332	307	83	0	Jalan Pekeliling	
 Klinik Kesihatan Desa Sepang	45141	25553	34	83	0	Sepang	
 Pasar Segar Enterprise	21975	59423	13	83	1	1, Jalan Damai 1, Sepang, 43950	+60104650167
-雪邦华小	44794	25725	40	83	1	SJKC SEPANG, 43900 SEPANG, SELANGOR.	+60331421848
+雪邦华小	44794	25725	40	83	0	SJKC SEPANG, 43900 SEPANG, SELANGOR.	+60331421848
 Ban Joo Woh 万裕和	20536	60179	188	82	1	77 Jalan Sungai Pelek, Sepang, 43950	+60129402626
 Ban Joo Woh 万裕和	19160	61163	188	82	1	77 Jalan Sungai Pelek, Sepang, 43950	+60129402626
 Bukit Pelandok Cherry Hair Saloon 樱桃发型屋	35783	59911	224	82	1	1494 Bukit Pelandok, Jimah, 71960	+60166085066
@@ -191,15 +191,15 @@ Lim Motor & Co - Sepang	44760	28900	150	76	1	13 Jalan Murni 8, Sepang, 43900	+60
 Nursery Sgg Sepang	18653	61601	298	76	1	Lot 1117 Kg.Bagan Lalang 43950 Sg.Pelek Sepang Selangor	+60176808563
 Ar-Rahnu X'change Taman Harmoni	23295	57129	355	75	0	2 Jalan 2, Sepang, 43950	+60331414597
 DR MA Dental Clinic SG Pelek	13164	62825	35	75	1	2 Jalan 30, Sepang, 43950	+601155539159
-Darul Mahabbah Empire	45454	29817	287	75	1	Kompleks Pengajian Darul Mahabbah, Lot 8217, Bukit Tunggol, Jenderam, Mukim Dengkil, Sepang, 43800	+601111441827
-Nasi Kotak Bangi	14119	65184	74	75	1	25, Jalan 3/24, Sepang, 43650	
+Darul Mahabbah Empire	45454	29817	287	75	0	Kompleks Pengajian Darul Mahabbah, Lot 8217, Bukit Tunggol, Jenderam, Mukim Dengkil, Sepang, 43800	+601111441827
+Nasi Kotak Bangi	14119	65184	74	0	0	25, Jalan 3/24, Sepang, 43650	
 Yew Lai Machinery and Hardware Trading	42330	57724	71	75	1	PT4, Jimah, 71960	+60166233600
 CLC Pasaraya Sg Pelek	23984	57050	13	74	0	2 Jalan 2, Sepang, 43950	+60193375707
-Cik itie Enterprise	46631	23502	147	74	1	7 Jalan 7, Sepang, 43900	+60192832913
+Cik itie Enterprise	46631	23502	147	74	0	7 Jalan 7, Sepang, 43900	+60192832913
 Kampung Baru Sepang Jaya	45220	27414	64	74	0	Sepang, 45950	
 Kampung Jelutong Indah Bt 4 Sg Pelek	25383	56890	64	74	0	Sungai Pelek	
 Restoran Murugayah	17407	63870	60	74	1	47, Jalan Tenteram 1, Sepang, 43950	+60123218746
-Sepang lek auto aircond & accessories	45983	25475	150	74	1	No. 7, jalan besar, Sepang, 43900	+60126830490
+Sepang lek auto aircond & accessories	45983	25475	150	74	0	No. 7, jalan besar, Sepang, 43900	+60126830490
 百吉轩	43423	49248	42	74	0	Bukit Pelandok,100 Ekar,Port Dickson,Negeri Sembilan, Jimah, 71960	
 Faceperfect beauty center	16020	61616	224	73	1	PT 266A, TINGKAT SATU JLN SG PELEK KG BARU 43950 SEPANG SELANGOR	+60166263117
 Kampung Baru Sg Pelek	17754	60285	64	73	0	43950 Selangor , Malaysia, Sepang	+60176780971
@@ -211,14 +211,14 @@ You Lian Motors	21919	59458	150	73	1	"No. 18, Jalan Besar", Sepang, 43950	+60331
 Invision Optometry	20121	60354	327	72	1	69 Jalan Sungai Pelek, Sepang, 43950	+60176163666
 Klinik Kesihatan Sepang	20997	60144	133	72	1	Sepang	
 Kolam Pancing Ayong jimah power	36773	63310	334	72	0	Lot 3662, RTP Jalan Jimah power, 71960	+60165800019
-Sk Magic Sepang	31232	16384	12	72	1	6400, Klia Departure, Kuala Lumpur International Airport, 43900 Sepang, Selangor	+60146407871
+Sk Magic Sepang	31232	16384	12	72	0	6400, Klia Departure, Kuala Lumpur International Airport, 43900 Sepang, Selangor	+60146407871
 Tanah Merah Site A	41546	57083	80	72	0	Jalan Sepang - Bukit Pelandok, Jimah	
 瑞珍饼家	42330	59057	68	72	0	No 86, Bukit Pelandok,71960 Port Dickson,N.S, Jimah	
 雪邦火龙果批发 / Pemborong Buah Naga Sepang	22403	60921	116	72	0	PT 1464, Batu Satu 1/2, Sepang Ind. Park, 43950	+60123515577
 Eddy Garage Motorsport	49755	57727	241	71	0	No 55 A Kg Jawa Bukit Pelandok, Jimah, 71960	+601165151712
 El-Shadai Church Sungai Pelek	14097	65231	145	71	1	No 17 Taman Sri Sungai Pelek, Sepang, 43950	+60178990600
 JJ Express Laundry - Sungai Pelek	20025	60038	100	71	1	2 Jalan 2, Sepang, 43950	
-Keen Glass Aluminium Works	36038	34021	124	71	1	23, Jalan SIP 1, Sepang, 43900	+60162082518
+Keen Glass Aluminium Works	36038	34021	124	0	0	23, Jalan SIP 1, Sepang, 43900	+60162082518
 Kok Music Academy	17368	64172	266	71	1	Hotel, A1, Sepang, 43950	+60331413803
 Ladang Bukit Pelandok	62606	40900	101	71	1	Staff Quarters Ladang, Jalan Sepang Lukut, Kampung Baru Merah Site A, 71009	+6066673399
 SJK Yik Chiao	39964	57167	50	71	1	No. 1, Pekan Bukit Pelandok, Bukit Pelanduk, 71960	+6066672022
@@ -272,12 +272,12 @@ GTS Tours & Travels	17567	63456	8	60	0	25A, Jalan Tenteram 1, Taman Tenteram Sun
 Sulano	20053	60989	135	60	0	77 Jalan Sungai Pelek, Sepang, 43950	+601116199373
 Bacha Coffee	11252	2560	10	59	0	Store Lot Sat-P-A14, Passenger Level, Satellite Building, KL International Airport Terminal 1, KLIA Sepang, 64000 Kuala Lumpur, Selangor, Malaysia	+60387762233
 CGK Coffeehouse	17891	61754	10	59	0	no355 Jalan Pasar Kampung Baru Sungai Pelek, Sepang, 43950	+60177041232
-D'vista Cafe	46034	24445	6	59	0	No. 17 Jalan Kenanga 1/1 Salak Perdana industrial park, Bandar Baru Salak Tinggi, Sepang, 43900	+60126954655
+D'vista Cafe	46034	24445	6	0	0	No. 17 Jalan Kenanga 1/1 Salak Perdana industrial park, Bandar Baru Salak Tinggi, Sepang, 43900	+60126954655
 Little Champion Daycare Centre	41306	59597	287	59	0	Jalan Jentayu 2, Jimah, 71960	+60196008662
 Roti paung/Pizza Kayu Api Dulu Dulu Style	29389	47162	147	59	0	kampung tanjung mas, batu 2, Sepang, 43900	+601135018770
 CIMB Bank @ Bukit Pelanduk	43070	56954	178	58	0	4232, Jalan Besar, Jimah, 71960	+6066673688
 Ken and Lee Dragon Fruit	40146	31789	276	58	0	Lot 7606, jalan besar batu 1, Sepang, 43900	+60103722888
-Proton Kota Warisan KSS Sepang Jefri Seller	56177	9443	6	58	0	Lot 6963,Kongsi,Jalan Saujana KLIA 1/A,Taman Saujana KLIA,Kota Warisan, Sepang, 43900	+60182975818
+Proton Kota Warisan KSS Sepang Jefri Seller	56177	9443	6	0	0	Lot 6963,Kongsi,Jalan Saujana KLIA 1/A,Taman Saujana KLIA,Kota Warisan, Sepang, 43900	+60182975818
 Soon Long Construction	19820	59093	441	58	0	Lot. 533, Jalan Pasar, Sungai Pelek 43950 Sepang	+60196233332
 Surau At-Taqwa Batu 2, Sepang	31715	48880	36	0	0	Sepang	
 有财河鱼海鲜饭店Restoran Makanan Laut You Choy	17584	61498	2	58	0	8 Lorong Lapis 2, Sepang, 43950	+60163823339
@@ -286,7 +286,7 @@ Homestay KLIA Airport	44452	28570	66	57	0	No. 11, Jalan SK 2, Taman Salak Kastur
 JGRAC Hair & Beauty	41295	58973	224	57	0	NO 16, JALAN BESAR BUKIT PELANDOK, TAMAN KEKWA, 71960 PORT DICKSON, NEGERI SEMBILAN., Jimah	+60183805868
 KUMON Sungai Pelek	22977	59675	287	57	0	25a Jalan Damai 5, Sepang, 43950	+601165103599
 MM Frozen Food - Sungai Pelek	23933	56556	13	57	0	PUBLIC BANK, 24 Jalan Sungai Pelek, Sepang, 43950	
-Project Evo by Sonawann Auto Access	44270	28025	105	57	0	86 Jalan Warisan Indah 8/2, Dengkil, 43900	+601125179384
+Project Evo by Sonawann Auto Access	44270	28025	105	0	0	86 Jalan Warisan Indah 8/2, Dengkil, 43900	+601125179384
 Pusat Tuisyen Hebat Bestari	17572	63543	287	57	0	33 First Floor, Taman Tenteram 1, Sepang, 43950	+60162868406
 Restoran D' Anjung Nek Biru	29787	46403	2	57	0	Jalan Besar, Sepang, 43900	+601115691651
 Roti Canai Pasar Port Dickson	53612	63392	16	57	0	Level 2, Jimah, 71000	
@@ -306,7 +306,7 @@ Sepang Corner Healthy Fruit and Florist	39019	32011	116	56	0	PT3892 kampung batu
 TVPSS SJKC KBTM Site A	51717	34071	50	56	0	Km 25, Jalan Pd Kampung Baru Tanah Merah Site A, Jimah, 43900	+6066674115
 The Blue Memories Homestay-Mediterranean Style	20633	55015	70	56	0	52 Jalan 7, Sepang, 43950	+60136300930
 BP Station Cafe	42001	57811	28	55	0	No 2 Taman Jentayu, Jimah, 71960	+60166638668
-Kids Public Speaking Cyberjaya and Dengkil	44543	7168	287	55	0	7 Jalan Mutiara 5, Dengkil, 43800	+60123155469
+Kids Public Speaking Cyberjaya and Dengkil	44543	7168	287	0	0	7 Jalan Mutiara 5, Dengkil, 43800	+60123155469
 Kpkkelektrikal23	64540	745	287	55	0	Lot 30774 ,Lorong sentosa,bukit unggul ,jenderam hulu, Sepang, 43800	+60178818960
 Psp Bakery	20320	59903	68	55	0	1306, Jalan Pasar, Sepang, 43950	+601159528656
 Rubamitra Curry House	46114	24942	60	55	0	No4, Jalan Besar, Sepang, 43900	+60162797335
@@ -316,7 +316,7 @@ Klinik Ong & Surgeri	19484	60424	159	54	0	Jalan Pasar, Sepang, 43950	+6013328971
 Low Keng Chai Pasar Awam Sg Pelek	19956	59735	116	0	0	Pasar Sungai Pelek, Sepang	+60123576331
 Mahkamah majistret sepang	47183	21560	345	0	0	Sepang	+60331421133
 SAE 5 Star Car Wash	25554	56693	404	54	0	Lot 107, Sepang, 43950	+60192624161
-Sup Atok	42012	57510	74	54	0	13 Jalan Pinang 12, Port Dickson, 71050	+60136131702
+Sup Atok	42012	57510	74	0	0	13 Jalan Pinang 12, Port Dickson, 71050	+60136131702
 Wei Ann Trading - Fishing Tackle	22169	59205	299	54	0	Jalan Damai, Sepang, 43950	+60172215055
 BaganlalangSeafood.com by Art Catering Restaurant	21043	59188	291	53	0	1 Jalan Tasik Angsana 1, Sepang, 43950	+60136655645
 D2D Cafe	16031	60538	481	53	0	257, Sungai Pelek, Sepang, 43950	+60178211571

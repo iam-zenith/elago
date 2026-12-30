@@ -339,7 +339,7 @@ The Urban Affairs	28103	22686	28	98	1	LOT 116, Dataran Centrio, Rasah, 70300	+60
 TheUrbanAffairs	28740	22437	28	98	1	Shop Lot 116, Dataran Centrio Seremban2, Rasah, 70300	+60193624154
 Tkkr Motorsport	28956	22705	268	98	1	No 58, S2 B18, Pusat Dagangan, Rasah, 70300	
 Vet Chinta Qaseh Klinik Haiwan	27545	34518	282	98	1	146, Jalan S2 G2, Rasah, 70300	+60138044946
-Vincci	34605	16308	289	98	1	Lot M1-14-,24 & 24A, Level 1, City Square Shopping Centre, Rasah, 80000	+6072261877
+Vincci	34605	16308	289	98	0	Lot M1-14-,24 & 24A, Level 1, City Square Shopping Centre, Rasah, 80000	+6072261877
 Vismate Optometrist Seremban 2	28922	23244	327	98	1	139, Ground Floor, Pusat Dagangan, 2, Jln S2 B21, Rasah, 70300	+6066011261
 Wagyu Seremban	35612	27132	2	98	1	93, Jalan S2 D32, Rasah, 70300	+60127830690
 Warung Bawah Pokok	55944	13583	16	98	1	1094, Jalan Rasah, Seremban, 70300	+60172949751
@@ -392,7 +392,7 @@ Kedai Ubat Cina Puh Rong	43690	4414	181	97	1	No. 138, Jalan Toman 7, Rasah, 7020
 Kedai Ubat Teck Wah	64506	8421	281	97	1	150, Jalan Tuanku Antah, Seremban, 70100	+6067611802
 Kee Mei 奇美烧包 HQ	59807	20083	68	97	1	1840 Jalan Tok Ungku, Seremban, 70100	+6066336219
 Kenichi Hair & Beauty Studio	60643	20134	111	97	1	1975, Jalan Tok Ungku, Rasah, 70100	+6066334782
-Klinik Mediviron Lukut	56075	2394	525	97	1	No.7 (Ground Floor), Jalan PD-Seremban, Pusat Perniagaan Lukut Prima, 71000	+60179783518
+Klinik Mediviron Lukut	56075	2394	525	97	0	No.7 (Ground Floor), Jalan PD-Seremban, Pusat Perniagaan Lukut Prima, 71000	+60179783518
 Klinik Pergigian Semarak Uptown	32279	21006	35	97	1	327 (1st floor) Jalan S2B8, Rasah, 70300	+60176118796
 Koh Dental Surgery	30304	28432	35	97	1	140, Jln S2 F2, Rasah, 70300	+60176787833
 Kompleks Al-Saadah	64483	5866	36	97	1	5413, Jalan Mufti Ahmad, Seremban, 70100	+6067622144
@@ -441,7 +441,7 @@ Surau Al-Ikhlas	30481	30691	36	97	1	Garden Homes, Fasa F, Seremban 2, Negeri Sem
 Tabernacle Of Worship	43041	19681	676	97	1	37, Jalan Haruan 8, Seremban, 70300	+6067614768
 Tadika Methodist Taman Ujong	60319	19268	106	97	1	1831, Jln Sungai Ujong, Seremban, 70300	+6067587612
 Takenoko 竹の香	33246	29585	164	97	1	68 Jalan S2 F1, Rasah, 70300	+60193053683
-Taman Sendayan Indah	10877	51402	27	97	1	Taman Sendayan Indah, Labu, 71200	+60183732838
+Taman Sendayan Indah	10877	51402	27	97	0	Taman Sendayan Indah, Labu, 71200	+60183732838
 Teji Chicken Rice	34958	7723	2	97	1	Medan Perdagangan Kepayang, 68, Jln MPK 3, Labu, 70200	+60187878966
 Thai Odyssey Seremban Gateway	40510	4979	172	97	0	13-L1, Gerbang Seremban, Off, Jalan Sungai Ujong, 70200	+6067606923
 The Loft Dine and Drink	33342	21528	226	97	1	210, Jalan S2 B11, Rasah, 70300	+6066339868
@@ -522,7 +522,7 @@ Menorrav Sports Academy	28597	22090	317	96	1	Pusat Perdagangan, 93-1, Jalan S2 B
 Montessori Kindergarten Seremban	65098	8728	106	96	1	72 Jalan Zaaba, Seremban, 70000	
 Nasi Kandar Liga Maju Seremban 2	32091	29256	2	96	1	44, Jalan S2 F1, Rasah, 70300	+6064541677
 Niko Super Cut Hair Studio	35202	7852	111	96	1	Medan Perdagangan Kepayang, 75, Jln MPK 3, Labu, 70200	+60176520036
-Optometri UKM Kesihatan Kota Warisan	15530	12173	258	96	1	No.13, Jalan KLIA Avenue, Pusat Perdagangan KLIA Avenue, Rasah, 43900	+60122913041
+Optometri UKM Kesihatan Kota Warisan	15530	12173	258	96	0	No.13, Jalan KLIA Avenue, Pusat Perdagangan KLIA Avenue, Rasah, 43900	+60122913041
 Pasar Malam Seremban 2	29502	29760	252	96	1	Garden Homes, 995 Jalan S2 F22, Rasah, 70300	
 Petronas AutoExpert	38212	22268	150	96	0	14, Jalan S2 B1, Rasah, 70300	+60123652436
 Petto Eki	35242	7276	273	96	1	38, Jln MPK 4, Seremban, 70200	+60138996668
@@ -720,14 +720,14 @@ Johnny's Restaurant	42956	2552	3	94	1	Lot G38 & G39, Ground Floor, Palm Mall, Ja
 KK Furniture	27898	36331	86	94	1	606 Kampung Kayu Ara Mambau, Rasah, 70300	+6066332868
 Kafe Ikhwan Nasi Ayam Hainan	30105	28390	2	94	1	144, Jln S2 F2, Rasah, 70300	+60182502314
 Kecemasan	59232	10277	188	94	1	Seremban, 70300	+6067684867
-Kedai Kopi Wah Seng	64404	8210	10	94	1	No.19, Seremban, 71000	
+Kedai Kopi Wah Seng	64404	8210	10	94	0	No.19, Seremban, 71000	
 Klinik Medisina	7151	41800	34	94	1	Nusari Biz, No.1767, Jln Nusari Bayu 7/2, Labu, 71950	+6067817649
 Klinik Mediviron Bukit Blossom	64915	18147	88	94	1	Pusat Komersial, 68G, Jalan PKBB 4, Seremban, 70100	+6066316909
 Klinik Primecare - Bukit Chedang (Seremban)	43149	22118	88	94	1	NO 26-G, Jalan Belida 11, Seremban, 70300	+60174540995
 Klinik Suresh Careclinics	32950	29081	159	94	1	86, Jln S2 F2, Rasah, 70300	+6066315010
 Kong Ming Restaurant	40624	14393	11	94	1	112-1-B & 113-1, Lorong Haruan 5/4, Rasah, 70300	
 LPPKN Negeri Sembilan	33422	22309	133	94	1	Persiaran S2/B3, Rasah, 70300	+6066014440
-Lamara	1405	31721	28	94	1	55 JALAN HILIRAN MASJID, Labu, 21000	+60192787672
+Lamara	1405	31721	28	94	0	55 JALAN HILIRAN MASJID, Labu, 21000	+60192787672
 Lembaga Getah Malaysia	63396	6657	133	94	1	21, Jln Zaaba, Seremban, 70100	+6067655801
 Lembaga Hasil Dalam Negeri Cawangan Seremban	52622	1331	133	94	1	Menara MAA, Tingkat 15-23, No.1, 06-766 5000 Jalan Lintang, Seremban, 70200	+6067665000
 Little Master	64750	17501	427	94	1	53 FLR, 1, JLN PKBB3, Seremban, 70100	+60128258606
@@ -852,7 +852,7 @@ SaigonNew Mart Seremban	35219	7198	92	93	1	39 Jalan MPK 4, Labu, 70200	+60112234
 San Dino Fashion	53947	203	323	93	1	F45 1st, Km Plaza, Jalan Tuanku Munawir, Seremban, 70000	+60126369188
 Satay Anika	53190	782	2	93	1	Terminal 1, Shopping Plaza, LG 41A, Jalan Lintang, Seremban, 70000	+6067673193
 Sekolah Menengah Mambau	33672	49303	50	93	1	70300 Seremban, Negeri Sembilan, Rasah	
-Sky Lounge Seremban	40379	4790	21	93	1	2 Jalan Bukit Emas, Rantau, 70450	+60129537376
+Sky Lounge Seremban	40379	4790	21	93	0	2 Jalan Bukit Emas, Rantau, 70450	+60129537376
 Street Churros	34451	16740	229	93	1	Lot No. G56, 112, Persiaran S2 B1, Rasah, 70300	+60122473100
 Sujen Hair Dressing Saloon	29434	29861	224	93	1	964 Jalan S2 F22, Rasah, 70300	
 TAGS Chiropractic & Rehabilitation	34566	21706	188	93	1	Uptown Avenue, 249, Jalan S2 B12 Seksyen B, Rasah, 70300	+60177901599
@@ -880,7 +880,7 @@ senQ	34759	16762	135	93	0	1st Floor, Shopping Centre, AEON Mall, 31 112, Persiar
 芙蓉皇家山	59363	166	27	93	1	Jalan Taman Bunga, Taman Tasek Seremban, Rasah	
 魚滑之家	40425	14357	2	93	1	MY Negeri Sembilan Seremban Oakland Commercial Centre 80-b, Rasah, 70300	+60126886466
 7-Eleven	43167	22083	31	92	0	11 Jalan Belida 1, Seremban, 70300	+6088216832
-A.T. Pavitthran T. Zurich Life Assurance	52571	1302	270	92	1	Seremban, 71450	+60164632462
+A.T. Pavitthran T. Zurich Life Assurance	52571	1302	270	92	0	Seremban, 71450	+60164632462
 AEON MALL Seremban	2326	18174	129	92	1	Seremban 2, Rasah	
 ALPRO Pharmacy Garden Home	31511	29118	181	92	1	32, Jalan S2 F1, Rasah, 70300	+60192669015
 AU Barbers and Co	36193	23033	110	92	1	Jalan S2 B6, Rasah, 70300	+6066419019
@@ -1171,7 +1171,7 @@ Hot Printing	40453	15269	222	89	1	245-G, Lorong Haruan 5/6, Rasah, 70300	+606775
 Hua Ji BKT 华纪正宗肉骨茶	15888	12237	11	89	1	S2 Heights, 185-G, Jalan Pusat Komersial Saujana 1, Pusat Komersial Saujana, 70300 Seremban, Negeri Sembilan, Rasah	+60122908056
 IMIKA	34906	18560	259	89	1	22, Jalan S2 B17, Rasah, 70300	+60149138477
 Intisyar Farm	59341	55360	101	89	0	68 Jalan Kuala Sawah, Rantau, 71200	+60133949779
-Juara Asam Pedas	17288	10244	44	89	1	233-1 Jalan Lavender Heights 2, Ampangan, 70400	+601155094881
+Juara Asam Pedas	17288	10244	44	0	0	233-1 Jalan Lavender Heights 2, Ampangan, 70400	+601155094881
 KTS Terminal One	53333	1442	53	89	1	UG37, Terminal One Shopping Centre, Seremban, 70200	+60122336330
 Kama Bike sdn bhd seremban 2-N9	39634	22210	45	89	0	No 18G & 19G garden avenue seremban 2, Rasah, 70300	+60176493591
 Keith Zone Hair Salon	60051	20549	111	89	1	1982, Jalan Tok Ungku, Rasah, 70100	+6066307232
@@ -1181,13 +1181,13 @@ Klinik Pergigian Pearl Dental	29058	23168	35	89	1	70-G (Ground Floor, Jln S2 B21
 Kolej Negeri Kampus Chedang	47769	20925	56	89	1	437, Lorong Sri Kenanga, Seremban, 70300	+6067674048
 Kwai Khiong Enterprise	51774	23621	61	89	1	5, Lot 16432, 7, Jalan Rasah, Seremban, 70300	+60133092093
 Lian Seng Motors Sdn, Bhd.	39327	18970	61	89	1	Rasah, 70300	+6067672012
-Majlis Bandaraya Seremban	56968	1240	133	89	1	Majlis Bandaraya Seremban, 24392 Persiaran Forest Heights 1, Jalan Seremban-Tampin, 70450	
+Majlis Bandaraya Seremban	56968	1240	133	89	0	Majlis Bandaraya Seremban, 24392 Persiaran Forest Heights 1, Jalan Seremban-Tampin, 70450	
 Matrix Fitness Studio	33314	29165	49	89	1	No. 78 & 79, Jln S2 F2, Rasah, 70300	+60123007680
 Matrix Rafflesia Childcare Centre	31812	29584	84	89	1	Rasah, 70300	+6066332996
 McDonald's	53344	566	32	89	1	Jalan Lintang, Seremban, 70000	+6066015842
 Mei Sik Restaurant	58988	32336	11	89	1	3403, Jalan RJ 6/4, Rasah, 70300	+6066324228
 Memory Cafe 度日	29417	23296	10	89	1	148 Jalan S2 D2, Rasah, 70300	+60163285269
-NJ's Cleaning & Pet Sitting Services	35038	7741	28	89	1	Miri, Sarawak, Labu, 98000	+60109695006
+NJ's Cleaning & Pet Sitting Services	35038	7741	28	89	0	Miri, Sarawak, Labu, 98000	+60109695006
 Nas Laundry & The Project Cafe	50460	38566	10	89	1	Uitm Seremban 3, Rasah	+601156503769
 Oishi Ryori Restaurant美味料理	39441	16422	2	89	1	pusat komercial, 361, Jalan Haruan 5/8, Rasah, 70300	+60183902882
 P Seremban Prima	53554	1149	135	89	1	Parkson Seremban Prima, 70000	
@@ -1217,7 +1217,7 @@ Triple M Food Court	39065	14593	11	89	1	94-A, Lorong Haruan 5/4, Rasah, 70300
 UniFi Express Seremban 2	35208	18613	452	89	1	Jalan S2/B17, Biz Avenue Seremban 2, 70300 Seremban, Negeri Sembilan, Rasah	+60175243264
 V-Shine Tint Specialist	43616	3321	157	89	1	71, Jalan Toman 4, Rasah, 70200	+601113380866
 V8 Legasi	54613	18154	150	89	1	Jalan Rasah, Seremban, 70300	+60124956045
-Volkswagen Seremban Sales	43980	17146	61	89	1	Lot 2489 Jalan Haruan 2 Oakland Industrial Park Seremban, 70300	+6066321551
+Volkswagen Seremban Sales	43980	17146	61	0	0	Lot 2489 Jalan Haruan 2 Oakland Industrial Park Seremban, 70300	+6066321551
 Warung Hjh. Halimah	39406	42656	16	89	1	50, Pekan Mambau, Rasah, 70300	
 Warung Kak Zai	51222	22002	74	89	1	6334 A Jln Kg. Chedang, Rasah, Seremban, Negeri Sembilan, Malaysia, 70300	
 Women and Children Centre	59778	11320	710	89	1	Seremban, 70300	+6067684000
@@ -1394,7 +1394,7 @@ Atoy Studio and Pedati Karya	35817	27071	135	86	1	95, Jalan S2 D32, Rasah, 70300
 Bakeri Wonderbread	35754	27507	68	86	1	2, 84, Jalan S2 D33, Rasah, 70300	+6066017141
 Block Alamanda IPD Seremban	40129	29108	17	86	0	Lot 1160, Persiaran S2/E1, Rasah, 70300	
 Blossom Animal Clinic	64750	17576	282	86	1	49, Jalan PKBB 3, Pusat Komersial Bukit Blossom, Seremban	+60167220702
-Blossom Animal Clinic	50944	5888	282	86	1	49, Jalan PKBB 3, Pusat Komersial Bukit Blossom, Seremban	+60167220702
+Blossom Animal Clinic	50944	5888	282	86	0	49, Jalan PKBB 3, Pusat Komersial Bukit Blossom, Seremban	+60167220702
 Carlo Rino @ Aeon Seremban 2 Shopping Centre	34076	18718	228	86	1	Lot G31, Ground Floor, AEON Seremban 2 Shopping Centre, 112, Persiaran S2 B2, Rasah, 70300	+6067751328
 Catopio Domination	35020	7184	273	86	1	Commerce Square, 36, Jln MPK 4, Labu, 70200	+60165005257
 Cuckoo Seremban - Sales & Training Centre	51325	25536	410	86	1	9 Jalan Rasah Jaya 1/1, 70300	+60193830540
@@ -1513,7 +1513,7 @@ MCIS Insurance Bhd (Seremban)	44350	4564	1173	85	1	11-G & 11-1, Jalan Oasis 1, S
 MR. DIY	33075	29134	38	85	1	No. 82 & 83, Jln S2 F2, Rasah, 70300	+60389611338
 Madrasah As	54488	22260	90	85	1	Kampung Pondok Rasah, Seremban, 70300	
 Masjid Jamek Rasah	53264	20428	36	85	0	Jalan Rasah, Seremban, 70300	
-Mi Garden	36078	28364	73	85	1	Lot 4342, Exevalley Orchard Park, Kampung Tampin Kanan, Pedas\n\n, Rasah, 71400	+60126030088
+Mi Garden	36078	28364	73	85	0	Lot 4342, Exevalley Orchard Park, Kampung Tampin Kanan, Pedas\n\n, Rasah, 71400	+60126030088
 Najiha Online	61946	998	302	85	1	Dewan Pekerti Negeri Sembilan Darul Khusus, Jalan Keliling, Seremban, 70100	+60172578101
 Nasi Ayam Hainan Kak Lina	30094	22238	2	85	1	PUSAT PERDAGANGAN, 10, Jln S2 B15, Rasah, 70300	+601123705917
 OLDTOWN White Coffee @ Seremban Prima	56502	2837	44	85	0	G14, Ground Floor, Seremban Prima, Lot 4973, Jalan Dato Bandar Tunggal, 70000	+601162246965
@@ -1622,7 +1622,7 @@ W Salon Sendayan	124	31997	111	84	1	NO 287, JALAN PUSAT DAGANGAN SENDAYAN, Labu,
 Xiaomi Store AEON Mall Seremban 2	45545	25248	92	84	0	Level 1, KF03, 112, Persiaran S2 B1, Seremban 2, 70300	+601133002264
 Z&Z Shine Car Wash	39088	27614	6	84	0	14 Jalan S2 D38, Rasah, 70300	+60103772021
 发记鸡饭	60968	5617	11	84	1	Seremban	+60176819948
-好运餐馆 Lucky Restaurant	56154	462	95	84	1	4366, Taman Aman, Jalan Besar, 71010 Lukut, Port Dickson NS, Seremban	+60163211779
+好运餐馆 Lucky Restaurant	56154	462	95	84	0	4366, Taman Aman, Jalan Besar, 71010 Lukut, Port Dickson NS, Seremban	+60163211779
 森美兰仙境山庄 Fairy Park Seremban - Wilson	9693	51748	483	84	1	411 Jalan Sendayan Indah 11, Labu, 71950	+60103392355
 玲珑阁	33757	21885	11	84	1	221 Jalan S2 D3, Rasah, 70300	+6066010085
 豪文仪食尚馆	40288	13738	10	84	0	75B Lorong Haruan 5/3, Rasah, 70200	
@@ -1642,7 +1642,7 @@ Kiddi Care	49794	664	188	83	1	293, Taman, Seremban - Bukit Nenas Hwy, 70200	+606
 Little Noah Cafe	57286	26188	28	83	1	120 Jalan Merak 11, Rasah, 70100	+60167070736
 May Art Salon	32557	28962	224	83	1	95, Jln S2 F2, Rasah, 70300	+60146216182
 Melv Couture	39338	16016	239	83	1	292-G, Jln Haruan 5/7, Rasah, 70300	+60126257909
-Mr Serenade Barbershop	29019	23110	110	83	1	72 - G, Jalan S2 ,B21 Pusat Dangangan Seremban 2 Centrio Park, Seremban Di Negeri Sembilan, Rasah	+60196468688
+Mr Serenade Barbershop	29019	23110	110	83	0	72 - G, Jalan S2 ,B21 Pusat Dangangan Seremban 2 Centrio Park, Seremban Di Negeri Sembilan, Rasah	+60196468688
 PETRONAS - Rasah Jaya	58129	31961	41	83	1	Rasah Jaya, Lot PT 10066, 70300	+6066307452
 PTA Autocare	39663	22814	150	83	1	Sports complex, 18,Jalan S2 C1, Persiaran S2 C1, Rasah, 70300	+60183998567
 Petronas Bandar Sri Sendayan	12259	18925	41	83	1	BANDAR SRI SENDAYAN, Labu, 71950	
@@ -1680,7 +1680,7 @@ restaurant 88 kepayang	34724	7395	2	83	1	9 Jalan MPK 1, Labu, 70200	+60198883073
 美典素食阁 West Point Cafe	55529	12556	184	83	1	rasah jaya, Seremban, 70300	+60149714178
 A.S.H Heritage Beauty Centre	30060	22044	224	82	0	Jln S2 B15, Rasah, 70300	+6066012306
 Adlynn Beauty and Bridal Centre	56632	19590	412	82	1	Lot 113, Lorong 4/1, Seremban, 70300	+60192667792
-Agent Coway Seremban	53390	936	12	82	1	coway seremban zafirahzakaria @  Jalan Lintang, Bandar Seremban, 70000 Seremban, Negeri Sembilan	+601126331138
+Agent Coway Seremban	53390	936	12	0	0	coway seremban zafirahzakaria @  Jalan Lintang, Bandar Seremban, 70000 Seremban, Negeri Sembilan	+601126331138
 Animalia Veterinary Clinic Bandar Sri Sendayan	12282	50404	282	82	0	211, Jalan Metro Sendayan 2/3, Metro sendayan, Bandar Sri Sendayan, Labu, 71950	
 Bali Island Street Food巴厘岛街头美食	36323	19283	147	82	1	LOT 27122-A PERSIARAN S2 B1, Lake View Square, Rasah, 70300	+60103869100
 Bountiful Grace Methodist Church	33729	20421	145	82	1	349, Jalan S2 B8, Rasah, 70300	+6066013665
@@ -1728,7 +1728,7 @@ Taman Nusari Bayu Sendayan, Seremban, N9	17476	47129	64	82	0	Jalan Nusari Bayu 2
 Touch Community Society	62487	22485	482	82	1	No. 6A, Jalan Merbok 2, Seremban, 70100	+6066331822
 US Top Trend	39110	21870	71	82	1	97, Persiaran S2 B1, Seremban 2, Negeri Sembilan, Rasah, 70300	+60122768163
 Win's Cafe	29121	23171	28	82	1	70-1, Pusat Dagangan, Jln S2 B21, Rasah, 70300	+60106686177
-友力茶餐室 Restaurant Yulek	28199	23006	801	82	1	1 Jalan Kaskas 2, Kuala Lumpur, 56100	+60122510458
+友力茶餐室 Restaurant Yulek	28199	23006	801	0	0	1 Jalan Kaskas 2, Kuala Lumpur, 56100	+60122510458
 喜二糖水 Hey Yi Dessert - Blossom	63311	17535	229	82	1	32GF, Jalan Pusat Komersial Bukit Blossom 2, Seremban, 70100	+60174920182
 9 Six Wine	43599	4122	247	81	1	127 Jalan Toman 6, Rasah, 70200	+60166606192
 Aeon Seremban 2 Sasa	34923	15999	92	81	0	Persiaran S2 B1, Rasah, 70300	+60126647133
@@ -1792,7 +1792,7 @@ VIP Tuition Daycare	43679	3427	287	81	1	72, 73, 74 (1st & 2nd floor, Jalan Toman
 Vape Empire Distribution SDN BHD - Seremban 2	38991	22605	286	81	1	43 Jalan S2 B1, Rasah, 70300	+601128068144
 Warisan Mek Klate	35481	23091	2	81	1	Jalan S2 B6, Rasah, 70300	+60199956384
 Wen's Perry	60888	20103	135	81	1	Jalan Tok Ungku, Seremban, 70100	+60122911912
-Yex Club	34428	21632	199	81	1	276,Lorong Meranti 1 Taman Senawang Jaya,Senawang, Rasah, 70450	+60146462673
+Yex Club	34428	21632	199	0	0	276,Lorong Meranti 1 Taman Senawang Jaya,Senawang, Rasah, 70450	+60146462673
 Yunit Bina Enterprise (Nippon Paint)	27892	34778	560	81	1	2, 96-G, Jalan S2 G2, Rasah, 70300	+60198868839
 Zafran Burger	30133	21728	32	81	1	130-12, Jln S2 B15, Rasah, 70300	+601136914479
 关爱安老院	52952	22270	314	81	1	NO. 738, 739,off jalan rasah, 70300 Seremban, N.S.D.K,Malysia.	+60193133881
@@ -1855,7 +1855,7 @@ PIZZA HUT DELIVERY THE PLAZO SEREMBAN	16606	11714	47	80	0	No. 115-G, Jalan Pusat
 Pak Hailam Kopitiam	29138	20921	2	80	1	1-G-02 & 1-G-03 Persiaran Waterfront, Rasah, 70300	+6066476766
 Pandora	34958	17634	228	80	0	Lot G-28, Ground Floor, AEON Mall Nilai, No. 2, Persiaran Pusat Bandar, Putra Point, Putra Nilai, Nilai, Negeri Sembilan	
 Premium Century Sdn Bhd (Seremban 2)	37404	14612	150	80	0	Lot 4940, Jln Haruan 1, Oakland Industrial Park, 70300 Seremban, Negeri Sembilan	
-Pusat Khidmat Takaful	6769	25337	270	80	1	Lot L1.19, Tingkat 1,  UTC Negeri Sembilan, Angsana Seremban, Labu, 70400	+60176753588
+Pusat Khidmat Takaful	6769	25337	270	80	0	Lot L1.19, Tingkat 1,  UTC Negeri Sembilan, Angsana Seremban, Labu, 70400	+60176753588
 Pusat Servis Tayar Karib	36392	19546	61	80	1	104, Persiaran S2 B1, Rasah, 70300	+6066013938
 Restoran Capati Babu EZ	65512	11940	44	80	1	Jalan Rahang Kecil, Seremban, 70100	+60122656241
 SV Drive Force Sdn Bhd	39862	11883	61	80	0	612-1 Jalan Haruan 4/8, Seremban, Negeri Sembilan, 70300	
@@ -2659,7 +2659,7 @@ Burger Bakar Arang Seremban 2	29121	29857	203	75	1	No 341 Lorong S2 E12/1 seremb
 C21_motorsport	12783	50897	134	75	0	21 Jalan Bukit Sendayan 4, Labu, 71950	+601133662782
 Cheesy Popcorn Chicken S2	28825	30359	152	75	1	2 Jalan S2 G2, Rasah, 70300	+601156489332
 Co 2 Skin	31766	29869	224	75	1	A23-1, Jalan Haruan 5/9, Pusat Komersial Oakland 2, Rasah, 70300	+60172021303
-Coway Seremban - Authorized Agent Ekin	56507	11177	359	75	1	Jalan Rasah, Taman Anggur Jaya, Seremban, Negeri Sembilan, 70300	+60179000811
+Coway Seremban - Authorized Agent Ekin	56507	11177	359	0	0	Jalan Rasah, Taman Anggur Jaya, Seremban, Negeri Sembilan, 70300	+60179000811
 Dar Al-Arab Restaurant	61900	6556	2	75	1	16391 jalan tuanku antah jalan tuanku antah, Jalan Rahang, rahang, Seremban, Malaysia, 70100	+601111292675
 Doraemon BBQ & Steamboat	32893	21350	186	75	0	313 Jalan S2 B13, Rasah, 70300	
 Dr Kularaj (Consultant Orthopaedic, Foot & Ankle Surgeon) Mawar Medical Centre	56626	13081	275	75	1	71, Jalan Rasah, Seremban, 70300	+60128288537
@@ -2693,7 +2693,7 @@ Raeme'S Cafe	50511	38422	2	75	0	Jln KU1, Rasah, 70300
 Rayyan OT Centre	11423	25434	482	75	1	17, Jalan RK 5/14, Rasah, 70300	+60196115813
 Restoran Ayza's	27926	32869	60	75	0	13 Jalan S2 B15, Rasah, 70300	
 Restoran Rasah	56286	12225	2	75	1	Jalan Rasah, Seremban, 70300	+60172860814
-Rhinepro bandar baru bangi	58834	14591	274	75	1	1 Jalan P/10, Bandar Baru Bangi, 43650	
+Rhinepro bandar baru bangi	58834	14591	274	0	0	1 Jalan P/10, Bandar Baru Bangi, 43650	
 Riway	34173	22002	360	75	1	228, Jalan S2 B10, Rasah, 70300	+6066011903
 Sahabat Ar Rahnu Seremban	35606	22479	355	75	1	129G Jalan S2 B4, Rasah, 70300	+6067752887
 Seremban Landscape & Nursery S2	34378	16805	298	75	0	Lot 25775, No 27, Persiaran S2 C1, Seremban 2, Rasah, 70300	
@@ -2717,7 +2717,7 @@ Alat-Alat Ganti N. S. Meng Tat Sdn Bhd	62361	5242	87	74	1	4 Jalan Seri Rahang 1,
 Asam Pedas Negeri	43087	4054	2	74	1	No11jln toman2 Kemayan square 70200 seremban Negeri sembilan Pekan, Rasah	+60172943699
 Aurellia Neapolitan Pizza	30589	28518	28	74	1	133 Jalan S2 F2 Garden Homes, Rasah, 70300	+601111022554
 Avon	38849	11223	96	74	1	491, Jalan Haruan 4/4 Oakland Commercial Centre, Rasah, 70300	+6066015934
-BMW Melaka - Edison	34099	13368	61	74	1	2020, Jalan Semabok, Rasah, 75050	+60178707073
+BMW Melaka - Edison	34099	13368	61	74	0	2020, Jalan Semabok, Rasah, 75050	+60178707073
 BestExpress Seremban 2	39253	10707	4	74	1	Cadd Centre, 455 Jalan Haruan 4/3, Rasah, 70200	+601800228881
 Char Kuey Teow	46984	31463	399	74	1	Jalan Rasah, Seremban, 70300	+60134016957
 Chatime Malaysia	48793	350	58	74	1	No. C1- G, Gerbang Seremban,, Off Jalan Sungai Ujong, 70200	+60362113891
@@ -2768,7 +2768,7 @@ Vape Fuel	50659	38173	286	74	1	Lot 4-1 Jalan KU, Pusat Komersial Universiti Sere
 Vermeer Automotive Garage	39105	19441	157	74	1	275, Jalan Haruan 1, Rasah, 70200	+60169624383
 Wisma TM Seremban	57531	1669	243	74	0	Jalan Yam Tuan, Seremban	
 Yakin A Seremban	31556	29128	433	74	1	Pusat Tuisyen Yakin A, 36 Jalan S2 F1, Rasah, 70300	+601111489769
-ZGSM Lighting	47337	14648	358	74	1	No. 95, Jalan TJ 3/2C, Senawang Link, Kawasan Industri Tuanku Jaafar 3, 71450 Seremban, NSDK.	+60127613118
+ZGSM Lighting	47337	14648	358	0	0	No. 95, Jalan TJ 3/2C, Senawang Link, Kawasan Industri Tuanku Jaafar 3, 71450 Seremban, NSDK.	+60127613118
 iCAUR Seremban - NexV Synergy	40971	11200	61	74	1	Lot PT3962 & 3963, Jln Haruan 2, Pusat Komersial Oakland, 70300 Seremban, Negeri Sembilan	+60187902180
 寻梦园歌唱娱乐坊	57725	31179	249	74	1	3748, Jalan RJ 6/12, Rasah, 70300	+60126163180
 小万子游泳中心-芙蓉 Xiaowande Swimming Centre	64592	17197	428	74	1	No 7, Tingkat Bawah, Bukit Blossom, Pusat Komersial, Jalan PKBB 1, Seremban, 70100	+60137776787
@@ -2848,7 +2848,7 @@ KK Super Mart	56126	14702	31	72	0	Jalan Rasah, Seremban, 70300	+60102308946
 KK Super Mart	58054	31449	31	72	1	Dancom Plus Computer, 11, Jalan RJ 6/9, Rasah, 70300	+60102308624
 KL Kinetic	16656	10721	284	72	1	Pusat Komersial Saujana, 2 Heights Negeri Sembilan MY, 15-G, Jalan Pusat Komersial Saujana 1, Rasah, 70300	+60126693151
 Kedai Kopi Shun Keng	38928	13216	2	72	1	1 Lorong Haruan 5/1, Rasah, 70200	+60123996258
-Keria Wawa Sendayan	11804	50012	16	72	1	1265, Labu, 70200	+60146600822
+Keria Wawa Sendayan	11804	50012	16	72	0	1265, Labu, 70200	+60146600822
 Kg Nyatoh	62111	57652	64	72	0	Rantau	
 Kiddo Science Centre	32221	21105	50	72	1	326 Jalan S2 B8, Rasah, 70300	+60164210629
 Klinik Union Medic Seremban 温氏联合医药诊所	35117	6311	188	72	1	No 14 (Ground floor, Jalan KS1, Labu, 70200	+60189630536
@@ -2856,7 +2856,7 @@ Laksa Sayang Cafe · 三餐四季	33973	24233	2	72	1	236 Jalan S2 D3, Rasah, 703
 M-Pro Auto Care Seremban	33205	13961	274	72	1	1 Jalan S2 A1, Rasah, 70300	+60129332088
 Masjid Besar Negeri Sembilan	57377	1023	36	72	0	Seremban	
 Matte and Shine	34906	21641	214	72	1	284-1, Jalan S2 B12, Rasah, 70300	+60183168995
-MÈLOA	42683	56726	229	72	0	3943, Jalan Angsa Mas 1, Taman Angsa Mas, Durian Tunggal, 76100	+601139690025
+MÈLOA	42683	56726	229	0	0	3943, Jalan Angsa Mas 1, Taman Angsa Mas, Durian Tunggal, 76100	+601139690025
 N9 state library	53913	79	137	72	1	Jalan. Dato' sheikh ahmad, Seremban	+6067635989
 NZ Homestay Seremban	31715	3764	70	72	1	1541 Jalan TBK 8/1, Labu, 70200	+60126369606
 PPM Brilliant Kids	35401	28238	287	72	1	65, Jalan S2 D36, Rasah, 70300	+60102289682
@@ -2868,7 +2868,7 @@ Pusat Bekam Haji Pak Lang	32045	36553	281	72	1	555A Jalan Kayu Ara, Rasah, 70300
 Pusat Kegiatan Pelajar UiTM Seremban 3	52394	38622	211	72	0	UiTM Seremban 3, Rasah	
 Pusat Latihan Kemahiran Ikhtisas	39509	14617	482	72	1	103-2, Lorong Haruan 5/4, Rasah, 70300	+60196635250
 Pusat Tuisyen Johan Gemilang 卓阅补习中心	29201	23172	433	72	1	NO65-1, Jln S2 B21, Rasah, 70300	+60107665067
-RRT Banquet HALL	7065	38914	127	72	1	No 232, Batu 4 1/2, Jalan Mantin, Templer, 70200. Seremban. NSDK., Labu	+60187865786
+RRT Banquet HALL	7065	38914	127	72	0	No 232, Batu 4 1/2, Jalan Mantin, Templer, 70200. Seremban. NSDK., Labu	+60187865786
 Restaurant Khan Saab	34753	22905	2	72	1	146-G, Jalan S2 B5, Rasah, 70300	+60174413373
 Restaurant Niu Hong Kong	40311	13236	11	72	0	Jalan Haruan 5, Industri Oakland, Rasah, 70300	
 Restoran Nasi Goreng Karaikudi 2	59562	23230	60	72	0	Lot 3553, Jalan Tok Ungku, Seremban, 70100	+60183299442
@@ -3456,7 +3456,7 @@ Alpha One Outdoor & Safety Equipment	40140	15693	465	61	0	275 Jalan Haruan 1, Ra
 Asiamark Travel and Tours	38013	22384	8	61	0	19, Jalan S2 B1, Rasah, 70300	+601111271126
 BIG Pharmacy Rasah Jaya	61212	32616	181	61	0	3391, Jalan RJ 6/1, Rasah, 70300	+60125215631
 Coway Seremban	36647	3628	12	61	0	16 Jalan Sungai Ujong, Seremban, 70200	+60168121927
-Coway Seremban - Trusted Agent Zahidah	31112	32190	430	61	0	1006 Jalan S2 F24, Rasah, 70300	+60194545510
+Coway Seremban - Trusted Agent Zahidah	31112	32190	430	0	0	1006 Jalan S2 F24, Rasah, 70300	+60194545510
 D'yana	29616	22702	25	61	0	40, Jalan S2 B16, Rasah, 70300	+60122300462
 Digitalfone Enterprise	43110	4197	53	61	0	Jalan Toman 2, Kemayan Square, Seremban, 70200	+60182222081
 Dous Car Rental	50784	39645	107	61	0	58, Jalan KU5, Persiaran Seremban 3, Rasah, 70300	+60182297200
@@ -3513,7 +3513,7 @@ Chee Chuan Enterprise	29218	29651	71	60	0	931, Jalan S2 F23, Rasah, 70300	+60163
 Coway Seremban 2	34810	18237	12	60	0	NO 9 1ST FLOOR JALAN S2 B15 BIZ AVENUE SEREMBAN 2, Rasah, 70300	+601111118586
 DiGi Center	53173	522	53	60	0	UG K5, Terminal One Shopping Centre, 20b Jalan Lintang, Seremban, 70200	+60162211800
 Dirosys Solutions M Sdn Bhd	34838	30869	571	60	0	NO. 197, JALAN S2 E9, Garden Homes Seremban 2, Rasah, 70300	+60173697963
-Ejen Hartanah Negeri Sembilan	43736	4392	243	60	0	140-1, Jalan Toman 7, Rasah, 70200	+60192605450
+Ejen Hartanah Negeri Sembilan	43736	4392	243	0	0	140-1, Jalan Toman 7, Rasah, 70200	+60192605450
 F1aqua pets sentral	39116	12049	273	60	0	516, Ground Floor, Oakland Commercial Center Rasah New Village, Negeri Sembilan, Malaysia, 70300	+60195283827
 Homestay Ayah Ibu Rasah	53469	26091	70	60	0	86, Jalan Jentayu 4, Rasah, 70300	+60197290624
 Honda (Ban Lee Heng Motor Sdn. Bhd.) @ Jalan Haruan	40596	5922	150	60	0	2 Jalan Dataran Sentral 2, Rasah, 70200	+6066017808
@@ -3821,7 +3821,7 @@ MBNNS Bukit Chedang	47894	20655	243	55	0	No. 410, Taman Bukit Chedang Seremban, 
 Maxxan	33598	21451	243	55	0	271-1, Jalan SB B12 Uptown Avenue, Rasah, 70300	+60189443442
 Michelle Lazar RJ	55506	30628	224	55	0	668, Jalan RJ 1/15, Seremban, 70300	+60176335116
 Millennium T Trading	33251	31698	489	55	0	494 Jalan S2 F14, Rasah, 70300	+601111146946
-Nazrin Perodua Sales	39110	21870	61	55	0	103 Jalan S2 D6, Rasah, 70300	+60136423002
+Nazrin Perodua Sales	39110	21870	61	0	0	103 Jalan S2 D6, Rasah, 70300	+60136423002
 Nur Medi SN Travel & Tours Sdn Bhd	52838	23983	89	55	0	Pt 3006 Taman Mok Sum , Jalan Rasah, 70300	+60133759981
 Pharmacure Pharmacy Sendayan	2024	31637	181	55	0	304, Jalan 3/6 Merchant Square, Bandar Sri Sendayan, Labu, 71950	+601111324402
 Posstore Sendayan	10165	49389	244	55	0	2 Jalan Sendayan Indah 1, Labu, 71950	+60148122599
@@ -3870,7 +3870,7 @@ Kedai Borong Makanan Kering & Frozen Adigo	58259	27323	304	54	0	No 22, Jalan Nus
 Kedai Makan Sebelah Masjid	61628	32454	2	0	0	Rasah	
 Kenanga Homestay	49476	22822	70	54	0	553 Jalan Kenanga 5, Seremban, 70300	+60193745643
 Klinik Pakar Bedah SOPD, Hospital Tuanku Jaafar	58800	5194	34	0	0	Seremban	
-Kuala Lumpur	45442	19830	6	54	0	17 Jalan KP 2/12, Seri Kembangan, 43300	+60174568865
+Kuala Lumpur	45442	19830	6	0	0	17 Jalan KP 2/12, Seri Kembangan, 43300	+60174568865
 Kwang Yu Motor Parts	56245	12460	134	54	0	1178, Jalan Rasah, Seremban, 70300	+60199603663
 LG Subscribe Seremban	31232	1552	359	54	0	NO 9 1ST FLOOR JALAN S2 B15 BIZ AVENUE SEREMBAN 2, Biz Avenue Shop, 70300 Seremban, Negeri Sembilan, Labu	+60125718094
 MBJ Atelier Pusat Jahit Pakaian	30640	28876	239	54	0	17 Jalan S2 F1, Rasah, 70300	+60175912990
@@ -3904,7 +3904,7 @@ Yau Lian Tyre Auto Services	38735	22247	104	54	0	No.6 Lake View Square, Jalan S2
 Zen Beauty and Wellness	32580	28962	224	54	0	94, Jalan S2 F2, 2, Rasah, 70300	+60173449777
 仁情味	40567	5293	6	54	0	lobak jalan pkl 2, Seremban, 70200	+60123522033
 拉坑鱼丸粉	64238	8141	74	54	0	Chin Fatt Service Station, 127 Jalan Tuanku Antah, Seremban, 70000	+60123684118
-Agen Cuckoo Negeri Sembilan	53236	49151	71	53	0	No 1, Seremban, 70000	+601158637646
+Agen Cuckoo Negeri Sembilan	53236	49151	71	0	0	No 1, Seremban, 70000	+601158637646
 Alphotos	22010	22164	412	53	0	1 Jalan S2 K2, Rasah, 70300	+60196606863
 Butik Anggun Suri	33035	21254	239	53	0	No. 301, Jalan S2 B13, Rasah, 70300	+60176217100
 Cell city express trading	43463	3818	45	53	0	44g Jalan Toman 3, Rasah, 70200	+6067610491

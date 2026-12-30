@@ -86,7 +86,7 @@ SMK Suria Perdana	41928	36967	102	95	0	Jalan Parit Semarang, Parit Raja, 86400	+
 Taman Semarang	42228	35896	27	95	1	13 Jalan Semarang, Parit Raja, 86400	
 Warung Seri Pinang	63846	8883	2	95	1	1 Jalan Kluang, Ayer Hitam, 86100	+60197295663
 taman maju,parit raja.	5222	51681	64	95	0	taman maju , parit raja	+60148477187
-芳园 Fang Hui	46068	27648	10	95	1	9, PPSB LADANG NENAS SIMPANG RENGAM, Lorong 3, Ayer Hitam, 86200	+60197978508
+芳园 Fang Hui	46068	27648	10	0	0	9, PPSB LADANG NENAS SIMPANG RENGAM, Lorong 3, Ayer Hitam, 86200	+60197978508
 BSN BHG Pinjaman	11394	51132	178	94	1	77, Jln Besar, Parit Raja, 86400	+60326131900
 Barbershop Seecut Parit Raja	13641	50832	110	94	1	3, Jalan Kristal 2, Parit Raja, 86400	+60127140941
 Jasnita D'Malau Klasik	65507	10390	16	94	1	No 75 & 77, Jalan Bandar Baru 3, Ayer Hitam, 86100	+601115067998
@@ -121,22 +121,22 @@ Smk Tun Ismail	12972	48271	50	93	0	Jalan Chan Peck Guan, Parit Raja, 86400	+6074
 Chekendelz	4124	50505	167	92	1	3, Jalan Ros, Parit Raja, 86400	+60177381086
 JV Bundle 1	11992	51432	239	92	1	9, jalan susur Jalan Kluang, Parit Raja, 86400	+60105479891
 Klinik Parit Raja	11827	50562	88	92	1	19, Jln Besar, Parit Raja, 86400	+6074541175
-Ny Beauty Empire Kosmetik simpang Rengam	14119	50815	147	92	1	96 jalan pasar, Parit Raja, 86200	+60164257944
+Ny Beauty Empire Kosmetik simpang Rengam	14119	50815	147	92	0	96 jalan pasar, Parit Raja, 86200	+60164257944
 Public Bank - ATM	13255	50926	237	92	0	2, No. 11 & 12, Jalan Kristal, Parit Raja, 86400	+6074542855
 UTHM , Parit Raja, Batu Pahat, Johor	9893	50979	56	92	1	Parit Raja	
 Vse Sports Centre	14933	50949	42	92	1	21, Jalan Cempaka 3, Parit Raja, 86400	+60177839123
 亚依淡酿豆腐	62282	12214	10	92	1	1.jalan batu pahat, Ayer Hitam, 86100	+60197342473
 AZR Garage	18301	48550	268	91	1	No.7, 1, Jalan Manis 1, Parit Raja, 86400	+60136274475
-Down Town MS Cahaya Trade Centre	11622	51617	92	91	1	Parit Raja, 83000	+60197916870
+Down Town MS Cahaya Trade Centre	11622	51617	92	91	0	Parit Raja, 83000	+60197916870
 Fast Speed Laundry	65507	10273	100	91	1	Ayer Hitam, 86100	+60167010268
-HONG YUNG Tyre & Battery Services - Pontian	63823	12285	189	91	1	Lot 1788 jalan Johor Batu 35 1/2, Ayer Hitam, 82000	+60149669778
+HONG YUNG Tyre & Battery Services - Pontian	63823	12285	189	91	0	Lot 1788 jalan Johor Batu 35 1/2, Ayer Hitam, 82000	+60149669778
 IMIKA Parit Raja	18107	49653	135	91	1	5 Jalan 1, Parit Raja, 86400	+60105608477
 Jom Kenang	8789	55021	211	91	1	Jalan Budiman 1, Taman Budiman, Parit Raja, 86400	
 Klinik Pergigian Mu	15064	50076	35	91	1	20-1, Parit Raja, 86400	+6074541210
 Klinik Syifa by Dr Siti	64523	10136	188	91	1	8, Jalan Bandar Baru 6, Ayer Hitam, 86100	+60197579769
 Kolej Kediaman Perwira UTHM	2388	52896	80	91	1	Universiti Tun Hussein Onn, Parit Raja	+60177824202
 Pejabat Pos Parit Raja	10736	50970	82	91	0	JKR 1148, Jln Besar, Parit Raja, 86400	+601300300300
-Petron Taman UPC	56513	17997	41	91	1	LOT 11010, Jalan Gemilang 1, Ayer Hitam, 86100	+601300228211
+Petron Taman UPC	56513	17997	41	0	0	LOT 11010, Jalan Gemilang 1, Ayer Hitam, 86100	+601300228211
 王布丁wang pudding	18881	48839	135	91	1	Parit Raja	+60167906589
 Black Water Gym	61855	6739	49	90	1	Jalan Medah, Ayer Hitam, 86100	+60197491874
 Borhana Cafe	64636	10375	28	90	1	NO.33 BAZAR ARENA WARNA, Jln Bandar Baru, Ayer Hitam, 86100	+60177530695
@@ -145,7 +145,7 @@ Heng Hong Automobile Workshop	61730	12815	150	90	1	Jalan Keluang, Ayer Hitam, 86
 Pasar Karat Malam	12014	51356	13	90	0	19, Jln Besar, Parit Raja, 86400	
 Petron Machap	63971	11988	41	90	0	Batu 3 Jalan Johor, Ayer Hitam	+6077581126
 Pos Malaysia Ayer Hitam	62100	12876	82	90	1	JKR 1429, Jalan Batu Pahat, Ayer Hitam, 86100	
-Sekolah Agama Seri Bandan	22550	1064	50	90	1	D/A Kampung Parit Haji Talib, Tanjung Semberong, 86100	+60127475109
+Sekolah Agama Seri Bandan	22550	1064	50	90	0	D/A Kampung Parit Haji Talib, Tanjung Semberong, 86100	+60127475109
 Sekolah Menengah Islam Hidayah Pasirris Batu Pahat	26243	9459	102	90	1	Jalan Syufaat, Kampung Olak Batu, Batu Pahat, 86400	+60189804880
 Sk Bukit Kuari	39952	44479	50	90	1	Jalan Parit Botak, Parit Botak, Parit Raja, 86400	+6074531392
 Vogue Hair Saloons	14683	50369	110	90	1	Lot no b5 bawah medan niaga mara, Parit Raja, 86400	+60142717512
@@ -167,7 +167,7 @@ Rumah Makan Lawalawa	13630	50709	2	89	1	Jalan Kristal 1, Parit Raja, 86400	+6019
 SD Tinted & Stickerr	61946	12498	105	89	1	NO.41 JALAN KIRANA 1 TAMAN KIRANA 86100 AYER HITAM	
 SK Seri Manggis	6622	25941	50	89	1	Batu Pahat, 86400	+6074531917
 Uncle Don Corner	11343	49600	2	89	1	1, Jln Bahru, Parit Raja, 86400	+601110190794
-Yulico Accessories	12487	50826	87	89	1	1 Jalan Perdana 1, Ayer Hitam, 86100	+60177235662
+Yulico Accessories	12487	50826	87	0	0	1 Jalan Perdana 1, Ayer Hitam, 86100	+60177235662
 Ben Malek Frozen	14392	51437	135	88	1	7, Jalan Kristal 6, Parit Raja, 86400	+60137799500
 Brade Joe Station 1	64580	10419	16	88	1	Bas Stand, Ayer Hitam, 86100	+60177479137
 Frozen 2 U	13340	51285	13	88	1	6 Jalan Kristal 5, Parit Raja, 86400	+60122828634
@@ -213,14 +213,14 @@ Tan Trading	16321	50347	6	85	0	5-1, Jalan Waja 2, Taman Waja, Batu Pahat,, 86400
 Target Supermarket Parit Raja	49738	17246	13	85	1	Lot 573, Jalan Besar, Mukim Sri Gading, Batu Pahat, Parit Raja, Johor, 86400	+6074570455
 Zarina Murtabak Singapore	64751	10318	68	85	1	Ayer Hitam	+60137284732
 kampung.cino	49709	51977	10	85	1	TL JPB, 66, Jalan Parit Botak, Batu Pahat, 86400	+60127512724
-pondok sanggar warisan UTAG	15513	1433	13	85	1	parit Saleh ros, Ayer Hitam, 86500	+60127826287
+pondok sanggar warisan UTAG	15513	1433	13	85	0	parit Saleh ros, Ayer Hitam, 86500	+60127826287
 168 Restaurant & Cafeteria	13625	51649	10	84	1	14 Jalan Kristal 5, Parit Raja, 86400	+60127331121
 Ajak Tauchu	9790	47618	2	84	1	LC102, Jln Bahru, Parit Raja, 86400	+60197367295
 Asam Pedas Mak Ita Parit Raja	14011	51246	2	84	1	5, Jalan Kristal 4, Parit Raja, 86400	+60107098488
 Coway Ayer Hitam	64967	8720	12	84	1	12 Jalan Johor, Ayer Hitam, 86100	+60126725247
 Galeri Warisan Alam Sejagat	12589	51871	49	84	1	B15,Koperasi Parit Raja Bhd,Jalan Pasar, 86400	+60177790987
 Galeri Warisan Alam Sejagat	3828	49475	49	84	1	B15,Koperasi Parit Raja Bhd,Jalan Pasar, 86400	+60177790987
-Glosswërk Automobile Refinish	12180	50852	150	84	1	Noh Southern Garage, JP74-4, Lot 2529, Lorong Sentosa, Jalan Pasar, Parit Raja, 81300	+60177252926
+Glosswërk Automobile Refinish	12180	50852	150	84	0	Noh Southern Garage, JP74-4, Lot 2529, Lorong Sentosa, Jalan Pasar, Parit Raja, 81300	+60177252926
 Heyee Cafe	6024	54258	10	84	0	2, Jalan Betik, Parit Raja, 86400	+601161441388
 Mak Nab & Family Cafe	12031	49701	28	84	1	A 23 Kompleks Niaga Parit Raja,Jalan Bahru Parit Raja, 86400	+60197362879
 Pulai Springs Resort	11047	48858	1	84	0	20 Km, Parit Raja	
@@ -248,7 +248,7 @@ Smart Little Beans Parit Raja - 小荳荳三语阅读园地 - 巴力拉惹	19342
 Taman Manis 6	21236	44185	64	82	0	9, Jalan Manis 6, 6, Taman Manis 6, Parit Raja, 86400	+60162222531
 Wak Ijan Car Aircond Services & Accessories	12333	51184	150	82	0	195, Jalan Pasar, Parit Raja, 86400	
 Alumni - ILKKM Batu Pahat	1990	56347	56	81	1	ILKKM BATU PAHAT, Parit Raja, 86400	+6074542266
-Ayshazandra Boutique Fashion Hijab Store	10541	49367	239	81	1	No 18A, Ptd 24106, Jalan Perdagangan 3, Parit Raja, 86400	+60137863856
+Ayshazandra Boutique Fashion Hijab Store	10541	49367	239	81	0	No 18A, Ptd 24106, Jalan Perdagangan 3, Parit Raja, 86400	+60137863856
 BHPetrol Parit Raja 2	41938	35541	41	81	0	Parit Raja, 86400	
 Batu Pahat Town	58356	16523	64	81	0	Batu Pahat	
 Hainanese Cafe	12555	50377	10	81	0	Jalan Kluang, Taman Jaya, Parit Raja, 86400	
@@ -271,12 +271,12 @@ Kolej Kemahiran Tinggi MARA (KKTM) Sri Gading	18352	48723	137	80	1	Batu 11 Jalan
 Koperasi Pasar Parit Raja	12020	50773	92	80	1	Pejabat Koperasi,A25 Jalan Pasar Johor Batu Pahat, Parit Raja, 86400	+6074544169
 Lantai Kayu Vinyl Batu Pahat	11445	51360	241	80	1	Parit Raja, 86400	+60177212986
 Muzium Geleri Warisan UTAG	11553	48108	127	80	1	parit raja	+60127826287
-Port Kita	46421	30640	16	80	1	86000, Jalan Parit Haji Siraj, Ayer Hitam, 86400	+60197720262
+Port Kita	46421	30640	16	80	0	86000, Jalan Parit Haji Siraj, Ayer Hitam, 86400	+60197720262
 Restoran Al- Azhar Corner,Parit Raja	12509	50773	28	80	1	Parit Raja	+601117694350
 SK Parit Bingan	41892	64122	50	80	1	Jalan Parit Botak, Parit Raja, 86400	+6074545337
 SK Seri Puleh, Batu Pahat	15854	49882	50	80	1	Parit Lapis Sempadan, Parit Raja, 86400	+6074276864
 SMA Parit Raja	17078	65180	52	80	1	Sma Parit Raja, Batu Pahat, 86400	+6074545710
-Selera Kampung Ali&Umi Families	62651	10458	2	80	0	Selera Kampung, 32 Jalan Universiti 2, Parit Raja, 86400	
+Selera Kampung Ali&Umi Families	62651	10458	2	0	0	Selera Kampung, 32 Jalan Universiti 2, Parit Raja, 86400	
 So Fresh Food & Drinks	14654	50547	28	80	1	2, Jalan Cempaka 3, Parit Raja, 86400	+60126729081
 Talip Sup Kambing Simpang Parit Botak	42388	35453	74	80	0	No 12 Talib Sup Kambing R&R Datuk Sukiman Parit Raja Batu Pahat Johor (simpang Parit Botak), 86400	
 Warung Mee Bandung Harun	13738	51796	44	80	1	3, Jalan Kristal 6, Parit Raja, 86400	+60146808113
@@ -351,7 +351,7 @@ PetsMart	15314	49768	273	77	0	No. 24-1 Jalan Besar, Taman Jaya, Parit Raja, 8640
 REALPERFUME ERNIEG	10120	51436	400	77	0	NO 1A TINGKAT ATAS, JALAN SENANG, PARIT RAJA, 86400	+60169324014
 Rich Hotel	60586	5929	1	77	1	2, Jalan Mawar, Ayer Hitam, 86100	+60350378296
 Sim Wufu Tyre	1513	57473	455	77	0	1 Jalan Masuk Pertama, Parit Raja, 86400	
-Suria Homestay	50465	27330	1	77	1	3 Jalan Harmoni, Batu Pahat, 83000	+60197645977
+Suria Homestay	50465	27330	1	77	0	3 Jalan Harmoni, Batu Pahat, 83000	+60197645977
 Syafiq	14506	50279	273	77	1	Jalan Persiaran Cempaka, Parit Raja, 86400	+60127227132
 Talib Sup Kambing	42427	35403	20	77	0	12 RnR Jalan Parit Botak, Batu Pahat, 86400	
 Taman Wirajaya,Parit Raja,Batu Pahat	5330	58812	64	77	0	Parit Raja	
@@ -381,7 +381,7 @@ Playschool Little Caliphs Parit Raja	13943	50377	278	76	1	2, NO. 3A (1st Floor, 
 STI, Parit raja	6479	59338	102	76	1	Jalan Sekolah,  Parit Raja, Johor, 86400	+6074541232
 STI, Parit raja	11940	48342	102	76	1	Jalan Sekolah,  Parit Raja, Johor, 86400	+6074541232
 Sekolah Rendah Tahfiz Integrasi Ibnu Kamari	36425	40921	52	76	1	Jln Kluang, Batu Pahat, 86400	+6074543837
-Stesen Petronas Pekan Kulai - MS QAIRA	63868	12315	41	76	1	Lot 7320, Batu 21 1/4, Jalan Johor Bahru - Air Hitam,  Kulai, Johor, Ayer Hitam, 81000	+60137219219
+Stesen Petronas Pekan Kulai - MS QAIRA	63868	12315	41	76	0	Lot 7320, Batu 21 1/4, Jalan Johor Bahru - Air Hitam,  Kulai, Johor, Ayer Hitam, 81000	+60137219219
 Tanah Perkuburan Islam Ayer Hitam	57827	17167	307	76	0	Lorong Wakaf Utama, Batu Pahat, 86100	
 ALEEM JATI	65006	8814	86	75	1	no 5, 7, Jalan Bandar Baru 3, Ayer Hitam, 86100	+60177323177
 AM PM Pharmacy	63089	11813	181	75	1	LOT 571, JALAN JOHOR, GROUND & 1ST FLOOR, Ayer Hitam, 86100	+601111762646
@@ -449,7 +449,7 @@ Ain Tomyam Seafood	12105	51960	44	70	0	No. 22, Susur Jalan Kluang, Pusat Perniag
 Al-Zahabi Travel Sdn Bhd Cawangan Parit Raja	15006	51083	59	70	1	No.13A Jalan Besar 86400 Parit Raja,Batu pahat, Johor	+60134052793
 As’Sadiq Gadget Parit Raja	13625	50790	53	70	1	1, Jalan Kristal 2, Parit Raja, 86400	+60168369091
 Baby Shop Pvt. Ltd.	15155	49980	386	70	1	23, 1, Jln Besar, Parit Raja, 86400	+6074541118
-Farm Fresh Batu Pahat	14102	47682	101	70	1	1 Jalan Kencana 1A/2, Sri Gading, 83300	+60128428300
+Farm Fresh Batu Pahat	14102	47682	101	0	0	1 Jalan Kencana 1A/2, Sri Gading, 83300	+60128428300
 Giatmara Seri Gading	15183	61091	56	70	0	Jalan Kluang, Parit Raja, 86400	
 KGMMB Cawangan JOHOR	18153	49736	6	70	0	7 Jalan 1, Parit Raja, 86400	+60127897789
 Kedai gunting rambut complex	11622	49455	110	70	1	86400, Jln Bahru, Parit Raja	+60197080391
@@ -481,11 +481,11 @@ PPSM Furniture MALL 星顺利傢倶城	59989	15418	86	68	0	1 Jalan Kluang, Ayer 
 Balai Polis Lama Ayer Hitam	62162	10346	98	67	0	Opposite Sekolah Kebangsaan, Jln Besar, Ayer Hitam, 86100	+6064676222
 Eco Inno Enterprise	2480	55019	422	67	0	5, Jalan Pintas Jaya 4/A, Parit Raja, 86400	+60145053719
 Kerepek Ayer Hitam	64790	10825	135	67	0	Jalan Bandar Baru 6, Ayer Hitam, 86100	+60177479137
-Keria Gula Melaka	3288	59049	2	67	0	Jalan teratai 1, Parit Sempadan, Parit Raja, 86000	+60147423728
+Keria Gula Melaka	3288	59049	2	0	0	Jalan teratai 1, Parit Sempadan, Parit Raja, 86000	+60147423728
 Miera jamu susuk dara	20229	45151	96	67	0	99, Jalan Manis, Parit Raja, 86400	+60197433600
 Warong Santai Sagil	38286	8351	2	67	0	Jalan Hakimi, Ayer Hitam, 86400	+60177027821
 Cafe DTAPAU	7702	50988	28	66	0	Jalan Limau 9, Parit Raja, 86400	+60199468589
-Coway Ayer Hitam - Agent CikNa	65097	8846	12	66	0	13 Jalan Bandar Baru, Ayer Hitam, 86100	+60172698414
+Coway Ayer Hitam - Agent CikNa	65097	8846	12	0	0	13 Jalan Bandar Baru, Ayer Hitam, 86100	+60172698414
 Hyperkix Muo	12043	51993	289	66	0	No. 42 Jalan Besar Parit Raja, 86400	+60127654651
 MS Battery Auto Service	14882	49672	87	66	0	Jalan Susur Intan, Parit Raja, 86400	+60197316695
 Maharaja cafe	14722	50020	28	66	0	Jalan parit bareng, Parit Raja, 86400	+60177993941
@@ -552,7 +552,7 @@ Sk Kota Dalam	49937	24360	50	61	0	Kg Parit Kangkar, Ayer Hitam	+6077582960
 Taman Lundang	30902	44075	64	61	0	Parit Raja, 86400	
 Wan’S Car Wash	60347	15053	404	61	0	60 Jalan Kluang, Ayer Hitam, 86100	+60183244837
 ABT Fresh & Frozen Food Supply Parit Raja	16503	49572	13	60	0	No 6, Ground Floor, Jalan waja 1, taman waja, 86400 Parit Raja, Johor Parit Raja	+60187927716
-Coway Ayer Hitam - Agent Cik Da	61564	11455	359	60	0	Jalan Batu Pahat, Kampung Baru Ayer Hitam, 86100 Ayer Hitam, Johor	+60173412377
+Coway Ayer Hitam - Agent Cik Da	61564	11455	359	0	0	Jalan Batu Pahat, Kampung Baru Ayer Hitam, 86100 Ayer Hitam, Johor	+60173412377
 Flat Taman Bunga Cempaka Biru, Parit Raja	14426	51652	64	60	0	2, Jalan Kristal 6, Parit Raja, 86400	
 Gozza Gozzila Pool	6200	58652	72	60	0	11 Jalan Wira Jaya 5, Parit Raja, 86400	+60108234234
 Kakanda Tinted Car Accessories	15041	51587	6	60	0	45 Jalan Cempaka 3, Parit Raja, 86400	+601111471562
@@ -636,7 +636,7 @@ Sa'11s Cafe & Cake	10598	51878	68	55	0	10 Jalan Parit Daun, Parit Raja, 86400	+6
 Sekolah Agama Parit Raja	11605	47236	63	0	0	Parit Raja	
 Sing Kong Optical and Contact Lens Centre	13283	50651	258	55	0	No. 8, Jalan Kristal, Taman Kristal 2, Johor, Parit Raja, 86400	+6074544688
 Warong Mak Eton	60091	13378	16	55	0	Jalan Kaloi, Ayer Hitam, 86100	+601136692204
-朝兴 - 菜&冷冻	12606	51808	45	55	0	6 Jalan Karang 6, Rengit, 83100	+60127372732
+朝兴 - 菜&冷冻	12606	51808	45	0	0	6 Jalan Karang 6, Rengit, 83100	+60127372732
 Akademi Seni Bahasa SR	10501	54264	56	54	0	3 Jalan Aman 2, Parit Raja, 86400	+60177823923
 Fuyooo Street CAFE	5261	52266	28	54	0	19 Jalan Duku, Parit Raja, 86400	+60137623260
 Gerai Ayam Zahri	12424	52467	152	54	0	JALAN PASAR ,86400 PARIT RAJA	+60179530806

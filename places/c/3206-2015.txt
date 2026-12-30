@@ -2,7 +2,7 @@
 A&W	11389	57552	32	99	1	Off, Lot 4, Jalan BBN 1/3L, Jalan, Persiaran Pusat Bandar, Nilai, 71800	+6067953561
 Aeton Hotel	15172	62660	1	99	1	PT 12151, Jalan BBN 1/1F, Nilai, 71800	+6067992356
 Al Jamal Restaurant	9847	65177	75	99	1	Gaint, avenue 9, Nilai, 71800	+60127172842
-Bank Rakyat Nilai	13107	64569	328	99	1	Putra, Nilai, 05400	+6047710715
+Bank Rakyat Nilai	13107	64569	328	99	0	Putra, Nilai, 05400	+6047710715
 Baskin-Robbins	9716	60836	167	99	1	2 Persiaran Pusat Bandar, Nilai, 71800	+6067990131
 Bata	9950	60889	289	99	1	Jalan BBN, 1, Nilai, 71800	+6067990876
 Bukit Mahkota Club House	22590	18784	98	99	1	Jalan Mahkota 6, Bangi, 43000	
@@ -171,7 +171,7 @@ Sek Hao Fu Restaurant	11485	57975	11	98	1	9947, Jalan BBN 1/3l, Nilai, 71800	+60
 Skechers	10091	60624	289	98	1	AEON Mall, Lot G-19, Ground Floor, Persiaran Pusat Bandar, Nilai, 71800	+6068569948
 Smart Reader Kids	14905	62914	106	98	1	2B, PT 12156, Jalan BBN 1/1f, Nilai, 71800	+60192394047
 South Creek	52997	10662	27	98	1	Setia Ecohill 2, Beranang, 43700	+60387242255
-Sri Inai Cafe 2	8789	58612	10	98	1	PT 12894 Bawah, Jalan 1/7F BBN Putra Indah Fasa 3A Bandar Baru Nilai, 71800	+60136198470
+Sri Inai Cafe 2	8789	58612	10	98	0	PT 12894 Bawah, Jalan 1/7F BBN Putra Indah Fasa 3A Bandar Baru Nilai, 71800	+60136198470
 Starbucks	9995	60635	10	98	1	AEON Mall, Nilai, 71800	
 Surau Al-Muhajirin	17772	11882	36	98	1	Bangi, 43000	
 Surau Ar-Raudhah	28734	21145	36	98	1	Bangi, 43000	
@@ -325,7 +325,7 @@ Al-Salam Bistro	11258	61818	36	95	1	7259 Jalan BBN 1/2A, Nilai, 71800
 Andra Educare	17391	44298	106	95	1	6 Laman Jasmin, Jalan Nilai Impian 4, 71800	+60192984008
 Anje International Quranic Preschool	11923	12583	106	95	1	12 A, 1, Jln Puteri 2A/2, Bangi, 43000	+60143214999
 As-Syakirin	3492	8225	36	95	0	Jalan Surau As Syakirin, Bangi, 43000	
-Bangi Avenue Convention Centre	2354	8334	72	95	1	21 Jalan Bangi Avenue 1/2, 43650	+60188748381
+Bangi Avenue Convention Centre	2354	8334	72	95	0	21 Jalan Bangi Avenue 1/2, 43650	+60188748381
 Banyan Close	12748	11312	80	95	1	Persiaran Mahkota 1, Bangi, 43000	
 Botak Cafe Bandar Baru Nilai	11764	58986	28	95	1	9985 Jalan BBN 1/3E, Nilai, 71800	+60123568971
 Depot Imigresen Sementara Millennium	51063	17053	492	95	1	Kampung Kuala Pajam, 43700	+60387660159
@@ -415,7 +415,7 @@ Pasaraya Ban Soon Sdn. Bhd	9818	10118	13	94	1	No. 35, Jalan Seri Putra 1/4, Band
 Pemborong Barang Runcit Hup Soon	16151	33574	13	94	1	250,251,252, 253, Jalan Nilai 3/21, 71800	+60128476687
 Restoran Asik Maju	14324	9127	60	94	1	8, Jalan BM 2/6, Bangi, 43000	
 Restoran Ju Fu Xuan	30372	58181	11	94	1	PT20577, Jalan TS 2/1f, Nilai, 71800	+60102016928
-Restoran Lesung Nilai	7326	59806	2	94	1	PT 12992, Nilai, Jalan 1/7, 71800	+60102345099
+Restoran Lesung Nilai	7326	59806	2	94	0	PT 12992, Nilai, Jalan 1/7, 71800	+60102345099
 Restoran Mannsalwa Nilai	7617	47461	60	94	0	C-10-G, Acacia Avenue, Nilai, 71800	+6068569174
 Restoran Nasi Ulam	11298	58877	2	94	1	No. 9913, Jalam, Jalan BBN 1/3f, Nilai, 71800	+60123117741
 Rinching Terrace Wedding & Event	24991	2789	72	94	1	lot1230, Majlis Perbandaran Kajang, 43500	+60196978527
@@ -683,7 +683,7 @@ Ultimate Sporthaus	9983	57510	42	89	1	12880-12887, Jalan BBN 1/7D, Nilai, 71800	
 Uptown Nilai Square	10945	56047	13	89	1	Pt 12629, Jalan BBN 1/7D, Putra Nilai, 71800	+60129039045
 VR Star Nilai 3	22886	34537	135	89	0	1, Jalan Nilai 3/1, 71800	+6067998759
 WENG HUB Electrical & Furniture Store	11309	62834	86	89	1	7349 Jalan BBN 1/2F, Nilai, 71800	+6068500928
-Warung Pak Hussain	12640	12388	2	89	1	20, Jalan 19/1, Persiaran Rimba Permai, Masreca 19, Cyberjaya, 63200	+60196139071
+Warung Pak Hussain	12640	12388	2	0	0	20, Jalan 19/1, Persiaran Rimba Permai, Masreca 19, Cyberjaya, 63200	+60196139071
 Wellness Hub Hulu Langat	10979	8436	188	89	1	Jalan Seri Putra 1/9, Bangi, 43000	+60102113499
 Acacia Park, Putra Nilai	8812	47063	27	88	1	Persiaran Ilmu BBN, Nilai	
 Andezo Home Design	17334	35239	86	88	1	10 Jalan Nilai 3/1, 71800	
@@ -710,7 +710,7 @@ NanoSTIX Nilai	11651	60620	250	88	1	9695, Jalan BBN 1/3c, Nilai, 71800	+60115780
 Nasi Kerabu Mahkota	17698	11878	2	88	1	Wakaf Al Muhajirin, Lot 1, Jalan Mahkota 2, Bangi, 43000	+60183574378
 Nine Club	682	56543	5	88	1	G 40 The Boulevard Mesamall, Persiaran Ilmu, Nilai	+60123677636
 Plastictecnic, Nilai Plant	33211	53088	632	88	1	Lot 1804, Kawasan Perindustrian Nilai, Jalan Lengkok Emas, 71800	+6067997711
-Radiotherapy Services, Prince Court Medical Centre	8977	26426	275	88	1	Level B1, Prince Court Medical Centre, Nilai, 50450	+60321600000
+Radiotherapy Services, Prince Court Medical Centre	8977	26426	275	88	0	Level B1, Prince Court Medical Centre, Nilai, 50450	+60321600000
 Raff Teras Muay Thai Gym	12168	60622	49	88	1	Jalan BBN 1/3k, Nilai, 71800	+60143328123
 Ralco Plastic Sdn Bhd	33513	52599	243	88	1	LOT 1476, JALAN LENGKOK EMAS,, NILAI INDUSTRIAL ESTATE, 71800	+6067971999
 Restoran D Qaseh	9375	11619	2	88	1	33 Jalan Seri Putra 1/2, Bangi, 43000	+60389126150
@@ -843,7 +843,7 @@ Qalas Qalas Kek Lapis Fan	18181	34576	442	85	1	37 Jalan Nilai 3/2, 71800	+601334
 Restoran Al Ajeez	30407	57723	2	85	1	5778-5784, Jalan TS 2/1d, Nilai, 71800	+6067996546
 Ria Money Transfer	29343	58510	94	85	1	PT 5727 Ground Floor Jalan TS2, Nilai, 71800	+601800882077
 Rodeng Conti Garage	10604	56060	150	85	1	138, Jalan Nilai Square 3, 71800	+60162217386
-Rumah Rehab Strok	4306	13201	188	85	1	405 Jalan Medan Bangi, Bandar Baru Bangi, 43650	+60198308148
+Rumah Rehab Strok	4306	13201	188	85	0	405 Jalan Medan Bangi, Bandar Baru Bangi, 43650	+60198308148
 SING LIAN PING Engineering Construction Sdn Bhd	18801	24026	233	85	1	Lot 10624, Arab-Malaysian, Mukim Setul, Jalan Permata 2, Daerah Seremban, 71800	+60377842200
 SKF Bearing Industries Sdn Bhd	21577	61136	124	85	1	Lot 7910, Jalan Ts Utama, Nilai, 71807	+6067992200
 STR66 Training & Resource Centre	29457	58452	4	85	1	5721 Jalan Taman Semarak 2/1D, Nilai, 71800	+60149571933
@@ -909,7 +909,7 @@ Aria Park, Citra Hill	42029	31673	27	83	0	Taman Bukit Citra, Setul, 71700
 Aza Aquarium	23216	13169	390	83	1	25, Jalan BM 4/3, Bangi, 43000	+60389256619
 Cucuk-cucuk Steamboat, Bandar Baru Nilai	13169	59828	16	83	1	10086 Jalan BBN 1/3L, Nilai, 71800	+6067333070
 DCK Tech	12117	61152	380	83	1	PT 9691 Jalan BBN 1/3B Putra Point Bandar Baru Nilai, 71800	+60135902477
-Department of Psychology, International Islamic University Islamabad.	7094	5870	56	83	1	Sector H-10, International Islamic University, Bangi, 44000	+60389254251
+Department of Psychology, International Islamic University Islamabad.	7094	5870	56	83	0	Sector H-10, International Islamic University, Bangi, 44000	+60389254251
 Dewi Sri Maha Mariamman Temple, Pajam	44481	34106	264	83	1	144,KAMPUNG LEE WAH,PEKAN PAJAM, Setul, 71700	+60194628809
 Hytech Engineering Industries	30885	47293	233	83	1	Lot PT 23, Jalan Mutiara, Kawasan Perindustrian Nilai, Mukim Setul, Nilai, 71800, Nilai, Negeri Sembilan	+6067995255
 IHRAM, Institute of Fatwa and Halal - IFFAH -	11173	63981	56	83	1	Nilai	
@@ -918,7 +918,7 @@ Klinik Yong	25623	62861	34	83	1	No. 4699, Jalan T/S 1/1, Nilai, 71800	+606799422
 Kolej GENIUS Insan	2429	45407	50	83	1	Nilai, 71800	+6067980101
 Kuiscell Studio	8072	6305	684	83	1	Bangi	+60129283560
 MY Craft Studio, Putra Nilai	14711	63907	535	83	1	12174 Jalan BBN 1/1F, Nilai, 71800	+60192696790
-MZ D'Tasik Restaurant	15883	1741	302	83	1	Kampus Putrajaya, km 7 Jalan IKRAM- UNITEN, Kampong Sungai Kajang, Beranang, 43009	
+MZ D'Tasik Restaurant	15883	1741	302	83	0	Kampus Putrajaya, km 7 Jalan IKRAM- UNITEN, Kampong Sungai Kajang, Beranang, 43009	
 Madrasah Orang Pencen	10063	56467	50	83	1	no 27, Jalan Nilai Square 2, 71800	+60196113019
 My Terresse	10290	18661	80	83	0	11, Jalan Puteri 5b/1, Bangi, 43000	
 Nasi Ayam Hainan Antarabangsa	785	55542	44	83	1	G18, Messamall, Persiaran Ilmu, Nilai, 71800	+6067376598
@@ -926,7 +926,7 @@ Ngopisokmo	13357	63909	2	83	0	7484 Jalan BBN 1/1A, Nilai, 71800
 Pakar Resdung Nilai	25082	54177	23	83	1	5805 Jalan Taman Semarak 2/7G, Nilai, 71800	+60136380494
 Pekan Pajam, Nilai	51160	39811	64	83	0	Jalan Pajam - Mantin, Setul	
 Pemborong Karpet dan Cadar Kajang	14131	8396	92	83	1	31 G jalan bm 2/3, bandar, Bangi, 43000	+60102800839
-Restoran Shafah	2412	9495	60	83	1	Jalan 3/10, Bangi, 43650	+601162004231
+Restoran Shafah	2412	9495	60	0	0	Jalan 3/10, Bangi, 43650	+601162004231
 Saaka Nilai Sdn Bhd - SNSB	21082	34196	86	83	1	PLOT 13- PLOT 18 BINTANG WALK KAWASAN PERINDUSTRIAN NILAI 3, 71800	+6067994878
 Sikmak Anggerik Corner	7082	49407	74	83	1	Jalan BBN, Nilai, 71800	+60126096129
 Sriti Nilai	7429	59611	287	83	1	PT12936 (G), Jalan BBN 1/7D, Putra Indah, Putra Nilai, 71800	+601159596371
@@ -935,7 +935,7 @@ Topshahzad nilai 3	18716	34045	135	83	1	no.340,jalan nilai 3/11,kawasan perindus
 Tucz	9477	62472	25	83	1	Lot G7 & G8, Pasaraya Lotus's Nilai, 71800	+6067971019
 Vivo Pizza	9836	60675	47	83	1	G39, AEON Mall Nilai, 71800	+60165245205
 White Garden Foodcourt N Karaoke	12020	58961	249	83	0	Jln 1/3 bbn putra nilai 71800 nilai negeri sembilan	
-99 Speedmart Taman Semarak	26954	61775	31	82	0	P.T. 9325, Jalan TS 2/1, Taman Semarak 2, Nilai, 78100	+60333626863
+99 Speedmart Taman Semarak	26954	61775	31	0	0	P.T. 9325, Jalan TS 2/1, Taman Semarak 2, Nilai, 78100	+60333626863
 AZ Printhouse	11445	56028	222	82	1	165 Jalan Nilai Square 4, 71800	+601154024381
 Adan Laundry Seri Putra	9290	10889	100	82	1	42, Jalan Seri Putra 1/4, Bangi, 43000	+60162619868
 Addiction Cafe	15644	59020	16	82	1	Pt 12115 jalan bbn 1/6B, Putra Nilai, 71800	+60186646000
@@ -989,7 +989,7 @@ MK Car Cushion Specialist	61281	9662	124	81	1	1,jalan perindustrian sis 2,taman 
 Mariam Textile	21680	33657	431	81	1	159, Jalan Nilai 3/5, 71800	+60196848907
 Mesen Hidup Garage Motorsports	11633	58552	134	81	1	NO IT 9939 JALAN BBN 1/3K PUTRA NILAI, 71800	+60165937396
 NaDi Taman Bukit Inai	37387	39842	452	81	1	E3A-1, Setul, 71700	+601165608630
-Nasi Arab Tambah Kira Halal HQ	17538	34576	2	81	1	kg tengah puchong, Nilai, 47100	+601110826022
+Nasi Arab Tambah Kira Halal HQ	17538	34576	2	81	0	kg tengah puchong, Nilai, 47100	+601110826022
 Palapes USIM	5381	44958	72	81	0	Bahagian Keselamatan, 5358, Jalan BBN 9/1a, Nilai, 71800	
 Residensi Bandar Bukit Mahkota	14796	8799	243	81	1	Jalan Bukit Mahkota 2/6, Bangi, 43000	+60142491022
 SJKT Ladang Batang Benar	28717	40639	40	81	1	NILAI, 71800	+6067998157
@@ -1139,7 +1139,7 @@ Akademi Memanah Thalhah	13351	13036	109	77	0	20-2, Jalan Puteri 2A-3, Bandar Put
 Al Usrah Auto Services	13966	8789	150	77	0	28 Jalan BM 2/1, Kajang, 43000	
 Al-Ihsan Gunting Rambut	9517	10080	111	77	0	13-24 Jalan Seri Putra 1/1, Kajang, 43000	
 Alisa Thai Cuisine	16793	65247	3	77	0	7541, Jalan BBN 4/1a, Taman Desa Jasmin, Nilai, 71800	+601111640038
-Alps Electric	27426	50323	124	77	1	P.T. 10643 Nilai Industrial State, 10643, Jln Emas 1, 71800	+6067991515
+Alps Electric	27426	50323	124	77	0	P.T. 10643 Nilai Industrial State, 10643, Jln Emas 1, 71800	+6067991515
 Amira Nabila Tomyam Nilai	13146	60012	2	77	0	Jalan BBN 1/3K, Pekan Nilai, 71800	
 An Nass Bistro	12976	58586	16	77	0	L1-10A, Jalan Bandar Belia 1/1, Nilai, 71800	
 Anytime Fitness Bandar Seriputra	12486	7943	159	77	0	Jalan Mahkota 1, Kajang, 43000	
@@ -1553,7 +1553,7 @@ Ke Sukses Capitol	11434	64211	279	75	1	7434, Jalan BBN 1/2f, Nilai, 71800	+60102
 LaundryBar Self Service Laundry Bandar Baru Nilai	7003	51929	100	75	1	Dataran Ilmu, No 32, Jalan Ilmu 3, Nilai, 71800	+60176509294
 Little Bugs Playschool Desa Indah, Nilai	16889	63937	106	75	1	2, Jalan Indah 8, Nilai, 71800	+60192701355
 Malik furniture	19956	34337	6	75	0	4 Jalan Nilai 3/1, 71800	+60143014126
-Maxis Roving Sales Team	9756	12929	156	75	1	20 Jalan Manis 1, Kuala Lumpur, 56100	+60122022666
+Maxis Roving Sales Team	9756	12929	156	0	0	20 Jalan Manis 1, Kuala Lumpur, 56100	+60122022666
 Mediceram Sdn. Bhd.	33177	56670	45	75	1	Jalan Nilai-Pajam, 71800	+6067999260
 Mk Car Cushion Specialist Sdn Bhd	62406	9521	87	75	1	1 Jalan Perindustrian SIS 2, Beranang, 43700	+60166264023
 Nafisa De Curtain	22220	31833	135	75	1	429 Jalan Nilai 3/8, 71800	+60176812868
@@ -1644,12 +1644,12 @@ Elewsmart	2025	8976	31	73	1	8 Jalan Seri Putra 3/13, Bangi, 43000	+60389257030
 Homestay Seri Anggerik 1	4630	46325	70	73	1	PT 5278, Jalan BBN 9/1d, Nilai, 71800	+601110645626
 JEJE Manufacturing	44435	36974	124	73	1	Lot 3290, Setul, 71700	+6067999579
 Kafe Sepetang	17703	36989	2	73	1	11, Jalan Laman Delfina 1/1, Nilai, 71800	+60107762206
-Kain Mak Datin	10018	10088	367	73	1	PT 3029, (Tingkat 1) Pasir Puteh Sentral Bandar Baru, Kampong Pasir Puteh, Malaysia, Bangi, 16800	+60125143329
+Kain Mak Datin	10018	10088	367	73	0	PT 3029, (Tingkat 1) Pasir Puteh Sentral Bandar Baru, Kampong Pasir Puteh, Malaysia, Bangi, 16800	+60125143329
 Kampung Bangi Lama Homestay	3709	1925	38	73	0	Lot 1474 Kg Bangi 43000, Kajang, 43600	+60197144246
 Kampung Sungai Kembong Ulu Bangi	37865	6136	64	73	0	Bangi, Beranang	
 Kelas Aliran Pondok	8487	58093	52	73	1	PT. 12893, Jalan BBN 1/7D, Putra Nilai, 71800	+60163195880
 Kian Joo Canpack Sdn. Bhd.	21697	28203	243	73	1	107, Jalan Permata 1 Kawasan Industri Arab-Malaysian, 71800, Nilai, Negeri Sembilan	+6067998899
-Maqsood Rugs Hartamas Shopping Centre	57628	21345	338	73	0	1 Jalan Sri Hartamas 2, Kuala Lumpur, 50480	+601111725485
+Maqsood Rugs Hartamas Shopping Centre	57628	21345	338	0	0	1 Jalan Sri Hartamas 2, Kuala Lumpur, 50480	+601111725485
 Masjid Kg Kuala Pajam, Beranang, Selangor	50323	20109	36	73	1	Beranang	+60123031169
 Mazhar Carpets	21140	33689	241	73	1	168, Jalan Nilai 3/7, 71800	+60146657122
 Muaythology Muay Thai Academy	12328	13421	49	73	1	2 Jalan Puteri 2A/3, Bangi, 43000	+60109465789
@@ -2038,7 +2038,7 @@ Gold Popcorn Supplier	10228	11156	124	62	0	D1, 16-2, Jalan Seri Putra 1/2, Bangi
 Ilham Business Consultant	12851	12141	291	62	0	1 Jalan Seri Putra 1/5, Bangi, 43000	+60172749326
 Kafe Sate 9	17715	37024	299	62	0	Zeal Mart, 10, Jalan Laman Delfina 1/1, Nilai Impian, 71800	+601153717071
 Kuil Sri Maha Mariamman Kubang Estate	14336	42058	264	62	0	Kubang Estate, Nilai, 71800	
-Lesog MART	8607	1398	13	62	0	Restoran Gulai Panas Mak Tok Seksyen 7, 52 Jalan 7/7A, Bandar Baru Bangi, 43650	+601139888805
+Lesog MART	8607	1398	13	0	0	Restoran Gulai Panas Mak Tok Seksyen 7, 52 Jalan 7/7A, Bandar Baru Bangi, 43650	+601139888805
 Mariwealth Engineering & Consultancy	60575	1318	45	62	0	3, Jalan Perusahaan 4, Beranang, 43700	+60387668870
 Nasi Ayam Panggang Apollo	12538	14996	2	62	0	G-16, Jalan Puteri 3A/6, Bangi, 43000	
 Nilali Point Curtain	21697	32729	479	62	0	141, Jalan Nilai 3/5, 71800	+60127881844
@@ -2064,7 +2064,7 @@ Coway Bandar Seri Putra	12179	12365	12	61	0	2 Jalan Puteri 2/2A, Bangi, 43000	+6
 Cuckoo BrandKiosk	10314	13150	124	61	0	Formerly known as Tesco, Lotus's Bandar Puteri Bangi, 2, Laman Puteri 2, 43000	+601115371346
 E Soft Sales and Services	29650	57317	259	61	0	PT 5800, Jalan TS 2/7f, Nilai, 71800	+60126321601
 Flat Taman Semarak	25963	55731	64	61	0	Jln Perak, Nilai, 71800	
-Galah Emas Hatchery/Nursery	8845	1562	413	61	0	2 Jalan 2/3A, Bandar Baru Bangi, 43650	+60123867691
+Galah Emas Hatchery/Nursery	8845	1562	413	0	0	2 Jalan 2/3A, Bandar Baru Bangi, 43650	+60123867691
 Juara Jati	28194	38722	135	61	0	Juara Jati, No. 81,82,83 Jalan Nilai 3/3, Kawasan Perindustrian Nilai 3, 71800 Nilai	+60126160603
 Klinik Psikologi Azlina	14046	8642	605	61	0	26, Jln BM 2/1, Bangi, 43000	+60193354977
 Language Powerhouse	9591	10567	287	61	0	10-1, Jalan Seri Putra 1/4, Bangi, 43000	+60129376664
@@ -2136,7 +2136,7 @@ Doc' Kucing	12248	12761	273	59	0	12A Jalan Puteri 2/2A, Bangi, 43000	+6038912715
 Duadaya Interior Sdn. Bhd	10177	11271	187	59	0	27-1A, Jalan Seri Putra 1/2, Bandar Seri Putra, Bangi, 43000	+60389275533
 E-Class Training Centre	9938	11382	45	59	0	No 20A, Jalan Seri Putra 1/2, Bandar Seri Putra, Bangi, 43000	+60389273737
 Fawnah Travel and Tours	13875	14418	8	59	0	No 10, 1A, Jln Puteri 2A/3, Bangi, 43000	+60132993248
-Geo Travel & Tours Sdn Bhd	9688	59026	8	59	0	11 Jalan Putra Mahkota 7/5B, Subang Jaya, 47650	+60125999187
+Geo Travel & Tours Sdn Bhd	9688	59026	8	0	0	11 Jalan Putra Mahkota 7/5B, Subang Jaya, 47650	+60125999187
 Hi Champ Enterprise	29616	58763	279	59	0	5722 Jalan Taman Semarak 2/1D, Nilai, 71800	+6067999929
 Huachang Growmax M Sdn Bhd	9568	58452	419	59	0	1 Jalan BBN 1/1A, Nilai, 71800	+60194496778
 Hun Long Auto Accessories	9335	58798	87	59	0	Jln BBN 1/7B, Nilai, 71800	+60164433544
@@ -2151,7 +2151,7 @@ PUSAT Servis NILAI Towing	18135	34576	150	59	0	35 Jalan Nilai 3/2, 71800	+601734
 Parcel 9, Kolej Universiti Islam Antarabangsa Selangor	5364	5909	80	0	0	Bangi	
 Pasar Malam Desaria	14063	25785	44	59	0	Persiaran Perindustrian Am 1, Nilai, 71800	
 Pusat Perniagaan Wira	18250	35619	474	59	0	Jalan Mekanikal, Nilai, 71800	+60162862306
-Restoran Moon Cafe & Store	8607	1398	28	59	0	49 Jalan 7/7C, Bandar Baru Bangi, 43650	+60133666123
+Restoran Moon Cafe & Store	8607	1398	28	0	0	49 Jalan 7/7C, Bandar Baru Bangi, 43650	+60133666123
 Rookoon Game	10604	10848	482	59	0	8-2, Jalan Seri Putra 1/2, Bangi, 43650	+601110531626
 Seikatsu Takoyaki Kipmall BANGI	10433	7632	147	59	0	JALAN MEDAN BANGI, 43650	+60123179276
 Seri Pajam Home	10575	58277	77	59	0	PT9889, Jalan BBN 1/3J Putra Point, Putra Nilai, 71800	+60127800161
@@ -2215,7 +2215,7 @@ Jualan Tutup Cawangan	10024	56488	135	57	0	31 Jalan Nilai Square 2, 71800	+60193
 KCM Motorsport	12555	15161	87	57	0	22, Jalan Puteri 3A/6, Bangi, 43000	+601111912309
 Kaki Botol Malaysia	27540	37227	45	57	0	No. 41 JALAN P/AM 3, KAWASAN PERINDUSTRIAN ARAB MALAYSIA, Nilai, 71800	+60195173151
 Kampung Batang Benar	35048	36025	64	0	0	Setul	
-Kereta Sewa Bandar Seri Putra	10000	10298	107	57	0	64-2,, Jalan SP 1/4, Bandar Seri Putra, Bangi, 43300	+60123006253
+Kereta Sewa Bandar Seri Putra	10000	10298	107	0	0	64-2,, Jalan SP 1/4, Bandar Seri Putra, Bangi, 43300	+60123006253
 King Fahd Hospital	5899	9899	275	0	0	Bangi	
 Km Carpet Nilai 3	22169	33621	338	57	0	96 Jalan Nilai 3/3, 71800	+60126543125
 MD Home2Stay Nilai	8845	51473	17	57	0	Puncak Jati Apartment, Jalan Jati Utama, Nilai, 71800	+60137850903
@@ -2363,7 +2363,7 @@ Coway Nilai	10689	64864	12	53	0	5717 Jalan Taman Semarak 2/1D, Nilai, 71800	+601
 Coway Pajam	38178	42309	359	53	0	No 3, Pusat Perniagaan D'Galla, Jalan Nilai, Pajam, Setul, 71800	+601127267577
 D'Laden Cake House	2173	11850	415	53	0	18 Jalan Seri Putra 3/13, Bangi, 43000	+60122726266
 DDMK	11821	56316	273	53	0	138 Jalan Nilai Square 4, 71800	+601120992693
-Dafen Concepts	30390	58080	227	53	0	9 Jalan ECO Majestic 6/3E, Beranang, 43500	+60132034366
+Dafen Concepts	30390	58080	227	0	0	9 Jalan ECO Majestic 6/3E, Beranang, 43500	+60132034366
 EC Electric Sales Sdn. Bhd.	12008	12477	449	53	0	6G, Jalan Puteri 2A/2 Bandar Puteri Bangi, 43000	+60163354030
 Excellent Machinery & Auto Supplies - Nilai Sdn Bhd	28916	37398	150	53	0	PT3581, Jalan Nilai 7/13, Kawasan Perindustrian Nilai 7, 71800	+60143191391
 Facialista HomeSpa	41381	30084	23	53	0	D-3-6 Block D, Citra Embun, Jalan Bukit Citra 10/2, Setul, 71700	+60172147484
@@ -2411,7 +2411,7 @@ NkRafiya textile	21811	33447	6	52	0	128, Jalan Nilai 3/5, 71800	+60176398722
 Pakej Umrah by Syaza Travel	13146	13470	8	52	0	8 Jalan Puteri 2A/5, Bangi, 43000	+601115648856
 Perodua @ Jalan 2/9D, Semarak Light Industrial Park	14364	44498	150	52	0	PT 7539, Jalan 2/9D, Semarak Light Industrial Park, Nilai, 71800	+6067995050
 PharmaGo PUTRA NILAI	14836	63834	181	52	0	12173 Jalan BBN 1/1F, Nilai, 71800	+6067947884
-Physiogo Sports	8578	1472	188	52	0	10 Jalan 7/1B, Bandar Baru Bangi, 43650	+60134871332
+Physiogo Sports	8578	1472	188	0	0	10 Jalan 7/1B, Bandar Baru Bangi, 43650	+60134871332
 Pusat Rawatan Perubatan Islam Ar Syifa Al Mustakim	46990	33160	295	52	0	NO.4 BAZAAR MUAFAKAT FLAT PAJAM JALAN PANCAINDERA 5 COLLEGE HEIGHT GARDEN RESORT, Setul, 71700	+601111352353
 Restoran Ayan	35015	38356	2	52	0	Wadi Benar, PT25768, Setul, 71700	+601175732601
 Syazara HQ	9613	11574	475	52	0	27a Jalan Seri Putra 1/2, Bangi, 43000	+60389222162
@@ -2451,7 +2451,7 @@ Federasi Kebangsaan Pekerja Belia	13107	13461	146	50	0	8, Jalan Puteri 2A/5, Ban
 Fynnjamal RTW & Juna	28859	38005	239	50	0	7, Lot 237, Jalan Nilai 7/1, 71800	+60389209686
 Hanis Brothers Burger - Taman Awani Bangi	147	1062	32	50	0	Jalan Awani Bangi 1/1 Taman Awani Bangi, 43000	+601165523844
 Hong Fong Auto Supply (M) Sdn. Bhd.	30202	57978	232	50	0	PT5767, TAMAN SEMARAK FASA 2,71800 NILAI, NEGERU SEMBILAN	+6067996458
-Jati Corner	8306	50710	108	50	0	64 66, Jalan 52/4, Petaling Jaya , Petaling Jaya, Petaling Jaya, Selangor, Nilai, 46200	+60379575786
+Jati Corner	8306	50710	108	0	0	64 66, Jalan 52/4, Petaling Jaya , Petaling Jaya, Petaling Jaya, Selangor, Nilai, 46200	+60379575786
 KNT Industries	29764	36148	522	50	0	Lot 366, PT 3504, Jalan Nilai 7/16, 71800	+60146400801
 KakiSaya Pusat Kesihatan & Kecantikan Keluarga	10240	12957	172	50	0	Tesco, Lot,23, Bangi, 43000	+601128280867
 Kedai RM2 Nilai	10956	59880	31	50	0	10083 Jalan BBN 1/3L, Nilai, 71800	+60193126601

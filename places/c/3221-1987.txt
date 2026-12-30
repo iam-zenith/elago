@@ -51,7 +51,7 @@ Klinik Desa Durian Burong	10274	34398	181	99	1	Jalan Kota Bharu Kuala Terengganu
 Klinik Kesihatan Hiliran	29075	29797	34	99	0	Jalan Sultan Mohamad, Cabang Tiga, 21100	
 Klinik Pakar Mata Azman Ab Aziz	40163	29769	258	99	1	PT1140P Mukim Batu Burok, Jalan Kenanga, Off, Jln Kamaruddin, Kuala Terengganu, 20400	+6096236328
 Klinik Pergigian Aman	34707	15609	35	99	1	NO. 1 Tingkat Bawah Dataran Alamanda, Jalan Sultan Sulaiman, Kuala Terengganu, 20000	+601125761006
-Klinik Pergigian Radziah	51382	64774	35	99	1	Lot 2020K, Taman Pemin Jaya, Chendering, Cenering, 20100	+6096171712
+Klinik Pergigian Radziah	51382	64774	35	99	0	Lot 2020K, Taman Pemin Jaya, Chendering, Cenering, 20100	+6096171712
 Klinik Perubatan Hijraa 24 Jam Kuala Nerus	5062	3584	34	99	1	PT37823 &, PT37824, Jalan Tengku Mohamad, Kuala Nerus, 21200	+6093160166
 Klinik Rahim Hamzah Halim and Razali	35868	25850	159	99	0	364, Jalan Sultan Omar, Batu Buruk, 20300	+6096223621
 Klinik Rawatan Keluarga	39577	28458	34	99	1	443, Jln Kamaruddin, Batu Buruk, 20400	+6096244496
@@ -197,7 +197,7 @@ Medan Ikan Bakar	54078	55721	95	98	1	Bawah jambatan, Kuala Ibai	+60199412256
 Mee Sup Kolam 2	20224	34916	44	98	1	1131, Simpang Tok Ku, Cabang Tiga, 21000	+601139115717
 Mike 2 Seafood Restaurant	27477	16577	95	98	1	226, Jalan Kampung Cina, Kuala Terengganu, 21000	+6096311998
 Ming Paragon Hotel	39275	16481	1	98	0	219D, Jalan Sultan Zainal Abidin, Kuala Terengganu, 20200	+6096319966
-Mydin Emporium Kuala Ibai	52508	51586	13	98	1	Jalan Sultan Mahmud, Kuala Ibai, 21000	+6096171381
+Mydin Emporium Kuala Ibai	52508	51586	13	98	0	Jalan Sultan Mahmud, Kuala Ibai, 21000	+6096171381
 Mydin Wholesale Emporium	30555	14018	13	98	0	Kuala Terengganu, 20000	+6096203162
 NASKEN COFFEE KTCC Mall Terengganu	40129	15161	10	98	0	LOT G-16, KTCC Mall, Kuala Terengganu, 20000	+60105736262
 Naj D' Leaf	32057	15009	2	98	1	59-B, Jalan Tok Lam, Kuala Terengganu, 20100	+60179997511
@@ -396,7 +396,7 @@ Nazra Sdn Bhd	21066	34014	604	96	1	115F, Simpang Tok Ku, Cabang Tiga, 21000	+601
 Northern Thai Cafe & Restaurant	29218	16046	3	96	1	Tingkat Bawah, 102, Jalan Kampung Tiong, Kuala Terengganu, 20100	+60123625232
 Nusuq Cafe	38383	33796	28	96	1	1724, Jalan Budiman, Bukit Besar, 20400	+60145386693
 PETRONAS Jalan Tok Adis	48588	54306	41	96	0	Lot 60195, Mukim, Kuala Ibai, 20400	+60177779727
-Pasar Karat Kt	40874	17528	252	96	1	Pantai Batu Buruk, 21090	
+Pasar Karat Kt	40874	17528	252	96	0	Pantai Batu Buruk, 21090	
 Pasar Mini Bandar	27966	14519	13	96	1	185-37, Jalan Kampung Cina, Kuala Terengganu, 20100	+6096231262
 Pasar Tani Permint Jaya	52047	61136	252	96	1	Taman Permint Jaya, Cenering, 21080	
 Pejabat Agama Daerah Kuala Terengganu	30384	31755	678	96	1	Pejabat Agama Daerah Kuala Terengganu, Pusat Pentadbiran Islam Negeri, Kompleks Seri Iman, Jalan Sultan Mohamad, 20676	+6096252525
@@ -423,7 +423,7 @@ Universiti Sultan Zainal Abidin	40828	22563	56	96	0	Jalan Sultan Mahmud, Kuala T
 University College TATI City Campus	30503	17637	56	96	1	63, Jalan Sultan Ismail, Kuala Terengganu, 20200	+6096264607
 Wafi Guesthouse	41790	29561	83	96	1	1317, Jln Kenanga, Batu Buruk, 20400	+60197752996
 Warong Kopi Pak Jaafar	51410	41019	121	96	1	923, Jalan Batu Buruk, Kuala Ibai, 20400	+60179134822
-Warung Rezeki MR	10711	53234	16	96	1	21040, Batu 16, Jln Kuala Berang, Tok Jamal, 21070	+601122201077
+Warung Rezeki MR	10711	53234	16	96	0	21040, Batu 16, Jln Kuala Berang, Tok Jamal, 21070	+601122201077
 Yuleza素食馆	27448	16101	11	96	1	214 Jalan Kampung Cina, Kuala Terengganu, 20100	
 Zeeyad Homestay	48497	52753	70	96	1	857-B, Kuala Ibai, 20400	+60135045966
 laksamanabistrocafe	38610	14659	2	96	1	Jalan sultan zainal abidin, Kuala Terengganu, 20200	
@@ -548,7 +548,7 @@ Ala Ghapoo	34992	34170	2	94	1	Jalan Ibrahim, Bukit Besar, 21100	+60139606066
 Ana Homestay Kuala Terengganu	13050	39220	70	94	1	lot1854-C Kampung Kubang Parit, 20050	
 Areeibaf Homestay	14250	57563	38	94	1	906 Jalan Haji Tahir Kampung Gelugur Haji Tahir, Jalan Haji Tahir, Gelugur Kedai, 20050	+60196608737
 Bukit Puteri	30793	12635	64	94	0	Jalan Sultan Zainal Abidin, Kuala Terengganu, 20200	
-Butik Wanda Yusry	7202	34074	135	94	1	23 Jalan Kampung Daik, Kuala Terengganu, 20100	+60148228684
+Butik Wanda Yusry	7202	34074	135	94	0	23 Jalan Kampung Daik, Kuala Terengganu, 20100	+60148228684
 Cafe Chizzonn	31840	37795	28	94	1	Lot 2807 F, Jalan Pasir Panjang, Bukit Besar, 21100	+601158665877
 Chris Ho Hair Design	28814	15804	111	94	1	No.228-i , Tingkat Satu, Jalan Kampung Tiong, Kuala Terengganu, 20100	+60129852533
 Coffee Lab	39321	15981	10	94	1	M1-1-04, Jalan Sultan Zainal Abidin, Kuala Terengganu, 20200	+60173636638
@@ -721,7 +721,7 @@ Surau Al Mustaqim	15547	5035	36	93	0	5153, Jalan Tengku Ampuan Bariah, Kuala Ner
 Surau Ayah Hitam Wan Ali	25856	773	145	93	1	Kuala Nerus, 21300	
 Suri Mayang Kafe	21293	26412	2	93	1	Jalan Losong haji su, Cabang Tiga, 21000	+60145354441
 Taman Koperasi Kuala Ibai | Kuala Terengganu	53413	46751	64	93	0	Jalan Sultan Mahmud, Kuala Ibai, 20400	+60148376551
-Taman Permint Perdana, Seberang Takir	20701	3324	77	93	1	Taman Permint Perdana, Kuala Nerus, 21020	
+Taman Permint Perdana, Seberang Takir	20701	3324	77	93	0	Taman Permint Perdana, Kuala Nerus, 21020	
 Taman Tamadun Islam	15587	23660	271	93	0	Pulau Wan Man Losong PanglimaPerang, Kuala Nerus, 21000	+6096278888
 TasteHut	46205	55664	11	93	1	1325, Jalan Ibai Jaya, Kuala Ibai, 20400	+60179773663
 Terengganu Buddhist Association 登嘉楼佛教会	28035	20752	90	93	1	72 Jalan Syed Zain, Kuala Terengganu, 20300	+6096222826
@@ -821,7 +821,7 @@ ZUS Coffee Paya Bunga Square	30521	16853	28	92	0	PK-02, Aras Bawah, Kompleks Pay
 knockknocktrg	29041	14040	10	92	1	50, Jalan Bandar, Kuala Terengganu, 20100	
 415 Used Clothing	20348	31200	239	91	1	Jalan Tok Ku, Cabang Tiga, 21000	+60149999415
 AFMA Butchery	26680	26348	538	91	1	38, Lorong 8, Cabang Tiga, 21100	+60108631922
-AMZ Seafood	9727	34064	95	91	1	MPKT, 1601, Lorong Murai, Kubang Parit, 20200	+60199883955
+AMZ Seafood	9727	34064	95	91	0	MPKT, 1601, Lorong Murai, Kubang Parit, 20200	+60199883955
 Ameen HallMart	8396	25590	13	91	1	61, Jalan Losong Feri, 21000	+601115141290
 Ar-Rizq Kitchen	5836	33680	139	91	1	SIMPANG 4 PULAU MUSANG, DURIAN BURUNG, Paluh, 20050	+60105677487
 Bakso ELang 89	5051	61591	108	91	1	Jalan Kuala Berang, Tapak Pasar malam Pengadang Baru, Tok Jamal	+60108294657
@@ -890,7 +890,7 @@ Queen Teena Nursery and Garden	14779	41767	298	91	1	PT 1720, Persiaran Merak 2, 
 RZ Aircond	50386	53509	143	91	1	1603, Jalan Tok Adis, Kuala Ibai, 20400	+60192217478
 Restoran Harmoni	20661	29404	2	91	1	105, Jalan Hiliran, Cabang Tiga, 21000	+60145417272
 Restoran Kuah Singgang	20821	33917	16	91	1	84, Jalan Tok Ku, Cabang Tiga, 21000	+60199856133
-Roti Canai Pak Lah	34605	12338	10	91	1	Kampung Permatang Keriang, Kuala Terengganu, 13110	+60194330858
+Roti Canai Pak Lah	34605	12338	10	91	0	Kampung Permatang Keriang, Kuala Terengganu, 13110	+60194330858
 SK Tengku Ampuan Mariam	34764	16966	50	91	1	Jalan Tengku Ampuan Mariam, Kuala Terengganu, 20000	+6096221114
 SMK Kompleks Seberang Takir	19597	3516	102	91	1	SMK Kompleks Seberang Takir, Jalan Hulu Takir, Kuala Nerus, 21300	+6096672163
 Sdan Auto Garage	49515	62784	150	91	1	Lot-A3&A4, Bengkel Mara, Jalan Rajawali 3, Cenering, 21080	+60139448098
@@ -942,7 +942,7 @@ Kedai Makan Bibi	34212	12690	16	90	1	73, Jalan Sultan Zainal Abidin, Kuala Teren
 Kedai Nasi Ayam Seri Panji	14722	45723	2	90	1	843 D, kedai nasi ayam seri panji, Jln Kuala Berang, Kubang Parit, 20050	+60107927427
 Kg Kubang Tangga	10450	47269	64	90	0	Tok Jamal, 20050	
 Kid’s Play Mania	30486	16691	27	90	1	2 Jalan Masjid Abidin, Kuala Terengganu, 20100	+60194025704
-Kotak Hitam	54192	47322	10	90	1	Jalan Sultan Mahmud, Kuala Ibai, 20100	+601128949227
+Kotak Hitam	54192	47322	10	90	0	Jalan Sultan Mahmud, Kuala Ibai, 20100	+601128949227
 Kuala Terengganu Turtle Sculpture	27193	16030	29	90	1	214, Jalan Kampung Cina, Kuala Terengganu, 20100	
 Kuarters TNB	38507	31110	6	90	0	Lorong Gemia, Kuala Terengganu, 21100	
 KuiLau Motor	32261	30290	268	90	1	682-1, 682, Jalan Sultan Mohamad, Bukit Besar, 21100	+60123539108
@@ -974,7 +974,7 @@ Pejabat perbendaharaan terengganu	33018	17300	133	90	1	Wisma Darul Iman, Kuala T
 Petron Jalan Tengku Mizan	25213	28451	41	90	0	LOT2691 GM, 1369, Jalan Tengku Mizan, Cabang Tiga, 21000	+6096226852
 Ping Anchorage Travel & Tours	32734	14769	8	90	1	77A, Jalan Sultan Sulaiman, Kuala Terengganu, 20000	+6096262020
 Pisang Goreng Warisan Bonda	32671	21163	2	90	1	Jalan Engku Sar, Kuala Terengganu, 20300	+60179876462
-Pok Rosid Ikang Bakor Bukit Tunggal	8744	11750	2	90	1	Pasar Baru Bukit Tunggal, Kuala Terengganu, 21100	+60139272857
+Pok Rosid Ikang Bakor Bukit Tunggal	8744	11750	2	90	0	Pasar Baru Bukit Tunggal, Kuala Terengganu, 21100	+60139272857
 Pok Rosid Ikang Bakor Bukit Tunggal	33894	29399	2	90	0	Pasar Baru Bukit Tunggal, Kuala Terengganu, 21100	+60139272857
 Prifaria Sdn Bhd	50648	61722	72	90	1	Lot 2529 k, Jalan Rajawali 2, Cenering, 21080	
 Proton e.MAS Kuala Terengganu - Indahsari NEV	40965	28134	61	90	1	Jln Kamaruddin, Batu Buruk, 20400	+601128776972
@@ -1014,7 +1014,7 @@ sns iphone	33797	12703	53	90	1	100 Jalan Petani, Kuala Terengganu, 20000	+601090
 海峡餐馆	33746	13729	11	90	1	107, Jalan Petani, Kuala Terengganu, 20000	+6096262451
 AK Sweet Surprise & Event	21265	31880	2	89	1	Manir, Cabang Tiga, 21200	+60146737300
 Abu Losong Motor	21503	30230	189	89	0	Lot 449 Jalan Pasar Chabang Tiga (Bengkel Motor) Kuala Terengganu, Cabang Tiga, 21000	+60184004205
-Amanah Saham Nasional Berhad	30515	18694	178	89	1	No 7,Jalan Indera Kayangan, Kuala Terengganu, 01000	+6049781116
+Amanah Saham Nasional Berhad	30515	18694	178	89	0	No 7,Jalan Indera Kayangan, Kuala Terengganu, 01000	+6049781116
 Army Lamb Grilled	12407	49415	74	89	1	Wakaf mempelam, Tok Jamal	+60169400323
 BEKAM Firdausi Pengadang Baru	7645	58496	188	89	1	LOT 488 B, TINGKAT ATAS, KG PENGADANG BARU, 20050 KUALA TERENGGANU, Tok Jamal	+60105328718
 Bandaraya Pengkalan Setar	21902	62122	36	89	1	Gelugur Kedai	+60145415396
@@ -1164,7 +1164,7 @@ Nasi Dagang Kak Yah	35270	34140	16	88	0	Jalan Ibrahim, Bukit Besar, 21100	+60145
 Nasi Lemak Kukus Melaka	43400	25091	2	88	1	Batu Buruk, 20400	+60183904963
 Optik Wangsa	29348	18293	258	88	1	12-E, Jalan Engku Pengiran Anom 2, Kuala Terengganu, 20300	+6096235996
 Pacific Funland	40038	14805	271	88	0	Level 3, Lot 3-38, KTCC Mall Muara Selatan, Kuala Terengganu, 20000	+6096223698
-Pantai ALI	40647	15201	22	88	1	Pantai Ali,Bukit Payong, Kuala Terengganu, 21400	+60103431378
+Pantai ALI	40647	15201	22	88	0	Pantai Ali,Bukit Payong, Kuala Terengganu, 21400	+60103431378
 Pejabat Pengurusan PB Square	30657	17058	72	88	1	Tingkat 3, Pejabat Pengurusan Paya Bunga Square, Lot 3133K, Jalan Masjid Abidin, Kuala Terengganu, 20100	+6096252000
 Pejabat Pertanian Daerah Kuala Terengganu	13886	46636	133	88	1	7 Jalan Kuala Berang Kuala Berang, Tok Jamal, 20050	+6096229939
 Permai Homestay	36107	14512	70	88	1	28, Jalan Kampung Dalam, Kuala Terengganu, 20200	+60129283277
@@ -1300,13 +1300,13 @@ Chinatown Kuala Terengganu	27642	15196	628	86	1	172, Jalan Kampung Cina, Kuala T
 Cindai Ballroom Ri-Yaz Heritage	25469	9968	72	86	0	Ri-Yaz Heritage Marina Resort & Spa, Kuala Nerus	
 Dewandas Jhamatmal Trading	30242	14675	239	86	1	38, Jalan Kampung Daik, Kuala Terengganu, 20100	+6096223420
 DiGi Center	32381	18361	144	86	1	63 Jalan Sultan Ismail, Kuala Terengganu, 20100	+60162211800
-E ZhaRa Kitchen	26959	30224	16	86	1	Kiosk No.1 Taman Awam Bank Negara, Cabang Tiga, 21020	+601111981190
+E ZhaRa Kitchen	26959	30224	16	86	0	Kiosk No.1 Taman Awam Bank Negara, Cabang Tiga, 21020	+601111981190
 EE Floral House	36437	17012	73	86	1	No.1081-D (Lot3894, Tingkat Bawah, Jalan Sultan Sulaiman, Kuala Terengganu, 20000	+60199341222
 ESC Service Centre	39878	26257	449	86	1	14, Jalan Pusara, Kuala Terengganu, 20400	+6096262922
 Effa Nekka	12168	50447	224	86	1	Tok Jamal, 21070	+601119829911
 GTO Garage	20434	26804	150	86	1	66-a, Cabang Tiga, 21000	+60139775497
 Gedung Kamdar	28984	17582	45	86	0	Kuala Terengganu	
-H&A Aircond Service	4289	3034	150	86	1	LOT 3567-B, JLN GONG TOK NASEK,\nKG BUKIT DEPU, Bukit Besar, 21100	+601137466214
+H&A Aircond Service	4289	3034	150	86	0	LOT 3567-B, JLN GONG TOK NASEK,\nKG BUKIT DEPU, Bukit Besar, 21100	+601137466214
 Ibai Golf And Country Club	43417	57347	14	86	1	Lot PT 969 K, Jalan Ibai Jaya, Kuala, Kuala Ibai, 20400	+6096392111
 Intrack Garage (Bengkel Kereta Kuala Terengganu)	20975	35419	150	86	1	No 924 b/1 simpang tokku, Jln Kuala Berang, Cabang Tiga, 20050	+601119326797
 Kampung Bukit Kecil, K.Terengganu	30401	28045	64	86	0	Cabang Tiga	
@@ -1446,14 +1446,14 @@ Turtle Junction Cafe	28660	17854	2	85	1	Lot 3769, Tingkat Bawah, 3769, Jalan Kot
 UV Kool Specialist Tint	41687	27556	87	85	1	459, Jln Kamaruddin, Batu Buruk, 20400	+601133553369
 UniCETE	32386	14696	287	85	1	Mezzanine Floor, No.73, Jalan Sultan Sulaiman, Kuala Terengganu, 20000	+6096204460
 Wakaf Mempelam Homestay, Kuala Terengganu	8959	51960	1	85	1	Jln Sg Rengas, Tok Jamal, 20050	
-Warisan TQue ShellCombo Kitchen	13971	46463	76	85	1	Pasar Borong Gong Pauh, Kubang Parit, 20100	+60124740866
+Warisan TQue ShellCombo Kitchen	13971	46463	76	85	0	Pasar Borong Gong Pauh, Kubang Parit, 20100	+60124740866
 Warung Al-Qassam Pantai Pandak	32676	31492	2	85	1	Cabang Tiga, 21100	+60169544054
 Warung D’Rasa Kuala Ibai	54305	50777	32	85	1	Lot 2228F, Jalan Batu Buruk, Taman Midah, Kuala Terengganu, Kuala Ibai, 20400	+60199223572
 Warung Sri Bayas	33684	51308	16	85	1	84, Jalan Pasir Panjang, Bukit Besar, 21100	+60199668819
 Wisma Tenang	36568	16982	243	85	1	Jalan Sultan Sulaiman, Kuala Terengganu, 20000	+6096310888
 Wrap Art Studio - Kuala Terengganu	35765	29338	105	85	1	485 Jalan Sultan Mohamad, Bukit Besar, 21100	+60109260021
 ZR SataySayang	38416	40861	135	85	1	197, Jln Gong Tok Nasek, Bukit Besar, 21100	+60179205658
-butik seseri pengantin	34833	52253	302	85	1	3N 103°08'32., 51701, Jln 2, Bukit Besar, 21300	+60139810472
+butik seseri pengantin	34833	52253	302	85	0	3N 103°08'32., 51701, Jln 2, Bukit Besar, 21300	+60139810472
 keropok ori losong	22829	24983	13	85	1	Kedai No, Bawah, Jambatan 140, Jalan Hiliran, Cabang Tiga, 21000	+60129630557
 llaollao KTCC	41016	14666	167	85	1	Lot GK-47A, GK-47B & GK47-C, Ground Floor, Kuala Trengganu, 20000	+60361439892
 llaollao Mayang Mall Terengganu	35737	11982	6	85	0	Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+60361439892
@@ -1544,7 +1544,7 @@ GTR Pusat Aksesori Kereta	23574	26759	61	83	1	81-A, Jalan Hiliran, Cabang Tiga, 
 Gong kapas	34207	29279	203	83	1	294 lorong kapas, Kuala, Bukit Besar, 21100	+60145361056
 Gudang Gong Kelapa	38320	40509	316	83	1	Lot 60099, Jln Gong Tok Nasek, Bukit Besar, 21100	+601133332997
 H4Batik Collections	30099	12957	25	83	1	TS 10, Tingkat 1, Bazar Warisan,, Jalan Sultan Zainal Abidin, Kuala Terengganu, 20200	+6096311996
-HK Tyre Garage	24763	24555	45	83	1	Lot 2044 Wisma Haji Kamal, Jalan Hiliran, Kuala Terengganu, 24000	+60145106554
+HK Tyre Garage	24763	24555	45	83	0	Lot 2044 Wisma Haji Kamal, Jalan Hiliran, Kuala Terengganu, 24000	+60145106554
 HR Mee Champa Kuala Terengganu	16338	42885	28	83	1	Jalan Kuala Berang, Kampung Merbau Patah, Tok Jamal, 20070	+60169393385
 Habeeba Majeed Frozen	36425	18883	311	83	1	79, Jalan Sultan Ismail, Kuala Terengganu, 20200	+60102146679
 Isports Kuala Terengganu	24508	24526	372	83	1	Ground Floor, Lot PT726, Jalan Hiliran, Losong, 21000	+60139975928
@@ -1802,7 +1802,7 @@ Perniagaan Tai Hong	21697	34639	71	80	1	1022-D, Simpang Tok Ku, Cabang Tiga, 210
 Pusat Dialisis Nuraeen	40703	30237	381	80	1	Lot PT 1171, Jln Kenanga, Batu Buruk, 20400	+60139002336
 Restaurant Straits	33854	13639	11	80	0	Jalan Petani, Kampung Nesan Empat, Kuala Terengganu, 20000	
 SUPER JIMAT KTCC	40459	15773	13	80	0	G 888 & 1 888, KTCC MALL, MUARA SELATAN, 20000 KUALA TERENGGANU, TERENGGANU	
-Sekolah Kebangsaan Ladang	28472	45970	50	80	1	Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+6096221716
+Sekolah Kebangsaan Ladang	28472	45970	50	80	0	Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+6096221716
 Seroy Garage	38275	37311	144	80	1	Bukit Besar, 21100	+60142943110
 Skechers KTCC	35407	12912	289	80	1	Jalan Sultan Zainal Abidin, Kuala Terengganu, 20200	
 Sports Direct	30196	4479	246	80	1	L1-32 to L1-37, 1st Floor, No: 1, Mayang Mall, Persiaran Mayang, Kuala Terangganu, 20000	
@@ -2257,7 +2257,7 @@ Swimming Pool Hotel Perma	43543	28930	330	77	1	Jalan Sultan Mahmud, Kuala Tereng
 TDMIT	30344	16185	45	77	1	TDM Berhad, Jalan Masjid Abidin, Kuala Terengganu, 20100	+6096204800
 TTI Mini Zoo	16076	25429	1005	77	0	Taman Tamadun Islam, Kuala Terengganu, 21200	
 TY Tinted and Auto Accessories	32347	30329	87	77	1	681A, Jalan Sultan Mohamad, Bukit Besar, 21100	+60166738985
-Tadika Dzul Iman Kubang Kerian	29679	22170	50	77	1	1st floor, PT 1502 Jalan KK 6/6, Bandar Baru Kubang Kerian, Kuala Terengganu, 16150	+601161382003
+Tadika Dzul Iman Kubang Kerian	29679	22170	50	0	0	1st floor, PT 1502 Jalan KK 6/6, Bandar Baru Kubang Kerian, Kuala Terengganu, 16150	+601161382003
 Taman Alamanda 1, Jln Sultan Omar Kuala Terengganu	37091	26938	64	77	0	Kuala Terengganu	
 Taman Attekah	13499	30651	64	77	0	999, Jalan Kubang Buyong, Losong, 21000	
 Taman Kepong	785	56474	300	77	0	Pt 580, Taman Kepong, Kuala Terengganu, 20050	
@@ -2327,7 +2327,7 @@ Biolite Aesthetic	34525	23633	617	76	1	K1-01, Icon Residence, Jalan Sultan Omar,
 Bulatan batu bersurat	37683	18474	2	76	0	Kuala Terengganu	
 Channel V Entertainment and Event Resources	31994	22584	72	76	1	49F, Jalan Cerong Lanjut, Kuala Terengganu, 20300	+60169616999
 Coway Terengganu	30515	15077	12	76	1	8 Jalan Kampung Daik, Kuala Terengganu, 20100	+60183889941
-Dah Wira Seafood	5489	62137	3	76	1	G20 Taman Selera Tanjung, Kuala Terengganu, 20000	+60179197395
+Dah Wira Seafood	5489	62137	3	76	0	G20 Taman Selera Tanjung, Kuala Terengganu, 20000	+60179197395
 Der hair cut	22232	28512	110	76	1	102H Jalan Hiliran, Kuala Terengganu, 20200	+60145259300
 East Ocean Lighting Sdn Bhd	27096	22690	358	76	1	NO 6A, WISMA MBKT, JALAN HILIRAN Terengganu, Cabang Tiga, 20300	+6096223802
 Fareez Homestay	48361	52811	1	76	1	857 D, Jln Tok Adis, Kuala Ibai, 20400	+60135045966
@@ -2402,7 +2402,7 @@ Fina Mee Celup	36249	16720	2	75	1	Jalan Sultan Sulaiman, Kuala Terengganu, 20000
 Firdaus Digital	26891	21197	156	75	1	KP6 Waterfront, Jalan Balik Bukit, Kuala Terengganu, 20300	+60149078737
 G-Tech Performance	39287	53163	87	75	1	PT 2588, Jln Tok Adis, Bukit Besar, 20400	+601118986908
 Homestay HC	24536	3527	1	75	1	lot 60043, Kuala Nerus, 21700	+60136023534
-Homestay Siti Khadijah, Kuala Terengganu	20201	28796	1	75	1	695, Kg Losong Hj Mat Shafie, Jln Kubang Buyung, Cabang Tiga, 20000	+60139950120
+Homestay Siti Khadijah, Kuala Terengganu	20201	28796	1	75	0	695, Kg Losong Hj Mat Shafie, Jln Kubang Buyung, Cabang Tiga, 20000	+60139950120
 Ibai Clinic	49197	53717	159	75	1	Lot 1496, Jln Tok Adis, Kuala Ibai, 20400	+6096176167
 Ibai Molek Homestay	34958	38118	70	75	1	PT5594, Lorong Sri Tanjung,, Jalan Pasir Panjang, Bukit Besar, 21100	+60129006615
 Ismail Adilah and Associates	31306	17464	342	75	1	PT 3073, 3, Jalan Tengku Embong Fatimah, Kuala Terengganu, 20200	+60166210188
@@ -2438,7 +2438,7 @@ Pusat Khidmat Kontraktor Terengganu	34963	18783	6	75	0	Wisma Persekutuan Tingkat
 Rasa Hepi	27505	16361	229	75	1	Jalan Kampung Cina, Kuala Terengganu, 20100	+60129848737
 SMK Sultan Sulaiman	51643	40403	102	75	1	Batu Buruk	
 Sherah iStore	31914	37438	53	75	1	LOT 4726, Jalan Pasir Panjang, Bukit Besar, 21100	+601119996086
-Sofia Homes	40590	45792	1	75	1	Jalan Sultan Zainal Abidin, Kampung Tanjung Kapur, 20000, Kuala Terengganu	+60145071031
+Sofia Homes	40590	45792	1	75	0	Jalan Sultan Zainal Abidin, Kampung Tanjung Kapur, 20000, Kuala Terengganu	+60145071031
 Studio K Homestay	2787	549	70	75	1	pt 33866, Taman Tembesu Perdana, Kuala Nerus, 21300	+60125809927
 Surau Alhijrah Kampung Padang Jerat Pulau Musang	2725	42954	90	75	1	Kampung Padang Jerat Pulau Musang, Paluh	
 Surau An-Nur	8738	38750	36	75	1	Kubang Parit, 20050	
@@ -2529,7 +2529,7 @@ Bizprint Hub Edata	5745	52407	380	73	1	2062 A, Jalan Sungai Rengas, Kampung Sung
 Bubur Ayam Tokma	57503	58717	152	73	1	Padang Bola Kampung Raja Barang, 821 Jalan Mawar 22, Cenering, 21080	+60196177610
 Bukit Besar	28472	35390	103	73	1	Jln TM Bukit Besar, 21100	+60139380278
 COZY Homestay KTCC Mall Pantai Batu Burok HSNZ	37609	16706	70	73	1	Pangsapuri Ladang Gemilang 1, Jalan Sekolah, Kuala Terengganu, 20000	+60134096186
-Coway Kuala Terangganu	18420	36704	12	73	1	1849, Jalan Sultan Ismail, 20200 Kuala Terengganu, Terengganu, Cabang Tiga	+60133981710
+Coway Kuala Terangganu	18420	36704	12	73	0	1849, Jalan Sultan Ismail, 20200 Kuala Terengganu, Terengganu, Cabang Tiga	+60133981710
 Coway Kuala Terengganu	31646	14373	12	73	1	18B Jalan Sultan Sulaiman, Kuala Terengganu, 20100	+60103385360
 D'Muara Homestay	9978	19787	70	73	1	LOT 2496A, Jalan Bukit Datu, Kuala Nerus, 21200	+60129288952
 DIN Mega Enterprise	35839	26397	73	73	1	LOT 3756, HSM 2614 PENGADANG AKAR, Jalan Sultan Omar, Kuala Terengganu, 21100	+6096319786
@@ -2538,7 +2538,7 @@ Dk snooker centre	28905	18454	308	73	1	Tingkat 3, plaza perdana, Jalan Engku Sar
 EAsy Loan KT "Kredit Komuniti"	31994	15149	355	73	1	59 Jalan Tok Lam, Kuala Terengganu, 20100	+60149485722
 Family Tomyam and Seafood	36801	36075	16	73	1	K.Trg, Depan Sek.Men, Jalan Panji Alam, Bukit Besar, 21100	+60179589441
 Farmasi Lautan Kampung Laut	34320	55397	181	73	1	Tok Molor, Lot PT 3615, Jln Alam Mutiara 2, Bukit Besar, 21100	+6096173611
-HSBC Bank Malaysia Berhad	29553	17497	178	73	1	Bangunan HSBC, 2 Leboh, Kuala Terengganu, 50100	+60320700744
+HSBC Bank Malaysia Berhad	29553	17497	178	73	0	Bangunan HSBC, 2 Leboh, Kuala Terengganu, 50100	+60320700744
 Homestay Bajet Anjung Maznah	49453	40943	1	73	1	186, Jalan Haji Abdul Rahman Limbong, Batu Buruk, 20400	+60126650206
 Homestay Gambang Water Park Kuantan	31977	27077	1	73	1	1 Lorong GD 3, Hulu Lepar, 26310	+60195517114
 Hotel Grand Paradise	32341	14215	1	73	1	28-28A, Jalan Tok Lam, Kuala Terengganu, 20100	+6096228888
@@ -2640,7 +2640,7 @@ P.A Cafe	36352	31382	28	72	0	Jalan Panji Alam, Bukit Besar
 Pak Ramli Homestay Kuala Ibai	49043	54431	1	72	1	Lot PT 734K, Jalan Taman Purnama,lot Pindahan Tok Adis, Kuala Ibai, 20400	+60129531954
 Pantai Timur Satay	44538	25071	16	72	0	Jalan. Pantai Batu Burok, Batu Buruk	
 Patongko & Kopi	21407	32488	6	72	0	Lot 600069C, Jalan Simpang Tok Ku, Kampung Tok Ku, Cabang Tiga, 21000	
-Pintas Satu Enterprise	33769	17980	279	72	1	No.5692, Tingkat 1, Jalan Kubang Kurus, Bandar Chukai Utama, 24000 Kemaman, Terengganu, Kuala Terengganu	+601168759962
+Pintas Satu Enterprise	33769	17980	279	72	0	No.5692, Tingkat 1, Jalan Kubang Kurus, Bandar Chukai Utama, 24000 Kemaman, Terengganu, Kuala Terengganu	+601168759962
 Prusa Mercier Sdn Bhd	32676	13698	367	72	1	No 3GF Jalan Dato Isaacs off Jalan Masjid Abidin, Kuala Terengganu, 20100	+6096264900
 Pulau Duyong Jetty Terminal, Kuala Terengganu.	25810	10919	4	72	1	Kuala Terengganu	
 PulutLepaBonda	1860	37973	147	72	0	1870-A Kg Kuala Bekah, Jln Pulau Musang, Paluh, 20050	+601156439527
@@ -2663,8 +2663,8 @@ Yayasan Islam Terengganu Daerah Kuala Terengganu	34747	15767	72	72	1	Dataran ala
 Yen Tin Radio Service Co M Sdn Bhd	29348	16688	144	72	1	99 Jalan Banggol, Kuala Terengganu, 20100	+6096221799
 登嘉楼德教会紫孚阁 Terengganu Che Hoo Khor Moral Uplifting Society	32995	12338	145	72	1	37, Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+6096221558
 ADEL TOYS	54123	48222	356	71	0	522 Kampung Kuala Ibai 24000 Kuala Terengganu Terengganu, 20400	+601110107334
-Adib Maju Tayar	2440	46416	189	71	1	Lot 9747 C, T141,Kampung Banggol Peradong, Rengas, 20100	+60139294140
-Agensi Penguatkuasaan Maritim Malaysia	26163	22756	133	71	1	No. 12, Taman Seberang Jaya Fasa Dua, Jalan Wai, Kuala, Kuala Terengganu, 02000	+6049854118
+Adib Maju Tayar	2440	46416	189	71	0	Lot 9747 C, T141,Kampung Banggol Peradong, Rengas, 20100	+60139294140
+Agensi Penguatkuasaan Maritim Malaysia	26163	22756	133	71	0	No. 12, Taman Seberang Jaya Fasa Dua, Jalan Wai, Kuala, Kuala Terengganu, 02000	+6049854118
 Along Ikan Baung	28108	14462	2	71	1	100 Jalan Kampung Cina, Kuala Terengganu, 20100	+60145244730
 Azmi & Co.	31414	17488	243	71	1	Tingkat 1, 102-C, Jalan Tengku Embong Fatimah, Kuala Terengganu, 20200	+6096305081
 BP Healthcare	39412	15561	389	71	1	134-C, Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+6096221210
@@ -2796,7 +2796,7 @@ Kg Tok Ku	21071	31793	64	70	0	Cabang Tiga
 Klinik Chong	32210	14126	34	70	1	37, Jalan Tok Lam, Kuala Terengganu, 20100	+6096235626
 Klinik Pergigian Hiliran	28894	29920	35	70	1	Klinik Pergigian Hiliran Jalan Kemajuan, Kuala, Cabang Tiga, 21100	+6096243816
 Klinik Rohana Seripah Sdn. Bhd	4954	8866	159	70	1	Pt 17682, Taman Semarak Bukit Tunggal, Kuala, Kuala Nerus, 31200	+6096674236
-Kpdnkk	29843	18573	133	70	1	Lot 2141, Bintulu Town District, Kuala Terengganu, 21040	+6082466012
+Kpdnkk	29843	18573	133	70	0	Lot 2141, Bintulu Town District, Kuala Terengganu, 21040	+6082466012
 Kuala Terengganu Medical Centre	30817	22279	275	70	0	jalan batas baru, Kuala, Kuala Terengganu, 20300	
 Kuala Terengganu SK Magic by Izzaty	35168	12867	12	70	1	Tanjung, 135A Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+60183230119
 Kuih Tradisi Terengganu	6428	58930	124	70	1	Perniagaan Salimah Musa, A-8, Jalan Kepong, Tok Jamal, 21070	+60139488114
@@ -3363,7 +3363,7 @@ Naarabelle Facespa	35748	16510	23	60	0	1081 Tingkat Bawah, Jalan Sultan Sulaiman
 Nasi Ayam Mezoh Legend	6075	58582	2	60	0	1646 K, Tok Jamal, 20050	+60199870287
 Next Imaging Resources	29240	18514	320	60	0	12L, Jalan Kota Lama, Kuala Terengganu, 20300	+601117949698
 Nur Homestay Kuala Terengganu	54226	48730	70	60	0	157D Jalan Sultan Mahmud, Kuala Ibai, 20400	+60199136889
-Nuur Homestay Kuala Berang	44242	39913	1	60	0	7 Lorong Kirana 1, Kuala Berang, 21700	+60139405678
+Nuur Homestay Kuala Berang	44242	39913	1	0	0	7 Lorong Kirana 1, Kuala Berang, 21700	+60139405678
 On Cost Auto Accessories Cooler	25867	24207	150	60	0	15C, Jalan Hiliran, Kuala Terengganu, 21000	+60199563222
 Pejabat Perikanan Daerah Kuala Terengganu	22670	27997	133	60	0	Jalan Hiliran, Cabang Tiga, 20300	+6096236285
 Pro Multi Packaging And Plastic Sdn Bhd	48742	62471	236	60	0	Lot C-3, Kompleks Kilang SME Bank Kuala Terengganu, Kawasan Perindustrian Chendering, Cenering, 21080	+60169217131
@@ -3523,7 +3523,7 @@ Brilliant Property & Consultant	39327	16810	243	57	0	7 Jalan Tok Lam, Kuala Tere
 Burger Ria Kuala Terengganu	22875	32252	2	57	0	Jalan Sultan Mohamad, Cabang Tiga, 21000	+60134455306
 Chef lek kolam seafood	22511	34122	2	57	0	945, Jalan Sultan Mohamad, Cabang Tiga, 21100	+601133323248
 Cheng and Co	29707	19547	349	57	0	Hin An Building, 3rd Floor, No. 6-F, Jalan Air Jernih, Kuala Terengganu, 20300	+6096244912
-Coway Kuala Terengganu Authorized Agent - Syifaa	35270	17932	359	57	0	PT 1547 & Lot PT, Lot, 1548, Jalan Sultan Mohamad, 21000 Kuala Terengganu, Terengganu	+60199802805
+Coway Kuala Terengganu Authorized Agent - Syifaa	35270	17932	359	0	0	PT 1547 & Lot PT, Lot, 1548, Jalan Sultan Mohamad, 21000 Kuala Terengganu, Terengganu	+60199802805
 Dusun Buku	52559	44750	137	57	0	Lot, Kuala Ibai, 604, Lorong Tok Payung, 20400	+60179605200
 Frozen Food Pasar Bukit Besar	31493	41347	211	57	0	6 Jalan Pasir Panjang, Bukit Besar, 21100	+60199609591
 Frozen Food Pasar Bukit Besar	32045	37706	211	57	0	6 Jalan Pasir Panjang, Bukit Besar, 21100	+60199609591
@@ -3657,7 +3657,7 @@ CKJ Autopart	51655	51705	61	55	0	JLN UNDANG KG TOK DIR, Kuala Ibai, 21070	+60138
 Calla Lilly Organic Spa	27875	16896	23	55	0	16 Jalan Sultan Ismail, Kuala Terengganu, 20100	+601129239000
 Coffee a minute	57349	57823	10	55	0	130 A kg pengkalan rajawali chendering, Cenering, 21080	+60145123032
 Coway Kuala Terengganu	25889	26358	12	55	0	Lot PT4191 Muara Selatan, 20000 Kuala Terengganu, Terengganu, Cabang Tiga	+60173970232
-Coway Terengganu - Trusted Agent	33718	17408	12	55	0	Coway Terengganu By Zahidah, Jalan Pejabat, 20000 Kuala Terengganu, Terengganu	+60194545510
+Coway Terengganu - Trusted Agent	33718	17408	12	0	0	Coway Terengganu By Zahidah, Jalan Pejabat, 20000 Kuala Terengganu, Terengganu	+60194545510
 D'Ganu Steamboat and Cafe	24581	13424	2	55	0	Unnamed Road, Kuala Terengganu, 20100	+601110993349
 DIY Accessories Malaysia	23216	28713	105	55	0	LOT 1485, JALAN PADANG HILIRAN, CHABANG TIGA, 21110 KUALA TERENGGANU, Cabang Tiga	+6096222059
 Dina Fried Chicken - Kuala Terengganu	48992	41138	2	55	0	4115 Jalan Haji Abdul Rahman Limbong, Batu Buruk, 20400	+60148462157
@@ -3673,7 +3673,7 @@ Hin Huat Auto Spares	26254	22963	87	55	0	Unit 5 & 6, Tingkat Bawah, Bistari Cent
 Ikan Bakar Duyung Kitee	24638	13054	3	55	0	Jeti Pulau Duyong, Jalan Balik Bukit, 20300 Kuala Terengganu, Terengganu, 21300	+60139194492
 Iman Care	35242	16038	98	55	0	TINGKAT 1 LOT 60263-13-1, DATARAN ALAMANDA, Jalan Sultan Sulaiman, Kuala Terengganu, 20000	+60164334702
 Infinity KT Mobile Shah Bandar Kuala Terengganu	33461	14135	6	55	0	90 Jalan Petani, Kuala Terengganu, 20000	+60143333994
-Irfan Ismail Takaful Consultant Terengganu	37250	18075	270	55	0	Prudential, 3820 Jalan Sultan Sulaiman, Kuala Terengganu, 20000	+60148464407
+Irfan Ismail Takaful Consultant Terengganu	37250	18075	270	0	0	Prudential, 3820 Jalan Sultan Sulaiman, Kuala Terengganu, 20000	+60148464407
 JPKK Kampung Bukit Jenal	33007	45184	6	55	0	Taman Bukit Bayas Indah, Batu Buruk, 21100	+60199051546
 Jala Mas Cafe, Hotel Grand Continental, K.Terengganu	37842	13769	10	0	0	Kuala Terengganu	
 Kay Tee Dialisis	45681	27484	381	55	0	890-A, Jalan Pantai Batu Buruk, 20400	+60199233794
@@ -3816,7 +3816,7 @@ Big Apple Donuts & Coffee	24638	31873	126	53	0	F16&F17, Lot PT 1485, Jalan Padan
 Biro Pengaduan Awam Terangganu	29638	15527	133	53	0	Wisma MAIDAM, Tingkat 2, Jalan Banggol, Kuala Terengganu, 20100	+6096238135
 CaribbeanVape2	28541	15780	45	53	0	29 Jalan Kampung Tiong Wisma, Kuala Terengganu, 20100	+60186637662
 Cop Getah Murah	31715	16058	420	53	0	79 Jalan Tok Lam, Kuala Terengganu, 20200	+60135713909
-Coway Kuala Ibai-agent coway ciklisa	51842	53695	12	53	0	Jalan Sultan Mahmud, Kampung Tok Adis, 21000 Kuala Terengganu, Terengganu, Kuala Ibai	+60174550949
+Coway Kuala Ibai-agent coway ciklisa	51842	53695	12	0	0	Jalan Sultan Mahmud, Kampung Tok Adis, 21000 Kuala Terengganu, Terengganu, Kuala Ibai	+60174550949
 Delova Beach Homestay, Pantai Batu Buruk, Kuala Terengganu	44475	24884	70	53	0	881 Jalan Haji Busu, Batu Buruk, 20400	+60139033180
 Dewan Gemilang SMK Sultan Sulaiman	18653	20547	387	0	0	Losong	
 Dhuha Homestay	32904	53174	1	53	0	tok molor, 4012, KAMPUNG SEBERANG BAROH, Bukit Besar, 21100	+60179067577
@@ -3905,7 +3905,7 @@ Merich Empire HQ	36079	17327	96	52	0	Pt5130 tingkat bawah dataran emas, Jalan Su
 Murah Jimat RM2	5222	12307	31	52	0	PT22056K Rumah Kedai Tebauk, Kuala Nerus, 21200	+60199202577
 Murohboh Exclusive Batik	18790	38517	239	52	0	1158-G, Cabang Tiga, 20050	+60145219284
 Nasib Perabot Pasir Panjang	31163	42121	86	52	0	Lot 1688, Jalan Pasir Panjang, Bukit Besar, 21100	+60129493125
-Nissan Sales Terengganu Shafiq K	31083	29729	61	52	0	1 Jalan Bukit Kecil, Cabang Tiga, 21100	+60126330236
+Nissan Sales Terengganu Shafiq K	31083	29729	61	0	0	1 Jalan Bukit Kecil, Cabang Tiga, 21100	+60126330236
 Pejabat Haluan Cawangan Terengganu	36369	30940	98	52	0	Jalan Panji Alam, Kuala Terengganu, 21100	+6096221090
 Posstore - Chabang Tiga Terengganu	20099	31267	244	52	0	89 Jalan Tok KU, Cabang Tiga, 20050	+601117960978
 Pure Water House Service Centre	32529	14784	45	52	0	77 Jalan Sultan Sulaiman, Kuala Terengganu, 20100	+6096262793
@@ -3920,7 +3920,7 @@ Syeikh Kambing Bakar	20360	25739	2	52	0	39 E Kampung Losong Haji Mamat, Cabang T
 T'Tamu Homestay	27539	15039	70	52	0	155 Jalan Kampung Cina, Kuala Terengganu, 20100	+60139203359
 Umar Gym Kuala Ibai	49652	53603	49	52	0	PT1488, TINGKAT 1, Kuala Ibai, 20400	+60197234589
 Wanisma Craft And Trading	34229	12745	236	52	0	32 Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+60199837910
-Yazid Agent Great Eastern Takaful Terengganu	34616	17391	270	52	0	1107H - TINGKAT, 2, Jalan Pejabat, Kuala Terengganu, 20200	+60145317195
+Yazid Agent Great Eastern Takaful Terengganu	34616	17391	270	0	0	1107H - TINGKAT, 2, Jalan Pejabat, Kuala Terengganu, 20200	+60145317195
 Zaid Enterprise	28774	15880	239	52	0	20100 Lot 12, Kompleks KG. Tiong Jln. KG. Tiong,20100 Kuala Terengganu Terengganu	+6096226666
 Zehra collection	34355	22623	323	52	0	KEDAI PASAR PAYANG BSS 69 & BSS 198, Kuala Terengganu	+60142802016
 andalus safran	39480	16664	55	52	0	4006-G, PERKEDAIAN LADANG TOK PELAM, JALAN SULTAN ZAINAL ABIDIN KUALA TERENGGANU, 20000	+60174842070

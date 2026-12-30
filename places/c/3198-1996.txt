@@ -108,7 +108,7 @@ Gen Master Manufacturing	53765	43544	124	97	1	Plot 30, Jalan Gopeng, Mukim, Sung
 Good Therapy Centre	21101	31211	284	97	0	Lot E-11, Medan Botani, Pusat Komersial Botani Village, Medan Botani 1A, Ipoh, 31350	+60127021084
 Guan How Superbike X Ipoh	32512	12860	134	97	1	No 51, 53&55, Jalan Pulai Hartamas 1, Ipoh, 31300	+60124807355
 Jim Optical	28427	6588	258	97	1	6 Persiaran Rapat Baru 20, Ipoh, 31350	+60165510198
-Kedai Kopi Mai Sechewen	42034	27628	2	97	1	Jln Sultan Nazrin Shah, Simpang Pulai, 30250	+60137983152
+Kedai Kopi Mai Sechewen	42034	27628	2	97	0	Jln Sultan Nazrin Shah, Simpang Pulai, 30250	+60137983152
 Klinik JERRY	37006	24964	34	97	1	27 Persiaran Sengat Baru 24, Simpang Pulai, 31300	+6053572766
 Klinik JERRY	37705	20566	34	97	1	27 Persiaran Sengat Baru 24, Simpang Pulai, 31300	+6053572766
 Masjid Jamil Al-Kholidi	36432	17358	36	97	0	Kampung Sengat, Sungai Raia, Kampung Kepayang, Simpang Pulai, 31300	+60388864000
@@ -148,7 +148,7 @@ EFM Mini Rest House	50318	688	1	96	1	31350 Ipoh, Perak, Majlis Bandaraya Ipoh	+6
 Fairview International School	31078	11150	50	96	0	Hala, Jalan Lapangan Suria, Ipoh, 31350	+6053136888
 Farm Fresh Milk Perak	58464	52323	360	96	1	No 44 Block A Pusat Pemunggah Barangan Segar RTC, Sungai Raya, 31600	+60132224758
 First Hair Saloon	580	9975	111	96	1	38, Jalan Pengkalan Putra 1, Ipoh, 31650	+60135222004
-Fun Optometrist	28637	13534	258	96	1	28 Tingkat Taman Ipoh 12, 31400	+60135074074
+Fun Optometrist	28637	13534	258	0	0	28 Tingkat Taman Ipoh 12, 31400	+60135074074
 Grace Methodist Church	1837	1985	145	96	1	Lebuh Shatin 6, Ipoh, 31650	+6053213518
 Hospital Seri Botani	23016	30582	275	96	0	3, Dataran Botani 2, Ipoh, 31350	+6052262777
 I lab optic	27579	14409	258	96	1	27, Lebuh Lapangan Siber 1, Ipoh, 31350	+60165533814
@@ -211,7 +211,7 @@ Galeri Graha Warisan	2611	8304	239	94	1	1 Jalan Sri Ampang, Ipoh, 31350	+6013272
 Greatwall Cafe Botani	23563	21492	2	94	1	12, Jalan Palma A/2, Ipoh, 31350	+60102086288
 Guan Ho Tyres & Auto Services	2901	1649	104	94	1	No46, Jalan Pasir Putih, Ipoh, 31650	+601164163650
 HPY Hotel	41363	24752	1	94	1	12, Jalan PPSP 5, Pusat Perdagangan Simpang Pulai Simpang Pulai, 31300	+6052151633
-Happy Owl Cafe	35868	18186	28	94	1	Jln Sultan Nazrin Shah, Simpang Pulai, 30250	+60105651691
+Happy Owl Cafe	35868	18186	28	94	0	Jln Sultan Nazrin Shah, Simpang Pulai, 30250	+60105651691
 Hartamas Animal Medical Centre	25394	11269	282	94	1	10, Laluan Lpg. Siber 1, Ipoh, 31350	+60174880891
 Isuzu Ipoh	30424	6673	61	94	1	Lot 101666 Jalan Raja Dr. Nazrin Shah, Ipoh, 31350	+60182668021
 Jubaoyan 聚宝岩泰国佛寺 ปัญจะมะกะคัมภีระธัมโม	33371	28836	257	94	1	Jalan Lahat, Simpang Pulai, Kampung Kepayang (beside SHELL), 31300	+60123657560
@@ -227,7 +227,7 @@ Picoli Sdn Bhd	27204	14856	597	94	1	Lebuh Lapangan Siber 1, Ipoh, 31350	+6012326
 Poliklinik Taqwa	40470	27774	159	94	1	Poliklinik Taqwa Simpang Pulai 47, Jalan PBC 1, Pusat Perniagaan Pulai Simpang Pulai, 31300	+6053576243
 Poliklinik dan Surgeri Perdana	56018	51371	188	94	1	NO 41, JALAN MEWAH 1, Sungai Raya, 31600	+60172091893
 Public Bank Berhad	37984	20895	178	94	0	39, Persiaran Sengat Baru 2, Simpang Pulai, 31300	+6053575360
-Puspakom Gopeng	51535	57005	61	94	1	Persiaran Industri Gopeng, Kawasan Perindustrian Gopeng, Sungai Raya, 31350	+6053577145
+Puspakom Gopeng	51535	57005	61	94	0	Persiaran Industri Gopeng, Kawasan Perindustrian Gopeng, Sungai Raya, 31350	+6053577145
 Remembrance Cafe	22181	10736	28	94	0	9 Lapangan Perdana 38, Ipoh, 31650	+601131739675
 Restoran Ah Loi	586	7722	11	94	1	125, Jalan Pengkalan Barat, Ipoh, 31650	+60175818912
 Restoran Ang Huat	24564	9101	2	94	1	13, Laluan Lapangan Permata 2, Ipoh, 31350	+60193667164
@@ -250,7 +250,7 @@ Wing Woh Hing 永和興佛具有限公司	28416	5710	337	94	1	57 Medan Lagenda 1
 ZAFDESIGN:Auto Restyle Studio	27801	16999	149	94	1	Simpang Pulai, Ipoh, 31300	+60195428090
 Zantat Sdn Bhd	60211	26320	124	94	1	Ipoh, 31300	+6053571853
 小菜馆	29894	7360	11	94	1	53 Medan Soon Choon 1, Ipoh, 31350	
-新顺敏小炒饭店	5433	2618	11	94	1	22-1 Jalan Bunga Raya 5, Ipoh, 36150	+60165188797
+新顺敏小炒饭店	5433	2618	11	94	0	22-1 Jalan Bunga Raya 5, Ipoh, 36150	+60165188797
 艺科坊 Ms. T Artclass	22875	27794	287	94	0	4A Bougainvillea A/3, Ipoh, 31350	+60109670522
 金苹果安老院	7441	22797	188	94	1	5 Hala Pegoh 5, Ipoh, 31500	+601126282313
 陈记肉骨茶	29815	7191	2	94	1	51 Medan Soon Choon 1, Ipoh, 31350	+60166680046
@@ -334,7 +334,7 @@ GS Auto Parts Hao	22038	27937	150	91	1	7，Jalan, Bougainvillea A/1, Ipoh, 31350
 Hooray Seafood Soon Choon	27698	5508	95	91	1	41, Persiaran Rapat Baru 1, Ipoh, 31350	+60165582304
 Jofa Auto Care Gopeng	55801	50834	104	91	1	JALAN MEWAH 1, Sungai Raya, 31600	+60164325012
 Kai Auto Electrical Services	27971	17050	45	91	1	49, Jalan Lapangan Siber 10, Ipoh, 31350	+60168782466
-Kambing Bakar & Nasi Lemak Aroma	42370	28423	186	91	1	5A, Tingkat 1,Kedai Desa, Kg Raja, Simpang Pulai, 39010	+60135123805
+Kambing Bakar & Nasi Lemak Aroma	42370	28423	186	91	0	5A, Tingkat 1,Kedai Desa, Kg Raja, Simpang Pulai, 39010	+60135123805
 Masjid Kg Teluk Memali Seri Bougainvillea	21987	27379	36	91	0	Ipoh, 31350	
 NEXUST Enterprise	22812	27999	426	91	1	10a, Jalan Bougainvillea A/3, Ipoh, 31350	+601133734054
 Nasi Kandar Padang Kota	60029	53163	60	91	0	Lot No. R-01, Agromall, Pust Transf Luar Bandar(RTC Kawasan Perindustrian Gopeng 2, Sungai Raya, 31600	+6053577254
@@ -390,7 +390,7 @@ Yeob Kopi Ais Ipoh	38365	21198	10	90	1	Persiaran Sengat Baru 2, Simpang Pulai, 3
 四面佛洞	54926	42778	257	90	0	Sungai Raya, 31610	+60165320285
 富丽古申有限公司 Fu Lai Cushion Sdn Bhd	2093	2807	150	90	1	84 Jalan Pasir Puteh, Ipoh, 31650	+60124519581
 常滿樓海鮮飯店	37791	19646	2	90	1	8 Persiaran Sengat Baru 2, Simpang Pulai, 31300	
-文龍小炒	9386	10998	2	90	1	10a Lorong Kledang Utara 4, Ipoh, 31450	+60183588311
+文龍小炒	9386	10998	2	0	0	10a Lorong Kledang Utara 4, Ipoh, 31450	+60183588311
 昌盛隆白咖啡	37871	20744	10	90	1	Taman Bersatu Simpang Pulai	+60165458794
 玩美舞花肉 Gardern	27363	4685	475	90	1	3 Persiaran Rapat Baru 1, Ipoh, 31350	+601157768155
 翠林城雜飯專賣店 Restoran Bandar Seri Botani	28364	15090	44	90	1	20, Jalan Lapangan Siber 6, Ipoh, 31350	+601161500798
@@ -409,7 +409,7 @@ Kafe Santai-Santai	22772	28266	28	89	1	16 Bougainvillea A/3, Ipoh, 31350	+601686
 Kg Ulu Geroh Gopeng	32761	34200	64	89	0	Kg Ulu Geroh Gopeng, Sungai Raya, 31600	
 Klinik Desa Simpang Pulai	41591	26230	188	89	1	Jalan Gopeng, Simpang Pulai	+6053667300
 Klinik Dr. Care	22858	27970	460	89	1	8, Jalan Bougainvillea A/3, Ipoh, 31350	+601126480168
-Kolam Pancing Atok	29838	55367	334	89	1	Jalan 6A, Kampung Tersusun Batu 5, Gopeng, 31610	+601137838101
+Kolam Pancing Atok	29838	55367	334	89	0	Jalan 6A, Kampung Tersusun Batu 5, Gopeng, 31610	+601137838101
 Kolam Pancing Mix	18654	14390	334	89	1	22, Lapangan Perdana 10, Ipoh, 31350	+601120511577
 Kopitiam Double Nine	23438	20671	147	89	1	38, Jalan Palma A/2, Ipoh, 31350	+60125115005
 Lestari Cinta Studio Ipoh	41108	25053	72	89	1	26 & 28, Jalan PPSP 1 Pusat Perdagangan Simpang Pulai, 31300	+60105068366
@@ -488,7 +488,7 @@ HH Kek and Kopi	29968	11665	10	87	1	30, Jalan Lapangan Suria, Ipoh, 31350	+60103
 Jusinn Homestay	26362	4372	1	87	1	No. 22, Jalan Rapat Baru, Medan Lapangan Legenda, Ipoh, 31350	+60172001861
 Kantan Hair Studio	23415	21555	111	87	1	9, Jalan Palma A/2, Ipoh, 31350	+601161536884
 Kedai Kitab Sunnah-Hadi Akmal	27511	13893	90	87	1	16 Lebuh Lapangan Siber 2, Ipoh, 31350	+60124543696
-Kelapa Lelehhhh KampoR Original	24564	4095	167	87	1	Jalan iskandar 31900 kampar, Ipoh, 31350	+601113006720
+Kelapa Lelehhhh KampoR Original	24564	4095	167	87	0	Jalan iskandar 31900 kampar, Ipoh, 31350	+601113006720
 Laman Zulfaqar	18607	38418	101	87	1	Lot 42036, Jalan Haji Mohd Noor, Kg Changkat Larang, Ipoh, 31500	+60195793660
 MySpec Optical	36551	25150	258	87	1	55 Persiaran Sengat Baru 24, Simpang Pulai, 31300	+60162986618
 Pusat Dialisis SJ Ipoh	30117	7658	381	87	1	35, Medan Soon Choon 1, Ipoh, 31350	+60125301876
@@ -607,7 +607,7 @@ SK Pengkalan	8668	25121	50	84	0	SK Pengkalan, 31500 Lahat, Lahat, Ipoh	+60532268
 Seri Botani Presbyterian Church	23711	20698	145	84	1	37, Jalan Palma A/3, Seri Palma, Bandar Seri Botani, 31350 Ipoh, 31300	
 Shah Street Garage	9796	11200	150	84	1	69 Laluan Lapangan Perdana 1, Ipoh, 31650	+60109567130
 Shiha Cendol and Laksa	5796	22036	147	84	1	Hala Pegoh 7, Ipoh, 31650	+601124177655
-Sjkc Gunong Hijau Pusing	6849	1057	40	84	1	Sjkc  Gunong  Hijau  , 31550 Pusing  Perak, Belanja	
+Sjkc Gunong Hijau Pusing	6849	1057	40	84	0	Sjkc  Gunong  Hijau  , 31550 Pusing  Perak, Belanja	
 Surau An-Nur Taman Muda	35982	27809	36	84	0	Surau An-Nur, Lot310911, Simpang Pulai, 31300	
 Taucu Opah Nur	36630	37192	13	84	1	Lot 15156, Jalan Gagah, KG Serdang Permai, Sungai Raya, 31300	+60125994913
 Terminal Aman Jaya Meru	58367	49736	8	84	1	Sungai Raya	
@@ -716,7 +716,7 @@ M Q Beauty Salon(美容屋)	671	7004	224	80	1	83A JALAN PENGKALAN BARAT TAMAN KA
 McCafé	57355	53917	10	80	0	Lot PT 6651 [H.S (D) 191423] Persiaran RTC, 31600 Gopeng, Perak	
 McDonald's	57355	53917	32	80	0	Lot PT 6651 [H.S (D) 191423] Persiaran RTC, 31600 Gopeng, Perak	
 PIZZA HUT DELIVERY BHP BDR SERI BOTANI	22835	27351	47	80	0	BHP Bandar Seri Botani, No Pt 18998, Mukim Sg Raya, Jalan Seri Botani Utama, Bdr Seri Botani, 31350 Ipoh, Perak	
-RHB Group	45078	34181	178	80	1	81 Jalan Perak 15, Kampar, 31900	+60392068118
+RHB Group	45078	34181	178	0	0	81 Jalan Perak 15, Kampar, 31900	+60392068118
 SK Kampung Seri Rahmat	5063	47652	50	80	1	No. 1, Jalan Changkat Larang, Kampung Seri Rahmat, Sungai Terap, 31500	+6053665516
 Stesen Minyak Usaha Majumewah	39173	21086	41	80	1	Simpang Pulai, 31300	
 Surau An-Naim	1279	32197	36	80	1	Persiaran Perdana 3, Ipoh, 31500	
@@ -732,7 +732,7 @@ Al Barru Chemical Sdn. Bhd.	26112	2613	303	79	1	5 Hala Rapat Baru 22, Ipoh, 3135
 Amaron Jun Battery Enterprise	28262	16237	87	79	1	36, Jalan Lapangan Siber 9, Ipoh, 31350	+601161524607
 Choong Home Mart / Plastic storage	9676	16593	71	79	1	117 Jalan Pengkalan Indah 2, Ipoh, 31500	+60125077529
 DHL Express Malaysia	3100	18321	244	79	1	72 Laluan Pengkalan Timur 1, Ipoh, 31650	+60122884376
-DW Products Manufacturer M Sdn. Bhd.	2378	17441	6	79	0	3b Laluan Tawas Damai 2, Ipoh, 30010	+60172046339
+DW Products Manufacturer M Sdn. Bhd.	2378	17441	6	0	0	3b Laluan Tawas Damai 2, Ipoh, 30010	+60172046339
 Early Childhood Daycare Center	22129	17192	50	79	1	20 Margosa A/8, Ipoh, 31350	+60164123617
 GPC Seri Botani Ipoh	30355	10983	45	79	0	https://maps.google.com/?q=4.542559,101.109154, Ipoh, 31350	+60125930744
 Gemboi Kitchen	35617	53003	28	79	0	Taman Raia Kemasek, Jalan Gopeng, Sungai Raya, 31610	+601158967976
@@ -983,7 +983,7 @@ Prikthai Tomyam	18010	20208	3	76	0	Margosa B/13, Ipoh, 31350
 Pro Route77 Auto Spa	28393	13908	274	76	1	54 Jalan Lapangan Siber 1, Ipoh, 31350	+60125052920
 Pusat Terapi ALHEKMAH	17982	12761	172	76	1	32, Lapangan Perdana 11, Ipoh, 31350	+60185793358
 Ruang Inovasi	37244	19062	73	76	1	718 Jalan Gopeng Chandan Desa, Simpang Pulai, 31300	+60147539470
-Saji Perak Sdn. Bhd	54038	51139	241	76	1	Unnamed Road, Sungai Raya, 31350	+6053542234
+Saji Perak Sdn. Bhd	54038	51139	241	76	0	Unnamed Road, Sungai Raya, 31350	+6053542234
 Satay Wak Rose	29172	1282	16	76	1	Gerai Sam Poh Tong, No33, Jln Sultan Nazrin Shah, Ipoh, 31350	+60183862021
 Siew Foong Transport and Trading	29889	34089	4	76	1	Lot 202191, 3150, Kg. Baru Simpang Pulai, 31350	+601116368257
 Surau AgroMall	60245	52631	36	76	0	AgroMall Rural Tranformation Center, Sungai Raya, 31600	
@@ -1024,7 +1024,7 @@ Tehki Food Manufacturing Sdn Bhd	62571	55056	138	75	1	No. 8 & 10, Jalan Teknolog
 Tok Misai	21486	11520	135	75	1	11, Lapangan Perdana 19, Ipoh, 31350	+60167067394
 ViQ Apparel	21208	7990	372	75	1	22, Persiaran Industri Rapat 2, Ipoh, 31350	+6052380728
 Warung Singgah Selalu	53992	47628	16	75	0	Tepi Simpang Jalan Nak Ke, Sungai Raya	
-Affeenne Textile & Fashion	59221	52983	124	74	1	29 Medan Gopeng, Ipoh, 31350	+6053111786
+Affeenne Textile & Fashion	59221	52983	124	74	0	29 Medan Gopeng, Ipoh, 31350	+6053111786
 Amani Travel Perak	38354	52244	59	74	1	31A LALUAN INDAH 1, TAMAN RAIA INDAH KG KEPAYANG, Sungai Raya, 31300	+601155522113
 An Agro Project Sdn. Bhd.	2542	7505	101	74	0	11 Jalan Pengkalan 7, Ipoh, 31650	
 Biu J Homestay Ipoh	19695	28224	70	74	1	15, Bougainvillea B/6, Ipoh, 31350	+60187814415
@@ -1138,7 +1138,7 @@ Belle Flowie Florist	17988	13116	73	71	1	31, Jalan Lapangan Perdana 1, Ipoh, 316
 Bethany Church Malaysia Ipoh	5535	25533	145	71	1	Ipoh Malaysia	
 Boonbak Emina Ipoh 文墨安美娜康护中心	30572	7752	314	71	1	Lot 14625s, Jalan Sultan Nazrin Shah (Jalan Gopeng), Ipoh, Malaysia, 31350	
 Burger TMJ	2548	6805	203	71	1	51, Jalan Pegoh, Ipoh, 31650	+60146573997
-City Ipoh Driving Academy	34491	28597	296	71	0	Global City Driving Academy Sdn Bhd, 1 Jalan Anjung 1, Chemor, 31200	+60193551910
+City Ipoh Driving Academy	34491	28597	296	0	0	Global City Driving Academy Sdn Bhd, 1 Jalan Anjung 1, Chemor, 31200	+60193551910
 DTC Botani IPOH	23381	21325	287	71	1	Jalan Palma A/2, Ipoh	+60108424909
 Dewan Kg. Serdang Permai, Simpang Pulai	40829	29870	277	71	0	8 Hala Pulai Jaya 1, Sungai Raya, 31300	
 Eco Park 2	16583	29276	27	71	0	Seri Teratai, Ipoh	
@@ -1200,7 +1200,7 @@ Uncle Nasi Lemak Uncle	27722	15299	45	70	1	Pusat Makanan Botani Enam Enam 66, 2 
 Warung Umi	35783	29246	16	70	1	2, Persiaran Pulai Baru 2, Simpang Pulai, 31300	+601126784462
 Weng Soon Paint Spraying	26402	916	26	70	1	21, Hala Rapat Baru 19, Kawasan Perindustrian, Off, Jalan Gopeng, Ipoh, 31500	+60125809269
 新順源民宿 Soon Yun HomeStay	27170	6908	1	70	1	58 Persiaran Rapat Baru 16, Ipoh, 31350	+60195722898
-聚香圆肉骨茶	27016	14505	6	70	0	50 Lorong Kledang Utara 8, Ipoh, 31450	+60197647726
+聚香圆肉骨茶	27016	14505	6	0	0	50 Lorong Kledang Utara 8, Ipoh, 31450	+60197647726
 迷味煮炒	30811	10474	2	70	1	No.48 (Ground Floor), Jalan Lapangan Suria, Medan Lapangan Suria, Ipoh, 31650	+60167667688
 Ban Soon Hup Kee Medical Hall	904	6048	281	69	0	65, Jalan Pengkalan Barat, Ipoh, 31650	+60125172891
 He Sheng Thyme Restaurant	26640	15711	2	69	0	95 Lebuh Lapangan Siber 1, Ipoh, 31350	+60165338565
@@ -1289,7 +1289,7 @@ Butik DH andaman	26021	4626	302	66	0	No. 59, Persiaran Sengat Baru 2, 05-357 335
 CK Optometry	455	8341	258	66	0	149 & 151, Jalan Pengkalan Barat, Ipoh, 31650	+6053211300
 Car Me Car Ze	5944	26155	87	66	0	9, Persiaran Zarib 1, Ipoh, 31500	+60164735321
 Chloe Wellness Centre	27335	14724	23	66	0	47a Jalan Lapangan Siber 1, Ipoh, 31350	+60173727334
-Coway Ipoh Authorized Agent - Nurul	24576	0	359	66	0	9 Jalan Jambu, Ipoh, 31400	+60103385360
+Coway Ipoh Authorized Agent - Nurul	24576	0	359	0	0	9 Jalan Jambu, Ipoh, 31400	+60103385360
 F1 Snooker	7133	17120	308	66	0	THT 1, 2, Jalan Pengkalan Indah 2, Ipoh, 31650	+6053217901
 Hair Room Signature	27312	14155	111	66	0	26, Lebuh Lapangan Siber 2, Ipoh, 31350	+60163885054
 I Smart Outdoor Equestrian	35111	17201	922	66	0	No.1 Jln. Hj. Buyong Bodeen(Depan Shell Spg Pulai), Simpang Pulai, 31350	+601115062876
@@ -1327,7 +1327,7 @@ Prinsip Mutiara Trading M Sdn Bhd	19848	17558	45	65	0	73a Jalan Lapangan Raya 2,
 Restoran Samwell	7429	19569	2	65	0	19, Persiaran Pengkalan Ria 5, Medan Pengkalan Perdana, Ipoh, 31650	+6053235869
 SK Magic Simpang Pulai	39810	22906	12	65	0	8 Persiaran Sengat Baru 2, Simpang Pulai, 31300	+60175993969
 Song Choon Pasar Malam	27971	6871	252	65	0	Ipoh	
-Usahawan Lori & Trak Perak	33342	11584	383	65	0	Lot 181641, Lebuh Perusahaan Klebang 9, Kawasan Perindustrian IGB, 31200 Chemor, Ipoh Perak	+60175422295
+Usahawan Lori & Trak Perak	33342	11584	383	0	0	Lot 181641, Lebuh Perusahaan Klebang 9, Kawasan Perindustrian IGB, 31200 Chemor, Ipoh Perak	+60175422295
 Weng Heng Electrical Enterprise	37597	20435	150	65	0	21, Persiaran Sengat Baru 2, Simpang Pulai, 31300	+60165264332
 Western Food Village	36801	25095	13	65	0	35 Persiaran Sengat Baru, Simpang Pulai, 31300	+60185772677
 华安烧猎 Wa onn roasted duck	27722	15299	2	65	0	Pinji Centre Point Restaurant, 1 Jalan Foo Eng Lin, Ipoh, 31650	+60197688749
@@ -1394,7 +1394,7 @@ Jacqie Wellness	5563	2691	525	62	0	20, Jalan Bunga Raya 5, Ipoh, 31650	+60124059
 Jom Dim Sum Malaysia	26356	1955	329	62	0	Hala Rapat Baru 21, kawasan perindustrian ringan Kinta Jaya, Ipoh, 31350	+60162766535
 Luna Blues Nailstry	30361	7988	214	62	0	17, Medan Soon Choon 1, Ipoh, 31350	+601161551105
 Oligasi Fashion	59187	57249	239	62	0	No 25, Jalan Teknologi 1, Sungai Raya, 31600	+60185755767
-Proton Sales Ipoh - Nas	31681	8895	61	62	0	Warna Bestari Sdn Bhd, Lot 227928 Jalan Sultan Nazrin Shah, Ipoh, 31350	+601154035425
+Proton Sales Ipoh - Nas	31681	8895	61	0	0	Warna Bestari Sdn Bhd, Lot 227928 Jalan Sultan Nazrin Shah, Ipoh, 31350	+601154035425
 Senzio Casa Furniture	1882	3497	86	62	0	20&20A&20B, 22&22A,24&24A, JALAN PENGKALAN PUTRA 1, PUSAT PERNIAGAAN PENGKALAN PUTRA, (MANHATTAN BUSINESS CENTRE), Ipoh, 31650	+6053204275
 Shima Stationery And Photocopy Centre	461	8073	194	62	0	141 Jalan Pengkalan Barat, Ipoh, 31650	+60135891772
 Sri Cahaya Enterprise	4005	7099	301	62	0	87A, Jalan Pegoh, Ipoh, 31650	+60125889886
@@ -1567,7 +1567,7 @@ Restoran Good Taste Corner	40282	25830	11	56	0	27, Pesiaran Simpang Pulai 2, 313
 Restoran Hao Lucky	27858	7711	10	56	0	18, Persiaran Rapat Baru 20B, Ipoh, 31350	+60125183918
 Restoran Nasi Kandar Rahmat	5723	26232	60	56	0	1, Taman Pinji Mewah, Ipoh, 31500	+60165159071
 Romance Decor and Supply	20827	11530	431	56	0	55, Lapangan Perdana 19, Ipoh, 31350	+60166808515
-S Ravi Plastic Sdn Bhd	20667	9554	632	56	0	No.63A, Laluan Industri 4, \nKawasan Perindustrian Siputeh., Ipoh, 31560	+60125025013
+S Ravi Plastic Sdn Bhd	20667	9554	632	0	0	No.63A, Laluan Industri 4, \nKawasan Perindustrian Siputeh., Ipoh, 31560	+60125025013
 SPPK 早市路边摊	3072	8021	135	56	0	2 Persiaran Pegoh, Ipoh, 31650	+60165366073
 Saujana Frozen Food	63579	54387	55	56	0	17, Persiaran Teknologi, Sungai Raya, 31600	+60128989965
 Season Concept	10245	10669	463	56	0	10 Laluan Lapangan Perdana 6, Ipoh, 31650	+60165031129
@@ -1583,7 +1583,7 @@ De'Xandra Stokis Kampar	58862	57540	305	55	0	19b Lorong Gopeng 1, Teja, 31600	+6
 GG Esport Center	25201	11073	109	55	0	24A Laluan Lapangan Siber 1, Ipoh, 31350	+60109469116
 GM Decor Trading	53788	43545	430	55	0	Plot 30 Kilang Jalan Gopeng, Tungzen Industrial Park, Mukim Sungai Raia Kampung Kepayang, Sungai Raya, 31300	+60164112346
 Grhp32 崑崙喇叭香饼	21891	8328	32	55	0	14 Persiaran Industri Rapat 1, Ipoh, 31350	+6053127128
-Itech Os Solution Malaysia	26590	7601	259	55	0	2 Jalan Tawas Baru 13, Ipoh, 30010	+601152133777
+Itech Os Solution Malaysia	26590	7601	259	0	0	2 Jalan Tawas Baru 13, Ipoh, 30010	+601152133777
 J & Y Beauty Care	26538	15280	224	55	0	84A, Lebuh Lapangan Siber 2, Ipoh, 31350	+60125689098
 Kafe D Panorama	13926	12891	2	55	0	No. 30 Lebuh, Laluan Lapangan Perdana 2, Ipoh, 31650	+60179745560
 Kah Ngai Foto Studio	36801	25095	45	55	0	73, PERSIARAN SENGAT BARU 2, TAMAN BERSATU,SPG PULAI, Simpang Pulai, 31300	+6053573546

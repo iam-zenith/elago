@@ -30,7 +30,7 @@ Masjid An Nur	37524	46141	36	95	1	93, Jalan Sena 4, Jabi, 06400
 Masjid Bukit Tembaga	58106	12934	36	95	1	Bukit Tembaga, Padang Temak	
 Mr DIY	52576	37512	38	95	1	Sena Central, LOT NO. 5,32 & 33, SENA CENTRAL, JALAN, Gajah Mati, 06400	+60389611338
 Nasi Tomato Pokok Sena	45756	44382	2	95	1	Jabi, 06400	+60134080983
-Sekolah Kebangsaan Bukit Hijau	13795	12697	40	95	1	K355, Kampung Derang, 06200	+6047823462
+Sekolah Kebangsaan Bukit Hijau	13795	12697	40	95	0	K355, Kampung Derang, 06200	+6047823462
 Suria Jerai Electrical	52952	37770	611	95	0	NO 12,13, Jalan Sena Sentral 1 Kompleks Perniagaan Sena Sentral, Gajah Mati, 06400	+60124984969
 Tee Ceramics Sdn Bhd	15684	51083	430	95	0	1 Jalan Sena 1, Jabi, 06400	+60134893089
 Tee Ceramics Sdn Bhd	30367	45912	430	95	1	1 Jalan Sena 1, Jabi, 06400	+60134893089
@@ -150,7 +150,7 @@ Taman Bandar Sejahtera Pokok Sena	32176	55234	27	80	0	TAMAN BANDAR SEJAHTERA, Ja
 Esen Trading	36755	49310	71	79	0	11 Jalan Sena 1, Jabi, 06400	+60174836231
 Homestay Putri Pokok Sena	35936	50247	38	79	1	No 36, Jalan Puteri 2, Taman Puteri, Jabi, 06400	+60194564225
 Sekolah Kebangsaan Jabi	12424	51045	50	79	0	Jabi, 06400	+6047821340
-TEN TEN Sena Sentral	52844	37054	63	79	1	2 Jalan Kompleks Perniagaan Jelatek, Alor Setar, 05460	
+TEN TEN Sena Sentral	52844	37054	63	79	0	2 Jalan Kompleks Perniagaan Jelatek, Alor Setar, 05460	
 Ashraf Northern Pokok Sena	32045	46338	150	78	1	14&15, Susuran Angsana, Jabi, 06400	+60194564870
 Curtain Expert Pokok Sena Kedah	33211	47369	431	78	1	No. 204, Jalan Angsana 9, Taman Angsana, Jabi, 06400	+60195568787
 E3 Mart & Cafe Pokok Sena	41933	44795	28	78	0	No. 105-106, Main Road, 06400, Jabi	
@@ -270,7 +270,7 @@ Midtown at Bandar Sejahtera	36920	45950	243	62	0	1 Jalan Sena 1, Jabi, 06400	+60
 Sekolah Kebangsaan Pokok Sena	40169	44662	56	62	0	Jabi, 06400	
 Sk Magic Pokok Sena	44316	43648	12	62	0	No.33,Kompleks Perniagaan Sena Sentral, Kampung Panchor, Gajah Mati, 06400	+60134644529
 Unifi Pokok Sena	36579	45752	156	62	0	Batu 11 1/4 Jalan, Kampung Tualang, Jabi, 06400	+601131921448
-Coway Pokok Sena Authorized Agent - Syifaa	36301	46025	12	61	0	14 Jalan Sena 1, Jabi, 06400	+60199802805
+Coway Pokok Sena Authorized Agent - Syifaa	36301	46025	12	0	0	14 Jalan Sena 1, Jabi, 06400	+60199802805
 Farmasi Arif Medica	32108	46331	181	61	0	13, Susuran Angsana, Jabi, 06400	+6047821203
 G.h vision ent	32915	44613	45	61	0	NO 14 A,TINGKAT BAWAH, JALAN POKOK SENA, KOMPLEKS PERNIAGAAN SENA HARMONI,06400 POKOK SENA KEDAH, Jabi	+60195608944
 Kim Eng Motor Auto Supply	18852	49312	61	61	0	Batu 9 1/2, Mukim Jabi Pokok Sena, 06400, Pokok Sena, Kedah, Malaysia	+6047821243
@@ -282,7 +282,7 @@ Kampung Machang Kudung	34741	59704	64	60	0	Pokok Sena, 06350
 Masjid Kg Minangkabau	62782	28060	36	60	0	Jalan Kampung Minangkabau, Gajah Mati, 06400	
 Medi Klinik Rakyat Dr. Guna	43519	44949	88	60	0	386, Main Road, Pokok Sena, Kota Setar, Jabi, 06400	+6047822585
 回鱼塘· Back To The Pond	11417	52411	334	60	0	Lot 1769 Kampung Bendang,Mukim Jabi, 06400	+60109799918
-Coway Pokok Sena Authorized Agent - Syifaa	38655	48128	12	59	0	14 Jalan Sena 1, Jabi, 06400	+60199802805
+Coway Pokok Sena Authorized Agent - Syifaa	38655	48128	12	0	0	14 Jalan Sena 1, Jabi, 06400	+60199802805
 My Man Store	36920	45950	6	59	0	1 Jalan Sena 1, Jabi, 06400	+60142485848
 Pejabat Perkhidmatan Veterinar Daerah Pokok Sena	54521	48458	282	59	0	Jalan Naka, Gajah Mati, 06400	+6047825529
 Suria Epay Furniture - Isshaeramay	54454	55040	86	59	0	66 Jalan Sena 3, Jabi, 06400	+60167796734
@@ -302,7 +302,7 @@ Masjid Lama Kampung Bukit	10497	8439	36	57	0	Derang, 08400
 Raihan Optometrist	40687	45508	188	57	0	No3 komplek perniagaan sena sentral, Jabi	+601155099266
 Suasena at Bandar Puncak Sena	43286	34880	77	57	0	Jalan Panchor, Bandar Puncak Sena, Jabi, 06400	+60186609898
 Coway Pokok Sena	33177	46256	12	56	0	184 Jalan Angsana 8, Jabi, 06400	+60183889941
-Coway Pokok Sena - Agent Cik Da	37290	46441	359	56	0	Jalan Semarak 1, Taman Bandar Baru, 06400 Pokok Sena, Kedah, Jabi	+60173412377
+Coway Pokok Sena - Agent Cik Da	37290	46441	359	0	0	Jalan Semarak 1, Taman Bandar Baru, 06400 Pokok Sena, Kedah, Jabi	+60173412377
 GBH	44549	46640	23	56	0	NO36, TAMAN SENA, Jabi, 06400	+60176345336
 Haswan Muslim Food	33223	48251	55	56	0	184 Jalan Angsana 8, Jabi, 06400	+60124349598
 Inap Desa - MYSN Homestay	44486	42662	70	56	0	No1128, Lorong 3,Taman Desa Impian, Naka, Kedah, Jabi, 06400	+60135971138

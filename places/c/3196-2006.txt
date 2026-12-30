@@ -17,7 +17,7 @@ CIMB	64847	10249	328	95	1	22A, Jalan Menteri, Sungai Besar, 45300	+60362047788
 CelcomDigi Express Store Sungai Besar	65245	10643	156	95	1	6168c, Jalan Mahsuri, Sungai Besar, 45300	+60162059561
 Emerlyn Beauty Centre	62924	11081	224	95	1	No29a, Jalan Panchang Bedena, Sungai Besar, 45300	+60162565880
 Nam Tai Restaurant	65529	8931	10	95	1	1AB, Jalan Bunga Raya, Sungai Besar, 45300	+60186639221
-Poliklinik Koh	64034	11921	159	95	1	No. 4751, Jalan Sungai Limau, Sungai Besar, 45400	+60332246946
+Poliklinik Koh	64034	11921	159	95	0	No. 4751, Jalan Sungai Limau, Sungai Besar, 45400	+60332246946
 Simpson Hardware Trading	63038	11139	71	95	1	25A, Jalan Panchang Bedena, Sungai Besar, 45300	+60122929690
 Sky Fifty Nine Cafe	61559	15511	5	95	1	2012, Jalan 4, Sungai Besar, 45300	+601110015959
 Tadika Sri Sinaran	56166	5953	106	95	1	Jalan Cahaya 9, Sungai Besar, 45300	+60169988178
@@ -36,7 +36,7 @@ R1 Accessories and Aircond Service	64858	9674	87	93	1	6224, Jalan Bunga Raya, Su
 Bank Rakyat Sungai Besar	64609	10638	178	92	0	A12 & A13, Jalan Menteri, Sungai Besar, 45300	+60332242208
 Klinik Pergigian Dr Lim	63146	11166	35	92	1	17A, Jalan Panchang Bedena, Sungai Besar, 45300	+60332247886
 SMK Seri Bedena	63639	7565	243	92	0	Sungai Besar, 45300	+60332242272
-Sekolah Agama Menengah Tengku Ampuan Jemaah	60581	10972	52	92	1	Jalan Kampung Nelayan, Sungai Besar, 45400	+60332242564
+Sekolah Agama Menengah Tengku Ampuan Jemaah	60581	10972	52	92	0	Jalan Kampung Nelayan, Sungai Besar, 45400	+60332242564
 Ban Soon Leong Electrical	64750	10549	144	91	1	15A &16A, Jalan Menteri, Sungai Besar, 45300	+60166660067
 Klinik Pergigian Arden Sungai Besar (Dental Clinic)	64540	10773	35	91	1	9A, Jalan Menteri, Sungai Besar, 45300	+60136161365
 Restoran Lela Best Nasi Ambe'ng III	64716	11967	2	91	1	24 Jalan Bunga Loceng Kuning, Sungai Besar, 45300	+60173404916
@@ -60,7 +60,7 @@ Kuil Sri Maha Mariamman	64421	12266	264	89	1	Jalan Sungai Limau Lama, Sungai Bes
 SAMTAJ Sungai Besar	60865	10791	50	89	1	Sungai Besar, 45300	+60332242539
 仙法师公古庙	63908	12896	129	89	1	Kelab Komuniti Taman Tasik Cyberjaya, Sungai Besar	
 小潮州食堂	62043	10965	2	89	1	NO 1, Gerai Mdsb Jalan Tebedu, Sabak Bernam, JALAN PANCHANG BENDA, Sungai Besar, 45300	+60128080220
-Agrobank Sungai Besar	63902	11825	178	88	1	4747, Jalan Sungai Limau, Sungai Besar, 45400	+60332242522
+Agrobank Sungai Besar	63902	11825	178	88	0	4747, Jalan Sungai Limau, Sungai Besar, 45400	+60332242522
 Bengkel Servis Chong	60683	4954	150	88	1	No. 9, Tingkat Bawah, Jalan PPSL 2, Pusat Perniagaan Sungai Lias, 45300, Sungai Besar, Selangor, Malaysia	+60123180114
 Poliklinik Gunwant	65154	9972	159	88	1	Jalan Menteri, Sungai Besar, 45300	+60332243107
 Taska Permataku Sayang Sungai Besar	55358	6546	106	88	1	Lot 4645, Jalan Cahaya 1, Sungai Besar, 45300	+601129308326
@@ -74,7 +74,7 @@ Akademi Al Quran Ulin Nuha	65291	9154	287	86	1	6216, 1, Jalan Bunga Raya, Sungai
 DL Barbershop	56803	7383	110	86	1	Pt 5592, jalan cahaya kanan, Sungai Besar, 45300	+60178869464
 Laksa King Sungai Besar	61718	15690	2	86	1	4, Jalan 4, Sungai Besar, 45300	+60133709111
 PDK Seri Purnama	56951	7222	287	86	1	4679 Jalan Cahaya Utama, Sungai Besar, 45300	+60332243672
-Surau Ulumuddin	56917	10884	36	86	1	Jalan Surau, Sungai Besar, 45400	
+Surau Ulumuddin	56917	10884	36	86	0	Jalan Surau, Sungai Besar, 45400	
 Taman Seri Indah, Sungai Besar.	55336	8437	27	86	1	5090 Jalan Indah 9, Sungai Besar, 45300	
 YW Internet Cafe	61781	10331	28	86	1	7160, Jalan Panchang Bedena, Sungai Besar, 45300	+601110327272
 大港天德堂	58117	11570	257	86	0	14 Jalan 5, Sungai Besar, 45300	
@@ -90,7 +90,7 @@ Pasar Mini Sungei Besar	62299	10773	13	83	1	2115, Jalan 6, Sungai Besar, 45300
 Pusat Tuisyen Impian Nyata	65023	12210	287	83	1	42, Jalan Bunga Loceng Kuning, Sungai Besar, 45300	+60167161049
 一·间发廊 A.Salon	61877	10744	224	83	1	no 7443 Tingkat 1 Jalan Panchang Bedena, Sungai Besar, 45300	+60189452033
 Klinik nurul huda Sungai besar	61866	10288	34	82	1	Jalan Kuala Selangor Lama, Sungai Besar, 45300	+60332245488
-Master Tako Sungai Besar	61627	9722	2	82	1	5, Jalan Ceri, Sungai Besar, 45400	+60192662178
+Master Tako Sungai Besar	61627	9722	2	82	0	5, Jalan Ceri, Sungai Besar, 45400	+60192662178
 Parit 1 Barat, Sungai Besar	62463	1906	64	82	0	Sungai Besar	
 TNB Sg.Besar	64136	11757	437	82	1	Sungai Besar	
 Taman Seri Bedena	63811	13109	27	82	0	4 Lorong 3, Sungai Besar, 45300	

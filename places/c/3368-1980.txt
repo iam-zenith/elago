@@ -186,7 +186,7 @@ Old Taste Recipe	53987	6004	11	99	1	Shop.9, Jalan Kolam Taman Foh Sang, Kota Kin
 Olde Station Kopitiam	60575	3383	10	99	0	Lot S - 0 - 6, City Mall, Jln Lintas, Kota Kinabalu, 88300	+60128828583
 Oldtown White Coffee Kkia	25992	30604	2	99	1	Kota Kinabalu, 88220	+6088413820
 Omma's Oven	54124	14463	2	99	1	Lot 19, Lintas Plaza, Lorong Lintas Plaza 3, Kota Kinabalu, 88300	+60123800285
-One Autoworks	29639	34991	150	99	1	Nt. 9124 Airport, Kg. Kepayan,, Jln Lintas, Kota Kinabalu, 88100	+6088204986
+One Autoworks	29639	34991	150	99	0	Nt. 9124 Airport, Kg. Kepayan,, Jln Lintas, Kota Kinabalu, 88100	+6088204986
 One Fish Soup	40954	18390	95	99	1	Lot no 10,block J, 88 marketplace,lorong pusat komersil 88 1, 500, Kota Kinabalu, 88300	+6088275117
 One Hotel | Kota Kinabalu	40783	26127	1	99	0	Block H, Lot 1 & 2, Jln Lintas Highway, Lintas Jaya New Uptownship, Penampang, 88200	+6088727225
 One Roof Cafe	48520	8195	2	99	1	Jalan Tasik, Kota Kinabalu, 88300	+6088201610
@@ -255,7 +255,7 @@ Shell	47098	9830	41	99	0	Batu 2 1/2 Jalan Penampang, Kota Kinabalu, 88200	+60882
 Shell	50568	20365	41	99	0	Batu 3 1/2 Jalan Penampang, Kota Kinabalu, 88200	+6088712025
 Shell	63402	40994	41	99	0	Km 10 1/2 Jalan Penampang, 89500	+6089712870
 Shell	65160	14391	41	99	1	Bundusan, Kota Kinabalu, 88300	+6088717929
-Shell	24399	51252	41	99	1	Jalan Putatan, 88100	+6088767691
+Shell	24399	51252	41	99	0	Jalan Putatan, 88100	+6088767691
 Shell	29303	22620	41	99	0	Km 7 Jalan Kepayan, Kota Kinabalu, 88100	+6088235779
 Shell	34588	7903	41	99	0	Jalan Mat Salleh, Kota Kinabalu, 88999	+6088224552
 Shell	35857	31498	41	99	1	Lido Kepayan, Penampang, 88100	+6087208863
@@ -298,7 +298,7 @@ The Savage Barbershop	63868	21203	110	99	1	Block A,1st Floor, Lot 6, Jalan Bundu
 The Stone Shop	45363	30347	298	99	1	Jalan Pintas, Penampang, 88100	+6088733279
 Toyota Penampang	53731	30296	61	99	1	Toyota Penampang, Mile 6, Jalan Penampang, 88200	+6088711193
 U-Tea Lintas	55796	13233	242	99	1	Lot 16, Ground Floor, Block B, Lintas Square, Jln Lintas, Kota Kinabalu, 88300	+60128677180
-Ulu Ulu Spa	31607	14654	23	99	1	7-Eleven, 103 Jalan K. K. Bypass, Kota Kinabalu, 88000	+60146616380
+Ulu Ulu Spa	31607	14654	23	99	0	7-Eleven, 103 Jalan K. K. Bypass, Kota Kinabalu, 88000	+60146616380
 Upperstar Plaza 333	45670	31515	226	99	0	Lorong Plaza 333-7, Penampang, 89500	+6088729668
 Upperstar, Damai	54613	2622	28	99	1	8 Lorong Pokok Kayu Manis 2, Kota Kinabalu, 88450	+6088260388
 V's Waxx & Beauty Spa	64648	20687	661	99	1	Lot 40-1 (1st Floor), Beverly hills Plaza, Jln Bundusan,Penampang, Kota Kinabalu, 88300	+60178198005
@@ -376,7 +376,7 @@ Golden Buffalo Enterprise	57150	39516	1288	98	1	Kampung Tunoh, Lorong Goldie, Ja
 Golden Hotel	36607	3816	1	98	0	1, Lorong Kampung Sembulan 14, Kota Kinabalu, 88100	+6088221669
 Grace Point Food Court 美食街	34611	2900	2	98	1	Grace Point Foodcourt, Sembulan, Kota Kinabalu, 88100	+60125452801
 Great Smile Dental Clinic	45471	29442	35	98	1	LOT 6, GROUND FLOOR, BLOCK A, Lorong Plaza Utama 1, Jalan Pintas Penampang, 88200	+60164209535
-Gribbles Pathology Sdn. Bhd	43372	5005	188	98	1	Lot 6, Ground Floor, Kota Kinabalu, 75100	+60378417699
+Gribbles Pathology Sdn. Bhd	43372	5005	188	98	0	Lot 6, Ground Floor, Kota Kinabalu, 75100	+60378417699
 Grill Patio Cyber City	35311	34337	203	98	1	Jalan Cyber City, Penampang, 89500	+60168802909
 Grill and Shake	40635	18627	364	98	1	1st Floor, 88Mall, 88 Marketplace, Kota Kinabalu, 88200	+60168355826
 Hainan Cafe Lintas KK	54015	14704	2	98	1	Lot 10-0, GF, Block F, Lorong Lintas Plaza 4, Kota Kinabalu, 88300	+60179128460
@@ -443,7 +443,7 @@ Kuya BBQ and Grill	30919	34826	582	98	1	LOT 15, GROUND FLOOR, MILLENNIUM CENTRE,
 LOT 49 PUB	55142	13177	5	98	1	15 Lorong Lintas Square, Kota Kinabalu, 88300	+60146527030
 La Car Dealer Sdn Bhd(La Motor)	62743	448	486	98	1	Jalan Lintas kolombong next to citymall, Kota Kinabalu, 88450	+60128027399
 Lido Avenue	48310	19501	6	98	0	6, Lorong Kelapa 1, Kota Kinabalu, 88300	+60162753024
-Lintas Square	54960	13236	92	98	1	Jalan Tun Fuad Stephen, Kota Kinabalu, 88000	
+Lintas Square	54960	13236	92	98	0	Jalan Tun Fuad Stephen, Kota Kinabalu, 88000	
 Loong Mui 隆美東星斑魚頭魚片粉	49351	17006	95	98	1	10 Lorong Rampai, Kota Kinabalu, 88300	+60168384008
 Lot 32 Bistro & Bar	56769	2869	5	98	1	32, Lorong Pokok Kayu Manis 2, Kota Kinabalu, 88300	+60194283226
 Lucky Point Store	54168	40364	28	98	0	Unit no 6 , ground floor I-Plaza commercial centre, jalan pintas, Penampang, 89500	+60109369553
@@ -516,7 +516,7 @@ Sinar Mustika Restaurant & Catering	23540	54733	16	98	1	Lot 2 & 3, Putatan Court
 SiokSiokPot	44407	30593	2	98	1	LOT 16 & 17 , GROUND FLOOR , BLOCK D, PINTAS AVENUE , JALAN PENAMPANG BYPASS Pintas Avenue, 88200	+60165863523
 Smart Reader Kids Golf Garden	65154	13024	106	98	1	Lot 29, Jalan Bundusan, Kota Kinabalu, 88300	+60139032405
 Speedy Car Wash Penampang	61058	36243	274	98	1	KM 7, Jalan Penampang, 88300	+60122347263
-Speedy Car Wash Putatan	24331	48111	274	98	1	Mile 7, Jln Putatan, 88100	+60123978046
+Speedy Car Wash Putatan	24331	48111	274	98	0	Mile 7, Jln Putatan, 88100	+60123978046
 Sri Bongawan Cafe & Catering	35311	34755	2	98	0	Lorong Kepayan Perdana 1, Penampang, 88300	+60168109037
 Sri Rezeki Restaurant	54454	14630	108	98	1	3 Lorong Lintas Plaza 3, Kota Kinabalu, 88450	+60168451524
 Ss car rental	33564	33403	274	98	1	Kota Kinabalu	+60198919333
@@ -577,7 +577,7 @@ Bagel' Off Sabah (Lintas)	55335	13009	473	97	1	12, Lrg Lintas Square, Jln Lintas
 Bakso Kampung Pasir Putih	22743	52439	2	97	1	Jln Pekan Putatan Ke Pejabat Daerah, 89500	
 Ballet By Nora	60694	3204	443	97	1	S-3-8, 3rd Floor, City Mall, Kota Kinabalu, 88300	+60142030842
 Bank Simpanan Nasional	40686	24993	178	97	0	Jalan Lintas-Kepayan, Penampang, 88100	
-Bank Simpanan Nasional	24069	55812	178	97	1	Blok A, No. 3 Putatan Baru, Putatan, 88100, Sabah, 88200	+6088763331
+Bank Simpanan Nasional	24069	55812	178	97	0	Blok A, No. 3 Putatan Baru, Putatan, 88100, Sabah, 88200	+6088763331
 Bataras ITCC Mall Penampang	56968	41750	13	97	1	G-43, Ground Floor, International Technology Commercial Centre (ITCC), Jalan Pintas Penampang, 89500	
 Best Car Automobile	42040	22096	189	97	0	1 Lorong Sri Kepayan 9, Kota Kinabalu, 88600	+60128303500
 Best Car Automobile	33866	34530	61	97	1	Jln Lintas, Penampang, 88200	+60128303500
@@ -651,7 +651,7 @@ Klinik Desa Nosoob	48759	28820	34	97	1	Lor Kohizan, Penampang, 88200	+6088724045
 Klinik Dr Ko Kota Kinabalu	40794	18152	699	97	1	1 Lorong Pusat Komersil 88/1, Kota Kinabalu, 88450	+60139743111
 Klinik Dr Tan Kon Sui	46768	9913	34	97	1	Ground Floor,Jalan Penampang,Taman Fortuna, Kota Kinabalu, 88300	+6088266078
 Klinik Pergigian Dr. Daniel Choong	54511	13805	35	97	1	9-1, First Floor, Lorong Lintas Plaza 1, Jln Lintas, Kota Kinabalu, 88300	+6088255523
-Klinik Pergigian Putatan	25241	55164	35	97	1	H , 1-1 , Jalan Putata , Grand Plaza Putatan 4 , 89200 Putatan , Sabah	+6088734488
+Klinik Pergigian Putatan	25241	55164	35	97	0	H , 1-1 , Jalan Putata , Grand Plaza Putatan 4 , 89200 Putatan , Sabah	+6088734488
 Koisaan Cultural Village	55683	31827	18	97	1	408, P, O Box, Hongkod Koisaan, KM. 8, Jalan Penampang, 89509	+601125343062
 Kolej Komuniti Penampang	51763	60196	56	97	1	5 Jalan Malakun, Penampang, 88200	+6088760951
 Kun BBQ and Steamboat	63539	20107	11	97	1	B5.3,level5 ,block B, T1 Bundusan, Kota Kinabalu, 88300	+60128044980
@@ -665,7 +665,7 @@ Luyang Dental Surgery	58959	7536	35	97	1	Lot 20, 1st Floor, KK Specialist Centre
 Majlis Ugama Islam Sabah	39685	3510	133	97	1	Tingkat 5, Blok A, Wisma Muis, Peti Surat 11666, Sabah, Kota Kinabalu, 88818	+6088267089
 MandrE	51973	39086	2	97	1	17 Lorong Padimas Point 3, Penampang, 88200	+60168439513
 Masjid As-Salam	21839	40152	36	97	1	68, Jalan Masjid, Putatan, 88200	
-May and May Sandwich House	55034	13615	10	97	1	Lot 21 Block C, Jln Lintas, Kota Kinabalu, 88000	+60165860121
+May and May Sandwich House	55034	13615	10	97	0	Lot 21 Block C, Jln Lintas, Kota Kinabalu, 88000	+60165860121
 Maybank Putatan	23591	55183	178	97	1	Lot 10 & 11, 1, Jln Putatan, 89500	+6088761695
 Medan Selera Putatan	25417	53966	16	97	0	Next to Giant Hypermarket, Putatan	
 Medisinar Klinik Pavilion Bundusan	58715	27914	188	97	1	Jalan Bundusan, Penampang, 88300	+6088728881
@@ -685,7 +685,7 @@ New York Fitness	45944	31143	49	97	0	Plaza 333 Kobusak Commercial Centre Penampa
 PAC Yoga	54971	2997	411	97	1	3rd Floor Block D, Damai Plaza, Lot 16, Phase 3, Jalan Damai, Kota Kinabalu, 88300	+60128270925
 Penampang Ngiu Chap	62469	42566	2	97	1	Penampang - Kinarut/Papar Old Highway, 89500	+6088715368
 Perodua Putatan Sabah Showroom	24706	44963	486	97	1	wisma Aliff, km10, Jln Putatan, 88200	+60143735450
-Perodua Sales	60006	27268	61	97	1	Lot 11 & 12,Fu Guan Industrial Centre,Phase 2, Taman Kemayan,Jalan Bundusan, Penampang, 89500	+6088723328
+Perodua Sales	60006	27268	61	0	0	Lot 11 & 12,Fu Guan Industrial Centre,Phase 2, Taman Kemayan,Jalan Bundusan, Penampang, 89500	+6088723328
 Petronas Kepayan	29405	21663	41	97	0	CL 015130088, Km 6, 1 Jln Kepayan, Kota Kinabalu, 88803	+6088312883
 Phoenix Star Cafe	45868	28893	11	97	0	Lot 36 & 37, Ground Floor Block E, Plaza Grand Millennium, Penampang, 88300	+60168112468
 Pick N Pay Express	53879	14691	31	97	0	No. 11-0 & 12-0, Lintas Plaza, Lrg Lintas Square, Kota Kinabalu, 88300	+60168332900
@@ -752,7 +752,7 @@ YOLO Fitness	52224	27091	972	97	1	Lot 06, Level 4, Wisma Langat Jalan Penampang,
 Yan Ge BBQ	45539	30706	2	97	1	Ground Floor, Lot 1, Block A, Lorong Plaza 333-1 Kobusak Commercial Centre, Jalan Pintas Penampang, 89500	+60198490799
 Yat Man Gai	61121	25052	11	97	1	Penampang, 88300	+60168331131
 YeS Cafe	54738	12770	2	97	1	Lot 80, Block J, Lorong Lintas Square, Jln Lintas, Kota Kinabalu, 88300	+6088201239
-Zing Sunset Bar	21743	11839	20	97	1	waterfront kk, Kota Kinabalu, 88000	+60178957666
+Zing Sunset Bar	21743	11839	20	97	0	waterfront kk, Kota Kinabalu, 88000	+60178957666
 优茶 U-Tea	60421	2940	242	97	1	Lot M-0-58, Ground Floor, City Mall, Kota Kinabalu, 88400	
 天香鱼杂专卖店	58123	30097	95	97	1	Unnamed Road, Penampang, 89500	+60168049929
 瑞豐點心 Sui Foong Dim Sum	41210	17628	329	97	1	No 14 Lot 3 Ground Floor Block A 88, Marketplace (same row with Smokies & Palma behind Malacca Chicken Rice, Lorong Sri Kepayan, Kota Kinabalu, 88200	+60168211368
@@ -820,7 +820,7 @@ Jasmine Travel & Tours Sabah Sdn. Bhd. 198501014893-147348-D	54636	14118	8	96	1	
 Jesselton Tattoo and Gallery	40925	21011	182	96	1	2A Lorong Sri Kepayan, Kota Kinabalu, 88600	+60168480840
 Jin Jin Foods @ Bundusan	63675	22133	147	96	1	Jln Beverly Hills Plaza, Penampang, 89500	+60138632266
 Jocha - Grand Plaza Putatan	26129	55615	58	96	0	B1, Grand Plaza, Putatan, 89500	+601174167490
-Jom ke Baitullah	26544	54262	36	96	1	Tawau, Putatan, 91000	+60165832345
+Jom ke Baitullah	26544	54262	36	96	0	Tawau, Putatan, 91000	+60165832345
 Joy Pet Shop	45949	29366	273	96	1	Plaza Utama, Lot 23, Ground Floor, Blok C, Jalan Penampang Bypass, 88300	+60146386339
 KKIA Sup Ikan, dim sum	36778	29931	2	96	1	matambai road, Kota Kinabalu, 89507	+60168315856
 Kedai Kopi 33	54311	14097	11	96	0	23, Lorong Lintas Plaza 2, Kota Kinabalu, 88300	+6088383236
@@ -871,13 +871,13 @@ Permai Polyclinics Fortuna	46933	10131	525	96	1	Fortuna Commercial Centre, Groun
 Pick N Pay	40612	13089	13	96	1	Lot 4,5, 6, Jalan Banjaran, Kota Kinabalu, 88200	+60168329871
 Pusat Servis Perodua Putatan	24370	53447	150	96	0	7 Jalan Putatan, 88200	+6088769126
 Rabiah Curry House	36079	36402	139	96	1	Lot M9, Blok M, Cyber Square, Lorong Cyber Square 2, Penampang, 88200	+60168100455
-Regency salon	63470	32404	111	96	1	Lot S3A, Regency Shoplot, Donggongon, Penampang kk, 88000	+60143565505
+Regency salon	63470	32404	111	96	0	Lot S3A, Regency Shoplot, Donggongon, Penampang kk, 88000	+60143565505
 Restoran Por Kee 波記	46745	10144	2	96	1	1 Lorong Seroja, Kota Kinabalu, 88300	+6088210244
 Restoran Salim	54772	14252	60	96	0	14, Lorong Lintas Plaza 2, Kota Kinabalu, 88300	+601136529525
 Restoran Sinsuran Sang Nyuk Mee	59061	27277	11	96	1	C - 19 - G, Block C, Jalan Bundusan, Penampang, 88300	+6088721748
 Restoran Weng Foh	54408	2856	11	96	1	38 Jalan Damai, Kota Kinabalu, 88400	+60168328832
 Restoran Zaitoon	25116	56469	2	96	1	Putatan, 89500	+60168187786
-RichGrads Business School	25383	55886	482	96	1	K-2F-1, Grand Plaza Putatan, 88300	+60162692579
+RichGrads Business School	25383	55886	482	96	0	K-2F-1, Grand Plaza Putatan, 88300	+60162692579
 Royal Plaza Putatan	26549	56721	243	96	0	Lot 50-51, Royal Plaza Putatan, Putatan, 88200	+60178111787
 Rumamai Karaoke And Bar	65365	42827	5	96	1	Lot 29,1st Floor, New World Commercial Centre, Penampang, 89500	+60178942597
 SK Petagas	27397	40558	40	96	1	Jalan Sekolah Petagas, Putatan, 88200	+6088764589
@@ -892,7 +892,7 @@ Sioux Roadside Cafe	45015	28966	28	96	1	Lot 5, First Floor, Block A Damas 118 Pl
 Smile Borneo Penampang	45038	28472	35	96	1	Plaza Damas, Lot 13A, 118, Penampang - Kinarut/Papar Old Highway, 89500	+60178399477
 Spa Bekam Ar Rayyan	26794	57137	281	96	1	Lot D15-1, 1st Floor, Block D, Lorong Royal Plaza Putatan, 88200	+60165008787
 Sri Nurain Restaurant and Catering	41238	25552	16	96	1	Lot 8, Block E, Lintas Jaya, Jalan Lintas Jaya, Penampang, 88200	+60164133260
-Stokis Thehijabco Sabah	33866	35707	896	96	1	1 Lorong Centre Point, Kota Kinabalu, 88000	
+Stokis Thehijabco Sabah	33866	35707	896	96	0	1 Lorong Centre Point, Kota Kinabalu, 88000	
 Sup Ikan Sabah 沙巴海鮮	35435	402	2	96	1	Kota Kinabalu, 88000	+60109670490
 Suria Food Centre	61798	30985	11	96	1	Taman Suria Penampang, 88300	
 Sushi Panda ITCC	56741	41375	175	96	1	ITCC, Jalan Pintas Penampang, 89500	+6088745001
@@ -922,7 +922,7 @@ Winner Auto	60461	36742	150	96	1	Winner Auto, Mentakab, 88300	+60102201293
 Wishy Washy Launderette	34838	34916	283	96	1	1 Lorong Sri Kepayan 9, Kota Kinabalu, 88600	+60178577388
 Wisma Puspanita	25637	9865	133	96	1	Jalan Murai, Kota Kinabalu, 88863	+6088235266
 Yahoo hotel	36642	3872	1	96	1	20 Jalan Sembulan S/C, Kota Kinabalu, 88100	
-Yous Gelato	61462	24902	167	96	1	Ground Floor , Lot No.41-0, Block D, Penampang, 88000	+601151432011
+Yous Gelato	61462	24902	167	96	0	Ground Floor , Lot No.41-0, Block D, Penampang, 88000	+601151432011
 Yun Huat Rottan Furnishing	37199	27370	86	96	1	Jln Lintas, Penampang, 88300	+60168328928
 保健堂	56075	2901	242	96	1	Kota Kinabalu, 88000	+6088447798
 家常便饭	55500	2274	16	96	1	Damai Plaza IV, Kota Kinabalu, 88300	
@@ -1124,12 +1124,12 @@ Home Taste Ngiu Chap	54226	28302	2	94	1	Lot 1 , block 25 , GF, Penampang, 88200	
 Ichiban Car Care Centre -Car Detailling	52872	25341	274	94	1	Kota Kinabalu	+60178333738
 Institut Pendidikan Guru Kampus Gaya - RASMI	49846	5085	56	94	1	Institut Pendidikan Guru Kampus Gaya, Peti Surat 10491, Sabah., Kota Kinabalu, 88805	+6088286088
 Iso Veggie	42171	11119	184	94	1	IAI7, Jalan Banjaran, Kota Kinabalu, 88200	+60172620323
-JKNS	32984	13956	4	94	1	Jalan Sabah Rail, Kota Kinabalu, 88000	
+JKNS	32984	13956	4	94	0	Jalan Sabah Rail, Kota Kinabalu, 88000	
 Jenny Physiotherapy & Sport Injury Clinic	54493	14236	284	94	1	11 Lorong Lintas Plaza 2, Kota Kinabalu, 88450	+6088256966
 K-Box MegaLong	64625	39606	249	94	1	Megalong Mall, Penampang, 89500	
 KBbq Bistro Plaza 333	45590	31002	177	94	1	Lot 20, block B, lorong Plaza 333, kobusak commercial centre, Penampang, 89500	
 KK MUSIC PRODUCTION( KKMP Studio)	28604	9559	362	94	1	Lot 5, 2nd floor, tnk commercial centre, lorong tnk, Jalan Tanjung Aru, Kota Kinabalu, 88100	+60189701352
-Kafe Intan Zaharah	25924	40557	16	94	1	Lot 2, Jalan SRK Petagas, Putatan, Kota Kinabalu, 88100	+60168414817
+Kafe Intan Zaharah	25924	40557	16	94	0	Lot 2, Jalan SRK Petagas, Putatan, Kota Kinabalu, 88100	+60168414817
 Kam Kee Coffee Shop	55620	2202	10	94	1	Lot 56. Shop No.2, Jalan Damai Plaza, Kota Kinabalu, 88300	+60168312618
 Kanaan Nursing Home	23171	43090	314	94	0	Kanaan Home, Kg. Sendil, Petagas, Putatan, 88200	+60198811030
 Kedai Kopi Ocean King 海旺城	64130	20842	10	94	1	7-Eleven-Berverly Hills, 13 Jalan Bundusan, Penampang, 88200	+60103477717
@@ -1287,7 +1287,7 @@ Pakopi 88 Marketplace	40436	18305	10	93	1	A-G-7, Ground Floor Block A, 88 Market
 Pakopi Bundusan	61917	24676	10	93	1	The G Building Ground Floor, Jalan Bundusan, Penampang, 88300	+60122101268
 Pasar Nelayan	17976	52956	62	93	1	Pasir Putih, Putatan, 88200	+6088242252
 Pejabat Pos Putatan(pz14)	24030	54416	82	93	0	Lot 11, Ground Floor, PH1, Putatan Point, Putatan, 89500	+601300300300
-Perodua Sales	31380	35198	61	93	1	No. 25 & 26,(Ground & 2nd Floor), Taman Milenium, Jalan Lintas Kepayan, Kota Kinabalu, Lorong Millennium Centre, 88200	+6088222792
+Perodua Sales	31380	35198	61	0	0	No. 25 & 26,(Ground & 2nd Floor), Taman Milenium, Jalan Lintas Kepayan, Kota Kinabalu, Lorong Millennium Centre, 88200	+6088222792
 Petronas	34372	7873	41	93	0	Jalan Mat Salleh, Kota Kinabalu, 88100	
 Piel Perfecta Laser Centre City Mall	60848	3290	23	93	0	Jln Lintas, Kota Kinabalu, 88300	+60178162169
 Polis Daerah Kota Kinabalu	34696	26780	48	93	0	Jln. Pahlawan, Kota Kinabalu, 88200	+6088529222
@@ -1319,14 +1319,14 @@ Soul Music Centre	57469	11390	266	93	1	First Floor, Lot 8 3-1, Lorong Kolam Plaz
 Souq Garden Restaurant	39611	773	2	93	1	TH Hotel, Kota Kinabalu, 88100	+6088230777
 Special Hotpot	60427	2621	2	93	1	Citymall, Kota Kinabalu, 88300	+60175508727
 Sri Tawau Cafe	61616	31883	2	93	1	SH6-3-0 Shop Apartment, Penampang, 88300	+601151805568
-Star Electronic Centre	23580	55401	144	93	1	1, Jalan Parit Putat, Putatan, 77400	+6088767786
+Star Electronic Centre	23580	55401	144	93	0	1, Jalan Parit Putat, Putatan, 77400	+6088767786
 T-Nine Golf Centre	53566	14322	14	93	1	Lintas Golf Driving Range, Off Jalan Lintas, Lintas Plaza, Kota Kinabalu, 88450	+60198619731
 Taman Ceriamas No.80	28643	54061	64	93	0	80, Lorong Ceriamas 3, Putatan, 89500	
 Taman Mat Salleh Fasa 1	39344	29711	64	93	0	Taman mat salleh, Penampang, 88200	
 Taman Riveria Villas	38195	40878	243	93	1	Lorong Vila Riveria, Penampang, 89500	+6088721087
 The Meat Shop	50204	16865	425	93	1	Lot 2, Kota Kinabalu, 88300	+6088312778
 The Other Side Bar	28364	9609	5	93	1	Ground Floor, Lot-5, TNK Commercial Centre, Lrg TNK, Kota Kinabalu, 88100	+60146824262
-Tupperware	26743	57169	135	93	1	Lot 16, Ground Floor, Block D Royal Plaza Putatan Putatan, 88300	+60128899159
+Tupperware	26743	57169	135	93	0	Lot 16, Ground Floor, Block D Royal Plaza Putatan Putatan, 88300	+60128899159
 Warung Padang Jawa Putatan	25901	55919	108	93	1	Lot D3-1, Block D, Grand Plaza Putatan Jalan Putatan Putatan, 88200	+60178280981
 Weiwei Restoran	46666	14483	2	93	1	Taman Landbreeze jalan penampang, Kota Kinabalu, 88300	
 Workify.Coworking Space Kota Kinabalu	56064	2621	72	93	1	1 Jalan Damai, Kota Kinabalu, 88400	+601158780037
@@ -1345,7 +1345,7 @@ pasar Taman Jumbo	26129	38950	27	93	1	Petagas Town, Putatan, 88200
 1930s Professional	60290	3498	224	92	1	M - 1 - 14, City Mall, Jalan Lintas, &, Lorong City Mall, Kota Kinabalu, 88300	+60168475313
 ALPRO Pharmacy Taman Tuan Huat	40590	13107	181	92	1	Lot 1, Ground Floor, Taman Tuan Huat, Mile 3, Jalan Penampang, Kota Kinabalu, 88300	+60196415923
 ARTIVO Art School Damai Point	56052	3171	535	92	0	16-1,1st Floor Block B, Wisma Damai Point, Kota Kinabalu, 88300	+60128015855
-Abang Long Cafe	23580	54352	44	92	1	Lot 6, Block C, Putatan Point, 88100	+601136550273
+Abang Long Cafe	23580	54352	44	92	0	Lot 6, Block C, Putatan Point, 88100	+601136550273
 Alpro Pharmacy Putatan	25179	54510	181	92	0	Railway Station, Lot No. 04, Bataras Hypermarket (Putatan RW, KM 11, Jln Putatan, 88200	+60196788923
 Anteiku Cafe	46586	31629	10	92	1	1st Floor, Lot No 78, Block I, Lorong Plaza 333 3A, Penampang, 89500	+601116009894
 Austin Business Park Penampang	57247	34630	72	92	1	MY Sabah KOTA KINABALU, SABAH Penampang Mogonibung Lot 52,Ground floor,Block F,Austin business park, 88300	+601130327313
@@ -1416,7 +1416,7 @@ MAS Administration Building, Kota Kinabalu	26578	33580	57	92	1	Kota Kinabalu Int
 MJ Coin Laundry Services	54027	14784	100	92	1	Lot 9, Ground Floor, 10, Lorong Lintas Plaza 4, Kota Kinabalu, 88300	+6088282788
 Memories Bridal Gallery	46114	32807	412	92	1	Villa Tropicana Showroom Office, Lot S12-1, Jalan Pintas, Kobusak Penampang, Kota Kinabalu, 88300, Sabah	+60143403223
 Milan Chain	60467	2778	599	92	1	M-2-38, 2nd Floor, City Mall, Jln Lintas, Kota Kinabalu, 88300	+60143512755
-Miss Centurion International	42319	11172	92	92	1	Kinabalu Hotel, 21 Jalan Tugu, Kota Kinabalu, 88000	
+Miss Centurion International	42319	11172	92	92	0	Kinabalu Hotel, 21 Jalan Tugu, Kota Kinabalu, 88000	
 Moo Cow Kota Kinabalu	53890	14311	659	92	0	18 Lorong Lintas Plaza, Kota Kinabalu, 88450	+6088218081
 Nasi Anje 1 Putatan	25980	56049	2	92	1	7, Jalan Putatan, Bandar Putatan Putatan, 88200	+601112083305
 Nasi Katok Xo	33160	30900	44	92	1	100, Jalan Ganang (belakang Penjara Sabah), Kampung Ganang, Kepayan, Kota Kinabalu, 88200	+60197731898
@@ -1446,7 +1446,7 @@ Shine Yoga Studio	54425	21933	411	92	1	1st Floor, Shoplot No.5, Lorong Semangkuk
 Song En Methodist Church	51268	43131	145	92	0	Jln Kampung Hungab, Penampang, 89500	+6088718366
 Sup Ikan Sabah 2	40209	18914	409	92	1	Ground Floor, Unit No 5, Block C, Lorong Komersial 88/2 88 Marketplace, Kota Kinabalu, 88300	+60109670490
 TK Hap Seng Motor	25856	53507	268	92	1	10, Jln Putatan, 88200	+60168337085
-Tabika Kemas Kampung Nagasiba	52081	36565	106	92	1	Jalan Teluk Bahang, Penampang, 11050	
+Tabika Kemas Kampung Nagasiba	52081	36565	106	92	0	Jalan Teluk Bahang, Penampang, 11050	
 Taman Dixon	55250	19125	77	92	1	Taman Dixon, Kota Kinabalu	
 Taman Hilltop	58686	11701	64	92	0	Lintas, Kota Kinabalu	
 Taman Hilton	62936	37204	27	92	1	Jalan Penampang, 89500	
@@ -1700,7 +1700,7 @@ Percetakan Keningau	57412	31201	222	90	1	Lot 26 Phase 1, KM 8, Jalan Penampang, 
 Perdana Park Children's Playground	25480	11676	42	90	0	Kota Kinabalu, 88200	
 Perunding Jayareka Sdn Bhd	57008	12252	233	90	1	Lot 2-3-6B, 3rd Floor Kolam Centre Phase 2, Off, Jln Lintas, Kota Kinabalu, 88300	+6088222986
 Pintas Jaya Hardware Sdn Bhd	47126	34376	71	90	1	Kg Sindanan, Jalan Pintas, Penampang, 88200	+60108215979
-Playground KK	32938	12837	199	90	1	1 Lorong Centre Point, Kota Kinabalu, 88000	+60104361466
+Playground KK	32938	12837	199	90	0	1 Lorong Centre Point, Kota Kinabalu, 88000	+60104361466
 Playground Taman Seri Gaya	48014	3568	27	90	0	Kota Kinabalu, 88300	
 Pusat Anak Permata Negara	19017	51261	106	90	1	Jln Pasir Putih, Putatan, 88200	+60102105695
 Pusat Tuisyen Konsep Ria, Penampang	51655	38960	50	90	1	1 Lorong Padimas Point 2, Penampang, 88200	+60143531873
@@ -1708,13 +1708,13 @@ Reborn	55944	2769	135	90	1	Lot 9, Block A, Ground Floor, Damai Point, Kota Kinab
 Rejoice Tours & Travel Services	39970	3200	8	90	1	Block B. Lot BG-05, Ground Floor, Wisma Muis, Kota Kinabalu, 88000	+6088291888
 Restoran Amanli	62793	31439	2	90	1	Jalan Penampang Lama, 88200	
 Restoran Maimunah Maju	35407	34005	60	90	0	Unit A1-A, Block A, Kepayan Perdana Commercial Centre, Jln Lintas, Penampang, 88200	+6088413350
-Restoran Tg Aru	29826	9751	2	90	1	Ground Floor, Shoplot, No. 9, Jalan Setia, Kota Kinabalu, 88000	+60178678660
+Restoran Tg Aru	29826	9751	2	90	0	Ground Floor, Shoplot, No. 9, Jalan Setia, Kota Kinabalu, 88000	+60178678660
 Revolution Combat Muay Thai Gym	50096	23989	195	90	1	Dewan taman delima Penampang, 88200	+60168013530
 SIDMA College | Kota Kinabalu	61189	25425	56	90	1	Bundusan Commercial Centre 2, Jalan Bundusan, Penampang, 88300	+6088732000
 SJK (C) Yue Min	61951	36044	40	90	0	Jalan Penampang Lama & Batu 5 1/2, 88300	+6088711558
 SK. Luyang	61838	16616	50	90	1	Jalan bundusan, Kota Kinabalu, 88300	+6088714721
 Sabah Air Aviation Sdn Bhd	25537	18145	4	90	1	Sabah Air Building, Jalan Johor, off, Jalan Selangor, Kota Kinabalu, 88100	+6088484733
-Sabah Top Team - Martial arts and Fitness Center	45761	28284	195	90	1	Milineum, Penampang, 89200	+601139676933
+Sabah Top Team - Martial arts and Fitness Center	45761	28284	195	90	0	Milineum, Penampang, 89200	+601139676933
 Sembulan River Park Side Walk	35282	2021	109	90	1	Riverson - The Walk, Kota Kinabalu	+60135582659
 Shiang Lung Seafood	57503	34556	304	90	1	Lot 10-0, Austin Business Park, Lorong Austin Business Park 1, Penampang, 88300	+60108886277
 Sk Kepayan Kota Kinabalu	34338	27724	50	90	1	Peti Surat 395, Kota Kinabalu, 88200	+6088221490
@@ -1841,7 +1841,7 @@ Sikh Temple Gurdwara	37000	6702	90	89	0	Jalan Mat. Salleh, Kota Kinabalu, 88100
 Sin Loong Hardware Trading	50585	19335	71	89	1	Jalan Penampang, Kota Kinabalu, 88200	+6088724092
 Skyline SIB	50553	21738	804	89	0	SkyArena, Mile 3.5, Jalan Penampang, Kota Kinabalu, 88300	+601165752575
 Smash Pro	53959	28945	246	89	1	Smash Pro Ground Floor, Lot 10, Block 18, Penampang, 88300	+60197223668
-Somtum Cyber City	36118	36253	3	89	1	2 Lorong Grace Square, Kota Kinabalu, 88100	+6088743217
+Somtum Cyber City	36118	36253	3	89	0	2 Lorong Grace Square, Kota Kinabalu, 88100	+6088743217
 Square Space KK	56547	2666	72	89	1	1st Floor, Block E, Lot, First, No, 37, Lorong Pokok Kayu Manis 2, Kota Kinabalu, 88300	+60165506007
 Syarikat Len Hap Motors	60119	34590	150	89	1	Mile 5, Jalan Penampang, 88819	+60168331527
 Taman Atlandy	43849	17696	64	89	0	29, Lorong Bunga Kangkong 1, Kota Kinabalu, 88200	
@@ -1861,7 +1861,7 @@ Unit Pimpinan Pembangunan Masyarakat Kawasan N.23 Petagas	25781	54188	133	89	1	L
 Unity Kitchen Equipment Trading Co.	52150	39075	262	89	1	Unit No. 19, Ground Floor Block F, Padimas Point II Jalan Pintas, Penampang, Lorong Padimas Point 2, 88300	+60138340199
 Vape Empire Lintas	54402	14681	286	89	1	Lot 8-0, Grd Floor Block F, Lorong Lintas Plaza, Kota Kinabalu, 88300	+60145662149
 Vision Eyewear	54444	14261	258	89	0	1 Lorong Lintas Square, Kota Kinabalu, 88300	+6088210027
-Vox Art Studio	59688	15395	535	89	1	Batu Tiga Jalan Kionsom, Inanam, Kota Kinabalu, 89908	+60168120685
+Vox Art Studio	59688	15395	535	89	0	Batu Tiga Jalan Kionsom, Inanam, Kota Kinabalu, 89908	+60168120685
 Wan Jia Aluminium Glass & Door Sdn Bhd	54317	27191	227	89	1	Lot 21, Ground Floor,Towering Industry Center, Penampang, 88300	+60143588100
 Wan Jia Aluminium Glass and Door	51757	24645	227	89	1	Lot 21,G/F,Towering Industry Center, Jalan Penampang, 88200	+6088702719
 Warung bakso mustika sari	64130	39469	28	89	1	Jln taipakung, Penampang, 89500	+601131602012
@@ -1970,7 +1970,7 @@ Prestasi Cemerlang	54755	3158	287	88	1	Lot 14, 3rd Floor Block D, Damai Plaza Ph
 RUKUN @ Inhere Food Supply Sdn Bhd	54152	26655	360	88	1	Lot No. 38, Light Industrial, Penampang, 89500	+6088722550
 Radiant Queen Beauty	64586	21653	23	88	1	A7-0, Ground Floor, Block A, Beverly Hills Apartment Phase 2, Jalan Bundusan, Penampang, 88300	+601172250342
 Restaurant Mee Ngar Towering	51740	24534	11	88	1	Kota Kinabalu, 88200	+6088738813
-Restoran Beaufort	47479	14391	11	88	1	No. 1, Taman Mesra, Sabah, 91000 Penampang, Kota Kinabalu, 88450	
+Restoran Beaufort	47479	14391	11	88	0	No. 1, Taman Mesra, Sabah, 91000 Penampang, Kota Kinabalu, 88450	
 Sabahan Motorsport Sdn. Bhd.	25537	56497	268	88	1	Lot 21, Block D, Ground Floor Lorong Plaza Mahkota 2, Jln Putatan, 88200	+60195786133
 Seafood Porridge	54277	6198	44	88	1	Jalan Sk 6/1, Kota Kinabalu, 88300	
 Singamaxx Trading	62987	43710	491	88	1	Lot 17, HS Industrial Park Jalan Bongoon Donggongon, Penampang, 89500	+60162376003
@@ -2012,7 +2012,7 @@ Aroma Italy	55779	2040	47	87	1	1, Lorong Pokok Kayu Manis 2, Kota Kinabalu, 8830
 BE.Business Centre KK	54619	3114	395	87	1	1 Jalan Lintas, Kota Kinabalu, 88600	+60165537796
 Bataras Freshmart Hilltop Luyang	54186	15042	13	87	1	1 Jalan Lintas, Kota Kinabalu, 88600	
 Bo Teng Restaurant	58305	15671	573	87	1	5 Lorong Palas 5, Kota Kinabalu, 88600	
-Borneo Apprentice	51706	39135	72	87	1	Lot SH1, 2nd Floor, Block A, Padimas Point, Penampang Bypass, 88000	
+Borneo Apprentice	51706	39135	72	87	0	Lot SH1, 2nd Floor, Block A, Padimas Point, Penampang Bypass, 88000	
 Borneo Autohaus	48833	13726	61	87	1	26, Jalan Penampang, Kota Kinabalu, 88200	+60169712200
 CLF Resources	63721	10318	10	87	1	Kota Kinabalu	+60168331868
 Catalyst Musiclab	49954	21781	266	87	1	Lot 7, 2nd Floor, Lido Plaza, Batu 3 1/2, Lorong Nosoob, Kota Kinabalu, 88300	+60146530410
@@ -2130,7 +2130,7 @@ Eyebrow embroidery sabah Fiani Art's	42547	11086	224	86	0	central shopping plaza
 FB Printing Sabah	27221	56672	222	86	1	Lot 25, First Floor, Block F, Royal Plaza Putatan, 88200 Putatan, Sabah	
 FGT Kota Kinabalu	54323	14149	98	86	1	19-1 Lorong Lintas Plaza 2, Kota Kinabalu, 88450	
 Fayeli Hair Beauty Salon	25997	39059	224	86	1	Putatan, 88220	+60178923813
-GMP Bistro & Bar	46728	9821	5	86	1	Shop 4, Lot 11, Ground Floor, Fortuna Commercial Centre, Lorong Seroja 2, Mile 2 1/2, Jalan Penampang, Kota Kinabalu	+60168328178
+GMP Bistro & Bar	46728	9821	5	86	0	Shop 4, Lot 11, Ground Floor, Fortuna Commercial Centre, Lorong Seroja 2, Mile 2 1/2, Jalan Penampang, Kota Kinabalu	+60168328178
 Golden Centre Putatan	24004	54062	72	86	0	Jln Putatan, 89500	+60125861837
 Grace Chapel Penampang	52969	23634	145	86	1	Jalan Penampang, Kota Kinabalu, 88300	+6088717743
 HS Mediclinic & Surgery ITCC Penampang	57184	41970	188	86	1	Penampang	+601129526675
@@ -2225,7 +2225,7 @@ Castrol Auto Service Workshop - Putatan Tyre Enterprise	25958	38755	26	85	1	LOT 
 Castrol Auto Service Workshop - Tiremaster	58862	14452	189	85	1	NT. 21311912, KG. TUNOH, PENAMPANG, Kota Kinabalu, 88300	+60168337377
 Castrol Auto Service Workshop - WK Performance And Service	51797	23705	189	85	1	Lot J1, Kg Mogonibung, Batu 5.5, Jalan Penampang, Kota Kinabalu, 88300	+60128215657
 Castrol Bike Point - Hogono Motor Kota Belud	24303	50564	268	85	1	6, Jln Putatan, Bandar Putatan, Jalan Tombol, Kota Belud, 89500	+60178331111
-Castrol Bike Point - Leong Motor Co	23955	53642	268	85	1	GF, Lot 6, Phase 1, Putatan Town, Kota Kinabalu, 88300	+6088765079
+Castrol Bike Point - Leong Motor Co	23955	53642	268	85	0	GF, Lot 6, Phase 1, Putatan Town, Kota Kinabalu, 88300	+6088765079
 Castrol Bike Point Syarikat Soon Cheong	53719	28892	268	85	1	Ground & 1st Floor, Block 20A Lot 1 Mile 5, Jalan Penampang, Kota Kinabalu, 88560	+6088719687
 Chafé	52042	38785	6	85	0	1 Jalan Aman, Kota Kinabalu, 88450	+60168342665
 Cindy Nail Studio	42319	11087	214	85	1	50, Jalan Banjaran, Kota Kinabalu, 88200	+60163499331
@@ -2310,7 +2310,7 @@ Sekolah Menengah Tinggi Kota Kinabalu	41039	14568	102	85	1	Simpang Jalan Bunga R
 Sephora	28063	10369	92	85	1	Imago Mall, Lot G29-G31, Off Coastal Highway, Kota Kinabalu, 88100	+6088274337
 Seri Putatan Commercial Centre	22801	50738	2	85	1	Putatan, 88000	
 Shell Aviation Depoh Kkia	26709	35521	57	85	1	Kota Kinabalu	
-Sinar Goldsmith	23614	54977	206	85	1	Lot 3, Putatan Court Jalan Putatan, Jalan Putatan Baru 3, 88100	+6088763388
+Sinar Goldsmith	23614	54977	206	85	0	Lot 3, Putatan Court Jalan Putatan, Jalan Putatan Baru 3, 88100	+6088763388
 Softinn Solutions (Kota Kinabalu Branch)	57241	12328	426	85	1	GA Space, 1-1-6, first Blok B, Phase 2, Hilltop, Luyang, Jalan Lintas, Kota Kinabalu, 88300	+60126988172
 Somewhere Karaoke and Cafe	26293	55950	249	85	1	Putatan, 89500	+60143773538
 Speed Tech Solutions	25713	54268	380	85	1	PLATINUM PLAZA, LOT J03A, Jln Putatan, 88200	+601118577297
@@ -2470,7 +2470,7 @@ ED Hair & Beauty Studio	64978	39761	224	83	1	Lot No. 76, Tingkat 1, Megalong Com
 Eduwis Grace Cottage	41767	31862	106	83	1	Grace Cottage, Lot 1, Jln Lintas, Penampang, 88300	+601116621183
 Famous Vape Distribution M Sdn Bhd Sabah	34195	3218	475	83	1	94 Jalan Sembulan Lama, Kota Kinabalu, 88100	+60194930786
 G. Generation Agency	35094	34846	270	83	1	Shoplot No. E36-2, Block E, First Floor Kepayan Perdana Commercial Centre, Penampang, 88200	+601155043929
-Glocal Travel Sabah	26305	56956	59	83	1	No42,Block K,First Floor,Royal Plaza Putatan, 88000	+60102839244
+Glocal Travel Sabah	26305	56956	59	83	0	No42,Block K,First Floor,Royal Plaza Putatan, 88000	+60102839244
 Home Barista Coffee Cafe	42371	11220	28	83	1	Lot 3-A46, 3rd Floor, Kepayan Ridge Central Shopping Plaza, Jalan Banjaran, Kota Kinabalu, 88200	+60173811718
 HorseHill Cafe	57560	60626	28	83	1	Jalan Putatan Ramayah, Penampang, 88620	+601164987880
 Ice Cream Alley	45941	31569	6	83	0	Block I\nLot 19 \nGround Floor\nPlaza 333 Kobusak Commercial Centre\n88300, Kota Kinabalu	+60198806772
@@ -2481,7 +2481,7 @@ Jesselton Village Pharmacy	55279	13202	181	83	1	Lot 52, No. 7-0, Ground Floor, B
 Kah Hiong Ngiu Chap	45874	28194	2	83	1	Block B, Lot 14, Kedai Plaza Grand Millenium, Jalan Pintas, Penampang, 88200	+60178139437
 Kg Babah, Penampang	60928	56925	64	83	0	Penampang	
 Kg Kuai Kandazon	49067	60096	64	83	0	Jalan Putatan Ramayah-Putatan, Penampang, 89500	+60162191068
-Kiong Li Timber Sdn. Bhd.	25110	49477	822	83	1	Jalan Putatan, Batu 6 1/2, Putatan, 88100, Kota Kinabalu, Sabah, 89500	+6088763818
+Kiong Li Timber Sdn. Bhd.	25110	49477	822	83	0	Jalan Putatan, Batu 6 1/2, Putatan, 88100, Kota Kinabalu, Sabah, 89500	+6088763818
 Klinik 1malaysia Putatan	25975	53507	34	83	1	Jalan Putatan	+6088731225
 Klinik Koidupan	54039	29305	34	83	1	KM 7.5, Lot 11, Block 16, Jalan Penampang, Koidupan, 88300	+6088719100
 Lb Performance	25093	45711	150	83	1	mile 6, Jln Putatan, 88200	+60168417327
@@ -2529,7 +2529,7 @@ Warung Nasi Lemak Singgah Rasa	40943	17541	2	83	1	18, Ruang Legar, Kota Kinabalu
 Yeong Ann TCM Acupuncture Therapy Centre	53754	5822	391	83	1	S3, 1st floor Taman Foh Sang, Jalan Kolam, Kota Kinabalu, 88300	+60165276113
 Yunique cafe	45010	30538	28	83	1	Lot 10, Blok B, Pintas Square, Penampang	+60138518280
 宏劲料理 Hung Jin Recipe	63476	10266	74	83	1	Tmn Soon Kiong, Kota Kinabalu	+60168043799
-123 Car Accessories & 4x4 Centre	25320	54260	318	82	1	Lot No. 1,Grd.Floor Putatan Plaza, 88000	+60109521060
+123 Car Accessories & 4x4 Centre	25320	54260	318	82	0	Lot No. 1,Grd.Floor Putatan Plaza, 88000	+60109521060
 36酒Bar	58920	27380	648	82	1	Floor Tech, 1 Lorong Rampai, Kota Kinabalu, 88600	+60146908048
 ABC Uncle Ah Pak	52189	12210	28	82	0	176, Jalan Pelanduk, Kota Kinabalu, 88300	
 Alpro Pharmacy Donggongon	64563	40014	181	82	1	Ground Floor, Lot 3, Block B, Donggongon New Township, Penampang, 89500	+60193907923
@@ -2546,7 +2546,7 @@ Dewan Serbaguna Jkr, Sabah	37347	5224	307	82	0	Jalan Masjid Negeri, Kota Kinabal
 Dinova Curtains	24837	55048	431	82	1	Lot 7Mile 6 1/2, Jln Putatan, 88200	+60178100165
 Donggongon Myeg	62731	40342	133	82	1	Penampang, 89500	+6088729051
 ED.autospa	35777	36729	274	82	1	9 Lorong Cyber Square 2, Penampang, 88200	+60168811100
-Ed's Kopitiam	23910	53586	10	82	1	Lot 4-1, Putatan New Township, 88100	+60109497006
+Ed's Kopitiam	23910	53586	10	82	0	Lot 4-1, Putatan New Township, 88100	+60109497006
 Fitworks Studio	55995	10650	411	82	1	15 Lorong Seroja, Kota Kinabalu, 88300	+60169209102
 Fresh Link	56644	2595	116	82	1	37-0 Lot 27 Block D, Damai Plaza Phase 4, Ruang Kayu Manis, Kota Kinabalu, 88300	+60168359368
 GNC Recycle Sdn Bhd	25179	49428	505	82	1	Batu 6 1/2, Jalan Putatan Ramayah, 88200	+6088764193
@@ -2636,7 +2636,7 @@ Eng Joo Aluminium - Apresi Cabinet, High Performance Door & Window	51734	22716	1
 Eternal Holidays Sdn Bhd	58686	8897	8	81	1	Ground Floor, Shop No. 6, Lorong Kinabalu, Kota Kinabalu, 88300	+6088251299
 Eugene Holiday Sdn Bhd	55455	13384	8	81	1	1 Lorong Lintas Square, Kota Kinabalu, 88300	+60168458724
 Family Care Clinic	64318	19778	693	81	1	Lot 14-0, Beverly Hills Plaza Jalan Bundusan Penampang, Kota Kinabalu, 88300	+6088728052
-Family Care Clinic Putatan	23864	54437	188	81	1	Lot 8 , Tingkat Bawah , Block B, Rumah Kedai Putatan Baru, Jln Putatan, 88100	+6088778666
+Family Care Clinic Putatan	23864	54437	188	81	0	Lot 8 , Tingkat Bawah , Block B, Rumah Kedai Putatan Baru, Jln Putatan, 88100	+6088778666
 Gr Motor Tg. Aru	28780	6579	134	81	1	15 Jalan Aru, Kota Kinabalu, 88100	+6088287678
 Groove Factory Cafe	23807	53146	5	81	1	1st floor, block A, Lot 2, putatan commercial center 1st floor, block A, Lot 2, putatan commercial center putatan, 88200	+60109515344
 HAG Solar and Lighting	59198	27610	358	81	1	B-11-G & B-13-G, Block B, Ground Floor, Pavilion Bundusan, Penampang, 88300	+6088727899
@@ -2696,7 +2696,7 @@ taman digot baru	49271	44017	64	81	0	taman digot baru D3, Penampang, 91000
 AC Academy	56416	2514	807	80	1	Lot 31, Block C, Phase 4, Damai Plaza, Lorong Pokok Kayu Manis 2, Kota Kinabalu, 88300	+6088272262
 Angel Unisex Salon	64091	20875	111	80	1	Bundusan plaza, Kota Kinabalu, 88200	+60122422798
 Atas Hair Salon	45692	31746	111	80	1	Kobusak commercial center, Lot 57,1st floor block G Plaza 333, Jalan Pintas Penampang, 89500	+60146703996
-Avis	27806	10481	107	80	1	Lot No. L1L02 ( C4 ), Kotakinabalu, Sabah, 88740	
+Avis	27806	10481	107	80	0	Lot No. L1L02 ( C4 ), Kotakinabalu, Sabah, 88740	
 B Wellness Studio	57230	11794	49	80	1	Lot 15, 2nd Floor, Ph.1, Jln Lintas, Kota Kinabalu, 88300	+60168350630
 BingBite Cafe @Lintas Square	55023	12815	28	80	1	Jln Lintas, Kota Kinabalu, 88300	+60107009283
 Borneo Sport Rim and Tyre	63641	56194	417	80	1	Jalan Lama Kinarut/Papar, Penampang, 89500	+6088727222
@@ -2851,7 +2851,7 @@ Shorea @The Logg	56434	13720	6	79	0	Jalan Gunung Bintang, Kota Kinabalu, 88300	+
 Siew Dental Laboratory	55762	13032	35	79	1	46, Lorong Unta 11, Kota Kinabalu, 88300	+6088217500
 Sk Kampung Contoh	20969	41761	102	79	1	Jalan Kampung Petagas, Putatan	
 St Mary Immaculate Church Bukit Padang	64005	7552	348	79	1	Kota Kinabalu	
-Station 1 Cafe	63903	21102	11	79	1	Lot A2-0, Ground Floor, Kota Kinabalu, 94700	+6082872240
+Station 1 Cafe	63903	21102	11	79	0	Lot A2-0, Ground Floor, Kota Kinabalu, 94700	+6082872240
 Stesen Keretapi Putatan	22573	62382	446	79	1	Putatan	
 Syarikat Usaha Maju Spare Parts	23273	52848	87	79	1	Ground Floor, Lot 10, Commercial Centre Jalan Pintas Putatan, 88200	+6088763437
 Tadika Permata Bijak	62481	23157	106	79	1	No 42 Lot No S3, Jalan Bundusan & Lorong Perdana 1, Penampang, 88300	+601123060045
@@ -2863,7 +2863,7 @@ Teh Lin Prosthetic and Orthopaedic Centre	46313	8880	660	79	1	Shoplot, No.11, Gr
 The B Studio	55534	2939	111	79	1	Lot 2, 1st Floor, Block A, Lorong Damai Point, Kota Kinabalu, 88000	+60109597014
 The Hairdressers Barbershop	40954	18079	110	79	1	Commercial Centre, Lot 2, GF&1F, Block D, Sri Kepayan, Jalan Pintas, Kota Kinabalu, 88200	+60199559121
 Tusakbiru	42507	11007	310	79	1	Central Shopping Plaza, Kota Kinabalu, 88200	+60165520673
-Udayu Kitchen	21685	43856	139	79	1	40 Jalan Pantai, Kota Kinabalu, 88000	+60109379505
+Udayu Kitchen	21685	43856	139	79	0	40 Jalan Pantai, Kota Kinabalu, 88000	+60109379505
 Uncle Biscuit Cafe and Patisserie	41210	18704	28	79	1	Lot 7 , Block i Ground Floor 88, Market Place, Lorong Pusat Komersil 88, Kota Kinabalu, 88300	+6088278903
 Vino Vino Retail	46273	31645	247	79	0	Lrg Plaza 333, Penampang, 89500	
 WJ Motor Sabah	56741	30883	268	79	1	Lot 59.0, Block G, Bundusan Square Kota Kinabalu, Sabah, Penampang, 88300	+6088712917
@@ -2898,7 +2898,7 @@ Glowbest Capital Sdn. Bhd.	49766	21998	227	78	1	2, Lido Plaza, Lot 3 & 4, second
 Happy Garden Restaurant	41432	18735	2	78	1	Lot No. 1, BLK i, Ground Floor, 88 Marketplace, Lorong Pusat Komersil 88/1, Kota Kinabalu, 88300	+60143730977
 Hyundai Penampang Branch	54101	27261	150	78	1	Rightpower Hyundai Building, W.K Commercial Centre, Bundusan Mile 5, Penampang Baru, Jalan Penampang, 88300	+60164763138
 ITCC Shopping Mall	56666	41426	92	78	0	ITCC, Jalan Pintas Penampang, 89500	+60168239283
-Ikhsan Glory	40527	17032	355	78	1	23-1,(tkt 1) jalan AU 1A/4B, taman keramat permai, Kota Kinabalu, 54200	+60145674567
+Ikhsan Glory	40527	17032	355	0	0	23-1,(tkt 1) jalan AU 1A/4B, taman keramat permai, Kota Kinabalu, 54200	+60145674567
 Ikhwan Restaurant Kota Kinabalu	33450	4267	6	78	0	Grace Ville, Jalan Pantai Sembulan, Kampung Sembulan, 88100 Kota Kinabalu, Sabah	+601124347313
 Impact Zone	58356	7881	72	78	1	1st Floor Lot 13, Jalan Kolam &, Lorong Margosa 1, Kota Kinabalu, 88300	+6088316969
 Indahmanis Label Sticker & Packaging	57509	32064	124	78	1	Lot No. 4, Limbanak Warehouse, Jalan Penampang, Mile 5 1/2, Kota Kinabalu, 88200, Kota Kinabalu, Sabah, 89500	+6088710981
@@ -3514,7 +3514,7 @@ Restaurant Ikan Portugis	44987	30544	44	77	0	Lot No 10, Ground Floor, Pintas Squ
 Restaurant Mak Yah Masakan Jawa Timur	24223	53714	2	77	0	3, Putatan, 89500	
 Restoran Amir Khan Malakan	25861	40495	60	77	0	Jalan Petagas, Kota Kinabalu, 88200	+60168425141
 Restoran Ikan Portugis	31459	35242	95	77	0	LOT 27 Lorong Millennium Centre, Kota Kinabalu, 88200	
-Restoran Ratu Minang	47155	12635	2	77	0	Block 2, Unit 2-0-19, Ground Floor, Lorong Api Api 2, Kota Kinabalu, 88000	+601160999248
+Restoran Ratu Minang	47155	12635	2	0	0	Block 2, Unit 2-0-19, Ground Floor, Lorong Api Api 2, Kota Kinabalu, 88000	+601160999248
 Restoran Ulam Kampung	34229	8343	16	77	0	Lorong Bunga Telur, Kota Kinabalu, 88100	
 Restore Chiropractic	55859	16534	550	77	0	No 113, Lorong Palas 1, Taman Jindo, 88300 Kota Kinabalu, Sabah	
 Revolucamp Rx Training Centre	26419	57192	49	77	0	Lot 37, 2nd Floor, Block L, Royal Putatan Plaza, 89500	
@@ -3854,7 +3854,7 @@ My Art Studio	45021	30443	535	75	1	Lot 10, 1st Floor, Pintas Square, Jalan Penam
 Nabalu Dancesport Circle	56809	13692	443	75	1	33, Lorong Cina 2, Kota Kinabalu, 88300	+60128236603
 Nasi Ayam Yus	23677	53345	2	75	1	LOT 9,1ST FLOOR PUTATAN TOWNSHIP,88200 PUTATAN Pekan	+60146540026
 New City Equipment Furniture	54192	40602	86	75	1	Unit No 11, Ground Floor I-Plaza Commercial Centre, Jalan Pintas, Penampang, 89500	+6088714455
-Orion Rigel Stars Security	25918	40513	45	75	1	Lot 2, Jalan SRK Petagas Putatan, Kota Kinabalu, 88100	+6088775782
+Orion Rigel Stars Security	25918	40513	45	75	0	Lot 2, Jalan SRK Petagas Putatan, Kota Kinabalu, 88100	+6088775782
 Padang Kawad IPK Sabah	30207	26317	133	75	0	1 Jln Kepayan, Kota Kinabalu, 88200	
 Perfect vision optics	55307	15134	258	75	1	88300, Jln Lintas, Kota Kinabalu	+6088713003
 Print Shop KK (Lintas)	54442	14661	222	75	1	7, Lorong Lintas Plaza 3, Kota Kinabalu, 88300	+60123143881
@@ -3896,16 +3896,16 @@ Bukit Kokol, Menggatal	36613	23089	7	74	0	Jalan Menggatal, Kota Kinabalu
 CF Chan Furniture	24632	51814	86	74	1	BATU 6, JALAN PUTATAN, 88200	+6088771772
 Chiu's The Modern Local	40413	19144	10	74	1	2, 88 Marketplace, Block D, Ground Floor, Lot 8, Lorong Pusat Komersil 88, Kota Kinabalu, 88300	+6088204185
 Coop Mart supermarket	23142	55486	13	74	1	Lot 19, 20 & 21, Jln Putatan, 88200	+6088767118
-Delta Bonus Credit Sdn. Bhd. (Putatan)	25810	55703	355	74	1	Lot A5, First Floor Grand Plaza Putatan, 88100	+60168321918
+Delta Bonus Credit Sdn. Bhd. (Putatan)	25810	55703	355	74	0	Lot A5, First Floor Grand Plaza Putatan, 88100	+60168321918
 Dewan Serbaguna Pasir Putih Putatan	19057	52229	133	74	0	Putatan	
 Dolphin Learning Centre	46188	8549	287	74	1	Jalan Penampang Baru, 88200	+60168300729
-Dream Farm Kinabalu	42490	22856	101	74	1	DREAM FARM KOTA KINABALU, sabajuta sdn bhd, jalan sang kancil 3, karamunsing, 88000	
+Dream Farm Kinabalu	42490	22856	101	74	0	DREAM FARM KOTA KINABALU, sabajuta sdn bhd, jalan sang kancil 3, karamunsing, 88000	
 Epic tint	61371	24966	157	74	1	Ground floor lot 43A, 0, Penampang, 88300	+60166557691
 Fish and chip sebenarnya	28336	10634	2	74	1	Jalan Tanjung Aru plaza rastoran pakmus, Kota Kinabalu, 88600	+601151444498
 GreedSpeed Motor	58288	31847	61	74	0	Lot 6, Ground Floor, Poly Nasib(HSK) Industrial Centre Ph 2, Km 9 Penampang Road Penampang, 88300	
 Gwiyomi Studio & Cafe	58521	27621	372	74	1	35 Lorong Pavilion Bundusan 1, Penampang, 89500	
 Harmony Music	55398	13240	457	74	1	Ground Floor Lot 5-0 Block G, Jalan Lintas, Lrg Lintas Square, Kota Kinabalu, 88300	+60128536685
-Hati Budi Enterprise	29923	65487	409	74	1	Lot 13, Jalan Ketiau Putatan, 88100	+60178967551
+Hati Budi Enterprise	29923	65487	409	74	0	Lot 13, Jalan Ketiau Putatan, 88100	+60178967551
 Homestay Aleesya homestay tanjung aru kota kinabalu	27693	6964	70	74	1	tengah, No 28 jalan tengah lorong masjid, Jalan Kampung Tanjung Aru Baru, Kota Kinabalu, 88100	+60163131394
 Jaya automart 3 Putatan	25275	55258	105	74	1	Lot H 1-0 K 2-0 Block H, Ground Floor Lorong Grand Plaza Putatan 5, Grand Plaza Putatan Putatan, 88200 Kota Kinabalu, Sabah	+60168012789
 KK Hightpointe Life	62429	40412	145	74	1	Lot 26, 1st Floor, Wisma Hemat Fajar, Jln Datuk Peter Mojuntin, Penampang, 89500	+60168423894
@@ -3952,7 +3952,7 @@ Taska Jasa Ku	57343	13763	106	74	1	123, Lorong Cina 2, Kota Kinabalu, 88300	+601
 Tealive Plaza Putatan	24900	54956	58	74	1	Plaza putatan, 88200	+6088764310
 The Black Whale 黑鯨	46279	31368	58	74	1	Lot 83, Ground Floor, Penampang	+60197099090
 The Little Kitchen	46484	18513	10	74	1	Lorong Rampai, Taman Cantek, Kota Kinabalu, 88200	+60168242060
-Timpohon Gate Kinabalu National Park	39418	36869	204	74	1	Sabah Parks, 46 Jalan Coastal, Kota Kinabalu, 88100	
+Timpohon Gate Kinabalu National Park	39418	36869	204	74	0	Sabah Parks, 46 Jalan Coastal, Kota Kinabalu, 88100	
 Top and Best Auto Parts Supply	63851	20211	87	74	1	Lot 12, Phase 2, HSK Industrial Centre, Jalan Bundusan Penampang, 88200	+6088710309
 Treasure Nita Car Wash	33701	4232	274	74	1	27-2-0, Lorong Grace Square 2, Kota Kinabalu, 88100	+60178138930
 UTC Sabah Futsal Court	39043	1840	458	74	1	5, Jalan Sembulan Lama, Kota Kinabalu, 88100	+60146317525
@@ -3978,7 +3978,7 @@ Bakso Survay Penampang	54334	27818	74	73	1	Jalan Penampang, 88200	+60106632272
 Berjaya Station	55728	2428	286	73	1	BLOCK G, GROUND FLOOR, LOT 52, SHOP (DBKK NO, LUYANG, 10-0, Jalan Damai, Kota Kinabalu, 88300	+60128261302
 CT Gold	60342	2989	228	73	1	City Mall, Jalan Lintas, Kota Kinabalu, 88300	+60169376289
 Ceramic Pro KK	48651	13158	274	73	1	Mile, 1, 2, 25, Housing estate, 2, Jalan Penampang, Kota Kinabalu, 88200	+601110549094
-Crc	42046	7328	651	73	1	5, Jalan BK 4/2, Bandar Kinrara, Kota Kinabalu, 47180	+60380750593
+Crc	42046	7328	651	0	0	5, Jalan BK 4/2, Bandar Kinrara, Kota Kinabalu, 47180	+60380750593
 D'Artsign	54931	12726	463	73	1	Lot77, DBKK (26-1), 1st Floor, Block J, Lintas Square, Jln Lintas, Kota Kinabalu, 88300	+60168189283
 De Nutri Zone	42302	11130	730	73	1	1A34, Jalan Banjaran, Kota Kinabalu, 88200	+60168477229
 Eagle Group Sabah	63578	20206	72	73	1	Block A3A-3, 4th Floor, T1@Bundusan, Jalan Bundusan Penampang, Bundusan, 88300	+6088715729
@@ -4192,7 +4192,7 @@ Restoran Apiwon	36141	2562	2	71	0	1 Lorong Sembulan, Kota Kinabalu, 88100
 SIB Putatan Ministry Centre	26373	55837	145	71	1	1 Lorong Grand Plaza Putatan, 88200	+60168144042
 Salun Mahligai Seri SMK DPM	53810	43871	224	71	0	SMK DATUK PETER MOJUNTIN, Penampang	
 Sangrila Resort Tanjung Aru	19592	7194	80	71	0	Jalan Ums, Kota Kinabalu	
-Sekolah Kebangsaan Pekan Semporna	25798	30659	50	71	1	91308, Kota Kinabalu	
+Sekolah Kebangsaan Pekan Semporna	25798	30659	50	71	0	91308, Kota Kinabalu	
 Sekolah Rendah Kebangsaan Petagas	29906	40498	50	71	1	Kg Sekambuh Petagas, Kota Kinabalu	
 Shell Jalan Kolam	46956	1322	41	71	1	357 Jalan Kebajikan, Luyang, Kota Kinabalu, 88300	+6088250422
 SkyArena	50499	21830	127	71	1	Mile 3.5, Jalan Penampang, Kota Kinabalu, 88300	+601165752575
@@ -4285,7 +4285,7 @@ Perumahan Ibu Pejabat Polis Kontinjen Sabah	35595	22613	64	70	0	Kota Kinabalu, 8
 Pick and Save	46540	9340	13	70	1	Lot 3C, Jalan Penampang, Kota Kinabalu, 88300	+6088273451
 Politeknik Kota Kinabalu	60933	2808	63	70	1	Kota Kinabalu	
 Proton & Perodua Zairey	35731	2461	61	70	1	29 Jalan Pantai Sembulan, Kota Kinabalu, 88100	+60109583389
-Rainbow Educational Centre	40902	18408	50	70	1	29 Jalan Tunku Abdul Rahman, Kota Kinabalu, 88000	+60162978785
+Rainbow Educational Centre	40902	18408	50	70	0	29 Jalan Tunku Abdul Rahman, Kota Kinabalu, 88000	+60162978785
 Restaurant New Shan Fu 新珊瑚茶餐室	35965	2694	2	70	1	2 Jalan Sembulan, Kota Kinabalu, 88100	+60168018560
 Restoran Ming Seng Hwang 明心旺茶室	54044	17906	11	70	0	Taman Cendawan Shoplot, Kota Kinabalu	
 SO-EN Florist	54346	11927	73	70	1	47, Lorong Siamang, Kota Kinabalu, 88300	+60105898999

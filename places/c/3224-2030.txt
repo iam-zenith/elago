@@ -10,7 +10,7 @@ Kampung Permata, Pontian, Johor	17169	62683	64	98	0	Pontian
 Klinik Pergigian Pontian KK3	17897	60009	35	98	1	Lorong Haji Ahmad, Pontian, 82000	
 OYO Homes Persada Hasra Homestay	30908	55646	1	98	1	27, Lorong Haji Ahmad Zawawi, Jalan Pt Semerah, Pontian, 82000	+60350378296
 Pei Chun High School	19894	58247	51	98	0	Pontian Besar, Jalan Persisiran Megah, 82000	+6076868268
-Restoran Permata Satu	30071	21177	2	98	1	MY Johor pontian Kampung Parit Baharu 1 taman permata kayu ara pasong 邮政编码:, Api Api, 82000	+6076951419
+Restoran Permata Satu	30071	21177	2	98	0	MY Johor pontian Kampung Parit Baharu 1 taman permata kayu ara pasong 邮政编码:, Api Api, 82000	+6076951419
 SMK Sri Perhentian	17777	56977	102	98	0	53, Jalan Parit Ibrahim, Pontian, 82000	+6076871606
 Semerah Garden Hotel	25196	61550	1	98	1	1, Jln Sri Semerah 1, Pontian, 82000	+6076871001
 Shell-Licious Medan Ikan Bakar Pontian	15183	55264	95	98	1	Lot 6405 Jalan Alsagoff Pontian Besar, 82000	+60108118963
@@ -39,7 +39,7 @@ Klinik Kesihatan Kayu Ara Pasong	31687	17114	34	95	1	Jalan Parit Sikom, Api Api,
 Kopi 4x4	35487	13353	10	95	1	Kopi 4x4, Jalan Kolam Air, Pontian, 82100	+601125408311
 MJbarbershop	25270	60746	110	95	1	NO 3 LORONG MOHD YUSUF JALAN PT SEMERAH 82000, Pontian	+60177540436
 Pine Tree Home Care Centre	26470	65351	314	95	1	277, Lorong Setia, Jalan Parit Mesjid, Pontian, 82000	+60197766666
-Pontian Vape Houz	4995	30654	286	95	1	Lot 78, parit 4, Api Api, 82000	+60127844154
+Pontian Vape Houz	4995	30654	286	95	0	Lot 78, parit 4, Api Api, 82000	+60127844154
 U&D Cococnut Shake	17430	58211	32	95	1	Pontian, 82000	+601117569287
 Homestay Bonda Robiah Pontian	28205	59999	256	94	1	No 1 Lot 2468 Lorong Haji Sarbini, Jalan Parit Semerah, Pontian, 82000	+601164518561
 Kedai Kopi Java Pitstop	34742	39548	10	94	1	LOT 16735, TL 69 KAMPONG PARIT JAWA, KAYU ARA PASONG, Pontian, 82010	+60137620056
@@ -83,7 +83,7 @@ Wad Lelaki Hospital Pontian	19381	62166	295	89	0	Hospital Pontian, KM 2, Jalan A
 Desa Sri Pontian	17635	60772	64	88	0	Pontian	
 Masjid Jamek Kampung Parit Masjid	43531	62396	36	88	1	Kg. Parit Masjid, Rimba Terjun, 82000	+60351240822
 Sekolah Kebangsaan Api-Api	7236	37225	40	88	0	Parit 2, Kampung Api-Api, Pontian, 82000	+6076952429
-Long Life Driving School	63055	47013	296	87	1	lot 843, Bt, 32, Jln Parit Selangor, Pontian, 82000	+60137006007
+Long Life Driving School	63055	47013	296	87	0	lot 843, Bt, 32, Jln Parit Selangor, Pontian, 82000	+60137006007
 Masjid Jamek Kampung Parit Sikom Hulu	34235	5115	36	87	1	Pontian	
 Oriental Imaging Enterprise 东方影像馆	17317	57906	366	87	1	350 Jalan Alsagoff, Pontian, 82000	+6076871004
 Teratak Makan Salmah	20480	60702	2	87	1	67 Lorong Keadilan, Pontian, 82000	+60127801967
@@ -96,8 +96,8 @@ Steady one salon	20348	58759	111	86	1	16, Jalan Megah 2, Pontian, 82000	+6013542
 Kampong Parit Basilam	63396	8204	64	85	0	kayu ara pasong, Pontian, 82000	
 Masjid Jamik Parit Haji Siraj	34218	5135	36	85	1	Pontian, 82100	
 Pontian Harvest	19917	59122	145	85	1	11, Jln Megah 1, Pontian, 82000	+6075582927
-SKS Point Pontian	49140	22428	92	85	1	Parit Masjid, Pontian, 82000	+60177995472
-Sekolah Kebangsaan Parit Sapran	21094	16125	50	85	1	Kayu Ara Pasong, Johor, Pontian, 82000	+6076951726
+SKS Point Pontian	49140	22428	92	85	0	Parit Masjid, Pontian, 82000	+60177995472
+Sekolah Kebangsaan Parit Sapran	21094	16125	50	85	0	Kayu Ara Pasong, Johor, Pontian, 82000	+6076951726
 Unit Kecemasan&Trauma Hospital Pontian	19307	62064	248	85	0	Pontian	
 九号馆 N9 Homestay	48907	59905	39	85	1	Lorong Riang, Taman Riang, Jalan Parit Mesjid, 82000 Pontian,Johor.	+60127909611
 JELIRO KELfood	20240	58720	2	84	1	5, Jalan Megah 2, Pontian, 82000	+60193578482
@@ -123,15 +123,15 @@ Lokman Trading Hardware	3828	28523	441	82	1	Kampung Parit Haji Dahlan, Jln Ponti
 Masjid Ar Raudhah, Jln Parit Mesjid	34645	65465	36	82	1	Pontian	
 Nikmat Noodles Pontian (Mee Sedap)	16417	61104	16	82	1	Pontian, 82000	+601137729852
 SMK Kayu Ara Pasong TS25	29058	23780	102	82	0	Jalan Kayu Ara Pasong, Api Api, 82010	+6076952080
-Homestay Pontian - Izz Homestay	8470	37314	1	81	1	8 Jalan Bahagia 6, Pekan Nanas, 81500	+60137441905
+Homestay Pontian - Izz Homestay	8470	37314	1	0	0	8 Jalan Bahagia 6, Pekan Nanas, 81500	+60137441905
 Kampung Parit Jawa, Pontian, Johor.	47286	51723	64	81	0	Pontian	
 Kg Sri Dungun.pontian Besar.	16525	54413	64	81	0	Pontian	
 Masjid Jamek Nurul Iman	20809	41752	36	81	1	138-A, JLN SRI PELANG, Pontian, 82100	
 SpeEd Smk Kayu Ara Pasong, Pontian, Johor	26356	25311	50	81	1	Pontian	
 Wang Sheng 万成	15940	55997	228	81	1	278, Jalan Asalgoff, Pontian, 82000	+6076874826
 Masjid Kg Parit Kudus, Pontian	44265	47236	36	80	1	Jalan Parit Kudus, Pontian, 82000	
-Sri Tanjung Leisure Farm 景瑞生态农场	31402	20155	101	80	1	20 Jalan Parit Bugis, Api Api, 82000	+60127013755
-Sri Tanjung Leisure Farm 景瑞生态农场	46780	22452	101	80	1	20 Jalan Parit Bugis, Api Api, 82000	+60127013755
+Sri Tanjung Leisure Farm 景瑞生态农场	31402	20155	101	80	0	20 Jalan Parit Bugis, Api Api, 82000	+60127013755
+Sri Tanjung Leisure Farm 景瑞生态农场	46780	22452	101	80	0	20 Jalan Parit Bugis, Api Api, 82000	+60127013755
 Taman Desa Harta Ria, Pontian	26322	60159	27	80	0	Taman Desa Harta Ria, Pontian	
 Taman Saujana	33717	60358	64	80	0	Pontian	
 Beauty Code Hair	24331	58652	224	79	0	31 Jalan Idaman 3, Pontian, 82000	+60163599472
@@ -167,7 +167,7 @@ Tepijalan.	15121	51420	28	77	0	Lot 2496, Pontian, 82000
 大同小学篮球场	15968	56386	513	77	0	Jalan Alsagoff, Pontian Besar, 82000	
 笨珍關聖壇	29724	58139	80	77	1	LORONG KASSIM, JALAN PARIT SEMERAH, Pontian, 82000	+60127267827
 Astana Homestay	26066	60889	70	76	1	2024, Jln Parit Semerah, Pontian, 82000	+60175535317
-Masjid Jamik Parit Selangor	61724	44079	36	76	1	Parit Selangor, Pontian, 82000	
+Masjid Jamik Parit Selangor	61724	44079	36	76	0	Parit Selangor, Pontian, 82000	
 Sekolah Kebangsaan Pontian Besar	21031	54605	50	76	1	Jalan Parit Ibrahim, Pontian, 82000	+6076860572
 Taman Mekar	30327	19701	77	76	0	Taman Mekar, Api Api, 82010	
 欣暘美食品貿易公司 Sin Yang Food Trading	20246	58652	74	76	1	9 Jalan Megah 1, Pontian, 82000	+60127506826
@@ -193,9 +193,9 @@ Kg Parit Mesjid, Pontian, Johor	42916	63534	64	73	0	Pontian
 Kg,Parit Lintang,Pontian,Johor	55164	17211	64	73	0	Pontian	
 Masjid Jamek Ar-Rahman Kg. Api-Api Pontian, Johor Bahru.	7310	37044	90	73	1	Pontian Besar	
 SM Home Furnishings Centre Pontian	17419	57712	86	73	1	No. 1, Lot 4225 Jalan Alsagoff, Pontian, 82000	+6076861336
-Sekolah Agama Parit Semerah	60632	36861	50	73	1	jalan parit semerah, kampung dalam, 82000 pontian johor	
-Surau Kampung Parit Selangor	57873	30768	36	73	1	Jln Parit Selangor, Pontian, 82000	+6077856767
-loong_bubbletea	18909	61768	58	73	1	kukup ptd2659 AIR MASIN KUKUP PONTIAN JOHOR, 82300	+601110658288
+Sekolah Agama Parit Semerah	60632	36861	50	73	0	jalan parit semerah, kampung dalam, 82000 pontian johor	
+Surau Kampung Parit Selangor	57873	30768	36	73	0	Jln Parit Selangor, Pontian, 82000	+6077856767
+loong_bubbletea	18909	61768	58	73	0	kukup ptd2659 AIR MASIN KUKUP PONTIAN JOHOR, 82300	+601110658288
 厚朴中医	33883	60260	188	73	1	568 Jalan Saujana 23, Pontian, 82000	+60127648083
 Fohmay Paper Products Sdn Bhd	25748	65111	419	72	1	Lot2172 Api-Api Pt. Empat 82000 pontian Johor malaysia	+6076952416
 General Hospital, Pontian	18090	60173	275	72	1	Pontian	
@@ -216,7 +216,7 @@ Terapi Abang Letop Api-Api	8584	18133	23	71	0	LOT 735 KG. API-API\n82000I \nPONT
 Warong Cendol Santan Sawit	57003	29377	147	71	0	P/S 81,KM 52, KAMPUNG PARIT SELANGOR JALAN JOHOR, Pontian, 81500	+601112710149
 Klinik pakar hospital pontian	19376	62031	34	70	0	Pontian	
 Masjid Kampung Parit Kudus , Pontian	46683	45660	36	70	1	Pontian	
-Pusat Hemodialisis Afiat Care	2201	27922	381	70	1	13, 1/1, Jalan Seri Api Api, 82000	+60177427014
+Pusat Hemodialisis Afiat Care	2201	27922	381	70	0	13, 1/1, Jalan Seri Api Api, 82000	+60177427014
 Restoran AKRD	30930	19322	16	70	1	NO.42,KG, Api Api, 82010	+6076951261
 Sjkt Jalan Parit Ibrahim, Pontian	18483	56636	254	70	1	Pontian	
 Surau Taman Megah Pontian	23887	57196	36	70	0	Jalan Megah 22, Pontian, 82000	+6075548283

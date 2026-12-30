@@ -9,7 +9,7 @@ Sekolah Menengah Teknik Sejingkat	28820	54146	50	97	0	Lot 216, Fasa II, Taman Pe
 Amsyar Gym	19814	61043	49	96	1	Kuching, 93050	+60198275001
 Emart Sejingkat	18847	60571	13	96	0	Lot 1574, Block 7, Kuching, 93050	+6082432766
 Giatmara Santubong	11747	54273	482	96	1	B1 MARA HALAL INDUSTRI, Jalan Bako, Kuching, 93050	+6082439726
-Nur Hidayatis Salam Mosque	52542	26905	36	96	1	Jalan Bako, Kuching, 93350	+60138495528
+Nur Hidayatis Salam Mosque	52542	26905	36	96	0	Jalan Bako, Kuching, 93350	+60138495528
 Penview Convention Centre	31874	57956	72	96	1	Kuching, 93050	+60168897063
 Kolej Komuniti Santubong	20275	61523	56	95	1	Sublot 37-40, Blk B, Kementerian Pendidikan Tinggi, Jalan Bako, Kuching, 93050	+6082432691
 Leaves Food Industries	44526	56420	55	95	1	Lot 759,Block 8, Jalan Demak Maju, Lorong 6, Kuching, 93050	+601122339999
@@ -18,7 +18,7 @@ PETRONAS Station	19450	58610	41	95	1	Sejingkat, Kuching, 93050
 Sekolah Menengah Kebangsaan Bako	42655	18799	50	95	1	Jalan Bako, Kuching, 93010	+6082432251
 Agensi Penguatkuasaan Maritim Malaysia Wilayah Sarawak	63482	18806	132	94	1	Muara Tebas, Kuching, 93050	+6082432475
 Leesing Logistics (E.M) Sdn Bhd	22295	61600	244	94	1	Lot 1109 (1044), Block 7, Lorong Demak Laut 5, Sejingkat Industrial Park, Jalan Bako, 93050, Kuching, Sarawak	+6082433097
-Lorong Haruan, Taman Bako	31488	6468	32	94	1	Lorong Haruan, Kuching, 94300	
+Lorong Haruan, Taman Bako	31488	6468	32	94	0	Lorong Haruan, Kuching, 94300	
 Sejingkat Power Corporation	54493	24236	437	94	1	Jalan Kampung Goebilt, Kuching, 93010	+6082439660
 Taman Pristana Demak	16878	58835	27	94	1	Jalan Demak Laut, Kuching, 93050	
 Harus Saujana Sdn Bhd	33576	50266	138	93	1	Lot 1228, Block 8, Muara Tebas Land District, Demak Laut Industrial Park, Kuching, 93050	
@@ -37,9 +37,9 @@ Bako Terminal	30367	4556	388	91	1	Kuching
 Pasar Nelayan Bako	45710	18272	299	91	1	Jalan Bako, Kuching, 93050	
 Taman Mesra Kampung Bako	39827	25830	27	91	1	Lorong Arawana 5, Kuching, 93050	
 Awang Motor Sdn. Bhd.	27630	55615	150	90	1	5 Jalan Bako, Kuching, 93050	+60167550866
-Hana AutoGarage	46609	25910	383	90	1	no49 lorong 1b,kampung sandong jalan stephen yong, Kuching, 93250	
+Hana AutoGarage	46609	25910	383	0	0	no49 lorong 1b,kampung sandong jalan stephen yong, Kuching, 93250	
 IMetal	30651	49429	441	90	1	Lot 1221, Phase 2A, Kuching, 93050	+6082496336
-Ice Station	19017	60545	167	90	1	Kuching, 93450	+60168611031
+Ice Station	19017	60545	167	90	0	Kuching, 93450	+60168611031
 Klinik 1 Malaysia Demak Laut	20468	61285	34	90	1	Jalan Demak Laut 1, Kuching	
 Pasar Baru Demak	20138	61035	235	90	0	Kuching	
 Pharmaniaga Logistics	6627	54254	244	90	1	Muara Tebas Land District, Lot 1024, Block 7, Jalan Demak Laut 3, Kuching, 93050	+6082432800
@@ -77,7 +77,7 @@ Kolej Matrikulasi Sarawak	27854	53567	56	84	0	Kuching, 93050	+6082439100
 Kpg Bako	35311	6883	64	84	0	Kuching	
 Pasar Tani Demak Laut	20855	61563	235	84	1	7, Jalan Bako, Kuching, 93050	
 Restaurant Umairah	40914	13162	16	84	1	9, Jalan Kampung Bako, Kuching, 93010	+60105302229
-Robin Dockyard and Engineering	57571	50280	201	84	1	Lot 848, Kuching, 93450	+60128085510
+Robin Dockyard and Engineering	57571	50280	201	84	0	Lot 848, Kuching, 93450	+60128085510
 Rose Cafe	39111	11216	2	84	1	Unnamed Road, Kuching, 93010	+60164107529
 Brooke Holding	26698	59102	233	83	1	47 Jalan Bako, Kuching, 93050	
 Kampung Sejingkat	39207	60963	77	83	1	Kuching	
@@ -86,7 +86,7 @@ Sejingkat Mobile Station	18596	61321	156	83	1	5 Jalan Bako, Kuching, 93050	+6010
 Yong Heng Enterprise	18022	60640	31	83	1	B-G-1 Lt, 1329, Jalan Bako, Kuching, 93050	+60128496656
 Dapur Lanchot	31066	4511	147	82	1	Pasar Nelayan Bako, Jalan Bako, Kuching, 93059	+601125081565
 Maxigro	40709	52087	131	82	1	Lot 848, Demak Laut Industrial Park, Jalan Bako, Kuching, 93050	+6082265910
-QASWA CAFE	42535	39505	28	82	1	342 Jalan Foochow 1, Kuching, 93300	+60194983143
+QASWA CAFE	42535	39505	28	0	0	342 Jalan Foochow 1, Kuching, 93300	+60194983143
 Kafe Ayam Bakar B	31755	58330	28	81	1	8 Jalan Bako, Kuching, 93050	+60138211324
 Kompleks Maritim Wilayah Sarawak Muara Tebas	63578	17408	133	81	1	Kuching	+60149945721
 Kpg. Senari, Jalan Bako.	44515	36935	64	81	0	Kuching	

@@ -29,7 +29,7 @@ Restoran Roha CT Enterprise	58322	49063	16	97	1	Parit Jawa, 84150	+60197755702
 Teck Huat Tyres and Battery	57195	47835	104	97	1	Sebelah BHPetrol, 178, Jalan Omar, Parit Jawa, 84150	+601155835570
 亲善茶室	55193	47156	11	97	1	77-4, Jalan Jabbar, Parit Jawa, 84150	+60136310812
 Izan Perabot - Celine Design	14375	6057	86	96	1	KM 4, Jln Abdul Rahman, Muar, 84000	+60168702876
-Kedai Makanan Hai Sing	49863	52171	11	96	1	KN 3/3, Kampung Nelayan, Parit Jawa, 84000	+60126945564
+Kedai Makanan Hai Sing	49863	52171	11	96	0	KN 3/3, Kampung Nelayan, Parit Jawa, 84000	+60126945564
 Masjid Jamek Pinang Seribu	55427	20409	36	96	1	Parit Bakar	
 Restoran Pantai	49396	52357	95	96	1	Parit Jawa, 84150	+60173933115
 Trata' Leka	51797	53216	1	96	1	Parit Jawa, 84150	+60133699545
@@ -68,7 +68,7 @@ Klinik Kesihatan Parit Jawa	55005	44929	34	92	1	Jalan Temenggong Ahmad, Parit Ja
 PUSPAKOM Muar	31112	15405	243	92	1	Lot 3587, Jalan Temenggung Ahmad, Mukim Parit Bakar, Johor, Jalan Temenggong Ahmad, 84010	+6069812934
 SK Sri Jamil	65097	56283	50	92	0	Jalan Muar, Sri Menanti, 84150	+6069872232
 Wak Barber	27136	13069	110	92	1	Jalan Temenggong Ahmad, Parit Bakar, 84000	+60132893397
-Wei Five Six Enterprise	52394	42209	53	92	1	MY JOHOR MUAR Parit Jawa, LOT 1537, Jalan Temenggong Ahmad, 84000	+601116435966
+Wei Five Six Enterprise	52394	42209	53	92	0	MY JOHOR MUAR Parit Jawa, LOT 1537, Jalan Temenggong Ahmad, 84000	+601116435966
 Caltex Parit Bakar	26663	11923	41	91	0	351 Jalan Temenggong Ahmad, Parit Bakar, 84010	+6069811900
 Klinik Parit Jawa	56916	47334	159	91	0	8, Jalan Omar, Parit Jawa, 84150	+6069874094
 Kolam Parit Jawa (吧冬钓鱼台)	49425	52248	42	91	1	LOT 3533 JLN KG NELAYAN BENTENG, Parit Jawa, 84150	+60147377525
@@ -83,7 +83,7 @@ Sk Parit Bakar Darat	43394	5063	50	90	1	Parit Bakar, 84000
 Surau Khusyu'iyyah	11332	2912	36	90	1	No. 4, 1, Jln Abdul Rahman, Muar, 84000	
 Warung Rimbun Hijau	49430	27879	267	90	1	TL 35, Kampung, Jalan Temenggong Ahmad, Muar, 84150	+601128240662
 Homestay Tokba	17743	17803	70	89	1	Jln Junid, Parit Bakar, 84000	+601118687867
-Imtiyaz Cafe & Catering	27158	12481	2	89	1	No 459, Lot 150, Senawang City Square, Parit Bakar, 70450	+60123849839
+Imtiyaz Cafe & Catering	27158	12481	2	89	0	No 459, Lot 150, Senawang City Square, Parit Bakar, 70450	+60123849839
 Kedai Makan Tokba	17544	17815	2	89	1	J132, Parit Bakar, 84000	+601118687867
 Masjid Jamek Ubuddiah Parit Limbong	47007	36536	90	89	1	J31, Parit Jawa, 84150	
 Parit Bakar Laut, Muar	20258	15713	64	89	0	Parit Bakar	
@@ -109,7 +109,7 @@ Farm Fresh Stokis Muar	5518	2633	13	86	1	No 2 Jalan Sierra 1, Pusat Komersil Sie
 Lepak Pekan	9893	115	2	86	1	Lot 6052 Lorong Hj Umar Pekan Baru Parit Yusof, Muar, 84000	+60143179848
 Mak Pon - Mee Bandung Power	4789	1755	147	86	1	Muar	+6069539464
 Masjid Al-Ehsan, Parit Jawa Muar Johor	55267	46649	36	86	1	Parit Jawa	
-Miezan Barber shop	43548	32484	110	86	1	rumah kedai, Jalan Parit Samsu, Parit Jawa, 84000	+601139249335
+Miezan Barber shop	43548	32484	110	86	0	rumah kedai, Jalan Parit Samsu, Parit Jawa, 84000	+601139249335
 OneHeart Clinics Klinik Puteri	50568	50089	188	86	1	3 Jalan Seroja 11, Parit Jawa, 84150	+60129818579
 Restoran Yuan Wei (原味亚参鱼)	51109	50681	11	86	1	No. 163-21 Bawah, Jln Abdul Jabbar, Parit Jawa, 84150	+60192896594
 Restu Ambulance Service	11269	840	188	86	1	Muar	+60196565532
@@ -145,7 +145,7 @@ Ah Yap Motor Service	27955	14157	268	81	1	No. 18, Jalan Puncak 1, Pekan, Parit B
 Bus Stop Kitchen	17868	384	44	81	1	POS 122, KM 3.16, Jalan Temenggong Ahmad, Muar, 84000	+60144007547
 Kedai Runcit Muslim Best	59722	50331	13	81	1	Jalan Omar, Sri Menanti	+60136031309
 Kg Pengkalan Manggis	20286	3870	64	81	0	Muar	
-SK Parit Pinang Seribu	41494	26856	40	81	1	Jalan Temenggung Ahmad, Parit Bakar, 84000	+6069872172
+SK Parit Pinang Seribu	41494	26856	40	81	0	Jalan Temenggung Ahmad, Parit Bakar, 84000	+6069872172
 Sekolah Rendah Islam At-Tanwiriah	53805	44353	63	81	1	Parit Jawa, 84150	
 Skpbt Muar	27647	13672	50	81	1	6 Jalan Temenggong Ahmad, Parit Bakar, 84010	+6069812704
 Taman Nilamsari - Bandar Maharani	22738	2707	64	81	0	Muar	
@@ -289,7 +289,7 @@ NG Fitness	53742	47699	49	66	0	NO.2, 11, Jalan Dahlia, Taman Dahlia, 84150 Parit
 New MF Fishing	1376	1190	6	65	0	PSL 42/19 Parit Sakai Laut, Muar, 84000	+60104443883
 Taman Keroma Citra	10837	2615	64	65	0	J59, Muar, 84000	
 Warung Ketupat Bonda Asiah	35208	35073	2	65	0	b1, Jln Abdul Rahman, Muar, 84000	+60123610024
-Warung RC Parit Jarum Laut	4079	7560	2	65	0	7 Jalan Gambir 4/2, Grisek, 84800	+60176170629
+Warung RC Parit Jarum Laut	4079	7560	2	0	0	7 Jalan Gambir 4/2, Grisek, 84800	+60176170629
 Yong Heng Engineering Works Sdn Bhd	27955	18022	236	65	0	5 Jalan Sungai Terap, Bukit Pasir, 84300	+6069858168
 Asam Pedas Simpang Pasar Pt Jawa	50136	52122	16	64	0	Simpang Pasar Awam Pt. Jawa, Parit Jawa, 84150	+60174738374
 Kampung Halaman Raja Muda Malaysia	62890	40339	24	64	0	Kampung halaman Raja Muda Malaysia, B-99, Jln Mahmood, Parit Jawa, 84150	+60182626691
@@ -367,7 +367,7 @@ Hock Heng Jewellery SDN BHD	55802	46850	6	53	0	2 Jalan Jabbar, Parit Jawa, 84150
 KIM HENG Machinery Trading	32677	11279	135	53	0	612 , jalan parit bakar darat, 84000	+60147356623
 KLV Hideout	43560	32392	554	53	0	48A, JALAN TEMENGGUNG AHMAD, PARIT SAMSU DARAT, PARIT JAWA, 84000	+60126800868
 KLV Hideout	49186	27888	554	53	0	48A, JALAN TEMENGGUNG AHMAD, PARIT SAMSU DARAT, PARIT JAWA, 84000	+60126800868
-Pak Mee Cafe	34781	36794	2	53	0	8, Ground Floor, Jalan Mega 2, Pusat Perdagangan Mega, Muar, 84000	+601118866709
+Pak Mee Cafe	34781	36794	2	0	0	8, Ground Floor, Jalan Mega 2, Pusat Perdagangan Mega, Muar, 84000	+601118866709
 Parit Besar	15661	7605	64	0	0	Muar	
 Syuk Collection	56012	46657	239	53	0	5, Jalan Jabbar, Parit Jawa, 84150	+60106559080
 海源茶室Kedai Kopi Hai Guan	49897	51728	2	53	0	PKB 68 PARIT JAWA PANTAI, 84150	+60126158322

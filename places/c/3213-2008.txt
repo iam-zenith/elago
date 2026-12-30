@@ -35,7 +35,7 @@ Shell	34645	1400	41	99	1	Lebuh Raya Pantai Timur Fasa 1, Sanggang, 28020	+601116
 T GYM	1968	37413	49	99	1	No. 32 Tingkat, 1, Jalan Chengal Baru 2, Temerloh, 28000	+60167799845
 U Design Hotel Temerloh	17567	54229	1	99	1	Jalan Tengku Ismail, Temerloh, 28000	+60126971933
 2 Plus 2 Kitchen	15598	47316	11	98	1	No.4, Ground Floor, Jalan Sudirman 6, Temerloh, 28000	+60126706618
-26 Auto Service Center	15525	51174	150	98	1	No.1, Jalan Industri 3/3b, Taman Perindustrian Temerloh, 28400	+601137823211
+26 Auto Service Center	15525	51174	150	0	0	No.1, Jalan Industri 3/3b, Taman Perindustrian Temerloh, 28400	+601137823211
 Ainur Kasih Educare Centre	9625	46623	84	98	1	2, Jalan Bahagia Makmur 4, Temerloh, 28000	+60145419844
 BB Tayar dan Servis Temerloh	42302	44883	104	98	1	Darul Makmur, No 6 lot 3915, (Depan Pejabat Pengurusan Air Pahang, Jalan Maran - Temerloh, 28000	+6092971900
 Bank Simpanan Nasional	18762	47921	178	98	0	76;;77, Jalan Ahmad Shah 1, Temerloh, 28000	+6092965400
@@ -53,7 +53,7 @@ Life Style Fitness	12048	45358	49	98	1	12 Jalan Muhibbah 1, Temerloh, 28000	+601
 Masjid Kampung Paya Luas	48577	47802	36	98	0	Temerloh, 28000	
 Masjid Kg Raja Songsang	1717	24027	36	98	1	Songsang, 28000	+60199833543
 Nasi Ayam Kak Mala	17169	54489	16	98	1	jalan, Persiaran Damai 2, Temerloh, 28000	+60199828744
-Proton Rohamas AutoServices 4S -Mentakab	10791	47690	61	98	1	Lot 38 Kampung Tok Embun, Temerloh, 28400	+6092776313
+Proton Rohamas AutoServices 4S -Mentakab	10791	47690	61	98	0	Lot 38 Kampung Tok Embun, Temerloh, 28400	+6092776313
 Q Hotel Temerloh	15132	49565	1	98	1	C-66, Jalan Dato Ngau Ken Lock, Temerloh, 28000	+6092902828
 Restoran Palani	15843	48230	60	98	1	105, Jalan Tan Sri Yahaya, Temerloh, 28000	+6092966425
 Restoran S. Z. Rahmah	50119	38984	16	98	1	Jalan Kuala Lumpur - Kuantan, Temerloh, 28000	
@@ -108,7 +108,7 @@ Maahad Tahfiz Al Furqan	48873	48859	50	96	1	Lot 5465 & 5466 Kg Batu 4, Jalan Mar
 Masjid Ar-Rahman	60432	44228	36	96	1	Kampung Batu 4, Jalan Maran, Temerloh, 28000	
 Masjid Lama Taman Temerloh Jaya [An - Najah]	4300	44203	36	96	1	5 Jalan TJ 4, Temerloh, 28000	
 Nasi Ayam Gemas • Cawangan Temerloh	21362	54596	152	96	1	136, Jalan Persiaran Damai 1, Temerloh, 28000	+60179365002
-OUM Temerloh	7167	58112	56	96	1	Temerloh Learning Centre Open University Malaysia  No. 33, Jalan Permai 1 Semantan Walk\n28000 Temerloh, Pahang Darul Makmur	+60199173535
+OUM Temerloh	7167	58112	56	96	0	Temerloh Learning Centre Open University Malaysia  No. 33, Jalan Permai 1 Semantan Walk\n28000 Temerloh, Pahang Darul Makmur	+60199173535
 Petronas Jalan Tengku Ismail	14068	47276	41	96	0	Lot 715, Jalan Tengku Ismail, Temerloh, 28000	+6092964671
 Popular Phonecare Sdn Bhd	17191	47795	53	96	1	25, Jalan Sudirman 2, Temerloh, 28000	+60139229575
 Pusat Tuisyen IB	19228	47290	45	96	1	12 Jalan Ahmad Shah, Temerloh, 28000	+6092963304
@@ -208,7 +208,7 @@ Chuan Thye Motorcycle Trading	15490	48050	268	92	1	F15, 16&17, Jalan Tan Sri Yah
 Din Nasi Kerabu	1490	47560	121	92	1	46, Jalan TJ 8, Temerloh, 28000	+60195105131
 Gerai Makan Pasar Besar Temerloh	17220	44461	147	92	1	Jalan Pak Sako, Temerloh, 28000	
 Husairi YBK Motorsports	6047	40334	61	92	1	No. 1,lot 2788 Batu Dua, Temerloh, 28000	+601117979561
-Isuzu Temerloh - Pacific Motor SB	9175	41658	61	92	1	1 Jalan Keramat 2/1, Mentakab, 28400	+601163451733
+Isuzu Temerloh - Pacific Motor SB	9175	41658	61	0	0	1 Jalan Keramat 2/1, Mentakab, 28400	+601163451733
 Kedai Gunting Rambut Imagic Hair Saloon	15752	46682	110	92	1	28, Jalan Sudirman 7, Temerloh, 28000	+60132132899
 Kopi 3	19080	48147	10	92	1	jalan tengku bakar, Temerloh	+60194309878
 Mahkamah Rendah Syariah Temerloh	20406	48625	345	92	0	Jalan Tok Muda Awang Ngah, Temerloh, 28000	+6092963271
@@ -380,7 +380,7 @@ Weng Fong Hardware Trading	15997	48468	71	87	1	54, 55, 56, Jln Tan Sri Yahya, Te
 Agro Bank	16395	50029	237	86	1	F- 58, Jalan Tok Muda Awang Ngah, Temerloh, 28000	+6092961877
 CBS Temerloh	21424	47462	72	86	1	Temerloh	+601121935233
 Chan Furniture	21816	54058	86	86	1	71, Jalan Dagang 1, Temerloh, 28000	+60162019332
-Cineegos	12680	45915	110	86	1	Cineegos Barbershop, Jln Utama Kg Batu Kapor, Mentakab, 28400	
+Cineegos	12680	45915	110	86	0	Cineegos Barbershop, Jln Utama Kg Batu Kapor, Mentakab, 28400	
 Daya Tomyam sebelah TNB	14984	48257	3	86	1	Sebelah TNB, Temerloh, 28000	+60139140533
 Gerai Nasi Ayam Haji Husaini	22453	47636	16	86	1	Temerloh, 28000	+601129273821
 Hotel Bestari	14973	49653	1	86	1	C98, Jalan Dato Ngau Ken Lock, Temerloh, 28000	+60192606811
@@ -532,7 +532,7 @@ Lesung Batu Cafe	16941	52455	2	81	1	111, Jalan Kuantan, Temerloh, 28000	+6011597
 Lokap IPD Temerloh,Pahang	20975	57307	133	81	0	Ipd Temerloh, 28000	
 Maahad Tahfiz Integrasi Al Mukmin	6951	39714	287	81	0	Pusat Pengajian Al-Mukmin, LOT 670 JALAN MENTAKAB , 28000 DARUL MAKMUR, Temerloh	+6092964085
 Pang Hardware & Agriculture	23989	51276	71	81	1	1 Jalan Tok Muda Awang Ngah 1, Temerloh, 28000	+6092967166
-Rumah Atas Bukit 181	18847	54872	2	81	1	Lot 1545 Kampung jenderak kuala krau, Temerloh, 28050	+60129791719
+Rumah Atas Bukit 181	18847	54872	2	81	0	Lot 1545 Kampung jenderak kuala krau, Temerloh, 28050	+60129791719
 Sk. Bukit Segumpal, Maran, Pahang.	39292	47403	254	81	1	Temerloh	
 SyafLava	20735	46809	139	81	1	Jalan Bahagia, Temerloh	+601151117436
 Tai Teck Trading Co.	14904	47422	71	81	1	111, 112, Jln Tan Sri Yahya, Temerloh, 28000	+6092961407
@@ -546,7 +546,7 @@ FS Optical Temerloh	21959	54061	327	80	1	73, Jalan Dagang 1, Temerloh, 28000	+60
 FamilyMart	17020	48076	31	80	0	No. 4&6, Jalan Sudirman 1, Bandar Sri Semantan, 28000 Temerloh, Pahang	
 HN Station	1365	45333	2	80	1	Mpt, No 4 Gerai, Temerloh, 28000	+60192988193
 Homestay DYNA	2554	46948	1	80	1	14 Jalan TJ 5/7, Temerloh, 28000	+60139885657
-Hospital Slim River	20326	54533	137	80	1	Slim River, Temerloh, 35800	
+Hospital Slim River	20326	54533	137	80	0	Slim River, Temerloh, 35800	
 Idea Home Managment	20525	54335	227	80	1	no 15,Tingkat 1, Jalan Dagang 1, Dynaton, Temerloh, 28000	+60139233701
 KEDAI JAM WEE , lurah semantan .sebelah kedai kain rusmali	20997	46818	228	80	1	no10, Jalan Semantan 2, Temerloh, 28000	+60139688988
 KK Superbike Sdn Bhd	15302	47698	268	80	1	104 Jalan Tan Sri Yahya, Temerloh, 28000	+60169862211
@@ -598,7 +598,7 @@ BA Bundle	17624	48158	289	78	0	A5, LKNP Building, Temerloh, 28000
 Bina Pondok Zawiyah Kiswah Temerloh	30099	64371	30	78	1	Lot 3700, Charok Sabudin - Kujan, Mukim Perak, 28000 Temerloh, Pahang, Malaysia. 28000 Temerloh, Pahang, Malaysia	
 Butik Neesa Collection	17675	47178	239	78	1	7, Jalan Pak Sako 2, Temerloh, 28000	+60142330477
 Cikgu Niza Homestay	32546	45350	70	78	1	1, Jalan Kenari 3, Temerloh, 28000	+601175203610
-Coway Raub Authorized Agent - Nurul	19802	46794	135	78	1	Jln Ahmad Shah, Temerloh, 28000 Pahang	+60103385360
+Coway Raub Authorized Agent - Nurul	19802	46794	135	0	0	Jln Ahmad Shah, Temerloh, 28000 Pahang	+60103385360
 Dinar Homestay	9506	46349	1	78	1	No 16, Jalan Bahagia Makmur 4, Temerloh, 28000	+60126395447
 Fiaz Bakeri	46410	41380	68	78	1	No. 13, Jalan Jaya 5/1, Taman Jaya 5, Bangau, 28000	+601165752752
 Hentian Rehat Termeloh,Pahang	35487	613	6	78	0	Sanggang	
@@ -742,7 +742,7 @@ coffee stall cafe (taman chengal)	1513	37774	2	77	0	Taman chengal, Temerluh, 280
 福旺神料行	12942	46143	45	77	1	14 Jalan Bahagia 7, Temerloh, 28000	+60139799950
 AD DAR Training Centre	17191	52807	415	76	1	118 Jalan Tengku Ismail, Temerloh, 28000	+60139846800
 ANGKASA Negeri Pahang Tengah	17970	46980	98	76	1	No 2, Tingkat, 1, Jalan Pak Sako 2, Temerloh, 28000	+6092965527
-Agent Coway Temerloh	22579	52068	135	76	1	17 Jalan Tok Muda Awang Ngah 1, Temerloh, 28000	+601126331138
+Agent Coway Temerloh	22579	52068	135	0	0	17 Jalan Tok Muda Awang Ngah 1, Temerloh, 28000	+601126331138
 Coway Temerloh	20058	47142	12	76	1	73 Jalan Ahmad Shah 1, Temerloh, 28000	+60164762614
 Ezalie Bridal House Temerloh	17561	46906	45	76	1	4 Jalan Sudirman 4, Temerloh, 28000	+60199008334
 Fatin Motel	47206	45499	1	76	1	3, Lorong Man,Kampung Paya Luas Jalan Maran Temerloh, 28000	+60139705303
@@ -868,7 +868,7 @@ IKEA Temerloh	20178	53662	86	72	1	25, Jln Dagang Utama, Temerloh, 28000	+6016445
 Jabatan Insolvensi Malaysia	20878	46198	133	72	1	Tingkat 4 & 5, Bangunan Lembaga Tabung Haji, Lot 2123, Jalan Ibrahim, Temerloh, 28000	+6092962424
 Kampung Padang Tenggala	24894	46842	64	72	0	Kampung Padang Tenggala, 28000	
 Kampung Padang Tenggala, Temerloh	25901	49550	64	72	0	Temerloh	
-Kedai Makan We	25503	53287	44	72	1	No 13 - Sebelah Petron Jalan Triang, Temerloh, 28300	+60129497759
+Kedai Makan We	25503	53287	44	72	0	No 13 - Sebelah Petron Jalan Triang, Temerloh, 28300	+60129497759
 Kedai Motosikal Murah(Pahang Motor)	17942	47996	134	72	1	55 & 56, Jalan Ahmad Shah 1, Temerloh, 28000	+60139231318
 Kg Bangau Tanjung, Temerloh Pahang	21384	45846	64	72	0	Temerloh	
 Kg Telisai Tungku Lahad Datu	16150	50134	27	72	0	62 Jalan Tengku Ismail, Temerloh, 28000	
@@ -1138,7 +1138,7 @@ The Sandwich Box	3219	43881	170	61	0	16 Jalan TJ 4/2, Temerloh, 28000	+601765686
 Warong Asmak	20434	54149	385	61	0	13 Jalan TJ 7, Temerloh, 28000	+601155538977
 Zahari Tomyam Cafe Temerloh - Patin Tempoyak & Western	21600	54123	2	61	0	PT5148, Jalan Tengku Ismail, Temerloh, 28000	+60194694660
 Zayyan Metalwork	39554	46645	45	61	0	4 Jalan Seberang Temerloh 4, 28000	+60179524194
-ABG Vision enterprise	33303	50726	270	60	0	Jalan Industri 2/4  Taman Perindustrian Temerloh, 28400	+60139448910
+ABG Vision enterprise	33303	50726	270	0	0	Jalan Industri 2/4  Taman Perindustrian Temerloh, 28400	+60139448910
 AD Auto Services	35680	52935	150	60	0	Lot 2142 Batu 1 ½, Jalan Maran - Temerloh, 28000	+60139240889
 Akok Sayang Temerloh	24143	64409	276	60	0	Teratak Akok Sayang , No 14 C Kampung Baru Pangsenam, Temerloh, 28000	+60135587286
 Along Trading and Catering Services	3851	48696	2	60	0	1, Jalan Temerloh Makmur 3/2, 28000	+6092966818
@@ -1205,7 +1205,7 @@ Restoran Selera Kak Pah	40681	49095	2	58	0	Batu 3, Simpang Paya Luas, Jalan Mara
 Surau Temerloh Makmur	5705	46077	36	0	0	Temerloh	
 Tadika Al-Iqra'	48879	41752	50	58	0	47 Jalan Jaya 4, Bangau, 28000	+60148078749
 Ummi Cup Cake	17442	47389	68	58	0	11, Jalan Sudirman 3, Temerloh, 28000	+60199402825
-Agen Takaful Simpang Kepayang Bera	43946	44941	45	57	0	No 5 Gerai PLB Simpang Kepayang, Temerloh, 28200	+60139597929
+Agen Takaful Simpang Kepayang Bera	43946	44941	45	0	0	No 5 Gerai PLB Simpang Kepayang, Temerloh, 28200	+60139597929
 Binamaju Tanah Sdn Bhd	17504	45990	243	57	0	27 Jalan Sudirman 2, Temerloh, 28000	+60175942125
 Butik DCA Collection	21987	47544	25	57	0	52, Jalan Semantan 1, Temerloh, 28000	+60199303013
 Dikson Motor	13732	46745	134	57	0	A-7, Jalan Tengku Ismail, Temerloh, 28000	+60139229033
@@ -1221,7 +1221,7 @@ Syarikat Yew Sing Motor Letrik	49100	41722	541	57	0	1 Lorong Jaya 8/1, Temerloh,
 Thalay Cafe	15906	46685	28	57	0	36 Jalan Sudirman 7, Temerloh, 28000	+60129013251
 WARNA Impian SDN BHD	15354	47808	430	57	0	100 Jalan Tan Sri Yahya, Temerloh, 28000	+6092961028
 v2opticaretemerloh	17254	54205	135	57	0	jalan jaya, Temerloh, 28000	+60179294608
-洪記生麵行 Ang Kee’s Noodles	8641	46826	45	57	0	No.139, Jalan Industri 5/2, Taman Perindustrian Temerloh, Mentakab, 28400	+60129852118
+洪記生麵行 Ang Kee’s Noodles	8641	46826	45	0	0	No.139, Jalan Industri 5/2, Taman Perindustrian Temerloh, Mentakab, 28400	+60129852118
 Butik Lyena Seri Pengantin	16833	48415	310	56	0	No 2, Tingkat, 1, Jalan Sudirman 1, Temerloh, 28000	+601129879088
 Cahaya Yatie Enterprise	20423	54302	68	56	0	1-2 Jalan Dagang 1, Temerloh, 28000	+60199675850
 Chuan Thye BP Sdn Bhd (Honda Body And Paint)	8442	17058	150	56	0	Lot 22 Kawasan Perindustrian, Sanggang, 28000	+6092783308
@@ -1263,7 +1263,7 @@ Pakar Gearbox Temerloh	39697	47497	150	55	0	6 Jalan Seberang Temerloh, 28000	+60
 Pk Utuh Jaya	5108	36897	6	55	0	no 15 A kampung paya kechik, Temerloh, 28000	+60139175730
 Pusat Tuisyen Domino	21401	46585	63	55	0	28000, Jalan Ibrahim, Temerloh	+6092962770
 Rowess Spa	48236	41279	23	55	0	no 36, Taman Jaya 6, Temerloh	+60139702808
-Starmall Car Boot Sale + Saturday & Sunday Market Temerloh	21208	47254	138	55	0	Verns Star Mall, 1 Jalan Star City 1, Mentakab, 28400	+60129600216
+Starmall Car Boot Sale + Saturday & Sunday Market Temerloh	21208	47254	138	0	0	Verns Star Mall, 1 Jalan Star City 1, Mentakab, 28400	+60129600216
 T.A.C	2303	43739	50	55	0	1 Jalan TJ 3/1, Temerloh, 28000	+60142980895
 TEGUH MAJU Hardware	18187	47146	71	55	0	JALAN PAK SAKO, Temerloh	+60192031548
 Taman sinar harapan	31345	54494	64	0	0	Temerloh	
@@ -1346,7 +1346,7 @@ TMG Mall Temerloh	6985	41175	13	52	0	Pusat Perniagaan Cengal 2, 87, Temerloh, 28
 Taska Baiti Rizqi	4249	42798	56	52	0	36 Jalan TJ 4/6, Temerloh, 28000	+601125459053
 Tosuto Bakery Temerloh	47211	42032	10	52	0	GF Lot 17, Temerloh Mall, Off Jalan Jaya, 28000 Temerloh,Pahang.	
 Ukay Ukay Trading	1257	45120	239	52	0	20, Jalan Tj 6/1, Temerloh, 28000	+60169522157
-Arena Print Solution	13647	47245	222	51	0	No. A11, Tingkat Bawah, Jalan Bahagia 10, 25000, Temerloh, Pahang, Malaysia	+6092960429
+Arena Print Solution	13647	47245	222	0	0	No. A11, Tingkat Bawah, Jalan Bahagia 10, 25000, Temerloh, Pahang, Malaysia	+6092960429
 Deen Maju Textiles	17328	46964	239	51	0	Jalan Sudirman 3, Temerloh, 28000	+60169208212
 Eleven Mart & Cafe	11855	47668	28	51	0	32 Jalan Bahagia, Temerloh, 28000	+601112314485
 FAMA Daerah Temerloh	19307	54911	133	51	0	NO. 72, TINGKAT, 1, Jalan Persiaran Damai 1, Temerloh, 28000	+60177109700

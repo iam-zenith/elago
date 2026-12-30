@@ -12,7 +12,7 @@ Shell	22522	36371	41	99	0	Lbhraya Utara Selatan Gurun, 08300	+6044689812
 Sk Gurun - Pusat	13647	42293	40	99	1	Kampung Pulau Chengai, Gurun, 08300	
 Thye Seng Motor Sdn. Bhd.	14735	50582	268	99	0	19A & B, Tingkat Bawah, Jalan Sungai Petani, Bandar Gurun, 08300 Gurun, Kedah	+6044684688
 hussain's Nasi Kandar @ Jerai Plaza	17567	45432	44	99	0	Jalan Jerai Maju 9, Gurun, 08300	+6044689786
-An Najah Learning Centre- HQ	4818	17621	50	98	0	66 Jalan Utama 4, Alor Setar, 05150	+60103180088
+An Najah Learning Centre- HQ	4818	17621	50	0	0	66 Jalan Utama 4, Alor Setar, 05150	+60103180088
 Bank Rakyat	14546	50732	178	98	0	No. 19 C & 19 D, Jalan Sungai Petani, 08300 Gurun, Kedah	+6044683702
 Efarm Nursery	36608	7225	298	98	1	No 4, kg sri belimbing pokok tai, Jln Jenun, Ayer Puteh, 06720	+60196781567
 Klinik Kesihatan Guar Chempedak	565	18278	34	98	0	Klinik Kesihatan, Sala Besar, 08800	+6044684435
@@ -84,7 +84,7 @@ Digi Aneka Gurun	17720	45611	243	91	1	Lot 43, Kompleks Aneka, Gurun, 08300	+6014
 Dinnos Cabin Cafe	12555	15631	28	91	1	Dinnos Cabin Cafe , Pantai Murni, Yan, 06900	+60194431035
 Dobi Bubblelab Guar Chempedak (Self-service laundry)	107	17481	100	91	0	178B, Jalan Utama Alor Setar-Sungai Petani, Sala Besar, 08800	+60124781979
 Harold's @ R&R Gurun Arah Utara	20878	34124	68	91	0	R&R Northbound, KM81.1, North-South Expy, Gurun, 08300	+60125681355
-MFZ AUTO Service Enterprise	62782	48982	61	91	1	41, Lorong 4, Taman Ria Mesra 2, Gurun, 08330	+60164491645
+MFZ AUTO Service Enterprise	62782	48982	61	91	0	41, Lorong 4, Taman Ria Mesra 2, Gurun, 08330	+60164491645
 Pasaraya Karnival Jerai	13982	44974	31	91	1	42-E, Jalan Raya Gurun, 08300	+6044681522
 Petronas Fertilizer Kedah Sdn Bhd	29940	35086	303	91	1	KM 3, Gurun, 08300	
 Poliklinik Dr. Halimah Gurun	16719	45178	188	91	1	No. 2A, Jalan Jerai Maju 1A, II, Gurun, 08300	+60194554232
@@ -195,7 +195,7 @@ Sin Huat Air-Conditioning & Refrigeration	15365	60960	143	82	1	74 & 75, Jalan Sr
 99Seafood Restaurant	57298	26701	2	81	0	Gurun	+601137125770
 Bukit Kuang Landscape	52906	43690	131	81	1	Lot 5140, Jalan Padang Lembu, Gurun, 08300	+60174674698
 Gerai Nasi Lemak Mak Njang	3043	23176	121	81	1	F158, Jln Kampung Kepala Bukit, Sala Besar, 08800	+60194492031
-Hasani Bookstore	17606	45103	194	81	1	Gurun, 05400	+6047718129
+Hasani Bookstore	17606	45103	194	81	0	Gurun, 05400	+6047718129
 Hong Long Car Accessories & Air Conditioning Service	14654	51216	150	81	1	18 H, Jalan Raya, Gurun, 08300	+6044684992
 Klinik Tan	13892	44199	34	81	1	"No. 33, Jalan Gurun", 08300	+6044686353
 Pantai Kok, Langkawi	22931	38882	22	0	0	Gurun	+602021012203
@@ -205,7 +205,7 @@ TGT Motel	17186	46650	1	81	1	32-38, Jalan Jerai Maju 4, Gurun, 08300	+6017403826
 Bank Simpanan Nasional Gurun	13249	42577	328	80	0	Lot 9 Sek 9, Rumah Kedai Np 28 F, Jalan Raya, Gurun, 08300	
 Caltex Padang Lembu	55358	30177	41	80	1	Lot 5009, Jalan Padang Lembu, Gurun, 08330	+6044683028
 FamilyMart	17316	44196	31	80	0	Lot No. M1, 31, 32 & 33, Jerai Plaza, No. 1, Taman Jerai Maju 1, 08300 Gurun, Kedah	
-GKX Sinar Construction Sdn. Bhd.	58880	27396	430	80	1	Jalan Gemilang 1, Gurun, 08000	+60107771798
+GKX Sinar Construction Sdn. Bhd.	58880	27396	430	0	0	Jalan Gemilang 1, Gurun, 08000	+60107771798
 Hotel O Sri Ayu Inn	2463	25903	1	80	1	Kepala Bukit, Gurun, Kedah, Malaysia, Kuala Muda	
 Jerai Permai Homestay	6917	31071	70	80	1	NO.20, Taman Jerai Permai, Gurun, 08300	+60196521712
 Klinik Desa Padang Lembu	54789	31294	34	80	1	Gurun	+6044685110
@@ -361,7 +361,7 @@ RNC Global Technology Resources - CCTV Solution & Printing Solution	10951	47743	
 SHS True Enterprise	62299	50453	259	67	0	298, Lorong Ria Mesra 19, Gurun, 08300	+60139767273
 Tadika Permata Fathonah	17294	47532	106	67	0	85, Jalan Jerai Maju 5, Gurun, 08300	+60198400783
 Brie Burger Pekan Gurun	14045	45650	203	66	0	Stesen Bas Gurun, Jalan Utama Alor Setar-Sungai Petani, 08300	+60195600821
-Candy Wellness Academy	14921	52114	49	66	0	5a Lorong BLM 2/6, Sungai Petani, 08000	+60164733852
+Candy Wellness Academy	14921	52114	49	0	0	5a Lorong BLM 2/6, Sungai Petani, 08000	+60164733852
 Go Automobile Manufacturing Sdn Bhd	25019	37429	124	66	0	Lot 57C, Gurun, 08300	+6044619666
 JH Bakery Ingredients House	57298	26701	135	66	0	2&3 Tingkat Bawah, Batu 22 1/2, Pekan Gurun, Kampung Padang Buloh, 08300	+60142793111
 Ketuk Magic	13897	46600	61	66	0	Tepi institut kemahiran langkasuka, Gurun, 08300	+6044683509
@@ -466,7 +466,7 @@ Paklong Snow Car Wash Enterprise	17208	45184	274	56	0	1 Jalan Jerai Maju 1, Guru
 Pertubuhan Seni Silat Pusaka Gayong Malaysia	10285	27989	317	56	0	F339, Kampung Guar Nenas, Gurun, 08300	+601129815771
 TY Motorsport	15314	58423	134	56	0	77 Lorong Lindungan 4, Gurun, 08300	+60125542102
 Ayaq Premium	12100	17136	2	55	0	Jalan Guar-Gurun, Sala Besar	+60138365537
-Coway Gurun - Agent CikNa	9893	48263	12	55	0	Coway Gurun @CikNa, Jalan Jerai Maju 1, Tamna Jerai Maju, 08300 Gurun, Kedah	+60172698414
+Coway Gurun - Agent CikNa	9893	48263	12	0	0	Coway Gurun @CikNa, Jalan Jerai Maju 1, Tamna Jerai Maju, 08300 Gurun, Kedah	+60172698414
 Gerai Azmi Gurun	13716	44022	16	55	0	19 Jalan Raya Gurun, 08300	+60124125449
 Gurun Homestay 莪仑优雅民宿	13244	49932	70	55	0	180, Taman Suria, Gurun, 08300	+60165282327
 Idaman Enterprise	6747	16856	135	55	0	NO 7 KOMPLEKS PERNIAGAAN GUAR UTAMA, Sala Besar, 08800	+60195115860
@@ -479,7 +479,7 @@ Pusat Operasi and Aktiviti Community Policing Kedah	13835	45666	98	55	0	7, Jalan
 Restoran Terapung TT Merdeka	9995	44637	2	55	0	5 Jalan Gurun Indah 5, 08300	+60143417646
 SaverStore	17988	46057	430	55	0	44a Jalan Jerai Maju 8, Gurun, 08300	+60194575955
 ABR Car Aircond and Service	8869	40012	143	54	0	128c, Lorong Mat Dahari, Gurun, 08300	+60124490017
-Agent Coway Gurun	13642	43795	12	54	0	20 Jalan Raya Gurun, 08300	+601126331138
+Agent Coway Gurun	13642	43795	12	0	0	20 Jalan Raya Gurun, 08300	+601126331138
 Ainasyafiqah.weddinggallery	10769	43108	412	54	0	1 Jalan Jerai Indah, Gurun, 08300	+60126016701
 De Touch Hair and Beauty Salon	17686	45395	111	54	0	Jerai Plaza, No. 6, Jalan Jerai Maju 1, Kedah, Gurun, 08300	+6044688937
 Kasih Jerai Enterprise ( Ingredients Shop)	11895	47581	13	54	0	10, Jalan Taman Gurun Jaya, 08300	+60125505863
@@ -506,7 +506,7 @@ TNB PMU Gurun East 132/33 kV	20690	39886	243	0	0	Gurun, 08300
 Taman ria mesra II	61189	50617	13	53	0	Taman Ria Mesra 2, 976 Lorong Ria Mesra 46, Gurun, 08300	+60125659099
 Termizi homestay	52815	51895	1	53	0	Taman Ria Mesra 2, Gurun, 08300	+60124600291
 Cendawan Batu Gurun	11297	38119	441	52	0	No 209, Gurun, 08300	+60174688142
-Dr Lampu little shop	14073	46306	354	52	0	104 Lengkok Cempaka 1, Sungai Petani, 08000	+60169400557
+Dr Lampu little shop	14073	46306	354	0	0	104 Lengkok Cempaka 1, Sungai Petani, 08000	+60169400557
 Proton Rahmat Jutamas 3S - GURUN	16213	36970	61	52	0	1 Jalan Jerai Bayu 1, Gurun, 08300	+6044598188
 Sabai2 Homestay	62959	50423	70	52	0	Taman Ria Mesra 1, Gurun, 08300	+60194225569
 Taman Warisan	966	16318	64	0	0	Sala Besar, 08300	

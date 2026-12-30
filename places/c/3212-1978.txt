@@ -97,7 +97,7 @@ Kampung Tawang,bachok kelantan,	39890	18914	64	89	0	Tawang
 Kg Panjang Banggu, Binjai	2008	48985	64	89	0	Kampung Panjang Banggu	
 Masjid At-Taqwa Mukim Beris Pak Pura	42677	53674	36	89	1	Beris Kubor Besar, Tanjong Pauh, 16300	+60199800979
 Masjid Kg Sungai	56570	44484	36	89	1	Kampung Sungai, Perupok, 16300	
-SK Tapang	39713	29521	50	89	1	JALAN ABDUL KADIR ADABI, Tawang, 15200	+6097651173
+SK Tapang	39713	29521	50	89	0	JALAN ABDUL KADIR ADABI, Tawang, 15200	+6097651173
 Sek.Keb.Sering, Kota Bharu	12720	5900	50	89	1	Sering	+6097657185
 Wat Pathumviharn	52707	24620	257	89	1	Kampung Balai, 16300, Perupok	+60129583641
 Cahaya Nur Automobil Kota Bharu	7515	9763	61	88	1	KEDAI LALAT, Kota Bharu	+60179324500
@@ -106,7 +106,7 @@ JnJ cafe&bistro	49754	24208	10	88	1	658 Kg balai kemasin, Kampung Balai, 16300	+
 Klinik Kesihatan Kuchelong	62128	54094	188	88	1	Kampung Kuchelong,Bachok, 16070	+60108430323
 Koperasi Idaman Cemerlang	41580	50750	232	88	1	Pt 804 Perniagaan Beris Kubor Besar, Tanjong Pauh, 16050	+60179985771
 Laksa Laksam Berkuah Haris	27494	20579	304	88	1	Kampung pintu gerbang, Jalan Tawang, 16020	+60132491729
-Mermaid saloon Hair & makeup	24882	1127	224	88	1	lot 1810 wakaf aik ,tawang, 16200	+60179160450
+Mermaid saloon Hair & makeup	24882	1127	224	88	0	lot 1810 wakaf aik ,tawang, 16200	+60179160450
 RNE Racing Parts	15286	50210	135	88	1	2150b Jalan Perupok-Kubang Kerian, Banggu, 16150	+60122105348
 Royal Kopitiam	233	3751	10	88	1	Jalan Padang Tembak, Kemumin, 16100	
 Sadila Bakery & Corner	2839	799	68	88	1	Kg pulau belacan, Panchor Kemumin, 16100	+60145297341
@@ -121,7 +121,7 @@ Klinik Pergigian Fiqh	59187	43803	188	87	1	LOT 2007, KG KUBANG KAWAH, Bachok, 16
 Klinik Pergigian Hannan 2	2218	19822	576	87	1	LOT 3565 TINGKAT BAWAH, KG BUDI, JALAN TAWANG, Sering	+60196418476
 Masjid Kg Budi	11303	22632	36	87	1	Pt 884, Jalan Tawang, Sering, 16020	+601116113102
 Pasar Tani Kedai Lalat	449	19254	135	87	1	548, Jalan Long Sulaiman, Sering, 16150	
-SK Jelawat 2	61132	64210	50	87	1	Sekolah Kebangsaan Jelawat 2, Jalan Gunong, Kampung Bator, Bachok, 16370	+6097825820
+SK Jelawat 2	61132	64210	50	87	0	Sekolah Kebangsaan Jelawat 2, Jalan Gunong, Kampung Bator, Bachok, 16370	+6097825820
 SMK Long Yunus	47325	46453	102	87	0	Wakil Pos Beris Kubor Besar Bachok, Tawang, 16300	+6097788358
 Arwaa Homestay Beachview	56758	26246	70	86	1	Taman Alam Bayu Kubang Golok, Perupok, 16300	+60129629199
 KB Ceramics Centre	170	588	86	86	1	LOT 34 A, SEKSYEN 44, KAWASAN PERUSAHAAN PENGKALAN CHEPA II Kota Bharu, Kemumin, 16100	+6097730353
@@ -163,14 +163,14 @@ Kompleks Masjid Daruttarbiyah	32182	18050	36	84	1	Jalan Tawang
 Kuala Rekang Resort	25042	3462	109	84	1	KAMPUNG KUALA REKANG, Tawang, 16150	+60129620384
 Pasar Abdul Rahman Rauf	32631	18666	135	84	1	Tawang, 16150	
 Pasar Wakaf Zin	32521	18707	80	84	0	pasar pagi wakaf zin, Tawang	
-Pulau Gajah Motor	159	4722	134	84	1	lot 2117, Kemumin, 15400	+60107660644
+Pulau Gajah Motor	159	4722	134	84	0	lot 2117, Kemumin, 15400	+60107660644
 SRW MART	32961	18977	13	84	1	PT225-226, PASAR WAKAF ZIN, SRW MART, Tawang, 16020	+60139982505
 kopi afro	8533	6786	28	84	1	pt 74, simpang tiga, Sering, 16150	+60189101593
 Eniq World Property Sdn bhd	24940	22146	77	83	1	LOT 3649,BERIS PINTU GERBANG,JALAN KOTA JEMBAL-TAWANG,TAWANG, 16020	+60127842383
 Homestay Nur Sufia Bachok Kelantan	56940	28752	1	83	1	Depan Sekolah Kebangsaan Kubang Golok, Bachok, 16300	+60192455787
 Jaba Perabot Terpakai	52303	47236	86	83	1	CABANG 4, PENGKALAN BARU, Tanjong Pauh, 16300	+60139344462
 Kampong Pengkalan China, Bachok, Kelantan.	58851	64056	64	83	0	kg pengkalan cina, Tanjong Pauh	
-Kampung Jelutong	21736	17049	314	83	1	Kampung Jelutong, Tawang, 18500	+60123456789
+Kampung Jelutong	21736	17049	314	83	0	Kampung Jelutong, Tawang, 18500	+60123456789
 Kg Jejulok Banggu	19239	33097	64	83	0	Banggu	
 Kg Tanjong Tawang	14369	36989	64	83	0	Bachok	
 Kg. Teluk Kemunting, Bachok	31959	30691	64	83	0	Tawang	+60174500516
@@ -269,7 +269,7 @@ Kedai Makan Saripah	58629	33338	2	75	0	Unnamed Road 16300, Perupok	+60139657869
 Kg Jejulok Banggu	19649	46481	64	75	0	Banggu	
 Kg. Panchor Pegkalan Chepa	136	4546	64	75	0	Kemumin	+60139388538
 Klinik Kesihatan Mahligai,Melor	13568	8397	188	75	1	Sering	
-Masjid Mokhtariy, Darul Ghiyath,	38394	30218	90	75	1	Lot 1660, Kg. pauh Sembilan, Tawang, 16010	+60197551086
+Masjid Mokhtariy, Darul Ghiyath,	38394	30218	90	75	0	Lot 1660, Kg. pauh Sembilan, Tawang, 16010	+60197551086
 Perpustakaan Desa Kampung Wakaf Zin, Tawang, Kelantan	33473	21631	137	75	1	Tawang	+60167633810
 Rumah Tamu Nik Rusland	273	2332	45	75	0	2981 Lorong Masjid 2, Kemumin, 16100	
 Taman Desa Pura	40908	51830	64	75	0	Tanjong Pauh	

@@ -29,7 +29,7 @@ Mori Leka Campsite	26288	44468	375	95	1	Air Terjun Serendah, 48200
 Sekolah Kebangsaan Serendah	9790	42416	50	95	1	Serendah, 48200	
 Taman Desa Kelisa, Ulu Yam	43594	5029	64	95	0	Taman Desa Kelisa, Ulu Yam, 44300	+601129162815
 Car Wash Police Station	2287	43743	274	94	1	Serendah, 2d Jalan Melati, 48200	
-Hulu Yam Bahru	43372	3154	129	94	1	86 Jalan Tambahan 5, Rawang, 48020	
+Hulu Yam Bahru	43372	3154	129	0	0	86 Jalan Tambahan 5, Rawang, 48020	
 Klinik Pergigian Kaprii	18557	3679	576	94	1	28 (Ground Floor), Jalan Gapimas 1 Laman Gapimas, Ulu Yam, 48200	+60179226912
 MIR Auto Services	21048	49368	150	94	1	21, Jalan Melor 8, Serendah, 48200	+60167972642
 福灵宫	4084	44076	90	94	1	1, Jalan Tokong, Serendah, 48200	
@@ -59,7 +59,7 @@ Buragas Lasak Dirt Bike	35555	51123	210	90	0	Tasik Kebun Serendah, 20 Jalan Angg
 Klinik Pergigian Serendah	916	47488	35	90	1	d/a, Klinik Kesihatan, Klinik Pergigian Serendah, 48200	+60360812501
 Nizam Tokiko OEM Parts and Accessories	43901	4040	87	90	1	Ulu Yam, 44300	+60122546822
 Pasti An Najah Antara Gapi	32591	1834	52	90	1	No. 1, Jln Gapi 5B/4, Ulu Yam, 48200	+601113075449
-Rock Eco Resort - Ulu Yam	57532	30568	1	90	1	13 Jalan Ulu Yam, 44300	+60193003115
+Rock Eco Resort - Ulu Yam	57532	30568	1	90	0	13 Jalan Ulu Yam, 44300	+60193003115
 Surau Nur Syakirin	698	14146	36	90	1	Jalan Bakawali 2, Serendah, 48300	
 Kg Damai Serendah	1160	45536	64	89	0	Serendah	
 Klinik Nur Aqila	1871	45312	34	89	1	Kampung Datuk Harun, Serendah, 48200	+60360814394
@@ -84,7 +84,7 @@ CMJ Barber Studio	8720	40424	110	86	1	Kedai PLB, No2B, Jalan Dahlia 3, Serendah,
 HD'Anggerik, Serendah	13374	49819	70	86	1	10 Jalan Anggerik 2I, Serendah, 48200	+601157583617
 Kampung Seri Serendah	10336	39375	64	86	0	Kg Seri Serendah, 48200	
 Taman Bakawali 2c	0	13237	64	86	0	Serendah	
-The Cuci Place	11059	47864	100	86	1	27 Jalan Anggerik 1, Puchong, 47100	+60139128561
+The Cuci Place	11059	47864	100	0	0	27 Jalan Anggerik 1, Puchong, 47100	+60139128561
 Warung Jalan Macau 澳门街食阁	3003	43971	44	86	1	:, Jln Hospital, Serendah, 48200	+60182347627
 Bright Stone Serendah Campground - BSSC	27642	43645	375	85	1	https://maps.app.goo.gl/ovimzXyPz7LDDgLN7, Serendah, 48200	+60133387535
 Bright Stone Serendah Campground - BSSC	8186	40354	375	85	1	https://maps.app.goo.gl/ovimzXyPz7LDDgLN7, Serendah, 48200	+60133387535
@@ -123,7 +123,7 @@ Pasar Malam Antara Gapi	18727	2935	196	79	1	Jalan Gapi 1a, Ulu Yam, 44300	+60360
 Selera Salai	20047	1980	6	79	0	15 Jalan Gapi 1A/2, Ulu Yam, 48200	+60105346508
 Jelira Delight Cake House	16890	49163	68	78	1	23, Jalan Melor 2, Serendah, 48200	+60184745944
 Kira Organic Farm	54140	982	101	78	1	Lot 1152, Jln Ulu Kalong, Jalan Kampung Ulu Kalong, Ulu Yam, 44300	+601114995966
-Pusat Khidmat Masyarakat Penyelaras Parlimen Hulu Selangor	18631	2773	232	78	1	No 43, Jalan Gapimas 1, Ulu Yam, 43200	+60124342202
+Pusat Khidmat Masyarakat Penyelaras Parlimen Hulu Selangor	18631	2773	232	78	0	No 43, Jalan Gapimas 1, Ulu Yam, 43200	+60124342202
 Sekolah Rendah Agama Serendah	7344	43491	52	78	1	Serendah, 48200	+60360811220
 Sri Selva Vinayagar Temple, Serendah	1848	44464	264	78	1	3 Jalan Kuala Lumpur-Ipoh, Serendah, 48200	
 7-Eleven	1968	44934	31	77	0	Kedai 24jam, Rawang	+60360812416
@@ -147,7 +147,7 @@ Warung Buluh	13237	48328	121	77	0	Tepi Jalan, Serendab, 48200
 Kampung Pasir , Ulu Yam Baru ...	44697	1005	64	76	0	Ulu Yam	
 Long Men Serendah 龍·門·小·店	4170	44280	2	76	1	No.A4 Jalan Tokong, Serendah, 48200	+60146669831
 TGSK Heritage	44395	375	232	76	1	Lot 16839, Kolam Pancing Heritage, Ulu Yam, 44300	
-Alpro Pharmacy Taman Dahlia	9523	40591	188	75	1	Alpro Pharmacy Taman Dahlia, Serendah, 56000	+60192956923
+Alpro Pharmacy Taman Dahlia	9523	40591	188	75	0	Alpro Pharmacy Taman Dahlia, Serendah, 56000	+60192956923
 D'laman Bullah Garden	20628	18382	101	75	0	NO 3B, Jalan Ipoh, Ladang Sungai Gapi, Serendah, 48200	+60134226511
 Serendah Barfi Shop	1905	43797	68	75	0	No. 425, Jalan 1, Serendah	
 Sk Antara Gapi	21206	2667	50	75	0	Jalan Gapi 1A, Ulu Yam, 48200	+60360812655
@@ -159,7 +159,7 @@ Sekeping Serendah Glass House 玻璃屋	22181	41236	6	74	0	Seeping Serendah Glas
 Taman Tasik Teratai	21845	16700	27	74	0	Jalan Teratai, Serendah, 48200	
 Taska Melor	15536	48591	84	74	1	16 Jalan Melor 1E, Serendah, 48200	+60123268185
 Warong Kak Izan Sarapan pagi & makan tengahari	2270	43691	16	74	1	Jalan Balai Polis, Serendah, 48200	+60172327605
-Warung Makan LUQManul Hakim,Bandar Tun Razak 21jam	18681	3534	2	74	1	31 Lorong Mewah 3, Kuala Lumpur, 56000	+60172630239
+Warung Makan LUQManul Hakim,Bandar Tun Razak 21jam	18681	3534	2	0	0	31 Lorong Mewah 3, Kuala Lumpur, 56000	+60172630239
 Alfaidh Canopy Store	11212	47920	245	73	0	29 Jalan Anggerik 1C, Serendah, 48200	
 Baitul Islah Mais & Aadk	26572	44347	307	73	0	Lot PT 20304, Jalan Air Terjun Serendah, 48200	+60193727449
 Femes Tech	20030	2418	380	73	1	12, Jalan Gapi 1a/2, Ulu Yam, 48200	+60182162517
@@ -180,12 +180,12 @@ Car Wash Antara Gapi Shahira Enterprise	20064	2238	274	70	1	18 Jalan Gapi 1A/2, 
 Fatoni Seafood	18374	4740	3	70	1	Jalan Gapimas 1, Ulu Yam, 48200	+60182859948
 Hospital Serendah	847	47742	275	70	1	Serendah	
 Roszee Simply Bakery	19933	1897	68	70	1	No.19-G, jalan Gapi 14/2 pusat Perniagaan, Ulu Yam, 48200	+60133446350
-Ulu Kalong Resort, Ulu Yam Bharu	54198	5261	80	70	1	18 Jalan Bersatu 9, Rawang, 48000	+60122702697
+Ulu Kalong Resort, Ulu Yam Bharu	54198	5261	80	0	0	18 Jalan Bersatu 9, Rawang, 48000	+60122702697
 Ode To Joy (Homestay)	22118	28345	70	69	0	25, Persiaran Meranti Utara, Serendah, 48200	+60162203729
 Pasar Raya Al Bismi Maju	8004	39801	13	69	0	3 1, Serendah, 48200	+60102130740
 Sshome Furniture - Rawang	2463	44118	86	69	0	no, 7, jalan gapimas 1, laman gapimas, 48200, serendah , selangor.	+601169636306
 Taman Serendah Makmur	18045	26228	64	69	0	1, Jalan Kekwa 6, Serendah, 48200	+60173562611
-Akademi SNA Batang Kali	2099	44363	482	68	0	23 Jalan Ara 2, Batang Kali, 44300	+601159710073
+Akademi SNA Batang Kali	2099	44363	482	0	0	23 Jalan Ara 2, Batang Kali, 44300	+601159710073
 Pasar Awam Serendah	5552	41652	13	68	0	Serendah	
 Rainbow Lifestyle Camping 彩虹精致露营	36022	50303	8	68	0	Block 8, Bukit Tasik Serendah, 48200	+60109119556
 Serendah Event Hall	1182	45715	72	68	0	Dewan Komuniti Serendah, Jalan Ipoh, 48200	+60166968737
@@ -211,8 +211,8 @@ Temuan Trail Campsite&Hiking Jungle Trek	63078	44607	103	63	0	23 Jalan Ulu Yam, 
 AK Outrec Therapy	1723	45243	23	62	0	4A Bangunan Mara, Jalan Serendah Utama, 48200	+601140021004
 D'Heritage	50659	13337	78	62	0	Bharu Selangor MY, Jalan Hulu Yam Bharu, 48200	+60123445300
 Rose Tomyam	10552	47874	95	62	0	3, Jalan Anggerik 1c, Serendah, 48200	+60176452147
-Top Win Machinery & Tools	9511	44799	45	62	0	2 Jalan Semarak 2A, Batang Kali, 44300	+60125183253
-EzBiscuit	0	0	5	61	0	20 Jalan Dinar F U3/F, Shah Alam, 40150	+60126457517
+Top Win Machinery & Tools	9511	44799	45	0	0	2 Jalan Semarak 2A, Batang Kali, 44300	+60125183253
+EzBiscuit	0	0	5	0	0	20 Jalan Dinar F U3/F, Shah Alam, 40150	+60126457517
 IIUM Consultancy and Innovation Sdn Bhd	19717	64989	56	61	0	IIUM Consultancies Sdn. Bhd,  Level 3, Research Management Centre, International Islamic University Malaysia, Jalan Gombak, 53100 Kuala Lumpur.	+60364215434
 Pasar Malam Meru	22277	52643	74	61	0	Jalan Paip, Serendah	
 Sapporo JDM parts	506	40435	87	61	0	84 Jalan Kampung Tok Pinang Tambahan, Serendah, 48200	+60182069761
@@ -249,7 +249,7 @@ Sham Gadget Antara Gapi	19570	1689	6	54	0	15 Jalan Gapi 1A/3, Ulu Yam, 48200	+60
 Surau al-Huda	43184	680	36	0	0	Ulu Yam	
 Anggun Canopy & Catering	20047	2018	6	53	0	13 Jalan Gapi 1A/2, Ulu Yam, 48200	+60173888812
 El-Majeed : Pusat Kelengkapan Haji dan Umrah Anda	22903	52684	135	53	0	5 Jalan Melor 10, Serendah, 48200	+60142343792
-Mrs Lim Studio	39583	46687	287	53	0	2 Jalan BS 4/2, Seri Kembangan, 43300	+60122874560
+Mrs Lim Studio	39583	46687	287	0	0	2 Jalan BS 4/2, Seri Kembangan, 43300	+60122874560
 Suasana Klasik Canopy & Event	19570	1943	72	52	0	1-1 Jalan Gapi 1A/3, Ulu Yam, 48200	+60136666646
 Triple F Motorsport	16611	49302	150	52	0	41, Jalan Melor 2, Serendah, 48200	+60182443289
 Penta Industries Sdn Bhd	9869	44012	135	51	0	22a Jalan Angsana 2, Serendah, 48200	+60193308066

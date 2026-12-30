@@ -293,13 +293,13 @@ Klinik Haiwan Juasseh	62054	20038	282	76	1	No.15 Jalan Juasseh Sentosa 2, Taman 
 Kompleks Pentadbiran Negeri Daerah Kuala Pilah	22925	48918	307	76	0	Jalan Bahau, Kuala Pilah, 72000	
 Nam Wah Restaurant	23330	45513	11	76	1	279, Jalan Bahau - Batu Kikir, Kuala Pilah, 72000	+6064814725
 S.K Pelangai, Kuala Pilah, Negeri Sembilan	34002	30951	63	76	1		+6064818041
-Sekolah Kebangsaan Sungai Dua	40470	36240	50	76	1	Kampung Sungai Dua, Ulu Muar, 16310	+6097530141
+Sekolah Kebangsaan Sungai Dua	40470	36240	50	76	0	Kampung Sungai Dua, Ulu Muar, 16310	+6097530141
 Sekolah Memandu idris dan Keluarga	17897	57558	482	76	1	12 Lorong Sentosa 2, Ampang Tinggi, 72000	+60122908524
 Taman Senimas	23034	31063	77	76	0	Taman Senimas, 72000	
 Taman cita jaya dioh	31226	49285	64	76	0	3, Taman Cita Jaya 1, Kuala Pilah, 72000	
 bintang kejora maju	24024	53644	44	76	1	95, Jln Dato Undang Johol, Kuala Pilah, 72000	+60166409088
 Masjid Kariah Kg. Kuala Jemapoh	46915	28808	36	75	1	Juasseh, 72500	
-Pasar Segar ORKED - Taman Jemapoh	51956	24524	13	75	1	Jalan Juasseh, Ulu Muar, 72100	+601135065226
+Pasar Segar ORKED - Taman Jemapoh	51956	24524	13	75	0	Jalan Juasseh, Ulu Muar, 72100	+601135065226
 Perumahan Polis Ipd Melang	3686	54241	64	75	0	B-1-11 blok B, Ampang Tinggi	
 SK Pusat Juasseh	61535	21443	50	75	0	Juasseh	
 Taman Jemapoh N9	55039	5992	64	75	0	Juasseh	
@@ -372,7 +372,7 @@ AI KZ AUTO Workshop	61650	18296	150	69	0	No 2, Jalan Keretapi Lama, Ulu Muar, 72
 Akademi Darul Halimah	29775	39344	90	69	0	3685 Jalan Bahau Kampung Pelangai, Ulu Muar, 72000	+60199108391
 Better U Pharmacy	23312	53119	181	69	0	155A, Jalan Yam Tuan, Kuala Pilah, 72000	+60162637278
 Bāka Teppanyaki	10604	55754	2	69	0	PT 1923 No.20 Ground Floor, Point, Jalan 9 Pusat Komersial Melang, Ampang Tinggi, 72000	+601159739571
-Coway Kuala Pilah - Agent CikNa	13266	57371	12	69	0	Coway Kuala Pilah @CikNa, PT 9, Komplex Wira Jaya Pusat Komersial Melang, 72000 Kuala Pilah, Negeri Sembilan, Ampang Tinggi	+60172698414
+Coway Kuala Pilah - Agent CikNa	13266	57371	12	0	0	Coway Kuala Pilah @CikNa, PT 9, Komplex Wira Jaya Pusat Komersial Melang, 72000 Kuala Pilah, Negeri Sembilan, Ampang Tinggi	+60172698414
 Jabatan Pendaftaran Negara Daerah Kuala Pilah	13351	57454	133	69	0	Lot 3170 Ground Floor, Jalan Melang, Ampang Tinggi, 72000	+6064811663
 Kedai Makan Lapokson	23449	53594	95	69	0	Jalan Yam Tuan Raden, Kuala Pilah, 72000	+60192713329
 Zakiyah Boutique	24655	52490	239	69	0	NO 1029, GERAI MDKP, BANGUNAN KENCANA, Jalan Dato' Ulu Muar, Kuala Pilah, 72000	+60189671494
@@ -386,7 +386,7 @@ Pilah Auto Workshop	24820	55159	150	68	0	No. 112, Jalan Dato' Undang Johol, Kual
 Pusat Pengumpulan Hasil Pertanian PPK Pilah	24775	49604	133	68	0	Jalan Sawah Lebar, Kuala Pilah, 72000	+6064811331
 Pusat Tuisyen Eden Hafiz (Melang)	13522	57470	287	68	0	3172, Tingkat 1, Ampang Tinggi, 72000	+60194700971
 Triple A Fc	2827	55653	32	68	0	12 Jalan Desa Melang 11-1, Ampang Tinggi, 72000	+60196979397
-Undertree Garage ENT	61906	18739	8	68	0	16 Jalan Meranti 16, Bahau, 72100	+601110907022
+Undertree Garage ENT	61906	18739	8	0	0	16 Jalan Meranti 16, Bahau, 72100	+601110907022
 Anak Pilah Fitness / Gym	21441	54453	49	67	0	Tingkat 1 618, 3, Jalan perpateh, Kuala Pilah, 72000	+60149160639
 Balai Polis Melang	10791	59090	48	67	0	Ampang Tinggi	
 Emas Anuar Kuala Pilah	24348	54295	206	67	0	90, Jln Dato Undang Johol, Kuala Pilah, 72000	+60104440608
@@ -404,7 +404,7 @@ SK Magic Tampin	8191	12288	12	66	0	Jln Seremban - Tampin, Taman Sri Intan, 73000
 Tabung Haji	24394	54635	178	66	0	9, Kampung Tebat Kening, Kuala Pilah, 72000	+6064811369
 Homestay D'Permai	63516	17104	1	65	0	493 Jalan Permai 5, Juasseh, 72500	+6067622220
 KNM Hardware Juasseh	55887	17014	71	65	0	No.18a, Kampung Juasseh Hilir, Jalan Kuala Pilah Bahau, Ulu Muar, 72500	+60196665118
-Kerala Ayur Centre	2565	54303	23	65	0	1 Jalan Aman 1, Bahau, 72100	+60146143175
+Kerala Ayur Centre	2565	54303	23	0	0	1 Jalan Aman 1, Bahau, 72100	+60146143175
 Kodai Makan Dopan Hospital Tuanku Ampuan Najihah	12555	57002	139	65	0	Ampang Tinggi, 72000	
 LKK Hardware Sdn Bhd	9539	56713	71	65	0	Lot 374 Jalan Melang, Ampang Tinggi, 72000	+60109003896
 Man Bundle Nogori	20565	53116	6	65	0	No 4 Bazar Mara Pelangai, Kuala Pilah, 72000	+601153105327

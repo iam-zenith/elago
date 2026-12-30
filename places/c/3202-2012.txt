@@ -207,7 +207,7 @@ Surau As-Salam	29696	47176	36	99	0	5, Jalan Setia Damai U13/15, Shah Alam, 40170
 Surau At-Taqwa	53663	60314	36	99	0	Jalan Ambar 7/16, Shah Alam, 40000	+60122966615
 Surau Bandar Bukit Raja	25645	53652	36	99	0	Jalan Singgahsana, Shah Alam, 41050	+60182528888
 Surau Raudhotul Firdaus, Alam Budiman	40220	14265	90	99	0	1 Jalan Pulau Lumut U10/69A, Shah Alam, 40170	
-Sushi Heng	30629	27156	175	99	1	18 Jalan ECO Grandeur 12/1E, Puncak Alam, 42300	+601123371198
+Sushi Heng	30629	27156	175	0	0	18 Jalan ECO Grandeur 12/1E, Puncak Alam, 42300	+601123371198
 Sushi Jiro Setia City Mall	24257	39182	175	99	1	LG-123, Lower Ground Floor, Setia City Mall No. 7, Persiaran Setia Dagang Bandar Setia Alam, Seksyen, Shah Alam, 40170	+60123223880
 Sushi King	26077	40267	175	99	1	LG-22, Setia City Mall.7 Persiaran Setia Dagang, Bandar Setia Alam, Seksyen, Shah Alam, 40170	+60356225339
 Sushi Mentai Setia Alam, Selangor	16053	41251	175	99	1	26 Jalan Setia Prima S U13/S, Shah Alam, 40170	
@@ -443,7 +443,7 @@ GT Mart	13607	47102	135	97	1	7 Jalan Setia Prima A U13/A, Shah Alam, 40170	+6033
 Garden Vegetarian Cafe	14114	50364	184	97	1	Seksyen U13, No. 7-2-2, Jalan Setia Prima D U13/D, Shah Alam, 40170	+601125284868
 Golden Screen Cinemas	25025	39365	65	97	0	Setia City Mall, Shah Alam, 40170	+60378068888
 Hair do studio - Setia Alam	14393	50278	224	97	1	7 Jalan Setia Prima D U13/D, Shah Alam, 40170	+60196655221
-Hannan Medispa Setia Alam	32204	41117	23	97	1	40 Jalan Kasuarina 3, Klang, 41200	+60173737073
+Hannan Medispa Setia Alam	32204	41117	23	0	0	40 Jalan Kasuarina 3, Klang, 41200	+60173737073
 Jin Ho Chiak Kopitiam	30816	26835	10	97	1	2-G, Jalan Setia Utama U13/AV, Shah Alam, 40170	+60123235889
 Jin Lee Auto Service	10541	37735	150	97	1	25, Jalan Klang Sentral 6/KU5, Kapar, 42200	+60142288182
 Jom Tepen	22175	53963	16	97	1	11A, Jalan Singgahsana 4A/KU2, Kapar, 41050	+60122601978
@@ -451,7 +451,7 @@ Kambing Bakar Adem Cherry	6860	24773	2	97	1	Kambing Bakar Adem Cherry, Lot 2091,
 Kambing Bakar Jijah	6673	24294	108	97	1	41, Jalan Sejahtera 1/Ku8, Kapar, 41050	+60176043727
 Kedai Makcik Capati	61980	53211	147	97	1	G4,Jalan Liku D 8/D, Shah Alam, 40000	+60173218928
 Kenko Cafe	31590	27342	28	97	1	61, Jalan Setia Utama AT U13/AT, Shah Alam, 40170	+60185975797
-Kent Motors Sdn Bhd	4426	63576	268	97	1	6, Jalan 16, off, Jalan Haji Sirat, Kapar, 41200	+60175893933
+Kent Motors Sdn Bhd	4426	63576	268	0	0	6, Jalan 16, off, Jalan Haji Sirat, Kapar, 41200	+60175893933
 Kinderland Preschool Setia Impian	18688	42847	106	97	1	No.5, Jalan Setia Impian U13/7, Shah Alam, 40170	+601121053206
 Klang Sentral	9324	39156	388	97	0	Kapar, 41050	+60333436966
 Klinik Careclinics Setia Taipan	33740	26679	34	97	1	No 95G, Jalan Setia Gemilang BG U13/BG, Seksyen U13, Shah Alam, Selangor, Malaysia, 40170	+60333624682
@@ -541,7 +541,7 @@ Thai Odyssey	25856	40217	172	97	1	Lot LG-42, Lower Ground Floor. 7, Persiaran Se
 Top Bike Bicycle Shop and Services	10797	19843	91	97	1	57, Jalan Ponak Ku8, Kapar, 41050	+60122535313
 Top Hill Auto Service	33200	26808	104	97	1	80-G, 80-G, Jln Setia Gemilang BJ U13/BJ, Shah Alam, 40170	+60168222452
 Trefoil Setia Alam	25566	38698	485	97	1	Infinity Swimming Pool Trefoil, 6 Jalan Setia Dagang AH U13/AH, Shah Alam, 40170	+60134231014
-Truhope Pharmacy	65393	540	181	97	1	4 Jalan Dato Dagang 23, Klang, 41200	+60176942811
+Truhope Pharmacy	65393	540	181	0	0	4 Jalan Dato Dagang 23, Klang, 41200	+60176942811
 Uptown Santai Setia Alam	23108	38872	127	97	1	Persiaran Setia Perdana, Shah Alam, 40170	
 Urban Masala Malaysia	16133	56593	60	97	1	11g, Jalan Mahkota 1, Mutiara Bukit Raja 2, Kapar, 41050	+601111292779
 Urbane Ethos Early Intervention Center	64335	627	284	97	1	4, Jln Elektron U16/E, Shah Alam, 40160	+60377343044
@@ -666,7 +666,7 @@ Warung Ummi Setia Alam	23478	21658	44	96	1	Shah Alam, 40170	+60172826472
 葉铭乾肉骨茶-吧生第四分行	25099	45753	44	96	1	Jalan Setia Indah y u13/y Setia Alam, Shah Alam, 40170	+60122640111
 1 One Fitness	38474	56015	49	95	0	39, Jalan Eco Ardence D U12/36D, Shah Alam, 40170	+60168315128
 198 Coffe & Nom	17857	54450	28	95	1	15-G, Jalan Astaka 4A/KU2, Kapar, 41050	+601133113263
-Akls Muaythai & Mma Academy	35698	25641	317	95	1	No.3, 2nd Floor, Jalan Tangkak 1/KU1, Kawasan 18, 41400, Klang, Selangor.	+60102827592
+Akls Muaythai & Mma Academy	35698	25641	317	95	0	No.3, 2nd Floor, Jalan Tangkak 1/KU1, Kawasan 18, 41400, Klang, Selangor.	+60102827592
 Al Kauthar Eduqids Setia Indah, Setia Alam Branch	26379	47401	84	95	1	23 Jalan Setia Indah X U13/X, Shah Alam, 40170	+601133096424
 An-Najah Optometry Centre	44566	65456	327	95	1	25, Jalan Kristal K7/K, Shah Alam, 40000	+60355112170
 Anggun Prestige Dental Clinic	31300	25835	576	95	1	Shah Alam	+601155846575
@@ -756,7 +756,7 @@ Restoran Mamak Mia - Fusion Mamak	12930	56390	2	95	1	27, Jalan Rodat 1/KU5, Shah
 Restoran Musira 2	14108	50373	16	95	1	No 5-1, 2, Jalan Setia Prima D U13/D, Shah Alam, 40170	+601110504791
 Restoran Nasi Kandar Mamu	4824	54669	60	95	1	32, Jalan Makyong 5f/Ku5, Kapar, 41050	+60333592054
 Restoran Syed Kadir Sdn. Bhd	62543	64456	16	95	0	No. 23, Jalan 3/13A, Shah Alam, 40000	+60356214697
-ReunThai	20576	35262	385	95	1	22a Lorong Batu Nilam 21B, Klang, 41200	+60149609112
+ReunThai	20576	35262	385	0	0	22a Lorong Batu Nilam 21B, Klang, 41200	+60149609112
 Righteous Bike Shop	41335	14248	91	95	1	42-G, Jln Pulau Lumut P U10/P, Shah Alam, 40170	+60378312664
 Rudra Yoga Academy	14557	48685	411	95	1	1 Jalan Setia Prima J U13/J, Shah Alam, 40170	+60124740210
 S One Tyre & Sport Rim Setia Taipan 2	30572	28507	104	95	1	1-G,Jalan Setia Utama AT U13/AT,Setia Alam,40170 Shah Alam Selangor	+60163282976
@@ -794,7 +794,7 @@ Uniqlo Malaysia	26544	39730	239	95	0	Setia City Mall, Shah Alam	+60333456008
 Unistyle Hair Studio	26857	47989	110	95	1	no.46-1, Jalan Setia Indah Y U13/Y, U13 Shah Alam, 40170 Shah Alam, Selangor,, Malaysia	+60133768562
 Utama Tomyam	4170	544	3	95	1	Jln Iskandar, Kapar, 40150	
 Versalink Group of Companies	5432	33081	687	95	1	Lot 6119 Jalan Haji Salleh Batu 5 1/2 Off Jalan Meru, Kelang, 41050	+60333926888
-Website Premium Mampu Milik	47855	55227	2	95	1	Lot 848C Kg Kelar Joha, Shah Alam, 17000	+60182889932
+Website Premium Mampu Milik	47855	55227	2	95	0	Lot 848C Kg Kelar Joha, Shah Alam, 17000	+60182889932
 Wee Therapy	34309	27050	281	95	1	2 Jalan ECO Ardence U12/40C, Shah Alam, 40170	+60186677928
 XpertGadget Petaling Jaya - Mobile Phone Repair Specialist	14056	48011	53	95	1	10 Jalan Setia Prima L U13/L, Shah Alam, 40170	+60197777370
 Yaxan Wrap Studio	39770	63870	491	95	1	SEKSYEN U12, 12, Jalan Pegaga F U12/F, Shah Alam, 41050	+60133327831
@@ -835,7 +835,7 @@ Farmasi Falah Denai Alam	64067	320	181	94	0	9-1, Jln Elektron U16/D, Shah Alam, 
 Fatiha Laundry	49897	60465	100	94	1	Jalan Platinum G 7/G, Shah Alam, 40000	
 Fitness Garage	33655	28770	49	94	1	2-2F, 2, Jalan Setia Perdana BF U13/BF, Shah Alam, 40170	+60333585235
 GT Mart	26976	47969	135	94	1	48 Jalan Setia Indah Y U13/Y, Shah Alam, 40170	+60332928822
-GTMAX SENTOSA	10973	26380	268	94	1	48 Jalan Bendahara 1/KS 07, Klang, 41200	+60122834699
+GTMAX SENTOSA	10973	26380	268	0	0	48 Jalan Bendahara 1/KS 07, Klang, 41200	+60122834699
 Galeri TAPAK	54761	55713	46	94	1	1, Jalan Tanjong 8/28, Shah Alam, 40000	+60133209000
 Gold Vision Optical House	13937	49817	258	94	1	41-1-2, Jalan Setia Prima A U13/A, Shah Alam, 40170	+60173857723
 Golden Harvest Village	12373	56803	116	94	1	8, Jalan Rodat 2/KU5, Kapar, 41050	+60166977961
@@ -1001,7 +1001,7 @@ Subway	14261	41150	32	93	1	2 Jalan Setia Prima S U13/S, Shah Alam, 40170	+603335
 Surau Al-Solehin	18113	13811	36	93	1	Jalan Paip, Kapar, 40170	
 Surau Ar-Raudhah, Setia Indah 11	25047	49314	36	93	0	Jalan Setia Indah U13/11M, Shah Alam, 40170	
 Surau Haji Kamarudin	8744	10832	331	93	0	Kapar	
-Suri Clinic	31687	28682	669	93	1	50 Jalan ECO Majestic 8/1B, Beranang, 43500	+601128968325
+Suri Clinic	31687	28682	669	0	0	50 Jalan ECO Majestic 8/1B, Beranang, 43500	+601128968325
 TA Valuers Real Estate Agency	62088	64314	485	93	1	Jalan Cendana 3/13B, Seksyen 3, Shah Alam	+60355242576
 Tadika Naluri Bestari	63920	457	106	93	0	7-2, Jln Elektron U16/D, Shah Alam, 47000	+60196659268
 Tadika Sinar Serasi (Emeans Preschool Bukit Raja)	12094	55696	106	93	1	2, Jalan Sumazau 3A/KU5, Kapar, 41050	+60143377344
@@ -1077,7 +1077,7 @@ Pangsapuri De Palma	33513	21239	6	92	0	Pangsapuri De Palma, 6, Persiaran Setia M
 Perpustakaan Tun Abdul Razak	50176	21158	137	92	1	Perpustakaan Tun Abdul Razak UiTM Cawangan Selangor, Kampus Puncak Perdana, Seksyen, Shah Alam, 40150	+60379622072
 Pizza Meru	10172	20923	47	92	1	Lorong pepauh 1A,pekan meru, Kapar, 41050	+60126587849
 Powa Auto Works	6422	63305	150	92	1	3, Taman Sungai Putus, Kapar, 41050	+60103031862
-Projek.Box	4306	53666	28	92	1	es.kopi, Jalan Selamat, Sungai Udang, Klang, 41250	+60102149194
+Projek.Box	4306	53666	28	92	0	es.kopi, Jalan Selamat, Sungai Udang, Klang, 41250	+60102149194
 Pusat Servis Kereta Iridium Meru	11042	27838	150	92	1	Lot 2131 Batu 6, off, Jln Meru, Kapar, 41050	+60102618157
 Qdees Villa Suria	52707	19961	106	92	1	No 27, Jalan Pulau Angsa U10/46, Sunway Alam Suria, 40170 Shah Alam, Selangor,, Malay, 40150	+60167134670
 RZ22 cafe	16634	19328	10	92	1	No.22, Lot 4843, Jalan Kenangan, Shah Alam, 41050	+60193200949
@@ -1108,9 +1108,9 @@ Tasik Bukit Raja	5853	54582	416	92	1	Kapar	+60166179393
 The 3C Cafe	20417	35117	28	92	1	VB-G-01, No. 1, Jalan Setia Murni U13/51 Setia Alam, Seksyen, Shah Alam, 40170	+60149325185
 TheMekanik SHAH ALAM - Smartphones Repair Specialist	44754	65195	53	92	1	16 Jalan Kristal K 7/K, Shah Alam, 40000	+601128864123
 Tiny Steps Child Specialist Clinic	14381	49838	159	92	1	8-1-1, Jalan Setia Prima E U13/E, Shah Alam, 40170	+60333626665
-Ultimate Lee Garage Auto Services	30327	27045	318	92	1	2 Jalan Sungai Agas 4, Kapar, 41400	+60163920872
+Ultimate Lee Garage Auto Services	30327	27045	318	0	0	2 Jalan Sungai Agas 4, Kapar, 41400	+60163920872
 Union Artisan Coffee	24900	39214	2	92	1	7 Persiaran Setia Dagang, Shah Alam, 40170	+60146468053
-Velvet-Threading & Waxing Specialist	26453	40052	224	92	1	16 Jalan SS 15/8, Subang Jaya, 47500	+60162848936
+Velvet-Threading & Waxing Specialist	26453	40052	224	0	0	16 Jalan SS 15/8, Subang Jaya, 47500	+60162848936
 Xin.Rumah Kopi & Toast	16082	41197	16	92	1	17-1, Setia Avenue, 2, Jln Setia Prima S U13/S, Shah Alam, 40170	+60165655763
 bukit Cerakah taman taman botani	63692	49554	129	92	1	Taman Pertanian, Shah Alam	+60355106922
 caltex setia alam	15388	43758	41	92	1	Shah Alam	
@@ -1242,7 +1242,7 @@ CHILL Healthy 潮轻食	24365	38880	226	90	1	Shah Alam	+60128470805
 Careclinics Klinik Bungaraya - Denai Alam	64762	1392	188	90	0	1 Jalan Elektron J U16/J, Shah Alam, 40160	+60139928922
 Chuang Yau Precision Engineering	14313	59784	233	90	1	KU 05, No. 78G, Jalan Zapin 3a, Kapar, 41050	+60123172922
 Crassula Trading Bundle Warehouse	16161	35699	239	90	1	45 Jalan Abadi 3, Kapar, 41050	+601137678656
-Crocs	24917	39710	289	90	1	Tropicana City Mall, Shah Alam, 47400	+60333586082
+Crocs	24917	39710	289	90	0	Tropicana City Mall, Shah Alam, 47400	+60333586082
 D' Arab Cafe	52320	64194	75	90	1	12, Jalan Tungsten 7/23, Shah Alam, 40000	+60193375959
 DSV	36528	6876	244	90	1	No. 17, Jalan U10/100, Shah Alam, 40170	+60173346140
 Dance Point Malaysia	14506	48701	443	90	1	1-3-1 & 1-3-2, Seksyen U13, 1, Jalan Setia Prima H U13/H, Shah Alam, 40170	+60176878278
@@ -1296,7 +1296,7 @@ Restoran Kopitiam Setia Alam	14108	47603	2	90	1	12, Jalan Setia Prima L U13/L, S
 Restoran Nasi Kandar A1	17072	13894	2	90	1	No 2 Jalan Meranti Bunga 35A/KU10, Taman Seri Mewah, Kapar, 40150	+60333118628
 Restoran Seri Keningau - Meru,klang	11235	30586	16	90	1	4 Jalan Meru, Kapar, 41050	+60333429094
 Restoran Warisan Budi	9699	32865	2	90	1	Kapar, 41050	+60172952964
-Restoren Aqif Mat	4141	53762	44	90	1	38, Jalan Makyong 5D/KU5, Kapar, 41200	
+Restoren Aqif Mat	4141	53762	44	90	0	38, Jalan Makyong 5D/KU5, Kapar, 41200	
 Samurai Setia Alam	32631	27274	164	90	1	71-GF, Persiaran Setia Utama, Shah Alam, 40170	+60146481556
 Sate Famili	10200	20745	108	90	1	24, Jln Meru, Kapar, 41050	+601139960299
 Sek Men Keb Meru	10450	16918	56	90	1	Batu 7, Pekan Meru, Kapar, 41050	+60333921035
@@ -1310,7 +1310,7 @@ Speedy Swim Academy	36323	44302	428	90	1	5c Jalan Setia Nusantara U13/19 F, Shah
 Still The Flower 田野裏	6013	57243	73	90	1	27 Jalan Rodat 21/Ku6, Kapar, 41050	+60163197225
 Stretto Music Setia Alam/Klang	16451	48234	266	90	1	10 Jalan Setia Impian U13/2H, Shah Alam, 40170	+60166099635
 TG Medical F3	15769	36543	188	90	1	5090 Jalan Teratai, Kapar, 41050	+60193083634
-TODAK TV	32262	40382	626	90	1	8-05A Persiaran Multimedia, Cyberjaya, 63000	+60125886144
+TODAK TV	32262	40382	626	90	0	8-05A Persiaran Multimedia, Cyberjaya, 63000	+60125886144
 Tasik Seksyen 7	49437	63705	416	90	0	Seksyen 7, Shah Alam, 40000	
 Top 1 Autospa	12128	56443	404	90	1	1, Jalan Rodat 1/KU5, Kapar, 41050	+60129027733
 Top Healthy Fitness Malaysia	24729	40662	49	90	1	Level 10, Top Glove Tower, 16, Persiaran Setia Dagang, Setia Alam, Seksyen, Shah Alam, 40170	+60333584148
@@ -1329,7 +1329,7 @@ Zam Beriyani Meru	8004	19672	16	90	1	Kapar, 41050	+60133356468
 Zok Noodle House	14205	49260	11	90	1	12 Jalan Setia Prima G U13/G, Shah Alam, 40170	
 Zurich Takaful Setia Alam	32563	27397	270	90	1	67, Persiaran Setia Utama, Shah Alam, 40170	+60333598110
 aisystore	5757	15760	28	90	1	Lot 1859 Jalan Limau Persiaran Hamzah Alang, Kapar, 42200	+60196192329
-中路八宝宫	12271	20236	257	90	1	MY Selangor Klang Pekan Meru Satu Jalan Jelutong KU8 39, Kapar, 41200	+60107638226
+中路八宝宫	12271	20236	257	90	0	MY Selangor Klang Pekan Meru Satu Jalan Jelutong KU8 39, Kapar, 41200	+60107638226
 仙境山庄 Fairy Park - Eric Lee	10888	23377	27	90	1	186 Jalan Meru, Kapar, 41050	+60123503003
 好想吃海鲜大酒家	24792	41005	11	90	1	Shah Alam	
 慈濟實達安南共修處	14757	49470	90	90	1	24 Jalan Setia Prima B U13/B, Shah Alam, 40170	
@@ -1425,7 +1425,7 @@ Yixin Tang Chinese Medicine & Acupuncture	19142	54025	391	89	1	22, Jalan Astaka 
 葉榮(乾)肉骨茶Bukit Raja分行	11503	57351	44	89	1	14 Jalan Rodat 3/Ku5, Kapar, 41050	+60126601335
 AZN Auto Service	45648	59028	150	88	1	12 Jalan Selasih U12/27B, Shah Alam, 40170	+60172887847
 Amir Satay and Western Food	31192	3980	44	88	1	Kampung Budiman Batu 2 ½, Jalan Paip, Shah Alam, 41050	+60196369528
-BMF	31709	27289	167	88	1	Jalan Kasuarina 12, Bandar Botanic, Shah Alam, 41200	+60172238232
+BMF	31709	27289	167	0	0	Jalan Kasuarina 12, Bandar Botanic, Shah Alam, 41200	+60172238232
 Baby and Co. Malaysia	31282	42203	386	88	1	D-2-22A Sunsuria Forum @7th Avenue No.1, Seksyen U13, Jln Setia Dagang AL U13/AL, Shah Alam, 40170	+601126162835
 Bengkel Kereta Foo Chew	13886	32737	150	88	1	Lot 1595, Jalan Teruntum 12, Jln Meru, Kapar, 41050	+60162369771
 Chat Space Bandar Bukit Raja	12896	57926	501	88	1	6 Jalan Rodat 4/Ku5, Kapar, 41050	+60127251283
@@ -1437,7 +1437,7 @@ Dr. Tooth Dental Clinic	31516	41965	824	88	0	Shah Alam	+60179577138
 Eco Ardence Setia Alam Football Arena	40624	50981	458	88	1	Persiaran Setia Alam, Shah Alam, 40170	+60164471163
 Emaan Kindy Bukit Bandaraya	47331	47426	106	88	1	SEKSYEN U11, 2, Jalan Gunung Nuang U11/29, Shah Alam, 40170	+60173194878
 Emaan Kindy Cahaya Alam Seksyen U12	45983	56705	50	88	1	7 Jalan Selasih U12/18D, Shah Alam, 40170	+60173194878
-Farmasi Kobanas Al Arif	40903	13349	181	88	1	Wisma KOBANAS No 25, Jalan Jelatek 2, Jelatek Business Park 54200 Kuala Lumpur, Shah Alam	+601158550158
+Farmasi Kobanas Al Arif	40903	13349	181	0	0	Wisma KOBANAS No 25, Jalan Jelatek 2, Jelatek Business Park 54200 Kuala Lumpur, Shah Alam	+601158550158
 Food Channel	26857	39701	2	88	1	7, Persiaran Setia Dagang, Shah Alam, 40170	
 GTO Setia Alam	17078	38928	61	88	1	Lot 9, Jalan Setia Murni U13/AH, Seksyen 13, Shah Alam	+601113119188
 Gelato Fruity	25155	40529	167	88	1	Setia City Mall, LG-K03, No. 7, Persiaran Setia Dagang, Bandar Setia Alam Seksyen U13, Shah Alam, 40170	+60333758788
@@ -1456,7 +1456,7 @@ Klinik Keluarga Bukit Raja	9369	53771	188	88	1	3 Jalan Sumazau 1A/KU 5, Kapar, 4
 Kondecor Klang	16531	62133	187	88	1	27 Jalan Cokmar 1, Kapar, 41050	+60122128698
 Kufi Galeri	53247	64171	241	88	1	Tingkat satu, 30A, Jalan Zirkon E7/E, Shah Alam, 40000	+60136698013
 Lovely Lace	23580	39005	73	88	1	L1, L1-47-48, Setia City Mall, 7, Persiaran Setia Dagang, Shah Alam, 40170	+60333583503
-MOTAC Selangor	31766	42486	133	88	1	Aras 15, Wisma Sunway, Jalan Tengku Ampuan Zabedah C 9/C, Seksyen 9, Shah Alam, 40100	+60355111122
+MOTAC Selangor	31766	42486	133	0	0	Aras 15, Wisma Sunway, Jalan Tengku Ampuan Zabedah C 9/C, Seksyen 9, Shah Alam, 40100	+60355111122
 MRC Motorhome Malaysia	21367	55473	1003	88	1	No 3, Jalan Astana 1A, Kapar, 41050	+60162327026
 Mahkamah Sesyen Shah Alam	61417	53957	345	88	1	Shah Alam	
 Masjid Al	33091	3287	36	88	0	Jalan Paip, Shah Alam, 40170	+60193853122
@@ -1483,7 +1483,7 @@ Taman Meru Murni	19632	17751	77	88	1	Jln. Murni 1/KU10, Shah Alam, 41050
 Taman Meru Permai, Meru, Klang	8766	17752	64	88	0	Kapar	
 Taman Meru Permai, Meru, Klang	3208	12321	64	88	0	Kapar	
 Taska Mutiara Hati Nur Jannah	23939	48118	106	88	1	Seksyen U13, Seksyen u13, 2, Jalan Setia Indah U13/11r, Shah Alam, 40170	+60129345109
-Teraju Ekonomi Asnaf Sdn Bhd	8823	37821	72	88	1	29, Jalan KS9/KU5, Kapar	+60333413654
+Teraju Ekonomi Asnaf Sdn Bhd	8823	37821	72	88	0	29, Jalan KS9/KU5, Kapar	+60333413654
 The Coffee Bean & Tea Leaf	24155	39215	10	88	1	Unit No. LG-133, Lower Ground Floor, Setia City Mall, No. 7, Persiaran Setia Dagang, Bandar Setia Alam, Seksyen U13, 40170 Shah Alam, Selangor. Shah Alam Selangor 40170	
 The Manhattan Fish Market	26533	39616	95	88	1	No 7 Persiaran Setia Dagang, UG-32, Level Upper Ground Setia City Mall, Shah Alam, 40170	+60333582481
 Tmn Seri Mewah , Meru - Klang	11861	14965	64	88	0	30 Jalan Meranti Bunga 7, Kapar, 41050	
@@ -1512,7 +1512,7 @@ Cubs Tuition Centre	14261	50301	278	87	1	5-2-1, Jalan Setia Prima D U13/D, Shah 
 Dental Place	47234	64681	159	87	1	JALAN KRISTAL AS7/AS, Shah Alam, 40000	+60147544660
 Dookki	24354	38757	177	87	1	Lot LG, Sek U13, 105, Persiaran Setia Dagang, Shah Alam, 40170	+60333599883
 Dzul Iman Smart Khalifah	61786	53137	106	87	1	No. 9, Tingkat, 1, Jalan Liku D 8/A, Shah Alam, 40000	+60175225567
-Faculty of Accountancy UiTM	15348	36864	56	87	1	Menara SAAS, Shah Alam, 40450	+60355444944
+Faculty of Accountancy UiTM	15348	36864	56	87	0	Menara SAAS, Shah Alam, 40450	+60355444944
 Faculty of Information Management	50397	21093	63	87	1	UITM Puncak Perdana Perdana Heights Shah Alam Selangor, 40170	+60379622173
 Fairy Park Klang 仙境山庄 - KL Branch	17310	14148	483	87	1	Kapar	+60133938188
 Fezz Runner Garage	3874	7958	87	87	1	3 Jalan Meru Indah 1, Kapar, 42200	+60179419144
@@ -1522,7 +1522,7 @@ Ice In You Cafe	14443	49129	6	87	0	11 Jalan Setia Prima D U13/D, Shah Alam, 4017
 Jogging Track, Denai Alam	63761	7000	103	87	1	Persiaran Neutron U12, Shah Alam	
 KCX Coworking	31669	27168	98	87	1	No. 68-1 & 68-2, Jalan Setia Utama AS U13/AS, Setia Alam, Seksyen U13, Shah Alam, 40170	+60168993338
 Kafe Al-Fateh	4841	54308	2	87	1	Kapar, 41050	+60195235291
-Klinik Haiwan Ecovet Consultancy	9694	38550	282	87	1	22 Lorong Az-Zaharah A10/A, Puncak Alam, 42300	+6044216391
+Klinik Haiwan Ecovet Consultancy	9694	38550	282	87	0	22 Lorong Az-Zaharah A10/A, Puncak Alam, 42300	+6044216391
 Klinik Pakar Centinel	9835	15991	605	87	1	No 8, Jalan Meranti Bunga, Taman Mewah 7, Batu 6 1, 2, Jln Meru, Kapar, 41050	+60333927619
 Klinik Pergigian Prime	14410	46025	35	87	1	17-2-1, Jalan Setia Prima (R) U13/R, Setia Alam, Seksyen U13, Shah Alam, 40170	+60162087346
 Kopi Tanak	60540	62649	10	87	1	Plaza Jelutong, K-G-108, No. 5C, Persiaran Gerbang Utama, Bukit Jelutong, Selangor, Shah Alam, 40150	+60162662474
@@ -1552,7 +1552,7 @@ SJK Tiong Hua Kok Bin	9927	20201	50	87	0	Jln Meru, Kapar, 41050	+60333922394
 Sekolah Kebangsaan Raja Muda	62907	63557	50	87	1	Persiaran Dato Menteri, Shah Alam, 40000	+60355195148
 Sekolah Rendah Islam Integrasi Generasi Iqra’ Hamka	33450	26477	261	87	1	Setia Alam, Seksyen U13, 83-1, Jln Setia Gemilang BG U13/BG, Shah Alam, 40170	+601110802295
 Sen Aik Trading	14074	46482	91	87	1	12-1-1. Jalan Setia Prima Q U13/Q, Setia Alam, Sek, Shah Alam, 40170	+60333586650
-Sendok Taihei Sdn Bhd	35049	23191	150	87	1	lot 448 batu 1 jalan kapar, 41400	+60125643305
+Sendok Taihei Sdn Bhd	35049	23191	150	87	0	lot 448 batu 1 jalan kapar, 41400	+60125643305
 Setia Citymall	12845	48805	92	87	1	jalan meru, Shah Alam	
 Setia Eco Park	38263	41084	77	87	1	Setia Corporate Tower, 5A, Jalan Setia Nusantara U13/17 Setia Eco Park, Seksyen, Shah Alam, 40170	+60333432228
 Setia Food Hunter	14455	47017	2	87	1	12, Jalan Setia Prima B U13/B, Shah Alam, 40170	
@@ -1597,7 +1597,7 @@ Brilliant Kindergarten	24405	46200	106	86	1	4, Jalan Setia Indah U13/9w, Shah Al
 Bungkus Je	53054	64592	73	86	1	14, Jalan Zirkon E7/E, Shah Alam, 40000	+60189094164
 Butik Zunurain Salleh	32068	28253	25	86	1	29-2F Jalan Setia Perdana BA U13/BA, Bandar, Shah Alam, 40170	+601133440866
 CS Beautyhouse	26652	36469	224	86	1	10-1 , setia utama u13/av , setia alam, shah alam \nupstairs big pharmacy, 40170	+601116556562
-CelcomDigi Express Store Lotus Setia Alam	14546	41621	288	86	1	G 24, Tesco Setia Alam-2 Jalan Setia Prima U123/3-Setia Alam, Shah Alam, Selangor, 40400, Malaysia	
+CelcomDigi Express Store Lotus Setia Alam	14546	41621	288	86	0	G 24, Tesco Setia Alam-2 Jalan Setia Prima U123/3-Setia Alam, Shah Alam, Selangor, 40400, Malaysia	
 Chat Space Bandar Bukit Raja	8601	58475	501	86	1	6 Jalan Rodat 4/Ku5, Kapar, 41050	+60127251283
 Chirong Healthcare	37637	56462	550	86	1	Eco Ardence, NO. 66, Tingkat Bawah, Jalan Eco Ardence C U12/36C, Seksyen, Shah Alam, 40170	+60178853938
 Desaru, Johor	55597	65530	22	86	1	Shah Alam	+6072887504
@@ -1686,7 +1686,7 @@ Aveta Motor Malaysia	9437	55279	423	85	1	2 Jalan Sumazau 1E/KU 5, Kapar, 41050	+
 Bespoke Tailors	24695	40738	337	85	1	Level 1-A,Top Glove Tower Persiaran Setia Dagang Setia Alam, Seksyen, Shah Alam, 40170	+60126534674
 Bestime Wholesales	32466	28958	55	85	1	Seksyen U13, Seria 88 Business Centre, 37-GF, Jln Setia Perdana BE U13/BE, Shah Alam, 40170	+60193801882
 Boxter Global (m) Sdn Bhd	32915	27516	336	85	1	NO 74-2F, JALAN SETIA PERDANA BB U13/BB, BANDAR SETIA ALAM, SECTION U13, SHAH ALAM, 40170	+60162058199
-Brewspark Malaysia	26225	38393	426	85	1	Trefoil, Persiaran Setia Dagang, Shah Alam, 40100	+60103086837
+Brewspark Malaysia	26225	38393	426	85	0	Trefoil, Persiaran Setia Dagang, Shah Alam, 40100	+60103086837
 Bukit Raja, Klang	15821	57994	64	85	0	Kapar	+60162541623
 CCH Auto Glass	13926	49911	392	85	1	43, Jalan Setia Prima A U13/A, Shah Alam, 40170	+60198099829
 Carro (Formerly known as myTukar) [Inspection Centre] - Setia Alam	16048	41483	553	85	1	21-1, Ground Floor, Block 4, Jalan Setia Prima S, U13/S Setia Alam, Seksyen, U13, Shah Alam, 40170	+60162996736
@@ -1903,12 +1903,12 @@ TISAS Academy Sdn Bhd	44481	65515	482	83	1	29A, Jalan Kristal K7/K, Shah Alam, 4
 TMpoint Setia Alam	14700	47653	452	83	1	Seksyen U13, 6-1-1, Jalan Setia Prima B U13/B, Shah Alam, 40170	+60378863887
 Tabika Kemas Bustanun Najmi	2150	23856	106	83	1	jalan khamis ,meru, Kapar, 41050	+60102426230
 Top Glove Corporation Bhd	24803	40784	477	83	1	16, Persiaran Setia Dagang, Setia Alam, Seksyen U13, Shah Alam, 40170	+60333623098
-Turbo Pacific Sdn Bhd	20644	56001	6	83	0	TECHNOLOGY PARK MRANTI, ROBOTIC CENTRE (HIVE 9), JALAN INOVASI 4, LEBUHRAYA PUCHONG - SG BESI, BUKIT JALIL, 57000 KUALA LUMPUR, MALAYSIA., Kapar	+60389923048
+Turbo Pacific Sdn Bhd	20644	56001	6	0	0	TECHNOLOGY PARK MRANTI, ROBOTIC CENTRE (HIVE 9), JALAN INOVASI 4, LEBUHRAYA PUCHONG - SG BESI, BUKIT JALIL, 57000 KUALA LUMPUR, MALAYSIA., Kapar	+60389923048
 Vapenest 1.0	65302	1431	286	83	1	Seksyen U16, 3-1, Jln Elektron U16/G, Shah Alam, 40150	+601115051249
 Villa Transit Qalifa	64921	792	52	83	1	18-2, Jalan Elektron F U16/F, Shah Alam, 40170	+60123260601
 Yayasan Kasih Tauhid	54237	61958	36	83	1	No. 8, Jalan Hablur 7/6a, Shah Alam, 40000	+60193323774
 Yisu Hair Studio	14068	47799	111	83	1	8-1-2 Jalan Setia Primal L, U13/L,Setia Alam, Seksyen, Shah Alam, 40170	+601171153333
-You ARMS SDN BHD	31089	25768	914	83	1	NO.9, GRD FLOOR, EMPIRE GALLERY, JALAN EMPAYAR OFF PERSIARAN SULTAN IBRAHIM, 41150 KLANG, SELANGOR DARUL EHSAN, Shah Alam	+60333592600
+You ARMS SDN BHD	31089	25768	914	83	0	NO.9, GRD FLOOR, EMPIRE GALLERY, JALAN EMPAYAR OFF PERSIARAN SULTAN IBRAHIM, 41150 KLANG, SELANGOR DARUL EHSAN, Shah Alam	+60333592600
 中泰海鲜饭馆	12629	58505	11	83	1	142 Jalan Rodat 2A/Ku5, Kapar, 41050	+60164765649
 仙境古城林氏大宗祠	28251	20973	18	83	0	Lot 3887, Persiaran Setia Makmur, Shah Alam, 40170	
 伍佰号肉骨茶	14722	46990	242	83	1	1 Jalan Setia Prima D U13/D, Shah Alam, 40170	+60122602872
@@ -2025,7 +2025,7 @@ Nexcomp Technology	37791	56057	259	81	1	51-G, Jalan Eco Ardence C U12/36C, Shah 
 Notion Venture Sdn Bhd	6968	33293	124	81	1	Lot 6123, Jalan Haji Salleh, Jln Meru, Kapar, 41050	+60333615515
 Nur Bistro	64677	1378	60	81	0	U16/F, Shah Alam, 40150	
 Restoran Anjung Asmara	11667	62882	16	81	0	23, Jalan Zapin 1, Kapar, 41050	
-Reszon Diagnostics	19820	40443	889	81	1	12a Jalan TP 7/1, Subang Jaya, 47600	+60128158689
+Reszon Diagnostics	19820	40443	889	0	0	12a Jalan TP 7/1, Subang Jaya, 47600	+60128158689
 Riziki Car Wash	11355	24744	274	81	0	Jalan Mahang 2, Kapar, 41050	
 Roboz Hyperstore Bukit Raja	9369	55443	53	81	1	3 Jalan Sumazau 1E/KU 5, Kapar, 41050	+60123994423
 S7even.studio	44430	65013	424	81	1	Jalan Keluli 7/109, Seksyen 7, Shah Alam, 40000	+60193113978
@@ -2038,7 +2038,7 @@ Shabu-shi Malaysia	41790	57818	164	81	1	H2-G-07, HANA, Eco Ardence, Seksyen U13,
 Shopee Warehouse	36641	5780	316	81	0	Jln U10/100, Shah Alam, 40150	
 Smart Beam Academy	38917	13335	56	81	1	28 Jalan Pulau Lumut U10/75B, Shah Alam, 40170	+60123221673
 Suds Monkey Auto Detailing	31806	42140	274	81	1	CP40-45, Sunsuria Forum @ 7th Avenue, No 1, Jln Setia Dagang AL U13/AL, Setia Alam, Shah Alam, 40170	+601112956317
-Sukhothai_street_food	26504	40673	3	81	1	9 Jalan Hillpark 11/9, Puncak Alam, 42300	+60103690384
+Sukhothai_street_food	26504	40673	3	81	0	9 Jalan Hillpark 11/9, Puncak Alam, 42300	+60103690384
 Taman Meru Sejahtera	8971	22759	64	81	0	Kapar	
 Tangkap Bulan	32523	25954	74	81	1	95g Jalan Setia Gemilang BG U13/BG, Shah Alam, 40170	+60197503612
 The Beret Bistro	31766	29047	2	81	1	No. 2-GF, Jln Setia Perdana BB U13/BB, Shah Alam, 40170	+60128906189
@@ -2055,13 +2055,13 @@ Al-Amin Darul Musthofa - Elmina	26185	47759	50	80	1	20 Jalan Setia Indah Y U13/Y
 Al-Ikhsan Sports Setia City Mall	26100	40247	6	80	0	Typo, 7 Persiaran Setia Dagang, Shah Alam, 40170	+60127420533
 Azzahra Guesthouse & Homestay Shah Alam	40004	60191	1	80	1	5 Jalan Pegaga U12/7A, Shah Alam, 40170	+60192818284
 Bandar Baru Klang	18534	52524	64	80	0	8 Jalan Astaka 2C/Ku2, Kapar, 41050	+60126304344
-Bata	3481	49659	289	80	1	GIANT HYPERMARKET KLANG A4 & A5 PERSIARAN BATU NILAM, 41200	
+Bata	3481	49659	289	80	0	GIANT HYPERMARKET KLANG A4 & A5 PERSIARAN BATU NILAM, 41200	
 BateriHub Meru Klang	16065	61238	61	80	1	Lot 9022, Jalan Meru, Taman Mutiara, Kapar, 41050	+601700816081
 Bermaz Motor Trading Sdn Bhd (Setia Alam)	32056	41292	150	80	0	No 22 & 22a, Jalan Setia Dagang U13/Ak, Setia Alam, 40170 Shah Alam, Selangor.	
 Burger King	10427	20452	32	80	1	No. 39 (Ground Floor) & (First Floor), Jalan Meru, Pekan Meru, 41050 Klang, Selangor	
 Cambridge English For Life	13448	46125	427	80	1	No.1-3-1, 1-3-2, 1-4-1, 1-4-2, Jalan Setia Prima RU13/R, Sek. U13, Shah Alam, 40170	+601111291181
 Casa Suria	50261	23318	6	80	0	1 Jalan Pulau Angsa U10/18, Shah Alam, 40170	+60192121494
-CelcomDigi Express Lite Store KL East Mall	3419	40813	288	80	0	G3-05 KL East Mall Jalan Lingkaran Tengah 2 Taman Sri Melati 53100 Kuala Lumpur W.P. Kuala Lumpur, Malaysia	
+CelcomDigi Express Lite Store KL East Mall	3419	40813	288	0	0	G3-05 KL East Mall Jalan Lingkaran Tengah 2 Taman Sri Melati 53100 Kuala Lumpur W.P. Kuala Lumpur, Malaysia	
 Chester Denai Alam Showroom	65166	696	77	80	1	Jalan Elektron F U16/F, Shah Alam, 40170	
 D&R Cafe Bundle	2571	28292	28	80	1	Lot 2255, Jalan Kasban, Off, Jalan Meru, Kapar, 41050	+60194012119
 Dancing Fish	25207	39874	44	80	1	Shah Alam, 40170	+60333456881
@@ -2143,7 +2143,7 @@ Swarovski	48406	43237	228	80	1	Setia City Mall Persiaran Setia Dagang, Setia Ala
 Syindac Engineering Sdn Bhd	12839	37283	136	80	1	41050 No 15 &amp; 17, Jalan Nyatoh 5, Batu 5 Jalan Meru, Klang Selangor, Kapar	+60333928987
 TM Top Matic Trading Sdn Bhd	13835	49213	303	80	1	33-1-1, Jalan Setia Prima A U13/A, Shah Alam, 40170	+60333422728
 TYPO SETIA CITY	23558	38956	694	80	1	Shop UG-23 Setia City Mall S/C, Jalan Setia Nusantara, Shah Alam, 40170	
-Take 5 Jazz Cafe	49692	48364	28	80	1	Ground Floor, Wisma YPR, Lorong Kapar, Off Jalan Syed Putra, Shah Alam, 58000	
+Take 5 Jazz Cafe	49692	48364	28	80	0	Ground Floor, Wisma YPR, Lorong Kapar, Off Jalan Syed Putra, Shah Alam, 58000	
 Taman Meru Damai,jalan Belimbing	836	8275	64	80	0	Persiaran Hamzah Alang, Kapar	
 Teratak Bonda Emelda Homestay	8004	19629	1	80	1	Lot 2075 Jalan Kasim & Persiaran Hamzah Alang 41050 meru klang selangor, Kapar	+60149666353
 The Roasted Chicken	64489	1355	152	80	1	3 Jalan Elektron E U16/E, Shah Alam, 40160	+601159470979
@@ -2417,7 +2417,7 @@ Chacup Cafe	64648	1281	28	77	0	6/1, U16/F, Denai Alam, 40160
 Chan Kee Yong Tau Fu 陈记釀豆腐	30714	27921	11	77	1	NO 8-G, JALAN SETIA UTAMA AU U13/AU, Shah Alam, Malaysia, 40170	+601116766376
 Che Kam's Cafe	62128	59860	121	77	0	Pasar Seksyen 6, Shah Alam, 40100	
 Chef Mohd Yong Chinese Muslim Kitchen	20388	53202	11	77	0	2a, Jalan Astaka 1D/KU2, Shah Alam, 41050	
-Chen Chenho Pulau Ketam Seafood Restaurant	12031	58309	95	77	0	13-1, Jln PJU 5/15, Dataran Sunway, Petaling Jaya, 47301	+60126693239
+Chen Chenho Pulau Ketam Seafood Restaurant	12031	58309	95	0	0	13-1, Jln PJU 5/15, Dataran Sunway, Petaling Jaya, 47301	+60126693239
 Chicago Chicken City	40800	13458	32	77	0	8-G, Jalan Pulau Lumut Q U10/Q, Shah Alam, 40170	
 Chili’s	24644	38748	364	77	0	LG121, Lower Ground Floor, Setia City Mall, Shah Alam, 40170	+60333453292
 Chillspace Party	22215	53928	113	77	0	11-1 Jalan Singgahsana 4A/KU2, Klang, 41050	
@@ -2439,7 +2439,7 @@ Coofie Cafe Kebun Nenas	38383	9070	28	77	0	Jalan Pulau Tioman U10/93, Shah Alam,
 Coppe Bee	41779	49703	28	77	0	L21-G, INT Eco Ardence Lab, Seksyen U13, Setia Alam, Shah Alam, 40170	+60169224394
 Coppe Bee Coffee	44162	56747	10	77	0	30, Jalan Selasih U12/23a, Shah Alam, 40170	
 Cosmo Healthland	16719	39143	506	77	0	14, Jalan Setia Murni AG U13/AG, Shah Alam, 40170	
-Coway Setia Alam Authorized Agent - Nurul	27795	39681	135	77	1	4, Persiaran Setia Impian, Bandar Setia Alam, Section, U13 Shah Alam	+60103385360
+Coway Setia Alam Authorized Agent - Nurul	27795	39681	135	0	0	4, Persiaran Setia Impian, Bandar Setia Alam, Section, U13 Shah Alam	+60103385360
 Coway Wso Setia Alam	22760	28396	45	77	0	48 Jalan Setia Utama U13/37G, Shah Alam, 40170	
 Creative World Industries	44527	56915	380	77	1	No.29, Jln Selasih K U12/K, Shah Alam, 40170	+60327123131
 Crocs	26567	40003	289	77	0	Setia City Mall, Shah Alam, 40170	
@@ -3208,7 +3208,7 @@ Warung Angah Alin	30975	4174	74	76	1	Jalan Paip, Kampung Merbau Sempak Tambahan,
 Warung Nasi Anak	25110	21170	2	76	1	Seksyen U13, 99, jalan setia permai bs u13/bs, Shah Alam, 40170	+60186694424
 Woodfire Setia Alam	20798	34997	2	76	1	VD-G-3, Jalan Setia Murni U13/51, Shah Alam, 40170	+601156361051
 XINJI Noodle House 新記麵館	31146	27619	399	76	0	37G, Shah Alam, 40170	
-Yoga Moment	13681	47523	411	76	1	1 Jalan Medan Tuanku, Bandar Kuala Lumpur, 50300	+601156288576
+Yoga Moment	13681	47523	411	76	0	1 Jalan Medan Tuanku, Bandar Kuala Lumpur, 50300	+601156288576
 APC Bukit Bandaraya	53623	51436	106	75	1	16, Jln Gunung Tahan U11/2, Shah Alam, 40170	+60139378811
 Ain Dalia Salon Rambut Muslimah	10518	21103	224	75	1	1 Jalan Meru, Kapar, 41050	+601133314060
 Akademi Albab	9835	15814	50	75	1	16-1, Jalan Meranti Bunga, Taman Meru Mwah, Kapar, 41050	+60143383059
@@ -3292,12 +3292,12 @@ Viimusic Academy	31379	27109	266	75	1	No. 22, 2, Jalan Setia Utama U13/AV, Shah 
 Wangsa Bowling Scm	5	14642	368	75	0	Jalan Besar Kapar	
 Yayasan Amal Maaruf Malaysia	62970	64866	146	75	1	Unit 6-1 kompleks KPPMS, Shah Alam, 40000	+60123056407
 Yop Burger Meru	2030	15293	203	75	1	Jalan Nenas , Meru klang, Kapar, 42200	+60193269940
-玖贰。手作室	30930	42320	367	75	1	72 Jalan Batu Unjur 5, Klang, 41200	+60162477106
+玖贰。手作室	30930	42320	367	0	0	72 Jalan Batu Unjur 5, Klang, 41200	+60162477106
 Akademi PEKA	47081	64268	72	74	1	23-1, Jalan Kristal As7/As, Shah Alam, 40000	+601161942902
 Arthomes	32569	26133	266	74	1	MY Glasses, 110 Jalan Setia Gemilang BJ U13/BJ, Shah Alam, 40170	+60146326862
 Asasrama Sdn Bhd	10308	293	632	74	1	Lot 5444, Jalan Pasar Malam Batu 8, Off, Jalan Meru, Kapar, 42200	+60333931888
 Aster Bijak Tuisyen Online	49709	59931	287	74	1	24 Jalan Platinum E7/7E, Shah Alam, 40000	+60123235740
-Ayman Ashry	39168	52176	284	74	1	Unit D7-3A, Menara Mitraland, 13A, Jalan PJU 5/1, Kota Damansara, 47810 Petaling Jaya, Selangor	+601140777027
+Ayman Ashry	39168	52176	284	0	0	Unit D7-3A, Menara Mitraland, 13A, Jalan PJU 5/1, Kota Damansara, 47810 Petaling Jaya, Selangor	+601140777027
 Beuei Wellness SA	14188	50477	6	74	0	Edusentral VE-01-09, Jalan Setia Murni U13/51, Setia Alam, 40170 Klang Selangor, Shah Alam	+60162501889
 Blok 4, Apartment Danaumas	49419	61583	80	74	0	Blok 4, Pangsapuri Danaumas, Jalan Platinum 7/58, Shah Alam, 40000	
 Bukit Bandaraya, Seksyen U11, Shah Alam	43742	47640	243	74	0	Jalan Gunung Nuang, Shah Alam, 40170	
@@ -3405,11 +3405,11 @@ Kedai Printing Sonique	9147	13222	222	73	1	No.2 Lot 1852 (No.30), Batu 7 1/2 Jal
 Kejuruteraan kb letrik sdn bhd	19541	34122	127	73	0	Lot 5067, Shah Alam, 40170	
 Kilang tilam LSK	6536	36732	72	73	1	jalan haji Abdul manan, Kapar, 41050	+60333924488
 Klinik PRIMAMED (formerly known as Klinik Suriya) | Klinik in Bandar Bukit Raja	22186	53907	188	73	1	11, Jalan Singgahsana 4A/KU2, Kapar, 41050	+60333587748
-Kuhan Raj - Subaru Malaysia HQ	5023	57990	61	73	1	10 Jalan 51A/223, Petaling Jaya, 46100	+60106671528
+Kuhan Raj - Subaru Malaysia HQ	5023	57990	61	0	0	10 Jalan 51A/223, Petaling Jaya, 46100	+60106671528
 Libing Lejeng Kitchen	44953	56507	2	73	1	5-1, Jln Selasih K U12/K, Cahaya Alam, Seksyen, Shah Alam, 40170	+60142208985
 Little Caliphs Kindergarten Tadika U12 Desa Alam	40373	61529	106	73	1	2 Jalan Pegaga U12/4, Shah Alam, 40170	
 M.a.c Cosmetics setia City Mall	26538	39892	96	73	0	Setia City Mall, Shah Alam	
-Masasinar Holdings Sdn Bhd	204	33430	124	73	1	Lot No 28135, Jalan Perindustrian 5, Off Jalan Haji Salleh, Meru, Klang, 41050, Klang, Selangor, Kapar	+60333929463
+Masasinar Holdings Sdn Bhd	204	33430	124	73	0	Lot No 28135, Jalan Perindustrian 5, Off Jalan Haji Salleh, Meru, Klang, 41050, Klang, Selangor, Kapar	+60333929463
 Medlab Unisel	53282	63919	287	73	1	6 Jalan Zirkon E 7/E, Shah Alam, 40000	+60355223421
 My Skin Solution	13698	47545	23	73	1	Seksyen U13, 13-2-3, Jalan Setia Prima A U13/A, Shah Alam, 40170	+60136276722
 Myzakitchenhouzz	17846	19496	68	73	1	Lot 4846 jalan kenangan pekan meru 41050 Klang selangor, Shah Alam	+60193685775
@@ -3466,7 +3466,7 @@ Goyanail.std	10353	57855	214	72	1	17a Jalan Rodat 8, Kapar, 41050	+60176058313
 Grill Tonight-Setia Alam	33194	36842	251	72	1	46 Jalan Setia Perdana U13/27D, Shah Alam, 40170	+601162269045
 HN Hannah Auto Spa & Detailing	33234	28770	404	72	1	22-GF, Jalan Perdana BF U13/BF, Shah Alam, 40170	+60129416612
 Health Hub Chiropractic & Wellness	37922	55813	550	72	1	No 43 Ground Floor Jalan Eco Ardence U12/36C Eco Ardence Seksyen U12, Shah Alam, 40170	+60126173225
-Intelligence Technology	25144	45350	259	72	0	7 Jalan Warisan 1, Kuala Selangor, 45000	+601119577686
+Intelligence Technology	25144	45350	259	0	0	7 Jalan Warisan 1, Kuala Selangor, 45000	+601119577686
 Jalan Jabar, Meru Klang	2543	30438	64	72	0	Jln Jabar Meru Klang, Kapar	+60355488688
 Kedai Jahit Pak Kassim Meru Klang	10729	19869	239	72	1	9 Jalan Meru, Kapar, 41050	+60162126757
 Kedai Makan Linda Jln Jambu	8203	10737	139	72	0	Jalan Jambu Meru, Kapar	
@@ -3485,9 +3485,9 @@ OraisHome	61895	57590	6	72	0	202 Blok 4 and 103 Blok 7, Jalan Rajawali 6/6, Seks
 Pasar Malam Bukit Kapar	8192	474	196	72	1	Jalan Pasar Malam, Kapar, 41050	+60163603077
 Peachlite SDN BHD	12009	53248	358	72	0	12A Jalan Sumazau 4/KU 5, Kapar, 41050	+60132295555
 Peachlite SDN BHD	18005	54833	358	72	1	12A Jalan Sumazau 4/KU 5, Kapar, 41050	+60132295555
-Persatuan Pembangunan Jayadiri Selangor	30287	34189	30	72	1	3 Jalan Maju 1/14, Pandan Indah, 56100	
+Persatuan Pembangunan Jayadiri Selangor	30287	34189	30	0	0	3 Jalan Maju 1/14, Pandan Indah, 56100	
 Pertubuhan Ribat Al-Mustofa	51388	50510	287	72	0	No. 01, Jalan Gunung Tahan, U11, 10A, Seksyen U11, Shah Alam, 40750	
-Rangka Studio	170	31397	424	72	1	16 Jalan Niaga Bestari 5, Puncak Alam, 42300	+60174073550
+Rangka Studio	170	31397	424	0	0	16 Jalan Niaga Bestari 5, Puncak Alam, 42300	+60174073550
 Restoran Nasi Kandar Mamu Penang	26492	47506	60	72	1	PERSIARAN SETIA INDAH, 25, Jalan Setia Indah X U13/X, Shah Alam, 40170	+60333597664
 SZTibbr	1137	56344	6	72	0	4 Jalan Makyong 1A/KU 5, Kapar, 41050	+601170316467
 Safeway Rice & Noodles @Tiam Fu KopitiamSafeway Rice & Noodles @Tiam Fu Kopitiam	30207	27182	2	72	1	42-G, Jalan Setia Utama AR U13/AR, Shah Alam, 40170	+60177787152
@@ -3608,7 +3608,7 @@ Bitara Medispa Setia Alam	31499	25918	617	70	1	42A, Jln Setia Gemilang BM U13/BM
 Bukit Bayu	58083	31052	77	70	0	Jalan Pulau Kapas U10/86, Shah Alam, 40170	+60163356688
 Cafe Nang Omah	5046	13356	28	70	0	Lot 2855C jalan limau meru 42200 Kapar Selangor Darul Ehsan	+601114319005
 Cafe Seoul Bites (Muslim Friendly) @Eco Ardence	38712	55426	28	70	1	19-1, Jalan Eco Ardence D U12/36D, Shah Alam, 40170	+60185898986
-Coway Shah Alam - Authorized Agent Ekin	58664	64307	359	70	1	Tesco Hypermarket Shah Alam, Jln Aerobik 13/43, Section 13, Selangor, 40100	+60179000811
+Coway Shah Alam - Authorized Agent Ekin	58664	64307	359	0	0	Tesco Hypermarket Shah Alam, Jln Aerobik 13/43, Section 13, Selangor, 40100	+60179000811
 D Wish Bike Spa & Cafe	8641	9121	91	70	1	Lot 1838, Kapar, 41050	+60169393934
 DRSB Education Consultancy	31340	41895	554	70	1	Seksyen U13, E-02-07 Sunsuria Forum, Jln Setia Dagang AL U13/AL, Shah Alam, 40170	+60173507220
 Dapur Umi Cafe	33490	29466	28	70	1	29 Jalan Setia Perdana BE U13/BE, Shah Alam, 40170	+601126288779
@@ -3741,7 +3741,7 @@ Ayam Gepuk Gojira	62498	65082	74	68	0	1-G-06 BLOK 1, WISMA MAIS, JALAN RU 3/9A, 
 Bright Kids Kinder SA	21793	49697	106	68	0	56, Jalan Setia Impian U13/3m, Shah Alam, 40170	+60143389813
 Brilliant Buds Edukids Alam Suria	50471	24169	106	68	0	2 Jalan Pulau Angsa U10/18, Shah Alam, 40170	+60192710846
 CCH Resources & Engineering Sdn Bhd	4255	36542	233	68	0	7 Lorong Abdul Manan 1, Kapar, 41050	+60125506966
-Ceknek Production1	33245	29046	424	68	0	3 Jalan Dagang 3, Ampang, 68000	
+Ceknek Production1	33245	29046	424	0	0	3 Jalan Dagang 3, Ampang, 68000	
 Cik sue corner	4698	6114	28	68	0	depan pasar mini Ank jalan nenas/jln limau,42200 meru,klang,selangor., Kapar	+60182782138
 Deserve	15161	59962	462	68	0	108 Jalan Zapin 3A, Kapar, 41050	+60123692996
 Fandi Ads Resources	31749	28567	72	68	0	NO. 17-2F JALAN SETIA PERDANA BA/U13 BANDAR SETIA ALAM SEKSYEN, Shah Alam, 40170	+601120660878
@@ -3808,7 +3808,7 @@ Azika Collection and Beauty	15507	58317	412	67	0	31A Jalan Mahkota 1, Taman, Off
 Best Cool Auto Air-Cond Service and Accessories	11013	28684	150	67	0	No. 7-A, Jalan Balau 1, Batu 5 3/4, Jln Meru, Kapar, 41050	+60123208009
 Butik Haleema	11628	38119	135	67	0	1 Jalan Klang Sentral 1/Ku5, Kapar, 41050	+60133842486
 Butter & Olive Wholesome Pastry House - Setia Alam	14045	46960	68	67	0	Jalan Setia Prima P U13/P, Shah Alam, 40170	+60333624716
-De Jasmine Floral Design -KL Florist	11019	28507	73	67	0	\nNo.1 Jalan Tembaga SD 5/2B Bandar Sri Damansara, Kapar, 52200	+60143381576
+De Jasmine Floral Design -KL Florist	11019	28507	73	0	0	\nNo.1 Jalan Tembaga SD 5/2B Bandar Sri Damansara, Kapar, 52200	+60143381576
 Fairy Park 仙境山庄 - Alvin	26845	13723	483	67	0	Lot 3887, Persiaran Setia Makmur, Bandar Setia Alam, Shah Alam, 40170	+601169305586
 Fizzi Motorsport	8180	64141	61	67	0	3 Lorong Istimewa 9, Kapar, 42100	+60122217647
 FuriiStyle	40966	50030	315	67	0	Eco Ardence, Lab, 31, Persiaran Setia Alam, Shah Alam, 40170	+60129455708
@@ -3848,7 +3848,7 @@ Teluki Agency	41966	13543	270	67	0	47G, Jln Pulau Lumut P U10/P, Shah Alam, 4017
 Teraju Construction Sdn Bhd	32477	28895	227	67	0	No. 41-2F, Jln Setia Perdana BE U13/BE, Shah Alam, 40170	+60333585670
 Tomatoman Autoparts	11189	19197	87	67	0	Jalan Setia Perdana U13/28, Shah Alam, 40170	+60123224913
 Top Vessel International	17282	64749	124	67	0	111, Jalan Cokmar 1, Kapar, 41050	+60333446636
-Tulip Residence Denai Alam	65376	518	243	67	0	Kelana D'Putera Blok D, Jalan SS7/27, Kelana Jaya, 47301 Petaling Jaya, Selangor Condominium.	+60183972758
+Tulip Residence Denai Alam	65376	518	243	0	0	Kelana D'Putera Blok D, Jalan SS7/27, Kelana Jaya, 47301 Petaling Jaya, Selangor Condominium.	+60183972758
 VSM - By Volkspeed Motorsport Sdn Bhd : 185991-W	20696	58102	61	67	0	12a Jalan Gamelan 1E, Kapar, 41050	+60333459489
 Vending machine murah	3805	53944	575	67	0	10 Jalan Makyong 5C/KU 5, Kapar, 41050	+60122799319
 Wak sugeh farm	20559	16007	101	67	0	lot 4826 jalan hj.mohd sharif of jalan paip, Kapar, 41050	+60192038004
@@ -3913,7 +3913,7 @@ Taska Permata Genius	23563	53136	50	66	0	NO. SINGGAHSANA 9/KU2,, Lorong Sungai K
 The Fish Bowl Setia Alam	30856	26882	267	66	0	4, Jalan Setia Utama U13/AV, Shah Alam, 40170	+60162481180
 Trimas Auto Electrical Parts	17328	64949	87	66	0	119-G, Jalan Cokmar 1 Taman, Off, Jln Meru, Kapar, 41050	+60186685796
 Wynkids Preschool	18398	46247	106	66	0	1, Jalan Setia Impian U13/5b, Shah Alam, 40170	+60103938433
-年年好肉乾	40010	53871	135	66	0	1 Jalan SU 1, Batu Caves, 68100	+60163189925
+年年好肉乾	40010	53871	135	0	0	1 Jalan SU 1, Batu Caves, 68100	+60163189925
 易峰筋骨还原	12749	57395	188	66	0	22 Jalan ECO Ardence U12/39C, Shah Alam, 40170	+60133237828
 茅山宫(加埔横路)Persatuan Pengurusan Tokong Mausan	9221	19420	90	66	0	Lot No 6862,persiaran hamzah alang ,batu 10 ,jalan kapar, 42200	+60332506275
 A&A Bakery Meru Klang	13852	48701	68	65	0	LOT 6396-A, Kapar, 42200	+60193237534
@@ -4081,7 +4081,7 @@ Pak Ude Home Barbershop	11252	28769	110	63	0	No. 76, Batu 5 ½, Jln Meru, Kapar,
 Pendaftaran Syarikat Sdn Bhd	62395	65165	72	63	0	Lot 7 Kompleks Kppms, Jalan RU 3/9a, Shah Alam, 40000	+60193717789
 Pertubuhan Kebajikan dan Pendidikan Al-Mahabbah	11673	57949	30	63	0	no. 66, ku6, Jalan Rodat 8, Kapar, 41050	+60193488134
 Pneu Powders Systems	9130	53771	233	63	0	15 Jalan Sumazau 1A/KU 5, Kapar, 41050	+60333589188
-Proton Sales By Izzat Rusli	17504	39036	61	63	0	Shah Alam	+60172070066
+Proton Sales By Izzat Rusli	17504	39036	61	0	0	Shah Alam	+60172070066
 Qualitas	14603	45813	188	63	0	7-1-2, Jalan Setia Prima R, U13/R, Setia Alam, Shah Alam, 40170	+60333439857
 REAL Kids	65337	3171	106	63	0	No. Seksyen 44, Jalan Elektron U16/83, Shah Alam, 40160	+60378321102
 Redone Setia Alam - Top Central	33030	37088	156	63	0	37 Jalan Setia Perdana U13/27D, Shah Alam, 40170	+60358860746
@@ -4218,7 +4218,7 @@ Tadika Ceria Gemilang	8630	55451	106	61	0	No 31 Jalan Sumazau 3E/KU5, Bandar Buk
 Tham Dental	41068	14034	159	61	0	SEKSYEN U10, 26-G, Jln Pulau Lumut P U10/P, Shah Alam, 40170	+601151133522
 Tina Hana Ventures	39099	64047	222	61	0	39-1, Jln Pegaga D U12/D, Shah Alam, 40170	+60126063364
 Tiny Station Boutique Homestay	9039	17425	70	61	0	Jln Limau Kasturi, Kapar, 41050	+60193090268
-Top Glove Corporation Bhd	15559	27221	72	61	0	Wisma Kamal & Kamal No 24, Jalan Melur 43 Taman Melur, Kapar, 68000	+60333921992
+Top Glove Corporation Bhd	15559	27221	72	0	0	Wisma Kamal & Kamal No 24, Jalan Melur 43 Taman Melur, Kapar, 68000	+60333921992
 Twin Panda	31994	25685	273	61	0	53 Jalan Setia Gemilang BG U13/BG, Shah Alam, 40170	+60333590096
 Vital Years	13852	46549	427	61	0	Prima Q, no 8-2-2, Jalan Setia Alam, Jalan Setia Prima Q U13/Q, Shah Alam, 40170	+60333431129
 Vv Auto Parts Sdn Bhd	4357	63698	87	61	0	10,Jalan 16, off, Jalan Haji Sirat, Kapar, 42100	+60163709818
@@ -4237,12 +4237,12 @@ Astro Setia Alam	31033	25302	156	60	0	19G, Jln Setia Gemilang BG U13/BG, Shah Al
 BS Optometry	23910	38848	258	60	0	7 Persiaran Setia Dagang, Shah Alam, 40170	+60166691268
 BYD Setia Alam	17260	39208	61	60	0	5 Jalan Setia Murni U13/AF, Shah Alam, 40170	+60102253389
 Bazaa Printing	5006	53768	463	60	0	37-1, Jalan Makyong 5A/KU 5, Kapar, 41050	+60333590399
-Bersatu Sinar Gemilang	11258	32395	6	60	0	No.19 Jalan Permai 1, Jalan Haji Sirat, Kapar, 41400	+60332929913
+Bersatu Sinar Gemilang	11258	32395	6	0	0	No.19 Jalan Permai 1, Jalan Haji Sirat, Kapar, 41400	+60332929913
 Bubur Royale	33569	26305	139	60	0	jalan setia gemilang Bj U13/BJ, Shah Alam, 40170	+60176328140
 Cendol Pakwan	4903	23162	110	60	0	Lot 2166 Jalan Khamis Meru, Kapar, 42200	+601163727236
 Continental - TS Tyre Autocare (Bandar Bukit Raja - Klang)	18881	54196	104	60	0	23, GRD FLR, Jalan Astaka 5/KU2, Kapar, 41050	+60139019413
 Coway Setia Alam	13539	46179	12	60	0	3 Jalan Setia Prima D U13/D, Shah Alam, 40170	+60102205604
-Coway Setia Alam - Trusted Agent Fira	14745	50224	430	60	0	13/a Jalan Setia Prima D U13/D, Shah Alam, 40170	+601126331138
+Coway Setia Alam - Trusted Agent Fira	14745	50224	430	0	0	13/a Jalan Setia Prima D U13/D, Shah Alam, 40170	+601126331138
 D' Empire Centre	10404	38104	157	60	0	No 10-G, Jalan Klang Sentral 4/KU5, Kapar, 41050	+60143497189
 Denai Alam Curry House	65302	228	2	60	0	36 Jalan Elektron F U16/F, Shah Alam, 40160	+60377345662
 Dloven Production	32267	28762	320	60	0	45 Jalan Setia Perdana BE U13/BE, Shah Alam, 40170	+60164365051
@@ -4386,7 +4386,7 @@ Media An-Nabawi	40186	62410	130	58	0	11 Jalan Pegaga U12/7, Shah Alam, 40170	+60
 Motobatt Malaysia	31419	40507	360	58	0	Seventh Avenue, 12, Jln Setia Dagang AJ U13/AJ, Shah Alam, 40170	+60333623813
 Mum Loves Baby Shop	16446	65300	386	58	0	26a Jalan Pauh Kijang 1, Kapar, 41050	+60333623693
 NOHON Malaysia	28711	24057	144	58	0	1 Jalan Setia Utama U13/43D, Shah Alam, 40170	+60168993338
-Nasi Lemak Lejen Pokleh	12094	16157	108	58	0	Lot 5383, Jalan Kemudi 4, Kampung Seri Tiram Jaya, Kapar, 45500	+60138866876
+Nasi Lemak Lejen Pokleh	12094	16157	108	0	0	Lot 5383, Jalan Kemudi 4, Kampung Seri Tiram Jaya, Kapar, 45500	+60138866876
 National Health & Morbidity Survey - NHMS	20286	39008	188	58	0	Institut Kesihatan Umum (IKU), Kompleks Institut Kesihatan Negara (NIH), 1 Jalan Setia Murni U13/52 Seksyen U13, Shah Alam, 40170	+60333628793
 New Brilliant Air Conditioning and Electrical	26197	56322	143	58	0	19, Jln Astana 4B, Shah Alam, 41050	+60183756772
 OnnCast Foundry	15866	35077	6	58	0	Lot 16036, Jalan Jati 2, Off Jalan Teratai, Batu 5 1/2, Kawasan Perindustrian Meru, 41050 Klang, Selangor Darul Ehsan, Kapar	+601139073840
@@ -4409,7 +4409,7 @@ Shah Alam Seminar And Training Centre	13846	48895	127	58	0	No. 29 Setia Utama AR
 SpaceShift Setia Alam	14210	50463	107	58	0	3 Jalan Setia Prima D U13/D, Shah Alam, 40170	+60174514818
 Supercars Channel	21105	57736	45	58	0	7 Jalan Astana 1D, Kapar, 41050	+60169092288
 Taman Meru Aman	1046	29716	64	58	0	taman meru aman, Kapar, 41050	
-Taska DaWiD & AmRa	61536	3962	106	58	0	5 Jalan Taman Melati 1, Setapak, 53100	+60122518325
+Taska DaWiD & AmRa	61536	3962	106	0	0	5 Jalan Taman Melati 1, Setapak, 53100	+60122518325
 The Stealth Organisation	65046	190	287	58	0	31 Jalan Elektron E U16/E, Shah Alam, 40160	
 Toli Packaging Sdn Bhd	9631	19427	419	58	0	2 Persiaran Hamzah Alang, Kapar, 42200	+60333936166
 Ubk Sk Meru 2	18392	13267	50	58	0	Jalan Paip, Kapar, 41050	
@@ -4435,7 +4435,7 @@ Big Joe MY	10330	53031	404	57	0	20 Jalan Sumazau 4A/KU 5, Kapar, 41050	+60111106
 Big Pharmacy	14330	40995	181	57	0	F59-F62, First Floor, Lotus's Setia Alam 2, Jalan Setia Prima S U13/S, Bandar Setia Alam, Seksyen, Shah Alam, 40170	+601125398740
 Cheong Wee Trading	7765	1697	135	57	0	No. A lot 2119, Batu 6, Jln Meru, 41050 Klang, Selangor, Kapar, 42200	+60164024891
 Childcare Centre Setia Alam	33980	27369	106	57	0	112-1, Jln Setia Gemilang BJ U13/BJ, Shah Alam, 40170	+60136563321
-Coway Shah Alam by Agent Shafiqah	40373	61529	80	57	0	2 Jalan Pegaga U12/4, Shah Alam, 40170	+601163900190
+Coway Shah Alam by Agent Shafiqah	40373	61529	80	0	0	2 Jalan Pegaga U12/4, Shah Alam, 40170	+601163900190
 De'Tops Express	30122	41615	244	57	0	SUNSURIA SUITEC,CO-17-11,D-G-03A, NO.1 JALAN SETIA DAGANG AL U13/AL, SETIA ALAM, 40170SHAH ALAM	+60168530699
 Dobi Point	63095	65420	100	57	0	Jalan RU 3/9a, Shah Alam, 40000	+60193433139
 Doll Stage	14620	46566	224	57	0	2-2-2, Jalan Setia Prima B U13/B, Shah Alam, 40170	+60333583238
@@ -4443,7 +4443,7 @@ Dr Aircond 0163819788 冷气机维修 Damansara Shah Alam Klang Penyaman Udara-D
 Empayar Besi	31567	41753	557	57	0	F-1-02, Sunsuria Forum, Jln Setia Dagang AL U13/AL, Shah Alam, 40170	+601111655293
 Farmasi Zain	64237	1000	181	57	0	16 Jalan Elektron H U16/H, Shah Alam, 40160	+60378596637
 Flow Line Valves Engineering M Sdn Bhd	17089	65139	419	57	0	Jalan Aman Perdana\n, Kapar, 41050	+60162917998
-Furnic Office Furniture	8993	63531	86	57	0	No 1, Jalan 3 Off Jalan Haji Sirat Phuar Teck Seng Industrial Park, Kapar, 41200	+60104606263
+Furnic Office Furniture	8993	63531	86	0	0	No 1, Jalan 3 Off Jalan Haji Sirat Phuar Teck Seng Industrial Park, Kapar, 41200	+60104606263
 Fuza Design Automotive Styling	16981	63711	150	57	0	No. 55, Jalan Cokmar 1, Off Jalan Meru, Taman Mutiara Bukit Raja, Selangor, Kapar, 41050	+60333431080
 Geng Kaki Pancing - Furano	45175	65435	299	57	0	12 Jalan Astaka 2B/Ku2, Kapar, 41050	+60187663810
 Glow Freight Services	20161	57206	4	57	0	16, Jalan Astana 1D/KU2, 41050 , Bandar Bukit Raja, Kapar, 40150	+60333625017
@@ -4568,7 +4568,7 @@ D Concept Channel Kereta	11121	53308	6	55	0	1, JALAN ASTAKA 4/KU2, Bandar Bukit 
 DR Brow Art Aesthetics	31317	26961	96	55	0	18-1, Jalan Setia Utama U13/AV, Shah Alam, 40170	+60109311393
 Daily Fresh BHPetrol Meru	10433	24122	229	55	0	Lot 51000 Pekan Meru, Batu 6, Jln Meru, Kapar, 41050	+601163353588
 Daisy Chain Speech Therapy Centre	63095	65264	693	55	0	No. 2-G-05 Blok 2, Wisma MAIS, Jalan RU 3/9a, Shah Alam, 40000	+60142042049
-Double Effect Sdn Bhd	6644	56320	596	55	0	Jalan SS15/4, Kapar, 47500	+60102206800
+Double Effect Sdn Bhd	6644	56320	596	0	0	Jalan SS15/4, Kapar, 47500	+60102206800
 Elyza Coffee Foodtruck	49408	60443	2	55	0	Jalan Platinum 7/58, Shah Alam, 40000	+60183190906
 Flower Project	30867	42213	73	55	0	16 Jalan Setia Dagang AL U13/AL, Shah Alam, 40170	+60167870078
 Food Channel	23540	39093	32	55	0	L1, L1-24, Setia City Mall, 7, Persiaran Setia Dagang, Shah Alam, 40170	+60333758688
@@ -4586,7 +4586,7 @@ Kontraktor Hadicon Bina	31516	35453	227	55	0	Jalan Setia Perdana BA U13/BA, Shah
 LOT 1818	8800	17428	147	55	0	Lot 1818 Jalan Limau Meru, Kapar, 41050	+60146870383
 Lian Seng Fatt Paints	11810	36088	430	55	0	21 Jalan Meru, Kapar, 41050	+60333414617
 Loranet Technologies	41961	14012	426	55	0	BUSINESS CENTER, 60-1, Jalan Pulau Lumut Q U10/Q, Shah Alam, 40170	+60192350585
-MERVE Cosmetic Malaysia	33109	28710	96	55	0	40 Jalan ECO Grandeur 12/1D, Puncak Alam, 42300	+60123608787
+MERVE Cosmetic Malaysia	33109	28710	96	0	0	40 Jalan ECO Grandeur 12/1D, Puncak Alam, 42300	+60123608787
 Maahad Tahfiz Amni	62202	2704	102	55	0	19 Jalan Elektron U16/58F, Shah Alam, 40160	+60196993230
 Mr. Perfume	65388	589	96	55	0	19 Jalan Elektron F U16/F, Shah Alam, 40160	+60163069868
 Musolla Al-Muhajirin, SK Puncak Perdana	51268	18360	56	55	0	1 Jalan Pulau Angsa U10/1D, Shah Alam, 40150	
@@ -4673,7 +4673,7 @@ Rolling Kitchen Meru	9523	19376	2	54	0	Persiaran Hamzah Alang, Kapar, 42200	+601
 SOE Hair Studio	12282	58476	111	54	0	154A, Jalan Rodat 2A/KU5, Kapar, 41050	+60333592766
 SOF Curtain Malaysia	19387	54164	367	54	0	5/k Jalan Astaka U8/84, Shah Alam, 40150	+60135436314
 Sabe Electric Sdn. Bhd.	62202	64412	449	54	0	19, Jalan Sena 3/13A, Shah Alam, 40000	+60355198866
-Samsthana Beauty & Spa	16896	46464	224	54	0	10 Jalan Anggerik Vanilla Y31/Y, Shah Alam, 40460	+60143549936
+Samsthana Beauty & Spa	16896	46464	224	0	0	10 Jalan Anggerik Vanilla Y31/Y, Shah Alam, 40460	+60143549936
 Season Curtain Decoration	16697	62484	431	54	0	No. 39 A, Jalan Cokmar 1, Kapar, 41050	+60333422960
 Sekolah Kebangsaan Phin Hwa 1	19052	32098	261	0	0	Shah Alam	
 Skin Legend Descendants Beauty	38115	55536	224	54	0	29-1 Eco Ardence C U12/36C, 40170 Shah Alam	+601133217500
@@ -4774,9 +4774,9 @@ Shah Alam City	16281	41233	23	53	0	Jalan Setia Impian, Shah Alam, 40170	+6012989
 Shtamar Ent	10376	32809	13	53	0	45 Jalan Muafakat 1, Kapar, 41050	+60124259517
 Skuad Nahi Mungkar Bandar Setia Alam - Pencegah Maksiat - HQ	17265	47535	48	53	0	Jalan Setia Prima T, U13/T, Shah Alam, 40170	
 Super Lativo	9283	38554	87	53	0	24, Jalan Klang Sentral 3/KU5, Kapar, 41050	+60123177500
-TIME Internet Cheras	59772	53730	156	53	0	Jalan Indah 1/6, Taman Indah, 43200 Cheras, Selangor, Shah Alam	+60199273308
+TIME Internet Cheras	59772	53730	156	0	0	Jalan Indah 1/6, Taman Indah, 43200 Cheras, Selangor, Shah Alam	+60199273308
 Tadika Sayang Manja lll	5614	57661	106	53	0	3 Jalan Muhibbah, Batu Caves, 68100	+60192054597
-Tam Nasi Ayam Management's	32768	8192	152	53	0	3b Jalan Pelabur B 23/B, Shah Alam, 40300	+60355452172
+Tam Nasi Ayam Management's	32768	8192	152	0	0	3b Jalan Pelabur B 23/B, Shah Alam, 40300	+60355452172
 Taska Adik Manja	47007	55943	98	53	0	2, Jln Selasih U12/21C, Shah Alam, 40170	+60126536515
 Top-Mech Elevator Sdn Bhd	31704	42092	542	53	0	No. C-G-02 & C-1-02, Sunsuria Forum, Seksyen U13, 1, Jalan Setia Dagang ALU13/AL, Shah Alam, 40170	+60127975388
 Topworldgalaxy Enterprise	26293	40200	53	53	0	sec, Pk-ug east zone, Setia city mall No7 persiaran Setia Dagang Bandar Setia Alam, Shah Alam, 40170	+601134288813
@@ -4787,7 +4787,7 @@ dobiQueen Laundry Service and Pick Up Alam Budiman, Shah Alam	42052	13655	100	53
 Absolute Goldsmith	10234	20681	228	52	0	25, JALAN MERU KU8, Kapar, 41050	+60333960818
 Aerominers	34428	27227	72	52	0	No. 129, 1, Jln Setia Gemilang BG U13/BG, Shah Alam, 40170	+60333595295
 Arcura TCM Setia Alam	30594	27128	281	52	0	Jalan Setia Utama AU U13/AU, Shah Alam, 40170	+60333456686
-Aroma Cake House #teamnofa	41739	62687	68	52	0	No.27, Jalan PP7, Bandar Universiti, 32610 Seri Iskandar Perak, Shah Alam	+60135388152
+Aroma Cake House #teamnofa	41739	62687	68	0	0	No.27, Jalan PP7, Bandar Universiti, 32610 Seri Iskandar Perak, Shah Alam	+60135388152
 AsiaMalaysia Infrastructure Sdn Bhd	30862	40806	227	52	0	1 Jalan Setia Dagang AJ U13/AJ, Shah Alam, 40170	+60333589998
 B-Pen Plastic	4363	36222	124	52	0	No. 10, Lorong Haji Manan 1, Selangor, Kapar, 41050	+60176675979
 BMSM - Buddhist Missionary Society Malaysia	48088	64847	90	52	0	2 Jalan Pegaga U12/8, Shah Alam, 40170	
@@ -4858,7 +4858,7 @@ Environment and Safety Consultant	38889	13296	56	51	0	1 Jalan Pulau Lumut P U10/
 Ferris Music Bukit Raja	12902	56844	266	51	0	No. 6A, Jalan Rodat 2/KU5, Kapar, 41050	+60173683202
 Firemaxz Engineering	32187	28781	440	51	0	12-3F, Jln Setia Perdana BB U13/BB, Shah Alam, 40170	+60175507116
 Focus Point	32244	42320	258	51	0	Block E-G-06, Sunsuria Forum @ 7 Avenue, Jln Setia Dagang AL U13/AL, Shah Alam, 40170	+60358703210
-Gozzo Direction SDN BHD - Pembekal Kerusi Pejabat & Servis Repair Kerusi	15325	34273	86	51	0	1 Jalan Perusahaan 27, Pelabuhan Klang, 42000	+601135107498
+Gozzo Direction SDN BHD - Pembekal Kerusi Pejabat & Servis Repair Kerusi	15325	34273	86	0	0	1 Jalan Perusahaan 27, Pelabuhan Klang, 42000	+601135107498
 Holidaygogogo Tours Sdn Bhd	30054	41607	8	51	0	CO-18-01 & 13A, Menara Sunsuria, Sunsuria Forum, Jln Setia Dagang AL U13/AL, Shah Alam, 40170	+60102216385
 I'Kranji Wood Products	1649	63066	227	51	0	No. 765, Jalan Haji Sirat, 42100, Klang, Selangor, Malaysia, Kapar	+60332906601
 Kacang Network Sdn. Bhd.	38081	62894	424	51	0	10a, Jln Pegaga A U12/A, Shah Alam, 40170	+60122299212

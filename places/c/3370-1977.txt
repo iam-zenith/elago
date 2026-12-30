@@ -1,7 +1,7 @@
 7-Eleven	30367	37192	31	99	1	Lot 1, Block 12, Jalan Datuk Chong Thain Vun, Tuaran, 89207	+6088791924
 Gym Sokid Tuaran	22959	36615	49	99	1	Jalan Pandamai 1, Tuaran, 89150	+60143740469
 Hope Dental Care	26629	29207	35	99	1	Lot 36 Block, C Cks, Tuaran, 89200	+6088787038
-KFC	30776	38178	32	99	1	Ground & 2nd Floors, Lot No. 1, Block, 7, Jalan Kiog Tuaran, 88300	+6088801429
+KFC	30776	38178	32	99	0	Ground & 2nd Floors, Lot No. 1, Block, 7, Jalan Kiog Tuaran, 88300	+6088801429
 Lok Kyun Restaurant	30691	37855	11	99	1	4, Block 8, Jalan Keogh, Tuaran, Kota Kinabalu, 89150	+60198518632
 PETRONAS Berungis	24695	60547	41	99	0	Lot 84040172, Jalan Tamparuli, Berungis, 89208	+60138578877
 Petronas Tuaran 2	21760	46686	41	99	0	Tuaran, 89150	+6085283678
@@ -33,7 +33,7 @@ Juara Tuaran Restaurant	31954	38164	16	97	1	Lot 8, Blok D, Kowan Commercial Cent
 KFC	26936	29762	32	97	1	Ground Floor, Block F, Lot No. 66, Kg. Tutoh, Tuaran, 89200	+6088788037
 Klinik Pergigian Dr Prisca	31049	38855	35	97	1	Teo Ee Teh, Tuaran, 89200	+6088787880
 Klinik Pergigian Joan Wong	30936	39310	35	97	1	Lot 5, 1st Floor, Bangunan Burongoh Tuaran Point, 89208	+6088787002
-Klinik Pergigian Tuaran	20354	63188	35	97	1	Klinik Pergigian Tuaran Peti Surat 996 Hospital Tuaran, 88450	+6088793691
+Klinik Pergigian Tuaran	20354	63188	35	97	0	Klinik Pergigian Tuaran Peti Surat 996 Hospital Tuaran, 88450	+6088793691
 MJ Studio Barbershop	27369	30793	110	97	1	Lot 34-1, 1st Floor, Block G, Tuaran, 89200	+601163753599
 Pejabat Pendidikan Daerah Tuaran	26271	36071	133	97	1	Tuaran, 89150	+6088788477
 Restoran Ganu Kite	31317	39275	16	97	1	Tuaran Township 89200	+60135080874
@@ -64,12 +64,12 @@ TJ's Vapor Liquid House and Vape Enthusiast	20997	41906	286	95	1	no.2 89150, Tua
 Tarbiyatun Nisa	16958	42143	98	95	1	Kompleks Tarbiyatun Nisa, Kampung Kiwatu, Jalan Topokon Labuaya, Tuaran, 89200	+60134148823
 A-Gym Tuaran	31334	37046	49	94	1	Bangunan Sedco Blok B, Lot 8, Tuaran, 89208	+60173036747
 BSN	30492	38243	178	94	1	Lot No 3, Hone, Tuaran, 89208	+6088788959
-Dragon bay	18921	27702	1	94	1	Kg Mangkabar, Jalan Pituru Laut, Kota Belud, Tuaran, 89157	+60183506838
+Dragon bay	18921	27702	1	94	0	Kg Mangkabar, Jalan Pituru Laut, Kota Belud, Tuaran, 89157	+60183506838
 Ezykleen Xpress Laundry	21066	41974	100	94	1	Tuaran, 89150	+60128103558
 Kg Bundung Tuaran	51717	33750	232	94	1	Jln Topokon Labuaya, Tuaran, 89207	+601156896144
 Little Caliphs Tuaran	16475	28949	50	94	1	Jalan Sulaman, Tuaran, 89208	+60168030391
 Masjid An Nur	28228	40348	36	94	0	Tuaran, 89150	
-Masjid Nurussaadah Kg Bolong, Tuaran	18164	26157	36	94	1	Kg Bolong, Tuaran, 88450	
+Masjid Nurussaadah Kg Bolong, Tuaran	18164	26157	36	94	0	Kg Bolong, Tuaran, 88450	
 SK Berungis	20133	60202	40	94	1	Tuaran, 89208	+6088793542
 Sk Pekan Tamparuli Xba4419	50949	64212	40	94	1	Tamparuli, 89250	
 Smk Badin Tuaran	26955	38474	102	94	0	Tuaran	
@@ -111,8 +111,8 @@ Kg Tajau , Tuaran	35607	8232	64	91	0	Kg Tajau, Tuaran	+60143501079
 Kg Tajau , Tuaran	35726	4234	64	91	0	Kg Tajau, Tuaran	+60143501079
 Kg. Sawah, Tuaran	35470	37987	64	91	0	Tuaran	
 OSBEL Plaza CKS Tuaran	26595	29813	10	91	1	Lot 120, Groundfloor, cks tuaran, Osbel Plaza, 89200	
-Ramai Jaya Tuaran	31863	38841	239	91	1	Lot 8, 9 & 10, Block E, Jln Sungai Damit, Tuaran, 88450	+601140481487
-SK Pekan Tuaran	26606	36317	40	91	1	79, Tuaran, 88450	+6088794279
+Ramai Jaya Tuaran	31863	38841	239	91	0	Lot 8, 9 & 10, Block E, Jln Sungai Damit, Tuaran, 88450	+601140481487
+SK Pekan Tuaran	26606	36317	40	91	0	79, Tuaran, 88450	+6088794279
 Taman Bayu Idaman	3208	21112	64	91	0	lorong 1, lot 63A, Jalan Shabandar, Tuaran, 89208	
 Tuaran Exhaust Performance & Radiator Service Centre	23119	48445	318	91	1	Tuaran Exhaust & Radiator Service Centre, 89208	+601151372909
 Unit Bimbingan dan Kaunseling SM St. John Tuaran Sabah	33086	35236	102	91	1	Tuaran, 89208	+6088788354
@@ -130,7 +130,7 @@ Tanjung Food Centre tuaran	32136	32638	147	90	1	Jalan Perumahan Tanjung, Tuaran,
 The Hive Tuaran	30384	37114	28	90	1	The Hive Tuaran\nNo 32. ½ Ground Floor, Tuaran New Town Extension Jalan Datuk Chong Thin Vun, 89208	+601167799545
 ALPRO Pharmacy Pekan Tuaran	31152	38072	181	89	1	Lot 5, Tingkat Bawah, Pekan Tuaran, Jln Teo Teck Ong, 89200	+60192683923
 Bake With Yen	26874	29741	28	89	1	Plaza CKS, Tuaran	+6088788028
-Dewan Kak June	12669	24135	95	89	1	Ikan Bakar Kak June, Jalan Sulaman Highway, Tuaran, 88450	+601137527580
+Dewan Kak June	12669	24135	95	89	0	Ikan Bakar Kak June, Jalan Sulaman Highway, Tuaran, 88450	+601137527580
 Kg. Sawah, Tuaran	37216	39246	64	89	0	Tuaran	
 King Curry Borneo - Tamparuli	60506	64956	2	89	1	11 Lorong HM Tamparuli 2, 89250	+60147567695
 MC Nursery	38138	60828	298	89	1	10116, 22, Kampung Berungis, 89200	+60138653678
@@ -197,7 +197,7 @@ Kg Kota Tuaran	14040	23296	64	83	0	Tuaran
 Maimunah Food Court	26646	29643	2	83	0	Lot 13-0, Block B, Plaza CKS Tuaran, 89150	
 Mobile Chef Kitchen	50864	64707	2	83	1	Kg. Tamparuli, berhadapan SK Pekan Tamparuli,, Jalan Tamparuli Ranau, 89250	+60198106731
 NSA Trading Sdn Bhd	23552	60396	104	83	0	Berungis, Tuaran, 89200	+60168811919
-Pirate's Vape House - Sabah	26788	30038	105	83	1	16 Jalan Tuaran, 88450	+60146923542
+Pirate's Vape House - Sabah	26788	30038	105	83	0	16 Jalan Tuaran, 88450	+60146923542
 SDA Church Roun Labuaya	31288	25613	145	83	1	Tuaran, 89150	+60128771970
 SK St. John	33291	35437	40	83	1	Jalan Tanjung Labuaya, Peti Surat 664, Tuaran, 89208	+6288788753
 Vista Seri Melalin B-2f-16	15098	65492	6	83	0	Lorong Seri Melalin 5, Tuaran, 89200	+60132106270
@@ -241,7 +241,7 @@ McCafé	21725	46355	10	80	0	Part of CL.045337451 at Kg. Dungun, Jalan Berungis, 
 McDonald's	21725	46355	32	80	0	Part of CL.045337451 at Kg. Dungun, Jalan Berungis, 89150 Tuaran, Sabah	
 Nurfirdaus Mushroom Village	52764	65076	101	80	0	Kg. Rengalis, Tamparuli, Topokon, 89207	+601113310678
 Padang Pekan Tuaran	29975	40097	959	80	0	Tuaran	
-Taman Jelita Sabah	9210	32772	243	80	1	Jalan Tambalang Padamai, Tuaran, 88450	+60127592168
+Taman Jelita Sabah	9210	32772	243	80	0	Jalan Tambalang Padamai, Tuaran, 88450	+60127592168
 Wanita Di Hati Beauty and Spa	31494	37495	23	80	1	Block, 1st Floor, 4, Lot No, 15, Jln Teo Teck Ong, Tuaran, 89208	+60146550335
 斗亚兰 卫理布道中心 Tuaran Methodist Preaching Point	16788	28623	145	80	1	Lot No14, Berungis Commercial Centre, Jalan Tuaran	+6088382355
 Backer-E, bakery & cake house	46859	62756	68	79	0	1 Telipok Commercial Centre Sabah, Tamparuli	+60139925659
@@ -305,14 +305,14 @@ Shing Cheong Emas	30816	37556	206	76	1	Block 9, No 3 Jalan Kiog, Tuaran, 89208	+
 ABCDZ Station	22067	46797	121	75	1	ABCDE Station, Jalan Tuaran, Berungis, 89200	+60136484740
 CCK Fresh Mart	31795	37201	13	75	1	Lot 8, Jalan Datuk Dusing, Tuaran, 89200	+6088792657
 DJ Car Wash	27727	59750	61	75	0	Jalan Tun Hussien Onn, Tamparuli, 89200	+60136715129
-Dexandra Tuaran	31772	39372	96	75	1	1 Lorong Pekan Tuaran 1B, 88450	+60138174876
+Dexandra Tuaran	31772	39372	96	75	0	1 Lorong Pekan Tuaran 1B, 88450	+60138174876
 Hospital Brungis, Tuaran	20644	62799	275	75	0	Tuaran	
 Kg Raganan Laut Tuaran	12214	60306	64	75	0	Tuaran	
 MONGGILAND WATERFALL	46461	62817	89	75	0	Kg. Kelawat Tamparuli Jalan Ranau, Kiulu	+60138794794
 Pasti Al-Fath	16469	28937	106	75	0	Lot No, 210, Taman Sinar Jaya Phase 2A-4, Tuaran, 89208	
 Deden Computer Solution	17976	52127	380	74	1	Lot 02, Jalan Raganan Timbuk, Tuaran, 89200	+60168870608
 Garage Gym Strength & Conditioning	27016	59622	49	74	1	Jalan Tuaran, Tamparuli, 89250	+60178030131
-Gereja SDA Minangkob	31300	25255	145	74	1	Jalan Topokon Labuaya, Tuaran, 88450	
+Gereja SDA Minangkob	31300	25255	145	74	0	Jalan Topokon Labuaya, Tuaran, 88450	
 Gereja St. Faustina, Rambai	55603	53834	145	74	1	TAMPARULI, Tuaran	
 Haja Pet Shop Tuaran	22334	60115	273	74	1	Lot 11, Berungis Commercial Centre, Jln Berungis, Tuaran, 89207	+6088795006
 Kampung Damat, Tamparuli	41051	58587	64	74	0	Tuaran	
@@ -343,12 +343,12 @@ Friendship Hair & Beauty Saloon	31897	38091	224	72	1	Lot 9 Block B, Sungai Damit
 Gerai Ayam Panggang Tornado	32068	26780	2	72	0	Jln Topokon Labuaya, Tuaran, 89208	+60102201469
 Jabatan Tanah dan Ukur Pejabat Pemungut Hasil Tanah Tuaran	29934	39212	133	72	1	URUS SETIA, PEJABAT PPHT TUARAN, BANGUNAN URUS SETIA, Jln Tuaran, 89150	+6088788397
 Kampung Limposu	31567	22719	64	72	0	Tuaran	
-Kedai Kopi Kim Hing Lee	31078	39469	11	72	1	Ground Floor, Lot 9, Lorong Sinsuran 3, Sinsuran, Tuaran, 88800	+60128825310
+Kedai Kopi Kim Hing Lee	31078	39469	11	0	0	Ground Floor, Lot 9, Lorong Sinsuran 3, Sinsuran, Tuaran, 88800	+60128825310
 Parti Warisan P170 Tuaran	22903	54103	98	72	1	Pejabat Urusan Parti Warisan Bahagian P170 Tuaran, Lot 7-1 & 8-1, Tingkat 1, Blok B, Panjut Plaza, 89250	+60139666326
 Tamparuli Karate Dojo	50778	64839	317	72	0	Jalan Tamparuli_k Belud	
-Danakan Grill	32370	39583	385	71	1	LOT 39,GRD FLR,BLOK E,LRG PLAZA PERMAI 2 ALAMESRA SULAMAN COASTAL HIGHWAY  LIKAS, Tuaran, 88450	+60109439665
+Danakan Grill	32370	39583	385	0	0	LOT 39,GRD FLR,BLOK E,LRG PLAZA PERMAI 2 ALAMESRA SULAMAN COASTAL HIGHWAY  LIKAS, Tuaran, 88450	+60109439665
 Kg Shahbandar	36278	17757	64	71	0	Tuaran, Kota Kinabalu	
-Khai - Borneo Motor HQ	27193	29646	268	71	1	Lot No. 21A (DBKK NO14) Angco Industrial park, Inanam Laut Jalan Tuaran By Pass, 88450	+60172118997
+Khai - Borneo Motor HQ	27193	29646	268	71	0	Lot No. 21A (DBKK NO14) Angco Industrial park, Inanam Laut Jalan Tuaran By Pass, 88450	+60172118997
 PopOutInk	26942	31233	222	71	1	HM Solaris Lot 43 - 45, First Floor, Block F, Off Jalan Berungis - Kota Belud, Tuaran, 89150	+60162081466
 Pusat Penyelidikan Pertanian Tuaran	30441	49142	133	71	1	Ps 3 89207, Tuaran	+6088788580
 SIB Gosyen	29638	23697	804	71	1	KG Selupoh, Jln Serusop, Tuaran, 89150	+601170128840

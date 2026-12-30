@@ -4,7 +4,7 @@ Hotel Primula Pointray Besut	64784	38621	1	99	1	Kuala Besut
 KFC	65052	57896	32	99	0	Lot 610 Jalan Besar Kg.Raja, Kampung Raja, 22200	+6096956908
 Kedai Nasi Berlauk Moksu Yah	38678	38062	2	99	1	7, Jalan Kayu Kelat4, Kuala Besut, 22300	+60139618037
 Klinik Kesihatan Cherang Ruku	4471	7865	34	99	1	Tabika Perpaduan Cherang Ruku, 2 D7, Semerak, 16700	
-Klinik Perdana Kota Putera	64693	57815	525	99	1	Taman Mas Sekupang, Kampung Raja, 22000	+6096962869
+Klinik Perdana Kota Putera	64693	57815	525	99	0	Taman Mas Sekupang, Kampung Raja, 22000	+6096962869
 Layaran Chalet	43770	26885	1	99	1	Layaran Chalet.HQ, Taman D'bayu, Kuala Besut, 22300	+60179793299
 Pejabat Daerah dan Tanah Besut	62550	63021	133	99	1	Kampung Raja, 22200	
 SMK Cherang Ruku	7702	12363	102	99	1	Semerak, 16700	+6096912275
@@ -78,7 +78,7 @@ Kedai Keropok Sri Murni - Sataroll	32761	21330	2	91	1	Jln Semerak, 16700	+601396
 Muhibahfon	7310	9536	135	91	1	60, Kampung Cherang Ruku, Semerak, 16700	+60139475666
 Pejabat Pendaftaran Negara Cawangan Besut	61889	63458	133	91	1	Kampung Raja	+6096956327
 Port Ikan Bakar	10496	3178	2	91	0	Port Ikan Bakar Tok Bali, Lot 1723, KG Kuala Semerak, 16700	+60199583046
-Pulau Perhentian Besar	57702	35144	22	91	1	Jalan Pantai Bisikan Bayu, Kuala Besut, 20300	+60139828808
+Pulau Perhentian Besar	57702	35144	22	91	0	Jalan Pantai Bisikan Bayu, Kuala Besut, 20300	+60139828808
 Zafran Restaurant	33336	23045	2	91	1	Semerak, 16700	+60139836011
 Boss See-Heart	37899	21883	1	90	1	Lot 1593, Kg. Dalam Rhu, Jalan Pesisir Pantai, Cherang Ruku, Pasir Putih, 16700	+60164201006
 Cocohut Long Beach Resort - Perhentian Kecil	57668	35706	22	90	1	S-3, Kuala Besut Tourist @ Boat Terminal, 22300	+60129587917
@@ -226,7 +226,7 @@ Pasaraya Ku	52104	36583	135	77	0	Lot 182, Jalan Semerak, Kuala Besut, 16700	+609
 Pastel kopitiam	64739	59476	121	77	0	Blok A, Lot 68119, Kampung Raja, 22200	
 Pejabat Agama Besut	61232	64728	90	77	1	Kampung Raja	
 Penginapan Kota Putera & Dobi Kota Putera	64825	57468	1	77	0	7210 & 7211 Jalan Besar Kampung Raja, Besut, 22200	+60139196666
-Perpustakaan Desa Gertak Seratus	46540	35816	137	77	1	PD Gertak Seratus, Kuala Besut, 23300	+6096917929
+Perpustakaan Desa Gertak Seratus	46540	35816	137	77	0	PD Gertak Seratus, Kuala Besut, 23300	+6096917929
 Petron Semerak Tok Bali	17345	7839	122	77	1	Jalan Persisiran Pantai Kelantan, Cherang Ruku, 22300	
 Pusat Asuhan Tunas Tunas Islam	5683	11714	52	77	0	D7, Cherang Ruku, 22300	
 RMAF Gong Kedak	3981	59427	470	77	0	Jalan Seberang Jertih Ke Sempadan Kelantan, Kuala Besut, 22300	
@@ -297,7 +297,7 @@ Tanah Perkuburan Islam Mukim Cherang Ruku	13343	18603	307	71	1	Pasir Puteh, 1670
 klinik desa Dalam Rhu	36614	26194	34	71	1	Kuala Besut	
 Bengkel Komputer Besut	65439	50684	380	70	1	LOT RUMAH BELAKANG MASJID, JALAN PENGKALAN NYIREH, Kampung Raja, 22200	
 Caltex	60712	49208	41	70	1	Kampung Raja, 22200	+60322896688
-Coway Kuala Besut - Agent Fira	52269	36505	12	70	1	No. Mdb B Perkedaian 2 Tingkat ( Blok A ) Pasar Kuala Besut, Kuala Besut 22300, Terengganu	+601126331138
+Coway Kuala Besut - Agent Fira	52269	36505	12	0	0	No. Mdb B Perkedaian 2 Tingkat ( Blok A ) Pasar Kuala Besut, Kuala Besut 22300, Terengganu	+601126331138
 D Steel Welding & Workshop Enterprise	28535	31721	301	70	0	3858,Kampung telaga papan Cherang ruku, Semerak, 16700	+60199273891
 Faizal Advertising	63584	60580	420	70	1	1050 C, Kg. Seberang Limbongan, Kg. Raja, Kampung Raja, 22200	+6096954297
 Kampung Alor Teratai	47155	40684	64	70	0	Kuala Besut	

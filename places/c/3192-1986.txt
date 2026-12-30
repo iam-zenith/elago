@@ -170,9 +170,9 @@ Diladin Unggul	18853	40780	415	95	1	NO 40 TINGKAT BAWAH PERSIARAN KULIM AVENUE 7
 Esteen Beauty Saloon	7315	54207	111	95	1	7 arked Seri makmur Jalan hospital lama, Kulim, 09000	+60124030489
 Fidi Corner	6092	42897	2	95	1	10, Jalan Keladi, Kulim, 09000	+60194119176
 House Of Food And Drink	6024	3880	28	95	1	No 5, Jalan Sepadu 1, Sungai Seluang, 09600	+60174022062
-Hoya Electronics Malaysia Sdn Bhd	38747	9003	124	95	1	Padang China, 09000	+60165790817
+Hoya Electronics Malaysia Sdn Bhd	38747	9003	124	95	0	Padang China, 09000	+60165790817
 Jin Florist	5808	53527	73	95	1	Aked MDKT 2, Jalan Tunku Mohd Asaad, Kulim, 09000	+60174513088
-Klinik Metro 24 Jam Kulim	5461	55605	669	95	0	75 Jalan Raya Murni 8, Naga Lilit, 09400	+6044911210
+Klinik Metro 24 Jam Kulim	5461	55605	669	0	0	75 Jalan Raya Murni 8, Naga Lilit, 09400	+6044911210
 Klinik Mohd Nasran	4716	54495	34	95	1	9, Bangunan PKNK, Jalan Asaad, Kulim, 09000	+6044901057
 Klinik Ong	5927	55034	159	95	0	71, Jalan Raya, Kulim, 09000	+6044904096
 Klinik Sathiam	1899	20774	159	95	1	86, Jalan Pegaga 6, Sungai Seluang, 09600	+6044846486
@@ -191,7 +191,7 @@ Taman Sri Limau	1177	20447	27	95	1	Sungai Seluang	+60172365774
 Warung Nasi Kak Nik	14950	15518	2	95	1	No 2, Jalan Perusahaan, Padang China, 09000	+60194426252
 知识教育补习中心	5250	51862	287	95	1	209A, Jalan Tunku Ibrahim, Kulim, 09000	+60126434900
 Anglers Hub	9830	34699	299	94	1	6, Jalan Kelang Lama, Padang China, 09000	+601118763305
-BLACK ROBIN Tattoo Studio	33052	25994	182	94	1	78B , Lorong Sanggul 1e, Bandar Puteri, Padang China, 41200	+60165138579
+BLACK ROBIN Tattoo Studio	33052	25994	182	0	0	78B , Lorong Sanggul 1e, Bandar Puteri, Padang China, 41200	+60165138579
 Cawangan Trafik Ibu Pejabat Polis Daerah Kulim	7059	53519	48	94	1	Jalan Tunku Putera, Kulim, 09000	
 Chanteque Beauty & Spa	18671	39511	23	94	1	Kulim Avenue, 128, Persiaran Ave 6, Padang China, 09000	+601110600092
 Curry Puaka Vape House	15359	50982	286	94	1	813, Jalan Kota Kenari 3, Kulim, 09000	+60182394359
@@ -283,7 +283,7 @@ Kismec	30145	16557	287	92	1	Jalan Hi-tech 2/5, Padang China, 09000	+6044080565
 Klinik Dr Asmah Kulim	0	42835	188	92	1	No 43, Tingkat Bawah, Jalan KLC 5, Keladi, 09000	+60123271170
 MZ Carwash	3925	12986	404	92	1	34H, Jalan Paya Besar, Sungai Seluang, 09600	+601169770904
 Masjid Saidina Abu Bakar As-Siddiq Taman Kenari	19825	56751	36	92	1	Jalan Kenari 2, Taman Kenari, Kulim, 09000	+60194552380
-Mee Hussain	6644	51573	121	92	1	Jalan Haji Ahmad Badawi Berhadapan Petronas Kampung Paya, Kulim, 13200	+60103825402
+Mee Hussain	6644	51573	121	92	0	Jalan Haji Ahmad Badawi Berhadapan Petronas Kampung Paya, Kulim, 13200	+60103825402
 Miyao Toki	8334	20059	124	92	1	Lot 67, Lorong Perusahaan 4, Sungai Seluang, 09000	+6044892193
 Northzonegarage Kulim Kedah	4010	2940	150	92	1	14 Jalan Sepakat, Lunas, 09600	+60135200435
 Nursery Sungai Ular Kedai Bunga	18699	50888	129	92	1	Jalan Damai, Kulim, 09000	+60125516864
@@ -334,7 +334,7 @@ Supermarket Zen Vista	14967	15616	13	91	1	5-9, Jalan Waja Indah, Padang China, 0
 Taman Rambai Kulim	6012	38161	64	91	0	Taman Rambai, Keladi, 09000	
 Ayden's Coffee and Co	5142	55538	10	90	1	Jalan Raya, Kulim, 09000	+60195208137
 Cik Aya Cafe Khtp Sports Complex	23142	13308	28	90	1	khtp sports complex, Padang China, 09000	+60184043891
-Coway Kulim - Authorized Agent Ekin	5967	53839	12	90	1	15 Jalan Teoh Moh Soo, Kulim, 09000	+60179000811
+Coway Kulim - Authorized Agent Ekin	5967	53839	12	0	0	15 Jalan Teoh Moh Soo, Kulim, 09000	+60179000811
 DSV	35913	17127	806	90	1	Lot 22, SMI Park 1, Industrial Zone Phase 1, Kulim Hi-Tech, 09000	+60379497888
 Elvis Industrial Hardware Supplies Sdn Bhd	9796	33895	71	90	1	LOT 1138, Jalan Paya Besar, Taman Bendi, Lunas, 09600	+60194485937
 Faizal Burger Kulim	7799	48781	203	90	1	Kulim Market's, 09000	+60124478521
@@ -354,7 +354,7 @@ Ming Auto Kulim	9102	45590	150	90	1	11, Jalan Merpati 1, Kulim, 09000	+601690646
 Pakyafruits	14136	39010	116	90	1	kedai buah, No 1 gerai, Jalan Serdang, Padang China, 09000	+60124223667
 Pasar Borong Taman Kenari Kulim	20480	54443	252	90	1	Pasar Borong Kulim, Lorong Kenari 2/2 Taman, 09000	
 Persatuan Orang-Orang Cacat Penglihatan Daerah Kulim	4329	54793	146	90	1	Rumah Bakti, 14, Jalan Tunku Asaad, Kulim, 09000	+60164413483
-Promas	1723	6745	611	90	1	Kilang Jam Azan. Lot 11561A, Kampung Teluk, Sungai Layar., Sungai Seluang, 08000	+60183138000
+Promas	1723	6745	611	90	0	Kilang Jam Azan. Lot 11561A, Kampung Teluk, Sungai Layar., Sungai Seluang, 08000	+60183138000
 Roti Canai Kelapa Sawit	25571	51491	121	90	1	Sekolah Kebangsaan Sungai Ular, Taman Haji Hassan, 09000	
 Sekolah Menengah Agama Tarbiah Diniah	5796	57093	52	90	1	Jalan Pegawai, Kulim, 09000	+6044905490
 Selera Tok Teh	18147	40897	2	90	1	26, Persiaran 1, Sungai Ular, 09000	
@@ -366,12 +366,12 @@ Wee Yang Hardware	17936	39207	71	90	1	72, Persiaran 1, Padang China, 09000	+6016
 Aaron Little Cottage Child Care	20975	28066	278	89	1	135, Persiaran KTC 4/3, Padang China, 09000	+60124239268
 Brainy Bunch Montessori Playschool Kulim	30339	36046	106	89	1	HITECH PARK, NO.163, Persiaran Utama 1/22, Padang China, 09000	+60192682016
 Farmasi Hospital Kulim	20411	36571	181	89	0	Jalan Mahang, Padang China	
-Honda Adam Amir	20480	29262	61	89	1	Farquhar Street, Keladi, 10200	+60199140885
+Honda Adam Amir	20480	29262	61	89	0	Farquhar Street, Keladi, 10200	+60199140885
 Intel KM3 Smoking Area	31670	11917	259	89	1	Padang China	
 Kami Studio Vape Kulim	15303	40051	286	89	1	No, Jalan Kelang Lama, 2, Lebuhraya Sultanah Bahiyah, Sungai Ular, 09000	+60199394849
 Kampung Tebing Tinggi, Kupang, Baling	21202	55952	64	89	0	Kulim	
 Kedai Emas Nur Timur	5438	54589	228	89	1	23-A, Jalan Tunku Abidah, Kulim, 09000	+60127795786
-Maahad Tarbiah Haraki An Nur	22243	26583	261	89	1	Kampung Charok Beras, Padang China, 09300	+60194711545
+Maahad Tarbiah Haraki An Nur	22243	26583	261	89	0	Kampung Charok Beras, Padang China, 09300	+60194711545
 MediAsia Advance Wound Care and Tissue Repair Center	4733	51870	188	89	1	no. 287-A16, GF, Jalan Tunku Ibrahim, Pekan Kulim, 09000	+6044908848
 Nasi Ayam Station	5995	51444	2	89	1	Kulim, 09090	+60169060132
 Osram Kulim	28444	10338	250	89	1	Padang China, 09000	
@@ -447,7 +447,7 @@ Taman Merpati,Kulim,Kedah	9437	46335	64	87	0	Kulim
 Zahily Laundry House ,Tmn Saga.	5347	46986	306	87	1	21 Lorong Bangau 1, Kulim, 09000	+601124078544
 雨林轩 Rain Forest Cafe	15741	62211	3	87	1	Lot 10558, Jalan Kampung Padang Tembak, Kulim, 09000	+601111349173
 7-Eleven	10108	15990	31	86	1	Sekolah Menengah Kebangaan Sultan Badlishah, Padang China, 09000	
-AGETronixs ECU Repair, Test dan servis	21623	47008	144	86	1	AGETronixs, No 1776, Persiaran Utama 4/16. Kulim Utama Fasa 2., Sungai Ular, 09600	+60175977356
+AGETronixs ECU Repair, Test dan servis	21623	47008	144	86	0	AGETronixs, No 1776, Persiaran Utama 4/16. Kulim Utama Fasa 2., Sungai Ular, 09600	+60175977356
 Amani Training Centre	14171	52388	433	86	0	1 Lorong Kenari 1, Kulim, 09000	+60194503011
 Big Tastea Kulim	2059	27602	2	86	1	241, Tingkat Bawah, III, Lrg Ihsan 11, Lunas, 09600	+601161917052
 CF Tyre and Service Centre	11650	38707	150	86	1	1, Jalan Manggis 1, Padang China, 09000	+60174975294
@@ -473,7 +473,7 @@ Taman Senangin, Kulim	13977	30683	243	86	1	84 Lorong Senangin 3, Padang China, 0
 Th'ng House	6525	53172	2	86	1	8, Jalan Market, Kulim, 09000	+601114745691
 Yin Chee Tong Hardware and Machinery	5011	47949	71	86	1	137, 142 & 143, Jalan Tunku Putra, Kulim	+6044906243
 陳氏傳統中醫康復中心	5393	52977	295	86	1	287L Jalan Aman, Kulim, 09000	+60164553443
-食圆素食餐厅	6599	55830	28	86	1	No6,lorong Bukit 1/1,taman Bukit kulim 09000kulim kedah	+601117012052
+食圆素食餐厅	6599	55830	28	86	0	No6,lorong Bukit 1/1,taman Bukit kulim 09000kulim kedah	+601117012052
 APG Motorsport	11918	33953	150	85	1	892, Jalan Syed Sheh 2, Padang China, 09000	+601133593081
 Advanced Critical Technology (ACT)	19069	32945	6	85	0	No.14, Ground Floor, Lorong KTC 3/19, Kulim, 09000	+60122356712
 Amway ABO Kulim	14028	28007	924	85	1	KTC 2, KULIM, 09000	+601125850791
@@ -905,7 +905,7 @@ Agro Bank ATM	5489	54342	178	75	1	3, Jalan Tunku Asaad, Kulim, 09000	+6013008824
 BedStore	5449	52178	86	75	1	No. 222 Lorong Tengku Ibrahim Taman Sagu 09000 Kulim Kedah Darul Aman Malaysia	+60164026785
 Bikes Integrated	1291	6978	45	75	1	35 Jalan Saujana 2, Sungai Seluang, 09600	+60194737061
 Dekna Homestay Kulim	14643	34936	70	75	1	No 165 Lorong Haruan 1 ,Taman Haruan, Padang China, 09000	+60124041444
-Direct Express	35999	5573	4	75	1	Lot 6, SMI Zon 1, Jln Hi-Tech Park, 09000, Kulim	+6044924500
+Direct Express	35999	5573	4	75	0	Lot 6, SMI Zon 1, Jln Hi-Tech Park, 09000, Kulim	+6044924500
 Frame & Ukir Kaca at Kulim	8652	41830	191	75	1	17, Taman Cenderawasih, Kulim, 09000	+60134263982
 Kawan Mart	6189	40956	31	75	1	13, Jalan Nenas 1, Keladi, 09000	+60194141946
 Klinik 1 Malaysia	15188	51809	34	75	1	No.208, Rumah Kedai, Jalan Kota Kenari3, Kota Kenari, Kulim, 09000	+6044954534
@@ -1017,7 +1017,7 @@ Nansha Auto Garage	5159	28006	150	72	1	21, Jalan Lunas, 09000	+60166911409
 Redline motorsport	0	36844	150	72	0	K812, Keladi, 09000	+60174654931
 Rezki Thai Food	28	41827	3	72	1	Vivo Concept Store Kulim Central, 1 Jalan KLC 1, Keladi, 09000	+60164891445
 Sekolah Rendah Integrasi Teras Islam Sriti Kulim	2514	50814	50	72	1	Jalan Kelang Sago, Kulim, 09000	
-SukaSuka Studio	16247	40547	45	72	1	29-1, Jalan Kelang Lama Square 1, Kelang, Padang China, 09400	+60195647336
+SukaSuka Studio	16247	40547	45	72	0	29-1, Jalan Kelang Lama Square 1, Kelang, Padang China, 09400	+60195647336
 Surau Al-Faizin	13403	23814	36	72	1	Lorong Timah 3, Sungai Seluang, 09000	
 Surau Kampung Tunku Putra	15177	36842	36	72	1	Jalan Durian, Padang China, 09000	
 Syarikat Jurukur Konsultant	3379	55756	788	72	1	No. 2, Tingkat, 2, Lorong Tunku Asaad, Kulim, 09000	+6044912909
@@ -1213,7 +1213,7 @@ The Saad'f Barbershop	12680	37535	110	63	0	Jay ART Creative Gallery Tailoring, 1
 VvGojes Beauty skincare	11622	53211	23	63	0	40 Jalan Putra 12, Padang China, 09000	+60174627562
 186 Piang Market Store	13937	23805	415	62	0	232 Jalan Suasa 3/2, Sungai Seluang, 09000	+60123995520
 Azam Aquarium and Trading	11531	36618	390	62	0	LOT 1326, JALAN LUNAS, Jalan Kelang Lama, Padang China, 09000	+601131261902
-CKT KULIM	5534	27568	268	62	0	3 Jalan Dagangan 2, Kepala Batas, 13200	+60183834753
+CKT KULIM	5534	27568	268	0	0	3 Jalan Dagangan 2, Kepala Batas, 13200	+60183834753
 D Sara Fried Chicken Kulim	4494	27392	152	62	0	174, Jalan Tunku Putra, Lunas, 09000	+60135881677
 D'Nasuha	14643	39283	110	62	0	Arked Sri Sentosa, No. 5A, Jalan Pecah Batu, Pecah Batu, Padang China, 09000	+60195975778
 Hardware Store Taman Bistari Kulim	25577	52360	71	62	0	147, Taman Bistari, Sungai Ular, 09000	+60194715077
@@ -1238,7 +1238,7 @@ Vicnesvary Letchumanan	4016	10870	23	62	0	28 Lorong Kucai 2, Sungai Seluang, 096
 Anggun Seri Delliza	18312	58731	239	61	0	No 86, Kulim, 09000	+60174039343
 Cahaya Homestay Kulim	12350	55899	1	61	0	729 Lorong Serindit 2/1, Kulim, 09000	+60134116395
 Chong Hun Motor Kulim Sdn Bhd	16862	50838	189	61	0	186K Simpang Tiga, Keladi, Kulim, 09000	+60195786363
-Coway Kulim - Agent MamaLynn	7111	54040	12	61	0	Coway Kulim_MamaLynn @ Lorong Persiaran 1, KulimAvenue, Kulim Hi-Tech Park, 09000 Kulim, Kedah	+601137052276
+Coway Kulim - Agent MamaLynn	7111	54040	12	0	0	Coway Kulim_MamaLynn @ Lorong Persiaran 1, KulimAvenue, Kulim Hi-Tech Park, 09000 Kulim, Kedah	+601137052276
 Creative Rubber Products Sdn. Bhd.	1297	1451	124	61	0	1511 & 1512, Kawasan Industri Ringan, Lorong Makmur 3/2, Sungai Seluang, 09600	+6044840286
 FeedMart99	12748	37210	273	61	0	86, Ground Floor Jalan Putra A, Taman Putra, II, Padang China, 09000	+601131882899
 Guan Heng Casket And Funeral Services	6786	54019	483	61	0	53, Jalan Raya, Kulim, 09000	+60125505028
@@ -1361,7 +1361,7 @@ Badan Kebajikan Kecemasan Hospital Kulim -Bakesan	32585	16795	275	55	0	Jalan Mah
 Briani GAM TOK Syeikh	11946	47719	139	55	0	16 Lorong Kedidi 1/1, Kulim, 09000	+60174029628
 Burghub.co Kulim	16583	40611	2	55	0	Square 1 Square, 22, Jalan Kelang Lama, Padang China, 09000	+60199481109
 Children Montessori Centre	5194	44452	50	55	0	Tingkat 1, No 186-0, Jalan simpang Tiga Keladi, 09000 Kulim kedah	+60174493101
-Coway Kulim - Agent Sofiah	6018	53951	241	55	0	17C Jalan Sekolah, Kulim, 09000	+60132035590
+Coway Kulim - Agent Sofiah	6018	53951	241	0	0	17C Jalan Sekolah, Kulim, 09000	+60132035590
 D'Bestari Homestay	27363	56420	1	55	0	442, Lorong Bestari 1/17, Sungai Ular, 09000	+60195627456
 Dobi Nurha	12526	37535	100	55	0	121, JALAN PUTRA A/1 PUSAT PERNIAGAAN PUTRA, Padang China, 09000	+60189754491
 EcoTouch Resources Sdn Bhd	13670	12994	45	55	0	No 117, Jalan Waja ll, Padang China, 09000	+60129131307
@@ -1453,10 +1453,10 @@ Srimathi Photography	20081	31055	424	52	0	37 Lorong KTC 3/6, Padang China, 09000
 Warung Mak Long Dan Keluarga	12395	23603	28	52	0	Kawasan Perindustrian Taman Makmur, Sungai Seluang, 09600	+60125674355
 YH Plastic Resources	2594	5959	505	52	0	567, Jalan Saujana 2, Sungai Seluang, 09600	+60149010828
 kayu pallet jiwaniaga shop	2269	37054	241	52	0	No. 78C, Jalan Keladi Birah, 09000	+60173119730
-厂房小李	3339	11932	243	52	0	No 7, 1st Floor, Persiaran Karpal Singh 2, George Town, 11600	+60125596782
+厂房小李	3339	11932	243	0	0	No 7, 1st Floor, Persiaran Karpal Singh 2, George Town, 11600	+60125596782
 Ah Fook Mengetuk & Mengecat	4067	12396	150	51	0	541, Jalan Lobak, Sungai Seluang, 09600	+60149838046
 Akademi Bukhari Centre	11793	37240	287	51	0	Jalan Kelang Lama, Padang China, 09000	+601121984142
-Deena's Cottage Hospital Kulim Hitech	26049	38920	17	51	0	1099, Persiaran 3/1 Kulim Utama 2, Padang China, 09100	+60123717817
+Deena's Cottage Hospital Kulim Hitech	26049	38920	17	0	0	1099, Persiaran 3/1 Kulim Utama 2, Padang China, 09100	+60123717817
 Foracell Floral M'sia	13676	13195	611	51	0	77 Jalan Waja 3, Padang China, 09000	+60174996929
 IKA Houseware	3413	1648	92	51	0	1559, Lorong Makmur 3/2, Sungai Seluang, 09600	+601155835830
 Ik Curtains	15707	51197	479	51	0	194, Jalan Kota Kenari 3, Kulim, 09000	+60167043544
@@ -1468,7 +1468,7 @@ My Plas	17925	39349	360	51	0	Kulim Avenue, 地址 :, 69&70, Persiaran 1, Sungai 
 Nadia Tailor	11428	30097	337	51	0	Kilang Lama, B103, Padang China, 09000	+601110759153
 Peugeot CS Euro	6399	52221	61	51	0	50 Jalan Taman Desa Impian, Kulim, 09000	+6045886001
 Proton 4S Centre	8948	40998	61	51	0	Lot 13, Jalan Tunku Putra, Kulim, 09000	+6044918833
-Proton Elite Sales Advisor Hayden Ang	13602	34419	61	51	0	14 Jalan Tunku Putra, Kulim, 09000	+60125623708
+Proton Elite Sales Advisor Hayden Ang	13602	34419	61	0	0	14 Jalan Tunku Putra, Kulim, 09000	+60125623708
 Pusat Pakaian Hari-Hari	5717	51505	239	51	0	11 Jalan Teoh Moh Soo, Kulim, 09000	+6044959520
 Pylee Lighting	10433	40362	358	51	0	254, Jalan Taman Kejora, Padang China, 09000	+6044906221
 Satu Bumi Techk Sdn Bhd	1598	14708	233	51	0	276, Lorong Kangkong 1/1a, Sungai Seluang, 09600	+60125852949

@@ -13,7 +13,7 @@ Petron Jasin	31072	48910	41	98	0	3752J JLN, Jasin, 77000	+6065291291
 Pizza Hut Delivery Jasin	29770	44347	47	98	1	Lot JA 9937, Bandar Baru Jasin 3, 77000	+601300882525
 7-Eleven	19216	54998	31	97	1	JA6129, Ground Floor,, Jalan Teratai 2, Jasin, 77000	+6062921519
 De Krayong	30350	48055	16	97	1	Jalan Jasin Hilir, 77000	+60167679896
-Klinik Pergigian Dentalart	12890	38581	35	97	1	17 Jalan Si 17, Ayer Keroh, 75450	+6062330491
+Klinik Pergigian Dentalart	12890	38581	35	0	0	17 Jalan Si 17, Ayer Keroh, 75450	+6062330491
 Sekolah Kebangsaan Terentang	50255	61971	50	97	1	Km 34, Jalan Chin Chin, Jasin, 77000	+6065246537
 Taman maju,jasin	20201	56925	27	97	1	taman maju jasin, 77000	
 Klinik Kesihatan Kemendor	10387	14964	34	96	1	77000, Kemendor, Kesang	+6065293330
@@ -113,7 +113,7 @@ SYKT J. V. Patel	28712	46418	86	86	1	75 & 76 Jalan Besar, Jasin, 77000	+60166406
 SkyNet Jasin	26834	44930	82	86	1	No.JC-2381, Pusat Perniagaan, Jalan PPJ 3, Jasin, 77000	+6065291659
 Alpro Pharmacy Jasin	28046	45848	181	85	1	36, Jalan Kesang, Jasin, 77000	+60104031923
 Balai Cerap Ulul Albab	3788	41432	689	85	1	JA 5997 Jalan KJ 3/4, Kesang, 77000	+60133987455
-Car Repair & Garage Melaka	20610	56064	189	85	1	DT 202, Jalan Mawar, Taman Mekar, Gangsa, Durian Tunggal, 76100	+60102277549
+Car Repair & Garage Melaka	20610	56064	189	85	0	DT 202, Jalan Mawar, Taman Mekar, Gangsa, Durian Tunggal, 76100	+60102277549
 Kampung Kelubi, Jasin, Melaka	18744	40680	64	85	0	Kesang	+601246574894
 Mahkamah Majisteret, Jasin	26794	49648	133	85	1	Jasin, 77000	+6065291315
 Pejabat Agama Islam Daerah Jasin	36352	53065	133	85	1	KOMPLEKS PEJABAT AGAMA ISLAM DAN MAHKAMAH RENDAH SYARIAH DAERAH JASIN, 77000	+6063333333
@@ -174,18 +174,18 @@ Taman Desa Seri Merbau Rumahku Syurgaku	5916	62272	64	79	0	Jasin
 Taman Kelubi Damai, Jasin, Melaka	15268	38427	64	79	0	taman kelubi damai jasin, 77000	
 Taman Seri Jasin	31061	50289	241	79	0	Jln Seri Jasin 2, 77000	
 Ward 2A,Hospital Jasin	28057	50680	275	79	0	Jasin	
-聚脚處 GTea	8180	16383	58	79	1	No A-5-1 Aurora Walk,Jalan Tecoma 1 72100 bahau Negeri Sembilan Malaysia\n, Kesang	+60149386543
+聚脚處 GTea	8180	16383	58	0	0	No A-5-1 Aurora Walk,Jalan Tecoma 1 72100 bahau Negeri Sembilan Malaysia\n, Kesang	+60149386543
 Bao steel Hardware Sdn.Bhd	18420	58119	71	78	0	JA8016,kawasan Peridustrian Jasin,Batu 16,Bemban, 77200	+6065298188
 Pasar Borong Basah	27471	44998	360	78	1	Jasin, 77000	
 Perumahan Polis Batu 16,air Merbau	9790	60871	64	78	0	Jasin	
 SK Kesang Tua	3896	41275	50	78	1	Kampung Kesang, 77000	+6065293899
-Yong Kee Chicken Rice	29741	44288	11	78	1	Jalan Delima 3, Pusat Perdagangan, Jasin, 82000	+60126032211
+Yong Kee Chicken Rice	29741	44288	11	0	0	Jalan Delima 3, Pusat Perdagangan, Jasin, 82000	+60126032211
 ZE Garage Auto Detailing	34634	49479	87	78	0	PLOT 11&12 Jalan IKS Air Panas 3, Jasin, 77200	+601125632193
 AAAZ Repair Centre	28768	46471	380	77	0	JC3488 Jalan Jasin Perdana 1, Taman Jasin Perdana 77200 Bemban Melaka, 77000	
 Apeng burger bakar Jasin Town 1st	23147	62805	203	77	0	Kedai lama taman maju.. atas bukit, Jasin, 77000	
 Eco Shop Jasin	26413	45619	31	77	0	Jalan PPJ3, Jasin, 77000	
 Homestay Jasin	30134	54000	1	77	1	No.8157 Taman Mekar Air Barok, Jasin, 77000	+60192541004
-Homestay Teratak Zayan	18858	46702	69	77	0	Jalan Tmj 2, Jasin, 75460	
+Homestay Teratak Zayan	18858	46702	69	0	0	Jalan Tmj 2, Jasin, 75460	
 JAYA MOTOR	32039	49318	268	77	0	J 3887, Jasin, 77000	+6065292435
 Kampung Chin Chin Jasin Melaka	61155	61367	471	77	0	Batu 22 1/4 Kampung Chinchin Jasin Melaka, Chin Chin, 77000	
 Kedai Makan Sebelah Petronas Jasin	30817	48108	121	77	0	Jasin	
@@ -264,8 +264,8 @@ Surau Ar Rayyan Taman Mesra Rim	39688	44804	146	71	0	Taman Mesra Rim, 77000
 Ten Ten Retail	29571	43960	245	71	1	JB2326 ,2327, 2328, 2329 BANDAR BARU JASIN III, 77000	+60124950303
 Warung amer jasin hilir	32505	49449	2	71	1	Ja 6687 jalan chinchin jasin hilir, 77000	+60177495180
 Butik Hantaran Zaharah	20884	55179	302	70	1	J 7931, Jalan Melati, Jasin, 77000	+6065294054
-Char Kuey Teow Best	22516	50495	20	70	0	Jln Bunga Kertas 1B/2, Jasin, 48300	+60182311296
-Coway Jasin Authorized Agent - Nurul	28820	47551	135	70	1	JA 9932, Bandar Baru Jasin 3, 77000	+60102691914
+Char Kuey Teow Best	22516	50495	20	0	0	Jln Bunga Kertas 1B/2, Jasin, 48300	+60182311296
+Coway Jasin Authorized Agent - Nurul	28820	47551	135	0	0	JA 9932, Bandar Baru Jasin 3, 77000	+60102691914
 Domino's Jasin Melaka	29195	44588	47	70	1	JA 8289, Jalan Haji Md Yasin, Bandar Baru Jasin III, 77000 Jasin, Melaka.	
 Felda Bukit Senggeh, Nyalas	35834	46969	64	70	0	Rim	
 GT Racing Auto Parts	18887	55177	87	70	1	JA6123, Tingkat Bawah, Jalan Teratai 1, Jasin, 77000	+6065293019
@@ -324,7 +324,7 @@ Ezsham Family Enterprise	23438	48999	13	61	0	JC 569, Jalan Bestari 4, Bandar Jas
 Stadium Goodison Park	17760	39930	27	61	0	Jasin	
 Thai Heng Harware Trading	21395	52986	3	61	0	JA 5355 JLN TERATAI 1 TMN MAJU, Jasin, 77000	+60136115550
 Bazar Ramadhan Stadium Jasin	29251	44089	139	60	0	Jasin	
-Coway Melaka - Agent Fira	28205	45219	135	60	0	Jasin Shopping Centre, 2982, Jalan Melaka, Pusat Bandar Baru, 77000 Jasin, Melaka	+601126331138
+Coway Melaka - Agent Fira	28205	45219	135	0	0	Jasin Shopping Centre, 2982, Jalan Melaka, Pusat Bandar Baru, 77000 Jasin, Melaka	+601126331138
 Eddymas Cafe	63470	59827	28	60	0	Batu 22 3/4, Jasin, 77000	+601155801815
 Sekolah Harapan Negeri Melaka	25657	49164	50	60	0	Jalan Pegawai, Jasin, 77000	+6065296153
 Teh Ais Kaww d'Kesang	3908	41486	31	60	0	Jalan Kesang Pajak, 77000	+601120947785

@@ -4,7 +4,7 @@ Eden-on-the-Park Nursing Care Residence	20588	15685	314	99	1	Lot 4989, Block 26,
 Faculty of Education, Language and Communication	28381	22222	56	99	1	Jln Ensurai, Kota Samarahan, 94300	+6082581767
 INTAN SARAWAK Kampus Samarahan	24649	28121	133	99	1	Kota Samarahan	+60168563159
 KFC	18312	10476	32	99	0	Lot 12642 (Plot 14) of Lot 9521, Block 26 (Formerly Knowns as Lot 1571), Muara Tuang Land District, Kota Samarahan, 94300	+6082364064
-KFC	50198	29267	32	99	1	Ground Floor, G36-38, G87-89, Lot 7455, Block 1, The Summer Shopping Mall, Jln Datuk Mohammad Musa, Kota Samarahan, 93400	+6082661354
+KFC	50198	29267	32	99	0	Ground Floor, G36-38, G87-89, Lot 7455, Block 1, The Summer Shopping Mall, Jln Datuk Mohammad Musa, Kota Samarahan, 93400	+6082661354
 KFC AIMAN KOTA SAMARAHAN	42336	28300	32	99	1	GF, Sublot 7, Aiman Shoplot Centre, Jalan Datuk Mohmad Musa, 94300 Kota Samarahan	
 Klinik Pergigian Mesra	45346	28316	35	99	1	18, Jln Datuk Mohammad Musa, Kota Samarahan, 94300	+6082662140
 Pohonmas Cafe and Restaurant	45260	28263	2	99	0	Ground Floor L3022 SL16, Jln Datuk Mohammad Musa, Kota Samarahan, 94300	+60146869663
@@ -50,7 +50,7 @@ Pusat Pengajian Pra-Universiti UNIMAS	43935	25417	56	97	1	Pusat Pengajian Pra Un
 Samarahan Medical Clinic	13226	30572	188	97	1	Jln Datuk Mohammad Musa, Kota Samarahan, 94400	+60198756728
 Satex Samarindah	12823	30208	239	97	1	Kota Samarahan, 94300	+60168796275
 Taman Vista Aman	39350	35508	77	97	1	Taman Vista Aman, Kota Samarahan	+60138437936
-Watsons	50785	29646	181	97	1	The Summer Shopping Mall, Kota Samarahan, 98700	+60321432586
+Watsons	50785	29646	181	97	0	The Summer Shopping Mall, Kota Samarahan, 98700	+60321432586
 Yummy Corner	12879	31140	10	97	1	Jln Datuk Mohammad Musa, Kota Samarahan, 94300	+60169388159
 Airis Thai	43457	28240	3	96	1	PH 25(A, Ground floor, SL 4, L 5312, Jln Datuk Mohammad Musa, Kota Samarahan, 94300	
 BEM The Way Samarahan	13465	6696	145	96	1	Tingkat 1, Sublot 5, Jln Midway Cres, Kota Samarahan, 94300	+60128492684
@@ -74,7 +74,7 @@ Tembawai Cafe	31606	25872	28	96	0	SL 17, Lot 116, Jln Meranti, Kota Samarahan, 9
 The Church in Kota Samarahan	45869	28235	145	96	1	Lorong Desa Ilmu 22, Kota Samarahan, 94300	+6082661391
 Universiti Malaysia Sarawak	35521	18776	56	96	0	Kota Samarahan, Kuching, 94300	+6082581000
 Bright Kids Kota Samarahan	15382	26108	106	95	1	Sublot 2, Lot 9584, Jln Uni Garden, Kota Samarahan, 94300	+60145874359
-Budget Point Samarahan	52860	31968	13	95	1	Lot 4688, Jalan Datuk Mohammad Musa, 93400, Samarahan, Sarawak, Malaysia, Kota Samarahan	+601110536575
+Budget Point Samarahan	52860	31968	13	95	0	Lot 4688, Jalan Datuk Mohammad Musa, 93400, Samarahan, Sarawak, Malaysia, Kota Samarahan	+601110536575
 Everwin Centre	20019	23795	31	95	1	Unnamed Road, Kota Samarahan, 94300	+60178053870
 Everwin Samarahan Kopitiam	20144	23978	31	95	0	Everwin Kopitiam Kota Samarahan, 94300	+60178053870
 Faculty of Cognitive Sciences and Human Development	28740	23219	56	95	1	Universtiti Malaysia Sarawak, Jln Datuk Mohammad Musa, Kota Samarahan, 94300	+6082581578
@@ -153,7 +153,7 @@ Spoga Machinery	21572	28122	136	92	1	LOT 9891, BLOCK 26, INTAN COMMERCIAL CENTRE
 Tadika Aktif Ceria	45841	31073	106	92	1	No 150, Lorong 22, Kota Samarahan, 94300	+60129679968
 Tadika Suria@Uni Garden	16799	24796	106	92	1	Lot 7866, Jln Uni Garden, Kota Samarahan, 94300	+60143996603
 Unaco Supermarket	42251	28784	13	92	0	Kota Samarahan, 94300	
-V6 Car Wash	50670	29414	274	92	1	93100 Kuching, Sarawak, Malaysia, Kota Samarahan, 94300	+60168006596
+V6 Car Wash	50670	29414	274	92	0	93100 Kuching, Sarawak, Malaysia, Kota Samarahan, 94300	+60168006596
 Vape Outlet Samarahan	38989	28346	286	92	0	Ground Floor, SL 22 , Aiman 2 Commercial Center, Jalan Datuk Muhammad Musa, Kota Samarahan, 94300	+601153432829
 Watsons Bandar Riyal	13488	29839	181	92	0	116, Jln Datuk Mohammad Musa, Kota Samarahan, 94300	+6082501071
 YEAH YEAH hair studio	43206	28228	111	92	1	MY Sarawak Kota samarahan Desa ilmu Lot 5310, 94300	+60146968486
@@ -165,7 +165,7 @@ Keranji Food Court UNIMAS	46085	25527	147	91	1	Jalan Datuk Mohammad Musa, Kota S
 Kolej Rafflesia, Universiti Malaysia Sarawak	46774	34096	63	91	1	Desa Ilmu, Kota Samarahan	
 Kolej Tun Ahmad Zaidi	33598	21076	56	91	0	Kolej Tun Ahmad Zaidi Universiti Malaysia, Kota Samarahan, 94300	+6082581675
 Masjid Darul Ikhlas	60614	29551	36	91	1	Kota Samarahan, 94300	
-Pasar Tani Taman Samarindah	15172	28869	235	91	1	Block Kota Samarahan, 2f Jalan Durian Burung, Kuching, 93350	
+Pasar Tani Taman Samarindah	15172	28869	235	91	0	Block Kota Samarahan, 2f Jalan Durian Burung, Kuching, 93350	
 Quick Auto Repair Sdn Bhd	40021	28455	150	91	1	Unnamed Road, Kota Samarahan, 94300	+60128999915
 SK Meranek	51642	41013	50	91	0	SK MERANEK, D/A PPD SAMARAHAN\nJLN DATO MOHD MUSA \n94300\nKOTA SAMARAHAN\n\n	+601165751567
 Sukahati Steamboat Restaurant	18119	16883	2	91	1	Ground Floor Sublot No.29, 30, uni central phase 5Kuching, Kuching - Samarahan Expressway, Kota Samarahan, 94300	+60148898085
@@ -198,7 +198,7 @@ Dapuh Temuai Cafe	15493	29406	2	89	0	Kota Samarahan, 94300	+60146769054
 Farley Kota Samarahan	11423	29921	289	89	1	Lot 9284 (Sublot 90), Kuching, 94300	+6082667009
 Grand Summer Banquet Hall	50432	29103	127	89	1	the Summer Mall, Kota Samarahan, 94300	
 Laman Pengantin, Samarahan	44083	29026	72	89	1	Restoran Dulang Kampung Desa ilmu, Kota Samarahan, 94300	+60129449949
-Mama and Bambinos Confinement Care Centre	15109	27436	511	89	1	LOT 9695 (SUBLOT 29), BLOCK 26 MTLD, 1053, Lor Uni Garden 9D2, Kota Samarahan, 93350	+60138039893
+Mama and Bambinos Confinement Care Centre	15109	27436	511	89	0	LOT 9695 (SUBLOT 29), BLOCK 26 MTLD, 1053, Lor Uni Garden 9D2, Kota Samarahan, 93350	+60138039893
 Proton Authorised Kota Samarahan	51279	30711	61	89	1	Lot 1508, Block 2, Samarahan Land District, Kota Samarahan, 94300	+60168689650
 Pusat Pembangunan Pelajar Unimas	27454	20452	63	89	1	Bangunan HEPA,  Tingkat 3, Universiti Malaysia Sarawak, Kota Samarahan, Sarawak, 94300	+6082581000
 Sen Sen Departmental Store Sdn. Bhd.	44902	28743	135	89	1	8 Lorong Desa Ilmu 22, Kota Samarahan, 94300	+6082662610
@@ -241,7 +241,7 @@ KomPANDe Computer Training Center	20298	21286	380	87	1	1st Floor, Lot 5615, Subl
 Pasar ikan simpang uitm	37308	29568	252	87	1	Uitm samarahan, Kota Samarahan	
 Pinang Bistro	20212	21812	2	87	1	Ground Floor Uni Square 10 & 11, Kuching-Kota Samarahan Expresway, 94300	+60109617405
 Soon Ping Paints Centre	43303	28591	135	87	1	PH 25, SL 73, Lot 5381, Grd Flr, Jln Desa Ilmu, Jln Datuk Mohammad Musa, Kota Samarahan, 94300	+6082662635
-The Podium Apartments	18431	16705	27	87	1	Jalan Tun Ahmad Zaidi Adruce, Kota Samarahan, 93150	
+The Podium Apartments	18431	16705	27	87	0	Jalan Tun Ahmad Zaidi Adruce, Kota Samarahan, 93150	
 Akustick Burger samarahan	60796	30179	203	86	1	192, Lor Desa Ilmu 22C, Kota Samarahan, 94300	+60146992654
 Blades Hair Studio	19504	26973	23	86	0	L.GR FL NO.LOT 33, NO SL 8, Jln Datuk Mohammad Musa, Kota Samarahan, 94300	+60195860622
 Bunga Raya College UNIMAS	33558	19485	56	86	1	Kota Samarahan	+6082582466
@@ -278,7 +278,7 @@ Pusat Tuisyen Ilmu Merit - MEB	20155	19348	287	85	1	No.2, 1st Floor, Jln Univist
 RHB Bank Unisquare	20326	21667	328	85	0	GF, No. 12-13, Lot 5608 & 5609 Unisquare Kota Samarahan, 94300	+60392068118
 Shell	15399	7698	41	85	1	Kuching - Samarahan Expressway, Lot 280 Blk 14 Jln Semarahan, 94300	+6082505707
 Sri Dayang Galoh	44481	28305	2	85	1	Ph 11 1st, 3022 SL, Floor L, 2, Jln Datuk Mohammad Musa, Kota Samarahan, 94300	+601133318806
-The Church of Jesus Christ of Latter-day Saints	21190	17792	90	85	1	Ground and 1st Floor, Unit 22 & 23, Xintiandi Shoplex, Kota Samarahan, Kuching, 93200	
+The Church of Jesus Christ of Latter-day Saints	21190	17792	90	85	0	Ground and 1st Floor, Unit 22 & 23, Xintiandi Shoplex, Kota Samarahan, Kuching, 93200	
 Verano Food Street @The Summer Shopping Mall	50426	28953	147	85	0	Kota Samarahan, Kuching	
 D'Dayak Cafe Delight	22362	25572	28	84	0	Ground Floor, LOT 3688, Medan Universiti, Kota Samarahan (Link), 94300	+601125106171
 Doliya Palace	43514	28674	385	84	1	Jalan Datuk Mohd Musa, Kota Samarahan, 94300	+60108082483
@@ -345,7 +345,7 @@ Warung Bakso Embak	15314	32722	20	81	0	Taman Samarindah, Kota Samarahan, 94300
 Arsyad Qaiser Hair Studio	41597	28478	224	80	0	Aiman Mall, Kota Samarahan, 94300	
 Burger King	15525	29232	32	80	1	Unit No. G30, G31, G61, G62 & Alfresco, Aiman Mall, Lot 11845, Jalan Dato Mohd Musa, Kota Samarahan, Sarawak.	
 CelcomDigi Express Store Kota Samarahan	39474	23596	288	80	0	Lot 11819, Block 26, Muara Tuang Land District, 94300 Kota Samarahan, Sarawak.	
-Coway Kota Samarahan - Authorized Agent Ekin	41744	28479	12	80	1	Jalan Datuk Mohd Musa Bandar Baru, Kota Samarahan, Sarawak, 94300	+60179000811
+Coway Kota Samarahan - Authorized Agent Ekin	41744	28479	12	0	0	Jalan Datuk Mohd Musa Bandar Baru, Kota Samarahan, Sarawak, 94300	+60179000811
 Detar Putra, Unimas	26197	20241	56	80	1	Universiti Malaysia Sarawak (UNIMAS), Kota Samarahan	+6082584023
 Digital Media Production	45010	28825	222	80	1	Lot 3831 & 3832, Desa Ilmu Phase 11, Kota Samarahan, 94300	+60126672794
 KFC BANDAR RIYAL	13658	29769	32	80	0	Lot 9268 (Ground & First Floor), Block 26 Muara Tuang, Bandar Riyal, Kota Samarahan, Sarawak	
@@ -504,8 +504,8 @@ Taman Desa Ilmu Lorong 7	48440	31740	64	72	0	Kota Samarahan
 Amber Optic Aiman	15547	29285	258	71	0	Aiman Mall, Jln Datuk Mohammad Musa, Kota Samarahan, 94300	
 CCM Freshmart	20187	24048	425	71	0	Ground floor lot 10536 (SL. 9, central view, Kuching - Samarahan Expressway, Kota Samarahan, 94300	+601121671386
 E&B Resident Sg Limau	10809	6304	80	71	0	656, Jln Kampung Merdang Limau, Kota Samarahan, 94300	
-Giatmara Kota Samarahan	21759	24716	50	71	1	Block Kota Samarahan, 2f Jalan Durian Burung, Kuching, 93350	
-Giatmara Kota Samarahan	19535	19105	50	71	1	Block Kota Samarahan, 2f Jalan Durian Burung, Kuching, 93350	
+Giatmara Kota Samarahan	21759	24716	50	71	0	Block Kota Samarahan, 2f Jalan Durian Burung, Kuching, 93350	
+Giatmara Kota Samarahan	19535	19105	50	71	0	Block Kota Samarahan, 2f Jalan Durian Burung, Kuching, 93350	
 Gimnasium IPG Kampus Tun Abdul Razak	55728	34875	49	71	0	Jalan datuk mohd musa, Kota Samarahan, 94300	
 Kpg Sebayor	33399	11378	64	71	0	Kota Samarahan	
 Mee Kolok Ibu	12663	29659	74	71	1	The Garden, Bandar Riyal, Jalan Muara Tuang Park, Kota Samarahan, 94300	+60142086880

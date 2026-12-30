@@ -1,7 +1,7 @@
 27 Cove	25173	61435	5	99	0	LG2-27, Lower Ground Floor Johor Bahru, Iskandar Puteri, 79000	+60102150227
 96 Autoworks and Service	30242	10192	150	99	1	7, Jalan Indah 16/4, Iskandar Puteri, 81200	+60127169882
 Alpha Dental Clinic	30680	9444	35	99	1	No. 26, Jalan Indah 16/5, Iskandar Puteri, 81200	+60184018688
-Amway	31852	8994	92	99	1	Iskandar Puteri, 75250	+6063344311
+Amway	31852	8994	92	99	0	Iskandar Puteri, 75250	+6063344311
 Asam Pedas Kampung Sungai Melayu	51017	28891	95	99	0	Kampung Sungai Melayu, Iskandar Puteri	
 Baskin Robbins	24769	8972	167	99	0	19, Jalan 15/2, Iskandar Puteri, 81200	+6072367331
 Bata	24581	9026	289	99	0	79 Jalan Indah 15/2, Iskandar Puteri, 79100	+6072324277
@@ -88,7 +88,7 @@ SMK Seri Perling	45012	7190	102	99	0	Jalan Undan 8, Taman Perling, Johor Bahru, 
 Secret Recipe	24820	8946	16	99	0	No.8, Jalan Indah 15/2, G20, Ground Floor, Aeon Bukit Indah, Iskandar Puteri, 81200	+6072351181
 Secret Recipe	7748	48971	202	99	0	Medini Lifestyle Mall @ Medini North Lot No. G21 Ground Floor, Iskandar Puteri, 79200	+6075090327
 Shell	44305	10969	41	99	0	Persiaran Perling 1, Johor Bahru, 81200	+6072342925
-Shell	17475	43636	41	99	1	189154 Lebuh Kota Iskandar, Johor Bahru, 80250	+60173600309
+Shell	17475	43636	41	99	0	189154 Lebuh Kota Iskandar, Johor Bahru, 80250	+60173600309
 Sisters BBQ Korean Family Restaurant	27836	8549	177	99	0	37, Jalan Indah 15/2, Iskandar Puteri, 81200	+6072448259
 Sizzling Stonegrill	24922	8930	2	99	1	61, Jalan Indah 15/2, Iskandar Puteri, 81200	+6072379399
 Smile Gallery Dental Clinic	16554	26927	35	99	1	35, first floor, Jalan Hijauan 3, Iskandar Puteri, 79100	+6072877702
@@ -592,7 +592,7 @@ Di Mattoni	6616	50130	125	93	1	Iskandar Puteri, 79100
 Doi Doi Mookata	30606	4341	186	93	1	BLK 9A -G1＆G2, Terrace Bestari Terrace, Bestari, Jalan Bestari 15/2, Johor Bahru, 79100	+601131411150
 Ecowork Space	22533	58725	243	93	1	Teega Tower #26-02, Jalan Laksamana 1, Puteri Harbour, Iskandar Puteri, 79250	+60127772422
 Encorp Marina Residences Puteri Habour	24052	57106	70	93	1	Iskandar Puteri	+60182922977
-Freshmart Corner Store	23916	59466	13	93	1	Teega Walk, Iskandar Puteri, 89250	+60187898511
+Freshmart Corner Store	23916	59466	13	93	0	Teega Walk, Iskandar Puteri, 89250	+60187898511
 Grandma Tang Dessert	25816	9849	229	93	1	10A, Jalan Indah 15/3, Iskandar Puteri, 81200	+6072170696
 Hai Ke Kopitiam Bukit Indah	28290	9436	6	93	0	5 Jalan Indah 15/1, Iskandar Puteri, 79100	+60137223276
 Hamidah Curtain & Deco Legacy	64153	1074	431	93	1	34, Jln Padi Emas 1/4, Johor Bahru, 81200	+6072444297
@@ -645,9 +645,9 @@ YES I Do Chapel	32187	2951	80	93	1	32, Jln Bestari 15/4, Iskandar Puteri, 81200	
 YoYaFit Fitness Studio	25844	16248	443	93	1	27b Jalan Ceria 7, Iskandar Puteri, 79100	+60182720509
 仁顺中医参茸药行	46341	9339	188	93	1	549 Jalan Persisiran Perling 1, Johor Bahru, 81200	+60127250813
 啊龍吧生肉骨茶 AhLong Klang Bah Kut Teh	25770	361	2	93	1	103, Jalan Bestari 1/5, Iskandar Puteri, 81300	+60176669831
-国医堂陪月中心	34394	11703	188	93	1	Taman Kesihatan Afiat, B-01, 1 Jalan Persiaran Afiat, Nusajaya, 79250 Johor Bahru, Johor Darul Ta'zim, Iskandar Puteri	+60166830731
+国医堂陪月中心	34394	11703	188	93	0	Taman Kesihatan Afiat, B-01, 1 Jalan Persiaran Afiat, Nusajaya, 79250 Johor Bahru, Johor Darul Ta'zim, Iskandar Puteri	+60166830731
 怡心园	29889	6300	184	93	1	Jalan Indah 1/1, Iskandar Puteri, 81200	
-新山淡杯第一花园關聖壇	39998	13084	90	93	1	柔佛新山淡杯第一花园關聖壇\n(Persatuan Penganut Kuan Ti Kong)\nPTD 60479 Jalan Sri Perkasa 2/6, \nJohor Bahru\nhttps://waze.com/ul/hw238x3zjf, 81200	+60107778189
+新山淡杯第一花园關聖壇	39998	13084	90	93	0	柔佛新山淡杯第一花园關聖壇\n(Persatuan Penganut Kuan Ti Kong)\nPTD 60479 Jalan Sri Perkasa 2/6, \nJohor Bahru\nhttps://waze.com/ul/hw238x3zjf, 81200	+60107778189
 洪仙宮taman Bukit Indah	15143	7769	27	93	1	Taman Bukit Indah, 117 Jalan Indah 26/7, Iskandar Puteri, 79100	
 源豐菜飯	7128	9	211	93	1	3 Jalan Hang Kasturi, Skudai, 81300	+60183248184
 牛魔王咖啡店	17687	6896	2	93	1	1, Jalan Indah 5/7, Iskandar Puteri, 81200	
@@ -833,7 +833,7 @@ Planets Hub English Academy	27767	8513	427	90	1	37A, Jalan Indah 15/2, Iskandar 
 PumpOnTheGo Johor Bharu	64170	316	135	90	1	1 (Level, 12, 1, Jln Padi Emas 1/5, Johor Bahru, 81200	+6072448768
 Pusat Pakar Sakitpuan Dan Perbidanan Khor and Loh	26612	940	159	90	0	145 & 147, Jalan Bestari 1/5, Johor Bahru, 81300	+6075563567
 Pusat Tayar Heng Long	30907	10958	150	90	0	45, Jalan Indah 16/11, Iskandar Puteri, 81200	+6072328993
-Qi Healthcare Group	28080	9242	284	90	1	18 Persiaran Medini Sentral 1, Iskandar Puteri, 79250	+60143238682
+Qi Healthcare Group	28080	9242	284	0	0	18 Persiaran Medini Sentral 1, Iskandar Puteri, 79250	+60143238682
 Qing Feng Huat Restaurant	31226	8461	147	90	1	Jalan Bestari 7/2, 2G,2-01,2, Johor Bahru, 81300	+60172326126
 R and R Auto Detailer Centre	27727	8962	274	90	1	34, Jalan Indah 15/1, Iskandar Puteri, 79100	+60102828080
 Red eagle foot massage	28808	2540	281	90	1	11, Jalan Bestari 1/4, Iskandar Puteri, 79150	+60166872860
@@ -850,7 +850,7 @@ Taska MRC Kids Bukit Indah	20861	11273	106	90	1	26-G, Jalan Indah 10/1, Iskandar
 Tokz Garage	42700	16090	134	90	1	11 Jalan Baiduri 1, Johor Bahru, 81200	+60177660544
 U Tintz Nusa Bestari (U Tint)	24797	190	157	90	1	115, Jalan NB2 2/2, Iskandar Puteri, 81300	+60167599888
 Vinence Beautique	25321	10367	224	90	1	91a, Jalan Indah 15/2, Iskandar Puteri, 81200	+60129762998
-Wah Yong M Sdn Bhd - 198201009356	46449	7113	71	90	1	24 Jalan Mega 1/7, Johor Bahru	+6075353380
+Wah Yong M Sdn Bhd - 198201009356	46449	7113	71	90	0	24 Jalan Mega 1/7, Johor Bahru	+6075353380
 Wei Soon Motor Trading	14324	2141	150	90	1	25 Jalan Jaya Mas 1/1, Skudai, 81300	+60167190153
 Ye Shanghai Bar	25673	206	5	90	1	02-01, Jalan Bestari 6/5, Iskandar Puteri, 79150	+60109391495
 Yong Sian Ever Fresh	38946	16017	116	90	1	No. 53 & 55, Jalan Rawa, Johor Bahru, 81200	+60127091379
@@ -868,7 +868,7 @@ Yonseng Hardware Sdn Bhd	20389	12090	71	90	1	48, Jalan Indah 8/15, Iskandar Pute
 33 手工鱼圆面粉糕 33 Noodle House - Bukit Indah	25378	13142	2	89	1	22, Jalan Indah 13/2, Iskandar Puteri, 81200	+60149993191
 60 Sec Studio	199	18312	6	89	0	142A Jalan Sentral 1 Taman Nusa Sentral, 79100 Iskandar Puteri, Johor, Johor Bahru	+60167253257
 66 Supermart	20707	10697	13	89	1	No.32 ,Jalan Indah 10/2,Taman Bukit Indah,79100 Iskandar Puteri	+60187609154
-918 Kopitiam	23312	17127	10	89	1	54 Jalan Tanjong 2, Ulu Tiram, 81800	
+918 Kopitiam	23312	17127	10	0	0	54 Jalan Tanjong 2, Ulu Tiram, 81800	
 Al-Kauthar Bandar Baru Uda	65052	1438	25	89	1	10 Jalan Padi Emas 1/7, Johor Bahru, 81200	+60127804511
 Al-ikhsan Megastore Johor	63442	673	6	89	0	2 Jalan Padi Emas 2, Johor Bahru, 81200	+60137736328
 Bank Rakyat	28552	8878	178	89	0	Lot 1610, Indahwalk 2, Jalan Indah 15/2, Iskandar Puteri, 81200	+601300805454
@@ -922,7 +922,7 @@ Yogi Time Bukit Indah	25565	12882	411	89	1	28-02, Jalan Indah 13/2, Iskandar Put
 kolam pancing udang Uncle Ling	58828	1717	42	89	1	12 Jalan Pengkalan Rinting, Johor Bahru, 81200	+60102411339
 友力车镜与水箱服务有限公司 Best Auto Windscreen Trading Sdn Bhd	30799	9855	61	89	1	Taman Bukit Indah, Iskandar Puteri, 81200	
 大成卤肉饭	30782	4878	2	89	1	Iskandar Puteri, 81200	+60167872998
-宝利阁神料	31317	8392	135	89	0	NO 49, JALAN JAYA PUTRA 7/6,\nBANDAR JAYA PUTRA , 81100 JOHOR BAHRU, JOHOR	+601161779745
+宝利阁神料	31317	8392	135	0	0	NO 49, JALAN JAYA PUTRA 7/6,\nBANDAR JAYA PUTRA , 81100 JOHOR BAHRU, JOHOR	+601161779745
 庆丰美食坊	31181	8464	44	89	1	Iskandar Puteri	+6072326126
 新北京粿条仔 Bukit Indah	27619	8396	2	89	1	Taman Bukit Indah, Johor Bahru, 81200	
 温林小食馆	32512	10160	2	89	1	27 Jalan Bestari 1/2, Johor Bahru, 81300	+60127422588
@@ -937,9 +937,9 @@ Anne's Beauty House	47775	1776	460	88	1	214, Jalan Pekaka 3, Johor Bahru, 81200	
 BLANC Medical Clinic	32415	9429	88	88	1	30G, Jalan Bestari 5/2, Taman Nusa Bestari, Johor Bahru, 79150	+6072892952
 Blackball F and B	25571	9484	2	88	0	No. 67, Jalan Indah 15/2, Taman Bukit Indah, Iskandar Puteri, 81200	+60127739856
 Bukit Indah Residence II	15678	13515	64	88	0	Jalan Indah 7/xx, Iskandar Puteri	
-Camp Kitty JB	39862	16053	142	88	1	24-01 Laman Niaga Sunway, Persiaran Medini 3, Bandar Sunway, Johor Bahru, 79250	+601111631127
+Camp Kitty JB	39862	16053	142	0	0	24-01 Laman Niaga Sunway, Persiaran Medini 3, Bandar Sunway, Johor Bahru, 79250	+601111631127
 DS Saloon	25394	576	111	88	1	89, Jalan NB2 2/2, Iskandar Puteri, 81300	+6075505947
-Danga Bay Country Garden Sea View 碧桂园金海湾海景房	22687	3877	1	88	1	Royal Strand, Persiaran Danga Perdana, Country Garden Danga Bay, Johor Bahru, 80200	+60167211837
+Danga Bay Country Garden Sea View 碧桂园金海湾海景房	22687	3877	1	88	0	Royal Strand, Persiaran Danga Perdana, Country Garden Danga Bay, Johor Bahru, 80200	+60167211837
 Dr Sharifah Women's Clinic, Laparoscopic & Robotic Surgery	9539	50460	188	0	0	3 Jalan Professor Khoo Kay Kim, Petaling Jaya, 46200	+60102888645
 Garden.my Sireh Park	15638	21742	298	88	1	Expo Ground, SIREH PARK, Jalan Nusa Idaman, Nusa Idaman, 79100 Iskandar Puteri, Johor	+60192198968
 Geodis Malaysia Sdn Bhd	4033	59817	244	88	1	Lot 3-01, Medini 7, Jln Medini Sentral 5, Iskandar Puteri, 79250	+6075310269
@@ -948,7 +948,7 @@ Image Jimmy Salon	12282	2387	224	88	1	27 Jalan Jaya Mas 1/1, Skudai, 81300	+6018
 Jag Tech Auto Service	30776	10710	150	88	0	37 & 39, Jalan Indah 16/11, Iskandar Puteri, 81200	+60167400227
 Jenny Nail Lashes n Eyebrows	27710	5760	224	88	1	99, Jalan Indah 1/6, Iskandar Puteri, 81200	+601111991619
 Johor Bahru Country Garden Central Park	46387	17805	27	88	1	Persiaran Harmoni Aliff Utama, Johor Bahru, 81200	+60193134539
-Klinik James - 曾氏医务所	6166	12017	188	88	1	27 Jalan Desa 7, Kulai, 81000	+601154190717
+Klinik James - 曾氏医务所	6166	12017	188	0	0	27 Jalan Desa 7, Kulai, 81000	+601154190717
 Kota Iskandar Nusajaya Johor Bahru	20223	53427	8	88	1	Iskandar Puteri	
 Matrep MotoDrone	42632	16090	134	88	1	9, Jalan Baiduri 1, Johor Bahru, 81200	+60189711129
 Nissan Johor Bahru - Bukit Indah	31795	14656	61	88	1	2 Jalan Persisiran Perling, Johor Bahru, 81200	+60197993332
@@ -1180,7 +1180,7 @@ llaollao Malaysia	28774	9205	659	85	0	Big Lamp- Bukit Indah, 20 Jalan Indah 1, J
 聖濟壇	19006	10965	90	85	1	30 Jalan Indah 9/1, Iskandar Puteri, 79100	+601139446813
 静澜养生馆Serenlan Wellness	31385	9236	42	85	1	34, Jalan Bestari 2/2 Taman Nusa Bestari, Iskandar Puteri, 81200	+60177769919
 飛鳯歌唱中心	20195	10473	98	85	1	17 Jalan Indah 10/1, Iskandar Puteri, 79100	
-AVP Race Development	24740	3301	150	84	1	9 Jalan Ekoperniagaan 1/6, Tebrau, 81100	+60167680000
+AVP Race Development	24740	3301	150	0	0	9 Jalan Ekoperniagaan 1/6, Tebrau, 81100	+60167680000
 Air Jagung Ketagih Johor Bahru	64511	1395	74	84	0	Jalan Padi Emas, Johor Bahru, 81200	
 Anjung Petai Fresh Water Fishing Pond	52940	23303	334	84	1	4412, Jalan Sg Sepanjang, Johor Bahru, 81200	+60127995142
 Bebetots Creative Centre	26339	853	287	84	1	1 Jalan Nusa Bestari 2, Iskandar Puteri, 79150	+601112831176
@@ -1239,7 +1239,7 @@ YingThai DimSum ขนมจีบซาลาเปา	27983	5386	276	84	1	28 J
 Alam Seafood Restaurant Perling 蓝海湾海鲜村	44515	4483	2	83	1	Kampung Sungai Temun, Sungai Danga, Johor Bahru, 81200	+60127581999
 Alden Management	32142	9895	45	83	1	16-01, Jalan Bestari 4/2, Iskandar Puteri, 79150	+6072444082
 Almas Tower Puteri Habour	21885	59031	72	83	0	Persiaran Laksamana, Iskandar Puteri	
-B-Radiant Fitness	12760	7179	443	83	0	63A-02, Laman Niaga Sunway , Persiaran Medini 3 , Sunway Iskandar , Bandar Medini Iskandar , Iskandar Puteri, 79250	
+B-Radiant Fitness	12760	7179	443	0	0	63A-02, Laman Niaga Sunway , Persiaran Medini 3 , Sunway Iskandar , Bandar Medini Iskandar , Iskandar Puteri, 79250	
 BOBO Garage Performance	47587	1988	340	83	0	29 Jalan Pekaka 5, Johor Bahru, 81200	
 Bake With Yen Bukit Indah	32449	9752	135	83	1	33G, Jalan Bestari 4/2, Iskandar Puteri, 79150	+6072075047
 Bank Islam Taman Bukit Indah	28171	8681	355	83	0	1 Jalan Indah 15/2, Iskandar Puteri, 79100	
@@ -1712,7 +1712,7 @@ Llaollao	13067	35014	659	77	0	2, Jalan Eka, Horizon Hills, Iskandar Puteri, 7910
 Lottoshan Carwash	23620	16269	404	77	0	Bukit Indah 2, Nusajaya, Johor Bahru, 79100	
 Lotus Foot Reflexology Sb	26112	9589	172	77	0	No.21 Jalan Indah 15/3, Johor Bahru, 81200	
 M100 Mortgage Consultancy	28910	8111	320	77	0	Suite #02-21, Level 2, Indah Walk 3, Jakan Indah 15, Johor Bahru, 81200	+6072395954
-MAN HONG M&E SDN BHD	34264	15877	227	77	1	175 Jalan Rawa, johor bahru, 81100	+6077536816
+MAN HONG M&E SDN BHD	34264	15877	227	77	0	175 Jalan Rawa, johor bahru, 81100	+6077536816
 MZZM Car wash	23369	21963	404	77	0	23, Jalan Indah 23/4, Taman Bukit Indah, Iskandar Puteri, 79100	
 Macrolink Malaysia 新华联马来西亚	2611	56795	243	77	1	No 2, Persiaran Medini Sentral 2, Iskandar Puteri, 79250	+601139567859
 Macrolink Medini	3174	55975	123	77	0	No 2, Jalan Medini Sentral 2, Nusajaya, 79200	
@@ -2064,7 +2064,7 @@ Yong Heng Auto Services	23074	18805	150	74	1	23, Jalan Indah 22/14, Iskandar Put
 天发榴莲档	39901	15485	13	74	1	44 Jalan Layang 16, Johor Bahru, 81200	+60143895188
 成功茶室	12600	3077	10	74	1	151, Jalan Jaya Mas 1, Iskandar Puteri, 81300	+60146161145
 711 Club 巴黎人	31709	8353	5	73	1	18, Jalan Bestari 7/2, Iskandar Puteri, 81200	+60127994711
-Afiq Suspension Enterprise	42450	5543	150	73	1	NO 32, JALAN EKOPERNIAGAAN 1, TAMAN KOTA MASAI, 81700 JOHOR BAHRU, JOHOR	+60145132163
+Afiq Suspension Enterprise	42450	5543	150	0	0	NO 32, JALAN EKOPERNIAGAAN 1, TAMAN KOTA MASAI, 81700 JOHOR BAHRU, JOHOR	+60145132163
 Al Hafiz Auto Spa	44180	11034	404	73	1	Jln Persisiran Perling 1, Johor Bahru, 81200	+601160773004
 Bahrong Tok Coffee	65200	1121	10	73	1	24/01, Jln Padi Emas 1/7, Johor Bahru, 81200	+60195906764
 Bukit Indah	23745	22056	64	73	0	B6-03, 08, Jalan Indah 23/1, Iskandar Puteri, 81200	+60127413277
@@ -2118,7 +2118,7 @@ Arrayyan Travel Services	63977	943	8	72	1	Uda Business Centre, 30, Jln Padi Emas
 Awie Carro - Certified Quality Used Car	65091	3015	61	72	1	195 Jalan Skudai, Johor Bahru, 81200	+60167722244
 B&C Express Nusa Sentral	659	18130	244	72	1	188 Jalan Sentral 1, Iskandar Puteri, 79100	+60179932600
 Bahagian Penganjuran Sukan, Belia dan Sukarelawan, Pejabat Setiausaha Kerajaan Johor	6872	49335	6	72	0	Nusajaya Centre, Persiaran Ledang Heights, Iskandar Puteri, 79200	+6075099577
-Bob The Builder	25446	57637	271	72	0	Little Big Hearts International PRE School, 2924 Jalan Merbau 3, Kulai, 81000	
+Bob The Builder	25446	57637	271	0	0	Little Big Hearts International PRE School, 2924 Jalan Merbau 3, Kulai, 81000	
 Bougainvillea Precinct, Nusa Idaman	9557	14780	80	72	0	Bougainvillea Percint 2 Nusa Idaman Iskandar Puteri	
 Castle Kindergarten - The 1st castle-style kindergarten in Malaysia <城堡幼儿园>	17857	19840	106	72	1	Jalan Indah 28/6 Taman Bukit Indah JB., Iskandar Puteri, 79100	+60127880204
 Crystal Villa Bandar Selesa Jaya	28347	9454	80	72	0	B-04-19, Iskandar Puteri	
@@ -2171,12 +2171,12 @@ HI Pharmacy	18090	463	181	71	1	NO 03-G, JALAN BESTARI 6/2 , TAMAN NUSA BESTARI, 
 Jakel Karpet	63596	1164	338	71	0	21, Jln Padi Emas 1/3, Johor Bahru, 81200	+6072440687
 Land of Adventure	4046	49696	271	71	1	Persiaran Medini 3, Iskandar Puteri, 79100	+6075978888
 Lwinwoo Restaurant	28563	9526	32	71	1	2 Jalan Indah 15/1, Iskandar Puteri, 79100	+60112076653
-MC Recipe	7144	28	2	71	0	Sai Cuisine Indian Stall, 69 Jalan Mutiara Emas 5/1, Tebrau, 81100	
+MC Recipe	7144	28	2	0	0	Sai Cuisine Indian Stall, 69 Jalan Mutiara Emas 5/1, Tebrau, 81100	
 Mahkota Park Nusajaya Johor	11025	51895	27	71	0	Iskandar Puteri	
 Mgold Hair Make Up Studio	27784	8003	224	71	1	2, C02-05 jalan indah15/2, Taman, Iskandar Puteri, 79100	+60127312886
 Mydini Central Park	2611	48872	243	71	1	Jalan Medini Sentral 5, Iskandar Puteri, 79250	+60197279918
-Perodua SAM Sales	9056	11066	61	71	0	Persiaran Afiat, Taman Kesihatan Afiat, 79250 Iskandar Puteri, 81300	+60107661003
-Restoran Al Mazhar	41398	15946	16	71	1	GF, Jalan 1/1,Taman Sri Dagang,Selangor, Johor Bahru, 42700	+60108071786
+Perodua SAM Sales	9056	11066	61	0	0	Persiaran Afiat, Taman Kesihatan Afiat, 79250 Iskandar Puteri, 81300	+60107661003
+Restoran Al Mazhar	41398	15946	16	0	0	GF, Jalan 1/1,Taman Sri Dagang,Selangor, Johor Bahru, 42700	+60108071786
 Restoran Seafood Watiey Ramliey/Watiey Ramliey Seafood Selera Pantai Timur	39976	12975	95	71	1	10 Jalan Panglin 1, Johor Bahru, 81200	+60139597423
 S&Y TCM Treatment Centre	27534	8255	281	71	1	C01-11, sky tree apartment, Iskandar Puteri, 79100	+60187810668
 SPS Fashion & Music Instrument	42257	7442	25	71	1	256, Jalan Simbang, Johor Bahru, 81200	+60167160261
@@ -2222,7 +2222,7 @@ KOPI PABLO Perling	46216	8402	10	70	0	Jalan undan 15, Johor Bahru, 81200
 KTN Construction Sdn. Bhd.	29781	5714	227	70	1	45a, Jalan Indah 1/1, Iskandar Puteri, 81200	+6072376845
 Kampung Parit Perpat, Rengit	63840	4545	64	70	0	Kampung Parit Perpat, Rengit, Batu Pahat	
 Kezo Salon	38075	15532	110	70	1	No. 112, Jalan Layang 16, Taman Perling, Johor Bahru, 81200	+6072419099
-MSouth Marketing	31886	7236	6	70	0	2 Jalan Ekoperniagaan 1, Tebrau, 81100	
+MSouth Marketing	31886	7236	6	0	0	2 Jalan Ekoperniagaan 1, Tebrau, 81100	
 Majlis Keselamatan Negara Negeri Johor	20645	56001	133	70	1	Aras 2, Bangunan Dato’ Mohamad Ibrahim Munsyi, Kota Iskandar, 79605 Nusajaya, Johor, Iskandar Puteri, 79100	+6072908012
 Mr Bakar Empire	44344	10779	28	70	0	Zeus Business Park, Jalan Tun Abdul Razak (Susur 4), Ulu Air Molek, 80200 Johor Bahru, Johor Darul Ta'zim	+60147205966
 OrangeFix Mobile Repair	1035	18226	53	70	1	Jalan sentral 23 Taman Nusa Sentral Iskandar Puteri, 79100	+601173432695
@@ -2236,10 +2236,10 @@ Rouge Puteri Harbour	25355	57553	199	70	0	G-01A & G-02A, Ground Floor, Puteri Ha
 Rumah Berhala Ang Siang Keng	14950	7871	257	70	0	2, Jalan Indah 5/14, Iskandar Puteri, 81200	
 Sekolah Agama Bandar Selesa Jaya	8709	4872	52	70	1	Jalan Silat Gayong 1, Iskandar Puteri, 81300	
 Siam Legend Thai Massage at Bt Indah	30657	6211	23	70	0	73 Jalan Bestari 12/2, Johor Bahru, 81300	
-Skinture Aesthetic Skincare	29997	5543	224	70	1	Skinture Aesthetic Skincare No37, Jalan 7/7C, Seksyen 7, Bandar Baru Bangi, Iskandar Puteri, 43650	+601151391169
+Skinture Aesthetic Skincare	29997	5543	224	0	0	Skinture Aesthetic Skincare No37, Jalan 7/7C, Seksyen 7, Bandar Baru Bangi, Iskandar Puteri, 43650	+601151391169
 Style Creations Studio and Academy	32119	8935	214	70	1	33G, Jalan Bestari 6/2, Iskandar Puteri, 79150	+60132827828
 TES Hair Salon	20542	12487	224	70	1	18 Persiaran Medini Sentral 1, Iskandar Puteri, 79250	+60177130919
-Tadika Suria Senyum	23295	40960	50	70	1	2, Jalan Balau 11, Taman Rinting, 81750\n\nMasai, Johor, Iskandar Puteri	+60104081018
+Tadika Suria Senyum	23295	40960	50	0	0	2, Jalan Balau 11, Taman Rinting, 81750\n\nMasai, Johor, Iskandar Puteri	+60104081018
 The Bonfire Hobby Shop	29337	7753	559	70	1	05-09, level 5, Wisma SP Setia, Jalan Indah 15, Iskandar Puteri, 81200	+601154322509
 The DASON NEXUS	28836	8748	243	70	1	THE DASON NEXUS, Jalan Indah 15/2, Bukit Indah, Johor Bahru, 79100	+6072305000
 The Spectacle Shop	273	18450	258	70	1	144, Jln Sentral 1, Iskandar Puteri, 79100	+6075102419
@@ -2381,7 +2381,7 @@ Homestay Raudhatul Jannah	9437	17743	1	66	0	Presinct 5, Taman Nusa Idaman, Iskan
 Hua Yang Xuan 华阳轩	32438	8884	6	66	0	52g Jalan Bestari 3/2, Johor Bahru, 81300	+601111952899
 JSY Homestay	40169	16045	1	66	0	Jalan Rawa 6, Taman Perling, Johor Bahru, 81300	+60197534868
 JSY Office	31886	7236	243	66	0	41 Jalan Bestari 8/2, Johor Bahru, 81300	+60197534868
-L'is Aesthetics	31703	9102	1115	66	0	2 Persiaran Medini Sentral 6, Iskandar Puteri, 79250	+60179482866
+L'is Aesthetics	31703	9102	1115	0	0	2 Persiaran Medini Sentral 6, Iskandar Puteri, 79250	+60179482866
 Lagenda	64000	353	25	66	0	27, Jln Padi Emas 1/5, Johor Bahru, 81200	+60177341214
 Linear Park	24154	59448	27	66	0	Iskandar Puteri, 79100	
 London Weight Management	24570	10058	110	66	0	AEON Bukit Indah Shopping Centre, No.F26, 1st Floor, 8, Jalan Indah 15/2, Bukit Indah, Iskandar Puteri, 81200	+6072391234
@@ -2395,7 +2395,7 @@ Polyclinic My Family	16463	26947	188	66	0	33, Jalan Hijauan 3, Iskandar Puteri, 
 Rock Paper Hair & Beauty Salon	1615	18493	111	66	0	49A, Jln Sentral 24, Iskandar Puteri, 79100	+601121542377
 SS Family Kitchen	34145	3633	16	66	0	23 Jalan Uda Utama 6/3, Johor Bahru, 81200	+60197716220
 Selesa Jaya Motor	11946	4046	150	66	0	27, Jalan Silat Lincah 6, Iskandar Puteri, 81300	+60127571144
-Seven town	46387	17333	2	66	0	No.121,JALAN UTAMA 4,TAMAN UTAMA 81500 PEKAN NENAS JOHOR, Johor Bahru	+601125551116
+Seven town	46387	17333	2	0	0	No.121,JALAN UTAMA 4,TAMAN UTAMA 81500 PEKAN NENAS JOHOR, Johor Bahru	+601125551116
 Singgora Wellness jb	63738	567	6	66	0	37 Jalan Padi Emas 1/5, Johor Bahru, 81200	+601137464432
 Sunshine Clean Laundry	44965	9765	100	66	0	21, Jln Undan 15, Johor Bahru, 81200	+60127137666
 Synapse Innovation Sdn. Bhd.	12254	50640	426	66	0	7 Jalan Medini Timur 6, Iskandar Puteri, 79250	
@@ -2581,7 +2581,7 @@ Skinwork Aesthetics	64091	207	23	61	0	19-01, Jalan Padi Emas 1/5 Uda Business Ce
 Skudai Mandarin Toastmasters club 士姑来讲演会	30048	5848	287	61	0	52a Jalan Indah 1, Iskandar Puteri, 79150	+60147738340
 Tadika Xaris Perling	40926	13493	106	61	0	1, Jalan Layang, Johor Bahru, 81200	+60177132228
 Tooplates Cafe	63931	413	28	61	0	29 Jalan Padi Emas 1/5, Johor Bahru, 81200	+60127720631
-X Chalet Sunway Iskandar	27358	12368	70	61	0	2 Jalan Medini Timur 7, Iskandar Puteri, 79250	+60199088787
+X Chalet Sunway Iskandar	27358	12368	70	0	0	2 Jalan Medini Timur 7, Iskandar Puteri, 79250	+60199088787
 Yasmin Homestay Johor Bahru	35493	2850	70	61	0	25 Jalan Uda Utama 6/8, Johor Bahru, 81200	+60177117539
 ZS Kitchen Western Food	13494	14277	10	61	0	Jalan Susur Idaman, Iskandar Puteri, 79100	+60187632292
 创世纪 KTV	12071	20983	249	61	0	24 Jalan Idaman 7/1, Iskandar Puteri, 79100	+60146136622
@@ -2640,7 +2640,7 @@ Zacbrow Beauty Studio	44868	9324	224	60	0	4 Jalan Undan 16, Johor Bahru, 81200	+
 A&W Malaysia - Official	24394	6552	32	59	0	Big Lamp- Bukit Indah, 20 Jalan Indah 1, Johor Bahru, 81200	+6072391976
 Adra Homestay, Taman Perling	35458	16336	1	59	0	Taman perling, Johor Bahru, 81200	+60127700272
 Akshara Beauty Care	24866	185	224	59	0	113a, Jalan NB2 2/2, Iskandar Puteri, 81300	+60129331514
-AmazonNet Smart Home	31841	10099	452	59	0	NO 9, Bandar Jaya Putra, Jalan Jaya Putra 7/3, Mukim Tebrau, 81100 Johor Bahru, Johor Darul Ta'zim	+60166422119
+AmazonNet Smart Home	31841	10099	452	0	0	NO 9, Bandar Jaya Putra, Jalan Jaya Putra 7/3, Mukim Tebrau, 81100 Johor Bahru, Johor Darul Ta'zim	+60166422119
 Appatha curry house	31624	9092	2	59	0	11G Jalan Bestari 6/2, Johor Bahru, 79150	+601135582282
 Belief Group - Gplex Realty JB	45420	9861	243	59	0	14 Jalan Undan, Johor Bahru, 81200	+60183969393
 Cuztoms Car Audio and Accessories	31004	9855	87	59	0	5, Jalan Indah 16/12, Iskandar Puteri, 81200	+6072321806
@@ -2704,7 +2704,7 @@ Coway Iskandar Putri	22601	52224	12	58	0	Emerald Bay Sales Gallery, No. 6, Persi
 Diy Hardware 51 Shop	23444	16683	71	58	0	23, Jalan Indah 22/2, Iskandar Puteri, 79100	+60128655643
 Everpro Enterprise Sdn Bhd	23159	18981	558	58	0	29, Jalan Indah 22/14, Iskandar Puteri, 81200	+6072340898
 Fair Factor Beauty Centre	32079	9031	224	58	0	Jalan Bestari 6/2, Iskandar Puteri, 81300	+60127246889
-Fusan Herbs	13101	14568	188	58	0	1 Jalan Kelapa Sawit 2, Kulai, 81030	+60167090611
+Fusan Herbs	13101	14568	188	0	0	1 Jalan Kelapa Sawit 2, Kulai, 81030	+60167090611
 Gun Chambers Advocates & Solicitors	28768	9257	342	58	0	5A, Jalan Indah 15/2, Iskandar Puteri, 81200	+6072442515
 IOM e-Abacus	30242	6178	287	58	0	66, Jalan Indah 1, Iskandar Puteri, 81200	+6072357310
 JAC's Optometry	24336	9188	258	58	0	Lot F37, First Floor, Aeon Bukit Indah Shopping Centre, 8, Jalan Indah 15/2, Iskandar Puteri, 79100	+60123217020
@@ -2864,7 +2864,7 @@ Emimi Secret Wellness and Care	28756	9297	188	54	0	9A, Jalan Indah 15/2, Iskanda
 Eyza Avenys JB	46819	3357	239	54	0	Optik Angsana, 17 Jalan Skudai, Johor Bahru, 81200	+60137550150
 Fajar Car Rental	39532	15525	107	54	0	58, Jalan Layang 16, Johor Bahru, 81200	+60105371569
 Kannaa's Bamboo Masala Briyani JOHOR	30372	4669	2	54	0	NO 65-02 Jalan Bestari 12/12 Taman nusa Bestari  81300,Skudai Johor, Johor Bahru	+60122224445
-Koey Beauty	46534	17320	224	54	0	No 41-1, Jalan Permata 4, Pusat Perdagangan Pekan Nanas, 81500 Pekan Nenas, Johor	+60179933998
+Koey Beauty	46534	17320	224	0	0	No 41-1, Jalan Permata 4, Pusat Perdagangan Pekan Nanas, 81500 Pekan Nenas, Johor	+60179933998
 Kuey Teow Kerang Al-Fatih	47274	75	74	54	0	Jalan Pekaka 3, Johor Bahru, 81200	+60197004707
 Luckynine	31459	9181	53	54	0	F57, FIRST FLOOR AEON MALL KULAI, BANDAR INDAHPURA, 81000	+6076607338
 M 39 Kolej Tun Dr Ismail UTM	19029	7446	56	0	0	Iskandar Puteri	
@@ -2885,7 +2885,7 @@ The Sand Vilage	54027	880	291	54	0	68 Jalan Sukun, Johor Bahru, 81200	+601956568
 UBG Technology sdn bhd	32551	10184	72	54	0	33, Jalan Bestari 1/2, Iskandar Puteri, 81200	+60143241314
 Wainscoting Johor	35197	1559	187	54	0	35, Jalan Uda Utama 6, Johor Bahru, 81200	+601165210887
 Winner Eight Snooker Center	20958	18748	308	54	0	2A, Jalan Indah 25/16, Iskandar Puteri, 81200	+60187722023
-Wonky Foods 旺奇新鲜蔬果盒-新山包送	26623	59904	2	54	0	21 Jalan Impian Emas 3, Skudai, 81300	+60127733161
+Wonky Foods 旺奇新鲜蔬果盒-新山包送	26623	59904	2	0	0	21 Jalan Impian Emas 3, Skudai, 81300	+60127733161
 XinHao Auto	30753	10395	150	54	0	25, Jalan Indah 16/11, Iskandar Puteri, 81200	+601111919863
 nail season beauty	3026	18695	214	54	0	107，jalan sentral 24, Taman Nusa sentral iskandar puteri, 79100	+60179528507
 万鼎集团 Wan Ding Group	7053	1485	135	54	0	B-G-09 Villa Krystal,Jalan Silat Lincah,81300 Skudai,Johor	+60165688508
@@ -2945,7 +2945,7 @@ Eleeds Beauty	44919	9794	224	52	0	19, Jln Undan 15, Johor Bahru, 81200	+60167220
 Farmhouse Chicken Rice	44060	9018	2	52	0	No. 223, Jalan Simbang, Johor Bahru, 81200	+6072305023
 Greenland Natural Health Food	43667	8689	304	52	0	203, Jalan Simbang, Johor Bahru, 81200	+60127310399
 Gwen Chin - Iskandar Realtor	31175	10993	485	52	0	45a Jalan Indah 16/12, Iskandar Puteri, 79100	+60137806660
-Kamizi Perodua Sales	16822	3200	61	52	0	4 Jalan Bestari 2, Skudai, 81300	+60127126868
+Kamizi Perodua Sales	16822	3200	61	0	0	4 Jalan Bestari 2, Skudai, 81300	+60127126868
 Kg Tuah Jaya	41130	12159	64	52	0	Jln Persisiran Perling 1, Johor Bahru, 81200	
 Klobbers Klothing - Relocated	64193	434	323	52	0	20 Jalan Padi Emas 1/5, Johor Bahru, 81200	+60177460064
 Lady Kim Korean Salon	28427	8757	177	52	0	Jalan Indah 15, Iskandar Puteri, 81200	+60197915199

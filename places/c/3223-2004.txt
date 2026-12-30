@@ -131,7 +131,7 @@ Kosma Boutique Hotel	47388	37145	1	99	1	A - 73, Jalan Teluk Sisek, Kuantan, 2505
 Kosma Business Hotel	41970	36113	1	99	0	B-12, Kuantan Perdana,, Jalan Tun Ismail 1/1, 25000	+6095124477
 Kuantan Beserah Budget Hotel	57509	23164	1	99	0	A631, A631, Jalan Beserah, Kuantan, 25300	+60103809628
 Kuantan Centre Point	38530	43546	92	99	1	Jalan Haji Abdul Rahman, Kuantan, 25000	+6095183000
-Kuantan Medical Centre	20935	26154	275	99	0	No. 1, Jalan Tun Ismail 9, Kuantan, 25000	+6095142828
+Kuantan Medical Centre	20935	26154	275	0	0	No. 1, Jalan Tun Ismail 9, Kuantan, 25000	+6095142828
 Kuantan Pickers & Kedai Kopi	42632	43462	28	99	0	22, Jalan Besar, Kuantan, 25000	+60148241102
 Kula Cakes	41426	44585	28	99	0	96, Jalan Besar, Kuantan, 25000	+60179711396
 Kulliyyah of Pharmacy	25554	15369	63	99	1	Jalan Sultan Ahmad Shah, Kuantan, 25200	+6095716400
@@ -184,7 +184,7 @@ Pasar besar kuantan	38717	39368	13	99	0	NO 21, GERAI PELBAGAI DALAM PASAR BESAR,
 Pasaraya 96	37688	39915	360	99	1	B92,B94, B96, Jalan Sultan Al Abdullah, Kuantan, 25000	+60143373166
 Perbadanan Perpustakaan Awam Negeri Pahang	37011	50787	137	99	0	Jalan Kemunting, Kuantan, 25100	+6095163411
 Perkeso	37597	45005	133	99	1	Wisma Perkeso, Jalan Mat Kilau, 25000 Kuantan, Pahang, 25100	+6095658000
-Perodua Sales	32255	51524	61	99	0	E-1420, Jalan Dato' Wong Ah Jang, Kuantan, 25100	+60139869987
+Perodua Sales	32255	51524	61	0	0	E-1420, Jalan Dato' Wong Ah Jang, Kuantan, 25100	+60139869987
 Perodua Service Centre	11673	37902	150	99	0	No. 23, Jalan IM 3/1, Kuantan, 25200	+6095721650
 Pizza Hut	41489	34870	47	99	0	Level 1-13, 13A, Kuantan City Mall, 1, Jalan Putra Square 6, 25300	+601300882525
 Pizza Hut	52150	26558	47	99	0	No. A6614, Ground Floor, Jalan Beserah, Kuantan, 25300	+601300882525
@@ -1550,7 +1550,7 @@ Beacon Oncology Clinic - Kuantan	38143	42063	188	91	1	11 Jalan Dato Wong Ah Jang
 Berjaya Frozen Food Mart	4187	62686	311	91	1	B36, Lor Sungai Isap Jaya 1, Kuantan, 25150	+60129886553
 C'est La Vie Nail & Beauty Centre	48844	29527	224	91	1	B-18, First Floor, Lorong Seri Kuantan 81, 25250	+60129736613
 Cakoi Corner	60233	19819	28	91	1	Kuantan	+60129603695
-Caltex Gebeng	30646	50175	41	91	1	Lot PT 9127, Kawasan Perindustrian Gebeng, Sungai Karang, 25300	+6095838786
+Caltex Gebeng	30646	50175	41	91	0	Lot PT 9127, Kawasan Perindustrian Gebeng, Sungai Karang, 25300	+6095838786
 Carat Garage and Autopart	37614	42766	87	91	1	47, G/F, Jalan Dato' Wong Ah Jang, Kuantan, 25000	+60133258505
 Castrol Auto Service Germar Garage (Kuantan) Sdn Bhd	47866	12686	189	91	1	No 5 Lot PT 6415, Kawasan Perindustrian Semambu, Kuantan, 25350	+60169220875
 Clf Trading Sdn. Bhd	12521	38166	72	91	1	Kuantan, 25200	+6095732888
@@ -1572,7 +1572,7 @@ Gadgets World 666	40601	35175	53	91	1	10, Jalan Putra Square 3, Kuantan, 25300	+
 Gelora Point	59386	40766	2	91	1	Taman Gelora, Kuantan, 26060	+60132664345
 Gerai Mee Goreng Pokok Cherry	39207	42421	60	91	1	Jalan Sultan Al Abdullah, Kuantan, 25200	+60169303143
 Gigamate	3584	25786	262	91	1	7 & 9, Jalan IM 14/6, Kuantan, 25200	+60148131777
-Gloria Jean's Coffees	20633	26235	10	91	1	University Utara Malaysia, Kedah, Changlun, Kuantan, 62250	+6049241871
+Gloria Jean's Coffees	20633	26235	10	91	0	University Utara Malaysia, Kedah, Changlun, Kuantan, 62250	+6049241871
 Gobang Maju Patin Tempoyak	45841	37887	2	91	1	Jalan Gambut, Kuantan, 25000	
 Hari-Hari Jalan Lim Hoe Lek	40271	32412	239	91	1	A-3 (Ground Floor) & A, 5, Jalan Dato Lim Hoe Lek, Kuantan, 25200	+6095132595
 Hena	41414	34841	310	91	1	Hena Apparel, Kuantan, Kuantan City Mall, Level 1-02, 1, Jalan Putra Square 6, 25300	
@@ -1602,7 +1602,7 @@ Kolej Yayasan Pahang Official	19324	14022	450	91	0	Kolej Yayasan Pahang Taman Ge
 Kuantan Arms Sdn Bhd	39588	31224	914	91	1	B-14, Ground Floor, Lrg Dato' Lim Hoe Lek, Kuantan, 25200	+6095136786
 Kuantan Printshop	43878	36870	222	91	1	1.79, Tingkat 1, Berjaya Megamall, Jalan Tun Ismail, Kuantan, 25000	+60182980191
 Kuantan Toys & Collectible (ECCTF BASE)	38724	34070	356	91	1	No. B 112, Tingkat, 1, Jalan Bukit Sekilau, Kuantan, 25200	+60199893059
-L Double U Technology Resources	27431	53123	489	91	1	Kuantan, 27030	+60169210121
+L Double U Technology Resources	27431	53123	489	91	0	Kuantan, 27030	+60169210121
 LIVA HOME	42370	24605	71	91	1	146 Jalan Haji Ahmad, Kuantan, 25300	+60129883699
 LKPP Negeri Pahang , Kuantan , Pahang	42257	39965	133	91	1	LKPP Negeri, Kuantan	
 Laila’S Deli Kuantan	43536	43007	28	91	1	1, GF, Jalan Besar, Kuantan, 25000	+60133695753
@@ -1671,7 +1671,7 @@ Tanoshii	55261	29814	28	91	1	Lorong Alor Akar 16, Kuantan	+60179350800
 The 11th	42513	42847	5	91	1	133 Jalan Haji Abdul Aziz, Kuantan, 25000	+60129519912
 The 9th	42723	35569	5	91	1	Kuantan, 25000	+601116126022
 The Coffee Bean & Tea Leaf	41972	35323	10	91	0	Lot GF-19 & 19-AL, Ground Floor, Kuantan City Mall, Jalan Putra Square 6/1, Putra Square Kuantan, 25300	+6095316692
-The Koffeetalk Cafe	23466	27986	267	91	1	B-136, Lorong 8/33, Kuantan, 25000	+60137226390
+The Koffeetalk Cafe	23466	27986	267	0	0	B-136, Lorong 8/33, Kuantan, 25000	+60137226390
 Tunas Manja	48253	50593	135	91	1	Kuantan, 25200	+6095730309
 UB Cut Saloon	55040	29911	224	91	1	A4466, First Floor, Lorong Kubang Buaya 15, Kuantan, 25250	+60199836533
 UB LOUNGE	44510	33071	5	91	1	B8 &, B10, Jalan Haji Ahmad 2, Kuantan, 25300	+60102283911
@@ -1703,7 +1703,7 @@ Amway Shop@Kuantan	49470	19026	135	90	1	255 Jalan Air Putih, Kuantan, 25300	+609
 An Pro Auto Kuantan	49453	18545	61	90	1	Lot 897, Jalan Air Putih, Kuantan, 25300	+60179191937
 Armthebeast fighter gym	49732	47960	49	90	1	B2 & b4 , 1st floor, Armthebeast fighter gym, Jln Tanjung Lumpur 7, Kuantan, 26060	+601161059780
 Atas by 1940	42866	43346	203	90	0	Level 1, 39, Jalan Besar, Kuantan, 25000	
-BS Freshmart Peramu	34685	61136	13	90	1	NO.11, 12, 13, 14, 15, JALAN SERI DAGANGAN PERAMU 1, SERI DAGANGAN PERAMU,26600 PEKAN,PAHANG DARUL MAKMUR., Kuantan	+6094252007
+BS Freshmart Peramu	34685	61136	13	90	0	NO.11, 12, 13, 14, 15, JALAN SERI DAGANGAN PERAMU 1, SERI DAGANGAN PERAMU,26600 PEKAN,PAHANG DARUL MAKMUR., Kuantan	+6094252007
 Beekidz Montessori	14780	34007	106	90	1	18 Jalan Im 3, Kuantan, 25200	+601126986981
 Best Selected Auto Sdn. Bhd.	55944	23630	61	90	1	ALLIANCE BANK, 400 Jalan Beserah, Kuantan, 25300	+60199171005
 Brother's Vape	4306	62695	286	90	1	32 Lorong Sungai Isap Jaya 1, Kuantan, 25150	+60124772652
@@ -1909,7 +1909,7 @@ Surau Kg Darat Makbar	34901	41729	36	89	1	Kuantan, 25100
 Taman suria perdana	4249	62009	13	89	1	sungai isap jaya, Kuantan, 25150	+60179846822
 Teluk Cempedak by The LiliZ - Three-Bedroom Apartment	61628	23817	70	89	1	Kuantan	
 Tepak Sireh House	54568	32981	302	89	1	7388 Lorong Kubang Buaya 20, Kuantan, 25250	+60139599171
-Texas Chicken Malaysia	1609	64744	32	89	1	Bangunan Lama MPK, Majilis Bandaraya Kuantan, Jalan Tanah Putih, 25100	+6092608928
+Texas Chicken Malaysia	1609	64744	32	89	0	Bangunan Lama MPK, Majilis Bandaraya Kuantan, Jalan Tanah Putih, 25100	+6092608928
 The Radiance at Indera Mahkota	3618	34949	1	89	1	Indera Mahkota, Kuantan, 25200	+6095661011
 Tkt 6c Hospital Ktn	36693	47576	275	89	1	Kuantan	
 Top Lighting Concept Sdn Bhd | Kuantan	44635	40195	38	89	1	A-495, Taman Impiana, Jalan Beserah, Kuantan, 25000	+6095667409
@@ -1955,7 +1955,7 @@ Cherita ROOMS by Eastville Prestige	49965	48032	1	88	1	No. 12, Jalan Tanjung Lum
 Cindolamin - Catering Cendol Kuantan	6206	31646	28	88	1	Kuantan, 25200	+60145012196
 Complete Fitness	57719	22983	49	88	1	A643, Tingkat 2, Jalan Beserah, 25300, Kuantan, Pahang, Jalan Beserah, 25250	+6095055211
 Cosmos Integrity Engineering	22977	21144	45	88	1	Lot D1, No B32, Jalan IM 7/2, Kuantan, 25200	+6095729252
-Coway Kuantan - Authorized Agent Ekin	15092	32811	12	88	1	3 Lorong Im 2/6, Kuantan, 25200	+60179000811
+Coway Kuantan - Authorized Agent Ekin	15092	32811	12	0	0	3 Lorong Im 2/6, Kuantan, 25200	+60179000811
 D'wan family sungai isap 2	5507	60309	2	88	1	4 Jalan Sungai Isap 3, Kuantan, 25150	
 Dewan Undangan Negeri Pahang	41630	40810	133	88	1	Kuantan	
 Dinella Western Foods PAGE	34594	43542	76	88	1	421a Jalan Kampung Tengah, Kuantan, 25100	+60179765759
@@ -2078,7 +2078,7 @@ Zero Healthcare Kuantan	40306	35897	360	88	1	Malay Town, 31 & 33 Ground Floor, J
 豪美味小吃 Hou Mei Ve	43235	32824	11	88	1	29 Lorong Seri Kuantan 57, 25250	+60179789881
 金记 Kim Kee Food Court	53475	26805	2	88	1	A-3021&A, 700, Lorong Alor Akar 43, Kuantan, 25250	+60169628385
 APT Sales and Service	43867	36160	53	87	1	Lot 2.68 & 2.69, Berjaya Megamall, Sri Dagangan, Jalan Tun ismaill, Kuantan, 25000, Kuantan, Pahang	+6095081128
-Adib Runner Motorparts	45841	16902	417	87	1	6 Lorong Tun Ismail 1, Kuantan, 25000	+60124912817
+Adib Runner Motorparts	45841	16902	417	0	0	6 Lorong Tun Ismail 1, Kuantan, 25000	+60124912817
 Apa cafe	56115	23954	28	87	1	A5492, Ground floor, Jalan Beserah, Kuantan, 25300	+6095606207
 Arked Sri Kemunting Foodcourt	32164	52413	2	87	0	Jalan Industri Tanah Putih Baru, Kuantan, 25100	
 Arked sentral teruntum	40292	45277	13	87	1	Kuantan	
@@ -2125,7 +2125,7 @@ Kj Gallery Sdn Bhd	41722	34658	92	87	1	East Coast Mall\nL03-08, Level 3, Jalan P
 Klinik Ivorymedic 24Jam	13988	60708	34	87	1	A3 & A5, Jalan Kurnia Jaya 3, Kuantan, 25150	+601157549235
 Kompleks Akuatik MBK Wisma Belia	7708	28467	217	87	0	Kolam Renang Wisma Belia, Pah ang, Kuantan, 25200	+6095121555
 Kopitiam Alysa Elena	35094	45457	10	87	1	Kuantan, 25200	+60129492323
-Kuantan Seafood	33536	47906	95	87	1	112 Jalan Wong Ah Jang, Kuantan, 25250	+601117834187
+Kuantan Seafood	33536	47906	95	87	0	112 Jalan Wong Ah Jang, Kuantan, 25250	+601117834187
 Kuantan Turbo & Auto Servis	59648	20157	150	87	1	Kuantan, 25050	+60169622122
 Laman Menara Kuantan 188	41329	45121	27	87	1	Laman Menara Kuantan, 188, Jalan Besar, 25000	
 Lian Hup Motor Sdn Bhd	40522	43948	150	87	1	Wisma Belia, Jalan Sultan Abdullah, 1 Persiaran Sultan Abu Bakar, Kuantan, 25200	+6095132078
@@ -2166,7 +2166,7 @@ Sekolah Kebangsaan Sungai Isap Murni	10279	55754	50	87	0	SK SUNGAI ISAP MURNI, P
 SemambuStay by The LiliZ	48895	10761	80	87	1	13, Lorong Semambu Baru 48, Kuantan, 25350	
 Simply Sim Foodcourt	48372	29370	147	87	1	Ground Floor, A29, Lorong Seri Kuantan 81, 25250	+60169332211
 Sin Sian • 新鲜饭店	44049	39084	11	87	1	Ground Floor, B18, Jalan Gambut 1, Kuantan, 25000	+60126360069
-Sofia-Toyota Sales Advisor Kuantan	40271	5436	61	87	1	33025 Jalan Industri Semambu 11, Kuantan, 25350	+60132786724
+Sofia-Toyota Sales Advisor Kuantan	40271	5436	61	0	0	33025 Jalan Industri Semambu 11, Kuantan, 25350	+60132786724
 Special Audio Car Accessories	47365	29475	87	87	1	A1930, Tingkat Bawah, 45, Jalan Seri Kuantan, 25250	+60169324198
 Sri Sithi Vinayagar Temple	36556	38156	264	87	0	Kuantan	
 Subafrozenfoods	44504	18417	31	87	1	75 Jalan Haji Ahmad, Kuantan, 25300	+6095144377
@@ -2270,7 +2270,7 @@ Muzium Sungai Lembing Kuantan	13630	17229	29	86	1	muzium sungai lembing, Hulu Ku
 NA Nasi Ayam	14540	30861	152	86	1	A-01, Lorong IM 5/2, Kuantan, 25200	+60169145684
 Nail Makeup Eyelash Extension	43952	34845	96	86	1	Kuantan, 25000	+60178683098
 Nasi Lemak Ayam Gebu	42342	37167	44	86	1	Kuantan, 25000	+601133334300
-Nissan Service Centre	7304	25270	150	86	1	Kuantan, 21080	+6099583838
+Nissan Service Centre	7304	25270	150	86	0	Kuantan, 21080	+6099583838
 Noise Syndicate	38649	34365	362	86	1	1 Jalan Bukit Sekilau, Kuantan, 25214	+601161000212
 OK Optical ECM	41437	33760	135	86	1	41 Jalan Putra Square 3, Kuantan, 25214	+6095609919
 Pejabat PTPTN Cawangan UTC Pahang	39361	38022	133	86	0	Pusat Transformasi Bandar , Bangunan UTC Pahang, No. 2-20, Jalan Stadium, Kuantan, 25200	+6095124119
@@ -2384,7 +2384,7 @@ Kuantan Polytechnic - Polisas	44697	16654	56	85	0	Politeknik Sultan Haji Ahmad S
 Kuari Bukit Bekelah Sdn Bhd	54823	33136	1253	85	1	A-7380, Jalan Kubang Buaya, Kuantan, 25250	+6095677732
 LOCH Cafe.	3976	26115	28	85	1	12 Jalan Indera Mahkota 14/7, Kuantan, 25200	+60162114264
 Laminate Flooring Kuantan	4789	25245	338	85	1	No27, Jalan IM 14/7, Kuantan, 25200	+60102204330
-Latihan Industri Universiti Malaysia Pahang	47092	36345	56	85	1	UNIT LATIHAN INDUSTRI, PUSAT PEMBANGUNAN & PENEMPATAN KERJAYA, UNIVERSITI MALAYSIA PAHANG, LEBUHRAYA TUN RAZAK 26300 Kuantan, Malaysia	+6094315023
+Latihan Industri Universiti Malaysia Pahang	47092	36345	56	85	0	UNIT LATIHAN INDUSTRI, PUSAT PEMBANGUNAN & PENEMPATAN KERJAYA, UNIVERSITI MALAYSIA PAHANG, LEBUHRAYA TUN RAZAK 26300 Kuantan, Malaysia	+6094315023
 Le Lodge Camp House by Le Lodge	50255	24144	6	85	0	no 1 lorong air putih 97, kuantan, 25300	+60129533751
 Llt Group Sdn Bhd	63664	29059	72	85	1	9 Lorong Pelindung 58, Kuantan, 25050	+6095680030
 MISEE Korean	49106	29445	25	85	1	A-13, Ground Floor, Star city II, Jalan Sri Kuantan 80, 25300	+60129594823
@@ -2452,7 +2452,7 @@ Western Union	41477	43761	94	85	1	No 23 Jalan Mahkota, Kuantan, 25000	+609516211
 Yayasan Kebajikan At-Tibyan	5557	31100	72	85	1	No B, 26, Jalan IM 3/10, Kuantan, 25200	+6095736430
 Yong Tau Fu Kuantan Parade	38149	44868	11	85	0	Jalan Haji Abdul Rahman, Kuantan, 25000	+60179260270
 ZC Glam Enterprise	32824	47612	214	85	1	a15, Tkt, 3, Jalan Seri Teruntum 3, Kuantan, 25200	+60109395584
-Zack's Corner Restoren & Katering	20491	55170	16	85	1	Jalan Hospital, Kuantan, 25000	+60169450527
+Zack's Corner Restoren & Katering	20491	55170	16	85	0	Jalan Hospital, Kuantan, 25000	+60169450527
 Zainab Derahman & Suzana	43679	34586	342	85	1	A 11, Tingkat 2, Sri Dagangan 2, Lorong Tun Ismail 12, Kuantan, 25000	+6095178277
 ZoneSafety Technology Sdn Bhd (Official)	3493	34022	869	85	1	153 Lorong I M 16/1, Kuantan, 25200	+60139466384
 foodstop by IMfood Indera Mahkota 5	14313	31233	147	85	1	Jalan Sultan Abdullah, Kuantan, 25200	+601110751611
@@ -2491,7 +2491,7 @@ J&T Air Putih - PHG406	43149	24726	82	84	1	1464 Jalan Air Putih, Kuantan, 25300	
 J&T Air Putih - PHG406	47928	27111	82	84	1	1464 Jalan Air Putih, Kuantan, 25300	+60139681831
 JF Stickers	39628	44074	135	84	1	98, Jalan Haji Abdul Rahman, Kuantan, 25000	+60178129979
 JG Pusat Otomobil	32762	50092	104	84	1	LOT 6812-13 JALAN DATO WONG AH JANG, Kuantan, 25100	+6095133223
-Jabatan Teknologi Makanan	31829	2406	56	84	1	Kuantan, 25300	+60149597908
+Jabatan Teknologi Makanan	31829	2406	56	84	0	Kuantan, 25300	+60149597908
 Jasmine Laundry	57799	30573	100	84	1	7738, Jalan Dato Bahaman, Kuantan, 25250	+60132294193
 Jnt Bukit Ubi	54266	19343	244	84	1	818 Jalan Bukit UBI, Kuantan, 25200	+6095132225
 KOYO SUSHI	48162	28312	175	84	1	Kuantan	+60129018856
@@ -2636,12 +2636,12 @@ Pad Thai Restoran	42319	37464	6	83	0	Lot 28967 jalan pintasan Kuantan kampung pe
 Pantai Selamat Stationary	54169	36526	22	83	0	Jalan Teluk Sisek, Kuantan	
 Pasaraya LYC Bukit Sekilau	38201	32408	13	83	0	Jalan Bukit Sekilau, Kuantan	
 Pasukan Polis Marin Wilayah Tiga	48679	40096	48	83	0	Jalan Padang Lalang, Kuantan, 25050	+6095137726
-Pejabat Agama Islam Daerah Kuantan Barat	40561	42311	133	83	1	PEJABAT AGAMA ISLAM KUANTAN BARAT, 26070	+6095381971
+Pejabat Agama Islam Daerah Kuantan Barat	40561	42311	133	83	0	PEJABAT AGAMA ISLAM KUANTAN BARAT, 26070	+6095381971
 Pejabat Laut Kuantan	43484	43358	133	83	1	Jalan Besar, Kuantan, 25000	+6095165197
 Pickles & Masala Empire	51524	20961	60	83	1	A-2699, Lorong Air Putih 96, Kuantan, 25300	+60147952175
 Pogee Motor Bikers	32944	50580	150	83	0	1479, Jalan Dato' Wong Ah Jang, Kuantan, 25100	+60139377066
 Poly Gold and Jewellery	38411	44341	228	83	1	53, Ground Floor, Kuantan Parade, Jalan Sehala, 25000	+6095138806
-Post Office Kompleks Tun Razak	13232	25411	82	83	1	Bangunan Kerajaan, Tingkat Bawah, Bandar Baru Atabara, Kuantan, 25300	+6095733663
+Post Office Kompleks Tun Razak	13232	25411	82	83	0	Bangunan Kerajaan, Tingkat Bawah, Bandar Baru Atabara, Kuantan, 25300	+6095733663
 Pusat Kutipan Zakat Pahang	42803	42628	90	83	1	Lot 123, Tingkat Bawah, Bangunan MUIP, Jalan Mahkota, Kuantan, 25000	+6095162525
 Ranting	39941	45639	8	83	1	Ranting, Jalan Mahkota, 25000 Kuantan, Pahang, Malaysia	
 Rental/Sale/Repairing Machine & Scaffolding Kuantan	4084	24865	301	83	0	22 Jalan I M 14/6, Kuantan, 25200	+60169804790
@@ -2726,7 +2726,7 @@ Lhdn	38491	43760	133	82	1	Bangunan Kuantan Centre Point Jalan Haji Abdul Rahman,
 Love Pilates Kuantan	56468	21721	584	82	1	2 Lorong Air Putih 53, Kuantan, 25300	+601151753863
 M.S. Garden Hotel Kuantan	44651	36659	1	82	1	Jalan Beserah, Kuantan, 70675	+6095177899
 Me'nate Kuantan	55295	36585	76	82	1	1, Lorong Kubang Buaya 78, Perkampungan Tok Sira, Kuantan, 25050	+60192757321
-Mog	38536	44579	258	82	1	Kuantan, 81750	+6073536522
+Mog	38536	44579	258	82	0	Kuantan, 81750	+6073536522
 Muzium Seni Kontemporari Pahang	41096	42332	85	82	0	Kuantan	+95161328
 Nakawa Holidays Sdn Bhd 宏豐旅遊	42922	35325	8	82	1	101 Jalan Haji Abdul Aziz, Kuantan, 25000	+60109119593
 Nasi Arab Abu Aish Kuantan	21196	55793	2	82	1	24 Lorong IS 1/9, Kuantan, 25150	+60133031401
@@ -2748,8 +2748,8 @@ Restoran Kong Cai 光仔饭店	21379	35128	11	82	0	Jln. Indera Mahkota 2, B22, K
 Restoran LuLu Noodles ❨LuLu茶室❩	18915	14149	494	82	1	Kuantan	+601111156033
 Restoran Saji Rahmat	24672	22102	139	82	0	8 Bandar Indera Mahkota, Kuantan, 25200	+601160893341
 Rumah Kopi Malaya	45260	17842	10	82	1	Lot 903, Jalan Haji Ahmad, Kuantan, 25300	+601163037277
-SGM Warisan SDN BHD	34475	47951	320	82	1	17 Lorong Seri Teruntum 8, Kuantan, 25250	+60136061634
-SJK (C) Semambu	28672	6195	427	82	1	Kuantan, 25300	+6095739610
+SGM Warisan SDN BHD	34475	47951	320	82	0	17 Lorong Seri Teruntum 8, Kuantan, 25250	+60136061634
+SJK (C) Semambu	28672	6195	427	82	0	Kuantan, 25300	+6095739610
 Sarsha Ladies Fitbox	56502	23314	49	82	1	B416, 1st Floor, Jalan Beserah, Kuantan, 25300	+60122959392
 Sek.keb.semambu	46204	6952	40	82	1	SK SEMAMBU, Kuantan	+6095603051
 Sigma Tech Solution	43764	18531	259	82	1	B-146, Tingkat Bawah, Prekampungan Setali, Jalan Haji Ahmad, Kuantan, 25300	+6095158970
@@ -2875,7 +2875,7 @@ flat taman angkasa	52667	22537	64	81	0	Taman Angkasa, B3035, Lorong Air Putih 85
 竹林素食坊	38991	40972	184	81	0	Kuantan	+60178123383
 遇见美食	44441	32089	2	81	0	12 Jalan Haji Ahmad 4, Kuantan, 25300	
 AZ Kabinet Kuantan	37176	37316	604	80	1	No. C626, Tingkat, 1, Jln Lim Hoe Lek, Kuantan, 25200	+601117866484
-Al-Baghdadi Quran Bandar Kuantan	32000	2970	287	80	1	B38 Jalan Mat Kilau, Kuantan, 25100	+60199656522
+Al-Baghdadi Quran Bandar Kuantan	32000	2970	287	80	0	B38 Jalan Mat Kilau, Kuantan, 25100	+60199656522
 Alpro Physio 大专物理治疗	42012	36092	284	80	1	4 Jalan Tun Ismail 1/1, Kuantan, 25000	+60194201923
 Asbenz Stern Sdn Bhd	15684	18512	150	80	0	Mahkota Valley No.C1, Jalan IM 9/1, Kuantan, 25200	
 Atomy Kuantan Essential Center	21953	56056	23	80	1	2 Jalan Lengkok, Kuantan, 25150	+60102889969
@@ -2888,7 +2888,7 @@ Celcom Tanah Putih Kuantan	32563	51851	156	80	0	45 Jalan Tanah Putih, Kuantan, 2
 CelcomDigi Express Lite Store Berjaya Megamall Kuantan	43474	36510	288	80	0	Lot No G23, Ground Floor, Berjaya Megamall, Jalan Tun Ismail, Sri Dagangan, 25000 Kuantan, Pahang, Malaysia	
 CelcomDigi Express Lite Store Lotus Indera Mahkota	24234	28648	288	80	0	G02A, GF Lotus Indera Mahkota, 25200 Kuantan, Pahang	
 CelcomDigi Express Store Jln Beserah	58635	21649	288	80	0	B340 Jalan Beserah, Kuantan, Pahang, 25300, Malaysia	
-Chery Kuantan (SALES)	48031	12626	61	80	1	6 Jalan Industri Semambu 2, Kuantan, 25350	+60129391788
+Chery Kuantan (SALES)	48031	12626	61	0	0	6 Jalan Industri Semambu 2, Kuantan, 25350	+60129391788
 Denai Boutique	40351	36125	239	80	1	48, Jalan Putra Square 2, Kuantan, 25300	+6095124752
 Department of Plant Science IIUM	26709	11135	56	80	1	Kuantan	
 Dewan Baharu Kompleks Ibu Pejabat Majlis Perbandaran Kuantan	37444	50030	98	80	0	Kuantan	
@@ -2936,7 +2936,7 @@ NEKO PET	12117	62178	142	0	0	1538 Jalan Bidara, Tangkak, 84900	+60177282876
 Nazrin Bundle Kuantan	46398	39330	6	80	0	657 Jalan Padang Lalang, Kuantan, 25050	+60139602727
 New Horizons Kuantan	52599	35904	596	80	1	76 Jalan Teluk Sisek, Kuantan, 25050	+6095143498
 Nor Khao Mok Thai	38223	33000	2	80	1	NO B66 TINGKAT BAWAH, Jalan Bukit Sekilau, Kuantan, 25200	+601117949383
-OYO Home 90584 Dz Homestay Bukit Setongkol	22903	48040	1	80	1	Lorong 1/2, Kuantan	
+OYO Home 90584 Dz Homestay Bukit Setongkol	22903	48040	1	80	0	Lorong 1/2, Kuantan	
 Ocean Fresh Seafood Products Sdn. Bhd.	43138	57778	95	80	1	Lot 19869 Kampung Baru Peramu, Kuantan, 26060	+6095343888
 Oscut Hair Spa	54482	28855	111	80	1	57, Jalan Kubang Buaya, Kuantan, 25250	+60128895957
 PIZZA HUT DELIVERY INDERA MAHKOTA	18995	32502	47	80	0	No. B34, Ground Floor, Lorong IM 5/2, Taman Seri Mahkota, Bandar Indera Mahkota, 25200 Kuantan, Pahang	
@@ -2965,7 +2965,7 @@ Scania (Malaysia) Sdn Bhd (Kuantan)	43030	10591	561	80	0	Lot 88, Jalan Industri 
 Sekilau Height	25247	20668	77	80	1	Jalan Sekilau 1, Kuantan, 25200	+60129088842
 Sekolah Menengah Perempuan Methodist, Kuantan.	41381	39174	145	80	0	kuantan	
 Semambu Industrial Park	42837	25430	27	80	0	Lot Pt 96325, Kuantan	
-Seri Warna Chemical	6275	31749	303	80	1	A33 Im3/12, Bim Point, Kuantan, 26500	+60194773497
+Seri Warna Chemical	6275	31749	303	80	0	A33 Im3/12, Bim Point, Kuantan, 26500	+60194773497
 Sime Darby Industrial	47081	11146	262	80	1	Lot139, Malaysia, Kuantan, 25350	+6095661811
 Skechers Berjaya Kuantan	45278	33013	289	80	0	Kuantan	
 Skechers East Coast Mall	42490	34567	289	80	1	GF 60, Jalan Putra Square 6, Putra Square, Kuantan, 25200	
@@ -3035,7 +3035,7 @@ Kim San TY Sdn Bhd	56706	23170	367	79	1	B1215, Jalan Beserah, Kuantan, 25300	+60
 King Supply Trading	41836	35783	358	79	1	No. B, 22, Jalan Tun Ismail 1/1, Kuantan, 25000	+60182784689
 Klinik Kesihatan Beserah	58669	21706	34	79	1	Beserah, Kuantan	
 Klinik Nur Sejahtera	40032	36575	849	79	1	60, Malay Town, Jalan Putra Square 1, Kuantan, 25300	+6095173418
-Kotta kafe	46182	36491	28	79	1	kantin@setor jalan gombak, Kuantan, 53000	+60179481112
+Kotta kafe	46182	36491	28	79	0	kantin@setor jalan gombak, Kuantan, 53000	+60179481112
 Koyo Pahang	34451	47817	262	79	1	24 Lorong Seri Teruntum 8, Kuantan, 25100	+60183993328
 Kuantan Dialysis Centre	47172	36603	381	79	1	Lorong Seri Kuantan 2, 25000	+6095138177
 Kuantan Sri Mariamman Temple	34275	51218	347	79	1	Kuantan	
@@ -3067,7 +3067,7 @@ Persatuan Penduduk Aspen Taman Kuantan Jaya	49510	31439	98	79	0	Aspen Taman Kuan
 Proton Official Kuantan	39696	31176	61	79	1	606 Jalan Dato Lim Hoe Lek, Kuantan, 25300	+60139264847
 Proton Official Kuantan	42444	30763	61	79	1	606 Jalan Dato Lim Hoe Lek, Kuantan, 25300	+60139264847
 Proton Pesat Auto CTM Kuantan City Centre Jalan Dato Lim Hoe Lek	40618	33792	61	79	1	606 Jalan Dato Lim Hoe Lek, Kuantan, 25300	+60122510421
-Pusat Membeli Belah Kompleks Teruntum	22863	56291	45	79	1	25000 jalan mahkota, Kuantan	+6095135812
+Pusat Membeli Belah Kompleks Teruntum	22863	56291	45	79	0	25000 jalan mahkota, Kuantan	+6095135812
 Redu Smart Kinderland	46182	27286	50	79	1	1, Lorong Galing 74, Kuantan, 25300	+60169453222
 Repair ECU 1 Malaysia	53208	32477	541	79	0	A1798, Lorong Kubang Buaya 21, Kuantan, 25200	+60102368048
 Restoran Alysa	35146	45428	16	79	1	2330, Jalan Dato' Wong Ah Jang, Kuantan, 25100	+60169625021
@@ -3323,7 +3323,7 @@ CATsini Hotel Kucing and Grooming	4437	33410	142	77	1	A71, First Floor, 3, Loron
 CIMB Bank	42456	41501	328	77	0	Jalan Bank, Kuantan, 25000	
 CK AUTO TINT	54328	24737	150	77	0	Ground floor, B-2275, Jalan Beserah, Kuantan, 25300	
 CKK Guest House	48690	16087	1	77	1	No.3&5, Lorong Seli Setali 107, Off Jalan Air Putih, Kuantan, 25300	+60129295880
-CMI PRESTIGE HALL	9341	61706	820	77	0	3, Jalan Batu 8, Gambang, 26300	
+CMI PRESTIGE HALL	9341	61706	820	0	0	3, Jalan Batu 8, Gambang, 26300	
 CY Uniform (M) Sdn Bhd	47843	11232	351	77	0	B-18, Pusat Komersial Semambu, Kuantan, 25300	+6095562568
 Cafe Banglo 1962	620	63453	211	77	0	LOT 2243 JALAN UTAMA, Kuantan, 25150	+60139425424
 Cafe Corner	23250	22445	44	77	0	No.Lot CG 5&6, Kompleks Dagangan Mahkota, Kuantan, 25200	
@@ -3418,7 +3418,7 @@ Eco-Shop Semambu	52161	17517	135	77	0	No.18, 20, 22A & 26 (Basement & Ground Flo
 Eco-shop Jalan Besar	40772	44488	135	77	0	Jalan Besar, Kuantan, 25000	
 Eco-shop Jalan Pasar Baru 2	39156	38819	135	77	0	Jalan Pasar Baru 2, Kuantan, 25000	
 Ecopro Tyre Sdn Bhd	27716	40194	455	77	0	A-17, Kuantan, 25200	
-Ejen Hartanah Kuantan Pahang - hartalaris.com	21754	22523	485	77	1	B44, Jln IM 7/1, Kuantan, 25200	+60189158599
+Ejen Hartanah Kuantan Pahang - hartalaris.com	21754	22523	485	0	0	B44, Jln IM 7/1, Kuantan, 25200	+60189158599
 Elite Quality Sdn Bhd	41534	8452	86	77	0	Lot 106, Kawasan Perindustrian Semambu, Kuantan, 25350	+6095663106
 Elken Kuantan	34423	46763	181	77	0	Wisma Elken, Kuantan, 25100	+6095131888
 ElsaRizz Boutique Cafe	39190	41340	28	77	0	Lorong Tun Ismail 1, Kuantan, 25000	
@@ -3995,7 +3995,7 @@ WW3 Kopitiam	52883	25131	117	77	0	B-1679, Jalan Air Putih 2, Kuantan, 25300
 WWM MotorSport	32472	51833	91	77	0	No76 Tingkat 1, Kuantan, 26600	
 Wad Melor 1B | HTAA	37546	47800	188	77	0	Jalan tanah putih, Kuantan, 25200	
 Wai Century Hardware Sdn Bhd	45016	34033	71	77	1	B-2646, Jalan Beserah, Kuantan, 25300	+6095133001
-Wakil Jualan Proton	28717	54462	61	77	0	Jalan Tanah Putih, Kuantan, Pahang, 25200	
+Wakil Jualan Proton	28717	54462	61	0	0	Jalan Tanah Putih, Kuantan, Pahang, 25200	
 Wan Roti Canai Kari Kambing	57645	40704	121	77	0	Jalan Tanjung Api, Kuantan, 25050	
 Warung BONDA	39110	27099	16	77	0	Jalan Sekilau 1, Kampung Bukit Sekilau, 25200 Kuantan, Pahang	
 Warung Bunian	19336	57807	121	77	0	Jalan Tanah Putih, Kuantan, 25150	
@@ -4053,7 +4053,7 @@ iKedaikami@kuantan	26089	30278	53	77	0	B8 TKT Bawah, Im8/1, Kuantan, 25200	+6011
 kopimanis	35629	36281	16	77	0	C838 Jalan Bukit Ubi 1, Kuantan, 25200	
 maybank atm	2315	36128	237	77	0	Shell Im 15, Kuantan	+601300886688
 nasiayampapa	23392	21041	32	77	0	Jalan IM 7/2, Kuantan, 25200	
-pumponthego	21827	21857	744	77	0	B 10 Lorong 1, Kuantan, 25100	
+pumponthego	21827	21857	744	0	0	B 10 Lorong 1, Kuantan, 25100	
 restoran asam pedas	48884	37756	16	77	0	Jalan Padang Lalang, Padang Lalang Industrial Area, 25050 Kuantan, Pahang	
 restoran barkath	43099	35836	16	77	0	lorong tun ismail 10, kuantan, 25000	
 restoran seng hee 新喜茶餐室	52059	23111	11	77	0	B-2935 Taman Angkasa, Kuantan, 25300	
@@ -4131,7 +4131,7 @@ Klinik Dr. Nadira, Kuantan	16378	36697	159	76	0	59 Lorong Im 2/25, Kuantan, 2520
 Kohi & Don Star City Kuantan	49089	29148	28	76	1	B8, Jalan Sri Kuantan 80, 25300	+60129059331
 Kuantan Music Center _GUITARLICIOUS.MY	49772	35561	684	76	1	A4382, Jln Teluk Sisek, Kuantan, 25050	+60129787131
 Kuantan Palm Court HomeStay	41295	30106	70	76	1	215, 2nd Floor, Palm Court, Jalan Dato Lim Hoe Lek, Kuantan, 25200	+60169634778
-L & P Maju Tiling Trading	48121	21068	262	76	1	Jalan Darat Makbar, Kuantan, 25100	+60163535894
+L & P Maju Tiling Trading	48121	21068	262	76	0	Jalan Darat Makbar, Kuantan, 25100	+60163535894
 LOTUS foot massage	48878	29128	172	76	1	A5, 1st-floor, 82, Jalan Seri Kuantan, 25300	+601137468188
 Lilawadi Barbecue, Jln Teluk Sisek	56684	37114	186	76	0	Jalan Dato Mahmud, Kuantan	
 Macho Mac	50073	35417	47	76	1	487, Jalan Kubang Buaya, Taman Paramount, Kuantan, 25250	+60128283017
@@ -4442,7 +4442,7 @@ Pantai Auto Credit Sdn Bhd	20667	57236	61	73	1	Lot 16605, 3, Jalan Gambang, Kuan
 ParcelPoint IM16	2548	35983	244	73	1	227 Lorong I M 16/1, Kuantan, 25200	+60174444684
 Pasti Saidina Ali	39367	27826	106	73	1	29, Lrg Sekilau 48, Kuantan, 25200	+60179339551
 Persatuan Hokkien Kuantan	40425	43721	98	73	0	Tingkat 2, 5, Jalan Sultan Al Abdullah, Kuantan, 25200	
-Proton Edar Beserah	46791	29380	61	73	1	5 Jalan Seri Teruntum 1, Kuantan, 25100	+60179513954
+Proton Edar Beserah	46791	29380	61	0	0	5 Jalan Seri Teruntum 1, Kuantan, 25100	+60179513954
 Pusat Operasi Serantau Petronas Gas Kuantan	7902	31523	150	73	1	Kuantan	
 ROUTE 2 Kuantancucimotor	28979	53157	98	73	0	6 Lorong Seri Teruntum 1, Kuantan, 25100	
 Rabeena Pink Pet's Planet	5393	31348	273	73	1	B42, Jalan IM3/10, Kuantan, 25200	+601111684482
@@ -4485,7 +4485,7 @@ Bodi, Chan & Partners	43821	39079	342	72	1	9, Ground Floor, Jalan Gambut 2, 2500
 Bukit Ubi Kuantan	35219	38139	64	72	0	Kuantan	
 Butik Pengantin Idarini	32893	46651	412	72	1	1 Lorong Seri Teruntum 88, Kuantan, 25100	+60169403094
 Chiang Mai Recipe Corner	48201	27326	3	72	1	155 Jalan Air Putih, Kuantan, 25300	+601139136657
-Csh Holidays Sdn Bhd - HQ Umrah Kuantan	44384	33706	59	72	1	8 Lorong Pandan Perdana 1/27, Kuantan, 26070	+60165768449
+Csh Holidays Sdn Bhd - HQ Umrah Kuantan	44384	33706	59	0	0	8 Lorong Pandan Perdana 1/27, Kuantan, 26070	+60165768449
 D'Wan Family IM7	21549	20605	16	72	1	B68, Jalan IM 7/5, Kuantan, 25200	+60148303003
 Dewan Persatuan Eng Choon	33581	36462	98	72	1	1/68, Jalan Sultan Al Abdullah, Kuantan, 25200	+60139229866
 Doremi Barbershop	40243	36639	110	72	0	Jalan Putra Square 4, Kuantan, 25300	
@@ -4785,7 +4785,7 @@ Tadika Khazanah Ilmu	42541	29442	106	70	1	B1920, Lrg Sekilau 33, Kuantan, 25200	
 Tahfiz Center Miftahul Qura	32426	39352	52	70	1	a43, Jalan Bukit Bay Route, Kuantan, 25200	+60139076147
 Taman Sekilau Perdana	39389	28104	64	70	0	Kuantan	
 The Y Nail and Makeup	49010	27736	214	70	1	B-6 (MEZZANINE FLOOR), LORONG AIR PUTIH 2, Jalan Air Putih 2, Kuantan, 25300	+60169906073
-Timur City Workshop Kuantan	57037	40673	150	70	1	A-1071, Jalan Tanjung Api, Kuantan, 25100	+60169863033
+Timur City Workshop Kuantan	57037	40673	150	70	0	A-1071, Jalan Tanjung Api, Kuantan, 25100	+60169863033
 Tinta Art Classes	24092	28648	535	70	1	No. B168, Tingkat, 1, Lorong IM 8/33, Kuantan, 25200	+60122381005
 UV Tint Shop	37461	42378	157	70	1	2 MY Pahang Kuantan, 61, Jalan Dato' Wong Ah Jang, 25000	+60139899911
 VS SKIN PRO beauty aesthetic	48418	23715	96	70	1	A-123, jalan air putih, 25300 Kuantan	+60129105438
@@ -4980,7 +4980,7 @@ Tech 5 Auto	11656	35728	150	68	0	42 Jalan Im 3/2, Kuantan, 25200	+601125539038
 The Gadizz Boutique and Cosmetics	39247	41869	96	68	0	Jalan Sultan Al Abdullah, Kuantan, 25000	+60199908828
 Toyota Kuantan Chia 0169330001	41796	5571	61	68	0	jalan industri semambu 11, Kuantan, 25300	+60169330001
 Trivgo Guest House Kuantan	59414	34473	17	68	0	64, Lorong Kubang Buaya 54, Kuantan, 25250	+60199526663
-Trusted Agent Coway Kuantan	55477	41408	135	68	0	Coway kuantan @byfirazakaria Jalan Teluk Sisek, Taman Selamat, 25050 Kuantan, Pahang	+601126331138
+Trusted Agent Coway Kuantan	55477	41408	135	0	0	Coway kuantan @byfirazakaria Jalan Teluk Sisek, Taman Selamat, 25050 Kuantan, Pahang	+601126331138
 UNCLE THREE Corner	42467	42900	2	68	0	A-145,Ground Floor , Bangunan Sri Prime ,Jalan Haji Abdul Aziz ,25250 Kuantan Pahang	+60178862114
 UniStorage Bandar Indera Mahkota	11719	35923	82	68	0	No. 20 Jalan Indera Mahkota 3/2, Kuantan, 25200	+60106604717
 Vape Kuantan	57725	35497	286	68	0	Jalan Teluk Sisek, Kuantan, 25200	+601126754739
@@ -5089,8 +5089,8 @@ Bao Bao TomYam	42780	34129	3	66	0	41 Jalan Putra Square 7, Kuantan, 25200	+60179
 Botak Foo Car Accessories	39008	36110	61	66	0	39, Jalan Stadium Darul Makmur, Kuantan, 25300	+60122860310
 Cermin FL Aluminium & Glass	23313	56894	683	66	0	11 Jalan Lengkok, Kuantan, 25150	+6095146788
 Charm - Roshe内衣馆	49010	29467	239	66	0	15 Lorong Sri Kuantan 25, 25250	+60189447553
-Coway Kuantan - Trusted Agent Zahidah	36295	43222	430	66	0	15 Lorong Peramu Maju 10, Kuantan, 26060	+60194545510
-Coway Kuantan - Trusted Agent Zahidah	43309	57180	430	66	0	15 Lorong Peramu Maju 10, Kuantan, 26060	+60194545510
+Coway Kuantan - Trusted Agent Zahidah	36295	43222	430	0	0	15 Lorong Peramu Maju 10, Kuantan, 26060	+60194545510
+Coway Kuantan - Trusted Agent Zahidah	43309	57180	430	0	0	15 Lorong Peramu Maju 10, Kuantan, 26060	+60194545510
 Daging Opor Zahari Kg Tiram	11326	38556	2	66	0	Jln Kampung Tiram, Kuantan, 25200	+60139935866
 Drlmkmr Printing.Boutique.Gift	23279	27840	222	66	0	8 Bandar Indera Mahkota, Kuantan, 25200	+60166417909
 Eclass Telecommunication	38553	39991	53	66	0	Jalan Pasar Baru 1, Kuantan, 25000	+60139097070
@@ -5260,7 +5260,7 @@ vivoMobileInt	39417	34555	135	65	0	Kuantan City Mall, 1 Jalan Putra Square 6, 25
 AL HARAMAIN TRAVEL & TOURS SDN BHD (cawangan kuantan)	23540	21027	8	64	0	B12,TINGKAT 1, SURIA ATABARA, JALAN IM7/2, Kuantan, 25200	+6095733211
 ATech IT Solution	48629	29183	380	64	0	First Floor, A13, Lorong Seri Kuantan 81, 25300	+6095606701
 AZ Makmur Corporation Sdn Bhd	23153	22413	131	64	0	LOT BG-7, KOMPLEKS DAGANGAN MAHKOTA, Kuantan, 25200	+6095735863
-Agen Cuckoo Pahang	38246	43331	71	64	0	NO 1, Kuantan, 26180	+601158637646
+Agen Cuckoo Pahang	38246	43331	71	0	0	NO 1, Kuantan, 26180	+601158637646
 Alya Kitchen	23006	32916	2	64	0	Medan Selera Indera Mahkota 2, Kuantan, 25200	+60179788564
 Amar Amran Kuantan	40072	35487	25	64	0	NO 11 GROUND FLOOR, MALAY TOWN, Jalan Putra Square 2, Kuantan, 25200	+601137561456
 Ark Anggun Enterprise	38303	43641	135	64	0	No G 18 C, centre point, jalan haji Ahmad, Kuantan, 25000	+601128180118
@@ -5574,7 +5574,7 @@ Lifetime Fitness Kuantan	45345	33064	49	61	0	A-9903, Level 2, Jalan Haji Ahmad, 
 LomakYong Tau Foo	54129	37760	147	61	0	209 Jalan Kampung Selamat, Kuantan, 25050	+60199377607
 MATA Studio	42626	33751	72	61	0	1 Jalan Putra Square 7, Kuantan, 25214	+6095133932
 MHT Design	34861	46023	222	61	0	1283 Jalan Wong Ah Jang, Kuantan, 25100	+60146060971
-Mazlan Nissan Sales	53123	25658	61	61	0	Jalan Beserah, Kuantan, 25300	+60179815658
+Mazlan Nissan Sales	53123	25658	61	0	0	Jalan Beserah, Kuantan, 25300	+60179815658
 Mee Kari Cikgu Kuantan	53873	29266	60	61	0	Ideal Foodcourt, 3978 Jalan Kubang Buaya, Kuantan, 25250	+601161050098
 Mega Safety Door Pahang	34867	46017	6	61	0	1281 Jalan Wong Ah Jang, Kuantan, 25100	+60182194584
 Members Auto	44697	39046	61	61	0	Sek 19, Jalan Hj Abdul Aziz, Kuantan, 25250	+60199395353
@@ -5671,7 +5671,7 @@ Kementerian Kemajuan Luar Bandar dan Wilayah	34929	39086	133	60	0	Aras 4, Blok B
 Kilas Kilat Racquet Club	12413	36362	49	60	0	20, Jalan IM 3/2, Kuantan, 25200	+6095739669
 Kompleks Belia dan Sukan Negeri Pahang	41881	37565	277	60	0	Jalan Tun Ismail, Kuantan, 25000	+6095552354
 Kuantan Motor Sdn Bhd	41654	32609	87	60	0	Lot 6023, Jalan Beserah, Kuantan, 25300	+60139834487
-Kuantan Properties Malaysia	58681	22223	243	60	0	31 Jalan Tun Ismail 1, Kuantan, 25000	+60123277833
+Kuantan Properties Malaysia	58681	22223	243	0	0	31 Jalan Tun Ismail 1, Kuantan, 25000	+60123277833
 LW Homestay Bukit Setongkol	28433	42215	70	60	0	5, Lorong Bukit Setongkol Jaya 45, Kuantan, 25200	+60102880472
 Lady's Choice Malaysia	40772	34805	135	60	0	AEON Big, 2 Jalan Putra Square 6, Kuantan, 25214	+601800881315
 Lai Tiling Trading	42444	26781	441	60	0	B-916, Jalan Haji Ahmad, Kuantan, 25300	+6095141264
@@ -5725,13 +5725,13 @@ Advanced Professional Welding Centre	34639	5129	287	59	0	14, Jalan Industri 9/3,
 Assallam Nasi Arab, Aiskrim & Makanan Muslim	4386	62994	207	59	0	265 Lorong Sungai Isap Jaya 1, Kuantan, 25150	+60145064035
 Atok Mr.Daddy Snow Wash	45533	38904	404	59	0	234 Jalan Teluk Sisek, Kuantan, 25050	+60139225002
 Az Easy Travel & Tours	20622	21183	8	59	0	A-43 Ground Floor & First Floor, JALAN IM 7/19, Kuantan, 25200	+6095054841
-BUNDA Bakeri Dessert & Kek	20974	22081	68	59	0	B42, Lorong Jaya Gading 31, Kuantan, 26070	+60137049707
+BUNDA Bakeri Dessert & Kek	20974	22081	68	0	0	B42, Lorong Jaya Gading 31, Kuantan, 26070	+60137049707
 BUNDA Bakeri Dessert & Kek	45875	25300	68	59	0	42 Lorong Galing 111, Kuantan, 25300	+60137049707
 Bata	43770	36563	289	59	0	49 Jalan Tun Ismail, Kuantan, 25000	+6095133902
 Black Burn Sky Restaurant	53816	25546	2	59	0	A489, Ground Floor, Jalan Beserah, Kuantan, 25300	+601174571231
 Cahaya Gemilang Tuition Centre ( JALAN BUKIT UBI )	31135	34208	433	59	0	145, Jalan Bukit Ubi, Kuantan	+60129221663
 Chen Hing	42767	43271	135	59	0	Jalan Besar, Kuantan	
-Coway Kuantan Authorized Agent - Min	38383	53224	359	59	0	Ground Floor, Jalan Putra Square 6, Putra Square, 25200 Kuantan, Pahang	+601135133611
+Coway Kuantan Authorized Agent - Min	38383	53224	359	0	0	Ground Floor, Jalan Putra Square 6, Putra Square, 25200 Kuantan, Pahang	+601135133611
 Crystal Beauty Hair Saloon	43497	29701	224	59	0	1676 jalan haji Ahmad taman koperasi, Kuantan, 25300	+60169877729
 De Sepakat Cottage private pool	14073	59801	1	59	0	taman sepakat, Kuantan, 26070	+601115043227
 De'Garden	43622	34702	5	59	0	1 Lorong Tun Ismail 12, Kuantan, 25000	+6095093598
@@ -5766,7 +5766,7 @@ MFR Engineering	41472	33753	233	59	0	14a Jalan Putra Square 3, Kuantan, 25200	+6
 MFR Engineering	40527	35105	233	59	0	14a Jalan Putra Square 3, Kuantan, 25200	+60199365631
 MS Door	44515	15649	71	59	0	336 Jalan Haji Ahmad, Kuantan, 25300	+60169893373
 Marhaen Gamers Kuantan	40061	44476	414	59	0	B-11, Jalan Sehala, Kuantan, 25000	+60143021763
-Markus Pro Car-Proton Kuantan	40572	45134	61	59	0	LOT PT 6299, JLN. SERI SETALI 2, KAWASAN PERINDUSTRIAN SEMAMBU, Kuantan, 25350	+60125808287
+Markus Pro Car-Proton Kuantan	40572	45134	61	0	0	LOT PT 6299, JLN. SERI SETALI 2, KAWASAN PERINDUSTRIAN SEMAMBU, Kuantan, 25350	+60125808287
 Mothers First Choice	39202	41577	386	59	0	B-100 Sri Dagangan 2, Kuantan, 25000	+60167447093
 Muhibbah Security	45442	32535	45	59	0	A2720, 1st Floor, Jalan Taman Beserah, Kuantan, 25300	+6095177815
 Nasi kukus legend	42416	36723	16	59	0	17 Lorong K.S.D. 17, Kuantan, 26060	+60133425413
@@ -6178,7 +6178,7 @@ Pasar Mini Setali	43383	29676	45	0	0	Kuantan	+6095131243
 Perdasama Pahang	49430	44795	146	55	0	No.46, 1st Floor, Jalan Tg. Lumpur 7, Kuantan, 26060	+60169210121
 Persatuan Lingkaran Gerak Lian Malaysia	17783	50431	317	55	0	Lorong Bukit Setongkol 26, Kuantan, 25200	+60145091004
 Persatuan Pemulihan Orang Kurang Upaya Pahang	45744	36811	98	55	0	1 Jalan Beserah, Kuantan, 25250	
-Pesat CTM Kuantan - Sales Myra Proton	42900	43131	61	55	0	6 Jalan Tanah Putih, Kuantan, 25000	+601151412956
+Pesat CTM Kuantan - Sales Myra Proton	42900	43131	61	0	0	6 Jalan Tanah Putih, Kuantan, 25000	+601151412956
 Playschool Muslim Kreatif Indera Mahkota 16	4664	23020	106	55	0	Lorong Indera Mahkota 16/11, Taman Sri Perdana, 25200 Kuantan	+60199793356
 Pusat memandu Kuantan	37552	31234	307	55	0	128 Jalan Bukit Sekilau, Kuantan, 25200	+60147175133
 Rina Salleh Clothing	40806	34456	310	55	0	East Coast Mall, 26 Jalan Putra Square 6, Kuantan, 25200	+6095132566
@@ -6504,7 +6504,7 @@ Taska Al-Munir	58157	28830	63	52	0	7762 Lorong Alor Akar 21, Kuantan, 25250	+609
 Teratak Halimah	45369	58467	16	52	0	Lot 251, Kampung Baru Peramu, Lorong Peramu Baru 1, Kuantan, 26060	+60179726721
 Thai Village	43173	33072	21	52	0	27 Jalan Haji Ahmad 7, Kuantan, 25300	+60129008398
 The Hangover Kuantan	60228	36772	5	52	0	No 3654, Jalan Tok Sira\n, Kuantan, 25250	+60172882511
-Toyota Kuantan Sales ANN	7043	62033	61	52	0	lot 106948, Batu 3, Jalan Gambang, Kuantan, 25150	+60179540301
+Toyota Kuantan Sales ANN	7043	62033	61	0	0	lot 106948, Batu 3, Jalan Gambang, Kuantan, 25150	+60179540301
 Vehicle Parts Supply Sdn Bhd	24274	55638	87	52	0	Jalan Tanah Putih, Kuantan, 25150	+6095133119
 Wowbox Karaoke Kuantan	39913	37982	249	52	0	Lorong Pasar Baru 3, Terminal Makmur, Kuantan, 25200	+6095101637
 Yong Tao Foo Baldi	3112	49968	74	52	0	7 Jalan Sungai Isap 7, Kuantan, 25150	
@@ -6512,7 +6512,7 @@ ZA Nusantara Travel and Tours	5615	24919	4	52	0	40, Jalan IM 14/8, Kuantan, 2520
 Zs Advance Supply & Fabrication Sdn Bhd	6041	27849	522	52	0	4 Jalan I M 14/1, Kuantan, 25200	+6095737475
 vivo Service Center Pahang Kuantan	44452	34379	53	52	0	A3, Jln Haji Ahmad 9, Kuantan, 25300	+60176450035
 关丹健民中药房	40385	31127	181	52	0	250 Jalan Dato Lim Hoe Lek, Kuantan, 25300	+6095143228
-AIA Ikhwan Advisor Group	41369	33416	320	51	0	Level 12 Menara Zenith, Kuantan, 25000	+6095118341
+AIA Ikhwan Advisor Group	41369	33416	320	0	0	Level 12 Menara Zenith, Kuantan, 25000	+6095118341
 Agensi Anti-Dadah Kebangsaan Negeri Pahang	17669	22375	133	51	0	Aras 5, Bangunan KDN, Kuantan, 25200	+6095732848
 Along Selera Station Masakan Kampung	39970	34273	2	51	0	No 24,Lot 150, End Lot, Jalan Putra Square 6, Kuantan, 25200	+60129506937
 BFF Medispa	21219	21397	224	51	0	A29/G, JALAN IM7/18, Kuantan, 25200	+60197451105

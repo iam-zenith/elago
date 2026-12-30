@@ -10,7 +10,7 @@ PETRONAS - Papar	4494	45414	41	99	0	Petronas, Papar, 89600	+6088912616
 Pasar Am Papar	2534	42569	13	99	0	68, Lorong OKK Haji Mahali 2, Papar, 89600	
 Pejabat Kesihatan Daerah Papar	3828	40385	188	99	1	Jalan Hospital Lama, Papar, 89608	+6088913512
 Pejabat Pos Papar	1217	42922	82	99	0	Lot 1, Tingkat Bawah, Taman OKK Mahadi, Papar, 85900	
-Pizza Hut Delivery Papar	4579	46421	47	99	1	Lot 20, Ground Floor, Papar Point, 89808	+601300882525
+Pizza Hut Delivery Papar	4579	46421	47	99	0	Lot 20, Ground Floor, Papar Point, 89808	+601300882525
 Plaza 22 Papar	8391	40597	135	99	1	plaza 22, Papar	+60168817873
 Public Bank Berhad	3629	42481	328	99	0	162 Jalan Besar Pekan Papar Lot 8023, 89600	+6088912522
 Restaurant KAK ANNA	3936	42043	16	99	1	42 Jalan Chan Fook, Papar, 89600	+60165865864
@@ -59,7 +59,7 @@ SK Pengalat Papar	25019	24349	40	96	1	43, JALAN CHAN FOOK, Papar, 89600	+6088911
 Smk Pengalat Papar	18057	31178	50	96	0	Papar, 89600	
 The Gift Fairy	3930	43279	73	96	1	A05-A06, KK- Pekan Papar, Terminal Bas, Jalan Takis, 89600	+60192770582
 Jabatan Pendaftaran Negara	5916	45257	934	95	1	Kompleks Pendaftaran, Peti Surat No. 193, Jalan Buzuut, Sabah, Papar, 89608	+6088913477
-Kasih Preschool	7606	45078	106	95	1	30, Jalan Papar Jaya, 89500	+60138111146
+Kasih Preschool	7606	45078	106	95	0	30, Jalan Papar Jaya, 89500	+60138111146
 Kg Sapat Papar	11690	44104	64	95	0	Sapat, Papar, 89600	
 Klinik Dr Mariana	1388	43595	34	95	1	26 Jalan Taman BPL, Papar, 89600	+6088916678
 Klinik Dr Zainuddin	1848	42867	34	95	1	No. 7,Bandaran Okk Hj Mahali, Papar, 89600	+60198505045
@@ -91,7 +91,7 @@ Papar House Of Vendor	1211	43488	305	93	1	69 Jalan OKK Mahali, Papar, 89600	+601
 Papar Middle School Malaysia(沙巴吧巴中学)	4522	62382	102	93	0	Peti Surat 142, Batu 2, Jalan Ulu Kimanis, Sabah, Papar, 89608	+6088912316
 Taman Perumahan Pengalat Besar	25771	30926	27	93	1	8A, Lorong Taman Pengalat Besar, Papar, 89600	+60148644491
 Bank Simpanan Nasional	4261	44650	178	92	0	Lot 5, Papar Commercial Centre Phase 2, 89607	+60377214000
-CKS Papar	5507	44876	13	92	1	Lot 3-5 Grd & 1st Flr, Papar Commercial Centre, Jalan Kg. Surati, 89500	+6088911591
+CKS Papar	5507	44876	13	92	0	Lot 3-5 Grd & 1st Flr, Papar Commercial Centre, Jalan Kg. Surati, 89500	+6088911591
 I-pro Enterprise	3908	45340	420	92	1	Lot 3 Phase 3, Papar Commercial Centre, Jalan Bukit Manggis, 89600	+6088910200
 Indah Aluminium & Glass Papar	1399	53561	236	92	1	kg Takis jln Hj Yunus, Papar, 89608	+60135834471
 OYO 90785 Pandan Hotel	1485	43859	1	92	1	No 7, Sekolah Kebangsaan Pekan, Papar, 89600	+60350378296
@@ -108,7 +108,7 @@ Oh My Laundry	4135	44759	100	91	1	Papar, 89600	+60102106767
 Pasar Tani	1757	43082	235	91	1	Papar	
 Pejabat Penerangan Daerah Papar	779	45236	133	91	1	P.O.BOX 178, Lot 33A, New Papar Commercial Center, 89600	+6088913558
 Restaurant Liang Yung Hua, Papar	4004	41554	11	91	1	Jalan Abbie, Papar, 89600	
-SK Beringis	48372	2433	40	91	1	Kampung Beringis, Papar, 89500	+6088750952
+SK Beringis	48372	2433	40	91	0	Kampung Beringis, Papar, 89500	+6088750952
 Sonson Tyre and Auto Service	21117	64644	150	91	1	Kampung Kopimpinan, Jalan Lama, Papar, 89600	+60109437426
 Sports Toto Papar	1609	42916	498	91	1	Lot 14, New Town Area, Taman, Jalan OKK Mahali, Papar, 89608	+60198993957
 St Joseph Church	2560	43701	145	91	1	A2, Kimanis, Papar, 89608	
@@ -380,7 +380,7 @@ Farra Beauty Home Spa	26379	31918	23	60	0	FARRA HOME SPA BEAUTY, TAMAN PERUMAHAN
 Hayati Corner Cafe	28489	21007	28	60	0	Jalan Kg. Pengalat Besar, Papar, 89600	+60128203506
 Show Holiday Motel	3800	42751	83	60	0	No. 32, Jalan Daniel, Papar, 89600	+60143734888
 Tarijari Boutique	2792	42400	239	60	0	Lot 84, Tingkat 1, pasar Am, Jalan okk hj mahali, Papar, 89600	+60168911550
-Coway Papar - Agent Fira	2082	41390	12	59	0	Coway papar byFirazakaria Lot 8023, 162 Jalan Besar, Pekan Papar, Bandar Papar, 89600 Papar, Sabah	+601126331138
+Coway Papar - Agent Fira	2082	41390	12	0	0	Coway papar byFirazakaria Lot 8023, 162 Jalan Besar, Pekan Papar, Bandar Papar, 89600 Papar, Sabah	+601126331138
 Kampung Pengalat Kecil, Jalan Bendusan	10484	31138	64	0	0	Papar	
 Klinik Desa Ibu Dan Anak Kampung Pengalat Besar	25116	21292	34	59	0	Peti Surat, 123, Papar, 89600	+6088915013
 Klinik Mariana Sdn. Bhd.	1336	43537	295	59	0	Lot 26, Tama Okk Hj Mahali, Papar, 89600	+60169512798

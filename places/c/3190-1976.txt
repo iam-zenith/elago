@@ -48,7 +48,7 @@ Urban Inn	36203	41771	1	99	0	No 188, Jalan PJ 2, Pekan Jitra 2, 06000	+604916296
 Aisyah Seafood	36004	61895	95	98	1	Jalan Istana, Naga, 06000	+60174680047
 Black N Red Live Studio	35344	40324	362	98	1	No 6, Tingkat, 2, Pekan Jitra 3, 06000	+60194431726
 Black and White's Hair Art	36778	53905	111	98	1	jalan, Naga, 06000	+60125818168
-Evern Beauty Suite	35999	43599	224	98	1	343, Jalan Indah 10, Taman Tunku Intan Safinaz, Bandar Darul Aman, Jitra, 06007	+60194008103
+Evern Beauty Suite	35999	43599	224	98	0	343, Jalan Indah 10, Taman Tunku Intan Safinaz, Bandar Darul Aman, Jitra, 06007	+60194008103
 Gesa Restaurant	36118	38915	2	98	1	31, Kompleks Baru, Jalan Jitra, 06000	+6049171925
 Guardian Jitra Mall	35504	40507	181	98	0	LOT NO :G-38 & G-39,GROUND FLOOR, Jitra Mall, 06000	+6049177817
 Hong Leong Bank	36261	52686	178	98	0	No 1520, 2A, Jalan Jitra, Naga, 06000	+60376268899
@@ -173,7 +173,7 @@ Kheng Chiang Trading -Jitra	42399	38631	71	95	0	Jalan Kelubi, Jitra, 06000	+6049
 Klinik Dr. Thibroni	36312	42738	159	95	0	Jitra	+6049170019
 Klinik Pakar Hospital Jitra	35919	27198	34	95	1	Hospital, Jitra	
 Marvellous Char Koay Teow	36431	53823	44	95	1	Jalan Kepala Batas, Naga	
-Masjid Al	39674	59289	36	95	0	Jalan Ria 4, Naga, 68100	+60194771958
+Masjid Al	39674	59289	36	0	0	Jalan Ria 4, Naga, 68100	+60194771958
 Masjid Al Hidayah	33501	30037	36	95	1	Jitra, 06000	+60192126848
 Masjid Al-Muttaqin Taman Mahsuri	39862	59259	36	95	0	Masjid Al–Muttaqin, Taman Mahsuri, Naga, 06000	+60194731362
 McDonald's	35794	46325	32	95	0	Bangunan Stesen Minyak Caltex & Restoran Pandu Lalu, Lot 88, Jalan Bandar Darul Aman - Jitra, 06000 Jitra, Kedah	
@@ -289,8 +289,8 @@ Masjid Muhsinin Darulaman Height	51638	55812	36	92	1	Bandar Darulaman, Naga, 060
 Megamor Maju	35913	43199	341	92	1	NO 210A, KOMPLEK SIM, Jitra, 06000	+6049198537
 Mourice Hair Studio	35316	43513	224	92	1	No, 269 , Tingkat Bawah, 2, Jitra, 06000	+6049161210
 Nasi Kandar Jamil Maju	36209	56105	2	92	1	Lot 100, Pekan Tanah Merah, Naga, 06000	+60124084145
-Nasi Kandar Royale Jalil Rawang BTP	33342	57829	16	92	1	Bandar Tasik Puteri, Naga, 48050	+60174499812
-Nasi Kandar Royale Jalil Rawang BTP	36107	57145	16	92	1	Bandar Tasik Puteri, Naga, 48050	+60174499812
+Nasi Kandar Royale Jalil Rawang BTP	33342	57829	16	92	0	Bandar Tasik Puteri, Naga, 48050	+60174499812
+Nasi Kandar Royale Jalil Rawang BTP	36107	57145	16	92	0	Bandar Tasik Puteri, Naga, 48050	+60174499812
 OWN Roti Canai	39608	38488	74	92	0	Taman Rasa Sayang, Jitra, 06000	
 Owren Cafe	36403	64303	28	92	1	Commercial Square, Owren Eatery Enterprise, MA0300552-U 17, Naga, 06000	+60125001714
 Poliklinik Dr Azhar and Rakan-Rakan	34065	28178	188	92	1	No 8, Tingkat Bawah, Jitra, 06000	+6049162657
@@ -312,7 +312,7 @@ Asrama Akhlak Perempuan Jitra, Kedah	35970	6635	69	91	1	Lebuhraya Bukit Kayu Hit
 CIC Darul Aman- Where Leaders Are Born	38889	58782	287	91	1	225 - 226 First Floor, Axis Commercial Hubb, Jalan Indah, Taman Tunku Intan Safinaz, Bandar Darulaman 06000 Jitra Kedah, Naga	+60192198262
 E'One Auto Garage	1279	20005	150	91	1	KM,24, Tunjang, 06000	+601153552025
 Hasani Books and Stationery	35822	44228	194	91	0	250A, Jalan PJ 2/2, Jitra, 06000	+6049198128
-Kelab Golf Sultan Sallehuddin UUM	38730	42441	109	91	1	Lengkok Sukan, UUM, 06010 Sintok., Jitra	+6049282684
+Kelab Golf Sultan Sallehuddin UUM	38730	42441	109	91	0	Lengkok Sukan, UUM, 06010 Sintok., Jitra	+6049282684
 Kg Bata Jitra	43884	24403	64	91	0	Jitra	
 Klinik Anda 24 Jam Jitra	36067	53722	188	91	1	No 75 & 75 Atas, Jalan Tanah Merah, Naga, 06000	+60176800771
 Kopi K Jitra	36863	58305	10	91	1	Jalan Mahsuri Medical Centre, Naga, 06000	+60149003241
@@ -320,7 +320,7 @@ Kopitiam Kampung	36556	56817	121	91	1	Naga, 06000	+60175505441
 Kw Keat Wei Motor Sdn. Bhd.	36254	38553	61	91	0	54, 55 & 56, Kompleks Kesihatan Jitra, Jalan Ibrahim, 06000	+6049178107
 LSH Lean Shen Hardware	38769	47049	71	91	1	Sebelah Restoran Tok Keramat, 3388, Jalan Sheikhl Abdul Jalil, Jitra, 06000	+6049177776
 Love Wedding Studio Bridal Boutique Gallery	36517	54458	412	91	1	NO 54b, tingkat 1, Naga, 06000	+60175191247
-M Signature Beauty Care	42603	25863	224	91	1	No 75, Jalan Selesa 1, Taman Selesa, Simpang Kuala, Jitra, 05400	+601116147189
+M Signature Beauty Care	42603	25863	224	0	0	No 75, Jalan Selesa 1, Taman Selesa, Simpang Kuala, Jitra, 05400	+601116147189
 MZ Rias Beauty House	35794	39027	224	91	1	7a Jalan 1, Jitra, 06000	+60194626318
 North Plamo	35834	37416	559	91	1	NO 20 arked MDKP, Jln Sungai Korok - Jitra, 06000	+601156340167
 PPD Kubang Pasu	35612	63276	133	91	1	Naga, 06000	+6049199979
@@ -335,7 +335,7 @@ Saga Utara Auto Servis	36441	63034	150	91	0	No 107 (Bawah) Persiaran Mahsuri, Ba
 San Hup Tyres and Battery	36556	41055	104	91	1	LOT 2A, Jalan Jitra, 06000	+60124583198
 Sekolah Kebangsaan Gelong TS25	24410	8020	40	91	1	Jitra	+6049175830
 Sekolah Kebangsaan Jitra 3	27562	30004	50	91	1	Jitra	
-Surau Al-Muhajirin	29952	31019	36	91	1	Dataran Penjaja, Temin, 06010	
+Surau Al-Muhajirin	29952	31019	36	91	0	Dataran Penjaja, Temin, 06010	
 Surau Nur Muhammadi	51245	34749	36	91	1	51, K271, Jitra, 06000	
 Surau Taman Siswa	38548	56634	36	91	1	1, Jalan Taman Siswa, Naga, 06000	
 Taman Mahkota Bandar Darul Aman	39890	52097	27	91	1	Taman Mahkota Bandar Darul Aman, Jitra, 06000	
@@ -509,7 +509,7 @@ Sahabat kafe	37012	59775	16	86	1	Stesen bas tanah merah, 16c, Naga, 06000	+60135
 Set Pengurusan Uri kliza bidan	35407	37509	415	86	1	6 Jalan Sungai Korok, Jitra, 06000	+60125004640
 Taman Siswa UUM	37854	57082	64	86	0	7 km east of, Naga, 06000	+6049232400
 Yeoh Curtain Design	35788	42594	431	86	1	No. 127A, Jalan Pj 2, Pekan Jitra 2, 06000	+601161453690
-興旺-AS	7304	54096	95	86	1	1476 Jalan Teratai, Alor Setar, 05050	+60164917286
+興旺-AS	7304	54096	95	86	0	1476 Jalan Teratai, Alor Setar, 05050	+60164917286
 4P Garage	35874	36383	150	85	1	Lot 639, Mukim, Jitra, 06000	+60135084881
 Abdul Barber Shop	41978	45679	110	85	1	Lot 12 tingkat bawah Taman seri aman, Jitra, 06000	+601114406775
 Bandar Darulaman Jitra, Kedah	36357	52974	64	85	0	Jitra	
@@ -528,7 +528,7 @@ Mak Anjang & Pak Anjang Tepung Talam	35794	44573	2	85	1	9A, Jalan Kubang Lembu, 
 Medina's Café & Restaurant	42711	46794	28	85	1	No. 16, Pusat Perniagaan CMART, Kawasan Perusahaan Bandar Darulaman, Jitra, 06000	+60134023072
 Mimi Hair Salon, Jitra	58168	46283	224	85	1	393 Jalan Sarina 1, Pelubang, 06000	+60165389204
 Noodlelicious Boat Noodle	42518	46679	28	85	1	Cmart Bandar Darul Aman, Jitra	+60194621071
-Perodua Sales	36493	53294	61	85	0	No.12 & 13,Ground & 1st Floor, Bandar Darulaman Jaya, Jitra, Naga, 06000	+6049177788
+Perodua Sales	36493	53294	61	0	0	No.12 & 13,Ground & 1st Floor, Bandar Darulaman Jaya, Jitra, Naga, 06000	+6049177788
 Pusat Servis Tayar and Bateri Pantai Halban	36090	53612	104	85	0	16, Taman Sri Halban, Pekan Tanah merah, 06000, Jitra, Kedah, Malaysia, Naga	+6049190272
 Pusat Tayar & Bateri YH Speed	39122	58428	104	85	1	No.119/120, Pusat Bandar Barat, Taman Mahsuri, Naga, 06000	+6049198677
 Restoran Ana muda Jitra	30156	39733	3	85	1	Jitra, 06000	+60176214217
@@ -559,7 +559,7 @@ Kuanter Aduan Balai Polis Jitra	37045	29984	48	84	0	Jitra	+6049172222
 Kubang Lembu Cafe Corner	36215	43481	44	84	1	Jalan  Kepala Batas, Jitra, 06000	+60173556016
 MR DIY	61218	53910	38	84	1	Petron Taman Tunku Intan Safinaz, Bandar Darulaman, Naga, 06000	+60389611338
 NanoSTIX Jitra	34702	40934	53	84	1	No. 11A Ground Floor, Kompleks Perniagaan Aman, Jln Aman 1, Jitra, 06000	+60199087515
-Restoran Delima	29650	29339	44	84	1	Batu 3 Jalan Maran, Jitra, 28000	+6092971906
+Restoran Delima	29650	29339	44	84	0	Batu 3 Jalan Maran, Jitra, 28000	+6092971906
 Sekolah Menengah Kebangsaan Jitra	38030	41090	50	84	0	Jitra	
 ZnF Homestay Jitra	60967	49510	70	84	1	884, Jalan Lydia 4, Pelubang, 06000	+60194152031
 Ammar Yahaya Creations	35851	42432	25	83	1	58 Jalan PJ 2, Jitra, 06000	+60199384213
@@ -589,7 +589,7 @@ Tmn sri aman	41108	42038	450	83	1	342 ,Lrg 2/1/1, Jitra, 06000	+60174557095
 Abdullah khor	36915	59708	108	82	0	Medan selera belakang petronas tanah merah jitra, 06000	+60147572451
 Abdullah khor	31255	34527	108	82	1	Medan selera belakang petronas tanah merah jitra, 06000	+60147572451
 D'Sungai Claypot	29730	39901	2	82	1	1250, Jln Sungai Korok - Jitra, 06000	+60124414245
-De'Xandra Lotuss Mergong	53105	63442	96	82	1	Tesco Mergong, Pelubang, 05150	+60125837084
+De'Xandra Lotuss Mergong	53105	63442	96	82	0	Tesco Mergong, Pelubang, 05150	+60125837084
 Dewan Mahsuri	37859	56710	72	82	0	Taman Siswa, Naga	
 Jitra 2 Stay	32841	26042	17	82	1	49, Jalan Indah 7, Jitra, 06000	+60194410666
 Jitra Sk Ketuk Dan Cat Kereta	44145	31845	274	82	1	3, Jalan Kampung Kota Giam, Jitra, 06000	+60135872933
@@ -625,7 +625,7 @@ Kedai Runcit Huiyang	42547	30231	13	81	1	457B, Jitra, 06000	+60124518599
 Klinik Dr Halimah	36073	57626	188	81	1	NO. 5 TINGKAT BAWAH, TAMAN TENGKU MAHERAN, Naga, 06000	+60198031232
 Klinik Dr. Fauzi	36932	54624	188	81	1	88, Bandar Darulaman Jaya, Jitra, Kubang Pasu, Naga, 06000	+60179710737
 LJ Carspa 2	36937	55190	404	81	1	No 102-A, Naga, 06000	+60134178792
-Mahkamah Rendah Syariah Kubang Pasu	36755	31425	307	81	1	147, Jalan Lama Changloon, Jitra, 06010	+6049163459
+Mahkamah Rendah Syariah Kubang Pasu	36755	31425	307	81	0	147, Jalan Lama Changloon, Jitra, 06010	+6049163459
 Masjid Kg Teluk Malik	28353	20150	36	81	1	Gelong	
 Nat (Pasar Pagi Jumaat) Sri Aman	33086	25524	252	81	1	Taman Sri Aman, Jitra, 06000	
 Nur Aurora Resources	38479	58986	276	81	1	NO.55,TKT ATAS, PUSAT BANDAR BARAT, Naga, 06000	+601118962688
@@ -707,7 +707,7 @@ Taman Tengku Sarina	54067	40111	64	79	0	Pelubang
 Taman Tengku Sarina	61201	48730	64	79	0	Pelubang	
 Taman Tunku Sarina, Bandar Darul Aman	59511	46014	64	79	0	Bandar Darul Aman, Pelubang, 06000	
 Taman aked	34565	18779	77	79	0	196, 3, Jalan Aked, Gelong, 06000	
-Ain Baha	58692	30696	12	78	1	40 Persiaran Jubli Emas, Sena, 01000	+60174251021
+Ain Baha	58692	30696	12	78	0	40 Persiaran Jubli Emas, Sena, 01000	+60174251021
 Belleza Bakery AS0364523-M	36943	54685	68	78	1	90, Jalan Jitra, Naga, 06000	+60175859498
 Dewan Sinaran Minda Hospital	34230	27069	133	78	1	15, TAMAN DATO OSMAN AROFF, Jitra, 06000	
 Guan Lai Motor & Battery	35846	37986	45	78	0	303, Pekan Tunjang, Jitra, 06000	+60194172661
@@ -895,7 +895,7 @@ Kg Telok Malek, Jitra, Kedah	8345	54177	64	76	0
 Lhs Tyre and Auto Service Centre	28905	33519	150	76	1	No.36 Taman Sinaran, Jalan Kodiang, 06000 Jitra, Kedah	+6049161307
 Mastura Exclusive	35481	41737	239	76	1	42A, Jalan PJ 2, Jitra, 06000	+60175762435
 Maxis Centre, Aneka Mall	35373	40612	243	76	0	Aneka Mall, Jitra	
-Nationwide Express	34639	37935	82	76	1	42-G, Jalan Delima, Jitra, 82000	+6076874310
+Nationwide Express	34639	37935	82	76	0	42-G, Jalan Delima, Jitra, 82000	+6076874310
 One Modify Machine Art	36090	44929	268	76	1	NO 13, TINGKAT BAWAH KOMPLEKS PERNIAGAAN JITRA 2 JITRA, 06000	+601124148807
 Pak Musa Roti Jala Gulai Special	29053	38244	2	76	0	KG PARIT LATEH,JLN SG KOROK-JITRA(SEBELAH KILANG HELMET, 06000 JITRA KEDAH	+60175652597
 Perumahan Awam Bandar Darulaman	37489	54785	64	76	0	Jitra	
@@ -1179,7 +1179,7 @@ Surau Nurul Iman	34816	42504	36	66	0	Kampung Tok Kesop, Jitra
 Surau Tol Jitra	48156	47741	36	66	0	Jitra	
 Tadika Little Caliphs TTIS	62770	53785	106	66	0	7 Jalan Aman, Jitra, 06000	+60194706115
 Taman Bahagia	37473	45379	64	66	0	11 D, Jitra, 06000	
-Taman Kasih	32199	28900	64	66	0	Jalan Kasih 6, Alor Setar, 06250	+60194774931
+Taman Kasih	32199	28900	64	0	0	Jalan Kasih 6, Alor Setar, 06250	+60194774931
 Taman Kubang Pasu	39714	35816	64	66	0	Unnamed Road, Jitra, 06000	
 Ukhwah Ikhlas Network	36374	64125	98	66	0	COMMERCIAL SQUARE, 22B, Naga, 06000	+60124477559
 Yatt Design Boutique	25838	31642	25	66	0	No. 2, Tkt 1 (Tingkat Bawah, Susuran Sinaran, Jitra, 06000	+601124433606
@@ -1472,7 +1472,7 @@ ALIFF Homestay (Homestay Jitra)	52633	35508	70	51	0	877, Jalan Pulasan 2, Jitra,
 Abu Construction	36078	53820	301	51	0	No.77,tingkat atas, jalan tanah merah, Naga, 06000	+60195787802
 Amza Auto & Services	36473	65016	150	51	0	NO.6, KOLEJ HEIGHT COMMERCIAL SQUARE, COLLEIGHT HEIGHT UTARA, Naga, 06000	+60122694215
 Arar Coffeeshop	36614	56923	28	51	0	27-C, Jalan Tanah Merah, Naga, 06000	+60192637723
-Coway Jitra - Agent Husna	35725	43066	359	51	0	137 Jalan PJ 6, Jitra, 06000	+60169814719
+Coway Jitra - Agent Husna	35725	43066	359	0	0	137 Jalan PJ 6, Jitra, 06000	+60169814719
 Iwan Mee Udang - Yawata Jitra	36539	54427	16	51	0	Jalan Jitra, Yawata Tanah Merah, Naga	+60164500400
 Kubang Pasu Service Centre	36813	59790	61	0	0	Tanah Merah, Naga, 06000	
 Padang sekolah mahawangsa	40322	31252	63	0	0	Jitra	

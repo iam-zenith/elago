@@ -26,7 +26,7 @@ Aziz Capati Bagan Serai	26083	52289	28	95	1	No 128, Batu 3 jalan kuala kurau, Ba
 Ct Yong Motors Sdn Bhd	60484	62319	268	95	1	Jalan Manggis, Bagan Serai, 34300	+6057211773
 DZ Laundry PR1MA	31197	54172	100	95	1	NO 1 PUSAT PERNIAGAAN SERAI PR1MA PUSAT PERNIAGAAN SERAI PR1MA, Bagan Serai, 34300	+60123089903
 Farmasi Bagan Serai	56963	58242	181	95	1	16, Jalan Harmoni, Bagan Serai, 34300	+6057211901
-Klinik Dr Aiza Parit Buntar	19837	4228	159	95	1	8, Jln Berlian 1, Parit Buntar, 34200	+601115847815
+Klinik Dr Aiza Parit Buntar	19837	4228	159	0	0	8, Jln Berlian 1, Parit Buntar, 34200	+601115847815
 Masjid At-Taqwa	65114	60540	36	95	1	Lintang Maju 11, Bagan Serai, 34300	
 Restoran Nasi Kandar Min	55938	58717	139	95	1	249, Jalan Besar, Bagan Serai, 34300	+60174766303
 Sekolah Kebangsaan Bagan Serai	58057	59810	50	95	0	Jalan Sekolah, Bagan Serai	+6057210423
@@ -56,10 +56,10 @@ Pyorr & The Komplot	56888	58301	74	91	1	Mat Bulat Meatball Bagan Serai, 34300	+6
 Taman Berlian	22050	6476	64	91	0	59, 4, Jalan Taman Berlian, Parit Buntar, 34200	+60125642115
 Tok One Gajet	34821	54270	53	91	1	59 Jalan Serai Permai 2, Bagan Serai, 34300	+60103354065
 新亞洲茶室	56024	60935	242	91	1	101 Jalan Pasar, Bagan Serai, 34300	+60147467163
-Poliklinik Tanjung Perdana	19672	4660	188	90	1	1 Jalan Berlian, Parit Buntar, 34200	+601115847815
+Poliklinik Tanjung Perdana	19672	4660	188	90	0	1 Jalan Berlian, Parit Buntar, 34200	+601115847815
 Selera Maira, Bagan Serai	55802	57938	16	90	1	110, Jalan Besar, Kampung Alor Senggut, Bagan Serai, 34300	+60195498506
 Seng Wang Restaurant生旺海鲜餐室	53173	60703	2	90	1	53,Lot 22, Jalan Kampong Teluk, Jalan Maharaja, Bagan Serai, 34300	+601111982383
-Sk Tanah Kebun, Parit Buntar	15821	10789	50	90	1	Parit Buntar, 34200	+6057173005
+Sk Tanah Kebun, Parit Buntar	15821	10789	50	90	0	Parit Buntar, 34200	+6057173005
 Stesen Bas Bagan Serai	57349	59005	388	90	1	Bagan Serai	
 Vip Cut	53253	59259	110	90	1	26, Jalan Maharaja 1, Bagan Serai, 34300	+60169224921
 Kedai cermin mata Aezlyn Optical, Bagan Serai	55858	58139	258	89	1	B02, ARKED MARA BAGAN SERAI, JLN BESAR, 34300 BAGAN SERAI, PERAK.	+60149037288
@@ -86,7 +86,7 @@ Bagan Serai Old Pasar	56206	60692	211	87	1	Bagan Serai
 Pejabat Pos Bagan Serai	60029	62186	82	87	1	JKR 218, Jalan Besar, Bagan Serai, 34300	+601300300300
 亜小咖啡店	52872	59251	10	87	1	21, Jalan Perwira, Bagan Serai, 34300	+60175659537
 友善咖啡店	53208	58965	10	87	1	19 Jalan Maharaja 1, Bagan Serai, 34300	+60175659537
-3B Garage Motor	12532	27137	134	86	1	113, Jalan Parit Haji Napis, Parit Buntar, 34200	+601123459124
+3B Garage Motor	12532	27137	134	86	0	113, Jalan Parit Haji Napis, Parit Buntar, 34200	+601123459124
 Arraffah Inn	62753	63298	2	86	1	No 100, Batu 9 1/2, Jalan Taiping, Bagan Serai, 34300	+60189157802
 Asia Futsal Center	62396	54987	277	86	1	Mukim Bagan Serai, 34300	+60122187820
 E&D Battery and tyre	58527	60826	150	86	1	94,jalan besar, Bagan Serai, 34300	+601116557253
@@ -100,7 +100,7 @@ RHB Bagan Serai	55597	58247	178	86	1	1, Kampung Alor Senggut, Bagan Serai, 34300
 Surau At Taqwa Taman Serai Maju	65291	60304	90	86	0	Bagan Serai	
 TNB Bagan Serai	62355	63700	133	86	1	Bagan Serai	
 Castrol Auto Service Workshop - Eng Sin Pencelup Tayar	51695	49297	336	85	1	34 & 36, Jalan Besar, Taman Cegar, Simpang Empat, Bagan Serai, 34300	+6057215921
-Klinik Kesihatan Jalan Baru	14165	12231	295	85	1	Batu 5, Parit Buntar Parit Buntar, 34200	+6057163355
+Klinik Kesihatan Jalan Baru	14165	12231	295	85	0	Batu 5, Parit Buntar Parit Buntar, 34200	+6057163355
 Masjid Jamek Matang Gerdu	38348	54888	36	85	1	Jalan Bagan Serai - Kuala Kurau, Kampung Matang Gerdu, 34300	
 Masjid Jamek Sungai Bugak	41227	30414	36	85	1	Kampung Sungai Bogak, Perak, Bagan Serai, 34350	+60194922553
 Restoran Bismillah Bagan Serai	64864	64322	60	85	1	Taman Serai Permata, Bagan Serai, 34300	
@@ -115,8 +115,8 @@ Mee Bandung Sg. Bogak	40800	29111	16	84	1	No. 1, Sungai Bogak, Bagan Serai, 3430
 No 8, Jalan Mutiara, Taman Mutiara, Tanah Kebun, Parit Buntar Perak	18710	6086	80	84	0	8, Jalan Mutiara, Parit Buntar, 34200	
 Nur Khayla Kitchen	56706	59404	2	84	1	Jalan Setia, Bagan Serai, 34300	+60197959709
 Taman Serai Maju	65154	59564	64	84	0	17 Lintang Maju 7, Bagan Serai, 34300	+6057211808
-Baby Kingdom Academy, Taman Desa Mekar, Parit Buntar, Perak	20781	5473	106	83	1	10 Lorong Mekar 2, Parit Buntar, 34200	+60103795993
-Che Ani Legacy Laksa	11940	15350	16	83	1	A190, Parit Buntar, 34200	+60199686927
+Baby Kingdom Academy, Taman Desa Mekar, Parit Buntar, Perak	20781	5473	106	0	0	10 Lorong Mekar 2, Parit Buntar, 34200	+60103795993
+Che Ani Legacy Laksa	11940	15350	16	83	0	A190, Parit Buntar, 34200	+60199686927
 Coconut SHAKE 40 HARI	29752	53045	28	83	1	Bagan Serai	+601110886319
 KEAN MOTOR	54471	57775	87	83	1	9, Jalan Siakap, Bagan Serai, 34300	+6057211643
 Masjid Mahyudin,batu Lima,parit Buntar	10274	17762	36	83	1	Kuala Kurau	
@@ -137,21 +137,21 @@ Sekolah Kebangsaan Jalan Baharu	7128	22571	40	82	1	Jalan Baharu, Kuala Kurau, 34
 AmBank Bagan Serai	55791	58398	178	81	0	Jalan Besar, Bagan Serai, 34300	+6057215805
 Amir Absorber	60370	62262	150	81	1	1, Jalan Manggis, Bagan Serai, 34300	+60149877872
 Soon Nursery Gardening	49527	45441	298	81	1	Mukim Bagan Serai, 34300	+60164435193
-Surau Nurul Iman	18125	5896	36	81	1	Parit Buntar, 34200	+6055260071
+Surau Nurul Iman	18125	5896	36	81	0	Parit Buntar, 34200	+6055260071
 Tangga Merah	61457	63106	98	81	1	266 Jalan Taiping 34300, Bagan Serai	+60174708997
 Unit Fisioterapi Klinik Kesihatan Bagan Serai	61121	61319	188	81	0	Bagan Serai	
 Akademi Memandu Perak Utara	26914	7004	296	80	0	Lot 9531,km 45, Jalan Parit Buntar/ Butterworth, Simpang Lima, Mukim Parit Buntar, 34200	+60176012659
 Butik Kecantikan Ros Ain	56609	58746	224	80	1	No. 130, Tingkat, 1, Jalan Setia, Bagan Serai, 34300	+60175598135
-Caltex Malaysia	31135	12799	124	80	1	Lot 9704, Jalan Taiping, No.168, Sg. Bogak, Parit Buntar, 34200	+6057169168
+Caltex Malaysia	31135	12799	124	80	0	Lot 9704, Jalan Taiping, No.168, Sg. Bogak, Parit Buntar, 34200	+6057169168
 CelcomDigi Express Lite Store Bagan Serai	55415	55483	288	80	0	No. 48, Jalan Besar, 34300 Bagan Serai, Perak.	
 Econsave Bagan Serai	53850	57884	13	80	0	Lot 9855, Jalan Maharaja, Taman Bagan Serai, 34300	
 Kampung Teluk, Bagan Serai	54078	61306	64	80	0	Bagan Serai	
 Kedai Gunting Rambut Hj Jamil	57719	60467	110	80	1	Jalan Besar, Bagan Serai, 34300	+60175647364
 Kedai Jam Kwok Chee	56946	60022	228	80	1	38, Jalan Besar, Bagan Serai, 34300	+6057211059
 Pajak Gadai Lian Hin	57292	60214	361	80	1	No. 50, Jalan Besar, Bagan Serai, 34300	+6057215008
-Pasar Mini T&T	11286	16337	13	80	1	LOT 135, BATU LIMA, Jalan Baharu, Parit Buntar, 34200	
+Pasar Mini T&T	11286	16337	13	80	0	LOT 135, BATU LIMA, Jalan Baharu, Parit Buntar, 34200	
 Restoran Selamat	56057	58933	2	80	1	264, Jalan Besar, Bagan Serai, 34300	+60125158988
-Stesen Minyak Gim Tit	32050	12482	41	80	1	Parit Buntar, 34200	
+Stesen Minyak Gim Tit	32050	12482	41	80	0	Parit Buntar, 34200	
 Toko Hudaya	59704	60580	135	80	1	No 1&3, Persiaran Thaupy 1, Pusat Bandar Baru, Bagan Serai, 34300	
 夜市海鲜冷气饭店 Nightlife Restaurant & Entertainment	53543	55796	2	80	1	Jalan Serai Muda 1, Bagan Serai, 34300	+60175733180
 Amin Satey	63914	62609	74	79	0	No 28,*1A, Taman Serai Maju, Bagan Serai, 34300	+60175275092
@@ -168,7 +168,7 @@ Yong Xing Tyres Trading	54493	56129	104	78	0	1, Jalan Serai Muda 1, Bagan Serai,
 Abang's Satay	13789	12840	2	77	0	F340, Parit Buntar, 34200	
 AbgChik Burger	62913	63810	32	77	1	Persiaran Taman Serai Indah Pekan, Bagan Serai, 34300	+60195003211
 Aesida Bagan Serai	33223	53830	74	77	0	no 20,jalan bagan serai, 34300	
-AraHanna Cake House	9716	18788	68	77	1	48B, Jalan Baharu, Kuala Kurau, 34200	+60125337119
+AraHanna Cake House	9716	18788	68	77	0	48B, Jalan Baharu, Kuala Kurau, 34200	+60125337119
 Bagan Serai Kip More Mango	57247	61555	116	77	0	22–38 Jalan Keramat 1, Bagan Serai, 34300	
 Beh Kok Lian	48759	56283	129	77	1	6 Jalan Berlian Taman Intan, Bagan Serai, 34300	+6057212253
 Corner mai ayong	57099	58563	74	77	1	no 6/7 medan selera mdk,pusat bnadar bagan serai,34300 bagan serai perak	+60175034246
@@ -188,13 +188,13 @@ Temui	61764	60077	13	77	0	53 Persiaran Thaupy 4, Bagan Serai, 34300
 Wedding Hall Bagan Serai	50010	56356	820	77	0	Federal Route 75, Bagan Serai, 34300	
 Zus Coffee	55899	57995	10	77	0	102 Jalan Besar, Bagan Serai, 34300	
 homestay dahlia II	16161	39119	70	77	0	Batu 4 Parit Haji Amin, Kuala Kurau, 34350	
-klinik dr aiza	16020	6980	634	77	0	8, Jln Berlian 1, Taman Berlian, Parit Buntar, 34200	
+klinik dr aiza	16020	6980	634	0	0	8, Jln Berlian 1, Taman Berlian, Parit Buntar, 34200	
 峇眼色海浸信教会 Bagan Serai Baptist Church	45858	55083	90	77	1	Bagan Serai	
 Batu 8 ..jln Parit Buntar	47729	42958	64	76	0	Bagan Serai	
 Dewan Serbaguna Taman Serai Permai Bagan Serai	34064	57294	331	76	0	Dewan Serbaguna Bagan serai,Jalan serai permai 9,Taman serai permai	
 Gerai Nasi Lamuni	53987	53852	121	76	1	3, Jalan stesen, Bagan Serai, 34300	+60175907490
 Klinik Desa Nibung Hangus	15701	52880	188	76	1	Bagan Serai, 34300	
-Sabahan Soup	14199	11830	2	76	1	F340, Parit Buntar, 34200	+60175571255
+Sabahan Soup	14199	11830	2	76	0	F340, Parit Buntar, 34200	+60175571255
 Sekolah Menengah Kebangsaan Alor Pongsu	49118	55433	102	76	1	JALAN SELAMA, Bagan Serai, 34300	
 Surau Al-Asriah	65166	64622	36	76	1	Jalan Taiping, Bagan Serai, 34400	
 Tadika Indah Emas	51206	64488	106	76	1	14, Jalan Serai Emas 4, Bagan Serai, 34300	+60167772027
@@ -223,7 +223,7 @@ Parit Sungai Dungun, Bagan Serai	16515	20205	64	74	0	Bagan Serai
 Pertubuhan Perkhidmatan Hemodialisis Nor Kasih	59772	59521	146	74	1	27 Lintang Thaupy 2, Bagan Serai, 34300	+6057215786
 Pizza Hut | Parit Buntar	27500	1927	32	74	1	Lot No. 31 Ground Floor, Jalan Shahbandar, Pusat Bandar Baru, Simpang Lima, 34200	+60192379721
 Poji Auto Servis	44129	36061	150	74	0	33c rumah pam kerian,sungai bogak,34300 bagan serai,perak	+60173456454
-SYS Thrift.co	20337	42639	2	74	1	Restoran Nasi Ayam Cinta Jalan sungai betul atas, Bagan Serai, 34250	+60194175913
+SYS Thrift.co	20337	42639	2	74	0	Restoran Nasi Ayam Cinta Jalan sungai betul atas, Bagan Serai, 34250	+60194175913
 天安堂	50886	54625	147	74	1	8 Jalan Serai Muda 7, Bagan Serai, 34300	+6057215294
 Asia Sports Centre	61593	60950	45	73	1	12 Persiaran Thaupy 4, Bagan Serai, 34300	+60178555420
 Balai Polis Bagan Serai	59619	61401	48	73	1	Bagan Serai	+6057210566
@@ -248,8 +248,8 @@ Ampaian Suci	34469	56800	283	71	1	71 Jalan Serai Permai 8, Bagan Serai, 34300	+6
 Bank Islam	56286	58676	178	71	0	No. 126 & 128, Jalan Setia, Bagan Serai, 34300	+6057329988
 Kampung Alor Singa Bagan Serai	59045	65375	64	71	0	Bagan Serai	
 Kampung Tersusun Nibong Hangus	16264	60078	64	71	0	Kuala Kurau	
-Masjid Al-Muhajirin	16407	59186	36	71	1	Felcra Seberang Perak Ulu Dedap, 34250	+60388864000
-RC Multirotor Garage	20707	5558	189	71	1	23 Jalan Berlian, Parit Buntar, 34200	+60162600067
+Masjid Al-Muhajirin	16407	59186	36	71	0	Felcra Seberang Perak Ulu Dedap, 34250	+60388864000
+RC Multirotor Garage	20707	5558	189	71	0	23 Jalan Berlian, Parit Buntar, 34200	+60162600067
 Stadium Mini Bagan Serai	51598	54606	277	71	1	Bagan Serai	
 Stesen KTMB Bagan Serai	50841	46862	446	71	0	Mukim Bagan Serai, 34300	
 Surau Al-Faizin Taman Serai Permai	34173	56819	232	71	1	Bagan Serai	
@@ -259,9 +259,9 @@ Kampung Tersusun, Sungai Rawa, Jalan Taiping, Parit Buntar	27716	4217	64	70	0	Pa
 Kg Batu 3, Parit Jawa, Bagan Serai	24786	48057	64	70	0	11 Jalan Parit Jawa, Bagan Serai, 34350	
 Masjid Tuan Guru Hj Arsyad	12714	10921	129	70	0	Parit Tok Ngah, Parit Buntar, 34200	
 Pusat Rawatan Resdung Dan Muka AlJannah	56894	58301	224	70	1	2 Jalan Harmoni, Bagan Serai, 34300	+60125554309
-Pusat Rawatan Saw (Batu 5)	10962	17824	295	70	1	No.59 , Lot 2678, Batu 5, Jalan Baharu, Kuala Kurau, 34200	+60104068831
-QPMart Ent	17726	7376	135	70	0	4 Jalan Indah 1, Parit Buntar, 34200	+60125343365
-Taska Desa Indah	18813	7474	106	70	1	14, Jalan Desa Indah 1, Parit Buntar, 34200	+60195070930
+Pusat Rawatan Saw (Batu 5)	10962	17824	295	70	0	No.59 , Lot 2678, Batu 5, Jalan Baharu, Kuala Kurau, 34200	+60104068831
+QPMart Ent	17726	7376	135	0	0	4 Jalan Indah 1, Parit Buntar, 34200	+60125343365
+Taska Desa Indah	18813	7474	106	0	0	14, Jalan Desa Indah 1, Parit Buntar, 34200	+60195070930
 Kampung Matang Gerdu	40942	54752	64	69	0	no 178, 1, Bagan Serai, 34300	
 PKG Bagan Serai	58151	60023	63	69	0	Jalan Sekolah, Bagan Serai, 34300	+6057210423
 Pasar Mini Hj. Zaini	57173	60441	31	69	0	Bagan Serai	
@@ -271,7 +271,7 @@ Asam Pedas AJ	61923	60627	2	68	0	No 70 Jalan Raja, Jalan Syed Thaupy 2, Bagan Se
 Kak Cik Mee Rebus Mantopp	61354	62620	16	68	0	25-A Batu 7 1/2 Bukit Merah, Bagan Serai, 34310	+60195988299
 PPN Jentera Perak Utara	32716	53879	98	68	0	KM3, Jalan Siakap, Bagan Serai, 34300	+6057211126
 Pusat Optik Bagan Serai.	54584	57832	258	68	0	Lintang Seri Siakap 1, 34300, Bagan Serai	+6057211421
-SK Magic Parit Buntar	17726	7376	12	68	0	4 Jalan Indah 1, Parit Buntar, 34200	+601153456754
+SK Magic Parit Buntar	17726	7376	12	0	0	4 Jalan Indah 1, Parit Buntar, 34200	+601153456754
 FunPlant's Enterprise	53316	60393	73	67	0	51, Jalan Maharaja, Bagan Serai, 34300	+60164660662
 JHC Timber and Hardware Trading	26362	1902	822	67	0	F389,Jalan Parit Buntar, Mukim Parit Buntar, 34200	+60177733520
 Kedai Jam Kong Ming	57145	58617	6	67	0	5, komplex Niaga medan selera, tingkat atas pusat, Bagan Serai, 34300	+60125326661
@@ -321,7 +321,7 @@ Dobi Amzara 3	56991	59137	100	60	0	Jln Sepakat, Bagan Serai, 34300	+60138317800
 Kak Gee's Laksa Buyong	54345	59446	74	60	0	Taman Pongsu Melati, Alor Pongsu, Bagan Serai, 34300	+60174699737
 SK Magic Seri Manjung	56535	58981	12	59	0	Lot 9855, Jalan Maharaja, Taman Bagan Serai, 34300 Bagan Serai, Perak	+60138287815
 Spa Watie D' Beauty	55273	56864	23	59	0	141, KEDAI JALAN SELAMA, ALOR PONGSU, 34300 BAGAN SERAI, PERAK.	+60125787679
-Coway Sik Agent By Syasya	19330	3212	359	58	0	4 Lintang Aman 4, Parit Buntar, 34200	+601139116721
+Coway Sik Agent By Syasya	19330	3212	359	0	0	4 Lintang Aman 4, Parit Buntar, 34200	+601139116721
 Family One Homestay	30691	60330	1	58	0	No 36, Lintang Prima 12, Bagan Serai, 34300	+60196544662
 Homestay D' HANA Bagan Serai	44544	63298	1	58	0	4 Jalan Perdana 4/5, Bagan Serai, 34300	+60174237101
 Mr.Instant	56957	58676	6	58	0	Lot 11 , Medan selera (food court), Pusat Bandar Bagan Serai , Perak, 34300	+601113073042
@@ -337,7 +337,7 @@ Suka Jaya Travel and Tours	57298	59307	8	57	0	8, Kompleks Perniagaan, Jalan Mahk
 Ad_Leya house Bagan Serai	30959	54935	80	56	0	Lp20 Residensi Bagan Serai\n, 34300	+601139546349
 Ad_Leya house Bagan Serai	50551	53959	80	56	0	20 Jalan Serai Muda 9, Bagan Serai, 34300	+601139546349
 Bad Kitchen Shellout Restaurant	62236	62793	2	56	0	2, Lintang 1/1, 1, Bagan Serai, 34300	+60178085047
-Pusat Pengajian Umum Al-Hidayah	15456	7325	50	56	0	Batu(1) Tanah Kebun Simpang 5, Parit Buntar, 34200	+60195720252
+Pusat Pengajian Umum Al-Hidayah	15456	7325	50	0	0	Batu(1) Tanah Kebun Simpang 5, Parit Buntar, 34200	+60195720252
 Taman Pelangi	7264	27070	64	56	0	35, Jalan Pelangi, Parit Buntar, 34200	
 Humaira Homestay Bagan Serai	62026	65307	2	55	0	69 Jalan Serai Indah 2, Bagan Serai, 34300	+60127022271
 LG PuriCare Bagan Serai	56701	58611	359	55	0	Jalan Besar, Kampung Alor Senggut, Bagan Serai, Perak	+60142652133
@@ -349,7 +349,7 @@ Surau Parit Mat Aris Bawah	11121	8162	36	0	0	Tanah Kebun, Perak, Parit Buntar, 3
 Tekah Jaya Tailor	56723	58143	337	54	0	2 Jalan Harmoni, Bagan Serai, 34300	+60189490821
 Top RedLine Motor Services	65336	50528	134	54	0	41, Jalan Jati, Mukim Bagan Serai, 34300	+60135883947
 Cool Station Bagan Serai	56678	59432	28	53	0	520, 1, Bagan Serai, 34300	+60174087996
-Coway Taiping - Agent Husna	50733	53893	151	53	0	2 Jalan Taman Pertama Tiga, Asam Kumbang, 34000	+60169814719
+Coway Taiping - Agent Husna	50733	53893	151	0	0	2 Jalan Taman Pertama Tiga, Asam Kumbang, 34000	+60169814719
 Kampong Cooking	4215	26451	139	53	0	2 Jalan Muhibah 2, Kuala Kurau, 34350	+6057270425
 Kampung Kitchen	1792	30006	139	53	0	2 Jalan Muhibah 2, Kuala Kurau, 34350	+6057270425
 NanoSTIX Bagan Serai HQ	56763	60220	286	53	0	35, Jalan Besar, Bagan Serai, 34300	+60198847515

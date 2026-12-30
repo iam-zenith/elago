@@ -16,7 +16,7 @@ Satay Korji	38246	20301	16	98	1	Batu 7, Kampung Ijok	+601155511979
 MR DIY	61234	19862	38	97	1	NO 1, 3 & 5, Jalan Ijok Permai, 1, Pusat Niaga Ijok Permai, 45600	+60389611338
 SK Ijok	41426	20318	40	97	1	Ijok, 45700	+60332791277
 SRA Bukit Badong	57440	2089	40	97	1	SRA Bukit Badong 45600 Bestari Jaya Selangor, Ijok, 45000	+60332793170
-Suke2 by Ko Cafe	58242	12753	28	97	1	Lorong Haji Wardi, Ijok, 45000	+60179429943
+Suke2 by Ko Cafe	58242	12753	28	97	0	Lorong Haji Wardi, Ijok, 45000	+60179429943
 Ice Mango Bukit Hijau	37421	65160	28	96	1	simpang syz 2, Jalan Rizab Zazuli, Jeram, 45800	+60133292916
 Klinik Aisyah Ijok	54943	17606	88	96	1	Jalan Ijok Ke Batang Berjuntai, 45600	+60332750489
 Klinik Desa Kg Bukit Cherakah	20286	48942	295	96	1	Jln Rizab Masjid, Jeram, 45800	+60332640014
@@ -25,7 +25,7 @@ Restoran Aman Ijok	60819	19518	2	96	1	No 23, Jalan IP, Pusat Niaga Ijok Permai, 
 Bukit Hijau MedicSpa	24741	54688	281	95	1	Jeram, 45800	+60199390873
 Cheng Sun Urban Farm	58088	17817	450	95	1	4849, Jalan Sg Buloh, Ijok, 45600	+60332791895
 Klinik Aisyah Ijok	55016	15254	88	95	1	Jalan Ijok Ke Batang Berjuntai, 45600	+60332750489
-Masjid Ar-Rahman Kampung Bukit Badong	57935	1669	36	95	1	17, Jln. 12/2D, Ijok, 45000	+60332792260
+Masjid Ar-Rahman Kampung Bukit Badong	57935	1669	36	0	0	17, Jln. 12/2D, Ijok, 45000	+60332792260
 Masjid Nurul Iman Kg Ijok	47991	18240	36	95	1	Batu 8 Ijok, 45600	
 R-R Garage	13431	54555	404	95	1	Jalan Parit Baru, Jeram, 45800	+60193690434
 SMK Bukit Kuching Tengah	4454	59918	102	95	1	Jalan Tahir Manan, Jeram, 45800	+60332646366
@@ -38,7 +38,7 @@ Restoran Zafarullah Khan	55426	17543	16	93	0	Jalan Sejati, Ijok, 45700
 SG Top Motor Sdn. Bhd.	57924	17167	268	93	1	No 2, Ijok, 45600	+601156466833
 SK Dato Maharajalela	10814	49852	50	93	1	Jalan Parit Omar,Ladang Bukit Ceraka, Jeram, 45800	+60332648530
 Taman Seri Ijok	52149	17362	27	93	1	Jln Seri Ijok 5, 45700	+60332790000
-Yunic Chicken Rice	36534	24523	2	93	1	23 Jalan Raja Abdullah, Kuala Selangor, 45000	+60142622557
+Yunic Chicken Rice	36534	24523	2	93	0	23 Jalan Raja Abdullah, Kuala Selangor, 45000	+60142622557
 Caltex	56809	17264	41	92	1	Ijok	+60332793204
 Dejawanis Kambing GOLEK	55500	8877	45	92	1	lot 131 jalan pakat batu 4 ijok, 45620	+60172751279
 Kg Bukit Hijau, Jeram. Kuala Selangor	30645	63671	471	92	1	Jalan Masjid, Jeram	
@@ -53,7 +53,7 @@ Masjid Nurul Amin	9801	57473	36	91	1	Jalan Masjid Sri Pinang, Kuala Selangor, 45
 Petron Ijok	53436	18393	41	91	0	PT955 mukim, Ijok, 45600	+601300228211
 889美食中心	53202	18590	45	90	1	7 Jalan Ijok Utama 2, 45600	+60166813360
 Adir Burger BARN	9892	48886	2	90	1	No 1 Lot 3559, Jalan Melati Pekan, Jeram, 45800	+60193822878
-Best Fresh Mart	61809	20256	13	90	1	No. 8,10, 12 &16, Jalan Ijok Permai, 45000	
+Best Fresh Mart	61809	20256	13	90	0	No. 8,10, 12 &16, Jalan Ijok Permai, 45000	
 PKG Bukit Badong	56615	3444	287	90	1	Jalan Bukit Badong, Ijok, 45600	+60332791468
 Taman Ijok Indah 1	39896	20404	243	90	1	Jln Kuala Selangor, Ijok, 45600	
 Rie Barbershop	37381	65085	110	89	1	Jalan Rizab Zazuli, off, Jalan SYZ 2, Jeram, 45800	+60103242383
@@ -66,11 +66,11 @@ Masjid Darul Ibadah Ijok	64574	17815	36	88	1	Kampung Harmoni, Ijok
 新家乡美味叫化鸡 - 依约ijok	59909	19273	11	88	1	2A Jalan Harmoni, Ijok, 45600	+60193173687
 Forida Seafood	63880	21307	95	87	1	Jln Kuala Selangor, Ijok, 45600	+60173386133
 Algontory Stable	22266	64671	677	86	1	jalan balai raya, Jeram, 45800	+60176200661
-Bengkel KAYU kecik CREATION	53799	77	422	86	1	Lot 313, Jalan Haji, Jln Abdullah Mukri, Ijok, 45000	+60173193454
+Bengkel KAYU kecik CREATION	53799	77	422	86	0	Lot 313, Jalan Haji, Jln Abdullah Mukri, Ijok, 45000	+60173193454
 Faiz Fiz Car Aircond & Accessories	13664	43572	143	86	1	Lot 3636, Jalan rizab lazim, Jeram, 45800	+601139991567
 Farid Barbershop	51677	2334	110	86	1	LOT 304, Jalan Kartimun, Ijok, 45600	+60195836142
-KoppeeCat	51592	2348	2	86	1	Jalan Kartimun, Ijok, 45000	+60138676353
-Pembiayaan Peribadi Agrobank	41216	11273	178	86	1	Agrobank, 92 Lorong Mamanda 2, Ampang, 68000	+601118684118
+KoppeeCat	51592	2348	2	86	0	Jalan Kartimun, Ijok, 45000	+60138676353
+Pembiayaan Peribadi Agrobank	41216	11273	178	86	0	Agrobank, 92 Lorong Mamanda 2, Ampang, 68000	+601118684118
 Restoran Bulan Kambing Bakar & Western	47860	19288	2	86	1	Lot 432, Batu 8, Jalan Besar, Ijok, 45600	+60123215605
 依约天德宫	55096	16689	257	86	1	47 JLN KUALA SELANGOR KPG BARU IJOK, 45620	
 CK Scaffolding Hardware Trading Sdn Bhd (Ijok)	64113	23562	6	85	0	Lot 337, Jalan Harmoni 3, Kg. Harmoni Ijok, Bestari Jaya, Ijok Kuala Selangor, 45600	+60163315119
@@ -78,7 +78,7 @@ Masjid Darussalam	3942	49586	36	85	0	Kg Bukit Kuching,Jalan, Jeram, 45800	+60192
 Perpustakaan Desa Kampung Bukit Badong	57992	821	137	85	1	Ijok	
 Satey Rock	4284	45571	74	85	1	jalan cenderawasih kg bukit kuching, Jeram, 45800	+60173341969
 Satey Rock	10035	49493	74	85	1	jalan cenderawasih kg bukit kuching, Jeram, 45800	+60173341969
-Surau Al-Ubudiah	55187	9058	36	85	1	Lot 608 2B, Ijok, 45000	
+Surau Al-Ubudiah	55187	9058	36	85	0	Lot 608 2B, Ijok, 45000	
 Ezo Tyre Sdn. Bhd.	58692	12158	104	84	1	NO 9-G, JALAN INDUSTRI BUKIT BADONG 1, TAMAN INDUSTRI BUKIT BADONG, Ijok, 45620	+60163736565
 KFC	12054	24620	32	84	1		
 Kampung bukit hijau, Jeram	21100	54522	64	84	0	Jeram	+60173146195
@@ -92,7 +92,7 @@ Jabatan Amal Kuala Selangor	25764	52287	98	83	0	Kompleks Pas Kawasan Kuala Selan
 Klinik Desa Bukit Kuching	7221	49484	295	83	0	Jalan Sasaran, Kampung Bukit Kuching, Jeram, 45800	+60332693302
 Masjid Nurul Huda	29337	38319	36	83	0	Jalan Surau, Kuala Selangor, 45800	+60193552499
 sally weddings	1234	49537	302	83	1	Jalan Sasaran, Jeram, 45800	+60132903338
-天福振龙宫	56433	15880	257	83	1	Ijok, 45000	+60123115780
+天福振龙宫	56433	15880	257	83	0	Ijok, 45000	+60123115780
 AK Fine Resources	53919	17807	222	82	1	Taman Sejati, 63 G, Jln Sejati 1, Ijok, 45700	+60163380963
 Jasmin Garden	50704	18407	298	82	1	Ijok, Bestari Jaya, 45600	+60192099256
 NK Printing	11144	48890	239	82	1	Bangunan Nurul Iman, Jeram, 45800	+60176724814
@@ -109,7 +109,7 @@ Perpustakaan Desa Ijok	46881	18147	137	81	1	Kampung Batu 8, Ijok, 45600	+6033279
 Restoran Ijok Bak Kut Teh	56473	17734	2	81	1	Ijok, 48100	+60166326715
 Kagumi Hardware	52422	18807	71	80	1	Lot 438, Jalan Besar Batu 8 Ijok, 45620	+60332792764
 Kg. Harmoni Ijok	59170	16594	64	80	0	Ijok	
-Mjc Precast Sdn Bhd	58470	9771	324	80	0	32 Jalan Bayu 4, Kuala Selangor, 45000	
+Mjc Precast Sdn Bhd	58470	9771	324	0	0	32 Jalan Bayu 4, Kuala Selangor, 45000	
 Pasar Ekonomi Econsave Ijok 1	60894	19815	13	80	1	No.32, Jalan Ijok Permai 1, Pusat Niaga Ijok Permai, Ijok, Kuala Selangor, 45603	
 Pasar Ekonomi Econsave Ijok2	58703	15636	13	80	0	No. 307A & 307B, (Ground Floor), Kg Baru Ijok, Kuala Selangor, 40160	
 Restoran Arif Maju Ijok Utama	53782	18673	2	80	0	Jalan Ijok Utama 4	
@@ -165,7 +165,7 @@ Madrasah Tahfiz Ar-Ruqaiyyah	22721	43878	287	74	1	Lot 3682 Jalan Rizab Tomi Kamp
 Nusantara Pizza HQ	21692	49991	2	74	1	Lot 36938A, Jln Rizab Masjid, Jeram, 45800	+60133334246
 99 Speedmart	55523	18005	135	73	0	No: 10 & 12, Jalan Ijok Utama 1, Taman Ijok Utama, 45600	+60333626863
 Aktif Unggul Sdn Bhd	54141	18480	227	73	0	8 Jalan Ijok Utama 1, 45600	
-Big Pharmacy	57013	14940	181	73	1	25 Jalan Kepong, Batu, 52000	+60129923325
+Big Pharmacy	57013	14940	181	73	0	25 Jalan Kepong, Batu, 52000	+60129923325
 BondaCoffee	37677	20855	10	73	1	Lot 352, Batu 7, Jln Kuala Selangor, Ijok, 45600	+60172648853
 Kampung Bukit Cherakah.jeram.kuala Selangor	8447	49047	64	73	0	Kampung Bukit Cheraka, Jeram, 45800	
 Kedai Runcit A & N	37353	65140	13	73	0	Kedai Runcit A&N, Jalan Rizab Zazuli, Jeram, 45800	

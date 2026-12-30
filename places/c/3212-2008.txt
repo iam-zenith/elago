@@ -16,7 +16,7 @@ Kidz Care Child Specialist Clinic	19609	32480	555	99	1	No. 9, Ground Floor, Jln 
 Mayton Residence	19092	32654	1	99	1	97, jalan bendera bendahara, taman seri rimba, Mentakab, 28400	+60129213323
 McDonald's	19996	32213	32	99	1	F & B 1, Mentakab Star Mall, No 1, Jln Star City 1, 28400	+6092709540
 Mitsubishi Temerloh	59039	33669	61	99	1	Lot 9301 & 9297, Batu Tiga, Jalan Mentakab, Temerloh, 28000	+60182326630
-Pacific	20326	32011	245	99	1	Mentakab Star Mall, Lorong Bendahara 1, Mentakab Star	+6092785733
+Pacific	20326	32011	245	99	0	Mentakab Star Mall, Lorong Bendahara 1, Mentakab Star	+6092785733
 Pizza Hut Delivery	33348	21838	47	99	0	13-G, Jalan Bunga Raya, Mentakab, 28400	+601300882525
 Public Bank Berhad	31408	21983	328	99	1	No. 16, 18, Jalan Bunga Matahari, Mentakab, 28400	+6092775800
 Restoran Mee Zainal	17356	19577	2	99	1	7 Jalan Sempalit Permai 2, Mentakab, 28400	+60179891559
@@ -133,7 +133,7 @@ KTM Mentakab Railway Station	28819	21500	446	94	0	Mentakab, 28400	+601300885862
 Klinik Pergigian Syarifah	60461	30044	35	94	1	No. 37, Jalan BDS 1, Temerloh, 28000	+60109034161
 Klinik Ratnam	32199	20785	159	94	1	3-1, Jalan Zabidin, Mentakab, 28400	+6092771211
 La Maison The Homestay	18858	31959	70	94	1	26, Jalan Sri Rimba 1, Mentakab, 28400	+60162121808
-Masjid Al-Hidayah	42524	29575	36	94	1	Mentakab, 70200	+60192506910
+Masjid Al-Hidayah	42524	29575	36	94	0	Mentakab, 70200	+60192506910
 Masjid Taman Saga	15166	21768	90	94	1	Saga Utama, Mentakab, 28400	
 Mii Cafe	32500	21935	10	94	1	Jln Ponniah, Mentakab, 28400	+6092779771
 Mitsubishi Temerloh	1860	17761	61	94	0	Lot 9301 & 9297, Batu Tiga, Jalan Mentakab, Temerloh, 28000	+60182326630
@@ -390,7 +390,7 @@ Perniagaan Awal Mutiara	34821	22117	45	81	1	31 Jalan Temerloh, Mentakab, 28400	+
 RM2 Shop	34213	22204	31	81	1	Mentakab, 28400	
 Restoran Ali	31641	21440	10	81	1	37, Jln Ponniah, Mentakab, 28400	+60129687071
 Restoran Tawan	54355	30177	2	81	0	Temerloh, 28000	+60199796682
-SJKC Sungai Kawang	17100	36770	40	81	1	双溪加旺华小, Mentakab, 28050	
+SJKC Sungai Kawang	17100	36770	40	81	0	双溪加旺华小, Mentakab, 28050	
 SMK Mentakab	34129	24402	254	81	0	Jalan Pekeliling, Mentakab, 28400	+6092771155
 Sekolah Menengah Kebangsaan Mentakab	33906	24045	261	81	1	Sekolah Menengah Kebangsaan Mentakab Jalan Pekeliling 28400, Mentakab Pahang, Malaysia	+6092771155
 Semantan Car Tyre and Alignment Services	61149	29367	104	81	1	2, Jalan BDS 2, Temerloh, 28000	+60163536888
@@ -401,7 +401,7 @@ Tien Hou Gong Temple Mentakab	30464	24674	257	81	1	Mentakab
 Wexxim Holdings Sdn Bhd	28979	50686	301	81	1	Jalan Industri 3/5, Mentakab, 28400	+6092778889
 興發茶餐室 Kedai Kopi Heng Huat	38394	26909	10	81	1	1 Jalan Bukit Mentakab 1, 28400	+60126473301
 飞机场小食中心	26515	27058	44	81	0	8 Jalan Bendera Mahkota, Mentakab, 28400	
-Durian Garage	26863	30436	383	80	1	24 JALAN KOMERSIL UTAMA, PUSAT KOMERSIL RAUB, Temerloh, 27600	+60147945262
+Durian Garage	26863	30436	383	80	0	24 JALAN KOMERSIL UTAMA, PUSAT KOMERSIL RAUB, Temerloh, 27600	+60147945262
 Klinik Nur Sejahtera Lppkn Mentakab	32466	20044	34	80	1	Jalan Zabidin, Mentakab, 28400	+6092771488
 Kolej Perisikan Atm	25151	42211	56	80	1	KP ATM Kem Mentakab	
 Kowloon 1973	33308	21635	74	80	0	Mentakab	+60179509018
@@ -584,7 +584,7 @@ Kg Busut Jin.	58009	32922	64	72	0	Temerloh
 Laman Sakinah	53401	16490	180	72	1	Unnamed Road, 28400, Mentakab	+60133395566
 MBS Jaya Enterprise	32750	18984	149	72	1	2, Kedai Desa, Mentakab, 28400	+60199658187
 Restoran Old Buddy	35031	22006	11	72	1	35, 87, Mentakab, 28400	+6092781859
-Restoran Vijay - Kari kepala Ikan Raub	36135	22657	60	72	1	No 120 Rumah Kedai LKND Jalan Cheroh Raub, Mentakab, 27600	+60174761260
+Restoran Vijay - Kari kepala Ikan Raub	36135	22657	60	72	0	No 120 Rumah Kedai LKND Jalan Cheroh Raub, Mentakab, 27600	+60174761260
 S-Cut Hair Studio	38206	27081	224	72	1	No.17,Jalan Bahru, Mentakab, 28400	+60192429394
 SK Batu Kapor	19717	13541	50	72	1	No. 1, Kampung Batu Kapor, 28400, Mentakab, Pahang	+6092701720
 Shell pump car wash batu3 jln karak Mentakab	2986	18248	274	72	1	Mentakab	
@@ -741,7 +741,7 @@ Restoran Maryam Soto	13078	26109	2	61	0	19 Jalan Saga Indah 1/3, Mentakab, 28400
 Tadika Kasih UMI	15479	24030	40	61	0	Jalan Saga 12, Mentakab, 28400	+60199680537
 Tenaga Jaya Construction	58731	32438	227	61	0	No. 2, Jalan Semantan Baru 2, Temerloh, 28000	+60199883296
 快乐茶餐室 Restaurant FAI LOK	19103	20540	242	61	0	8 Jalan Taman Rimba, Mentakab, 28400	+60169367911
-Coway Mentakab - Agent Farida Hasna	34571	22111	359	60	0	Coway Mentakab, Jalan Temerloh, 28400	+601124283754
+Coway Mentakab - Agent Farida Hasna	34571	22111	359	0	0	Coway Mentakab, Jalan Temerloh, 28400	+601124283754
 Dannia Homestay Temerloh	64574	36640	70	60	0	No. 16, Jalan 1/3, Temerloh, 28000	+60172045085
 Hannah Mobile	19973	31460	53	60	0	Mentakab Star Mall, 1, 28000, Jln Star City 1, 28400	+60192189822
 KK Wong Baja	17396	19950	131	60	0	TINGKAT BAWAH, NO. 13, JALAN BALAU, Mentakab, 28400	+601121999299

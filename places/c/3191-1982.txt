@@ -40,7 +40,7 @@ DSemeling Fresh Frozen Seafood	14671	57142	311	92	1	5, Jalan Tasek Indah 1, Seme
 Institut Teknologi PKZ Maju	40147	45377	50	92	1	8A, Bangunan MPSP, Semeling, 08100	+60194448394
 Kampung Masjid Baru Semeling	9454	63587	36	92	0	Kampung Masjid Baru Semeling	
 Modenas	25741	171	340	92	1	Kawasan Perindustrian, Gurun, 08300	+6044668000
-NADI Bedong	40692	41792	133	92	1	Pusat Sebaran Maklumat Nasional, 2007 Lorong Ria 9/7, Padang Serai, 09400	+60193242654
+NADI Bedong	40692	41792	133	0	0	Pusat Sebaran Maklumat Nasional, 2007 Lorong Ria 9/7, Padang Serai, 09400	+60193242654
 Nasi Kandar Perniagaan ZBCH	36545	37355	16	92	0	Semeling	+6044580736
 Perumahan Perwaja Gurun, Kedah	30782	13613	471	92	1	Gurun	+60146024944
 Restoran Al-Fatihah	39435	45078	44	92	0	Semeling	
@@ -53,8 +53,8 @@ Mee Abu	38684	46465	16	91	0	Lot 2, KTM, Semeling, 08100	+60124057361
 Poliklinik Dr Azhar dan Rakan-Rakan	45215	57372	188	91	1	38A, Jln Bistari Jaya 7, Sungai Petani, 08100	+6047270232
 Surau Al-Muhsinin	63518	60877	36	91	0	Sungai Petani, 08000	
 Continental Song Huat Tyres & Battery Sdn Bhd	30412	17984	104	90	1	NO 1, Jalan Waja 1/1, Gurun, 08300	+60125339645
-Institut Tahfiz Ahmadiah	40806	44913	63	90	1	Plot 28030, Sungai Petani, 08100	+6044586222
-Institut Tahfiz Ahmadiah	42467	41411	63	90	1	Plot 28030, Sungai Petani, 08100	+6044586222
+Institut Tahfiz Ahmadiah	40806	44913	63	90	0	Plot 28030, Sungai Petani, 08100	+6044586222
+Institut Tahfiz Ahmadiah	42467	41411	63	90	0	Plot 28030, Sungai Petani, 08100	+6044586222
 Taman ilham Bedong	45408	45783	64	90	0	Sungai Petani	
 Balai Polis Bedong	39313	42162	48	89	0	Jalan Batu Satu, Semeling, 08100	+6044582222
 D'bedong Asia Cafe	36937	37415	44	89	1	Jalan Bedong, Semeling, 08300	
@@ -166,7 +166,7 @@ Taman Sungai Lalang 2	41716	65524	64	74	0	Taman Desa Aman 2, Sungai Petani, 0810
 Caltex Malaysia	63732	63010	124	73	0	23 Jalan Seri Bayu 1, Sungai Petani, 08000	+60124872009
 Masjid Bdr Baru Sg Lalang	58504	60377	36	73	1	Sungai Petani	
 Pasar Malam Bedong	38599	46444	252	73	0	Semeling	
-QD Computer	38770	36250	380	73	0	74 Lorong Damai 5/1, Pengkalan Kundor, 06650	+60194848929
+QD Computer	38770	36250	380	0	0	74 Lorong Damai 5/1, Pengkalan Kundor, 06650	+60194848929
 Taman bandar baru sungai lalang	56052	59298	64	73	0	1, Lorong Jati 34B, Sungai Petani, 08100	
 Eng Keong Agency	38383	46645	270	72	1	No. 24, Jalan Raya, Semeling, 08100	+6044581196
 Gerai Adik Kakak	57600	60433	147	72	0	sebelah masjid taman bandar baru sungai lalang (gerai adik kakak), Sungai Petani, 08100	+60194079727

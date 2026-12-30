@@ -4,11 +4,11 @@ Marrybrown	64540	57744	32	99	1	Susur Wangsa Permai, Tanjung Malim, 35900	+605448
 OYO 1224 Hotel Hajah Rohayah	35083	38628	1	99	1	11, Jalan Wawasan Dagangan 2, Tanjung Malim, 35900	+60350378296
 Shell	23768	24942	41	99	1	21415 Jalan Resident 1, Behrang Stesen, 35950	+60126756486
 Shell	58435	54425	41	99	0	Lot Pt 13559 Mukim Hulu Bernam Bat, Tanjung Malim, 36500	+60127202747
-顺利茶餐室	17874	24974	11	99	1	19 Jalan Besar, Tanjung Malim, 35900	
+顺利茶餐室	17874	24974	11	99	0	19 Jalan Besar, Tanjung Malim, 35900	
 Animall Petstore	62059	56997	273	98	1	18, Jalan Wangsa Jaya, Tanjung Malim, 35900	+601158822024
 Klinik Dr Fariza	35356	39973	459	98	1	No.98, Jalan Wawasan Dagang 1, Tanjung Malim, 35900	+60169007880
 Klinik Haiwan dan Surgeri	61923	56613	282	98	0	Jalan Wangsa Utama, Tanjung Malim, 35900	+60104080201
-Masjid Abdullah Ibnu Mas'ud	64944	60922	36	98	0	Jalan Pelangi 1, Taman Pelangi, Tanjung Malim, 13600	+60194974114
+Masjid Abdullah Ibnu Mas'ud	64944	60922	36	0	0	Jalan Pelangi 1, Taman Pelangi, Tanjung Malim, 13600	+60194974114
 Proton Didi Motors	60871	55848	61	98	1	Lot 4573, Jalan Slim Baru, Tanjung Malim, 35900	+6052108888
 SMK Bandar Behrang 2020	40270	35752	50	98	0	Jalan Wawasan Mesra\nBandar Behrang 2020\n35900 Tanjong Malim\nPerak, Tanjung Malim	+6054581172
 V Shine Auto Spa	60655	55102	274	98	1	38, Jalan Setia Utama, Tanjung Malim, 35900	+6054598248
@@ -30,9 +30,9 @@ Politeknik Sultan Azlan Shah	17743	5203	50	94	0	Hulu Bernam Timur
 Telagamas Motors Sdn Bhd (Tanjong Malim)	65473	58755	61	94	1	4594 Jalan Slim, Tanjung Malim, 35900	+6054590888
 Zheng Yeong Restaurant	64824	58495	11	94	1	28, Jalan Intan Setia 1, Tanjung Malim, 35900	+60123537633
 Cabinstay Behrang	15871	27129	17	93	1	Lot 5603, Jalan Besar, Kuala Kubu Baru, 35950	+60193461044
-Cuckoo Hulu Bernam	10450	41061	45	93	1	9,600 . 27-4 Cuckoo Hulu Bernam Agent, 35900	+60123455285
+Cuckoo Hulu Bernam	10450	41061	45	93	0	9,600 . 27-4 Cuckoo Hulu Bernam Agent, 35900	+60123455285
 Mazlan Auto Aircond	19843	7629	143	93	1	3, Kg Klan Halt, 5A, Hulu Bernam Timur, 35950	+60126037578
-Nona Tomyam	55261	15688	44	93	1	13, Jalan Makmur Utama, Tanjung Malim, 35900	+60109189055
+Nona Tomyam	55261	15688	44	93	0	13, Jalan Makmur Utama, Tanjung Malim, 35900	+60109189055
 Ocean World Laundry	64449	60167	100	93	1	NO.26A, LOT 8863, Jalan Ketoyong, Tanjung Malim, 35900	+60173618208
 Pesuruhjaya Sumpah Tanjung Malim	61502	56187	272	93	1	No 12, Jalan Wangsa Jaya Utama, Tanjung Malim, 35900	+6052150038
 Restoran Liana Tomyam	34975	38875	2	93	1	6, Jalan Wawasan Dagangan 2, Tanjung Malim, 35900	+60193931590
@@ -40,7 +40,7 @@ Sekolah kebangsan bendar behrang 2020	39002	35423	40	93	1	11, Jalan W/M 3/7, Tan
 Behrang Bitara2	19518	7963	243	92	1	3 Persiaran Bitara, Taman Behrang Bitara, Hulu Bernam Timur, 35930	+60195533488
 Everlyfit Studio	60268	54847	49	92	1	16 Jalan Setia Utama, Tanjung Malim, 35900	+60133938394
 Masjid Asy-Syukriah	3168	40609	36	92	1	Kampung Gesir Tengah, Kuala Kubu Baru, 44020	
-Restoran Halia Corner and Catering Murah	54982	15762	2	92	1	1, Jalan Makmur Utama, Tanjung Malim, 35900	+60103428816
+Restoran Halia Corner and Catering Murah	54982	15762	2	92	0	1, Jalan Makmur Utama, Tanjung Malim, 35900	+60103428816
 SK Dato' Kamaruddin	19975	22259	50	92	0	Jalan Kampung Pauh, Hulu Bernam Timur, 35950	+6054544218
 Surau Al Hijrah	57252	16715	36	92	0	Jalan Makmur 28, Tanjung Malim, 35950	+60199348673
 Best Flavour Seafood Restaurant	61536	56296	95	91	1	8, Jalan Wangsa Jaya, Tanjung Malim, 35900	+60174382623
@@ -72,7 +72,7 @@ Surau Kampung Ketoyong	63431	57925	36	86	1	Jalan Ketoyong, Tanjung Malim, 35900
 Tanjung Malim Murugan Temple	57304	52889	264	86	1	Tanjung Malim	
 好好记海鲜饭店	65308	57985	11	86	0	1 Jalan Wangsa 3, Tanjung Malim, 35900	+60176362877
 Bateriku Tanjung Malim	61912	56533	396	85	1	No 3, Jalan Wangsa Utama, Tanjong Malim, 35900	+60165360489
-Bubor Kampong Che Nuar	51347	12904	2	85	1	1 Jln kg sg sekiah batu 7 Behrang Ulu, Tanjung Malim, 35900	+60122506349
+Bubor Kampong Che Nuar	51347	12904	2	85	0	1 Jln kg sg sekiah batu 7 Behrang Ulu, Tanjung Malim, 35900	+60122506349
 D'Perahu Maju Tomyam	62162	56757	2	85	1	Tanjung Malim, 35900	+601111578629
 Homestay Bonda Tg Malim	63026	59681	70	85	1	NO.56, KG. KETOYONG, TG MALIM, PERA, Tanjung Malim, 35900	+60192078955
 Masjid Al-Hidayah	34406	38663	36	85	0	2020, Jalan Wawasan Perdana Utama, Tanjung Malim, 35900	+60194751856
@@ -106,7 +106,7 @@ AKMA Bistro restaurant	65404	58022	2	79	1	4030 tmn wangsa setia, Tanjung Malim, 
 AKMA Bistro restaurant	60410	55647	2	79	1	4030 tmn wangsa setia, Tanjung Malim, 35900	+60126151859
 Agape Community Centre	61468	57204	679	79	0	29H, Jalan Wangsa Jaya, Tanjung Malim, 35900	
 Bandar Sri Behrang	20519	24027	64	79	0	2197, Jalan Sri Behrang 6, Hulu Bernam Timur, 35950	
-Coway Tanjung Malim	14455	33488	12	79	1	1 Jalan Haji Mustaffa Raja Kamal, Tanjung Malim, 35900	+60126220667
+Coway Tanjung Malim	14455	33488	12	79	0	1 Jalan Haji Mustaffa Raja Kamal, Tanjung Malim, 35900	+60126220667
 IKIYO Cheruk Kampung	3669	40916	167	79	0	Lot 2796, Kg Gesir Tengah, Kuala Kubu Baru, 44020	
 IKIYO Cheruk Kampung	60478	27789	167	79	0	Lot 2796, Kg Gesir Tengah, Kuala Kubu Baru, 44020	
 Masjid Bandar Baru Behrang	34423	38820	36	79	1	Behrang, Tanjung Malim	
@@ -126,7 +126,7 @@ elrah exclusive	61440	57291	25	77	0	NO 52,JALAN WANGSA JAYA, Tanjong Malim, 3590
 满记食馆	61832	56970	11	77	0	28, Tanjong Malim, 35900	
 美珍茶室	18067	25041	121	77	0	B8, Jalan Besar, Behrang Stesen, 35950	
 BateriHub Tanjung Malim 2	61490	55093	61	75	0	49 Jalan Setia 1, Tanjung Malim, 35900	+601700816081
-Dewan Majlis Daerah Behrang Ulu	52280	15243	331	75	1	Tanjung Malim, 35900	
+Dewan Majlis Daerah Behrang Ulu	52280	15243	331	75	0	Tanjung Malim, 35900	
 Kg Sg Nilam Behrang Station	10683	23819	64	75	0	Ulu Bernam	
 Pejabat Pos Behrang Stesen	17647	25432	82	75	1	JKR 240, Hulu Bernam Timur, 35450	+601300300300
 SJK Behrang Ulu	53026	15369	427	75	0	A121, Tanjung Malim, 35900	+6054541171
@@ -215,7 +215,7 @@ Damiala Homestay	35367	34737	78	58	0	7, Jalan W/M 3/19, Tanjung Malim, 35950	+60
 Perabot Murti Furniture Factory	62258	53653	86	58	0	No 50, LKM Industrial Park, Jalan Slim Baru, Tanjung Malim, 35900	+60126507453
 Rock Art Design	61593	56952	239	58	0	27a, Jalan Wangsa Jaya, Tanjung Malim, 35900	+601135225776
 Umi Abi Homestay	55540	15973	70	58	0	20, Jalan Makmur 2, Tanjung Malim, 35950	+60133309693
-Galeri Ikhwan Behrang	34173	11216	25	57	0	106, Jalan Wawasan Dagangan 1, Bandar Behrang 2020, Tanjung Malim, 35900	+60182025512
+Galeri Ikhwan Behrang	34173	11216	25	0	0	106, Jalan Wawasan Dagangan 1, Bandar Behrang 2020, Tanjung Malim, 35900	+60182025512
 Perpustakaan Desa Kampung Serigala	22203	44321	137	57	0	Kampung Serigala, Kuala Kubu Baru	
 Surau An Nur	59437	58643	36	57	0	Jalan Wangsa Jaya, Tanjung Malim, 35900	
 Umi Abi Homestay Tanjung Malim	36875	35785	1	57	0	20 Jalan WM 3/2, Tanjung Malim, 35950	+60133309693

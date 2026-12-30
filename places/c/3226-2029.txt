@@ -93,7 +93,7 @@ Adidas Outlet	64352	49534	246	98	0	Suite 1004, 1006, 1008, 1010, 1012, Johor Pre
 Asam Pedas Madu Tiga	28729	4098	16	98	1	Jln Alor Bukit, Kulai, 81000	+60127201607
 Bank Islam	65109	20644	328	98	0	50, Jalan Seri Putra 1, Kulai, 81000	+6076681010
 Broovies Cafe	62879	20779	28	98	1	55, Jalan Kenanga 29/5, Kulai, 81000	+6076651019
-Burberry Outlet	64631	49147	223	98	1	AH2, Indahpura, Johor, 81100	+6076626112
+Burberry Outlet	64631	49147	223	98	0	AH2, Indahpura, Johor, 81100	+6076626112
 Burger King	65120	49378	32	98	1	Stall Nos. 15, 16, 17 & Store No. 4, Johor Premium Outlets, Jalan Premium Outlets., Indahpura, 81000 Kulai, Johor Darul Takzim.	
 Castello Hotel	62009	19316	1	98	1	No.93 &, 94, Jln. Kenanga 29/11, Kulai, 81000	+6076622658
 Der' Cabin Bistro	37591	8399	2	98	1	Sebelah Ptronas, Kulai, 81000	+60177552074
@@ -252,7 +252,7 @@ Masjid Jamek Bandar Kulai	47496	6702	36	96	1	Masjid Bandar Kulai, Kampung Melayu
 Mee Tarik Warisan Asli	61622	21798	11	96	1	Kulai, 81000	+60146053569
 Msheng Tyre and Service Center	51376	16842	104	96	1	4561, Jalan Iris 23, Kulai, 81000	+60108810201
 My Kluang Kulai	63232	20256	10	96	1	67 Jalan Kenanga 29/7, Kulai, 81000	
-Padini Holdings Berhad	64744	48931	135	96	1	Senai, 25300	+6095609809
+Padini Holdings Berhad	64744	48931	135	96	0	Senai, 25300	+6095609809
 Pak Mat Western	56581	21420	2	96	1	Jln SME 3, Kulai, 81000	+601128037882
 Pasar Malam, Temenggong	44475	12663	252	96	1	Taman Temenggong, Kulai, 81000	
 Pasaraya Value Megastore Kulai	54994	13468	13	96	0	Jalan Rumah Pangsa 8, Kulai, 81000	+6076619843
@@ -351,7 +351,7 @@ Uob Bank, Kulai	56752	13649	178	95	1	Jalan Susur Kulai, 81000	+6076631232
 Vincci	64716	48896	289	95	1	Johor Premium Outlets, Suite 300, Jalan Premium Outlets Indahpura, Johor Darul Takzim, Senai, 81000	+6075909262
 ab burn workshop	31539	13847	150	95	1	Jalan Sri Putri 8/2, Kulai, 81000	+60179697130
 南海慈航宫	59312	28452	145	95	1	2044, Jalan Kemboja 36/15, Kulai, 81000	+6076634220
-古来海南会馆 - 天后宫	53185	2851	540	95	1	lot6580,jalan kota tinggi-kulai,81100 kulai	
+古来海南会馆 - 天后宫	53185	2851	540	95	0	lot6580,jalan kota tinggi-kulai,81100 kulai	
 名家国际技术与职业培训学院 Mps Tvet	59312	20869	620	95	1	562 Jalan Kenanga 29/18, Kulai, 81000	+601116657296
 和平餅家 · 一站式婚嫁囍鋪	63038	21778	73	95	1	18 Jalan Kenanga 29/1, Kulai, 81000	+601113143177
 怡保仔	50454	6696	121	95	1	Unnamed Road, Kulai, 81000	+6076619827
@@ -418,7 +418,7 @@ Zhin Heng Hardware - Indahpura	52513	20908	71	94	1	14 Jalan Indah, Kulai, 81000	
 梦幻茶餐室	45516	11356	44	94	1	6030, Jalan Siantan 1, Bandar Indahpura, Kulai, 81000	+6076632000
 满佳香佛具神料专卖店	62782	19905	6	94	0	87 Jalan Kenanga 29/7, Kulai, 81000	+60123863886
 焙爾森麵包坊Breadson Confectionary&Bakery House	41341	15068	68	94	1	471 Jalan Gemilang 6, Kulai, 81000	
-茶霸 -Tea Bar	62361	20623	28	94	1	82 Jalan Sutera Tanjung 8/4, Skudai, 81300	+60137308776
+茶霸 -Tea Bar	62361	20623	28	0	0	82 Jalan Sutera Tanjung 8/4, Skudai, 81300	+60137308776
 食尚·早点	52104	19799	121	94	1	237 Jalan Kiambang 15, Kulai, 81000	
 3Q MRC Junior	42558	4852	106	93	1	No. 135 & 136, Jalan Anggerik 6, Kulai, 81000	+60189602688
 Clever Indahpura	59699	19817	287	93	1	593A, Jalan Kenanga 29/19, Kulai, 81000	+601159302468
@@ -524,15 +524,15 @@ Bandar Pulai Jaya	50118	65093	64	91	0	1371, Jalan Pulai Jaya 48, 81110	+60106617
 Bateriku Bandar Putra	64136	13264	396	91	1	4918, Jalan Merbau 12, Bandar Putra, Kulai, 81000	+60107846260
 BioRehab Physiotherapy Centre	47877	14926	284	91	1	5252, Jalan Matahari, Kulai, 81000	+601116296918
 CueTopia Snooker	63192	20217	308	91	1	67a Jalan Kenanga 29/7, Kulai, 81000	
-D anjungrimba	47104	8142	2	91	1	Jalan Kampung Melayu Raya, Kulai, 85000	+60176060952
-Don Don Artspace 東東的藝術空間	44515	12215	535	91	0	3 Jalan EKO Botani 1/10, Iskandar Puteri, 79200	+601116789316
+D anjungrimba	47104	8142	2	91	0	Jalan Kampung Melayu Raya, Kulai, 85000	+60176060952
+Don Don Artspace 東東的藝術空間	44515	12215	535	0	0	3 Jalan EKO Botani 1/10, Iskandar Puteri, 79200	+601116789316
 Fidani	63840	48886	192	91	1	206, Johor Premium Outlets, Jalan Premium Outlets, Senai, 81000	+6075909300
 Genting Indahpura	51689	17403	243	91	1	PTD 107562, Jalan Persiaran Indahpura 6, Indahpura, Kulai, 81000	+6076631188
 HD Auto Works	59852	20744	150	91	1	387, Jalan Kenanga 29/10, Kulai, 81000	+60197558709
 Heng Park Junction Foodcourt . Indahpura Kulai	51410	20277	44	91	1	Jalan Kiambang 12, Kulai, 81000	+60167606562
 J Perfect HAIR SALON	46233	4547	224	91	1	4 Jalan Anggerik 1, Kulai, 81000	+60164403057
 JD Jordan Taiwan Car Beauty Center	52292	19746	274	91	1	Pusat Komersial Indah, 240, Jalan Kiambang 15, Kulai, 81000	+60187892926
-Jabatan Imigresen Malaysia Segamat Johor	46034	4798	133	91	1	Bangunan Pejabat-Pejabat Kerajaan, Jalan Omar, Kulai, 85000	+6079329280
+Jabatan Imigresen Malaysia Segamat Johor	46034	4798	133	91	0	Bangunan Pejabat-Pejabat Kerajaan, Jalan Omar, Kulai, 85000	+6079329280
 Jang Won Korea BBQ	62128	20552	177	91	1	185, Jalan Kenanga 29/4, Kulai, 81000	+6076607506
 Jia Ho Furniture	40966	12681	86	91	1	69, 70, Jalan Gangsa 1, Kulai, 81000	+60127206131
 Kk Super Mart	62230	20838	31	91	1	201 Jalan Kenanga 29/4, Kulai, 81000	+6076651115
@@ -803,7 +803,7 @@ A|X Outlet	64472	49100	239	85	1	Jalan Premium Outlets, Bandar Indahpura, Johor P
 BALENCIAGA	65416	42378	310	85	1	Suite 702, Jalan Premium Outlets, Indahpura, Kulai, Johor Darul Takzim, 81000	+6076626021
 BOSS Outlet	64454	49849	323	85	0	Lot 602/602A Johor Premium Outlets, Kulai, 81000	+6076606507
 Bekam Bayaran Ikhlas Hati Kulai	50062	7799	23	85	1	261 Jalan Sultanah, Kulai, 81000	+60178429984
-Castrol Auto Service Workshop - Weng Soon Auto Care Service	49049	5446	189	85	1	No 65, Jalan Besar, Johor, 86000	+6077718702
+Castrol Auto Service Workshop - Weng Soon Auto Care Service	49049	5446	189	85	0	No 65, Jalan Besar, Johor, 86000	+6077718702
 Cio Wei Xian	62469	20618	28	85	1	172 Jalan Kenanga 29/4, Kulai, 81000	+60127670992
 Coffee Project Van	63715	21177	74	85	1	34, Jalan Kenanga 29/1, Kulai, 81000	+60197789199
 Eaton Industries Sdn Bhd (Johor Warehouse)	25594	6225	6	85	0	58 Jalan Lagenda 2, Taman Lagenda Putra, 81000 Kulai, Johor	+60128922326
@@ -876,7 +876,7 @@ Yc Lube & Battery - Southern	61070	19757	646	84	0	418 Jalan Kenanga 29/10, Kulai
 marina well hotel	62868	22067	1	84	1	28A & 29A, Jalan Kenanga 29/1, Kulai, 81000	+6076607676
 佛安神料 Kulai	39811	10387	6	84	0	622 Jalan Berjasa 6, Kulai, 81000	+6076637293
 古来万仙庙	45670	7404	257	84	1	1 Jalan Budiman, Kulai, 81000	+60125154421
-古来广肇会馆 Kwang Shiu Association Kulai	49965	6664	98	84	1	21 LORONG 2, Kulai	+60197355556
+古来广肇会馆 Kwang Shiu Association Kulai	49965	6664	98	84	0	21 LORONG 2, Kulai	+60197355556
 天慈神料佛具一站式中心	40334	11497	45	84	1	152 Jalan Berjasa 6, Kulai, 81000	+60167337272
 Absolute Thai JPO	63357	48501	3	83	1	Jalan Premium Outlets, Indahpura, 81000, Kulaijaya, Johor, Senai	+6075909221
 BSN Kulai	51962	6953	178	83	1	132, Jalan Susur Kulai 3, 81000	+60326131900
@@ -1095,7 +1095,7 @@ AS Industrial Gas	37591	295	303	77	1	Ground Floor, No.3, Jalan Pelanduk, Kulai, 
 AYAM GEPUK	61980	20868	2	77	0	219, Jalan Kenanga 29/2, Kulai, 81000	
 Absolute Thai	63556	48589	3	77	0	Suite 1002, Johor Premium Outlets, Kulai, 81000	
 Affin Bank Kulai	42455	2655	178	77	1	13 Susur Kulai 4, 81000	+6076638724
-Akademi Kenegaraan Malaysia Negeri Johor	16451	48485	133	77	1	BLOK A, ARAS 1, WISMA PERSEKUTUAN JOHOR BAHRU, JALAN AYER MOLEK, 80000	+6072227455
+Akademi Kenegaraan Malaysia Negeri Johor	16451	48485	133	77	0	BLOK A, ARAS 1, WISMA PERSEKUTUAN JOHOR BAHRU, JALAN AYER MOLEK, 80000	+6072227455
 Amani Cafe	51228	6179	28	77	0	No 10 Arked Mara Kulai, Jalan Ayer Hitam - Kulai, 81000	
 Angsana Johor Bahru Mall	29690	5877	245	77	0	No. 52, Johor Bahru, 81200	+6072391631
 Anytime Fitness Kulai Indahpura	50784	19238	649	77	1	Jalan Kiambang 10, Kulai, 81000	+60197228238
@@ -1346,7 +1346,7 @@ Uncle Brown	18301	14697	135	75	0	ioi mart, Lot C, Taman Lagenda Putra, 81000 Kul
 Veronique Beauty and Nail Centre	41591	13321	224	75	1	No. 71-A, Jalan Gangsa 1, Taman Gemilang, Kulai, 81000	+6076639581
 培苗全脑幼儿园&教育中心(古来幼儿园)	27249	8476	106	75	1	760, Jalan Sri Putri 2, Kulai, 81000	+60127673256
 琴之音音乐学院	41602	3463	266	75	1	13, Jalan Bunga Ros, Kulai, 81000	+60167123863
-竹林素食	49567	5783	184	75	1	43 Jalan Gaya 25, Ulu Tiram, 81800	+601116157582
+竹林素食	49567	5783	184	0	0	43 Jalan Gaya 25, Ulu Tiram, 81800	+601116157582
 艺能教育及安亲中心	24188	9239	50	75	1	1410a Jalan Lagenda 51, Kulai, 81000	+60167596020
 AM PM Pharmacy	63852	20996	181	74	0	1, Jalan Kenanga 29/1, Kulai, 81000	+601115253286
 AST Smart Group Sdn Bhd	55750	19334	227	74	1	No 5, Jalan SME 1, Kulai, 81000	+6076607919
@@ -1357,7 +1357,7 @@ Cheesy Port	64284	13109	2	74	1	4915, Jalan Merbau 12, Kulai, 81000	+601136612381
 Felda Travel Agen Haji & Umrah Johor	63755	11506	8	74	1	Jalan Merbau 18, Kulai, 81000	+60177209963
 Hao Street Grill	25981	7433	45	74	1	Ioi Mart, Lot C, Taman Lagenda Putra, 81000 Kulai, Johor	+601163950058
 Institut Latihan Teknikal Putra (Hexa Pro)	59877	19057	45	74	0	Jalan Seri Putra 1, Kulai, 81000	+6076634709
-LUXE	50107	6513	171	74	1	24 Jalan Undan 18, Johor Bahru, 81200	+60103890018
+LUXE	50107	6513	171	0	0	24 Jalan Undan 18, Johor Bahru, 81200	+60103890018
 Madrasah Tahfiz Ashabus Suffah	65296	12309	52	74	1	Lot 51807, Jalan Jati 9, Kulai, 81000	+60197102237
 Pasar Raya KVS	47650	13171	13	74	1	5625 & 5626, Jalan Matahari 34/11, Kulai, 81000	+60167229553
 Pejabat Tanah Kulaijaya	55290	14137	133	74	1	Jalan Pejabat Kerajaan, Kulai, 81000	+6076631809
@@ -1368,7 +1368,7 @@ Restoran Izath Corner	64910	31741	60	74	1	1157, 7, Jalan Jambu Batu, Senai, 8140
 SK Agama Kulai 2	52985	9910	50	74	1	Kulai	+6076622443
 SK Kulai 1	52371	10398	40	74	1	Kulai	+6076631226
 Smart Little Beans Kulai Taman Timur,古来东方花园小荳荳三语阅读园地	40334	11497	6	74	0	152 Jalan Berjasa 6, Kulai, 81000	+60106693255
-Strait Vape - Kulai	22232	5959	286	74	1	Taman Lagenda Putra, Kulai, 81900	+60138448330
+Strait Vape - Kulai	22232	5959	286	74	0	Taman Lagenda Putra, Kulai, 81900	+60138448330
 Tadika Flamingo Kulai	51455	19320	106	74	1	216, 216A & 215A, Pusat Komersial Indah, Jln Kiambang 14, Kulai, 81000	+601110925251
 Taman Makmur	57435	4808	64	74	0	368 Jalan Makmur 14, Kulai, 81000	
 Unity Space	51358	19657	232	74	1	226A & 225A, Jalan Kiambang 15, Kulai, 81000	+601120882453
@@ -1380,7 +1380,7 @@ VIVO Concept Store Aeon Kulai - LUCKY NINE	61195	22242	53	74	1	F49 First Floor, 
 爱心幼儿园 Love Kinder HQ	41159	4621	287	74	1	4 Jalan Bunga Ros, Kulai, 81000	+60177414914
 素心素食齋料	27937	10315	360	74	1	1719 Jalan Sri Putri 4/1, Kulai, 81000	+6076638492
 A&J Autotec Sdn Bhd	55211	20247	150	73	1	SME, 85, Jalan SME 3, Kawasan Perindustrian, Kulai, 81000	+60127663399
-AW Hobby	62827	20788	135	73	1	194 Jalan Ban Foo, Ulu Tiram, 81800	+60167855848
+AW Hobby	62827	20788	135	73	0	194 Jalan Ban Foo, Ulu Tiram, 81800	+60167855848
 AZ Motorsport - Indahpura Kulai	50590	24497	150	73	1	AZ MOTORSPORT, 18 &19, Jalan Kiambang 2, Pusat Komersial Indah, Kulai, 81000	+601111756540
 Apple King Kindergarten	39492	5725	106	73	0	5 Jalan Sentosa 11, Kulai, 81000	
 Auto Skyline	54698	19331	561	73	1	Kawasan Perindustrain SME, 2, Jalan SME 1, Kulai, 81000	+60167162333
@@ -1487,7 +1487,7 @@ Hong Kok Stainless Steel Fabrication	40271	4858	522	71	0	Jalan Bunga Kekwa, Kula
 Indahpura Teratai	61502	25903	80	71	0	Jalan Teratai 36/38, Kulai, 81000	
 J&t Express Kulai	51473	7172	244	71	0	Kulai	
 Jasmin7 HQ Johor - Arie Borong	64404	20585	360	71	0	7A Dataran Niaga Felda Sungai Sibol, Kulai, 81000	+60142774877
-Jy幸运水晶阁	60421	20944	135	71	1	29 Jalan Kenangan, Johor Bahru, 81100	+6076600785
+Jy幸运水晶阁	60421	20944	135	71	0	29 Jalan Kenangan, Johor Bahru, 81100	+6076600785
 KFC	30839	28910	152	71	1	153 Jalan Lengkungan, Kulai, 81000	+6076639529
 KUDA MOTOR	39646	998	61	71	1	Lot 8027, Jalan Susur Kulai 5, Taman Nam Tak, 81000	+60136063300
 Kampung Pertanian	60706	13070	307	71	0	Lorong Durian, Kulai	
@@ -1521,7 +1521,7 @@ ds steel work trading	26134	9441	227	71	1	1207, Jalan Sri Putri 3/3, Kulai, 8100
 榮記魚頭爐 LoongKee	51797	19987	2	71	1	Pusat Komersial Indah, 178, Jalan Kiambang 12, Kulai, 81000	+601136683849
 海外天海鮮飯店	56609	15139	44	71	1	127 Jalan Jambu Bol Indahpura, Kulai, 81000	+601136668699
 靖学堂	60029	20272	287	71	1	583A, Jalan Kenanga 29/19, Kulai, 81000	+60126265831
-Asam Pedas Tok Sari	51319	6904	2	70	1	No 17125, Jalan murai 4, Bandar Putra Kulai, 81000 Kulai	+601110750053
+Asam Pedas Tok Sari	51319	6904	2	70	0	No 17125, Jalan murai 4, Bandar Putra Kulai, 81000 Kulai	+601110750053
 Aurora Stall Dealer	59579	32237	124	70	0	1046, Jalan Muhibah 1, Kulai, 81400	+601110052360
 Beauty Creations Salon	43349	3520	224	70	1	30, Jalan Anggerik 2, Kulai, 81000	+60127843338
 Borneo Auto Care	56365	15081	150	70	1	NO 418 & NO 419 JALAN JAMBU BATU 1/1 TAMAN MUHIBBAH SALENG 81400 SENAI, JOHOR, Kulai	+60177708087
@@ -1711,7 +1711,7 @@ Share Town Co-working Space	50830	21096	474	65	0	272A, Jln Kiambang 11, Kulai, 8
 The Body Shop Malaysia	64398	45418	96	65	0	Suite 522-D2, Johor Premium Outlets, Jalan Premium Outlets Indahpura, Senai, 81000	+60125246608
 The Clinic, Kulai 蓝氏医务所	42040	13876	88	65	0	39, Ground Floor, Jalan Gangsa 1, Kulai, 81000	+60102307188
 UOB Kay Hian Securites Sdn. Bhd	49117	7470	178	65	0	No. 42-8, Jalan Besar, Taman Kulai Besar, 81000	+6076637398
-四季家乡小厨	50773	63904	11	65	0	84 Jalan Sentral 1, Iskandar Puteri, 79100	+601110877533
+四季家乡小厨	50773	63904	11	0	0	84 Jalan Sentral 1, Iskandar Puteri, 79100	+601110877533
 AF Xuan Enterprise	61218	19963	13	64	0	335, Jalan Kenanga 29/9, Kulai, 81000	+60165109778
 Ber Ouis Hair Styling	61804	23460	111	64	0	863, Jalan Teratai 36/17, Kulai, 81000	+6076608863
 Connor Manufacturing Services	54789	26817	124	64	0	24, Jalan I-Park 1/2, Kulai, 81000	+6076608198
@@ -1748,7 +1748,7 @@ Masjid Al-Taufiqiyah Taman Mewah	50864	653	36	63	0	Jalan Selendang, Kulai, 81000
 Master Lee Wellness	51080	20303	23	63	0	280, Jln Kiambang 11, Kulai, 81000	+60189066887
 Multiversalism	40072	3293	135	63	0	22a Jalan Bunga Raya, Kulai, 81000	
 Nasi Lemak Qulaifornia	60598	20580	44	63	0	352, Jalan Kenanga 29/9, Kulai, 81000	+6076639199
-Proton JB Sales - Rozi	43264	3092	61	63	0	143A,Main Road, Senai, 81400	+60167796517
+Proton JB Sales - Rozi	43264	3092	61	0	0	143A,Main Road, Senai, 81400	+60167796517
 Rock Burger	61804	23423	2	63	0	864, Jalan Teratai 36/17, Kulai, 81000	+60137242828
 S2A Project Garage	26982	8203	134	63	0	750, Jalan Sri Putri 2, Kulai, 81000	+60186602445
 SAJ	62885	20515	133	63	0	124, Jalan Kenanga 29/6, Kulai, 81000	+6076637925
@@ -1793,7 +1793,7 @@ Squid Boy	61701	21248	32	62	0	PTD 106273, Persiaran Indahpura Utama, Kulai, 8100
 Tasneem naturel kulai, senai, bandar putra jb	29536	14259	6	62	0	jalan sri putri 6/12,taman putri,kulai\n, 81000	+601163687894
 Tea Garden Aeon Kulaijaya	61661	21585	139	62	0	LOT G55, AEON MALL, Kulai, 81000	+60162194235
 Thailicious	64665	49507	147	62	0	Jalan Premium Outlets, Senai, 81000	+60137753900
-Vbk Goat Farm	41858	2269	138	62	0	24 Jalan Kelapa Sawit 2, Kulai, 81030	+60127171455
+Vbk Goat Farm	41858	2269	138	0	0	24 Jalan Kelapa Sawit 2, Kulai, 81030	+60127171455
 i-Park	56468	29433	77	62	0	Kawasan Perindustrian i-Park, 11, Jalan I-Park 1/1, Kulai, 81000	+6072881808
 古来培苗全脑幼儿园 Tadika Semaian	27818	8092	50	62	0	644 Jalan Sri Putri 2/5, Kulai, 81000	+6076622543
 蔡氏濟陽堂 - 新山区	56251	13782	232	62	0	124 Jalan Susur Kulai 2, 81000	
@@ -1866,7 +1866,7 @@ C O P P E R _ S T E a K _ H O U S E	61286	18944	76	59	0	438 Jalan Kenanga 29/11,
 Dafi Fitness Official	50705	20488	49	59	0	256 Jalan Kiambang 10, Kulai, 81000	+60177599680
 Farmasi Dunia Sihat Sdn Bhd	50841	6803	181	59	0	32, Lorong Ismail, Kulai, 81000	+60127703479
 FashionistaBoutique	50943	20772	239	59	0	273-A, Pusat Komersial Indah, Jln Kiambang 11, Kulai, 81000	+60137054969
-First Step Taman Universiti By Xtreme	8590	49869	534	59	0	17a Jalan Kebudayaan 6, Skudai, 81300	
+First Step Taman Universiti By Xtreme	8590	49869	534	0	0	17a Jalan Kebudayaan 6, Skudai, 81300	
 HitamManis Coffee House	33257	17417	10	59	0	8502, Jalan Sri Putri 10/4, Kulai, 81000	+60146102880
 JC Car Accessories	56422	15723	150	59	0	Jln. Jambu Mawar, Kulai, 81000	+60167159261
 Js Motorcycle sdn bhd	42188	14140	4	59	0	33 Jalan Gangsa 1, Kulai, 81000	+601111294632
@@ -2118,7 +2118,7 @@ Urban Space	63135	20219	44	53	0	68b Jalan Kenanga 29/7, Kulai, 81000	+6011274994
 Varta battery Kulai	48110	15199	150	53	0	JALAN MATAHARI INDAHPURA, Kulai, 81000	
 YL Precision Engineering	26356	11157	72	53	0	1308, Jalan Sri Putri 3/5, Kulai, 81000	+6076624177
 YS Speed Tyre & Battery Service Centre	61417	19809	189	53	0	331 Jalan Kenanga 29/9, Kulai, 81000	+6076626809
-古来鲜美生果~	41466	3256	304	53	0	6 Jalan Kelapa Sawit 2, Kulai, 81030	+60108829802
+古来鲜美生果~	41466	3256	304	0	0	6 Jalan Kelapa Sawit 2, Kulai, 81030	+60108829802
 手鸡店	25747	533	2	53	0	JALAN TROPIKA 1, Kulai, 81000	+6076608700
 文盛香佛具神料贸易	40567	3655	312	53	0	2 Jalan Bunga Raya 2, Kulai, 81000	+60127439919
 艺齐乐 Easy Art Atelier	50722	23897	129	53	0	No. 63-A Jalan Kiambang 3, Pusat Komersial Indah, Kulai, 81000	+60123359024

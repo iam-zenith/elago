@@ -110,7 +110,7 @@ Tanah Perkuburan Pengkalan Gate	50300	17871	36	97	1	STESYEN 31500, JALAN MASJID,
 怡保168佛行,包佛牌供请佛牌	43554	114	90	97	1	NO 1167 1/4p KAMPUNG BARU \nBUKIT MERAH 31500 LAHAT PERAK, Ipoh	+60175989880
 香姐素食	17396	53505	2	97	1	Sungai Terap, 30200	+60164337271
 鸣凤酒家-布先	17635	53708	11	97	1	37, Main Road, Sungai Terap, 31550	+6052881362
-Charles & Keith	62344	14627	105	96	1	Lot G19, Ground Floor, 2, Susunan Stesen 18, Ipoh, 30450	+6053215721
+Charles & Keith	62344	14627	105	96	0	Lot G19, Ground Floor, 2, Susunan Stesen 18, Ipoh, 30450	+6053215721
 Dr Specs - AEON STATION 18 IPOH	62299	13963	258	96	1	G05, Ground Floor, Aeon Station 18 Shopping Centre, No2, Susunan Stesen 18, Ipoh, 31650	+60125679732
 E Farmasi	62185	17838	181	96	1	AG 51-53, Ground Floor, Pengkalan Emas Mall, Jalan Pasir Puteh, Ipoh, 31650	+6053233208
 Energy Hair Studio	27061	55208	111	96	1	Persiaran Pinggiran Saujana 23, Batu Gajah, 31000	+601161501099
@@ -292,7 +292,7 @@ Taman Pegoh	59625	19688	77	91	0	Ipoh
 Taman Sri Wangsa,Batu Gajah,Perak	30571	59163	64	91	0	Batu Gajah	
 Ultra Racing Ipoh - Vehicle Safety Bar	36226	20056	383	91	1	137218 Jalan Lahat, Kawasan Perusahaan Menglembu, Ipoh, 31450	+601156803093
 万里望大排檔海鮮飯店	45721	197	11	91	1	Jalan Lee Ming Hin, Ipoh, 30200	+60165149848
-糖哥卖棺材	18124	52302	483	91	1	65 Jalan Masjid, Ipoh, 31650	+60167153360
+糖哥卖棺材	18124	52302	483	91	0	65 Jalan Masjid, Ipoh, 31650	+60167153360
 Arrow Systems Sdn Bhd	35106	25614	318	90	1	1 Persiaran Industri Lahat, Ipoh, 31500	+6053217968
 Ban Lian New Second Hand Auto Supply	46062	18891	87	90	1	"No. 49997, Jalan Pengkalan Lahat", Ipoh, 31500	+6053222266
 CSL Iron Works And Stainless Steel	33069	23220	227	90	1	59 Medan Lahat 4, Ipoh, 31500	+60164772229
@@ -480,7 +480,7 @@ MR DIY	63299	15480	38	84	1	27 Susuran Stesen 18, Ipoh, 31650	+60389611338
 Masjid Jamek Al-Dinniah	58680	2311	36	84	0	32, Jalan Sri Kinta 13, Ipoh, 31650	
 My Hair & Nail Studio	59960	15746	214	84	1	61, Medan Stesen 19/3, Ipoh, 30550	+60165209861
 Oldtown White Coffee	28524	46637	2	84	1	No 15A, Persiaran Batu Gajah Perdana 1, Taman Batu Gajah Perdana, Sungai Terap, 31550	+6053654603
-Pppppp	56598	25036	86	84	1	1 Laluan Persiaran Pengkalan 2, Ipoh, 31450	+6053228797
+Pppppp	56598	25036	86	84	0	1 Laluan Persiaran Pengkalan 2, Ipoh, 31450	+6053228797
 SSR Motor Enterprise	63528	12709	134	84	1	54, Jalan Pengkalan Barat 32, Ipoh, 31650	+601126539527
 SaddamSignature	61718	12600	2	0	0	Restoran Nasi Kandar Saddam, Bandar Kuala Lumpur, 50100	+60178678673
 Taman Batu Gajah Transit	32741	58614	27	84	1	Batu Gajah	
@@ -538,7 +538,7 @@ Firdaus Roti Canai	63033	25759	10	81	1	Ipoh, 31500	+60174785778
 Gwister Barbers	61752	7942	110	81	1	7, Jalan Pengkalan Pertama 1, Ipoh, 31650	+60182267279
 Kg Pasir Putih, Ipoh	65029	1386	64	81	0	Ipoh	
 Lupwei Cabin & Transport Sdn Bhd	30765	39072	815	81	1	PT 3812, Jalan Lahat, Belanja, 31550	+60195125276
-Madam Kok Dim Sum Malaysia	12145	41301	2	81	1	L1-235A (FIRST FLOOR, EAST COURT) IOI CITY MALL, Belanja, 62502	+60168128620
+Madam Kok Dim Sum Malaysia	12145	41301	2	81	0	L1-235A (FIRST FLOOR, EAST COURT) IOI CITY MALL, Belanja, 62502	+60168128620
 Medan Selera at Lotus's Station 18	61058	16074	147	81	0	Lotus's Station, 18, Medan Stesen 18/9, Ipoh, 31650	
 My Own Music Studio	61576	14746	127	81	1	57, Medan Stesen 18/1, Ipoh, 31650	+60187826944
 PESDC Automotive Department	36670	36751	56	81	1	Jalan Johan 2/2,Kawasan Perindustrian pengkalan 2, Sungai Terap, 31500	+6053668869
@@ -614,7 +614,7 @@ Taman Saujana Megah	26566	54625	27	79	0	Jalan SM 1, Batu Gajah, 31000
 Tesco Stesen 18,Pasir Puteh,Ipoh.	61644	16318	135	79	1	Ipoh	
 Venus Distributor Sdn Bhd	51012	30145	848	79	1	2, Persiaran Kilang Pengkalan 28, Ipoh, 31500	+60165555584
 Warung Warisan Pengkalan Pegoh	59727	22255	2	79	1	Indah, 86, Jalan Desa Pengkalan, Ipoh, 31500	+601113123491
-Yew Lee Pacific Group	56957	48256	419	79	1	No. 18, Jalan Johan 2/1, Kawasan Perindustrian Pengkalan 2, Pusing, 31550	+6053668608
+Yew Lee Pacific Group	56957	48256	419	79	0	No. 18, Jalan Johan 2/1, Kawasan Perindustrian Pengkalan 2, Pusing, 31550	+6053668608
 布先槟榔园容姐刀麻切 - 住家	20992	52032	20	79	0	99 Lorong Pinang, Asam Kumbang, 34600	
 霹雳廉贞书画印协会	60114	15890	18	79	0	31 Medan Stesen 19, Ipoh, 31650	
 Apple Online	62731	12648	467	78	1	92 Jalan Pengkalan Barat 32, Ipoh, 31650	+601159909529
@@ -625,7 +625,7 @@ Cmt performance	59954	15479	268	78	1	72, Medan Stesen 19/3, Ipoh, 31650	+6019216
 DS AIR COOL Resources	53253	31299	262	78	1	46 Persiaran Perindustrian Pengkalan 35, Ipoh, 31500	+60165505810
 Fossil Store - Station 18	62731	14973	135	78	1	Ipoh Station Cafe, 23 Medan Stesen 18/16, 31650	+6053217561
 Kafe Fascination	43798	5482	10	78	0	Laluan Bukit Merah 2, Ipoh, 31450	
-KeiKei 线上副业Lg puricare	63903	13135	229	78	1	19 Laluan Perpaduan Ria 2, Ipoh, 31150	+60124385219
+KeiKei 线上副业Lg puricare	63903	13135	229	0	0	19 Laluan Perpaduan Ria 2, Ipoh, 31150	+60124385219
 Kopitiam 888	17111	53566	11	78	0	Jalan Keretapi Lama, Sungai Terap, 31550	
 Menglembu Impiana Adril	48304	8502	36	78	1	Jalan Menglembu Impiana 12, Ipoh, 31450	+60104675866
 Saujana Hotel & Villa	25258	55594	1	78	0	Taman Saujana, Batu Gajah, 31000	
@@ -660,7 +660,7 @@ Ckt Group Ipoh	58197	14626	268	77	1	81 Jalan Pengkalan Utama 12, Ipoh, 31650	+60
 Clearwater Sanctuary Golf Resort Bhd	53225	61611	36	77	0	Lot 6019, Jalan Changkat Larang, Batu Gajah, 31000, Batu Gajah, Perak	+60379561453
 D Espresso Cafe	62589	12631	10	77	1	102, Jalan Pengkalan Barat 32, Ipoh, 31650	+60146655600
 Dream House Furnishing	59465	17552	86	77	1	23-25,Medan Stesen 19, Ipoh, 31650	+6053228112
-Dyna Plastics Sdn Bhd	27403	43952	45	77	0	169, Hala Perusahaan Menglembu 13, Kawasan Perusahaan Menglembu, Ipoh, 31450	+6052812020
+Dyna Plastics Sdn Bhd	27403	43952	45	0	0	169, Hala Perusahaan Menglembu 13, Kawasan Perusahaan Menglembu, Ipoh, 31450	+6052812020
 Eight Eight Two Kopitiam	22539	55929	10	77	1	52, Persiaran Medan Pusing, Kampung Peti Baru, 31550	+60107784882
 Ene Computer Dot Com Sdn Bhd	59983	17527	380	77	1	No 3, Medan Stesen 19, Station 18, Ipoh, 31650	+6053221033
 Energy hair studio	61462	14635	111	77	0	Station 18, Ipoh, 31650	+6053212455
@@ -768,7 +768,7 @@ Laundry Hub	61320	13316	100	76	1	7, Medan Stesen 18/2, Ipoh, 31650	+60165505757
 Maggie n Joy Salon	60017	16635	110	76	1	23 Medan Stesen 19/3, Ipoh, 31650	+60165579826
 Masjid Al Kariah	48014	11169	36	76	1	Pengkalan Gate, Ipoh, 31500	
 Noury Beauty	61195	12569	224	76	1	144a Jalan Pengkalan Barat 32, Ipoh, 31650	+601111465925
-Nur Soup Corner Bt.Gajah	59073	11394	2	76	1	16 Jalan Rotan Gajah, Batu Gajah, 31000	+601133237318
+Nur Soup Corner Bt.Gajah	59073	11394	2	76	0	16 Jalan Rotan Gajah, Batu Gajah, 31000	+601133237318
 Papan Memorial - Perak 甲板 - 霹雳州	19222	38315	483	76	1	Lot 337427, Papan Lama, Papan, Jln Besar, Pusing, 31550	+60164421069
 Pejabat Urusan PUBI Perak & Kopubi Perak Bhd	62799	16901	146	76	1	Susuran Station 18, Ipoh, 31500	
 Pekan Ipoh	57486	1755	64	76	0	Ipoh	
@@ -836,7 +836,7 @@ pusat jagaan sri manja	47587	2159	84	74	1	115,, JALAN Menglembu Timur 16 31450 M
 Ansoon Superior Industries Sdn. Bhd. 200001004561/507166-V	27181	48729	632	73	1	PT14507, Persiaran BG Perdana 6, Taman Batu Gajah Perdana, Sungai Terap, 31550	+60123929811
 Aroma Nyonya Recipe	63374	13466	2	73	1	4, Medan Stesen 18/9, Ipoh, 31650	+60163029323
 Ban Zheng Motor	59397	15725	150	73	1	13 Medan Stesen 19A, Ipoh, 31650	+6053215675
-Bengkel Ketuk dan Cat Mie	37392	24996	274	73	1	24, Persiaran Lahat 7, Ipoh, 31450	+60104683005
+Bengkel Ketuk dan Cat Mie	37392	24996	274	73	0	24, Persiaran Lahat 7, Ipoh, 31450	+60104683005
 CARiNG Pharmacy	62760	14405	181	73	1	Shopping Centre, LOT G02, G Floor AEON Ipoh, 2, Susunan Stesen 18, 31650	+60126347427
 Double Seven Technology	43781	6166	45	73	1	no30, jalan kilang bukit merah 1 taman bukit merah menglembu, Ipoh, 31450	+60143086077
 D’Garden @Tadika Dino Cemerlang	20940	58051	287	73	1	2, Jalan Seroja 1, Sungai Terap, 31550	+60149009384
@@ -879,12 +879,12 @@ Kg tersusun air kuning,perak.	53857	17718	64	72	0	Ipoh
 Kg. Cempaka Sari.	57081	3691	64	72	0	Ipoh	
 Kg. Cempaka Sari.	59084	3980	64	72	0	Ipoh	
 KimiTech Computer PERAK	61901	14240	259	72	1	74, Medan Stesen 18/3, Ipoh, 31350	+60122592635
-Klinik Perdana	27807	44841	34	72	1	39, Laluan Batu Gajah Perdana, Taman BatuGajah Perdana, Pusing, Perak Tengah, Sungai Terap, 31650	+6053651478
+Klinik Perdana	27807	44841	34	72	0	39, Laluan Batu Gajah Perdana, Taman BatuGajah Perdana, Pusing, Perak Tengah, Sungai Terap, 31650	+6053651478
 Kopitiam Yeng	62572	13096	2	72	1	32, Jalan Pengkalan Barat 36, Ipoh, 31650	+60104653292
 MOJI Hair Studio	33103	56531	224	72	0	120 Jalan Pasir Puteh, Ipoh, 31650	+60165436521
 My Mum Nasi Kerabu Nasi Dagang	62583	25252	2	72	0	depan sekolah keb, No 23268, Jalan Kakak Tua, Ipoh, 31650	+60189593466
 Pasar Borong Kuala Pari	62868	14817	13	72	1	Kawasan Perusahaan Menglembu, Ipoh	+60125959922
-Perkasa Tyre	40499	42954	150	72	0	8 Laluan Lapangan Permata 2, Ipoh, 31350	+60125536232
+Perkasa Tyre	40499	42954	150	0	0	8 Laluan Lapangan Permata 2, Ipoh, 31350	+60125536232
 Perubatan islam sinar zamdurrani cawangan batu gajah (perak)	31391	55638	525	72	0	9 Laluan Mewah Indah 1, Batu Gajah, 31000	
 Petron Taman Medan Pusing	22158	57618	41	72	0	Persiaran Medan Pusing, Sungai Terap, 31550	+601300228211
 Polyware Sdn Bhd	50010	23458	6	72	0	PT285794, Persiaran Perindustrian Pengkalan 16, Kawasan Perindustrian Pengkalan 31500 Ipoh, Perak.	+6053232788
@@ -1013,7 +1013,7 @@ Taman Desa Pengkalan Bandaraya Baru	58362	35852	64	68	0	Ipoh	+60173961228
 Teman Digital	37888	61976	222	68	0	No. 14, Persiaran Melur, Taman Melur, Batu Gajah, 31000	+60195545922
 Tiger Casting Solution Sdn. Bhd.	36346	37319	45	68	0	Jalan Johan 1/4, Sungai Terap, 31500	+6053652061
 VaProject Sri Kinta	59022	3742	286	68	0	5, Lorong Sari 1, Ipoh, 31650	+601170753314
-WR Beauty Centre	61860	17619	23	68	0	16 Jalan Gopeng Baru 1, Teja, 31600	+601150018559
+WR Beauty Centre	61860	17619	23	0	0	16 Jalan Gopeng Baru 1, Teja, 31600	+601150018559
 Wan Homestay	56200	8999	1	68	0	No. 120, Hala Pengkalan Barat 33, Ipoh, 31650	+60175097956
 Xiaomi Store Malaysia - Aeon Station 18 by SNS Network	63169	14791	135	68	0	Ipoh Station Cafe, 23 Medan Stesen 18/16, 31650	
 Akademi Pembangunan Belia Malaysia	32329	14280	133	67	0	km 21, lebuhraya ipoh-lumut, Siputeh, 31560	
@@ -1087,7 +1087,7 @@ Universal Lime Sdn Bhd	59471	58108	124	65	0	PT 6200, Jalan Changkat Larang, Batu
 Yat Ngai Solar Engineering Works	43770	7381	915	65	0	14, Jalan Kilang Bukit Merah, Ipoh, 31500	+6053220704
 億華五金有限公司 Yi Wah Hardware Sdn. Bhd.	35902	24335	71	65	0	16 Persiaran Industri Lahat 2, Ipoh, 31500	+60163362749
 Adv Zone	59972	16197	135	64	0	41 Medan Stesen 19/3, Ipoh, 31650	+601112402063
-Agen Unifi Lahat	44009	36847	156	64	0	2 Medan Lahat 2, Ipoh, 31500	+60178786424
+Agen Unifi Lahat	44009	36847	156	0	0	2 Medan Lahat 2, Ipoh, 31500	+60178786424
 Ah Tong Perabut 【 阿東傢俬室内设计装修 】	50733	34986	419	64	0	1 Persiaran Kinta Perdana 1/1, Sungai Terap, 31500	+60165584881
 Dong Fong Enterprise	17953	52961	405	64	0	Jln Lahat, Sungai Terap, 31550	+60165633283
 ES Eyewear Specialist	63556	13061	258	64	0	5, Jalan Pengkalan Barat 36, Ipoh, 31650	+60128860698
@@ -1135,7 +1135,7 @@ Zhong Ma Chemicals Sdn Bhd	34560	40448	6	63	0	53, JALAN LAHAT BARU 20, TAMAN PAS
 BG autoworkss	48207	25856	150	62	0	228 Laluan Lahat Timur 1/4, Ipoh, 31500	+60125709077
 Christina Bridal & Beauty Academy	49157	6455	224	62	0	48A, Jalan Menglembu Impiana 2 Taman Menglembu Impiana Adril, Menglembu, 48, Jalan Menglembu Impiana 2, Ipoh, 31450	+60185725840
 E8 Hair Studio	44111	5450	111	62	0	9 Laluan Bukit Merah 2 & Jalan Lahat, 9, Laluan Bukit Merah 2, Ipoh, 31450	+60165536621
-Feetland	46910	59742	289	62	0	45 Jalan Medan Ipoh 6, 31400	+6055478722
+Feetland	46910	59742	289	0	0	45 Jalan Medan Ipoh 6, 31400	+6055478722
 High Praise Assembly	64557	8885	145	62	0	19, Jalan Pengkalan Barat 19a, Ipoh, 31650	+60192520468
 Kad Kahwin - Black Apple's Design	59494	14716	222	62	0	7a Medan Stesen 19A, Ipoh, 31650	+60125363516
 LC Auto Service	61917	12668	45	62	0	126, Jalan Pengkalan Barat 32, Ipoh, 31650	+60164438809
@@ -1296,7 +1296,7 @@ Picasso Hair Studio	39526	17102	111	56	0	11, Lahat Mines 1 Bandar Lahat Mines, I
 Poh Kong Aeon Station 18	63118	14562	228	56	0	Lot G12, Ground Floor, Aeon Ipoh, Shopping Centre, 2, Susuran Stesen 18, 31650	+6053223618
 Restoran PATUA	64312	57343	2	56	0	LOT 47183 KAMPUNG TERSUSUN SRI RAHMAT, Batu Gajah, 31000	+601126166344
 SK Magic Ipoh	63141	16579	12	56	0	41 Susuran Stesen 18, Ipoh, 31650	+60187730455
-Takaful Ikhlas Advisor - Saifuddin Salimi	57565	18113	152	56	0	9c Persiaran Greentown 9, Ipoh, 30450	+60194509478
+Takaful Ikhlas Advisor - Saifuddin Salimi	57565	18113	152	0	0	9c Persiaran Greentown 9, Ipoh, 30450	+60194509478
 V Kang Enterprise 维康企业药行	17630	53759	181	56	0	9,Jalan Keretapi Lama, Sungai Terap, 31550	+60125226067
 Win Shin Hardware and Construction	39372	62982	71	56	0	3, Kampung Bendera, Jalan Pusing, 31000, Batu Gajah, Perak Batu Gajah	+6053661371
 Yun Kong	44441	203	289	56	0	39, Jalan Besar, Menglembu, Ipoh, 31450	+6052814922
@@ -1365,7 +1365,7 @@ Tinted & Car Wash & Polish	59227	14443	274	54	0	95 Medan Stesen 19/3, Ipoh, 3165
 Warung Impiana	49698	10759	2	54	0	19 Jalan Menglembu Impiana 26, Ipoh, 31450	+601161922320
 天地专业汽车电子系统 202403081994 Pg0554149-U	58078	21081	189	54	0	36 Persiaran Desa Pengkalan 4, Ipoh, 31500	+60189516003
 家常便饭(高)	44060	794	11	54	0	65 Jalan Besar, Ipoh, 30200	+60165557556
-禧来餐馆	46108	60252	11	54	0	343,Jalan 11,Taman perak mewah, Batu Gajah, 31900	+6054660923
+禧来餐馆	46108	60252	11	0	0	343,Jalan 11,Taman perak mewah, Batu Gajah, 31900	+6054660923
 AMAK market trading-pusing	16782	57119	594	53	0	NO.5,JALAN HIJAU 1,TAMAN PUSING 31550 PUSING PERAK, Sungai Terap	+60165453535
 Amazing Holiday Homestay	54630	11001	70	53	0	25, Pengkalan Tiara 28, Ipoh, 31650	+60175216290
 BTG Timber Sawmill	31875	33096	822	53	0	Lot 20, jalan pushing, taman perindustrian perabot, 31550 ipoh perak Lahat, 31550 Ipoh, Perak, Belanja	+60127837658
@@ -1438,7 +1438,7 @@ R&D Multi Coat	26561	54525	430	51	0	42, Jalan Perindustrian Pengkalan 3/1, kawas
 Restoran Wei Lai You Ni	20406	58018	44	51	0	32, Jalan Seroja, Sungai Terap, 31550	+60165784754
 Roliya Trading	37842	24375	87	51	0	No.35, PRSN, Industri, Persiaran Lahat 11, Ipoh, 31500	+6053234373
 Sarang Udang Galah St18	61934	13055	2	51	0	18 Medan Stesen 18/3, Ipoh, 31650	+60175002712
-Takaful Ikhlas Advisor - Saifuddin Salimi	57645	15576	152	51	0	9c Persiaran Greentown 9, Ipoh, 30450	+60194509478
+Takaful Ikhlas Advisor - Saifuddin Salimi	57645	15576	152	0	0	9c Persiaran Greentown 9, Ipoh, 30450	+60194509478
 Towing Motor Ipoh bike towing & Ipoh Transportation	58055	33962	888	51	0	45 Lengkok Pengkalan Timah, Ipoh, 31500	+60193872766
 U Mobile Stesen 18	63214	16233	156	51	0	20, Medan Stesen 18/11, Ipoh, 31650	+60183881318
 Warung Mak Long Pengkalan	59625	26216	16	51	0	KP 19 Jalan Tiong Pengkalan Pegoh 31500 LAHAT, Ipoh	+60174242264

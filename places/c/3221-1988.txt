@@ -2,7 +2,7 @@ Along Ikan Baung	34736	5070	2	99	1	kg Bukit, marang, kuala terengganu, Pengadang
 Che Beach House	64963	8992	1	99	0	Rusila, 21080	+60173681088
 KFC	3584	23698	32	99	0	PT No. 288, 3 Storey Corner Lot, Pekan Bukit Payong, Jln Kuala Berang, Bukit Payung, 21400	+6096194738
 Klinik Perubatan Alissa Bukit Payong	11923	20747	459	99	1	Lot 11906 B, Tingkat Bawah, Kampung Wakaf Nyior Kembar,Bukit Payong, Bukit Payung, 21400	+601111474064
-Kolej Al-Quran Terengganu	471	7285	56	99	1	Kampus Padang Midin, Gelugur Kedai, 20400	+6096193302
+Kolej Al-Quran Terengganu	471	7285	56	99	0	Kampus Padang Midin, Gelugur Kedai, 20400	+6096193302
 Masjid Atas Tol	25241	2119	36	99	1	Lorong Haji Musa, Pengadang Buluh, 21070	
 Restoran MS Azi	5791	25147	2	99	1	Pt 93 tingkat bawah perkedaian pmint jalan kuala berang bukit payong Kampung Bukit Payong, Bukit Payung, 21400	+60145005511
 Shell	3601	24178	41	99	0	Lot 43 Pekan Bukit Payong, Bukit Payung, 21400	+6096192009
@@ -101,7 +101,7 @@ KOPERAT	53401	2	77	88	1	Konsortium Perumahan Rakyat Terengganu Sdn Bhd 199601017
 Klinik Pergigian Afiq	5586	44868	35	88	1	14916 Bawah, Kedai Padang Mengkuang Jalan Kuala Berang Kampung Padang Mengkuang Bukit payong, Bukit Payung, 21400	+601115222465
 Masjid Kubang Ikan	46261	1309	36	88	0	Pengadang Buluh, 21070	
 Master Bekam and Urut	2957	1503	332	88	1	Tingkat 1 Taman Padang Midin, Jln Kuala Berang, Kepong, 21400	+601128740724
-Nasi Dagang Mek Putih Kedai Buluh	27204	12695	2	88	1	2090-A Jln undang, Jalan Kampung Dalam, Pengadang Buluh, 20200	+60109149778
+Nasi Dagang Mek Putih Kedai Buluh	27204	12695	2	88	0	2090-A Jln undang, Jalan Kampung Dalam, Pengadang Buluh, 20200	+60109149778
 Sikmokseriya Performance PART and Halfcut	1899	18439	87	88	1	Lot 825, Bukit Payung	+60189002947
 The Groomerz Barbershop	4329	24574	110	88	0	tingkat 2 pt 113a, Bukit Payung, 21400	+60199141441
 Zul Elektronik	22624	11423	135	88	1	titian baru, Jalan kedai buluh, Pengadang Buluh, 21070	+60199494344
@@ -230,13 +230,13 @@ KYJ Motors	2264	17800	61	78	1	PT12206, RUMAH KEDAI 2 TINGKAT, PADANG MENGKUANG, 
 Kampung Sungai Pinang	15382	1169	64	78	0	Bukit Payung	
 Little Caliphs Tadika Rama Rama Comel	52542	182	106	78	1	PT2750, Tmn Desa MBKT, Chendering, Cenering, 21080	+60139805263
 Masjid Kampung Padang Midin	3191	4307	36	78	1	Bukit Payong, Kampung Padang Midin, Kepong, 21070	
-Masjid Kristal Kuala Terengganu	30549	13998	36	78	1	Pulau Wan Man, Kuala Nerus, 21000	
+Masjid Kristal Kuala Terengganu	30549	13998	36	78	0	Pulau Wan Man, Kuala Nerus, 21000	
 MiMi Beauty Hair Salon	3936	24036	224	78	1	NO 4829 B KAMPUNG WAKAF DUA BUKIT PAYONG MARANG, Bukit Payung, 21400	+601169785899
 Warung Natasya Boss	27847	9446	16	78	1	Lot 1543, Pengadang Buluh, 21070	+60109210416
 7-Eleven	5376	25513	31	77	0	Bukit Payong, Marang, 21030	
 APIT Network	20992	11807	380	77	0	lot 927D, Pengadang Buluh, 21070	+601119468562
 Abimo Hardware	1968	18474	71	77	0	Jalan Jabor - Al Muktafi Billah Shah, Bukit Payung, 21400	
-Akubig Venture	176	5682	241	77	1	Lot 109, Jln Kuala Berang, Kepong, 20400	+60178668322
+Akubig Venture	176	5682	241	77	0	Lot 109, Jln Kuala Berang, Kepong, 20400	+60178668322
 Bateriku.com	7765	34429	150	77	0	Lot 188B, Bukit Payung, 21400	
 Che Wan Tukang Motor	5865	42376	134	77	0	Jalan Kuala Berang, Bukit Payong, 21220	
 Chendering Inn	61047	279	83	77	0	Kampung Chendering, Kuala Terengganu, 21080	
@@ -327,7 +327,7 @@ SK Paya Resak	11252	6982	40	73	1	Gelugur Kedai	+6096196634
 Sekolah Kebangsaan Kubang Ikan	53524	3928	40	73	0	Chendering, Cenering, 21080	+6096163023
 Sk Bukit Sawa	2548	56185	50	73	1	Alur Limbat	
 Tadika Al Quran & Tahfiz Al Baghdadi	4499	39703	106	73	1	Lot 225 Taman Safiah Murni, Bukit Payung, 21400	+60139270663
-Warisan Spa Trg Spa	29696	36619	23	73	1	NO 2267 TAMAN SRI BERUAS, WAKAF BERUAS KUALA TERENGGANU, Pengadang Buluh, 20050	+60145330449
+Warisan Spa Trg Spa	29696	36619	23	73	0	NO 2267 TAMAN SRI BERUAS, WAKAF BERUAS KUALA TERENGGANU, Pengadang Buluh, 20050	+60145330449
 Warung Suli	2070	20460	2	73	1	2263a, Jln Kuala Berang, Bukit Payung, 21400	+601169558099
 Bumi Piling Machinery and Supply	3987	54240	72	72	1	Lot 5988 , Kg Binjai Rendah Marang, Alur Limbat, 21400	+60163070020
 KG Surau Haji Daud	35771	11169	36	72	1	Kuala Terengganu	

@@ -5,7 +5,7 @@ Restoran Boo Seng	53896	25895	11	98	1	S66&S67, Jalan Puyu, Kampar, 31950	+605466
 Menara International College	64796	3480	56	96	1	12, Persiaran Sri Emas 1, Kampar, 31900	+6054668058
 SJK(C) Yu Ying	54221	30919	40	96	0	No. 1, Jalan Tengas, Mambang Diawan, 31950, Kampar, Perak	+6054661008
 Sekolah Kebangsaan Sungai Lesong Official	57554	51384	50	96	0	SK SUNGAI LESONG, Chenderiang, 31950	+6054780468
-Gurdwara Sahib Tronoh Mines	9290	21178	456	95	1	Kampar, 31900	
+Gurdwara Sahib Tronoh Mines	9290	21178	456	95	0	Kampar, 31900	
 Lk Laundry	55409	20021	100	95	1	107, Jalan Aman, Kampar, 31950	+60125033013
 Sekolah Menengah Tahfiz Darul Ridzuan	54994	54388	52	95	0	Chenderiang, 31920	+6054780139
 Taman Awanjaya	58834	16976	64	95	0	Taman Awan Jaya, Mambang Diawan, Kampar, 31950	
@@ -23,10 +23,10 @@ Institut Memandu Sri Diawan Sdn Bhd	52559	15984	296	90	0	27, Jalan Perusahaan 1,
 Dewan Bandaran Kampar	64784	719	232	88	1	Kampar, 31900	+6054671020
 Taman Sejahtera Kampar Perak	54840	15135	27	88	1	Jalan Bunian Taman Sejahtera, Kampar	
 Kolej Menara Jaya	64535	3173	56	87	1	22 Persiaran Seri Emas 1, Kampar, 31900	+6054668058
-Masjid Jamek Bukit Pekan	10734	29523	36	87	1	Bukit Pekan, Kampar, 31900	+60123747157
+Masjid Jamek Bukit Pekan	10734	29523	36	87	0	Bukit Pekan, Kampar, 31900	+60123747157
 Restoran Huwaina Seafood	63846	3077	95	87	1	No.18 (BAWAH) DT (TKP 1/B6) JALAN PERDANA, Kampar, 31900	+60195536989
 Surau Ad - Diniah Kampung Tengah	59949	47474	36	87	1	A116, Temoh, 31950	+6053196720
-Bsmart Barber	8624	35884	110	86	1	75 Persiaran Perak 4, Kampar, 31900	+60167282094
+Bsmart Barber	8624	35884	110	86	0	75 Persiaran Perak 4, Kampar, 31900	+60167282094
 Lembah DB Trigona	37068	16143	481	86	1	Kampar, 31910	+60135842324
 Pejabat Orang Besar Jajahan Kampar	59055	5052	133	86	1	31900, 70, 31900, Kampar	+6054668750
 Pusat Servis Kereta Murugiah	65388	5259	150	85	1	No KR 29B, Jalan Temoh, Kampar, 31900	+601139597954
@@ -36,7 +36,7 @@ Pejabat Agama Islam Daerah Kampar	62999	749	133	84	1	5, Jalan Kampar Permai 1, 3
 Majlis Daerah Kampar	64938	1485	133	83	0	Majlis Daerah, Kampar, 31900	+6054671020
 Taman Mesra Rakyat	47320	13837	64	83	0	1, 1, Jalan Mesra, Kampar, 31910	
 Kg Haji Dahlan, Kampar, Perak	56411	42294	64	82	0	Mambang Diawan, Chenderiang	
-Masjid Jamek Kampung Degong	64892	8488	90	82	1	Kampung Degong, Kampung Langkap, 36700	
+Masjid Jamek Kampung Degong	64892	8488	90	82	0	Kampung Degong, Kampung Langkap, 36700	
 Kampung SMTD	43104	46197	64	81	0	Chenderiang	
 Kampung SMTD	42774	42926	64	81	0	Chenderiang	
 Sjkc Sin Min, Tronoh Mines	9261	22879	254	81	0	SJK(C) SIN MIN, TRONOH MINES, Kampar	
@@ -48,7 +48,7 @@ Eco-Shop @ Mambang Diawan	55494	20099	13	79	1	No 107, (GF) No, 108 (GF, No, 106 
 Za Homestay Kampar	53219	15610	70	79	1	Jalan Sejahtera 1, Kampar, 31900	+60134014824
 Klinik Desa Mambang Di Awan	51370	29102	34	78	1	Kampar, 31950	+6053702310
 Riang Abadi Enterprise	56149	13351	71	78	1	NO 2, Jalan Jaya 3, Kampar, 31950	+60165260289
-SRC UTAR Kampar Campus	55916	21476	56	78	1	C106, Jalan Universiti, Bandar Baru Barat, Kampar, 31900	
+SRC UTAR Kampar Campus	55916	21476	56	78	0	C106, Jalan Universiti, Bandar Baru Barat, Kampar, 31900	
 Soon Lee Auto Garage	55461	19504	150	78	1	120, Jalan Aman, Kampar, 31950	+60103800089
 Taman Sejahtera Utama, Mambang Diawan	53652	14934	64	78	0	Kampar	+60175558109
 Warung Pak Amid	64250	2585	2	78	1	42, Jalan Iskandar, Kampar, 31900	+601156860608
@@ -73,7 +73,7 @@ Kg Sungai Lesong, Kampar, Perak	60222	59397	64	73	0	Chenderiang
 Kg Tengah, Temoh, Kampar, Perak	63646	45822	64	73	0	Chenderiang	
 Restoran Davang Savang	55409	19736	2	73	1	114, Jalan Aman, Kampar, 31950	+60199339626
 Rosna Tomyam	56188	14007	16	73	0	17, Jalan Jaya 3, Kampar, 31950	
-Ajid Mee Rebus	57554	51384	2	72	0	2l Jalan 3, Kampar, 31900	+60132074811
+Ajid Mee Rebus	57554	51384	2	0	0	2l Jalan 3, Kampar, 31900	+60132074811
 Balai Polis Mambang Diawan	55037	26405	48	72	0	Kampar	
 KG Masjid Banir	54494	51641	13	72	0	Tapah	
 Kampung Spg 4	53008	51199	64	72	0	Chenderiang	
@@ -85,7 +85,7 @@ Hospital Kampar, Perak	61627	3003	275	71	1	Kampar
 Kampung Spg 4	63510	56102	64	71	0	Chenderiang	
 Kg Bukit Pekan, Tronoh Mines, Kampar, Perak	12333	23560	64	71	0	Kampar	
 One Health Clinic Diawan	53157	25153	188	71	1	PT 4552,Ground Floor, Jalan Haruan Mambang Di Awan, Kampar, 31950	+6054670098
-TAMAN Mambang	54613	16167	188	71	1	124 Jalan Dewata, Kampar, 31900	+60198116150
+TAMAN Mambang	54613	16167	188	71	0	124 Jalan Dewata, Kampar, 31900	+60198116150
 Taman Cahaya Kampar	50608	12720	77	71	0	164 Jalan Cahaya 4, Kampar, 31900	+60174090169
 Bandar Baru Kampar	61485	2554	64	70	0	Kampar	
 Masjid Jamek Air Kuning	51723	12481	36	70	1	Kampar	+60388864275
@@ -120,7 +120,7 @@ Gerai Joyah Gebu	56188	13704	55	58	0	11 jalan jaya 3 Taman sejahtera jaya mamban
 Mie Qilla Auto Care	49226	12936	150	57	0	35 Jalan Mesra, Kampar, 31900	+60142501943
 SK Magic Kampar	53856	26477	12	56	0	81 Jalan Masjid, Kampar, 31900	+60143445598
 KAFE KOPI KITA #KKnasikukus	54431	23674	2	55	0	103 Jalan Tapah, Kampar, 31950	+60194604268
-Khakabo Cyber Cafe	0	32768	28	55	0	No 2343-2433, Jalan Hala Timah 2, Taman Bandar Baru, Kampar, 31900	+60102500705
+Khakabo Cyber Cafe	0	32768	28	0	0	No 2343-2433, Jalan Hala Timah 2, Taman Bandar Baru, Kampar, 31900	+60102500705
 Puncak Gemilang Poultry Farm Sdn. Bhd.	2042	54308	101	55	0	Jalan Air Kuning, 31800 Chenderiang, Perak, Malaysia	+60164472394
 Yusuf Engineering kampar	57719	22253	6	55	0	130 jalan industri 3,kawasan perindustrian mambang di awan, Kampar, 31950	+60165541923
 Sekolah Jenis Kebangsaan Tamil Kampar	64204	1402	50	53	0	Jalan Iskandar, Kampar, 31900	

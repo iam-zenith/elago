@@ -26,7 +26,7 @@ Farmasi Marmin	23944	61180	181	96	1	No 7, Jalan Seri Dagangan Peramu 1, Pekan, 2
 Farmasi Muslim Pekan	16515	37972	181	96	0	Lot 21, Komersial, Taman, Pekan, 26600	+60179052760
 Klinik Dr Halim & Nor	16884	38774	34	96	1	21 &amp, 23, Lorong Mentiga 1, Pahang Tua, 26600	+6094260026
 Library Universiti Malaysia Pahang	53782	43663	137	96	1	Kuala, Kuala Pahang	+6095492501
-Masjid At-Taqwa Pekan	17009	38278	36	96	1	8 Jalan Kuantan-Pekan, 25150	
+Masjid At-Taqwa Pekan	17009	38278	36	96	0	8 Jalan Kuantan-Pekan, 25150	
 Pusat Perkhidmatan Pertanian Tanah Puteh	11178	18418	63	96	1	Jalan Pekan-Kuantan, Pahang Tua, 26600	+60179489281
 Restoran Farouk Maju Peramu	19609	49306	60	96	1	LOT 414, Pekan, 26600	+60163307129
 SK Pahang Tua	19245	47353	50	96	1	Kg. Pahang Tua, 26620	+6094300157
@@ -71,7 +71,7 @@ KEDAI TAYAR Raudhah PEKAN	23989	61377	104	90	1	Lot 1312 , batu 1 peramu pekan, 2
 Klinik Aman 14 Jam - Pekan	23478	60266	188	90	1	NO 26(GROUND FLOOR), JALAN SERI DAGANGAN PERAMU 1, SERI DAGANGAN PERAMU Peramu, Pekan, 26600	+60176505136
 Kolej Komuniti Pekan	24469	59517	56	90	0	Jalan Pekan-Kuantan, 26600	+6094264000
 Murtabak Mengkasar	16168	37049	16	90	1	Taman Mentiga Peramu Jaya Pekan, Pahang Tua, 26600	+60129542626
-Nirwana Hypermarket Star City	31266	46307	13	90	1	No PT14705-PT14716, Lorong Seri Kuantan 65, Perumahan Seri Kuantan, 25250	
+Nirwana Hypermarket Star City	31266	46307	13	0	0	No PT14705-PT14716, Lorong Seri Kuantan 65, Perumahan Seri Kuantan, 25250	
 Pantai Air Leleh, Pekan	55038	28989	22	90	0	Kuala Pahang	
 Pejabat Agama Islam Daerah Pekan	17921	40539	345	90	1	PAID PEKAN, Pahang Tua, 26600	+6094267222
 Pekan Itech Computer - PIC	16821	38503	64	90	0	7 Lorong Mentiga Jaya 12, Pahang Tua, 26600	+60189037838
@@ -104,14 +104,14 @@ Masjid Tengku Panglima Perang Tengku Muhamad Pekan	16702	40437	36	86	1	KM-8, Jal
 Pusat Tuisyen Galaksi Ilmu	16389	37747	287	86	1	14, Aras 2, Lorong Peramu Permai 1, Pekan, 26600	+60134733251
 Roti John Pekan Cheese Lelehhh	11224	17156	74	86	0	Roti John Pekan Cheese Leleh,\nGerai No 16, Taman Mentiga Jaya\n, Pahang Tua, 26600	+60132652492
 Universiti Malaysia Pahang	49049	41505	56	86	1	Kuala, Kuala Pahang, 26600	
-Agosto Taman Negara Hostel	42894	19305	69	85	1	No.08 Jalan Masjid, Kuala Pahang, 27000	
+Agosto Taman Negara Hostel	42894	19305	69	85	0	No.08 Jalan Masjid, Kuala Pahang, 27000	
 Cherista Kafe	16276	37315	28	85	1	9 Lorong peramu permai 1 Taman peramu permai, Pahang Tua, 26600	+60134655859
 Fresh Choice Supermarket @ Pekan (Pasaraya Fresh Choice)	19029	48068	13	85	1	LOT 2233, Pekan, 26600	+6094252068
 Kg Tanjung Selangor, Pekan	39657	11741	22	85	1	16 Lorong Seri TG Selangor 9, Kuala Pahang, 26660	
 Lucky 2 Barbershop	19273	44499	110	85	1	Jalan Pekan-Kuantan, 26600	+60199101877
 Restoran Selera 99	22778	57732	2	85	1	Taman LKNP, Lebuhraya Pekan, 26600	+60195801691
 Surau Al Quds Peramu	25986	61920	36	85	1	Jalan Exora, Pekan, 26600	
-Pantai timur	16531	40849	340	84	1	ktn, Pekan, 25000	+60183657972
+Pantai timur	16531	40849	340	84	0	ktn, Pekan, 25000	+60183657972
 Taman Perumahan Taman Melor	62520	52460	398	84	0	184, Lorong Melur 11, Kuala Pahang, 26600	
 Kampung Siong Pekan	50153	61965	64	83	0	NO 5A KG SIONG, Kuala Pahang, 26660	
 MRSM Tun Abdul Razak - Laman Rasmi	20792	52989	102	83	1	MRSM Tun Abdul Razak, \nKM9, Jalan Kuantan-Pekan, \nMukim Pulau Serai, 26600	+6094260163
@@ -284,11 +284,11 @@ DD MART Mentiga Jaya	20366	37887	135	56	0	48 Lorong Mentiga Jaya 20, Pahang Tua,
 Homestay Hijrah	19575	36950	70	56	0	No 189, Lorong Peramu Permai 19, Pekan, 26600	+60129848426
 Hospital besar daerah Pekan	17180	38214	275	0	0	Pahang Tua	
 Rumah Tamu Huda Pekan	18494	38088	6	56	0	taman mentiga jaya, Pekan, 26600	+60199813400
-Taman Rasau Enterprise	63442	54141	45	56	0	No 1, Lorong 3, Perkampungan Rasau Aman 1,batu 5, Kuala Pahang, 25150	+60137143664
+Taman Rasau Enterprise	63442	54141	45	0	0	No 1, Lorong 3, Perkampungan Rasau Aman 1,batu 5, Kuala Pahang, 25150	+60137143664
 AQC Arid Resources	49430	64633	481	55	0	Lot 1455, Kg Siong, Pekan, 26600	+601172627072
 BIENA SANA Aluminium	11946	22753	683	55	0	Lot 2206, Kg Baru Tanah Putih, Pahang Tua, 26600	+601112994268
 Careclinics Pekan	23370	57655	188	55	0	15 Lorong Peramu Jaya 1 1/6, Pekan, 26600	+6094266768
-Farmasi Gpharmax Pekan	23221	56192	181	55	0	21 Lorong Peramu Maju 3, Kuantan, 26060	+60179052760
+Farmasi Gpharmax Pekan	23221	56192	181	0	0	21 Lorong Peramu Maju 3, Kuantan, 26060	+60179052760
 Masjid Al Huda, Kg Langgar, Pekan, Pahang	23540	64907	36	0	0	Pekan	
 Soya Legacy Pekan Pahang	18107	43401	385	55	0	LOT 10018 PERAMU JAYA 2 , JALAN PEKAN-KUANTAN, 26600	+60146058846
 Klinik Primer Cherang PEKAN	23677	57543	88	54	0	4 Lorong Peramu Mawar 1, Pekan, 26600	+601165449800

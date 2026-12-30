@@ -3,19 +3,19 @@ Public Bank	47086	20089	178	99	1	30;;32, Jalan Besar, Triang, 28380	+6092409824
 Double Nine Cafe 九九音乐酒馆	42689	20620	211	97	1	6 Jalan Kemayan Indah 1, Triang, 28380	
 Masjid Ubuddiah Kemayan	48719	19112	36	97	1	Triang, 28380	
 助兴面档(自制竹升面)	46176	20292	2	97	1	7 Lorong 5, Triang, 28380	
-Bhp Kemayan	48833	18802	41	96	1	Jalan Kemayan, Triang, 28300	
+Bhp Kemayan	48833	18802	41	96	0	Jalan Kemayan, Triang, 28300	
 Success Auto Service Centre	51193	11865	150	93	1	3, Jalan Ixora Perdana 1, Kemayan, 28380	+60137243382
 Klinik Rakyat	49345	18314	188	92	1	Triang, 28380	+601123167197
 Felda Sungai Lui, Bandar Seri Jempol, N. Sembilan Darul Khusus, Malaysia.	45636	58203	64	91	0	JPKK Felda Sungai Lui, Serting Ulu, 72120	+60183626968
 Mira Patin Tempoyak	50039	18059	2	91	1	Triang, 28380	+6092407542
 Kedai Eng Kwang	49282	18955	299	90	1	A-16, Jalan Triang, 28380	+60102987865
-NADI Felda Sungai Lui	44930	58700	232	90	1	72120, 1272, Serting Ulu	
+NADI Felda Sungai Lui	44930	58700	232	90	0	72120, 1272, Serting Ulu	
 kemayan christian church	47638	20895	145	90	1	23, Lorong 2, Triang, 28380	
 Cendol Durian Kemayan	48367	18979	28	89	1	Jalan Besar, Triang, 28380	+60193790592
 Little Cup Baby Cafe	48992	19166	28	89	1	No 1, gerai PLB, Triang, 28380	
 强记海鲜餐馆	45306	18061	95	89	1	20 Lorong 1 Kampung Sentosa, Triang, 28380	
 春记常欢聚茶餐室	50079	15195	242	89	1	JT Express Kemayan PHG 415, 1 Jalan Seroja 2, Triang, 28380	
-88老夫子海鲜餐店	49857	16717	95	87	1	啊妹茶楼（夜市）小炒, Triang, 28400	+601156885586
+88老夫子海鲜餐店	49857	16717	95	87	0	啊妹茶楼（夜市）小炒, Triang, 28400	+601156885586
 Depot Imigresen Kemayan Pahang	49971	17994	48	86	1	Depot Imigresen Kemayan, Triang, 28380	+6092402110
 SMK Kemayan	49077	19533	50	86	0	Triang	+6092408501
 Y Nail Bar	43184	20521	224	85	1	block e: NO 51-1 , GLOUND FLOOR jalan sentral kemayan 1, Triang, 28380	+60126639909
@@ -39,13 +39,13 @@ Sjkt Ladang Kemayan	42894	23779	50	77	1	Triang	+6092407681
 善导寺办事处	54175	18739	257	77	0	30/32 Jalan Puncak Kemayan 2, 28380	
 Coway Kemayan	48361	17734	12	76	1	1 Jalan Triang Kemayan, 28380	+60173521921
 Restaurant Cook Well	49476	17976	11	76	0	Jalan Kemayan, Triang, 28000	
-SK Sungai Lui	43440	58741	254	76	1	Jln Kaloi, Serting Ulu, 72120	
+SK Sungai Lui	43440	58741	254	76	0	Jln Kaloi, Serting Ulu, 72120	
 SMK Kemayan	51370	19251	102	76	1	Kampung Dato&apos; Sri Hamzah Kemayan, Triang, 28380	+6092408475
 Rumah Satay Kemayan	48662	19916	16	75	0	15 Lorong 1, Triang, 28380	+60148112177
 SK Magic Kemayan	41727	22016	408	75	1	1 Jalan Ixora 5, Triang, 28380	+60183230119
 Sri Subramaniar Temple Kemayan	43411	23419	264	75	1	Triang	
 Bengkel Besi Bersekutu Bera	48685	25924	45	74	0	No 2c, Kampung Muhibbah, Triang, 28200	+60182315753
-Jo Lui Enterprise	43400	58769	135	74	1	NO,40 FELDA SUNGAI LUI, Serting Ulu, 72120	+6064691099
+Jo Lui Enterprise	43400	58769	135	74	0	NO,40 FELDA SUNGAI LUI, Serting Ulu, 72120	+6064691099
 Balai Polis Sg Lui, Jempul	47274	59065	48	73	1	Serting Ulu	
 Coway Kemayan	47069	20369	12	73	1	Lot 27-1 & 29-1, Ground Floor Block F, Jalan Sentral Kemayan 1, Sentral Kemayan, 28380 Pahang, Triang	+60172891804
 Syarikat Penanaman Bukit Senorang	49493	19883	26	73	1	Jalan Besar, Triang, 28380	+6092409235
@@ -54,7 +54,7 @@ Klinik Hayat Kemayan	49470	17877	88	72	1	No. 8 (Tingkat Bawah), Jalan Triang Kem
 Sun Soon Lee Tyre Retreading	49009	19126	189	72	1	7 Jalan Besar, Triang, 28380	+6092409220
 Taman Jaya Kemayan	45459	15760	64	71	0	No20 Taman Maju Jaya Kemayan Pahang, Triang	
 Balai Polis Kemayan	47229	19542	48	70	1	Triang, 28380	+6092409222
-Klinik Desa Sg Lui	44782	58518	34	70	1	Jalan Belida, Serting Ulu, 72120	
+Klinik Desa Sg Lui	44782	58518	34	70	0	Jalan Belida, Serting Ulu, 72120	
 Singho Fresh - Kedai Buah-buahan	47649	19995	116	69	0	83, Jalan Besar, Triang, 28380	+601155092638
 Restoran Ikan Patin Kemayan	48725	19578	2	66	0	41, Jalan Besar, Triang, 28380	+60109055147
 Chop kwong chan	49288	17997	135	61	0	6 bandar baru kemayan, Triang, 28380	+60125223225

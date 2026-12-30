@@ -33,7 +33,7 @@ Official KYS Business School	318	1283	56	97	1	1 Jalan MP 1, Ayer Keroh, 75450	+6
 Sup Gearbox Botak Duyong	4357	60331	2	97	1	1664, Jalan Duyong, 75460	+60134338702
 Taman Seri Duyung 2	705	63433	27	97	1	Jalan SD 2/15, Duyong, 75460	
 UUM International Secondary School	955	6583	50	97	1	Jalan Tasik, Ayer Keroh, 75450	+60162230872
-AKCC air keroh	1166	6983	42	96	1	Ayer Keroh Resort Sdn Bhd, 28 Jalan PM 3, Melaka, 75000	
+AKCC air keroh	1166	6983	42	0	0	Ayer Keroh Resort Sdn Bhd, 28 Jalan PM 3, Melaka, 75000	
 Ansal Archery	60557	7983	629	96	1	JC 3026 JALAN BJB 3/2 BANDAR JASIN BESTARI SEKSYEN 3 77200 BEMBAN JASIN	+60197402540
 Farmasi Duyong Sdn Bhd	2491	61314	181	96	1	Jalan TDB, 6, Tmn Duyong Bestari, 75460	+6062685688
 Gelato Cabana Melaka	483	14103	28	96	1	N0, 37, Jalan Knmp 2a, Ayer Keroh, 75450	+6062339012
@@ -71,7 +71,7 @@ Madrasah Darul Uluum Assaadiyyah	8447	54719	52	94	1	No 8877, Jalan Pengkalan Min
 Medan Selera Taman Seri Duyung	6792	60213	147	94	1	Jalan Seri Duyong 1/2, 75460	
 Pusat Rehabilitasi Sihat Syifa	6206	60241	281	94	1	7A Jalan Seri Duyong 1/2, 75460	+601111680425
 SMK Seri Bemban	53919	9204	50	94	1	Sekolah Menengah Kebangsaan Seri Bemban, Jalan Ayer Panas, 77200	+6065216684
-Sekolah Kebangsaan Tambak Paya	23887	50143	50	94	1	Jalan Datuk Wira Hj. Mo'Min Bin Abd. Aziz, Ayer Molek, 75200	+6062683733
+Sekolah Kebangsaan Tambak Paya	23887	50143	50	94	0	Jalan Datuk Wira Hj. Mo'Min Bin Abd. Aziz, Ayer Molek, 75200	+6062683733
 Surau Abdul Rahman Auf, Vista Kirana	13050	15896	36	94	1	Jalan Vista Kirana 1, Ayer Keroh, 75450	
 Surau al falah	8675	46813	36	94	1	Jalan PJ 11, Bukit Lintang, 75460	+60196278888
 TEA HILL Homestay	28188	27679	70	94	1	Lorong Azizi 2, Bemban, 77200	+60164715271
@@ -140,7 +140,7 @@ SJK(C) Pay Chiao, Bemban Melaka马六甲望万培侨华文小学	53032	11225	40	
 Sari Aerobic Studio	62310	5187	534	90	1	JLN PLAZA, Jln Bestari 1, Bemban, 77200	+60125833511
 Surau Al Barakah	6906	13828	36	90	1	Ayer Keroh, 75450	+60175727725
 Taman Bemban Jaya	51143	11702	72	90	1	Jalan Gapam, Kampung Ulu Duyung, Bemban, 77200	
-Akif Car Wash	353	41366	274	89	1	Lot 3589, Jalan Tun Kudu, Ayer Keroh, 75400	+60136541240
+Akif Car Wash	353	41366	274	89	0	Lot 3589, Jalan Tun Kudu, Ayer Keroh, 75400	+60136541240
 Bawang Putih Hitam Premium Noroclav	5375	61638	258	89	1	16 Jalan SD 2/2, Duyong, 75460	
 IMAN Rabbit Farm	29150	41692	79	89	1	PT4891, Jalan Tambak Paya, Kampung Tambak Paya, Ayer Molek, 75460	+601116127897
 Kg. Paya Redan, Tiang Dua, Melaka	57719	62029	64	89	0	Bukit Lintang	
@@ -216,12 +216,12 @@ Different Thai Fusion	31112	37163	3	84	1	JA5382 KAMPUNG TEHEL Bemban, 77200	+601
 Image Ad Enterprise	2958	63824	320	84	1	9, Jalan SD 2/2c, Duyong, 75460	+60176850517
 Kg. Surau Batu Paya Dalam Melaka	33404	62084	36	84	1	Bukit Lintang	
 Nasi Kandar Padang Kota Jasin	64779	3475	44	84	1	PT 8537, Seksyen 1 Bandar Jasin Bestari, 77200 Jasin, Persiaran Jasin Bestari, Bemban	+6065292042
-Richmee Noodles	21890	7982	2	84	1	77 Jalan Hang Tuah, Melaka, 75300	+60128288893
+Richmee Noodles	21890	7982	2	84	0	77 Jalan Hang Tuah, Melaka, 75300	+60128288893
 Sastika Curry House	23546	7639	2	84	0	361 Jalan Seroja, Bukit Baru, 75450	
 Surau Haji Mohd Yasin	53873	14868	36	84	1	Bemban, 77200	
 Warung Mee Kari Kak Long Tehel	26470	28955	2	84	1	22, Jalan Serompong, Bemban, 77200	+60173444785
 Amrina Gaming Shop	3021	60994	414	83	1	No 14-1, Jalan TDB, 5, Tmn Duyong Bestari, 75460	+60169565704
-BEE FARM Melaka	31619	40360	101	83	1	3 Jalan PM 7, Melaka, 75000	+60136111610
+BEE FARM Melaka	31619	40360	101	0	0	3 Jalan PM 7, Melaka, 75000	+60136111610
 Damai Holiday Homestay	3578	25924	1	83	1	38, Jalan Bkd 2, Ayer Keroh, 75450	+60136384134
 Kg. Ulu Duyong, Bemban, Melaka	46193	8538	64	83	0	Bemban	
 Khedai Ashap	2930	61447	144	83	1	1 Jalan SD 2/7, Duyong, 75460	+601111455601
@@ -252,12 +252,12 @@ Pejabat Pos Bemban	54732	13257	82	82	1	JKR 1724, Pekan, Bemban, 77200	+601300300
 Sek Ren i-Musleh Melaka	881	13517	287	82	1	3 Jalan Knmp 2A, Ayer Keroh, 75450	+6062320970
 The Tangga Villa Staycation.	4739	14126	1	82	1	6, Jalan MP 7, Ayer Keroh, 75450	+60192217232
 Ar Tarbus Petshop Melaka	24911	52539	6	81	0	2 Jalan SPD 2, Bukit Lintang, 75460	+60195825523
-D Damai Pool Homestay	7993	28091	70	81	1	Jalan BKD 32, Ayer Keroh, 75150	+60193832620
+D Damai Pool Homestay	7993	28091	70	81	0	Jalan BKD 32, Ayer Keroh, 75150	+60193832620
 Global Art Jasin	64324	5248	287	81	1	JC 1851, 1, Jln Bestari 5, Bemban, 77200	+60173389907
 Kompleks Niaga Melaka Perdana	887	14610	45	81	0	12 Jalan Knmp 2, Ayer Keroh, 75450	
 Masjitu Trading and Vending Services	1331	14612	262	81	1	24, Jalan Knmp 3, Ayer Keroh, 75450	+60167159440
 OZO Bike Enterprise	65473	5960	91	81	1	JC 3505-G, Jalan Jasin Perdana 1, Bemban, 77200	+60162534627
-Scuba Amigo	9403	25880	183	81	1	31 Jalan PM 1, Melaka, 75000	+60128836497
+Scuba Amigo	9403	25880	183	0	0	31 Jalan PM 1, Melaka, 75000	+60128836497
 Sekolah Kebangsaan Bukit Lintang	18187	64078	254	81	1	Bukit Lintang	
 Spitimas Pool Homestay Melaka	1473	35036	70	81	1	Bukit Katil, Melaka, Ayer Keroh, 75450	+60196551917
 Tiara Golf Fitting	9284	8827	109	81	1	TIARA DRIVING RANGE, Ayer Keroh, 75450	+60173116301
@@ -287,11 +287,11 @@ F Garage Detailing	2543	59888	274	79	1	Lot 4086, KM 5, Kampung Jambatan Duyong, 
 Fiffy Bakery	6775	60162	68	79	1	No 4, Medan Selera, Duyong, 75460	+60189868616
 Kak Sue Nasi Ulam & Mee Celup	6337	31486	2	79	1	24, Jalan Saujana Permai 1, Ayer Keroh, 75450	+60108751755
 Kampung Pendamar , Ayer Molek	6843	63841	64	79	0	Duyong	
-Kedai Mencuci Kereta Menara Duyong Enterprise	3583	61597	274	79	1	Fasa 275460, Melaka, No. 8, Jalan Sd 2/10,Taman Seri Duyung, Duyong	+6062671390
+Kedai Mencuci Kereta Menara Duyong Enterprise	3583	61597	274	79	0	Fasa 275460, Melaka, No. 8, Jalan Sd 2/10,Taman Seri Duyung, Duyong	+6062671390
 Madrasah Ummul Qura	5990	58883	36	79	0	Jalan Taman Seri Duyung, Duyong, 75460	
 Masjid Al Faizin	13556	64660	36	79	1	Bukit Lintang, 75460	
 Masjid Al Khairiyah Ayer Molek	12833	57543	36	79	1	Masjid Air Molek, KM 10.4, Jalan Tambak Paya / Ayer Molek, Bukit Lintang, 75460	
-NADI Homestay Melaka	21526	49647	1	79	1	24 Jalan TTP 6, Ayer Molek, 75200	+60193695461
+NADI Homestay Melaka	21526	49647	1	0	0	24 Jalan TTP 6, Ayer Molek, 75200	+60193695461
 SR Arab	2736	28192	50	79	1	Lot 1679, Jalan Wakaf Utama 7, Ayer Keroh, 75450	+6062319895
 Sekolah Menengah Kebangsaan Bukit Katil	3242	42159	50	79	1	Jalan Tun Kudu, Bukit Katil, Ayer Keroh, 75450	+6062326935
 Suhada Seafood	22698	46472	2	79	0	9, Jalan Pitchey, Bukit Lintang, 75460	
@@ -442,7 +442,7 @@ Taman Pengkalan Jaya,Bkt Katil.	8368	44324	64	73	0	6 Jalan Toman 3, Ayer Molek, 
 Taman Seri Duyong Sec 1	5159	61564	64	73	0	1a Jalan Seri Duyong 1, 75460	
 Bukit Duyong,Melaka	4533	60599	64	72	0	Duyong	
 Coconut Shake Bukit Katil	102	27815	267	72	1	lot 5048, jalan wakaf utama 7, mukim bukit katil, melaka, Ayer Keroh, 75450	+60166233405
-DN Jaya Mart	19956	34816	135	72	1	84I Jalan Pengkalan, Melaka, 75400	+60167773223
+DN Jaya Mart	19956	34816	135	72	0	84I Jalan Pengkalan, Melaka, 75400	+60167773223
 Homestay Bemban Utama	51626	5826	70	72	1	JB7362 Jalan TBU 14, Taman Bemban Utama, Bemban, 77200	+60142288515
 Homestay Pool TMJ	10080	26813	70	72	1	7, Jalan BKD 43, Ayer Keroh, 75450	+601120915486
 Kds Kids Toy	4727	60638	135	72	0	16 Lorong Seri Duyong 11, 75460	
@@ -458,9 +458,9 @@ Teratak Ibunda Homestay	3390	65531	70	72	1	11 Jalan SD 3/5A, Duyong, 75460	+6017
 Tmn Pengkalan Jaya Ayermolek Melaka	8925	45690	64	72	0	Bukit Lintang	
 Adyma Carwash Service	25213	29094	404	71	0	Jalan Parit Lampong 2, Bemban, 77200	+60109368994
 Ahmad Murtabak	3026	25524	74	71	1	no 1, Lorong 1 Jalan Bkd 1, Ayer Keroh, 75450	+60176034097
-Homestay At Lagoon Park Resort	62657	60220	1	71	1	Jalan Wakaf Utama. Bukit Katil. Bayou lagoon park resort, Ayer Keroh, 75450	+60173694198
+Homestay At Lagoon Park Resort	62657	60220	1	71	0	Jalan Wakaf Utama. Bukit Katil. Bayou lagoon park resort, Ayer Keroh, 75450	+60173694198
 Hospital Jasin Melaka	32335	38274	275	71	1	Bemban	
-Inap Delima Homestay - Melaka	39907	57080	70	71	0	1 Jalan BSJ 1, Melaka, 75400	+601126145872
+Inap Delima Homestay - Melaka	39907	57080	70	0	0	1 Jalan BSJ 1, Melaka, 75400	+601126145872
 Kampung Ayer Molek Darat,75460 Melaka.	22681	51243	64	71	0	Ayer Molek	
 Kampung Pengkalan Badak	8112	40512	64	71	0	Ayer Keroh	
 Kampung Tambak Paya, Ayer Molek	32818	44662	64	71	0	Kampung Tambak Paya, Air Molek,75460 Melaka, Ayer Molek	+60166528630
@@ -475,7 +475,7 @@ Ansal Ternak	60689	8253	6	70	0	2996 Jalan BJB 3/4, Bemban, 77200	+60193591054
 Dokumentasi SMKAM	19171	63556	50	70	1	KM 11, Jalan Bukit Lintang, 75460	+6062680224
 Eastel Duyong	4466	60603	156	70	1	14 Lorong Seri Duyong 11, 75460	+601175999896
 Fitwhey Gym Duyong Ayer Molek	2571	61150	49	70	0	No. 23-1, 25-1 & 27, 1, Jalan TDB 6, Duyong, 75460	
-HazellPrinting.my	8977	43774	463	70	1	22 Jalan BSJ 1, Melaka, 75400	+60134177839
+HazellPrinting.my	8977	43774	463	0	0	22 Jalan BSJ 1, Melaka, 75400	+60134177839
 Homestay Al Humaira	535	58108	1	70	1	Homestay Duyong, 27 Jalan Desa Duyong 18, 75460	+601111888355
 JMZ Alamaya Enterprise	892	13535	222	70	1	7-1, Jalan Knmp 2a, Ayer Keroh, 75450	+60129798244
 KIMYAN Enterprise	63852	2643	150	70	1	JC 3428, Jln TB F4A/1 BANDAR JASIN, Bemban, 77200	+60176381608
@@ -497,7 +497,7 @@ Khalifah Ametrope Eyewear	836	14772	258	69	0	7, Jalan Knmp 1, Ayer Keroh, 75450	
 Kolam Pancing Udang Tiang Dua Melaka	41824	52485	334	69	0	51c - Tiang Dua, Bukit Lintang, 75460	+60172713936
 Lina Hair and Beauty Salon	8749	62428	224	69	0	2078-2, km9, Jalan Masjid, Bukit Lintang, 75460	+60163770246
 PIBG SK Bukit Lintang	30287	62597	40	69	0	KM 11, JLN BUKIT LINTANG, 75460	
-Pasar Mini 99 Speedmart	12003	12453	31	69	0	Kirana Holidays, 31 Jalan PM 4, Melaka, 75000	
+Pasar Mini 99 Speedmart	12003	12453	31	0	0	Kirana Holidays, 31 Jalan PM 4, Melaka, 75000	
 Restoran Harrisida	3367	62963	2	69	0	Lorong Seri Duyong 11, 75460	+60169737065
 Roti Terbang Pojie	24650	62429	2	69	0	No 905-2 jalan bukit lintang,bukit lintang, 75460	+601111469086
 Taman Tuah Perdana	10080	42952	64	69	0	Bemban	
@@ -517,7 +517,7 @@ Fanoni Food Industry	29297	41641	68	67	0	No 14, Jalan TPH 17, Taman Tambak Paya 
 High Resonance Space 高维空间	11804	12574	605	67	0	5, Jalan Vista Kirana 6D, Taman Vista Kirana, Air Keroh, Bemban, 75450	+60137238678
 Homestay D’Sayang	42689	12826	70	67	0	Village, Lot 4671, Jalan Mesra Rakyat 1, Bemban, 77200	+60196996468
 Kedai Gunting Rambut Mat & June	1780	63677	110	67	0	11, 10, Jalan Seri Duyong 2, 75460	+601139316574
-NADI Taman Paya Dalam	34224	61750	133	67	0	8 Lorong 1 Jalan TTP 9, Ayer Molek, 75200	+60163343726
+NADI Taman Paya Dalam	34224	61750	133	0	0	8 Lorong 1 Jalan TTP 9, Ayer Molek, 75200	+60163343726
 Shen Wei Hardware Enterprise	27437	51600	71	67	0	NO 17 & 17, 1, Jalan TPH 1, Bukit Lintang, 75460	+60126899129
 Taska Generasi Mukmin	5779	27646	106	67	0	No 49 & 51, Jalan Bkd 6, Ayer Keroh, 75450	+60176470249
 7-Eleven Taman Sri Duyong, Seksyen 1	33644	64489	45	66	0	Jalan SPD 2, Bukit Lintang, 75460	+6062684920
@@ -539,7 +539,7 @@ Mutiara Homestay Private Pool JASIN	59898	7131	1	66	0	Taman Jasin Bestari, Bemba
 PS Decor Sdn. Bhd.	56200	11703	71	66	0	J 5974, JALAN JASIN, Bemban, 77200	+6065218619
 Perpustakaan Desa Kampung Tehel	28990	32275	137	66	0	Jalan Paya Kundang, Bemban, 77200	
 Pusat Latihan Kimia Malaysia	2446	41193	133	66	0	Lot 5521, Jalan Bukit Katil, Melaka, Ayer Keroh, 75450	+6062317402
-Sin Ban Heng Hardware	3157	63414	71	66	0	No. 1-B, Jalan SD 2/22A, Taman Seri Duyong, 75300, Melaka, 75460	+601128688668
+Sin Ban Heng Hardware	3157	63414	71	0	0	No. 1-B, Jalan SD 2/22A, Taman Seri Duyong, 75300, Melaka, 75460	+601128688668
 Taman Permai	53327	9985	64	66	0	Jalan Jasin, Bemban, 77200	
 FF BRridal Melaka	1177	14619	25	65	0	18 Jalan Knmp 3, Ayer Keroh, 75450	+60179694875
 Jack Cat Bundle	4073	42308	239	65	0	563-1 Jalan Sama Tahu, Ayer Keroh, 75450	+60169068040
@@ -637,7 +637,7 @@ Jiksoo Ayer Molek	1041	64560	12	58	0	Taman Seri Duyong 2, 75460 Ayer Molek, Mela
 Kedai Zaiton MThani	3942	60414	121	58	0	Jalan Duyong, 75460	+60177201157
 Kelas Mengaji Al-Quran Al-Khaleel Ayer Molek Melaka	24575	49408	45	58	0	LORONG HJ ADAM, Air Molek, 75460	+60196009061
 PAK MAT Western Melaka Frozen Food	3811	61417	32	58	0	Lot 261-2, Jalan Shukor off Jalan Jenuang, Bukit Lintang	+60196538030
-Pasaraya Family Store	3408	62210	13	58	0	Jalan SD 5/4, Taman Sri Duyong, Malacca, 75050	+60197516103
+Pasaraya Family Store	3408	62210	13	0	0	Jalan SD 5/4, Taman Sri Duyong, Malacca, 75050	+60197516103
 SK Magic Bemban	53947	9950	628	58	0	Petronas, 1982, Jalan Gapam, Kampung Ulu Duyung, 77200 Bemban, Melaka	+601119721184
 Tinyscale	3424	59156	17	58	0	No 16, Jalan Seri Duyong 1/19 Taman Seri Duyong, 75460	+60173061899
 Too Fat T-Shirt	1842	63669	463	58	0	11, Jalan SD 2/10, Duyong, 75460	+60163694554

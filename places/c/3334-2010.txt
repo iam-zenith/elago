@@ -20,7 +20,7 @@ Seoul Chicken	53350	55076	2	93	1	no 43 Lot 1238 Block 20, Kidurong gateway, Seou
 Shell MDS (M) Sdn Bhd	41050	45430	236	93	1	KM 18, Jalan Tanjung Kidurong, Bintulu	+6086292222
 Bintulu Port Holdings Berhad	30981	52387	72	92	1	Lot 15, Block 20, Kemena Land District, Bintulu, 97000	+6086291001
 D'Kojeq Grilled Pork Burger	54010	53126	203	92	1	Sg Plan Food Court (behind kfc), Bintulu, 97000	+60198912185
-Masjid Al-Muttaqin	57463	52436	36	92	1	Jalan Al Amin, Bintulu, 97000	+60178545541
+Masjid Al-Muttaqin	57463	52436	36	92	0	Jalan Al Amin, Bintulu, 97000	+60178545541
 TK Grocer	54476	52585	13	92	1	GROUND FLOOR, LOT 2820 BLOCK 20 KEMENA LAND DISTRICT, Bintulu, 97000	+60102150101
 COO's OFFICE, Lv. IV, Wisma Kontena BPSB	37745	52880	243	91	1	Bpsb Lot 15, Block 20, Kemena Land District, Bintulu, 97008	+852086291001
 PST Petronas Shell Terminal	38405	59033	303	91	1	Km22, Jalan Tanjong Kidurong, 97012, Bintulu, 97000	+6086255439
@@ -37,17 +37,17 @@ Malaysia LNG Terminal,Bintulu Port	35265	56744	4	88	1	Bintulu
 SMK Asyakirin, Bintulu	59403	52189	50	88	1	Lot 668, Lorong Permata 10C, Bintulu, 97000	
 Bintulu International Container Terminal	34730	54608	243	87	1	Bintulu	
 SK Tanjung Batu	62521	51957	50	87	0	D/A, Pejabat Pelajaran Gabungan Bintulu. Bintulu, 97000	+6086251731
-XJ saloon	64051	50401	111	87	1	Shophouse MY Sarawak, lot 498, Jln Permata, Bintulu, 97000	+60168919986
+XJ saloon	64051	50401	111	87	0	Shophouse MY Sarawak, lot 498, Jln Permata, Bintulu, 97000	+60168919986
 Bintulu International Container Terminal	36904	51891	243	86	1	Bintulu	
 LS Tattoo Studio Bintulu	54271	52630	182	86	1	comm centre, ShopLot 54 (2784) 1st floor,Jalan Tg Kidurong, Jln Permata, Bintulu, 97000	+60145959486
 Petronas Pump Station, Tg Kidurong Btu	54141	55314	31	86	1	Bintulu	
 Sarawak Fertilizer Sdn. Bhd.	41466	52089	131	86	1	Lot 611, KM 18, Block 20, Kemena Land District (KINDA), Tanjung Kidurong, Bintulu, 97007	+6086253337
 Sf Car Accessories	54505	52537	274	86	1	MY Sarawak Bintulu jalan tanjung Kidurong Lot 93 parent lot 1632&1633 block 20 ground floor, Lorong Mutiara 2C sg plan shophouse ,kemena land district, 97000	+60168660336
 Surau Darus Syakirin	37916	42339	36	85	1	Kg Assyakirin, Bintulu, 97000	
-The Church of Jesus Christ of Latter-day Saints	64574	50313	90	85	1	Lots 510-513, Jalan Tg. Kidurong Sg. Plan Shophouses, Jalan TG Kidurong, Bintulu, 97000	
-KYH Recycle Industries	53748	44922	715	84	1	20 Jalan Kidurong, Bintulu, 97000	+6086255490
+The Church of Jesus Christ of Latter-day Saints	64574	50313	90	85	0	Lots 510-513, Jalan Tg. Kidurong Sg. Plan Shophouses, Jalan TG Kidurong, Bintulu, 97000	
+KYH Recycle Industries	53748	44922	715	84	0	20 Jalan Kidurong, Bintulu, 97000	+6086255490
 Fosxil Petroleum Sdn Bhd	38411	56910	72	83	1	Jalan, Bintulu, 97000	+6086252908
-Khana Food	59346	53540	74	83	1	4 Jalan Kidurong, Bintulu, 97000	+60172485709
+Khana Food	59346	53540	74	83	0	4 Jalan Kidurong, Bintulu, 97000	+60172485709
 PTT Corporation Sdn. Bhd.	40493	48915	124	83	1	Lot 1648, Kidurong Industrial Estate, Jalan Tanjung Kidurong, P.O.Box 771, Bintulu, 97008	+6086255888
 Target Cafe	49988	56172	28	83	0	Kidurong Industrial Area, Bintulu, 97000	+601125372982
 100% MART Sg Plan Bintulu	54710	52843	72	82	1	Sg Plan Bintulu, 10a Lorong 3, 97000	+601123610560
@@ -81,7 +81,7 @@ Hakri Food Supply	43030	51642	55	72	0	20 Lorong 1, Bintulu, 97000	+60178380093
 Pinjaman Berlesen Milenium Waja Sdn Bhd	52900	54969	279	72	1	MILENIUM WAJA SDN BHD\nNO. 50, (LOT 2624), SECOND FLOOR, \nKIDURONG GATEWAY BUSINESS PARK, \nBLOCK 20, KEMENA LAND DISTRICT, Bintulu, 97000	
 Care Hair Saloon Sg.Plan	54403	53012	224	71	1	Lot 2818, Block 20, Kemena Land District, Sungai Plan, 97000 Bintulu, Sarawak., 79000	
 Intercargo Sdn. Bhd.	44714	54886	244	71	1	LOT 636, BLOCK 20, KEMENA LAND DISTRICT JALAN TANJUNG KIDURONG, Bintulu, 97000	+6086251162
-Paling Logistics	51609	45252	189	71	1	LOT 942,KIDURONG LIGHT INDUSTRIAL ESTATE,JALAN TANJUNG KIDURONG,BINTULU, 97000	+6086251188
+Paling Logistics	51609	45252	189	71	0	LOT 942,KIDURONG LIGHT INDUSTRIAL ESTATE,JALAN TANJUNG KIDURONG,BINTULU, 97000	+6086251188
 Rumah Penampak Kristus, Sg. Plan	64745	50989	348	71	1	Lorong Permata 27A, Bintulu, 97000	+60162248126
 Shell Smds Bintulu.	39401	47684	331	71	0	shell smds bintulu	
 Yee Hiong Coffee Shop	49698	55435	28	71	1	Lot 2, Kidurong Light Industrial Estate, Bintulu, 97000	+60168761147

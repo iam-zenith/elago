@@ -18,7 +18,7 @@ SK Taman Cahaya Masai	29542	56568	50	98	1	Persiaran Cahaya Masai, Pasir Gudang, 
 Southern Gym and Fitness	20730	59291	49	98	1	24b, Jln Belatuk 5, Pasir Gudang, 81700	+60132227374
 Tadika Zon Pintar	18130	50144	106	98	1	No 2, Jalan Camar 4, Pasir Gudang, 81700	+60137716825
 Eco Tyre And Service Centre	14159	64300	104	97	1	25, Jalan Sejahtera 1, Pasir Gudang, 81700	+60177854229
-FD Driving Academy Sdn Bhd	51826	46112	296	97	1	Lot 7109 LKTP, Pasir Gudang, 81750	+6072621212
+FD Driving Academy Sdn Bhd	51826	46112	296	97	0	Lot 7109 LKTP, Pasir Gudang, 81750	+6072621212
 FamilyMart Petron Taman Cahaya Masai	26908	53921	31	97	1	Lot 72090, Pasir Gudang, 81700	
 KAYLA event hall	21003	55966	142	97	1	32 Jalan Pelanduk 3, Pasir Gudang, 81700	+60197984170
 KAYLA event hall	17863	59288	142	97	1	32 Jalan Pelanduk 3, Pasir Gudang, 81700	+60197984170
@@ -51,7 +51,7 @@ Pusat Transit Sekolah Arja Hijr	21458	60187	278	95	1	2B, Jln Belatuk 3, Pasir Gu
 Sekolah Agama Dato' Hj Abdul Rahman Ahmad	35877	44012	52	95	0	Pasir Gudang, 81760	+6072612187
 Sekolah Kebangsaan Taman Nusa Damai	12316	62616	50	95	1	Jalan Damai Utama Taman Nusa Damai, Pasir Gudang, 81700	+601111910843
 Sekolah Kebangsaan Taman Scientex	19968	53644	40	95	1	Pasir Gudang	
-Sup Highway	2616	6935	16	95	1	Lot 6, Kawasan Rawat & Rehat Layang-layang, Ulu Tiram, 81800	
+Sup Highway	2616	6935	16	95	0	Lot 6, Kawasan Rawat & Rehat Layang-layang, Ulu Tiram, 81800	
 TL United Auto Parts Sdn Bhd	21094	58814	87	95	1	NO. 41-A & 41-B, JALAN BELATUK 4,, TAMAN SCIENTEX PASIR GUDANG, 81700	+60167123217
 Asam Pedas Zarina	28609	43560	2	94	1	No 26,JALAN, Hp1/2,Kawasan Perindustrian ,Iskandar Halal Park, Pasir Gudang, 81700	+60104070061
 Dewan Serbaguna Taman Nusa Damai	11770	56639	232	94	0	3, Jalan Riang 8, Pasir Gudang, 81700	
@@ -90,7 +90,7 @@ Nasi kerabu kayangan jb	21742	51208	28	91	1	41, Jalan Kenari Utama, Pasir Gudang
 Pasar bella	28933	43633	13	91	1	Iskandar Halal Park, Cahaya Baru, Pasir Gudang, 81700	+60167721808
 Poliklinik Hijrah Cahaya Masai	26760	54573	188	91	1	83 Jalan Intan 13, Pasir Gudang, 81700	+6072525944
 Restoran Yay Nur	20701	59271	2	91	1	22a, Jln Belatuk 5, Pasir Gudang, 81700	+60177764277
-Roti Rentung	53441	59935	2	91	1	1 Jalan Akasia 1, Pasir Gudang, 81750	+60167404572
+Roti Rentung	53441	59935	2	0	0	1 Jalan Akasia 1, Pasir Gudang, 81750	+60167404572
 Super nice car wash	16582	43363	404	91	1	No 73, 21, Jln Kedidi, Pasir Gudang, 81700	+60197388473
 Surau Nusa Damai	13021	63999	72	91	1	Jalan Sejahtera 12, Pasir Gudang, 81700	
 Church of the Good Shepherd Pasir Gudang	21173	63889	145	90	1	2, Jln Kijang 1, Pasir Gudang, 81700	+60198474800
@@ -132,7 +132,7 @@ Persatuan Jawatankuasa Jalan Riang	11144	56900	98	88	1	8 Jalan Riang 4, Pasir Gu
 Protint Pasir Gudang	22858	52266	157	88	1	57a, Jalan Kelisa 1, Pasir Gudang, 81700	+601139711793
 Sri Ayyanar Alayam	62	60191	264	88	1	jalan tasek 24 ,bandar seri alam, Masai, 81750	+60143161251
 Tadika Merpati	18062	48891	106	88	1	2, Jalan Camar 8, Pasir Gudang, 81700	+60127647063
-Topway Hardware Sdn Bhd	21208	59832	71	88	1	NO 15 JALAN BISTARI 9 TAMAN INDUSTRI JAYA 81300 SKUDAI JOHOR, Pasir Gudang	+60139236722
+Topway Hardware Sdn Bhd	21208	59832	71	0	0	NO 15 JALAN BISTARI 9 TAMAN INDUSTRI JAYA 81300 SKUDAI JOHOR, Pasir Gudang	+60139236722
 Vgb Auto Services	26180	48782	150	88	1	no.36, 1, Jalan Desa Rakyat, Pasir Gudang, 81700	+60183135058
 Wau Merak Steamboat & Grills	46961	44546	2	88	1	10, Jalan Wau Merak 1, Pasir Gudang, 81700	+60194710105
 AFRAA Garage	15035	42709	150	87	1	No 9, 17, Jln Kedidi, Pasir Gudang, 81700	+601110876738
@@ -159,7 +159,7 @@ Trucker Satay	23506	53044	2	86	1	Jalan Kelisa  Taman Scientex, Pasir Gudang, 817
 Warung Kak Yah Singgahrasa Cahaya Baru	32597	44148	2	86	1	Jalan Kong Kong, Pasir Gudang, 81760	+601170193181
 Bateriku Kong Kong Pasir Gudang	44003	45186	6	85	0	125, Pasir Gudang, 81700	+60199261576
 Castrol Bike Point - Xiang Fah Enterprise Johor	30930	44031	134	85	1	1, Jalan Kong Kong, Kampung Sentosa Barat, Pasir Gudang, 81700	+60187864776
-Chmnusadamai	10205	63024	268	85	1	10 Jalan Permatang 1, Johor Bahru, 81100	+60162039618
+Chmnusadamai	10205	63024	268	0	0	10 Jalan Permatang 1, Johor Bahru, 81100	+60162039618
 House Of BC	17379	55930	10	85	1	41, Jalan Nuri 4, Pasir Gudang, 81700	+60127405397
 Orked Coffee	20701	58948	10	85	1	42, Jln Belatuk 5, Pasir Gudang, 81700	+60183179252
 Pasar Mini Al Meen	23085	61067	135	85	1	1, Jalan Helang 2, Pasir Gudang, 81700	+60167868380
@@ -208,7 +208,7 @@ Persatuan Komuniti Jalan Tempua	18068	52693	98	81	0	JALAN TEMPUA, TAMAN SCIENTEX
 RIB motorsport enterprise	21577	52893	87	81	0	Pasir Gudang	+60127033137
 Rakit Biru Sungai Layang	27642	26999	334	81	1	Pasir Gudang, Johor, Malaysia, Kampong Sungai Tiram, 81700	+60137155919
 Sekolah Agama Taman Kota Masai 2	28631	63531	52	81	1	Jalan Bacang 13, Pasir Gudang, 81700	+60167034978
-warung mak ina & abah	1308	1666	121	81	1	662, Jalan Sungai Tiram, Ulu Tiram, 81800	+60199033973
+warung mak ina & abah	1308	1666	121	81	0	662, Jalan Sungai Tiram, Ulu Tiram, 81800	+60199033973
 Asam Pedas Nusa Damai	14233	64257	16	80	1	21, Jalan Sejahtera 1, Pasir Gudang, 81700	+601121741972
 Jln Persiaran 2,Kg Sentosa,Masai.	30816	45048	64	80	0	Pasir Gudang	
 Kota Johor Lama, Kota Tinggi, Johor	10296	50141	112	80	1	Pasir Gudang	
@@ -284,7 +284,7 @@ Surau Abu Hurairah (Jalan Kijang)	20986	65300	36	76	1	Jalan Helang 9, Pasir Guda
 TAZ Parts and Services	23034	52335	150	76	1	51A, Jalan Kelisa, Pasir Gudang, 81700	+60177222597
 54 Car Wash	25037	52535	189	75	0	NO 56 JALAN WAU MERAK 1, Pasir Gudang, 81700	+601155552044
 Agro Desa Tani Pasir Gudang @ Sabar Jitu	49846	59485	298	75	0	32, Jalan Kamelia 1, Pasir Gudang, 81700	+60137778474
-Aqua Paradise Two	52417	60472	273	75	1	3 Jalan Akasia 3, Pasir Gudang, 81750	+60143133306
+Aqua Paradise Two	52417	60472	273	0	0	3 Jalan Akasia 3, Pasir Gudang, 81750	+60143133306
 Bossku Tyre	26652	55468	150	75	1	43, Jalan Intan 13, Pasir Gudang, 81700	+60107686061
 Hayy Al Musafir Travel & Tours	21424	61048	8	75	1	36B, Jln Belatuk 3, Pasir Gudang, 81700	+6072510501
 Pusat Mancing GRP	21145	58735	334	75	1	45A, Jln Belatuk 4, Pasir Gudang, 81700	+60197268707
@@ -540,7 +540,7 @@ Sekolah Kebangsaan Taman Cahaya Masai Mydmbs 2019	30213	56690	40	54	0	PERSIARAN 
 Siti Hasmah Beauty House	20297	50346	307	54	0	89 Jalan Serindit 7, Pasir Gudang, 81700	+60122253751
 Telco Mini Centre	20929	51472	53	54	0	87, Jalan Kenari Utama, Pasir Gudang, 81700	+6072516877
 Uwais Cafe	34696	43015	28	54	0	NO. 1C, JALAN PERAK PERINGKAT 1, Pasir Gudang, 81750	+60183294616
-Bestari Homestay	48884	51312	1	53	0	33 Jalan Lili 2/6, Pasir Gudang, 81750	+60197556862
+Bestari Homestay	48884	51312	1	0	0	33 Jalan Lili 2/6, Pasir Gudang, 81750	+60197556862
 Castrol Bike Point - Bengkel Sri Damai (Previously Known As Ntot Enterprise)	14444	64160	134	53	0	13, Jalan Sejahtera 1, Pasir Gudang, 81700	+60177696995
 Cleaningproauto Johor Bahru - Cuci Kusyen Kereta , Karpet , Sofa & Lain-2	23330	61255	45	53	0	33 Jalan Mawar 6, Pasir Gudang, 81700	+601111919295
 First light care centre taman scientex	21140	52326	84	53	0	2 Jalan Pelanduk 10, Pasir Gudang, 81700	+60104554541

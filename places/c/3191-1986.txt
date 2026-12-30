@@ -46,7 +46,7 @@ Oyasumi Hotel	65348	55664	1	99	1	8, Lorong 1, Kulim, 09000	+60195906537
 Pasembor Kodiang Taman Selasih	56951	47658	2	99	1	3621 Jalan Selasih 2, Taman Selasih, Keladi, 09000	+60174850296
 Pizza Hut	65325	41144	47	99	0	Lot G1 & G2, Ground Floor, Landmark Central Shopping Centre, No.1, Jln Resak 1 09000 Kedah MY, Kulim	+601300882525
 Public Bank Berhad	3197	58568	237	99	0	2644 - 2648, Jalan Aston, Bukit Mertajam, 14000	+6045300288
-Rajaphohong Thai Buddhist Temple	38770	9508	257	99	1	Jalan Ara Kuda, Teluk Wang, Kubang Semang, 14000	+60195038944
+Rajaphohong Thai Buddhist Temple	38770	9508	257	99	0	Jalan Ara Kuda, Teluk Wang, Kubang Semang, 14000	+60195038944
 Restoran Adam Haji Razali	53742	64719	16	99	1	80, Jalan Kempas 1/5, Kulim, 09000	+60109088282
 Restoran Mutiara Junjung	59568	49029	16	99	1	599-600, Lorong Kemuning 1, Kulim, 09000	+60165241775
 Restoran Tua Bui Teik	58487	47886	11	99	1	3713, Lorong Selasih C/1, Keladi, 09000	+60125210725
@@ -78,7 +78,7 @@ Village View Motel	64199	37227	1	99	1	No 20, jalan Melawis 1,Taman Melawis, Kuli
 Yazid Isa Mee Kuah Tulang	55489	53031	2	99	1	22, Lorong Bukit Kulim 1, 1, Taman, 09000	+60149029575
 Yes Highland Restaurant	63937	46078	2	99	1	439, Jalan Cendana 7, Kulim, 09000	+60134923332
 Yoong Kee Eating Shop	1285	58708	11	99	1	Cheok Sah Square, 207, Jalan Teh Cheok Sah, Bukit Mertajam, 14000	+60124211892
-五味茶城	875	56662	167	99	1	31 lorong prangin georgetown 10300 pulau pinang, Bukit Mertajam	+60178986935
+五味茶城	875	56662	167	99	0	31 lorong prangin georgetown 10300 pulau pinang, Bukit Mertajam	+60178986935
 亚合咖啡馆	1336	58605	2	99	1	154, Jalan Pasar, Bukit Mertajam, 14000	+60183111645
 名扬祖传药膳肉骨茶 BENG YONG Restaurant	1422	58337	45	99	1	180 Jalan Pasar, Bukit Mertajam, 14000	+6045021805
 大山脚童年咖哩面&粿條汤	1336	58209	10	99	1	69, Jalan Pasar, Bukit Mertajam, 14000	
@@ -205,7 +205,7 @@ UCM Tyre and Battery Service Centre	19462	23277	104	97	1	No.2, Lorong Mengkuang 
 Yuan Vege Cafe	55079	53694	184	97	1	No. 6, Lorong 1/1, Taman Bukit, 5, Lrg Bukit Kulim 1/1, 09000	+601117012052
 Zen Udon Restaurant	2491	58427	164	97	1	55&56, Jalan Datuk Ooh Chooi Cheng, Bukit Mertajam, 14000	+60178313813
 大山脚丽山花园	278	64553	399	97	1	Jalan Bukit Kecil, Bukit Mertajam, 14000	+60125533220
-富贵山庄 Nirvana Memorial Park 大山脚	48253	45440	27	97	1	SUNGAI LEMBU, Bukit Mertajam, 43000	+60124680731
+富贵山庄 Nirvana Memorial Park 大山脚	48253	45440	27	97	0	SUNGAI LEMBU, Bukit Mertajam, 43000	+60124680731
 怀恩阁	21805	38899	483	97	1	Jalan Berapit, 14000	
 日耀中醫師药行 Pasar Mini Zee Eow	57822	11877	181	97	1	141, Jln Kancil 9/1, Lunas, 09600	+6044847626
 老爷车饮食中心	58692	48384	32	97	1	3724, Lorong Selasih B 1 / 1, Taman Selasih., Kulim, 09000	+60124688711
@@ -284,7 +284,7 @@ Koko Pet Shop	472	56967	273	95	1	51, Jln Arumugam Pillai, Bukit Mertajam, 14000	
 Kulim Methodist Kindergarten| Tadika Methodist Kulim	61041	52988	287	95	1	382, Lorong Keranji 7/3, Kulim, 09000	+60122035027
 MFO Auto Garage	55585	52969	150	95	1	24, Lrg Bukit Kulim 1/1, 09000	+60132313056
 Madrasah Ashraful Madaris	61155	37982	52	95	1	Keladi, 09000	+60134849471
-Madrassah Manabil Al Ulum and Matla' Al Najoom	11252	25309	50	95	1	1153,, Exit P129, Kubang Semang, 13400	+6045212509
+Madrassah Manabil Al Ulum and Matla' Al Najoom	11252	25309	50	95	0	1153,, Exit P129, Kubang Semang, 13400	+6045212509
 Masjid Jamek Ara Kuda	39714	2978	36	95	0	Tasek Gelugor, 13310	+60164099580
 Masjid Sg Seluang	60683	2788	36	95	1	3 Jalan Sungai Seluang, Lunas, 09600	
 Ming Boon Restaurant	6735	63518	329	95	1	2498, Jln Kulim, Bukit Mertajam, 14000	+60103994154
@@ -296,11 +296,11 @@ Pasar Awam Lembah Impiana	54510	53119	235	95	1	Taman Selasih, Kulim
 Perabot Azmi Shaari	1154	27049	86	95	1	760, mukim 5, Kubang Semang, 14000	+6045211712
 Power System Solutions	57896	1173	354	95	1	40, Jalan Permai 1a/1, Lunas, 09600	+6044849149
 Ren Ai Enterprise • 脚底按摩 • 全身推拿	5569	59147	23	95	1	49-G, Lorong Usahaniaga 1, Bukit Mertajam, 14000	+60124553155
-Rizq Halal Solutions	65530	24286	28	95	1	The Ceo Office Cleaning Services, 5 Lebuh Nipah, Bayan Lepas, 11900	+60124353650
+Rizq Halal Solutions	65530	24286	28	95	0	The Ceo Office Cleaning Services, 5 Lebuh Nipah, Bayan Lepas, 11900	+60124353650
 Roll Cafe	3441	58523	28	95	1	34, Jalan Aston, Bukit Mertajam, 14000	+60184611032
 SK Stowell	211	62616	254	95	0	Jalan Ress, Bukit Mertajam, 14000	+6045303993
 SMITI Sains Bahrul Ulum	26476	20780	52	95	1	SMITI Sains Bahrul Ulum, Kubang Semang, 14400	+6045222664
-Sek Men Keb Mengkuang	23073	27687	50	95	1	P129, Bukit Mertajam, 13400	+6045215422
+Sek Men Keb Mengkuang	23073	27687	50	95	0	P129, Bukit Mertajam, 13400	+6045215422
 Sekolah Kebangsaan Tanah Liat	3475	42294	50	95	1	Bukit Mertajam, 14000	+6045386675
 Sin Aun Glass And Aluminium 星安玻璃铝业	2394	59294	683	95	1	79, Jalan Asmara, Bukit Mertajam, 14000	+60124736260
 Sin Nanyang Coffee 新南洋	1626	57489	2	95	1	29-1, Jalan Datuk Ooh Chooi Cheng, Bukit Mertajam, 14000	+60175753911
@@ -316,7 +316,7 @@ Viaggio	2201	59314	91	95	1	16 Jalan Asmara, Bukit Mertajam, 14000
 Welleslly Estate Temple	51314	6474	264	95	1	Welleslly Estate, Lunas	
 北马霸王饭	11940	43166	2	95	1	1293 Jalan Padang, Bukit Mertajam, 14000	+60177362635
 大山脚芋头饭	2565	59973	11	95	1	No. 7, Jalan Murthy, Bukit Mertajam, 14000	+60125646104
-大山腳紅毛園棕油宛四面佛堂	41602	18810	257	95	1	Jalan SuKong, Seberang Perai, 13400	+60133273495
+大山腳紅毛園棕油宛四面佛堂	41602	18810	257	95	0	Jalan SuKong, Seberang Perai, 13400	+60133273495
 泗季泰國餐館	54493	8162	3	95	1	Lot 523, Jalan Ara Kuda, Lunas, 09600	+60194808800
 爱乐园 Saya Genius	8453	65511	427	95	1	32 Lorong Maju, Bukit Mertajam, 14000	+60127394786
 臭头济公仙师坛	8612	45564	257	95	0	1181, Jalan 4, Bukit Mertajam, 14000	+60124753878
@@ -326,7 +326,7 @@ BERAPIT Y to Z Reflexology Centre	5211	51245	617	94	1	1, Lorong Selasih 2, Bukit
 BMC Garden Nursery	4380	30844	298	94	1	BMC GARDEN NURSERY, 1584, Bukit Mertajam, 14000	+60174712757
 Bazar Ramadan Lunas	57929	11905	74	94	1	Taman Sejahtera, Lunas	
 Berapit Sport Centre	11366	45214	265	94	1	5688 Kg Besar Berapit, Bukit Mertajam, 14000	+60186309226
-Blissful Memorial Park (积福山庄)	43070	47811	307	94	1	Jalan Sungai Lembu, Bukit Mertajam, 10150	+6042282233
+Blissful Memorial Park (积福山庄)	43070	47811	307	94	0	Jalan Sungai Lembu, Bukit Mertajam, 10150	+6042282233
 Boy Car Audio Kulim	53748	64393	280	94	1	104 Jalan Kempas 1/5, Kulim, 09000	+60173949740
 CZ Corner	4596	47069	2	94	1	Medan Selera Tanah Liat, mukim 9, Jalan Abdul Kadir, Jln Tanah Liat, Bukit Mertajam, 14000	+60194885474
 Dataran Dewan Putra	61269	51256	27	94	0	Bandar Putra, Kulim, 09000	
@@ -375,7 +375,7 @@ Taman Jati,Kulim Kedah	59016	58519	243	94	1	Lorong Jati 1E/1, Kulim, 09000	+6012
 Taman Kemuning	57008	52408	77	94	1	Lorong Kemuning 1, Taman Selasih, Keladi, 09000	
 Wf Motel	50807	58049	1	94	1	Hadapan tesco, Kulim, 09000	+6044903550
 sentosa chicken rice	9875	65462	2	94	1	3, Jln Kulim, Bukit Mertajam, 14000	+60124895551
-乡村好味	9852	51090	74	94	1	965 Jalan Besar, Bukit Mertajam, 14020	+60124747698
+乡村好味	9852	51090	74	94	0	965 Jalan Besar, Bukit Mertajam, 14020	+60124747698
 大山腳蓋飯	1496	57947	74	94	1	19 Jalan Danby, Bukit Mertajam, 14000	
 林大树餐馆 UncleLim 105 Station	55432	8720	6	94	0	69K,Jalan Lunas,Kampung Batu Enam,09600 Lunas,Kedah	+60128599835
 槟城州大山脚黄氏江夏堂	3117	58048	232	94	1	17 Jalan Aston, Bukit Mertajam, 14000	+6045393099
@@ -434,7 +434,7 @@ Buddhist Hermitage Lunas	52434	12926	145	92	1	Lunas, 09600	+60124284811
 CJ Mobile Enterprise	2474	56156	786	92	1	Jln Arumugam Pillai, No.F1,52, Bukit Mertajam, 14000	+60168881205
 CelcomDigi Express Store Giant Kulim	65189	41024	288	92	1	No. 1F-54, Landmark Central Shopping Centre, Jalan KLC 1, Kulim, Kedah, 9000, Malaysia	
 De' H Cafe and Bakery	813	56841	28	92	1	128, Jln Arumugam Pillai, Bukit Mertajam, 14000	+60164104805
-De'touch Hair & Beauty Salon	65251	41167	224	92	1	"93, Lagenda 1, Lagenda Height", Kulim, 08000	+6044958936
+De'touch Hair & Beauty Salon	65251	41167	224	92	0	"93, Lagenda 1, Lagenda Height", Kulim, 08000	+6044958936
 Denterra Cafe & Bistro (1222925-X)	4209	48811	2	92	1	4730 mukim 8 Jalan Abdul Kadir, Jln Tanah Liat, Bukit Mertajam, 14000	+601139278166
 Drnail Vocational Training School	3208	58437	224	92	1	2 Jalan Aston, Bukit Mertajam, 14000	+60179493213
 HQ Laundry	52838	56880	100	92	1	891, Taman Kempas 3, Kulim, 09000	+60124211578
@@ -497,7 +497,7 @@ Kedai Makan Qarie	3602	17838	2	91	0	611, Jln Arumugam Pillai, Kubang Semang, 144
 Kompleks Bukit Mertajam	2801	55772	441	91	1	Jln Arumugam Pillai, Bukit Mertajam, 14000	
 Linga Barbershop	62481	59860	110	91	1	21 Jalan Cengal, Kulim, 09000	+60124314873
 M S Full Restaurant	60739	6998	11	91	1	269-276, Jalan Desa Makmur 9, Lunas, 09600	+60167629022
-MHA group.	52081	63423	859	91	1	2 Persiaran Mutiara 1, Pusat Komersial Bandar Tasek Mutiara, Simpang Ampat, 14120	+601128840692
+MHA group.	52081	63423	859	0	0	2 Persiaran Mutiara 1, Pusat Komersial Bandar Tasek Mutiara, Simpang Ampat, 14120	+601128840692
 MK Curtain Kulim	64199	44733	431	91	1	458, Lorong Cendana 2, Kulim, 09000	+601155813638
 Maz's Beauty Center	4431	48663	23	91	1	824, Jln Abdul Kadir, Bukit Mertajam, 14000	+60169059546
 Mbas Jaya Sdn. Bhd.	55967	1547	243	91	1	No. 107-108, Persiaran 4, Kulim Avenue, Kulim Hi-Tech, Kedah, Sungai Ular, 09000	+60194118222
@@ -525,7 +525,7 @@ Yang Dental Surgery	3237	58443	35	91	1	2 Jalan Aston, Bukit Mertajam, 14000	+601
 Yes Optical	65251	41597	258	91	1	LOT NO GF-28 , GROUND FLOOR INSIDE KULIM CENTRAL SHOPPING CENTRE 1, JALAN KLC SATU(1, Keladi, 09000	+60164187933
 xincafe	2992	58167	10	91	1	22 Jalan Aston, Bukit Mertajam, 14000	+601114646460
 威中佛教会	10951	64025	257	91	1	82, 84 & 86, 74, Jalan Sentosa, Bukit Mertajam, 14000	+6045382277
-富贵山庄-槟城,大山脚,双溪大年 016-4981344	64802	26858	483	91	1	Taman Sungai Lembu,Kampung Mengkuang Ulu,14020 Bukit Mertajam,Pulau Pinang	+60164981344
+富贵山庄-槟城,大山脚,双溪大年 016-4981344	64802	26858	483	91	0	Taman Sungai Lembu,Kampung Mengkuang Ulu,14020 Bukit Mertajam,Pulau Pinang	+60164981344
 早点见 MeetU Kopitiam	3572	59287	121	91	1	98A,Jalan Aston, Bukit Mertajam, 14000	+60199918613
 真佛宗居林常居堂『蓮生活佛盧勝彥』	64114	44747	257	91	1	465, Taman Cendana 2, Kulim, 09000	+6044950944
 老巷子_De Antique	784	56656	28	91	1	68 Jalan Arumugam Pillai, Bukit Mertajam, 14000	+60174304208
@@ -562,7 +562,7 @@ Rangga Cafe Steakhouse	1877	22284	2	90	1	6308, MUKIM 3, Kubang Semang, 14400	+60
 Restoran MONrods Kulim	63806	53247	2	90	0	1326 jalan kulim heights 2/2, kulim golf, Padang China, 09000	+601157908140
 Restro Bar	53037	56839	5	90	1	894, Jalan Serdang, Kulim, 09000	+6044916666
 Sekolah Kebangsaan Taman Jelutong	56593	63195	40	90	1	Sekolah Kebangsaan Taman Jelutong, Jalan Bersatu 1, Kulim, 09000	+6044954444
-Sekolah Menengah Kebangsaan Tuanku Lailatul Shahreen	12379	43271	50	90	1	Jalan Padang Behor, Bukit Mertajam, 01000	+6049781002
+Sekolah Menengah Kebangsaan Tuanku Lailatul Shahreen	12379	43271	50	90	0	Jalan Padang Behor, Bukit Mertajam, 01000	+6049781002
 Smartfix Centre Kulim - Mobile Phone Specialist	64409	41675	135	90	1	Keladi	+60103353530
 Towncoclubpg	813	56658	28	90	0	68 Jalan Arumugam Pillai, Bukit Mertajam, 14000	+60164288181
 Traditional Massage Kak Na	50437	58622	23	90	1	958 jln lembah impiana, 6, taman, Kulim, 09000	+60134914717
@@ -581,7 +581,7 @@ Ezy Pet Shop	58777	48593	273	89	1	No.3723, Jln Selasih 2b/1, Kulim, 09000	+60124
 HT Memorial Funeral Services	5574	59245	483	89	1	58, Lorong Usahaniaga 1, Bukit Mertajam, 14000	+60162491219
 Happy Physio & Rehab	1217	55747	284	89	1	5, Tingkat Ciku 2, Bukit Mertajam, 14000	+60149012038
 Hattin Station Homestay	4107	40460	268	89	1	Jalan Kampung Tok Elong, Bukit Mertajam, 14000	+60194801760
-Honda Adam Amir	62970	46191	61	89	1	Farquhar Street, Keladi, 10200	+60199140885
+Honda Adam Amir	62970	46191	61	89	0	Farquhar Street, Keladi, 10200	+60199140885
 Hujung laman cafe home wedding	57344	43053	2	89	1	5062, Jalan Selasih 6, Keladi, 09000	+601111030432
 ITExpert Kulim Repair	64255	62581	259	89	1	103, Lorong Berlian 7, Kulim, 09000	+60164069562
 J&T Express Pekan Lunas	56593	8777	461	89	1	42H, Jalan Raya, Lunas, 09600	+60109280721
@@ -611,7 +611,7 @@ ks hair studio	4784	58984	111	89	1	11A-G Lorong Usahaniaga 1,Taman Usahaniaga,14
 友源饭店	58857	48598	44	89	1	3286, Lrg. Selasih 2a/1, Keladi, 09000	+60164277525
 成兴茶室	2440	57231	11	89	1	Kedai Makanan dan Minuman Sheng Heng, Jalan Aston, Bukit Mertajam, 14000	
 紫微清宫(八仙仙师)	1069	51129	90	89	1	881, TANAH LIAT ROAD, Bukit Mertajam, 14000	
-财记 香港烧鸭粥	55136	8300	186	89	1	Bukit Mertajam Area, Lunas, 14000	+60124013093
+财记 香港烧鸭粥	55136	8300	186	89	0	Bukit Mertajam Area, Lunas, 14000	+60124013093
 Arked Mara Bandar Bukit Mrtajam	1792	57817	72	88	1	Arked Mara Bukit Mertajam, 14000	+6045301131
 Balai Polis Lunas	57221	4820	48	88	0	Lunas, 09600	+6044844222
 Brainyland	7975	65471	287	88	1	27 Tingkat bawah, Jalan Maju Jaya, Bukit Mertajam, 14000	+601155056133
@@ -680,7 +680,7 @@ Persatuan Kung Har Tong Bukit Mertajam	3134	58113	18	87	1	Jalan Aston, Bukit Mer
 Restoran Nasi Kandar Subaidah	15092	24529	60	87	1	2,2A-Tingkat G, Jalan Oren Hartamas, Taman Oren Hartamas, Kubang Semang, 14400	+60124762656
 Restoran Xin Hock Chai	61690	53023	2	87	1	No 745,Jln Pondok Labu,Bandar Putra Kulim	+60102465521
 SH Telecommunication	65081	41387	53	87	1	No. 1, 1K-10, 12 & 20, 1st Floor, Jalan KLC Satu, 09007, Kulim, Kedah, Malaysia	+60124944419
-SK Bukit Teh	9676	43785	40	87	1	Sekolah Kebangsaan Bukit Teh, Bukit Mertajam, 14020	+6045511791
+SK Bukit Teh	9676	43785	40	87	0	Sekolah Kebangsaan Bukit Teh, Bukit Mertajam, 14020	+6045511791
 Surau Taman Malwira	27829	18693	36	87	1	11, Lorong Malwira 3, Kubang Semang, 13400	
 Tiaheera Kafe	64255	41621	2	87	1	624, Jalan Seraya 3/7, Pusat Perniagaan Seraya, Kulim, 09000	+60125342890
 Uncle Jack Fried Chicken	65405	41864	32	87	1	Jalan Klc 1, Keladi, 09000	
@@ -690,7 +690,7 @@ Zahily Laundry House ,Tmn Saga.	58794	37122	306	87	1	21 Lorong Bangau 1, Kulim, 
 大山腳武拉必福德正神公塚	12264	44415	257	87	1	Jalan Berapit, Bukit Mertajam	
 大山腳武拉必福德正神公塚	22078	38954	257	87	1	Jalan Berapit, Bukit Mertajam	
 威省客家公会(Pertubuhan Hakka Seberang Perai)	933	57658	146	87	1	89 Jalan Bunga Raya, Bukit Mertajam, 14000	+60104561589
-幸运海鲜饭店(Bukit Indah)	16457	64564	11	87	1	25，JALAN INDAH 1/2, TAMAN BUKIT INDAH, Bukit Mertajam, 81200	+601110767715
+幸运海鲜饭店(Bukit Indah)	16457	64564	11	0	0	25，JALAN INDAH 1/2, TAMAN BUKIT INDAH, Bukit Mertajam, 81200	+601110767715
 武拉必村华文小学 SJK C Perkampungan Berapit	9699	43545	50	87	0	Jalan Sekolah, Bukit Mertajam, 14000	+6045387832
 石山福建面	1280	58798	10	87	1	槟城大山脚, Bukit Mertajam, 14000	+60195257832
 荣香饼家酒行	1916	58264	68	87	1	19 Jalan Danby, Bukit Mertajam, 14000	+60198993168
@@ -723,7 +723,7 @@ Perodua Wanrich Kulim	52087	57981	61	86	0	Lot 510 , JALAN BUKIT AWI, Kulim, 0900
 Petron Jalan Lunas	63749	21433	41	86	0	Pt 1554, Jalan Lunas, 09000	+6044844079
 Pos Malaysia Lunas	58482	13416	82	86	0	894 Jalan Aman, Lunas, 07600	+6044844221
 Pusat Tahfiz Al Amin - Rasmi	61792	3309	52	86	1	Lot 90, Jalan Sungai Seluang, Lunas, 09600	+6044845737
-Restoran Dapur Arang dan Grill n Rice Yan Kedah	8601	2922	226	86	1	Lot 524, Kubang Semang, 06900	+60122350393
+Restoran Dapur Arang dan Grill n Rice Yan Kedah	8601	2922	226	86	0	Lot 524, Kubang Semang, 06900	+60122350393
 Sc Tan Brother Motor Shop	58021	13257	189	86	1	11 Lorong Kancil 1/1, Lunas, 09600	+601116508334
 Sekolah Menengah Kebangsaan Guar Perahu	5979	14559	50	86	1	No. 1, Jalan Guar Perahu 4, Taman Guar Perahu, Kubang Semang, 14400	+6045213271
 Shing WongKok Kopitiam	4107	58920	147	86	1	2-6, 2-6, 2-6, Lorong Usahaniaga 1, Bukit Mertajam, 14000	+60175975171
@@ -745,7 +745,7 @@ DJ Hair Styling Salon	56496	50809	111	85	1	No 1667C, Lorong Selasih 1/3, Keladi,
 Dewan Haji Ibrahim	61929	38932	265	85	1	Keladi, 09000	+60197880999
 EX Auto Service Centre	56416	6614	150	85	1	28, Jalan Kampung Baru, Lorong Empat, Lunas, 09600	+60164055055
 Emeeira Curtain	55773	64092	479	85	1	410, Jalan Kempas Indah 18, Kulim, 09000	+6044919207
-Expeditors	19444	1024	547	85	1	Unit 4, Block B, MAS Cargo Complex, Jalan Garuda, Bayan Lepas, Penang, 11900	+6046441485
+Expeditors	19444	1024	547	85	0	Unit 4, Block B, MAS Cargo Complex, Jalan Garuda, Bayan Lepas, Penang, 11900	+6046441485
 Ezi2Travel	47263	5102	89	85	1	9G, Jalan Desa Ara, Tasek Gelugor, 13300	+60125770564
 Farhan Hardware & Construction	56394	1674	71	85	0	8 Jalan Padang Serai, Lunas, 09600	+601110855825
 Global Art	53384	56086	535	85	1	367, Jalan Seri Petaling 10, Kulim, 09000	+60182851789
@@ -780,7 +780,7 @@ SGS Malaysia Sdn Bhd- Petrotechnical	3942	43247	26	0	0	Sub Lot 2, Lot 256, Jalan
 SK Keladi	63055	36016	254	85	0	Kampung Keladi, 09000	+6044953497
 SMK Taman Selasih Kulim	50693	47981	261	85	0	Taman Selasih, Kedah, Keladi, 09000	+6044950503
 Sam Jewellers	1775	59148	6	85	0	No 24 Jalan Stesen, Bukit Mertajam, 13300	+6045376723
-Supergemsenterprise	60871	49115	6	85	0	Lorong Selasih 2a/1, Kulim, 05000	+6044955439
+Supergemsenterprise	60871	49115	6	0	0	Lorong Selasih 2a/1, Kulim, 05000	+6044955439
 Surau Taman Murni Indah	53737	5577	36	85	1	Jalan Murni Indah, Lunas, 09600	+6044096632
 TVPSS Seri Impian	3220	24511	50	85	1	Kubang Semang	+60164011886
 TVPSS Seri Impian	1103	56525	50	85	1	Kubang Semang	+60164011886
@@ -792,7 +792,7 @@ WA Garage	58072	64468	150	85	1	Lot 798, Kulim, 09000	+601112435032
 Warisan Sejati Corner Kulim	62469	61974	2	85	1	Petronas, Bersebelahan, Kulim, 09000	+60124940443
 Western Union	1661	57207	94	85	1	No 158 Jalan Datuk Ooh Chooi, Cheng, Bukit Mertajam, 14000	+6045383539
 Wet Market Bukit Mertajam	1331	58018	13	85	1	Jalan Pasar, Bukit Mertajam, 14000	
-Win Makers Marketing SEO Services | Website Design | Digital Marketing	63089	1499	6	85	0	Upper Unit 15, Lorong Maju Jaya 2, Pusat Perniagaan Maju Jaya, Bukit Mertajam, 14000	+60108047971
+Win Makers Marketing SEO Services | Website Design | Digital Marketing	63089	1499	6	0	0	Upper Unit 15, Lorong Maju Jaya 2, Pusat Perniagaan Maju Jaya, Bukit Mertajam, 14000	+60108047971
 llaollao Kulim Central	64363	42337	239	85	1	No.7, Level 1, Jalan Klc 1, Kulim Landmark Central, 09000 Kulim, Kedah	
 taman kijang,lunas,kedah	51922	11311	64	85	0	Taman Kijang, Lunas, 09600	+601124379408
 唐山仔	5125	59021	188	85	1	25-1 lorong usahaniaga 1 , taman usahaniaga, Bukit Mertajam, 14000	+60143339388
@@ -842,7 +842,7 @@ CKT Yannie	64807	56415	268	83	1	55 Lorong Semarak 1, Keladi, 09000	+601127402120
 CKT Yannie	61064	47570	268	83	1	55 Lorong Semarak 1, Keladi, 09000	+601127402120
 Chian Soon Tyre Battery	3555	26580	150	83	1	Jalan Penanti 1, Kubang Semang, 14400	+6045211619
 Chong hun motorcycle sdn bhd	63266	53950	268	83	1	845, bandar putra 1, Kulim, 09000	+60195786363
-Coway Butteworth	15035	24587	12	83	1	Lorong Seri Mengkuang 5, Taman Seri Mengkuang, 13400 Butterworth, Pulau Pinang, Kubang Semang	+601170776493
+Coway Butteworth	15035	24587	12	83	0	Lorong Seri Mengkuang 5, Taman Seri Mengkuang, 13400 Butterworth, Pulau Pinang, Kubang Semang	+601170776493
 Dadih Botoi Qeesyazara	56206	47555	229	83	1	DADIH BOTOI QEESYAZARA [Street Dessert by qeesyazara], Kiosk Street Dessert by qeesyazara, G&G1, F&B First Floor, Medan Selera Lotus's Kulim, 386 Lebuh Lembah Impiana 9, Lembah Impiana, Bukit Mertajam, 09000	+601137229722
 Food Court Lotus's	50557	59281	211	83	0	Kulim, 09000	+60174912510
 I Max Car Accessories and Audio	59227	49249	87	83	1	: Ground floor MY Kedah :Kulim, 591, Lorong Kemuning 1, 09000	+6044900268
@@ -897,7 +897,7 @@ Pasaraya Ayam Ory	3720	36845	13	82	1	NO 610 KUBANG SEMANG, Bukit Mertajam, 14000
 Patligam Car Painting Enterprise	61428	2892	189	82	1	No. 18C, Lot 1160, Jalan Paya Besar, Sungai Seluang,Lunas Kedah, 09600	+60124551484
 Perumahan Awam 2	58379	10698	64	82	0	Lunas, 09600	
 Pondok Mahkota dewa Taman Selasih	56570	49403	27	82	0	Lorong Selasih 3/3, Kulim	
-Proton Edar Kulim	52554	60435	87	82	1	Taman Kempas, Kulim, 14020	+6044259670
+Proton Edar Kulim	52554	60435	87	82	0	Taman Kempas, Kulim, 14020	+6044259670
 Restoran Nasi Kandar Berkat Sejati	62719	62428	16	82	1	55, Jln Berlian 3, Kulim, 09000	+6044902613
 Rolla Resources	63402	21669	87	82	1	NO 17 Lorong Industri Sepakat 2, Sungai Seluang, 09600	+60175555322
 Rotibakarduduksembang	5319	47200	10	82	1	duduk sembang, Bukit Mertajam, 14000	+60184605441
@@ -1053,7 +1053,7 @@ fannique beauty centre	55967	55794	224	79	0	413Taman, Lorong Seri Petaling 1/5, 
 北馬羅氏豫章堂 Persatuan Yu Zhang Tong	4710	59344	98	79	1	24 Lorong Usahaniaga 3, Bukit Mertajam, 14000	+6045105500
 槟城大山脚极乐山庄 The Heaven Park Penang - BM Cemetery	48116	50176	307	79	1	10164, Mukim 17, Jalan Sungai Lembu, Daerah Seberang Perai Tengah, 14020, Bukit Mertajam	+60175203615
 紫莲寺	55648	3026	6	79	0	27 Lorong Seri Abadi 2, Lunas, 09600	+60124800350
-艺坪坊 陶艺教室 Yi Ping Fang Pottery Studio	944	56868	535	79	1	177 Lebuh Carnarvon, George Town, 10100	+60172635193
+艺坪坊 陶艺教室 Yi Ping Fang Pottery Studio	944	56868	535	79	0	177 Lebuh Carnarvon, George Town, 10100	+60172635193
 阿嬷鸡粥	12333	41524	2	79	1	11, Lorong Gasing 1, Bukit Mertajam, 14000	+60103842133
 阿明咖喱海鲜炒粿角(伯公程)	995	56841	45	79	1	243 Jalan Pasar, Bukit Mertajam, 14000	+60134994488
 733 Mookata Kopitiam	60757	48258	2	78	1	Lorong Selasih E1, Kulim, 09000	+60143336217
@@ -1135,7 +1135,7 @@ Charcoal Pancake (Mangzhang Kuih)	745	56768	74	77	0	Jalan Aston, Bukit Mertajam,
 Cindy Music Learning Centre	3333	57453	266	77	1	16, Jalan Aston & Lebuh Aston, Bukit Mertajam, 14000	+60174879578
 Come-Come 泔泔美食中心	5723	59113	117	77	0	39, Lorong Usahaniaga, Bukit Mertajam, 14000	+60184646496
 Compwise	60905	47298	438	77	1	No. 83, Lorong Semarak 3, Taman Semarak, Kulim, 09000	+6044916734
-Cone.It Gelato	4864	58502	215	77	1	346, Lebuh Pantai, Bukit Mertajam, 10300	+601155527168
+Cone.It Gelato	4864	58502	215	77	0	346, Lebuh Pantai, Bukit Mertajam, 10300	+601155527168
 Craft & Co	3560	59023	225	77	1	98A, Jalan Aston, Bukit Mertajam, 14000	+60166077115
 CruCetak Sdn Bhd	3549	51988	26	77	0	1744, Bukit Mertajam, 14000	+6045382630
 D'Madinah Cafee	52235	61047	186	77	1	Jalan Cengal 3/19, Taman Cengal Indah 1, Kulim, 09000	+60184742952
@@ -1226,7 +1226,7 @@ Nasi Ayam Jatt	52474	60497	28	77	0	Taman Kempas, Kulim, 09000
 Nasi Campur Kak Da	4551	47253	2	77	1	824, Jalan Abdul Kadir, Bukit Mertajam	+60184642273
 Nasi Kandar Al-Mashyur Maju	61013	51534	60	77	0	Jalan Keranji 1, Kulim, 09000	
 Nuriee Cafe	4988	61285	28	77	0	Jalan Kulim, Bukit Mertajam, 14000	
-Omoda&Jaecoo - Utara Dealer	64540	41040	6	77	0	Jaecoo Sg Petani - iCon Jco 3s\n4 Jalan Makmur 1, Kawasan Perindustrian Ringan Bukit Makmur Sungai Lalang, 08000 Sungai Petani, Kedah, Keladi	+601128729325
+Omoda&Jaecoo - Utara Dealer	64540	41040	6	0	0	Jaecoo Sg Petani - iCon Jco 3s\n4 Jalan Makmur 1, Kawasan Perindustrian Ringan Bukit Makmur Sungai Lalang, 08000 Sungai Petani, Kedah, Keladi	+601128729325
 One Solutionz	53339	65053	45	77	0	48, Jalan Cengal 2, Taman Cengal Indah., Kulim, 09000	
 PASARAYA ECONO Taman Selasih	57639	48014	13	77	1	3627, Jalan Selasih 2, Kulim, 09000	+60122040528
 PETRONAS Station	62355	62259	122	77	0	Taman Bersatu, Kulim, 09000	+6044902178
@@ -1384,7 +1384,7 @@ Rigetsu Dining	4630	60910	2	76	1	3421 Jalan Kulim, Taman Bukit Mas, Bukit Mertaj
 Roses Bridal Collection	59534	46762	412	76	1	3415, Jalan Selasih D/1, Keladi, 09000	+601136304943
 Rumah Mayat Hospital Bukit Mertajam	3328	60450	275	76	1	Bukit Mertajam	
 SJKC Hwa Min Lunas	54488	9927	40	76	1	Jalan Sungai, Lunas, 09600	+6044844236
-Sate De Mengkuang	18898	23216	44	76	1	4443, P119, Kubang Semang, 13400	+60124825172
+Sate De Mengkuang	18898	23216	44	76	0	4443, P119, Kubang Semang, 13400	+60124825172
 Sendayu Tinggi Kulim Kedah	62321	65216	224	76	1	140 Jalan Teratai Indah 5, Kulim, 09000	+60195780585
 Surau Al Kauthar	57474	54751	36	76	1	Lorong Seri Petaling 2/1, Kulim, 09000	
 Surau Hablulmateen	9807	6706	36	76	1	Mengkuang Mak Sulong, Bukit Mertajam	
@@ -1540,7 +1540,7 @@ Bukit Mertajam伯公㘿,Penang.	1365	57484	64	72	0	Bukit Mertajam
 CHJ Motors LOAN MOTOR	63346	44252	268	72	0	324E, TAMAN SERAYA INDAH I & II, Kulim, 09000	+60199395888
 Demotel kulim	53173	65411	1	72	1	65 Jalan Cengal 3, Kulim, 09000	+6045950067
 FM Reno & Furniture	10689	44163	86	72	1	1506 Jalan Besar, Bukit Mertajam, 14000	+60124843348
-Gerai Kakris Gorpis	12293	8817	147	72	1	Jalan 1 Taman Guar Perahu, Kubang Semang	+60195601808
+Gerai Kakris Gorpis	12293	8817	147	72	0	Jalan 1 Taman Guar Perahu, Kubang Semang	+60195601808
 Guardian @ Qiant Superstore Kulim	65081	41490	188	72	1	Kulim Landmark Central Shopping, No.1, Jalan Klc Satu, Keladi, 09000	+6044915513
 Homestay sri embun	49618	49814	1	72	1	104 taman sri pinang, Kulim, 09000	+60143478628
 Kawfi Kafe	1206	56696	28	72	1	Jalan Bandar Perda Utama, Caltex Bandar Perda, Bukit Mertajam, 14000	+60104524241
@@ -1856,7 +1856,7 @@ Yen Aquarium Supply 元~鱼缸批发	64114	52798	173	64	0	No 735,  Bandar Putra,
 Ali Homestay Penang	48395	4197	70	63	0	Jalan Desa Ara Indah, Tasek Gelugor, 13310	+60176360603
 Arulmigu Kuil Sri Siva Muniswarar Air Merah Kulim Kedah	60910	64231	264	63	0	10 Taman Seroja, Kulim, 09000	+6044917531
 Dlaila cottage homestay permatang pauh	4858	32995	1	63	0	819 unit 3 , mukim 5, penanti, 14000 Kubang Semang, Bukit Mertajam	+60174191241
-Dynamova	48491	37040	233	63	0	20 Lorong Industri Ringan 1, Bukit Mertajam, 14100	
+Dynamova	48491	37040	233	0	0	20 Lorong Industri Ringan 1, Bukit Mertajam, 14100	
 ES Telecommunication-Maxis Business Partner	1052	57897	156	63	0	A1, JALAN BUNGA RAYA, Bukit Mertajam, 14000	+60105286878
 Goay Klinik	2571	57384	159	63	0	28, Jalan Aston, Bukit Mertajam, 14000	+6045380454
 Heng Hoe Sang Trading	1638	57244	281	63	0	26, Jalan Datuk Ooh Chooi Cheng, Bukit Mertajam, 14000	+6045396554
@@ -1985,7 +1985,7 @@ Am Lion Auto	63504	397	150	59	0	34A Lorong Lima, Lunas, 09600
 Aruskaya Sdn. Bhd.	20337	40275	522	59	0	769, Jalan Berapit, Seberang Perai, 14000	+6045399059
 Butik pengantin Darleena Balqis kulim Kedah	62327	51794	72	59	0	686 Lorong Kemuning 13, Kulim, 09000	+60193193181
 Country Garden Kafe	3566	37496	2	59	0	964, Bukit Mertajam, 14000	+601127471539
-Coway Kubang Semang - Agent CikNa	3982	30678	12	59	0	1 Lorong Penanti 1, Kubang Semang, 14400	+60172698414
+Coway Kubang Semang - Agent CikNa	3982	30678	12	0	0	1 Lorong Penanti 1, Kubang Semang, 14400	+60172698414
 Coway Seberang Prai	9204	62847	12	59	0	1186 Jalan Baru, Bukit Mertajam, 14000	+60195622040
 D Naszra Homestay, Lunas, Kedah	64477	5080	1	59	0	Taman Desa Makmur\n, Lunas	+60175963933
 D'Qaseh Homestay	26595	31144	70	59	0	504, Jalan Berapit, Bukit Mertajam, 14000	+60135041182
@@ -2106,7 +2106,7 @@ Yusry Print	59699	48087	222	56	0	2611, Lrg. Selasih 2a/1, Keladi, 09000	+6017440
 诺贝尔安亲补习班	57952	54074	50	56	0	153 Lorong Bkt Kulim 2, 09000	+60174105796
 高巴三万佛教会Kubang Semang Buddhist Association	4107	32545	98	56	0	TBP 1981,MK 3, Kubang Semang, 14000	+60194475506
 Achik Mega	64028	49735	80	55	0	2784 Lorong Selasih 1/1A, Kulim, 09000	+60132076068
-Agent Coway Bukit Mertajam	2229	56947	12	55	0	47 Jalan Aston, Bukit Mertajam, 14000	+601126331138
+Agent Coway Bukit Mertajam	2229	56947	12	0	0	47 Jalan Aston, Bukit Mertajam, 14000	+601126331138
 Bio Care Supplements Worldwide Manufacturing Sdn Bhd	63328	1006	72	55	0	Lot No 60, Jalan Makmur 5/7, Kawasan Industri Taman Makmur, Lunas, 09600	+60165515318
 Butik Mutiara Kasih	61974	20823	412	55	0	95, Jalan Seladang, Lunas, 09600	+60135055725
 Chon Mini Homestay and Roomstay	3527	37151	70	55	0	12 Mukim 5 Sungai Semambu, Jln Abdul Kadir, Bukit Mertajam, 14000	+60124742660
@@ -2177,7 +2177,7 @@ Anish Fresh Mart	58988	59032	13	53	0	BLOCK G-609 TAMAN JATI KULIM, KEDAH, 09000	
 Brainy Bee	50005	58504	50	53	0	No 981, Jalan Lembah Impiana 7, Lembah Impiana 3, Kulim, 09000	+60188714092
 Chaly Stainless Steel	63134	53536	522	53	0	777, Jalan Lebuh Bandar 5/2, Kulim, 09000	+60124629352
 Coffee Classic	65450	49264	28	53	0	Jalan Cendana, Kulim, 09000	+60124223056
-Coway Kulim - Authorized Agent Ahmad Teddy	65200	42036	12	53	0	Coway Kulim By Teddy, JALAN KLC 6, Kulim Landmark Central, 09000 Kulim, Kedah, Keladi	+60142255866
+Coway Kulim - Authorized Agent Ahmad Teddy	65200	42036	12	0	0	Coway Kulim By Teddy, JALAN KLC 6, Kulim Landmark Central, 09000 Kulim, Kedah, Keladi	+60142255866
 D'Love Char Koew Tiaw	41250	2368	16	53	0	43, Jalan Ara Jaya, Tasek Gelugor, 13310	+601139135037
 Edupoint Technology Sdn. Bhd	2508	55884	259	53	0	Lot 2-08, The Summit, B. M. Plaza, No. 566, Jalan Arumugam Pillai, Bukit Mertajam, 14000	+60124109818
 Familia Guesthouse Kulim	65040	42516	70	53	0	337, Taman Seraya Indah, Kedah, Kulim, 09000	+60125220301
@@ -2185,7 +2185,7 @@ Freeway Quality Sdn.Bhd.	54556	53754	77	53	0	No.3 TAMAN LEMBAH IMPIANA KULIM, 09
 Golden Lady	5967	55682	238	53	0	20,1st Floor, Lorong Seri Jaya, Bukit Mertajam, 14000	+6082259954
 Golden Summit Enterprise	2156	56856	355	53	0	49, Jalan Aston, Bukit Mertajam, 14000	+6045375755
 HC威省韩江校友会	1109	55958	50	53	0	12 Tingkat Ciku 1, Bukit Mertajam, 14000	+60124236914
-I-Mortgage Solution	5399	59264	355	53	0	No. 10 Lorong Bintang Jaya 1 Pusat Perniagaan Bintang Jaya 13700 Prai, Bukit Mertajam	+60193490259
+I-Mortgage Solution	5399	59264	355	0	0	No. 10 Lorong Bintang Jaya 1 Pusat Perniagaan Bintang Jaya 13700 Prai, Bukit Mertajam	+60193490259
 Indera Perabut Sdn Bhd	11502	65356	86	53	0	Lot 190, Mukim 5, Kampung Petani, Bukit Mertajam, 14400	+6045212711
 Jone Mowic	1245	56677	355	53	0	2A Lorong Seri Impian 8, Bukit Mertajam, 14000	
 Kampung Telok Wang	38610	8921	64	53	0	433, P119, Kubang Semang, 13400	
@@ -2217,8 +2217,8 @@ Amanda Spa	51541	48212	23	52	0	No. 3690, Lorong Selasih 1/3, Taman Selasih,09000
 Amitabha Buddhist Society Bukit Mertajam	10365	45923	90	52	0	2254, Jalan 2, Bukit Mertajam, 14000	+6045372137
 Black Tech Car Pro	61525	20462	6	52	0	82 Jalan Seladang, Lunas, 09600	+60174144512
 Blue Crystal	58277	48625	111	52	0	3295, Jalan Selasih 2, Kulim, 09000	+60124366064
-Cafe Timmie Jr	26288	32646	28	52	0	Mengkuang, Lorong Berapit 3, Bukit Mertajam, 12300	+60175499003
-Coway Lunas - Agent Fira	56394	1674	12	52	0	10 Jalan Padang Serai, Lunas, 09600	+601126331138
+Cafe Timmie Jr	26288	32646	28	0	0	Mengkuang, Lorong Berapit 3, Bukit Mertajam, 12300	+60175499003
+Coway Lunas - Agent Fira	56394	1674	12	0	0	10 Jalan Padang Serai, Lunas, 09600	+601126331138
 D'kulim Kopitiam	59147	47545	2	52	0	No. 2555, Jalan Selasih B/1, Taman Selasih, Kulim, 09000	+60103952676
 Daniella Homestay Penang (Bukit Mertajam)	3681	45345	70	52	0	11A, Lorong Koperasi 1, Bukit Mertajam, 14000	+60194651383
 Desa Ara Baker	47450	5207	68	52	0	Jalan Desa Ara, Tasek Gelugor, 13310	+60146048090

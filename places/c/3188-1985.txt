@@ -45,7 +45,7 @@ Rubin Mardini Cafe and Restaurant	37045	44016	207	99	1	591 Jalan Batu Ferringhi 
 Sigi's Bar & Grill	41961	38260	2	99	1	Golden Sand Beach Resort, Shangri-La's Hotel, Batu Feringgi Beach, Pulau Pinang, 11100	+6048861852
 Spice Market Cafe	44049	36643	429	99	0	Jalan Batu Ferringhi, Batu Feringgi, 11100	+6048888888
 Sri Sayang Resort Service Apartment	45272	37150	1	99	0	188, Jalan Batu Ferringhi, Batu Feringgi, 11100	+6048811113
-Starbucks	38650	41314	10	99	1	69, Jalan Batu Ferringhi, Batu Feringgi, 11000	+6048812020
+Starbucks	38650	41314	10	99	0	69, Jalan Batu Ferringhi, Batu Feringgi, 11000	+6048812020
 Starz Diner	34497	45687	20	99	1	Hard Rock Hotel Penang, Beach Pulau Pinang MY, Batu Feringgi, 11100	+60124203076
 Taitong Seafood	8629	52113	95	99	1	4 Jalan Hassan Abas Telok Bahang, Mukim 1 Pantai Aceh, 11050	+6048851693
 Tasty 88 Corner	43013	40224	11	99	1	Batu Feringgi, 11050	+60124956866
@@ -138,7 +138,7 @@ Wing lobby Lounge	44310	37033	21	95	1	Batu Feringgi, 11100	+6048888888
 Double Good Restaurant Tanjong Bungah	63419	47881	11	94	0	2n Jalan Lembah Permai, Tanjong Bungah, 11200	+6048992323
 Feringghi Inn Motel & Cafe	42945	39860	1	94	1	3A Jalan Sungai Emas, Batu Feringgi, 11100	+6048819999
 Ferringhi Beach	25395	48658	22	94	1	Batu Feringgi, Pulau Pinang, Malaysia	
-Ferringhi Residence 2	40880	43837	77	94	1	Jalan Sungai Batu, Batu Feringgi, 11000	+6042913109
+Ferringhi Residence 2	40880	43837	77	94	0	Jalan Sungai Batu, Batu Feringgi, 11000	+6042913109
 Ferringhi Residence block J	42433	44855	6	94	0	Jalan Sungai Satu, Batu Feringgi	+6042913109
 Häagen-Dazs Bar	42052	39040	167	94	1	Golden Sands Resort, Batu Feringgi, 11100	
 Jeruk Madu Pak Ali	37734	42971	13	94	1	Jalan Batu Feringghi, Batu Feringgi, 11100	+60164162221
@@ -150,7 +150,7 @@ Santai Santai Cafe by the beach	36528	42910	32	94	1	B1-G5& B1-G6.No.1, Ferringhi
 Sea Range Tower	58728	39962	6	94	1	81, Bukit Ria, Batu Feringgi, 11100	+60124384790
 Sekolah Menengah Kebangsaan Pendidikan Khas Persekutuan	62782	53126	102	94	0	No. 600H, Jalan Lembah Permai, Tanjong Bungah, 11200	+6048907313
 Shamrock Beach Penang Villa Homestay in Batu Ferringhi	59198	40380	1	94	1	20 Jalan Pantai Batu, Batu Feringgi, 11100	+60135001095
-Balai Polis Batu Feringghi	37575	43302	48	93	1	Jalan Batu Feringghi, Batu Feringgi, 11000	+6048811434
+Balai Polis Batu Feringghi	37575	43302	48	93	0	Jalan Batu Feringghi, Batu Feringgi, 11000	+6048811434
 Batu Ferringhi Baptist Church	42604	39313	145	93	1	1 - 12 C 3rd Floor, Jalan Sungai Emas, Batu Feringgi, 11100	
 De Folka 老人家	58930	43998	314	93	1	6 Lorong Tanjung Bunga, Tanjong Bungah, 11200	+60124835739
 Hainan Treasures	42934	40111	74	93	1	3A-3G, Jalan Sungai Emas, Batu Feringgi, 11100	+60164784070
@@ -159,7 +159,7 @@ PETRONAS - Batu Feringgi	41989	39711	41	93	0	Lot 697 & 764, Jalan Batu Feringghi
 Pak Lan Roti Canai & Murtabak	60842	44483	74	93	1	Persiaran Tanjung Bunga, Tanjong Bungah, 11200	+60134358043
 SK Batu Ferringhi	40903	41345	40	93	1	6, Jalan Batu Ferringhi, Batu Feringgi, 11050	+6048813105
 SRJK Poay Wah	64750	49295	40	93	1	725, Jalan Tanjung Bunga, Tanjong Bungah, 11200	+6048904627
-Seaprincess hotel malaysia	12464	53311	1	93	1	811-A jalan hasan abas teluk bahang 11100 pulau pinang malaysia, Mukim 2 Teluk Bahang, 11050	+601131541738
+Seaprincess hotel malaysia	12464	53311	1	93	0	811-A jalan hasan abas teluk bahang 11100 pulau pinang malaysia, Mukim 2 Teluk Bahang, 11050	+601131541738
 Small Boss Hotel	42894	39725	1	93	1	5, Lorong Sungai Emas, Batu Feringgi, 11100	+60164599412
 Sweet Home 2	8504	51872	2	93	0	2, Jalan Hassan Abas, Mukim 1 Pantai Aceh, 11050	+60124783369
 Yu Xiang Little Kitchen	8607	52789	2	93	1	Lot 552, Jalan Hassan Abbas, Mukim 2 Teluk Bahang, 11050	+60122629860
@@ -185,19 +185,19 @@ Lighthouse Bar & Cafe	39754	40505	5	91	0	72a Jalan Batu Feringghi, Batu Feringgi
 Mar Vista Resort	60593	43063	6	91	1	Feringgi Plaza, Batu Ferringhi, Jalan Batu Ferringhi, Tanjong Bungah, 11100	
 Moonlight Bay	49055	37489	6	91	0	Level 2 2-02, 01, Jalan Moonlight Bay, Batu Feringgi, 11100	+6048919100
 Ratu Mutiara	60387	44298	7	91	1	Persiaran Tanjung Bungah, Tanjung Bungah, Tanjong Bungah, 11200	
-Restoran abah batu feringghi	34815	46613	108	91	1	Hadapan bayview hotel batu feringghi Batu feringghi, Batu Feringgi, 11010	+60133607637
+Restoran abah batu feringghi	34815	46613	108	91	0	Hadapan bayview hotel batu feringghi Batu feringghi, Batu Feringgi, 11010	+60133607637
 Shah Apom Balik Station	38530	41896	74	91	0	101A, Jalan Batu Ferringhi, Batu Feringgi, 11100	+601155883711
 TaiTong Seafood Restaurant 大东海鲜楼	12344	54287	95	91	1	4 ,Jalan Hassan Abbas, Mukim 2 Teluk Bahang, 11050	+6048851693
 Zarie Laksa House	42905	40087	399	91	1	3, Jalan Sungai Emas, Batu Feringgi, 11100	+60164162221
 D’Ferringhi Cuisine Matuya Izakaya @Ferringhi Bay	35970	43443	164	90	1	B3-10&11, Ferringhi Bay, Jalan Batu Ferringhi, Batu Feringgi, 11100	+60146007633
 Ferringhi Hills	45886	39756	77	90	1	1 Jalan Sungai Emas, Batu Feringgi, 11100	+60103898188
-Kingdomcity Penang	61269	48562	145	90	1	Wisma Penang Garden, George Town, 10050	
+Kingdomcity Penang	61269	48562	145	90	0	Wisma Penang Garden, George Town, 10050	
 La Belle	42188	40171	111	90	1	S - G - 5, Ferringhi Mutiara Arcade 2, Jalan Sungai Emas Batu Ferringhi, Batu Feringgi, 11100	+6048813416
 Malaysia Baptist Theological Seminary	46256	51306	52	90	1	Mukim 17, Batu Ferringhi, 11100	+6048811245
 Mee Goreng Lambong Western Food	9745	51685	2	90	1	11050, Jalan Nelayan, Mukim 2 Teluk Bahang	+60124402806
 Monkey Beach Resort	17192	62579	1	90	1	Mukim 1 Pantai Aceh	+60174564118
 Nan Nasi Ayam Kafeteria	41352	39674	28	90	1	156, Jalan Batu Ferringhi, Batu Feringgi, 11100	+60195404445
-Nova Web Design	60723	47326	496	90	1	17B Leader Garden, Sen, Jalan Chee Swee Ee, Tanjung Bungah, 11500	+60124594388
+Nova Web Design	60723	47326	496	90	0	17B Leader Garden, Sen, Jalan Chee Swee Ee, Tanjung Bungah, 11500	+60124594388
 SJK Eok Hua	15695	53626	40	90	1	173, Jalan Teluk Bahang, Mukim 2 Teluk Bahang, 11050	+6048851482
 Sea You By The Bay Penang	35146	44076	28	90	1	Bay 1-1-6, Ferringhi Bay, Jalan Batu Ferringhi, Batu Feringgi, 11100	+60183136969
 St. Gregory	37945	42359	23	90	1	Batu Ferringhi Beach, Batu Feringgi, 11100	+6048862299
@@ -205,9 +205,9 @@ Sunset Bar	37922	41993	5	90	1	Batu Ferringhi Beach, Batu Feringgi, 11100	+604886
 Surewin Food Court Penang	64198	52515	2	90	1	Lot 3782, Mukim 18, 11200 Tanjung Bungah, Pulau Pinang, Tanjong Bungah	+60124713625
 Teluk Bahang Market	13425	53353	74	90	1	Jalan Hassan Abbas, Mukim 2 Teluk Bahang, 11050	
 Warisan Bestari Kindergarten	45749	42128	106	90	1	3 Jalan Sungai Emas, Batu Feringgi, 11100	+6048814349
-Apostolic Community Church	60950	49178	145	89	1	YMCA Penang, 7 Lorong Macalister, George Town, 10400	+60122862642
+Apostolic Community Church	60950	49178	145	89	0	YMCA Penang, 7 Lorong Macalister, George Town, 10400	+60122862642
 Baba's Guest House By The Sea	36670	42923	1	89	1	Batu Feringgi	+6048811686
-Bay Lounge	34110	46404	21	89	1	Jalan Syed Abdul Aziz, Batu Feringgi, 75000	+6062843996
+Bay Lounge	34110	46404	21	89	0	Jalan Syed Abdul Aziz, Batu Feringgi, 75000	+6062843996
 Bubbles XFast Laundrette	63391	47338	100	89	1	2b, Azuria Business Centre, 2N, Jln Lembah Permai, Tanjong Bungah, 11200	+6048900704
 Ferringhi Delima Condominium	45420	42721	80	89	1	31 Jalan Sungai Emas, Batu Feringgi, 11100	
 Halabi Restaurant	42809	38951	75	89	1	152 6, Kampung Tanjung Huma, Batu Feringgi, 11100	+6048813775
@@ -222,7 +222,7 @@ Coco Nana	35105	44126	28	88	1	B1-1-2, Ferringhi Bay, Batu Feringgi, 11100	+60183
 Green Ocean Inn	53668	38653	1	88	1	2, Jalan Pantai Miami, Batu Feringgi, 11100	+60195264557
 Hong Guan Coffee Shop	41756	39489	10	88	1	Penang, Batu Ferringhi, Batu Feringgi, 11050	+60124861741
 Juan Tomyam	42342	39726	2	88	1	Lorong Sungai Emas, Batu Feringgi, 11100	+60124411984
-Laksa and Rojak Cafe Shamrock	60478	40071	399	88	1	Jalan Kota Giam, Batu Feringgi, 11600	+60149025089
+Laksa and Rojak Cafe Shamrock	60478	40071	399	88	0	Jalan Kota Giam, Batu Feringgi, 11600	+60149025089
 PIBK SJKC Pai Chai 槟城培才小学 | Batu Ferringhi	41340	39874	40	88	1	200, JALAN BATU FERINGGHI, Batu Feringgi, 11100	+6048813439
 PKSA Penang Water Sports Centre	61349	43135	42	88	1	Bayview Beach Resort, 339, Jalan Teluk Bahang, Batu Ferringhi Beach, 11100 Batu Ferringhi, Pulau Pinang, Tanjong Bungah	+6048900197
 Pantai Shamrock, Telok Bahang..	29968	47774	22	88	1	Jalan Teluk Bahang, Mukim 2 Teluk Bahang	
@@ -239,14 +239,14 @@ Hilltop Villas Batu Ferringhi	50261	38268	1	86	1	2 Tingkat Batu Feringghi, Batu 
 InterContinental Penang Resort	15991	51499	1	86	1	1, Jalan Teluk Bahang, Teluk Bahang Penang, 11050	
 Juan Cafe Mamilizsha	42370	39713	44	86	1	Juan Cafe Mamilizsha, Jalan Sungai Emas, Batu Feringgi, 11100	+60174641323
 Kwong Ban Lee Coffee Shop	62850	46903	10	86	1	109 Jalan Chan Siew Teong, Tanjong Bungah, 11200	
-NIDA Rooms Teluk Bahang Choice at Sea Princess Hotel	11446	53217	1	86	1	811 A, 811 A, Jalan Hassan Abas, Mukim 2 Teluk Bahang, 11100	+60379540299
+NIDA Rooms Teluk Bahang Choice at Sea Princess Hotel	11446	53217	1	86	0	811 A, 811 A, Jalan Hassan Abas, Mukim 2 Teluk Bahang, 11100	+60379540299
 Penang Batu Ferringhi Holidays Eden Seaview	64267	47053	1	86	1	Jalan Sungai Satu, Batu Feringghi, Tanjong Bungah, 11100	+60138376373
 Sekolah Kebangsaan Batu Ferringhi	46387	41643	50	86	0	Batu Ferringhi, Batu Feringgi, 11100	+6048813105
-chartreuse_club32	55438	39190	199	86	1	Chulia street Penang, George Town, 10050	
+chartreuse_club32	55438	39190	199	86	0	Chulia street Penang, George Town, 10050	
 Beach Resort Apartment	44384	37877	8	85	1	188 Jalan Batu Feringghi, Batu Feringgi, 11100	+6048811861
 Beach Wooden Chalets	47417	35383	1	85	1	Lot 303/340, Jalan Batu Ferringhi, 11100 Bandar Batu Ferringhi, Batu Feringgi	+60194708228
 Ferringhi Coffee Garden	45113	38264	28	85	1	43-D, Batu Ferringhi, Batu Feringgi, 11100	+6048811196
-Online Tuition Class Malaysia	61001	48808	51	85	1	16B, Medan Angsana 2, Ayer Itam, 11500	+60124594388
+Online Tuition Class Malaysia	61001	48808	51	0	0	16B, Medan Angsana 2, Ayer Itam, 11500	+60124594388
 Sunset’ Laksa Pokok Ketapang	34810	47111	74	85	1	Sunset Laksa Pokok Ketapang\nJalan Bayu Senja, Batu Feringgi	+601161122529
 Tropika Ferringhi	50745	38909	70	85	0	1 Tingkat Batu Feringghi 1, Batu Feringgi, 11100	+6590931082
 槟城龍東太子爺庙	62976	50609	257	85	1	3 Jalan Lembah Permai, Tanjong Bungah, 11200	+60195769971
@@ -317,8 +317,8 @@ Syafikah Tom Yam Seafood	63181	49406	95	79	0	Jln Lembah Permai, Tanjong Bungah, 
 The Reef	55694	37865	6	79	0	54-04-12, 54, Jalan Low Yat, Batu Feringgi, 11100	+6042857961
 TinyPaws Cat Residence	63459	47403	142	79	1	2D-1, Azuria Business Centre, Jln Lembah Permai, Tanjong Bungah, 11200	+60142237320
 Victor's Guest House & Chalet	39572	41337	1	79	0	Batu Ferringhi NO 399, Batu Feringgi, 11100	+6048811005
-Anjoelogy Therapy Cafe	63402	47606	28	78	1	Pp Island Hotel, 33 Lorong Abu Siti, George Town, 10400	+60162396683
-BAYU EMAS Apartment	41215	39471	1	78	1	Jalan Batu Ferringhi, Batu Feringgi, 11000	+60137308572
+Anjoelogy Therapy Cafe	63402	47606	28	78	0	Pp Island Hotel, 33 Lorong Abu Siti, George Town, 10400	+60162396683
+BAYU EMAS Apartment	41215	39471	1	78	0	Jalan Batu Ferringhi, Batu Feringgi, 11000	+60137308572
 Batu Feringghi	38883	41767	64	78	0	Batu Feringgi	
 Ma'had Tahfiz Al-Quran Kasyfu Al-Ulum	61360	44216	52	78	1	Persiaran Tanjung Bunga, Tanjong Bungah, 11200	+60174585639
 Pantai Mas	41460	39115	22	78	0	Batu Feringgi	
@@ -459,7 +459,7 @@ Art Apartments Penang	45221	37111	70	74	1	188, Jalan Batu Ferringhi, Batu Fering
 Bayu Ferringhi Villa	46028	35887	1	74	1	No. 3, Jalan Bayu 1, Bayu Ferringhi, Pulau Pinang, Penang, Batu Feringgi, 11100	+6590931082
 Bt.Ferigghi	54300	38198	196	74	0	Jalan Batu Ferringghi, Batu Feringgi	
 Cafe Cendol Taman Rimba	30731	48411	6	74	0	jalan teluk bahang, Mukim 2 Teluk Bahang	+60164959410
-Giat Mara Bukit Bendera	63806	47335	287	74	1	554, Jalan Tanjung Bungah, Tanjong Bungah, 10470	+6048991700
+Giat Mara Bukit Bendera	63806	47335	287	74	0	554, Jalan Tanjung Bungah, Tanjong Bungah, 10470	+6048991700
 Ibrahim Kari Kepala Ikan	12839	51753	2	74	1	326, P244, Mukim 2 Teluk Bahang, 11050	+60124893027
 Kampung Mutiara,Batu Feringghi	34366	45613	64	74	0	Penang batu ferringhi, Batu Feringgi, 11100	
 Lovisa Beauty Spa	42660	39356	23	74	1	1-G-7, Eden Parade Jalan Sungai Emas, Lorong Sungai Emas, Batu Feringgi, 11100	+6048813372
@@ -483,9 +483,9 @@ nasi melayu ummi	42023	39464	74	73	1	jalan sungai emas, Batu Feringgi, 11100	+60
 Dewi Sri Karumariaman Temple	62935	47086	264	72	0	115, Jalan Chan Siew Teong, Tanjong Bungah, 11200	+60164856359
 Father and Son Massage SC.FOO and Family	42006	37827	172	72	1	Golden Sand Resort, Jalan Batu Ferringhi, Batu Feringgi, 11100	+60164586666
 Masjid Abu Bakar Tanjung Huma Batu Feringgi	42137	38920	95	72	1	Batu Feringgi	
-Pasar Malam Teluk Bahang	10359	53035	196	72	1	Jalan Hassan Abbas, Mukim 2 Teluk Bahang, 11100	
+Pasar Malam Teluk Bahang	10359	53035	196	72	0	Jalan Hassan Abbas, Mukim 2 Teluk Bahang, 11100	
 Pasar Malam Teluk Bahang	13636	53690	196	72	0	Jalan Hassan Abbas, Mukim 2 Teluk Bahang, 11100	
-Pasar Nelayan	9352	51680	13	72	1	Jalan Nelayan, Mukim 2 Teluk Bahang, 11100	
+Pasar Nelayan	9352	51680	13	72	0	Jalan Nelayan, Mukim 2 Teluk Bahang, 11100	
 Rumah Rehat Kakitangan PETRONAS, Baru Feringgi	31959	47755	1	72	1	Mukim 2 Teluk Bahang	
 Thai Set 99	45556	42751	10	72	1	33 Jalan Sungai Emas, Batu Feringgi, 11100	+60195786899
 Awesome Char Koay Teow	65031	52359	74	71	0	99 Jalan Lembah Permai Tanjung Bungah, Tanjong Bungah, 11200	+60124826118
@@ -496,7 +496,7 @@ Laksa @ Shamrock Beach	60444	40129	74	71	0	Jalan Batu Ferringhi, Batu Feringgi, 
 Penang Homestay at Shamrock Boutique Villa	58868	40406	1	71	1	2 Jalan Pantai Batu, Batu Feringgi, 11100	+601128328333
 Taman Leader	61121	48678	64	71	0	1, Jalan Chee Seng 13, Tanjong Bungah, 11200	
 Tapestree, Food & Conversations	14893	60664	2	71	0	830, Jalan Teluk Bahang, Mukim 1 Pantai Aceh, 11050	+6048888111
-War Museum	39958	45362	112	71	1	Perbadanan Muzium Negeri Kelantan, Jalan Hospital, Batu Feringgi, 15000	+6097482266
+War Museum	39958	45362	112	71	0	Perbadanan Muzium Negeri Kelantan, Jalan Hospital, Batu Feringgi, 15000	+6097482266
 Beacon Learning Center	58942	45052	287	70	1	51 Lorong Tanjung Bunga 1, Tanjong Bungah, 11200	+60138105214
 Hastla Empire	39754	40505	53	70	0	69A Jalan Batu Feringghi, Batu Feringgi, 11100	+601163660316
 Sandwish Homestay Penang	59716	40437	1	70	1	17 Solok Pantai Batu 1, Batu Feringgi, 11100	+60183236568
@@ -581,7 +581,7 @@ De Mawar Beauty Saloon	63448	47506	110	58	0	No. 52A, Mk 18, Jalan Tanjung Bungah
 Penang Hills Bungalow	54471	39082	1	58	0	22, Jalan Pantai Batu, Batu Feringgi, 11100	+6042282355
 Shanur Restaurant	37495	43395	2	58	0	58 D, Jalan Batu Ferringhi, Batu Feringgi, 11100	+60143907349
 Classic Street Burger	62310	47681	74	57	0	Jalan Chan Siew Teong, Tanjong Bungah, 11200	+601169477669
-Coway Batu Feringghi - Agent Fira	42848	39755	12	57	0	Ferringhi Steamboat Grill Buffet, 17a Lorong Sungai Emas, Batu Feringgi, 11100	+601126331138
+Coway Batu Feringghi - Agent Fira	42848	39755	12	0	0	Ferringhi Steamboat Grill Buffet, 17a Lorong Sungai Emas, Batu Feringgi, 11100	+601126331138
 Satay keluarga	11525	53341	147	57	0	753 mukim 2, jalan Hassan abbas, Mukim 2 Teluk Bahang, 11050	+60175424864
 Sunset Beach Retreat @ Batu Ferringhi	36989	42789	1	57	0	Banglo Lot 29, Batu Feringgi, 11100	+60105581313
 Grill 'N Chill	58590	38407	2	56	0	259 Jalan Batu Feringghi, Batu Feringgi, 11100	+60124218109

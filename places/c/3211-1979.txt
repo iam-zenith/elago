@@ -9,10 +9,10 @@ Masjid Al-Rahman	49863	11848	36	99	1	Bendang Kering, Bendang Kering, Kuala Kangs
 Pasar Peringat	51592	21736	252	99	1	Jalan Kota Bharu - Kuala Terengganu, Peringat, 16400	+60133335555
 Petron Peringat1	51257	20902	41	99	1	Lot PT 2306, Jalan Pasir Puteh, Peringat, 16400	+601300228211
 Sa Villa Holiday Inn	16659	14132	1	99	0	Batu 7 Mulong Jalan Kuala Krai, Kota Bharu Kelantan, 16010 Kedai Mulong, Pendek	+6097128664
-Shell	15820	2937	41	99	1	Jalan Kuala Krai, Klebang, 31150	+60124845286
+Shell	15820	2937	41	99	0	Jalan Kuala Krai, Klebang, 31150	+60124845286
 Tunjung Guest House	16207	2975	1	99	1	Petronas, Batu 6, Belakang, Pendek, 16010	+6097125857
 Akademi Memandu Anda Sdn Bhd	62207	64940	296	98	0	Jln Melor - Gunong, Peringat, 16450	+6097837602
-Akademi Pengajian Islam UMEC Bachok, Kelantan	17373	19478	56	98	1	Mukim Telong, Kandis, 16310	+6097793000
+Akademi Pengajian Islam UMEC Bachok, Kelantan	17373	19478	56	98	0	Mukim Telong, Kandis, 16310	+6097793000
 Balai Polis Nilam Puri	18215	20946	48	98	1	Pendek	+6097126722
 Klinik Safwa Melor	58492	63662	295	98	1	Lot 2053, No.3 Bangunan Norizan, Peringat, 16400	+6097831212
 Masjid Mukim Tunjong	16105	816	36	98	1	Jalan Kuala Kerai, Pendek, 16010	
@@ -36,7 +36,7 @@ Yellow Bamboo Western Food	17965	25074	2	97	1	Kadok, 16010	+601165154511
 Caltex	18295	27355	41	96	0	Lot PT 22, Jalan Kuala Krai, Kadok, 16010	+6097129808
 Freewill Auto Sdn. Bhd.	49846	16149	150	96	1	Lot 2767 Kg Sungai Limbat KM13, Jalan Kota Bharu - Pasir Putih, 16150	+60132244920
 Klinik Kesihatan Berek	63419	936	34	96	1	Kampung Berek, Banggu, 16150	+6097012333
-Klinik Pergigian Nur Aaira	48042	243	576	96	1	Lot 8119-1, tingkat, 1, Jln Pasir Putih, Limbat, 15200	+601158705898
+Klinik Pergigian Nur Aaira	48042	243	576	96	0	Lot 8119-1, tingkat, 1, Jln Pasir Putih, Limbat, 15200	+601158705898
 Kolej Islam Antarabangsa Sultan Ismail Petra	18460	19228	56	96	1	Peti 68, Nilam Puri, Km 12, Jalan Kuala Krai, Pendek, 15730	+6097787323
 Sekolah Menengah Agama Hamidiah Lil Banin Wal Banat	17271	42599	52	96	1	Jalan Padang, Kadok, 16450	+6097123232
 Su Warung Nasi Kerabu Ketereh	24684	57617	108	96	1	Jalan Kuala Krai, Ketereh	+601119826619
@@ -84,7 +84,7 @@ H Elite Design Hotel	16554	2905	1	89	1	Jalan Kuala Krai Ag - G - 09, Pendek, 160
 Kg Jambu Merah, Melor, Kelantan	57423	55409	64	89	0	Melor, Peringat	+60199500680
 Kpc Solution	16679	14878	259	89	1	lot 513-B, kg nilam puri, Jalan Kuala Krai, Pendek, 16010	+60134260496
 LC Little Caliphs Pasir Tumboh	48185	264	106	89	1	Lot 8112 Ground Floor, Jalan Pasir Puteh, Bandar Satelit Pasir Tumboh, Pasir Tumboh, 16150 Kota Bharu, Kelantan, Limbat	+60104695889
-Sri Megah Trading KB Mall - SMT	53856	35282	135	89	1	Lot 3.08 & 3.09 , tingkat 3 kb mall, Kota Bharu, 15050	+60179990999
+Sri Megah Trading KB Mall - SMT	53856	35282	135	89	0	Lot 3.08 & 3.09 , tingkat 3 kb mall, Kota Bharu, 15050	+60179990999
 V One Aircond Accessories and Exhaust	47792	1073	150	89	1	3472A,Jln pasir Puteh,kubang keranji Pasir Tumboh, Limbat, 16150	+60179723833
 ALEV	19922	37107	10	88	1	Lot 3037 Kampung Kadok, Jalan Kuala Krai, 16010	+60199244777
 DA Mobile Peringat	52274	20779	144	88	1	lot 2166 -B sebelah Bernas, Peringat, 16400	+60145030589
@@ -97,7 +97,7 @@ Young Hardware Sdn Bhd	51480	17362	71	88	0	Lot 6574, Dekat Jambatan Peringat, Mu
 Zamcool Peringat Tint Specialist	52702	29105	157	88	1	Zamcool Peringat Tint Specialist\n010-575 9807\nhttps://maps.app.goo.gl/pvrG4sebkNtSnfSS6\n, 16090	+60177228003
 Athira Mobile Optometry	16218	13519	327	87	1	Lot 1597B, Pendek, 16010	+6097125022
 D'amra Chicken Chop	18039	25634	76	87	1	Jalan Kuala Krai, Kadok, 16450	+60182954489
-Froogurtz	51564	22856	659	87	1	Lot 2553, Tingkat Bawah dan Dua (2) GM2425 Mukim Kenali Daerah Kubang Kerian, 15200 Kota Bharu Kelantan., Peringat	+6097678508
+Froogurtz	51564	22856	659	87	0	Lot 2553, Tingkat Bawah dan Dua (2) GM2425 Mukim Kenali Daerah Kubang Kerian, 15200 Kota Bharu Kelantan., Peringat	+6097678508
 Kampung Perol	34992	28164	64	87	0	Kadok	
 Masjid Al-Azhari	31010	64223	36	87	0	Kg Pangkal Chuit, Kadok	+6099765661
 Masjid Al-Qasimi Mukim Parit Lama	49885	4511	36	87	1	Limbat	+60139219347
@@ -106,7 +106,7 @@ Nissan Edaran Nuri - Bukhary	48390	4032	61	87	0	lot 6221, KM10, Jln  Pasir Puteh
 Pasir Tumbuh Resort	50534	1410	0	87	1	Jalan Binaraya 13, Taman Binaraya Pasir Tumbuh, Limbat, 16150	+60199899404
 Pokoks Coffee	50409	16556	10	87	1	POKOKS COFFEE CAFE, PT 3529 Tingkat Bawah, Kg Sg Peringat, Jalan Melor, Guntong, 16400	+60179516721
 Primer Cherang Clinic Pasir Tumboh	47997	3089	88	87	1	LOT 7065 - A&B TINGKAT BAWAH, PASIR TUMBOH, Limbat, 16150	+60183407800
-Pusat Persediaan Universiti SMK Kota Bharu (PPU)	51006	1557	50	87	1	Sekolah Menengah Kebangsaan Kota Bharu, Kompleks Sekolah-Sekolah Kota Bharu,Wakaf Mek Zainab, Lundang, 15300	
+Pusat Persediaan Universiti SMK Kota Bharu (PPU)	51006	1557	50	87	0	Sekolah Menengah Kebangsaan Kota Bharu, Kompleks Sekolah-Sekolah Kota Bharu,Wakaf Mek Zainab, Lundang, 15300	
 Rumah Tumpangan Hjh Anisah	18226	28886	1	87	1	Lot 431 rumah tumpangan hajah anisah, Kadok, 16010	+60189115520
 SMK Kampong Chengal	40197	57330	102	87	1	Kadok	+601165733730
 Tunjong Town Mosque (Town Mosque)	16082	801	36	87	1	Jalan Kuala Krai, Pendek, 16010	+60199170157
@@ -136,7 +136,7 @@ Sheepy Farm & Frozen Distribution	49635	46142	101	85	1	Pt 181. Kg. Jambu merah, 
 Sheepy Farm & Frozen Distribution	50995	53684	101	85	1	Pt 181. Kg. Jambu merah, Peringat, 16400	+60189022844
 Warung Kak Lah Tomyam	14273	11944	267	85	1	466, Jalan Kuala Krai, Pendek, 16010	+601139117978
 DJJ Food HQ	48349	3717	594	84	1	3596 Jalan Pasir Puteh, Limbat, 15100	+60189066800
-Farmasi BM Peringat	51166	21276	181	84	1	Jalan Pasir Puteh Peringat, 15200	+601110566072
+Farmasi BM Peringat	51166	21276	181	84	0	Jalan Pasir Puteh Peringat, 15200	+601110566072
 Kg Paloh Rambai Ketereh Kota Bharu	28723	58926	64	84	0	Kadok	
 Klinik Anda 24 Jam	57981	58251	188	84	1	Lot 735, Kg, Jalan Jambu Merah, Peringat, 16400	+60195781737
 Masjid Baba & Mama Kg.Peringat	52713	26883	36	84	1	Jalan Pasir Puteh-Kota Bharu, Peringat, 16400	
@@ -156,7 +156,7 @@ Sekolah Kebangsaan Perol	34087	25220	40	83	1	Jalan Perol - Peringat, Kadok
 Warung Ngetee	48378	3802	2	83	1	3514 Jalan Pasir Puteh, Limbat, 15100	+60126387612
 murtabak kadok	20838	39688	44	83	1	Kadok, 16450	+60179103769
 Adnan Agriculture	55540	55245	101	82	1	Peringat	
-Aimullah Proton Kelantan	45766	4964	61	82	1	PT 764 Jalan Raja Zainab 2, S/53 Kubang Kerian, Lundang, 16100	+60132509084
+Aimullah Proton Kelantan	45766	4964	61	82	0	PT 764 Jalan Raja Zainab 2, S/53 Kubang Kerian, Lundang, 16100	+60132509084
 Alya Nasi Kerabu Pohon Celagi	9158	10530	121	82	1	ALYA NASI KERABU Lot 3353 KG BINJAL KEDAI MULONG,LARAK, Jalan Kedai Mulong - Pendek, 16010	+60179696282
 Dewan Besar Yayasan Islam Kelantan	4664	339	6	82	0	Yayasan Islam Kelantan, Kompleks Pentadbiran, Jalan Tunjung - Pasir Mas, Pendek, 16010	+6097126315
 Indah Plastic Trading	49197	9746	124	82	1	simpang empat limbat, jalan pasir puteh, 16150	+601126830918
@@ -179,7 +179,7 @@ Mytuke Hardware	4528	7237	71	81	1	Lot 2346, D112, Pendek, 15100	+60137181821
 Najeehah HQ	41534	41447	281	81	1	Lot 8062, Pm 73, Bandar Satelit Islam Pasir Tumboh, 16150 Kota Bharu, Kelantan., Limbat	+60184014161
 Najeehah HQ	48196	4319	281	81	1	Lot 8062, Pm 73, Bandar Satelit Islam Pasir Tumboh, 16150 Kota Bharu, Kelantan., Limbat	+60184014161
 Petron Melor	58812	65439	41	81	0	Jalan Kota Bharu - Kuala Terengganu, Peringat, 16400	+6097835835
-Pusat Rawatan Math&English KB Tesco	12168	11398	838	81	1	PT 400 Tingkat 2 Seksyen 17  (Sebelah TESCO) Lembah Sireh, Kota, 15050	+60163010040
+Pusat Rawatan Math&English KB Tesco	12168	11398	838	81	0	PT 400 Tingkat 2 Seksyen 17  (Sebelah TESCO) Lembah Sireh, Kota, 15050	+60163010040
 Sekolah Kebangsaan Bechah Keranji	60609	37018	50	81	1	Kampung Bechan Keranji, Peringat, 16400	+6097531996
 Zeny Homewares	48150	3936	86	81	1	ZENY HOMEWARES ( KUBANG KERANJI ), Limbat, 16150	
 Akademi Bekam Profesional	49697	46946	188	80	0	507 Jalan Kok Lanas Selising, Ketereh, 16450	+60199884851
@@ -215,7 +215,7 @@ Balai bomba ketereh	24758	64960	243	78	0	Kadok
 Jernih Tile Enterprise	54072	35132	441	78	1	lot 2065, Jalan Pasir Puteh, Peringat, 16150	+60173214139
 Kg Padang Kala, Melor, Kelantan	53890	45435	64	78	0	jalan kota bharu Pasir Puteh, Peringat	
 Kg. Salor, Kota Bharu.	19586	12052	64	78	0	Pendek	
-Kompleks Masjid Raudhatul Sakinah, Komras	38325	49786	36	78	1	Kampung Padang Bongor, Kadok, 15400	+60104055319
+Kompleks Masjid Raudhatul Sakinah, Komras	38325	49786	36	78	0	Kampung Padang Bongor, Kadok, 15400	+60104055319
 Maahad Tahfiz Miftahul Huda Cawangan Pondok Pesantren Al Fatah Temboro	14864	5464	52	78	1	Maahad TAHFIZ Miftahul Huda, Jalan Kuala Krai, Pendek, 16010	+601137474082
 Masjid KG.But	30936	52387	36	78	1	Kadok, 16450	+601119342415
 NR Auto Service	15707	7987	150	78	1	143, LOT 3282A JLN BT 6,Jalan Kuala Krai, Pendek, 16010	+60199707914

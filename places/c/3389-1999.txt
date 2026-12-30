@@ -31,7 +31,7 @@ KFC	17794	1840	32	99	1	Lot 77 & 78, Ground Floor and First Floor (Adjoining Lot,
 KFC	20149	43510	32	99	0	Ground Floor, TB 254A, Jalan Masjid, Tawau, 91000	+6089762064
 KFC	23193	42617	32	99	0	TB319, Block 38, Fajar Complex, Tawau, 91000	+6089763055
 KMI Tawau Medical Centre	16675	41498	275	99	0	TB 4551, Jalan Abaca, Tawau, 91000	+6089771873
-Kedai Kopi Lim Lee	41847	32826	2	99	1	12014, Lor BDC 1, Tawau, 91000	+60128013334
+Kedai Kopi Lim Lee	41847	32826	2	99	0	12014, Lor BDC 1, Tawau, 91000	+60128013334
 Kedai Kopi Wah Hing	16103	43065	229	99	0	TB.59, Jalan Chester, Tawau, 91000	+601131487756
 Kedai Kopi Yuan Yuan	47458	33604	2	99	0	TB10749 Taman Megah Jaya, Tawau, 91000	+6089761986
 King Park Hotel Tawau	20992	41959	1	99	0	Jalan Haji Karim, Tawau, 91000	+6089766699
@@ -449,7 +449,7 @@ BP Healthcare	22561	41673	389	93	1	TB585, Ground Floor, Lot 45, Tacoln Commercia
 Bang Kong Autogarage	28507	37377	150	93	1	LOT 3, (E0566G&E0566H, TAMAN BERKELEY BATU, 1, Jalan Apas, Tawau, 91000	+60126367102
 Biorehab Physiotherapy Centre Tawau 物理治疗中心-斗湖	24257	41403	284	93	1	TB 16024,Ground Floor 8C, Unijaya Commercial Centre, Jalan Sungai Tajong, Tawau, 91000	+601116336918
 Bunga Cafe Fajar Tawau - Bandar	21743	40891	44	93	1	Restoran Bunga Cafe Fajar Tawau, 91000	+60167092769
-CEA English Academy	28723	20182	427	93	1	16010 Lorong Pusat Komersial UNI Jaya 1, Tawau, 91000	+60138653622
+CEA English Academy	28723	20182	427	93	0	16010 Lorong Pusat Komersial UNI Jaya 1, Tawau, 91000	+60138653622
 CF Chan Furniture	25588	40803	86	93	1	1, TB1823, Mile 1, Jalan Kuhara, Tawau, 91000	+60198819561
 D.J.L - Tawau	25810	39127	61	93	1	9 Jalan Kuhara, Tawau, 91000	+601132960000
 Dah Pot	39571	34947	44	93	1	Lot 79-1, 1st Floor Q4, Kubota Sentral, Jalan Chong Thien Vun, Tawau, 91000	+60103763886
@@ -1861,7 +1861,7 @@ BM MOTOR Modified	43673	39307	383	66	0	Batu 3 jalan apas, Tawau, 91000	+60147022
 Bazar Ramadan Sabindo	22027	43842	13	66	0	4707, Jalan Kee Abdullah Bandar Tawau 91000 • Bandar Tawau, Jalan Kee Abdullah	+60166663900
 Borneo Tawau Travel Services Sdn Bhd	20116	19929	8	66	0	9 Jalan Kuhara, Tawau, 91000	+6089775868
 Che Man Burger	20155	40767	32	66	0	Che Man Burger Jalan Masjid Tawau, 91000	+601151795967
-Coway Tawau - Agent CikNa	25127	29409	12	66	0	6835 Lorong May Flower, Tawau, 91000	+60172698414
+Coway Tawau - Agent CikNa	25127	29409	12	0	0	6835 Lorong May Flower, Tawau, 91000	+60172698414
 Darros Food & Beverages	21116	43988	13	66	0	Grace Plaza, Tawau, 91000	+60109353843
 Eva Saloon	20417	42561	224	66	0	242, Jalan Hj Karim, Tawau, 91000	+60128361090
 Gereja Basel Malaysia (BM) Tawau	38690	37163	90	66	0	Jalan Masjid, Tawau	
@@ -1912,7 +1912,7 @@ Media Monster Tawau	27483	38416	421	65	0	1b Jalan Apas, Tawau, 91000	+6010811306
 Noverra's Nail	38712	34966	214	65	0	82-2, BLOCK R, KUBOTA SENTRAL, JALAN CHONG THIEN VUN Tawau, 91000	+60149122142
 Official Mesra Ikan Bakar	23534	41882	2	65	0	Depot Makan 3 Sekawan, Jln. St Patrick, Tawau, 91000	+60146628874
 Origin Salon	16998	11934	111	65	0	Utara Business Hub, 6 Jalan Utara, Tawau, 91000	+60122745329
-Perodua Sales Tawau	23182	43657	61	65	0	Jalan Dunlop, Tawau, 91000	+6089759190
+Perodua Sales Tawau	23182	43657	61	0	0	Jalan Dunlop, Tawau, 91000	+6089759190
 Petron Batu 1	27295	38236	41	65	0	Tawau	
 Quong Ming Book Co	40488	35789	194	65	0	Jalan Kubota, Tawau, 91000	+6089915688
 Rahmat	18067	40744	541	65	0	Jalan Dominic, Tawau, 91000	+60178339406
@@ -2279,7 +2279,7 @@ martabak telur tawau	47758	33865	6	55	0	megah Jaya gerai tepi jalan, Tawau, 9100
 1212BarberShop	26498	36317	23	54	0	Eastern Plaza tingkat 2 Jalan kuhara, Tawau, 91000	+601151409400
 86printing	21418	44294	239	54	0	Lot 6, Lrg. Sabindo Square 1, Tawau, 91000	+60163387578
 Ashabussyahid Al Hafizah	46933	33243	287	54	0	8595, Lor Megah 3/4, Tawau, 91000	+60178380774
-Autoworld	36124	38189	61	54	0	Unit F513, Block F, Pusat Dagangan Phileo Damansara 1, No. 9 Jalan 16/11, Tawau, 46350	+60321764688
+Autoworld	36124	38189	61	0	0	Unit F513, Block F, Pusat Dagangan Phileo Damansara 1, No. 9 Jalan 16/11, Tawau, 46350	+60321764688
 Azkiya Balloon	26151	44128	205	54	0	TB4499 BLOCK C LOT29, BA ZHONG COMMERCIAL CENTRE, Tawau, 91000	+60135865960
 BALMI Blooms	22027	40886	73	54	0	Kiosk No. 8, 1Homeware Jalan Bantu, Fajar, Tawau	+60168439903
 Balung Palm Oil Mill	26789	43213	138	54	0	Km 42, Jalan Tawau-Semporna, 91045	+6089920020
@@ -2352,7 +2352,7 @@ WSS Carwash	20337	39687	404	53	0	Jalan Masjid, Tawau, 91000	+60138626381
 Al Nur Marketing Sdn Bhd	28080	13371	419	52	0	TB 11764,Lot 5,Taman Industri Warisan ATSB,Mile 3,Jalan Air Panas, Tawau, 91000	+6089712150
 Borneobananaleaf	27994	20240	6	52	0	Jalan Sungai Tajong, Kuhara, Tawau, 91000	+601119901531
 Cavana Face and Wellness	31470	29312	224	52	0	Lorong Shamrock 1, Tawau, 91000	+60146700889
-Coway Tawau - Authorised Agent	18244	43384	359	52	0	Jalan Stephen Tan, Bandar Tawau, 91000 Tawau, Sabah	+60126057598
+Coway Tawau - Authorised Agent	18244	43384	359	0	0	Jalan Stephen Tan, Bandar Tawau, 91000 Tawau, Sabah	+60126057598
 Flat Persekutuan Kuhara Kumpulan II & III	23233	15240	64	52	0	Jalan SK Gabungan, Tawau, 91000	
 Guardian	20149	43493	135	52	0	TB 254B Ground Floor, Jalan Dunlop, Tawau, 91000	+6089758607
 Kedai Kopi Wang Huat	48173	33779	11	52	0	Jln Megah 6, Tawau, 91000	+60128359696

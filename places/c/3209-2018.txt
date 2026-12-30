@@ -57,7 +57,7 @@ Masjid Jamek Annur Rembau	38462	35305	36	93	1	Rembau, 71300	+6066852197
 Masjid Kariah Kampung Rendah	35293	24923	36	93	1	Rembau, 71300	+6066855036
 Masjid Pedas	12060	9626	36	93	0	Pekan Gaing, Pedas	
 Rembau Cafe	43047	36413	28	93	1	lot 173, 71300, Jln Seremban - Tampin, Rembau	+60132926491
-Ruffntuff Sdn. Bhd.	22982	22524	301	93	1	Lot 3848, Jalan Perusahaan 4/1, Chembong, 71309	+6066855166
+Ruffntuff Sdn. Bhd.	22982	22524	301	93	0	Lot 3848, Jalan Perusahaan 4/1, Chembong, 71309	+6066855166
 SK Salak Nama	58640	42878	40	93	1	No. 1, Jalan Seremban - Tampin, Selemak, 71300	+6066852790
 Sekolah Menengah Undang Rembau(URESSY	28672	32354	50	93	1	Pedas	
 Sk San Semanju	28490	27541	102	93	1	Pedas	
@@ -145,7 +145,7 @@ Mr Bulat Stall	28313	31463	74	84	1	Lot Parking Taman Rembau Jaya Negeri Sembilan
 Pasar Nelayan Rembau	43929	33207	62	84	1	Lot 380, Jalan Dato Lela Maharaja, Rembau, 71300	+60183843594
 Salaiport HQ	15388	14521	124	84	1	Lot 3264, Pedas, 71400	+601163122018
 Taman Seri Rembau Fasa 1	46262	27659	64	84	0	Rembau, 71300	
-Wan Optometry	29951	4096	327	84	1	16 Jalan BM 2/16, Bangi, 43000	+601163280484
+Wan Optometry	29951	4096	327	0	0	16 Jalan BM 2/16, Bangi, 43000	+601163280484
 Arulmigu Jaya Durgai Amman Thirukovil Pedas Negeri Sembilan	17402	14102	264	83	1	LOT NO.872, TAMAN KOPERASI (KSNS PEDAS, Chembong, 71400	+60166600104
 Ciktun Homestay Rembau	44868	34552	78	83	1	fasa 2, 184, Jalan Tsr 47, Rembau, 71300	+60123612562
 Jabatan Radiologi Hospital Rembau	23688	26553	275	83	0	Hospital Rembau, Chembong, 71300	
@@ -170,7 +170,7 @@ Sekolah Menengah Agama Hj Mohd Yatim	38388	34637	102	82	1	Rembau
 Taman KSNS	17493	15240	64	82	0	Chembong, 71400	
 Arulmigu Jaya Durgai Amman Kovil Pedas	17106	16271	307	81	0	Taman Koperasi KSNS, Chembong, 71400	
 Homestay D' Pinggiran Gunung	51905	31383	1	81	1	Kampung Senama Tengah, Rembau, 71300	+60122421108
-Kenting One Shop Central Sdn.Bhd	41773	30432	71	81	1	45g-50g, jalan rs 2 ,rembau sentral, 71309	+60133635708
+Kenting One Shop Central Sdn.Bhd	41773	30432	71	81	0	45g-50g, jalan rs 2 ,rembau sentral, 71309	+60133635708
 Keria Montok Rombau	28614	33361	32	81	0	20 Jalan TRP 7, Batu Hampar, 71300	
 Masjid Kariah Bongek	61234	52737	36	81	1	Masjid Kariah, Kampung, Bongek, 71300	+60126315075
 Masjid Kariah Kg. Batu, Rembau	55057	37413	36	81	1	Rembau	
@@ -382,7 +382,7 @@ Yume Foam Sdn Bhd	21640	19684	124	64	0	Jalan Perusahaan 2/1, Chembong, 71300	+60
 Arnab Rembau Permata	17408	54272	574	63	0	Lot 556, Jalan Taman Rembau Permata, 71300	+60129421399
 Azwan Carwash	3276	45246	404	63	0	Kg Batu 3 Pedas Hilir, 71400	+60103640078
 Azwan Carwash	6894	33563	404	63	0	Kg Batu 3 Pedas Hilir, 71400	+60103640078
-Coway Rembau Authorized Agent - Min	44055	31095	12	63	0	Lot Banglo, No.523, Japan Mungkal, Tasman Seri, Rembau, 71300	+601135133611
+Coway Rembau Authorized Agent - Min	44055	31095	12	0	0	Lot Banglo, No.523, Japan Mungkal, Tasman Seri, Rembau, 71300	+601135133611
 LEONG Tukang Jam - Watches Repair Rembau	39452	34460	135	63	0	Weng Loong Gold Smith, 18 Jalan Mahkamah, Rembau, 71300	+60126597751
 Pitstop 1 Rembau	41688	33762	139	63	0	8B, Medan Selera Chembong, 71300	+60173672389
 Razina Airplant	25082	30039	101	63	0	Lot 1459, Kampung Baru Air Hitam, Pedas, 71300	+60194466060
@@ -407,7 +407,7 @@ Halim Elektronik	24451	29170	45	58	0	No 2 Gerai Kerajaan Taman Chembong Jaya 713
 Kompleks Pasar	38053	33406	133	0	0	Rembau	
 Pejabat Pesuruhjaya Sumpah Rembau	39998	34312	72	58	0	No . A2, MEDANIAGA REMBAU, Jalan Mahkamah, 71300	+60103376833
 Polis Daerah Rembau	39708	32924	133	58	0	Jalan Seremban - Tampin, Rembau, 71300	
-RED LAILA	40186	29557	222	58	0	409-1 Jalan Bandar Senawang 18, Ampangan, 70450	+60166500966
+RED LAILA	40186	29557	222	0	0	409-1 Jalan Bandar Senawang 18, Ampangan, 70450	+60166500966
 Syarikat Perniagaan Haji Budin	14392	6543	131	58	0	Bangunan Haji Budin, No. 1179 Jalan Sepri Pedas, 71400	+6066858700
 Asaga Enterprise HQ	42757	35846	239	57	0	pt, 563, Jln Seremban - Tampin, Rembau, 71400	+6066851243
 D'Bunga Kitchen	60217	49031	2	57	0	No. 5, Pusat Perniagaan MYA, Jalan Seremban - Tampin, Selemak, 71300	+601111752577

@@ -1,11 +1,11 @@
 7-Eleven	52838	56227	31	99	1	Ground Floor, 323, Jalan Scientex 10, Kulai, 81000	+60177360204
 Maybank	60114	59944	328	99	0	21 & 22, Jalan Susur 1, Batu 26, Jalan Ayer Hitam, Kelapa Sawit, 81030 Kulai, Johor, 81000	+6076525384
-Riders Resort	50704	23874	1	99	1	Inside The Legends Golf & Country Resort, Lot 1302, Sedenak, 81000	+60197105330
+Riders Resort	50704	23874	1	99	0	Inside The Legends Golf & Country Resort, Lot 1302, Sedenak, 81000	+60197105330
 二十六里火山擂茶【火山茶室】	61161	63058	44	99	1	加拉巴沙威-kelapa sawit, Kulai, 81030	+60172111103
 古来瓮窑鸡	27471	42859	2	99	1	C48, Jalan Air Bemban 5, Sedenak, 81020	+60167777760
 Kedai Makanan Ke Jia 秀花菜板	57429	56181	11	98	1	343, Jalan Manis 15, Kulai, 81000	+6076521454
 Restoran D'Anekarona	60939	60419	16	98	1	Lorong Susur Kelapa Sawit, Kulai, 81000	+6076521584
-Sekolah Kebangsaan Ayer Manis	26510	40913	50	98	1	KM 48, Jalan Ayer Hitam, Sedenak, 81000	+6076563380
+Sekolah Kebangsaan Ayer Manis	26510	40913	50	98	0	KM 48, Jalan Ayer Hitam, Sedenak, 81000	+6076563380
 满庭芳茶餐室	60387	63401	242	98	1	lot 8098,jln enam，kelapa sawit，, Kulai	+60167644264
 Alliance Bank	60330	60019	178	97	0	16 & 17, Lorong Susur Kelapa Sawit, Kulai, 81000	+60355169988
 Balai Polis Air Bemban	29974	43689	133	97	1	Kampung Air Bemban, Sedenak, 81020	+6076561223
@@ -18,9 +18,9 @@ Fortune Trading and Enterprise	60745	61389	53	96	1	S81, Jalan Kelapa Sawit 3, Ku
 Surau Helwatul Iman	59226	56434	36	96	1	Kulai, 81000	
 YQS - Tong Ban Seng Motor	58856	59020	268	96	1	1 & 2, Jalan Sawit, Kulai, 81000	+6076524285
 Area Battery Branch-Kelapa Sawit 沙威汽车罗里电池专卖店	61451	60357	61	95	1	3 Jalan Ria 1, Kulai, 81030	+60189447116
-Asam Pedas Tepian Sungai	4351	28314	16	95	1	Susur masuk ke Plaza Tol Sedenak, Kulai, 81000	+60177818346
+Asam Pedas Tepian Sungai	4351	28314	16	95	0	Susur masuk ke Plaza Tol Sedenak, Kulai, 81000	+60177818346
 Buharacorner	56900	57505	60	95	1	kelapSawit Kulai, 81000	+60142727374
-KFC TAMAN IMPIANA KULAI	63863	61964	32	95	1	Lot No. 114 (Ground & First Floor), Jalan Impiana 3, Taman Impiana, Kulai, Johor	
+KFC TAMAN IMPIANA KULAI	63863	61964	32	95	0	Lot No. 114 (Ground & First Floor), Jalan Impiana 3, Taman Impiana, Kulai, Johor	
 Olivan Hair Salon	57622	56241	619	95	1	Jalan Manis 15, Kulai, 81000	+60167069010
 SMK Kelapa Sawit	60552	58839	102	95	0	Batu 26, Jalan Ayer Hitam, Kulai, 81030	+6076521760
 The Coffee Moment Roastery	60353	61159	28	95	1	S-93, Jalan Kelapa Sawit 3, Kulai, 81000	+601172984789
@@ -30,10 +30,10 @@ Sekolah Agama Sedenak	57053	33781	50	94	1	Jalan Sedenak 15, Kulai, 81000	+601364
 Depart Music Centre	53970	55160	457	93	1	First Floor, 287, Jalan Scientex 9, Kulai, 81000	+60197999775
 Klinik Adham	61690	60554	159	93	1	3, Jalan Orkid 1, Kulai, 81000	+6076523566
 SMK Kulai Besar Rasmi	60472	60099	261	93	1	14 Jalan Air Hitam, Kulai, 81030	+6076636700
-Surau Kampung Air Bemban	29445	43850	36	93	1	69, Jalan Air Bemban, Sedenak, 81000	
+Surau Kampung Air Bemban	29445	43850	36	93	0	69, Jalan Air Bemban, Sedenak, 81000	
 Taman Impiana Kelapa Sawit Kulai	64256	62220	243	93	1	138 Jalan Impiana 4, Kulai, 81000	+60197177373
 Uppercuts Barbershop, Taman Scientex, Kelapa SAWIT, Kulai	53509	55808	110	93	1	304 Jalan Scientex 9, Kulai, 81000	
-Pejabat EMPV Zon 3 Selatan	204	34810	48	92	1	Sektor 5, 81000	
+Pejabat EMPV Zon 3 Selatan	204	34810	48	92	0	Sektor 5, 81000	
 Pristine Condition Sdn. Bhd.	60427	60025	355	92	1	13, Lorong Susur Kelapa Sawit, Kulai, 81000	+60197651345
 天天见茶餐室	61189	60987	11	92	1	A28A, Jalan Kelapa Sawit, Kulai, 81000	+60197614109
 Heng Hua Jaya Tyre & Battery	63829	61215	104	91	1	Taman Impiana, 79 & 79A, Jln Impiana Utama, Kulai, 81030	+60166888963
@@ -58,7 +58,7 @@ Sk Sedenak, Kulaijaya.	60387	34255	40	89	1	Jln Sedenak 10, Kg Baru Sedenak.
 乡村咖啡馆	60512	61054	10	89	1	S-71,Jalan Kelapa Sawit 3, Kulai, 81030	
 古来26里满庭芳茶餐室	60012	60146	6	89	0	6 Jalan Kelapa Sawit 2, Kulai, 81030	+60167644264
 Klinik Pergigian Al-Amin	52804	56337	35	88	1	318, Jalan Scientex 10 Taman Scientex, Kulai, 81000	+60177300767
-SMITI Johor	16497	40074	287	88	1	Lot 429, Sedenak, 81000	
+SMITI Johor	16497	40074	287	88	0	Lot 429, Sedenak, 81000	
 Restoran Anak Pinang Merah	55585	57573	2	87	1	Batu 26, 1/2, Jalan Air Hitam, Kulai, 81000	+60127629807
 Taman Manis, Kulai	57736	56246	64	87	0	Kelapa Sawit, 474 Jalan Manis 23, Kulai, 81000	+600455665
 光记楼酒家有限公司	56781	56801	11	87	1	Kulai, 81030	+60146163040
@@ -77,11 +77,11 @@ Surau An-najah	52832	55060	36	84	1	Jalan Dua, Kampung Jambu, Kulai, 81000
 Tadika Seri Indahpura Jaya	61571	59758	106	84	0	Kelapa Sawit Hostel, 21 Jalan Orkid 4, Kulai, 81000	
 大妹茶餐室	61024	60966	11	84	1	Jalan Kelapa Sawit 2, Kulai, 81000	+60167855910
 阿华茶餐厅室	60944	61101	44	84	1	34 Jalan Kelapa Sawit 2, Kulai, 81030	+60167855910
-Masjid Jamek Al-Firdaus	23227	39198	36	83	1	Jalan Ayer Hitam, Sedenak, 81000	
+Masjid Jamek Al-Firdaus	23227	39198	36	83	0	Jalan Ayer Hitam, Sedenak, 81000	
 Old Taiping Cafe 老太平茶室	59733	14496	28	0	0	18 Jalan 9, Kuala Lumpur, 56100	+60102661812
 Taman palma	57804	62264	129	83	0	4 Jalan Pi 4/7, Skudai, 81300	
 沙威同修会	61229	62984	257	83	0	No.H-107,Kampung Kelapa Sawit,Kulai,Johor.	
-Fly Sun Trading	30299	44683	241	82	1	Sedenak, 81000	+60167308363
+Fly Sun Trading	30299	44683	241	82	0	Sedenak, 81000	+60167308363
 Tai Tong Trading	60455	62626	13	82	1	NO.8084 & 8085, 5, Kulai, 81030	+60127565577
 Thai Temple Sedenak	48969	49761	3	82	1	Sedenak	
 The Artisan Cloud	60649	59743	242	82	1	No24,Taman Sin Sawit, Jalan Sawit, Kulai, 81030	+601133021682
@@ -138,7 +138,7 @@ The Herbalist	64216	62107	281	75	1	119,Jalan Impiana 4 Taman Impiana, Kulai, 810
 Klinik Desa Sedenak	58692	34213	188	74	1	Jalan Sedenak 10, Kulai, 81000	+6076525266
 Masjid KG Air Manis Sedenak	23250	38926	36	74	1	Sedenak	
 Tadika ABC	56303	51557	106	74	0	no 29,, 1544, Jln Scientex 19, Kulai, 81000	
-Tadika Cilik Al Fateh Bistari Anggerik	59005	64868	56	74	0	446 Jalan Anggerik 3/2, Ulu Sungai Johor, 81440	
+Tadika Cilik Al Fateh Bistari Anggerik	59005	64868	56	0	0	446 Jalan Anggerik 3/2, Ulu Sungai Johor, 81440	
 Taman Sawit Ria	57861	60848	64	74	0	Kulai	
 D'Bemban Camp & ECO Resort	32267	44391	375	73	1	PTD 56700 A,JLN IMAN YAAKOB,KG AYER BEMBAN, Sedenak, 81100	+60137787831
 Ikan bakar gading	62594	65431	2	73	1	jln kelapa sawit raya no 15. kelapa Gading. jakarta utara, Kulai, 14250	+6281210820013
@@ -202,7 +202,7 @@ Poliklinik Koh	59056	59144	188	60	0	6, Jalan Sawit, Kulai, 81000	+6076526426
 芳凯汤粉	60637	60900	409	60	0	42 Jalan Kelapa Sawit 2, Kulai, 81030	+60167008553
 F Star Floral Design Studio	56848	56377	73	59	0	22, Jalan Manis 2, Kulai, 81000	+60173521822
 Makan Port	54994	54260	32	59	0	Jalan Scientex 10,Taman Scientex Kulai, 81000	+60127568790
-Petronas	33348	46013	41	59	0	Kelapa Sawit, 474 Jalan Manis 23, Kulai, 81000	
+Petronas	33348	46013	41	0	0	Kelapa Sawit, 474 Jalan Manis 23, Kulai, 81000	
 Woodland Horticulture Trading	34184	47239	298	58	0	Woodland Horticulture Trading, Lot 1 Jalan Air Hitam, sebelah JPJ Air Bemban, Batu 29, Kulai, 81000	+60168269000
 古來美食街 Kulai Food Street	49464	58445	95	58	0	67-68 Jalan Kiambang 3, Kulai, 81000	+601133190596
 Green Point • Kelapa Sawit	60381	60030	239	57	0	15, Lorong Susur Kelapa Sawit, Kulai, 81000	+60193403618

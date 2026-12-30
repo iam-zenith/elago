@@ -1,12 +1,12 @@
 Baskin-Robbins	3635	45934	167	99	0	Kawasan Rehat dan Rawat Ayer Keroh KM 209 Arah Selatan, Gadek, 78000	+6065568131
 Caltex Malaysia	5086	48506	41	99	0	KM 210, Lebuhraya Simpang Empat Ayer Keroh, Gadek, 78000	+6065568936
-Dunkin' Donuts	2298	46268	10	99	1	Malacca Butterfly & Reptile Sanctuary , 75450 Ayer Keroh, Malacca, Gadek	+6065562968
+Dunkin' Donuts	2298	46268	10	99	0	Malacca Butterfly & Reptile Sanctuary , 75450 Ayer Keroh, Malacca, Gadek	+6065562968
 KFC	3122	45965	32	99	0	KFC JEJANTAS AYER KEROH, Gadek, 78000	+60136037953
 Masjid As Syahidin Kg Pulau Sebang	14165	8980	36	99	1	Masjid Pulau Sebang, Jalan Pulau Sebang/kemuning, 78000	+60143223862
 Zol sate	9022	2494	16	99	1	27 Jalan IKS Ps 2, Pulau Sebang, 78000	+60122652766
 Petronas	5341	48932	41	98	0	596 Lebuhraya Utara - Selatan, Gadek, 78000	+601300888181
 Tadika Nur Aulad	5757	57809	106	98	1	KM174, 26, Jln Kasa Height, Kelemak, 78000	+60176690767
-AFamosa Villa	3043	23140	1	97	1	Unit 953, A Famosa Resort, Pegoh, 73000	+60173669951
+AFamosa Villa	3043	23140	1	97	0	Unit 953, A Famosa Resort, Pegoh, 73000	+60173669951
 Bubble-B Carwash	3572	64964	404	97	1	Jalan Pengkalan, Kelemak, 78000	+60138072873
 CH Pengkalan	12191	63964	13	97	1	MP 47,48,49,50,51, 52, Jalan Lesung Batu Jaya 1, Melaka Pindah, 78000	+60102323980
 Depot tahanan imigresen machap umboo,melaka	46489	61219	133	97	1	machap umboo, Melaka Pindah, 78000	+6065565762
@@ -35,10 +35,10 @@ A&W Restaurant	3197	46120	32	94	0	Ayer Keroh Lot R3, Ayer Keroh Overhead Bridge,
 A’Famosa Theme Park	182	22704	271	94	0	A'Famosa Resort (Safari Wonderland & Water World), Jalan Kemus, Simpang Ampat, Pulau Sebang, 78000	+60166002056
 Depot Imigresen Machap Umboo	46625	60448	6	94	0	511 Jalan Mawar Jaya 8, Machap, 78000	+6065562236
 Machap Umboo	45903	57421	80	94	1	Melaka Pindah	+6065591168
-Pasar Awam Gadek	24746	38695	13	94	1	Gadek, 73000	
+Pasar Awam Gadek	24746	38695	13	94	0	Gadek, 73000	
 SK Lesong Batu	12111	64825	40	94	1	Melaka Pindah, 78000	+6065560490
 SM Arab Al - Asyraf	17362	17619	102	94	1		+6064433880
-7-Eleven	8323	52692	31	93	1	No.5731 , Jalan Permai 1, Taman Permai, Gadek, 77200	+6065218285
+7-Eleven	8323	52692	31	0	0	No.5731 , Jalan Permai 1, Taman Permai, Gadek, 77200	+6065218285
 Baiduri Mart	5500	868	13	93	1	1640-1654, Taman Baiduri, Pulau Sebang, 78000	+60123800349
 KK Super Mart	8663	64571	31	93	1	KM4630, Jalan Samarinda 1, Melaka Pindah, 78000	+60162208237
 Taman Seri Pengkalan, Alor Gajah	7077	65035	64	93	0	Taman Seri Pengkalan, Kelemak, 78000	
@@ -161,7 +161,7 @@ Kg Gadek, Alor Gajah - Melaka	21913	38995	64	77	0	Alor Gajah, 78000
 Klinik 1 Malaysia Kg Gadek	15428	45860	34	77	0	No 29, Taman Pisang Mas, Alor Gajah, 78000	
 Nabila Chalet	19245	38706	180	77	1	Lot 4100 Batu 18 1, 2, Gadek, 78000	+60173201986
 Nasi Ayam Kampung Baru (Jelatang)	2884	53189	117	77	0	Jalan Alor Gajah – Tampin, 75260	
-Petron	56757	61640	122	77	1	Jalan Machap, Machap Baru, 75260	
+Petron	56757	61640	122	77	0	Jalan Machap, Machap Baru, 75260	
 Realme	6246	60387	53	77	1	3148 JALAN BESAR, PULAU SEBANG 78000 ALOR GAJAH MELAKA, Kelemak	+6062880208
 SK Ganun Alor Gajah	16867	36993	40	77	0	Alor Gajah, 78000	
 Sports 99 Arena	7003	2738	670	77	0	1641 Jalan Iks PS 6, Alor Gajah, 78000	
@@ -175,7 +175,7 @@ Heavy Duty Coatings - Product	10478	2619	560	76	1	Lot 2880, Jalan Batu Belang, B
 Madrasatul Nadia	5837	686	36	76	0	Jalan Baiduri 1, Pulau Sebang, 78000	
 Perumahan Ipd Alor Gajah	9784	61676	64	76	0	Perumahan ipd, jalan serdang no 5, Melaka Pindah, 78000	
 Sekolah Kebangsaan Hutan Percha	62333	15917	535	76	1	Felda Hutan Percha, Kemuning, 78000	+6065548546
-Seri Bidara Homestay 2 Tanjung Bidara Melaka	153	22751	70	76	1	Seri Bidara Homestay 2, Sungai Baru Tengah, 78300	+601126281579
+Seri Bidara Homestay 2 Tanjung Bidara Melaka	153	22751	70	76	0	Seri Bidara Homestay 2, Sungai Baru Tengah, 78300	+601126281579
 Smt Datuk Seri Mohd Zain	1393	60104	254	76	1	Smt Datuk Seri Mohd Zain, Jalan Pengkalan, Kelemak, 78000	+6065561200
 Hafiza Tomyam Lendu	11622	7443	2	75	0	Pekan Lendu Jln Masid Tanah - Alor Gajah, Pulau Sebang, 78000	+60108188443
 Kawasan Rehat & Restoran Jejantas Ayer Keroh	3890	47112	32	75	1	Lot R4, Restoran Jejantas Ayer Keroh, KM210, Lebuhraya Utara-Selatan, Gadek	
@@ -204,7 +204,7 @@ FMA Villa	1205	23041	80	72	1	Jalan Hang Nadim, A Famosa Resort, Pegoh	+601372898
 Kg Gadek Dalam, Alor Gajah, Melaka	27044	43429	64	72	0	Gadek	
 Kg Kemuning, Alor Gajah	39731	14723	64	72	0	Alor Gajah, Malacca City	
 Nasi Ayam Nuryn Seri Pengkalan	7583	64620	44	72	1	No Tiang TMSS 1/3 Jalan SS 1 Taman Seri Sutera, Kelemak, 78000	+60168334518
-Qiera D'spa & Salon	20872	40768	224	72	1	KM 4-2 ,JALAN PERNIAGAAN JELATANG 1 PUSAT PERNIAGAAN JELATANG, Melaka Pindah	+60168806603
+Qiera D'spa & Salon	20872	40768	224	72	0	KM 4-2 ,JALAN PERNIAGAAN JELATANG 1 PUSAT PERNIAGAAN JELATANG, Melaka Pindah	+60168806603
 Taman Ganun Setia	15553	40817	64	72	0	Jalan Ganun Setia Utama, Gadek, 78000	
 Tmn Baiduri Pulau Sebang	5643	771	64	72	0	Baiduri 3, Pulau Sebang, 78000	+60137927546
 A Famosa Homestay	677	22061	1	71	0	Jalan Hang Nadim 5, Simpang Empat, Alor Gajah, Pegoh, 78000	+60123991250
@@ -261,8 +261,8 @@ Casa 80Niner	2832	19850	17	62	0	809 A, D'Faro Afamosa Resort, Famosa Resort, D'F
 Kelas Mengaji Albaghdadi	7793	64992	72	62	0	Unnamed Road, Kelemak, 78000	+60193362037
 Sk Kemuning	39822	18636	40	62	0	No. 1, Kampung Kemuning, 78000	+6065549419
 Taman Kasa Heights	8806	56870	64	62	0	499-1, Jalan Kasa Height 41, Gadek, 78000	
-Taman Lesung Batu Emas	19040	57921	64	62	0	no.40, 48, Jalan BKD 27, Melaka Pindah, 75450	+60166437700
-Traf Trd Event	14643	10368	72	62	0	2863 Jalan SJ 3/6B, Rantau, 70450	+60196857002
+Taman Lesung Batu Emas	19040	57921	64	0	0	no.40, 48, Jalan BKD 27, Melaka Pindah, 75450	+60166437700
+Traf Trd Event	14643	10368	72	0	0	2863 Jalan SJ 3/6B, Rantau, 70450	+60196857002
 Yong8899 Enterprise	7862	64655	156	62	0	KM2733,Jalan SS1,Taman Sri Sutera, Kelemak, 78000	+60193030966
 Atj console	8663	64206	277	61	0	Km 4600, Jln Samarinda 2, Taman Samarinda, Melaka Pindah, 78000	+60142685508
 Burger Bakar Elly Kitchen	26561	49019	74	61	0	Taman Sri Naning, Taboh Naning, 78000	+601119537633
@@ -289,7 +289,7 @@ Car Wash Gadek	17823	39003	274	58	0	GD 165 Jalan Markisah 1 , Taman Markisah, Ga
 Cendol Pulau Sebang	8663	8389	2	58	0	Jalan Kemus, Pulau Sebang, 78000	+60196694060
 Little Caliphs Tampin, N.Sembilan	9238	4807	287	58	0	PT 964 & PT 965, TINGKAT 1, TAMAN WOON, 73000 TAMPIN, NEGERI SEMBILAN, Pulau Sebang	+60136663499
 Summerwood Msia	182	22704	70	58	0	Lot 1344, Villa D'Amour Afamosa Golf Resort, Jalan Kemus, Pulau Sebang, 78000	+60132412800
-Unifi Authorized Agent Southern Region	6451	64091	156	58	0	Tmn Sri Sutera, Kelemak, 78000	+601110927366
+Unifi Authorized Agent Southern Region	6451	64091	156	0	0	Tmn Sri Sutera, Kelemak, 78000	+601110927366
 Warung Santai Koji	12134	64047	147	58	0	Jalan Lesung Batu Jaya 1, Melaka Pindah, 78000	+60142662722
 YL Synergy Sdn Bhd	5916	4519	260	58	0	Plot 5,6,7,8&9 Jalan IKS PS/P8A, Pulau Sebang Fasa 2, 78000 Alor Gajah,, Melaka	+6064418678
 Modern Excella Electrical	45	57407	259	57	0	KM9-1 JALAN PERNIAGAAN JELATANG 1, PUSAT PERNIAGAAN JELATANG 78000, Kelemak	+60122293767
@@ -303,7 +303,7 @@ Surau IPD Alor Gajah	10166	62613	36	56	0	Jalan Samarinda 3, Melaka Pindah, 78000
 Aslam Bateri & Towing	5779	64724	144	55	0	2B, Bazar Mara Sri Pengkalan, Jalan Bunga Raya 5, Kelemak, 78000	+60197697681
 Bengkel Besi Melaka	57190	56059	227	55	0	Kedai JPKK  No1,Jln Padang Felda Bukit Bulat, Machap, 78000	+60135221468
 JJ Detailing Car Care	12646	62810	274	55	0	MP 17, Jalan Lesung Batu Jaya Utama,Taman Lesung Batu Jaya, Melaka Pindah, 78000	+60102687319
-Madu Selat Melaka	5649	2127	2	55	0	Jalan Baiduri 8, Pulau Sebang, 75000	+60196676778
+Madu Selat Melaka	5649	2127	2	0	0	Jalan Baiduri 8, Pulau Sebang, 75000	+60196676778
 Nor Hafierul Business Academy 360	18068	38591	6	55	0	181 Jalan Markisah 2, Gadek, 78000	+601120788127
 Siti Khadijah Afamosa Outlet	2691	9861	92	55	0	lot 23b, Freeport A'Famosa Outlet, Jalan Kemus/Sempang Ampat, Taboh Naning, 78000	+60133650267
 Surau Al-Hidayah	43764	57908	36	0	0	Melaka Pindah, 78000	+6062318140
@@ -320,7 +320,7 @@ SK Magic Tampin	38900	6144	12	53	0	116 Jalan Besar, Tampin, 73000	+60143445598
 Shine Garden 晓农园	4784	92	6	53	0	Off Jalan Baiduri 12, Pulau Sebang, 78000	+60123790302
 Surau Taman Kemuning	39378	7868	36	0	0		
 Sweet Smile Kindergarten	5063	135	50	53	0	No,1279 Jalan Baiduri 7,Taman Baiduri,73000 Tampin Pos Melaka, Pulau Sebang	+60123181236
-villadami207	580	43652	70	53	0	BB 207 TAMAN BELIMBING HARMONI JALAN 10, 76100 DURIAN TUNGGAL MELAKA\n\n, Gadek	+60162430390
+villadami207	580	43652	70	0	0	BB 207 TAMAN BELIMBING HARMONI JALAN 10, 76100 DURIAN TUNGGAL MELAKA\n\n, Gadek	+60162430390
 Homestay Busu Air Panas Gadek	14825	39927	70	52	0	54, Jalan Sri Pinang, Gadek, 78000	+60193658499
 MiezaMaira Trading	8368	64320	86	52	0	Taman Seri Pengkalan, Kelemak, Melaka, Malaysia, Melaka Pindah, 78000	+60128150949
 Popcorn Addict	8897	64217	135	52	0	KM 4612, Jalan Samarinda 2, Melaka Pindah, 78000	+601157720560

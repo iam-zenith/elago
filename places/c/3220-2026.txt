@@ -19,7 +19,7 @@ Klinik Dr Hannani (Batu Pahat)	50278	61374	459	98	1	15, Jalan Universiti 4, Pari
 Klinik Pergigian Kencana	11497	59010	35	98	1	No. 19, 19A, Jalan Kencana 1a/1, Sri Gading, 83300	+601135656305
 MR DIY	50425	61367	38	98	1	13 & 14, Jalan Universiti 4, Parit Raja, 86400	+60389611338
 Surau Al Ikhwan Pura Kencanaa	9966	62054	36	98	1	Jalan Kencana 1a/9, Sri Gading, 83300	+60197562347
-TVET MARA Sri Gading	53395	60984	56	98	1	11 Jalan Kluang, Batu Pahat, 83000	+6074532572
+TVET MARA Sri Gading	53395	60984	56	98	0	11 Jalan Kluang, Batu Pahat, 83000	+6074532572
 Taman Universiti Parit Raja Batu Pahat Johor	48309	62048	64	98	0	Taman Universiti, Parit raja Batu Pahat, Johor, 86400	
 Zanariyah Optometrist	49094	63255	327	98	1	30 Jalan Universiti 1, Parit Raja, 86400	+60198709616
 Buloh Inn Cafe	46626	63558	28	97	1	Lorong Ali, Parit Raja, 86400	+60177537832
@@ -57,7 +57,7 @@ Nk Beratur	50272	61299	2	94	1	Jalan Universiti 4, Parit Raja, 86400	+60199155399
 OYO 705 Golden Pearl Hotel	14387	59348	1	94	1	6, Jalan Kencana 1a/21, Taman Pura Kencana, Sri Gading Taman, 83300	+60350378296
 Pusat Servis Tayar dan Bateri Z and B	11912	59070	150	94	1	Jalan Kencana 1a/1, Sri Gading, 83300	+6074557164
 Qareem Steamboat and Grill	44413	63253	11	94	1	Qareem steamboat 6548 Lor Muda JKB 316 PT Karjo, Parit Raja, 86400	+60162458458
-Three Four Four Fruit Shop 珊泗泗水果店	5637	57715	116	94	1	Batu 6 3/4 jalan kluang\n, Sri Gading, 83000	+60186693591
+Three Four Four Fruit Shop 珊泗泗水果店	5637	57715	116	94	0	Batu 6 3/4 jalan kluang\n, Sri Gading, 83000	+60186693591
 DOBI Al Hijrah (Parit Raja Branch)	48201	63284	100	93	1	47, Jalan Universiti 1, Parit Raja, 86400	+60137899145
 Genting Pura Kencana Sales Gallery	12777	60167	77	93	1	1 Jalan Sisiran Pura Kencana 1A/1 Taman Genting, Sri Gading, 83300	+6074558181
 Kelab Kejuruteraan Awam UTHM	36101	56119	63	93	1	Parit Raja	
@@ -123,7 +123,7 @@ Family Pastry Shop Sdn. Bhd.	13391	61767	68	87	1	Jln Rotan, Sri Gading, 83300	+6
 King Station	49493	63161	2	87	1	18, Jalan Universiti 1, Parit Raja, 86400	+60137448665
 Masjid An-Nur Ladang	17123	59608	36	87	1	202, Jalan Ching Moo Swee, Sri Gading, 83300	
 Masjid Besar UTHM	54880	58206	36	87	0	Parit Raja	
-Old87s barbershop	49373	62991	110	87	1	Sbl 5 kampung sungai bagan laut, Parit Raja, 83100	+601153107880
+Old87s barbershop	49373	62991	110	87	0	Sbl 5 kampung sungai bagan laut, Parit Raja, 83100	+601153107880
 Pasar Mini Nur	10137	59324	135	87	1	3 Jalan Kencana 1A/2, Sri Gading, 83300	
 Post Centre Batu Pahat	49760	60669	45	87	1	32, Jalan Universiti 2, Parit Raja, 86400	+60192995429
 Casa Laundry	49135	63246	100	86	1	29, Jalan Universiti 1, Parit Raja, 86400	+60177171245
@@ -183,9 +183,9 @@ Leezo Container	45493	63427	2	80	0	TL3 Kampung, Jalan Parit Samijan, Parit Raja,
 Lepak U Station	50238	61076	2	80	0	19b, Jalan Universiti 4, Parit Raja, 86400	
 McCafé	50778	62851	10	80	0	Lot 20398 HS (D) 59406, MK Sri Gading, 83300, Batu Pahat, Johor, Malaysia	
 Pejabat Bendahari UTHM	58822	58086	63	80	1	universiti tun hussein onn malaysia, Parit Raja, 86400	+6074537054
-SA.Seri Bengkal	11929	25577	50	80	1	Jalan Parit Yaani / Seri Bengkal, Batu Pahat, 83700	+60183939664
+SA.Seri Bengkal	11929	25577	50	80	0	Jalan Parit Yaani / Seri Bengkal, Batu Pahat, 83700	+60183939664
 Scark Auto	62600	59161	61	80	1	Jln Kluang, Parit Raja, 86400	+60107115717
-Scubarena Dive Center	22522	60182	183	80	1	14, KAMPONG PASIR PANJANG, PULAU TINGGI, MERSING, JOHOR, Sri Gading, 86900	
+Scubarena Dive Center	22522	60182	183	80	0	14, KAMPONG PASIR PANJANG, PULAU TINGGI, MERSING, JOHOR, Sri Gading, 86900	
 宝琳苑花艺 Bao Lin Yuan Nursery	16719	56825	73	80	1	JK/B 198, JALAN SURAU, SRI GADING, 83300	+60162183680
 Batu Pahat Chinese Methodist Church	50681	61363	145	79	0	23&23A, Jalan Universiti 6, Parit Raja, 86400	+60123364715
 Kg Sri Tanjung	2326	45077	64	79	0	Batu Pahat	
@@ -245,9 +245,9 @@ Watson@Shell Taman Universiti	50505	63647	181	77	0	Jalan Kluang, Parit Raja, 864
 ZE Nasi Kerabu	50068	63654	16	77	0	Jalan Kluang, Parit Raja, 86400	
 Zus Coffee Taman Universiti	49561	63171	10	77	0	No 20, Taman Universiti, Parit Raja, 86400	
 kopi16	37870	62448	28	77	0	KM16 Parit Kaspan, Batu Pahat, 86400	
-御膳房	19558	54997	11	77	0	14 Jalan Flora Utama 7, Batu Pahat, 83000	+60127395566
+御膳房	19558	54997	11	0	0	14 Jalan Flora Utama 7, Batu Pahat, 83000	+60127395566
 Asrama Al-Farabi SMK Seri Gading	31704	60235	133	76	1	Parit Raja, 83300	+6074556385
-Brainy Bunch Batu Pahat	12191	62036	287	76	1	No. 10A, Jalan Komersil Pantai 2,\nPusat Komersil Pantai, Sri Gading, 83000	+601176014234
+Brainy Bunch Batu Pahat	12191	62036	287	0	0	No. 10A, Jalan Komersil Pantai 2,\nPusat Komersil Pantai, Sri Gading, 83000	+601176014234
 Dapur Tahfiz	19620	8689	6	76	0	Dapur Tahfiz, 163 , Parit Yob,  J125 Jalan Seri Bengkal -Parit Yaani, Yong Peng, 83710	+60105253430
 KG Sengkuang	11059	57928	95	76	0	Jalan Parit Yaani - Seri Bengkal, Sri Gading, 83300	
 Kedai Basikal Budget and Customized	50027	60503	91	76	1	31, Jalan Universiti 4, Parit Raja, 86400	+60134666569

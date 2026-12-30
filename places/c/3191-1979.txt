@@ -97,7 +97,7 @@ taman melati	7207	59500	64	87	0	17, Jalan Taman Melati, Ayer Puteh, 06700
 KPT Tayar 3	15416	18336	104	86	0	No 29 & 30, Taman Harmoni, Jalan Harmoni 3q, Guar Kepayang, 06700	+60195589412
 Klinik Dr Azhar	13015	47901	34	86	1	pendang square, Ayer Puteh	+60178152829
 Masjid Paya Rawa	7794	38800	90	86	1	Jalan Masjid Paya Rawa	
-Masjid Taman Hajjah Halimah	16565	39111	36	86	1	Cabang 3 Batu Jong, Padang Pusing, 18000	
+Masjid Taman Hajjah Halimah	16565	39111	36	86	0	Cabang 3 Batu Jong, Padang Pusing, 18000	
 Mini Stadium Pendang Lake Resort	12145	44470	8	86	1	Ayer Puteh	
 Ngopi Tepi Rumah	16656	38596	10	86	1	4, Persiaran Kiara Mas 2, Padang Pusing, 06700	+60125363098
 Pejabat Pos Pendang	14880	50344	82	86	0	JKR 2441, Jln Sungai Tiang, Ayer Puteh, 06700	+601300300300
@@ -144,7 +144,7 @@ Angkasamart Pendang	12355	43827	13	81	1	bazar rakyat pendang, Jalan Bangunan Ber
 Awan Cendawan Agrofarm	54510	54003	101	81	1	Lot 1911, Pendang, 06700	+60132625122
 KG Seberang Pendang	15211	44379	64	81	0	Ayer Puteh	
 KW Cawangan Pendang.	16020	39673	268	81	0	NO 12A & 13A, KAWASAN PERNIAGAAN KIARA MAS, Padang Pusing	
-Loq Sakri Agro Farm	13966	41075	101	81	1	Lot 2011, Ayer Puteh, 06400	+60104024600
+Loq Sakri Agro Farm	13966	41075	101	81	0	Lot 2011, Ayer Puteh, 06400	+60104024600
 Pasaraya GM Sdn. Bhd.	14125	45865	31	81	0	25, Jalan Pekan Pendang, Ayer Puteh, 06700	+6047594485
 Pasaraya K Ceria Pendang	16332	47122	13	81	0	196-200 PEKAN PENDANG BARU, Ayer Puteh, 06700	
 Poliklinik Dr. Azhar Dan Rakan-Rakan	13033	48013	188	81	0	No. 27 Ground Floor, Jalan Sungai Tiang, Lorong Pendang Square 2, Kedah, Ayer Puteh, 06700	+6047593966
@@ -176,7 +176,7 @@ Cuckoo Pendang	11935	57120	430	79	1	27-4 Cuckoo Pendang Agent, Ayer Puteh, 06350
 Sekolah Kebangsaan Guar Kepayang	37931	18746	40	79	0	Guar Kepayang	
 Surau Kg Kedah,guar Kepayang	32511	19987	36	79	1	Kg Kedah, Sungai Petani	
 Tadika penyayang	16213	51825	106	79	1	1 Jalan Utama 1, Ayer Puteh, 06700	+60194320848
-Agent Coway Pendang	13750	47202	12	78	1	Coway pendang @byfirazakaria No. 9-11, Pendang Square, Kedah, 06700, Ayer Puteh	+601126331138
+Agent Coway Pendang	13750	47202	12	0	0	Coway pendang @byfirazakaria No. 9-11, Pendang Square, Kedah, 06700, Ayer Puteh	+601126331138
 Bapak Viral FreshMart	16879	50517	62	78	1	Jalan Sukamari, Ayer Puteh, 06700	+60138634473
 Bateriku Pendang	7520	58470	646	78	1	No1312 Bangunan Meranti bawah,06700 Pendang Kedah, Ayer Puteh	+601165640886
 Dataran Pendang	12559	45667	129	78	1	Ayer Puteh	
@@ -246,7 +246,7 @@ Lim Kok Tong Motors	16401	18762	268	72	1	No 8, Taman Harmoni, Jalan Pekan, Guar 
 Nasi Daging Hampaq Original	21760	52273	2	72	1	48, Jln Sungai Tiang, Ayer Puteh, 06700	+60135355365
 Sekolah Menengah Kebangsaan Tanah Merah	13909	45379	50	72	1	Jalan Tanah Merah Pendang, Ayer Puteh, 06700	+6047596505
 Sky Home Enterprise	15609	46853	441	72	1	124, Jalan Sukamari, Ayer Puteh, 06700	+60182020885
-Syarikat Perniagaan Guan Seng	2986	44744	72	72	1	No 14 , Kampung Batu 17 , Jalan Gurun, Sala Besar, 08300	+60146010556
+Syarikat Perniagaan Guan Seng	2986	44744	72	72	0	No 14 , Kampung Batu 17 , Jalan Gurun, Sala Besar, 08300	+60146010556
 Taska SS Jaya	15223	52753	106	72	1	63, Jalan Teratai 5, Ayer Puteh, 06700	+60175371785
 Burger Paklong MIZI	38729	17294	28	71	0	06700, Unnamed Road, Guar Kepayang	+60194337465
 Farmasi Ulfah	17004	19380	181	71	1	No. 88, Simpang Tiga, Guar Kepayang, 06700	+60164116050
@@ -290,7 +290,7 @@ Dr Bajet Hardware	15741	43086	71	67	0	12A, Jalan Gembira 1, Ayer Puteh, 06700	+6
 Hub MamaSab Pendang	17880	15674	135	67	0	No 70, Alor Pering, Tanah Merah, Tobiar, 06700	+60128712355
 Lim Kok Tong Motors	16548	51477	268	67	0	No 1& 2, Jalan Sukamari 1, Ayer Puteh, 06700	+6047590826
 Taman Bestari	1922	52090	64	67	0	Jln Pendang-Tanah Merah, Ayer Puteh, 06700	+6044316688
-Thunder Blade Trading	5609	50597	559	67	0	No 16 Persiaran 7, Bandar Baru Beris Jaya, Ayer Puteh, 08300	+60194004893
+Thunder Blade Trading	5609	50597	559	0	0	No 16 Persiaran 7, Bandar Baru Beris Jaya, Ayer Puteh, 08300	+60194004893
 Farmasi Metro	12857	47750	181	66	0	21, Persiaran Pendang Square 1, Ayer Puteh, 06700	+6047590332
 Kedai Emas Amigo	17749	18374	228	66	0	27, Pekan Tanah Merah, Kedah, Guar Kepayang, 06700	+6047596928
 Krie Kids Star Enterprise	15360	47279	239	66	0	162, Jalan Sukamari, Ayer Puteh, 06700	+60134608465
@@ -349,7 +349,7 @@ Recondz Network Distribution	14956	47113	380	61	0	192, Jalan Pekan Pendang, Ayer
 SKMagic Pendang	14125	50396	12	61	0	196-200 PEKAN PENDANG BARU, 06700 Pendang, Kedah, Ayer Puteh	+60182035600
 SKMagic Pendang	13329	45433	12	61	0	196-200 PEKAN PENDANG BARU, 06700 Pendang, Kedah, Ayer Puteh	+60182035600
 The Cottage Homestay	54521	56873	70	61	0	Lot 2854A, Hadapan Padang Bola Kg Asam Jawa, Pendang, 06700	+60125974876
-Coway Pendang - Agent Nabila	17180	49172	12	60	0	2 Jalan Pekan Pendang, Ayer Puteh, 06700	+60172452235
+Coway Pendang - Agent Nabila	17180	49172	12	0	0	2 Jalan Pekan Pendang, Ayer Puteh, 06700	+60172452235
 D'Zack Western J13	32250	54259	203	60	0	No63 Kampong Gajah Mati,Mukim Padang Pusing 06700 Pendang Kedah Darul Aman, Alor Setar	+60134443569
 Gemilang Homestay	5455	50121	70	60	0	Jalan Persiaran 2, Ayer Puteh, 06700	+6047595315
 Green Triple Triangel Enterprise	17083	17476	45	60	0	No 3, Bazar Wakaf Rakyat, Masjid Tanah Merah, Guar Kepayang, 06700	+60174312607

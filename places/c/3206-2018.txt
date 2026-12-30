@@ -195,7 +195,7 @@ Hermosavilla Port Dickson	36090	45704	17	87	1	Lorong Wawasan 10, Port Dickson, 7
 Hl Globe Sdn Bhd	35026	32364	6	87	0	No,150&151 Jalan Perdana 3, Taman Perindustrian Lukut, 71010 Port Dickson Negeri Sembilan, Malaysia, Jimah	+60196114433
 Imix Hair Salon	37449	52047	111	87	1	No. 71, Jalan Besar (Pasar), Port Dickson, 71010	+60149854134
 Kedai Dobi Layan Diri Fast Lane Laundry	58589	29130	100	87	1	688, Jalan Springhill 10/12, Jimah, 71010	+60196074077
-Kim Professional Hairdresser	28910	53040	224	87	1	jalan Dataran cheras 9, Port Dickson, 43200	
+Kim Professional Hairdresser	28910	53040	224	0	0	jalan Dataran cheras 9, Port Dickson, 43200	
 Klinik Ang & Ang Sdn Bhd	35840	54532	34	87	1	62 Jalan Indah Baru 4, Port Dickson, 71010	+6066471391
 Manap Satay	29195	57333	2	87	1	Lot10 Jalan D/S 1/10, Port Dickson, 71010	+60142278595
 Mee Celup Chiang Rai	22908	61362	147	87	1	4300 Lorong Tenggiri 2, Port Dickson, 71000	+601129448823
@@ -245,7 +245,7 @@ Kedai Kopi Leong Ji	19376	65532	11	84	1	10, Taman Mikamas, Port Dickson, 71000	+
 Klinik Pantai	37279	50981	34	84	1	25 Jalan Seremban, Taman Aman, Port Dickson, 71000	+6066514946
 Shan Ga La山旮旯·农家乐餐馆	41967	49718	2	84	1	Lot 11895, Kampung Sri Parit, Lukut, Port Dickson, 71010	+60196614060
 Sicily Pasta and Bakery	27551	56035	2	84	1	No 177-G Bandar Dataran Segar Lukut, Port Dickson, 71010	+60125535656
-Sonobee Ultrasound Negeri Sembilan / Melaka	19359	65519	188	84	1	87-G, Jalan Toman 5, Kemayan Square, 70200, Seremban, Negeri Sembilan, Port Dickson	+60149137226
+Sonobee Ultrasound Negeri Sembilan / Melaka	19359	65519	188	0	0	87-G, Jalan Toman 5, Kemayan Square, 70200, Seremban, Negeri Sembilan, Port Dickson	+60149137226
 Stepz Avenue Dance Studio	24211	56240	443	84	1	Prima, 20-1, Jalan Prima 1, Port Dickson, 71010	+60173253980
 城隍金门殿与陀靈寺【波德申】	19029	65518	90	84	1	Port Dickson	+60167312862
 开心素食档	38570	49966	184	84	1	24 Jalan Seremban, Port Dickson, 71010	+60192817665
@@ -386,7 +386,7 @@ Klinik Utama 24 Jam Lukut	38672	49359	188	74	0	24 Jalan Seremban, Port Dickson, 
 Klinik Utama Gemas 24jam	28472	55890	188	74	1	9 Jalan DS 1/1, Port Dickson, 71010	+60172822898
 Master Dr Kader Ibrahim	44412	43520	31	74	1	2301 Jalan Seremban, Port Dickson, 71010	+60106600497
 One Cue	27590	55920	308	74	0	Jalan DS 1/12, Port Dickson, 71010	
-Qaisar Homestay Lukut Port Dickson	59397	27809	1	74	1	Taman Bayu Indera, Lukut, Port Dickson, Malaysia, Jimah, 71050	+60126564980
+Qaisar Homestay Lukut Port Dickson	59397	27809	1	74	0	Taman Bayu Indera, Lukut, Port Dickson, Malaysia, Jimah, 71050	+60126564980
 Strand Garage	27112	58131	150	74	1	932, Jalan DS 3/1, Bandar Dataran Segar, Port Dickson, 71010	+601123255806
 Surau Ar Raudhah (Surau Solat Jumaat)	62708	46516	36	74	1	Surau Ar Raudhah Taman Vista Jaya Lukut, Port Dickson, 71010	
 TaMaN JaYa LuKuT...PD....	38661	45514	64	74	0	Port Dickson	
@@ -470,7 +470,7 @@ P.D Cendol Alongziela	36869	44403	74	68	0	15 Jalan Lukut Makmur 5, Port Dickson,
 PD Success Autoworks	39634	42538	150	68	0	No. 31, Taman Perindustrian Bukit Palong, Negeri Sembilan, Port Dickson, 71010	+60173868808
 Restaurant 123	21145	62042	2	68	0	1 Jalan Seremban, Port Dickson, 71000	+60133909159
 rhm iron works	27875	65383	522	68	0	T/s, lot 1017A, Lorong Damai 1, Port Dickson, 71010	+60166090045
-ACS Concept Store Lukut	25469	55831	357	67	0	12 Jalan Pinang 12, Port Dickson, 71050	+60189448407
+ACS Concept Store Lukut	25469	55831	357	0	0	12 Jalan Pinang 12, Port Dickson, 71050	+60189448407
 Jin Hao Car Repair and Service	41682	45658	45	67	0	PT 2640, GROUND FLOOR, TAMAN LUKUT-SEPANG INDUSTRY JALAN SEREMBAN, 71010, LUKUT, PORT DICKSON, N.S LUKUT	+60124250132
 Kedai Makan & Minuman Kak Rozita	37979	48279	44	67	0	No. 25, Trumah rakyat lukutaman Tun Sambanthan, Pekan Lukut, Port Dickson, 71010	+60176074044
 M.A.M AUTO Service Centre	30657	52687	150	67	0	553 Jalan Seremban, Port Dickson, 71010	+60178849747
@@ -607,8 +607,8 @@ pasar malam pekan port dickson	27136	55467	27	0	0	Port Dickson
 波德申的美食	30703	51621	2	56	0	Top Seafood Restaurant NO 1, TMN BUNGA KERTAS, BT9, TELOK KEMANG 71050 PORT DICKSON  N. SEMBILAN, 71250	+60166083086
 7-Eleven	37393	51451	31	55	0	82, Jalan Pasar Baru, Port Dickson, 71010	+6066511599
 Amanda Guest House PD	32289	52226	1	55	0	NO 7, JALAN PD PERMATA 1, TAMAN PD PERMATA, Port Dickson, 71000	+60196233811
-Coway Port Dickson - Authorised Agent	26999	56747	359	55	0	Jalan DS 1/5, Bandar Dataran Segar, 71010 Port Dickson, Negeri Sembilan	+60126057598
-Coway Siliau - Agent CikNa	59602	31744	12	55	0	27 Jalan Springhill 2/2, Jimah, 71010	+60172698414
+Coway Port Dickson - Authorised Agent	26999	56747	359	0	0	Jalan DS 1/5, Bandar Dataran Segar, 71010 Port Dickson, Negeri Sembilan	+60126057598
+Coway Siliau - Agent CikNa	59602	31744	12	0	0	27 Jalan Springhill 2/2, Jimah, 71010	+60172698414
 DD Fresh Meat Lukut Branch天定芦骨分行	41511	51590	6	55	0	69 Jalan Pasar Baru Lukut, Port Dickson, 71010	+60126517192
 Gratitude Beauty Spa	39964	49798	224	55	0	17 Jalan Pplu 1, Port Dickson, 71010	+60166007619
 Gratitude Beauty Spa	41608	51108	224	55	0	17 Jalan Pplu 1, Port Dickson, 71010	+60166007619

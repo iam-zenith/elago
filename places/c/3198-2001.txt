@@ -16,7 +16,7 @@ Tadika Junior Wawasan Ria	58322	39358	106	97	1	1129, Taman Langkap, Changkat Jon
 SMK Sungai Manik	20463	38629	102	96	0	Teluk Intan, 36750	+6056221825
 AmBank	55136	40353	178	95	0	1;;2, Lorong 1, Changkat Jong, 36700	+6056591227
 Masjid Al-Ansar	4329	4127	36	95	1	Labu Kubong, 36600	+60133639117
-Masjid Al-Zahir	16201	40142	36	95	1	Masjid Parit 12B, Sungai Manik, 36000	+60388864000
+Masjid Al-Zahir	16201	40142	36	95	0	Masjid Parit 12B, Sungai Manik, 36000	+60388864000
 SK Chikus	34844	41485	40	95	0	SK Chikus, Sungai Manik, 36750	+6056597996
 Sekolah Kebangsaan Seri Langkap	54534	43580	50	95	0	Jalan Kampar - Changkat Jong, 36700	+6056592003
 Atte'r	586	7702	2	93	1	Parit 2 1/2 7L Chenederong Balai, Perak, Labu Kubong, 36600	+60146666768
@@ -25,7 +25,7 @@ Kampung Melayu Langkap	51666	47538	145	93	1	Kg Melayu, Langkap, Changkat Jong, 3
 LH Hotel Langkap	54436	32455	1	93	0	59, Lorong 1, Changkat Jong, 36700	+6056595933
 Mforce Sheng Li Motor	59926	41810	268	93	1	Lorong Intan 1, Taman Intan Jaya 1 No 1, Changkat Jong, 36700	+60125882618
 Orez Cafe	57491	40319	28	93	1	2868,Jalan Chui Chak, Changkat Jong, 36700	+601116132599
-Pasar Sabtu	4898	3877	252	93	1	Mamasab Hub Pekan Teluk Intan, 2 Jalan Wah Keng Jooi, 36000	
+Pasar Sabtu	4898	3877	252	93	0	Mamasab Hub Pekan Teluk Intan, 2 Jalan Wah Keng Jooi, 36000	
 Taman Bakti Changkat petai	55284	1555	243	93	1	235, A10, Labu Kubong, 35400	
 Kafe Ah Wei	58077	41029	11	92	1	A129, Changkat Jong, 36700	
 Kafe Atuk Kopi	55074	33224	28	92	1	No 23, Lorong 1, Taman Dahlia, Jalan Kampar 36700 36700, Changkat Jong	+60164157902
@@ -61,7 +61,7 @@ Langkap Cafe	57707	40439	5	85	1	2862 taman langkap、, Changkat Jong, 36700	+601
 MR. DIY	54749	41021	38	85	1	LOT 17, Jalan Besar, Changkat Jong, 36700	+60389611338
 Abhyasa Iyengar Yoga Studio Langkap	55415	40024	411	84	1	No 15 1st Floor, Jalan Kampar - Changkat Jong, 36700	+601158579908
 Kampung Attaduri, Langkap	45772	39380	64	84	0	kampung atta duri langkap, Teluk Intan, 36700	+6056594854
-Sekolah Menengah Agama Maahad Al-Islah	22380	26429	52	83	1	Parit 17A, Teluk Intan, 36000	+6056219859
+Sekolah Menengah Agama Maahad Al-Islah	22380	26429	52	83	0	Parit 17A, Teluk Intan, 36000	+6056219859
 冷甲阿姨粉档	55654	41138	2	83	1	No.6, Changkat Jong, 36700	+601121530248
 Kampung Atta Duri	52781	41591	64	82	0	Changkat Jong	
 Klinik Langkap Medicina	59613	41632	188	82	1	11 Lorong Intan 1, Changkat Jong, 36700	+60165210762
@@ -82,7 +82,7 @@ Klinik Hazlina	56354	36658	188	79	1	PT 2660, Jalan Kampar, Changkat Jong, 36700	
 Nasi Lemak Pandan Mie Qal	54715	41479	74	79	0	Jalan Besar, Changkat Jong, 36700	
 S.J.K. (C) Wah Keow Langkap	60273	38334	40	79	1	A129, Changkat Jong, 36700	+6056591276
 Kilang Besi Hiap Seng	53879	30681	124	78	1	PT 10626, JLN KAMPAR, 36700, Changkat Jong	+601158560649
-Klinik Desa Sungai Tukang Sidin	19637	52511	34	78	1	Sungai Tukang Sidin, Teluk Intan, 36000	+6056466424
+Klinik Desa Sungai Tukang Sidin	19637	52511	34	78	0	Sungai Tukang Sidin, Teluk Intan, 36000	+6056466424
 SK Dato' Yahya Subban	5888	2890	254	78	0	No. 1, Jalan Labu Kubong, 36600, Chenderong Balai, Perak	+6056511844
 Sekolah Jenis Kebangsaan Wah Keow	59209	40507	50	78	1	Lot 4987, Jalan, Changkat Jong, 36700	+6056591276
 99 Speedmart Taman Bakti	55165	1671	31	77	0	Taman Bakti, Langkap, 36700	
@@ -109,7 +109,7 @@ Musolla Al-Qamar	49403	40026	36	76	0	Jalan Besar, Changkat Jong, 36700	+60534949
 Sk Pekan Rabu	2859	27168	50	76	0	Parit 13A Sungai Manik, Teluk Intan, 36000	+6056232841
 Taman Sentosa	60637	37482	64	76	0	2, Lorong Sentosa 3, Changkat Jong, 36700	
 Top Image Hair Salon	57588	40353	111	76	1	PT 2865, Jalan, Taman Langkap, Changkat Jong, 36700	+60143190955
-Cuckoo Langkap	56587	40404	12	75	1	2191, Changkat Jong, 35400	+601158637646
+Cuckoo Langkap	56587	40404	12	75	0	2191, Changkat Jong, 35400	+601158637646
 Gx Audio Langkap	58021	37265	87	75	0	Jalan Kampar Changkat Jong, 36700	
 Dewan Badminton Skj(C) Wah Keow	59369	40177	265	74	0	Jalan Chui Chak, Changkat Jong, 36700	
 Hong Caring X-ccessories and Air Cond Service	52787	44144	150	74	0	Jalan Kampar - Changkat Jong, 1C Taman Indah, 36700	+60164216908
@@ -142,7 +142,7 @@ Chong Ning Hong Kong Roasted Delight	57611	40029	11	70	1	2872, Taman Langkap, Ch
 Coway Langkap	57452	36230	12	70	1	1 Lorong 1, Changkat Jong, 36700	+60179773779
 Kg Chikus Teluk Intan Perak	35555	40322	64	70	0	13 Lorong Jalak, Kuala Lumpur, 56100	
 Long Sheng Car Air Cond Audio Accessories	56337	34800	87	70	0	No. 4, Pt 2457, Jalan Kampar, Taman Emas, Perak, Changkat Jong, 36700	+60124614850
-Masjid Az-Zahir	2508	50727	36	70	1	Masjid Az-Zahir, Kampung Permatang, Parit 7B, Sungai Manik, 36000	
+Masjid Az-Zahir	2508	50727	36	70	0	Masjid Az-Zahir, Kampung Permatang, Parit 7B, Sungai Manik, 36000	
 Masjid Jamek Al-Makmur	51359	47797	36	70	0	Jalan Kampar - Changkat Jong, 36700	+60388864000
 Normah Homestay Taman Pelangi Langkap	53321	36519	1	70	1	238 Jalan Penlang 6E, Changkat Jong, 36700	+60134169456
 Tadika Star'ain Cahaya Kepimpinan	56684	42458	50	0	0	31 Lorong Sejahtera 2/1, Telok Kechai, 06600	+60166198130

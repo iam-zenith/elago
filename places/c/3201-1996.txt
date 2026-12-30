@@ -1,7 +1,7 @@
-A'moss Farmstay	49351	28488	1	99	1	Amoss Road, Hulu Telom, 39000	
+A'moss Farmstay	49351	28488	1	99	0	Amoss Road, Hulu Telom, 39000	
 Antique Cafe Cameron	37785	55059	121	99	1	7C-G, Jalan Besar, Tanah Rata, 39100	+60169608002
 Billion Cameron Highlands	38041	52920	245	99	0	LG 2, Presint 1, Cameron Centrum, Tanah Rata, 39100	
-Cactissert Cafe	62480	14930	28	99	1	1-01, PEONY SQUARE, Hulu Telom, 39100	+60129876010
+Cactissert Cafe	62480	14930	28	99	0	1-01, PEONY SQUARE, Hulu Telom, 39100	+60129876010
 Cactus View Restaurant	36374	53311	2	99	1	Pekan Lama, Tanah Rata, 39100	+60122618599
 Cameron Highlands Resort	30446	58088	1	99	0	By The Golf Course Cameron Highlands Golf Course Brinchang, Tanah Rata, 39000	+6054911100
 Cameron Square	52195	42906	92	99	0	Hulu Telom, 39000	+6054968808
@@ -10,7 +10,7 @@ Copthorne Hotel Cameron Highlands	52809	45177	1	99	1	Hulu Telom, 39100	+60549617
 Delicious and Happiness Kitchen	37153	53742	11	99	0	No.16, Bawah Jalan Angsana 1, Brinchang Point, 39100 Cameron Highlands, Tanah Rata	+60126353304
 Dian Yi Long Dim Sum Restaurant	37564	53539	11	99	1	B1-10-G, Brinchang Square, Jalan Besar, Tanah Rata, 39100	+6054914436
 Domino's Pizza	52559	42835	47	99	1	59, Brinchang, Hulu Telom, 39000	+601300888333
-Heahtitude	57133	12386	17	99	1	84, Hulu Telom, 39000	+60125972274
+Heahtitude	57133	12386	17	99	0	84, Hulu Telom, 39000	+60125972274
 Hotel Brynton	38155	52921	1	99	0	Cameron Centrum, A-G-8, Presint 1, Tanah Rata, 39100	+60167650788
 Hotel Casa De La Rosa	29940	60326	1	99	1	48, Jalan Circular, Tanah Rata, 39000	+6054911333
 Hotel Chua Gin	37776	54916	1	99	0	11, Main Road, Tanah Rata, 39100	+6054911801
@@ -47,7 +47,7 @@ The Smokehouse Hotel and Restaurant	30481	61042	1	99	0	By the Golf Course, Tanah
 Water Cress Valley	58681	42961	11	99	0	Lot UT/KF/F 160, 159, Batu 44, 39100, Jalan Besar, Cameron Highlands, 39000	+60125063252
 Westwood Highland	59854	6588	1	99	0	4B Jalan Batu 51 39010 Malaysia, Hulu Telom	+6054981611
 YG Park Sdn. Bhd.	60905	14214	101	99	1	MDCH96 YG Park, Jln Besar Kuala Terla, Hulu Telom, 39010	+60167167418
-荣得海鲜饭店	36954	54630	11	99	1	1 Jalan Pasar, Ipoh, 31350	+60123173138
+荣得海鲜饭店	36954	54630	11	99	0	1 Jalan Pasar, Ipoh, 31350	+60123173138
 18 Celsius Cafe	52821	44931	28	98	1	Copthorne Hotel Cameron Highlands, Hulu Telom, 39100	+6054961777
 Adam hotel	37694	56497	1	98	1	70, Jalan Pecah Batu, Brinchang, Tanah Rata, 39000	+6058310176
 Big Red Hotel	37426	54234	1	98	1	"Jalan Angsana 3, Brinchang Point NO 3A", Tanah Rata, 39100	
@@ -64,7 +64,7 @@ Hotel Jasmine	38176	55558	1	98	0	No 29, 32, Jalan Besar, Tanah Rata, 39100	+6054
 Implex Dental Cameron Highlands	57110	5192	35	98	1	2 Jalan Corina 5, Hulu Telom, 39010	+60164483152
 Jalan Aranda Nova The Square	52434	42861	64	98	0	813 Jalan Aranda Nova (8th Floor) The Square, Hulu Telom, 39100	+6054968806
 King Kong Steamboat & Western 金刚火锅西餐厅	37125	54071	2	98	1	LOT 15, GROUND FLOOR, JALAN ANGSANA 1, Brinchang Point, Tanah Rata, 39100	+60126126611
-Lavender Garden, Cameron Highlands	61599	14981	406	98	1	Taman Tringkap, Cameron Highlands, 39100	+6054961208
+Lavender Garden, Cameron Highlands	61599	14981	406	98	0	Taman Tringkap, Cameron Highlands, 39100	+6054961208
 Masjid Kayangan Brinchang, Cameron Highlands	37831	54110	36	98	0	Jalan Besar Brinchang, Tanah Rata, 39100	+60135602569
 McDonald's Cameron Highlands Drive-Thru	38821	51744	32	98	0	Lot Pt 3275, Mukim, Tanah Rata, 39000	+6054914107
 Mossy Forest	32790	30757	285	98	0	Gunung Brinchang, Hulu Telom, 39000	+60136741406
@@ -74,7 +74,7 @@ Natasya Resort Cameron Highlands	52377	44770	0	98	1	Lot 6, Entertainment Complex
 Nik Ikan Bakar & Tomyam	37652	54581	16	98	0	No 1 Medan Selera Masjid Kayangan Brinchang, Tanah Rata, 39100	+601119159159
 Restoran Highlands Tomyam	36567	54291	2	98	1	JALAN PEKAN LAMA, Tanah Rata, 39100	+60146887407
 Royal Berry Strawberry Park & Cafe	54311	41477	28	98	0	Hulu Telom, 39000	+60193184241
-Selvaraju Trading Sdn Bhd	56963	12341	262	98	1	2004, 59, Hulu Telom, 39000	+6054981422
+Selvaraju Trading Sdn Bhd	56963	12341	262	98	0	2004, 59, Hulu Telom, 39000	+6054981422
 Sunlight Suite	29673	54394	1	98	1	No 46 & A47,, Jalan Kamunting, Tanah Rata, 39000	+60164078998
 Taman Eko Rimba Sungai Pauh	34747	63700	375	98	1	Tanah Rata, 39000	+6054911384
 Wan Alyasa Hotel	37592	53513	1	98	1	8, Jalan Gunung Brincang, Tanah Rata, 39100	+6054914578
@@ -99,7 +99,7 @@ Puku Cafe	51563	46293	28	97	1	Hulu Telom, 39000	+60189451594
 Restoran Naimah	37056	54417	16	97	0	Tanah Rata, 39000	+60166500406
 Restoran Yao Yat	51933	44814	11	97	1	Lot PT2131, Hulu Telom, 39100	+60107656878
 Star Regency Hotel Apartment	37825	53835	1	97	0	MDCH 39, Jalan Besar, Tanah Rata, 39100	+60350378296
-The Retreat	53219	42632	1	97	1	Fairy Retreat, 16 Jalan Koperasi 12, Ipoh, 31400	+6054968805
+The Retreat	53219	42632	1	0	0	Fairy Retreat, 16 Jalan Koperasi 12, Ipoh, 31400	+6054968805
 小霸王火锅烧烤	37097	54104	2	97	1	Lot 13A, 1st Floor Jalan Angsana 2, Brinchang Point, Tanah Rata, 39100	+60126126611
 金马仑	38769	54406	186	97	1	HONG KONG APARTMENT CROWN IMPERIAL COURT, Tanah Rata, 39000	+60164117363
 黑龙小栈 Restaurant Lee Hon Long	57292	6144	11	97	1	Jalan Cassia 3A, Hulu Telom, 39010	+60102218851
@@ -120,7 +120,7 @@ Pasar Malam Cameron Highlands	26453	58408	196	96	1	12, Jalan Golden Hills 1, Tan
 Raju's Hill Strawberry Farm	51222	45052	101	96	1	129 59, Jalan Tapah, Hulu Telom, 39000	+60195753867
 Restoran Tasty 食滋味	37825	53684	2	96	1	MDCH 20, gerai hadapan hotel star regency, jalan besar brinchang, Tanah Rata, 39100	+60124608080
 Smurf Inn Homestay	31362	56834	1	96	1	Smurf Inn home stay No : 8, Jalan Sultan Abu Bakar, Tanah Rata, 39000	+6054911880
-Sri Subramaniar Temple	57167	12772	264	96	1	Kuala Terla, Hulu Telom, 39000	
+Sri Subramaniar Temple	57167	12772	264	96	0	Kuala Terla, Hulu Telom, 39000	
 The Pines Hotel	57497	6404	1	96	1	3A, 8, Jalan Cassia, Hulu Telom, 39010	+6054988777
 Tom & Berry Bakery Cafe	57878	4903	28	96	1	Jalan PPC4, Hulu Telom, 39010	+60164213886
 Wan Wan Aroy Thai Food 旺旺来泰国餐	37131	55104	3	96	1	Wan Wan Aroy Thai Food \n\nMDCH 5 , BANDAR BARU BRINCHANG, Tanah Rata, 39000	+60165555752
@@ -180,7 +180,7 @@ The Bayu Golden Hills	24308	59438	375	93	1	Lot 33-A, Jalan Golden Hills 8, Tanah
 Walk-Up To SIAR	52087	42560	39	93	0	Shop 43-3 & 45-3 Palas Horizon Business Centre, Lorong Palas Horizon 2/3, Kea Farm, Brinchang, Hulu Telom, 39100	+601125187086
 Agro Market Cameron Highlands	43445	51367	298	92	0	PT 3440, JALAN BRINCHANG, SUNGAI BURUNG,BRINCHANG, Tanah Rata, 39100	+60165045029
 Bukit Lowick Bungalow	32793	62451	64	92	0	29A, Bukit Lowick Bungalow, Tanah Rata, 39000	
-Cameron Highland Malaysia	52605	44953	8	92	1	Cameron Highland Malaysia, Tanah Rata, 43300	+60143245590
+Cameron Highland Malaysia	52605	44953	8	92	0	Cameron Highland Malaysia, Tanah Rata, 43300	+60143245590
 Hola Campsite	25065	60337	375	92	1	Lot 28A, Taman Cameron Golden Hills, Tanah Rata, 39000	+60123844299
 Ivy Hotel	36721	56938	1	92	1	no,171, Jalan Kuari, Tanah Rata, 39000	+6054912277
 KHM Strawberries & Jam	31123	64726	28	92	0	No 9, Kampung Taman Sedia, Tanah Rata, 39000	+60124166085
@@ -201,7 +201,7 @@ Cameron Highlands Apartment 413	38763	54278	1	91	1	Tanah Rata	+60195088280
 Emerald Inn	37806	54851	1	91	0	Tanah Rata, 39000	+60193357798
 Holiday's park	52610	42675	271	91	1	Hulu Telom	+6054968806
 Hotel Titiwangsa Restaurant	36346	56780	2	91	0	Tanah Rata	+6054901188
-Kyk Florist Sdn Bhd	59750	4901	360	91	1	Hulu Telom, 39000	+601135187797
+Kyk Florist Sdn Bhd	59750	4901	360	91	0	Hulu Telom, 39000	+601135187797
 Orchid Homestay	32088	64682	70	91	0	NO 25, Tanah Rata, 39000	+60136358322
 PCR14 Steamboat Grill & Cheese	38092	52931	226	91	0	40 Jalan Besar, Tanah Rata, 39100	+60175547724
 The Garden Homestay Cameron Highlands	26174	58199	70	91	1	Golden Hills, Tanah Rata, Cameron Highlands, Pahang, Malaysia, 39000	+60166636048
@@ -213,7 +213,7 @@ BOH Sungai Palas Tea Garden	57924	37220	242	90	0	Sungei Palas Garden, 39100 Brin
 Balai Bomba dan Penyelamat Cameron Highlands	37984	54513	243	90	0	Tanah Rata	
 Cameron Golden Hill Apartment	26191	58937	70	90	1	Tanah Rata	+60193861218
 Comfy Sofy 21	25719	58570	70	90	1	Cameron Golden Hill, 21, 15, Jln Golden Hills 7, Tanah Rata, 39000	+60129338046
-Coway Cameron Highlands - Authorised Agent Nisa	32090	65054	12	90	0	27 Jalan Taman Sedia, Tanah Rata, 39000	+60175693266
+Coway Cameron Highlands - Authorised Agent Nisa	32090	65054	12	0	0	27 Jalan Taman Sedia, Tanah Rata, 39000	+60175693266
 Desa Anthurium M5 and M7	36130	56992	314	90	1	9 Jalan Tapah-Cameron Highlands, Tanah Rata, 39100	+60193594423
 Highland Pharmacy	37057	55154	572	90	1	MDCH 5 Bandar Baru, Tanah Rata, 39100	+6054915118
 Hotel Tudor Home Inn	37046	54355	1	90	0	15A & 15.B, JALAN ANGGASANA 03,BRINCHANG POINT,BRINCHANG, Tanah Rata, 39100	+6054901353
@@ -231,7 +231,7 @@ Gurdwara Sahib Brinchang	36447	55555	456	89	0	Tanah Rata, 39000	+6054914759
 Hotel Sentosa	38285	55011	1	89	0	38, Jalan Besar, Tanah Rata, 39100	+6054915492
 Imperial MediClinic	57411	5010	159	89	1	No 37,Jalan PPC 2 Pusat Perniagaan Corina, Hulu Telom, 39010	+6054981105
 Kea Farm 2号档 Cameron Highlands	51336	44411	11	89	1	No.2, gerai makan MDCH, jalan besar kea farm, 39100 kea farm, Cameron highlands, pahang, Hulu Telom	+60196993618
-Kids Ocean	38456	52411	72	89	1	B-1-28 & B-1, CAMERON CENTRUM, 29, PRESINT 1, Tanah Rata, 39200	+601110086223
+Kids Ocean	38456	52411	72	89	0	B-1-28 & B-1, CAMERON CENTRUM, 29, PRESINT 1, Tanah Rata, 39200	+601110086223
 Klinik Pergigian Oral Care Cameron Highlands	52644	42832	35	89	1	Lot F38-39, Cameron Square, Jalan Aranda Nova, Hulu Telom, 39100	
 Maybank Kg. Raja Cameron	58003	5380	178	89	0	Taman Desa Corina, 13, Jalan Corina 2, Hulu Telom, 33010	+6054982012
 Montana Hermosa Homestay Cameron Highlands 716 - Apartment	51063	41213	70	89	1	Hulu Telom	+601129012807
@@ -258,7 +258,7 @@ Taman Desa Corina	58612	5528	64	88	0	Persiaran Desa Corina, Hulu Telom, 39000
 Titiwangsa tours & travel Cameron Highlands	36238	56818	8	88	1	40 Jalan Besar, Tanah Rata, 39100	+601111668811
 Xuanmuse Makeupartist	37683	54664	11	88	1	Hulu Telom	+601170193788
 Cactus Valley	36287	52973	27	87	0	Pekan Lama, Tanah Rata, 39100	+6054915640
-Cameron Highlands Fitness Centre	57844	6263	49	87	1	Hulu Telom, 39000	+60124945303
+Cameron Highlands Fitness Centre	57844	6263	49	87	0	Hulu Telom, 39000	+60124945303
 Jade Vine Cafe	53322	43404	28	87	1	74, Green Cow, Kea Farm, Brinchang, Tanah Rata, 38100	+60136032917
 Khayla Steamboat	31374	64837	2	87	1	Tmn Sedia, Tanah Rata, 39000	+60147534723
 Klinik Liau & Cheam by Dr. Yu	37290	54181	295	87	0	16A, JALAN ANGSANA BRINCHANG, Tanah Rata, 39100	+60162502173
@@ -305,7 +305,7 @@ Holiday Accommodation Cameron Highlands	52104	44962	1	84	1	25, Wing, Hulu Telom,
 Medan Selera Brinchang	36920	55440	121	84	1	M4, Gerai, Liang Xing 亮星小食店, Medan Selera, Tanah Rata, 39100	+60178738669
 Multicrops Central Market	40862	52837	73	84	0	Tanah Rata, 39000	+6093160051
 OMF Bungalow	32774	54344	39	84	0	Jalan Sultan Abu Bakar, Tanah Rata, 39000	
-Pek Ong And Sons Nurseries	54414	401	72	84	1	Unnamed Road, Hulu Telom, 39000	+6054982008
+Pek Ong And Sons Nurseries	54414	401	72	84	0	Unnamed Road, Hulu Telom, 39000	+6054982008
 Ts Agriculture Products Sdn Bhd	57275	4825	55	84	1	Pusat Perdagangan Corina, 30, Jalan PPC3, Hulu Telom, 39010	+6054981561
 Arked Peladang	41005	52813	101	83	0	Tanah Rata	
 Bunga Raya Chalet	30708	64282	291	83	1	46 Jalan Taman Sedia, Tanah Rata, 39000	+60125380253
@@ -316,12 +316,12 @@ Good Times Homestay	26020	58102	70	83	1	Jln Golden Hills 7, Tanah Rata, 39000	+6
 Hilltop Bungalow	26686	59871	1	83	0	No 12, Tanah Rata, 39000	
 Kurt Cubic Cafe	52593	42775	2	83	1	Lot 20, Outdoor Theme Park, Hulu Telom, 39100	+601112951868
 M & Z Homestay	31794	65074	6	83	0	17 Kampung Taman Sedia, Tanah Rata, 39000	+60135241077
-Masjid Kuala Boh, Cameron Highlands	65513	27933	36	83	1	Mukim Ulu Telom, Tanah Rata, 39200	
+Masjid Kuala Boh, Cameron Highlands	65513	27933	36	83	0	Mukim Ulu Telom, Tanah Rata, 39200	
 Palas Horizon Residence	52030	42167	17	83	1	Horizon, Jln Palas, Hulu Telom, 39000	+60199151799
 Pasar Tani Brinchang	38883	52601	252	83	1	Tanah Rata, 39100	
 Restoran Nolina Food	53890	41349	2	83	0	LOT 89 RESTAURANT NOLINA FOOD, Hulu Telom, 39100	+60199599954
 TURKISH COFFEE Cameron Highland	42433	52713	10	83	1	Cameron Centrum Boulevard, Tanah Rata, 39100	+60107162526
-Ye Olde Smokehouse	30548	61187	1	83	1	Tanah Rata Resort Sdn Bhd, 62 Persiaran Greenhill, Ipoh, 30300	+6054911215
+Ye Olde Smokehouse	30548	61187	1	83	0	Tanah Rata Resort Sdn Bhd, 62 Persiaran Greenhill, Ipoh, 30300	+6054911215
 点一笼点心店	37535	53534	2	83	1	16, 59, Tanah Rata, 39000	+60127209994
 BBL Bandar Baru Lojing Agro Industrial Park	58129	5044	77	82	1	3 Jalan Corina 3, Hulu Telom, 39010	
 Barrington Square Apartment - Deluxe Apartment	25946	58069	70	82	1	Tanah Rata	+60126581283
@@ -342,7 +342,7 @@ IPD Cameron Highlands, Pahang.	38951	52553	48	81	0	Tanah Rata
 Pasar Cameron Highlands	50972	46987	235	81	1	Jalan Besar, Hulu Telom	
 Pasar Tani Brinchang	31334	56780	252	81	0	Tanah Rata, 39100	
 Restoran Gading GGE	31994	65092	2	81	1	17, Jalan Lencung Jelantik, Tanah Rata, 39000	+60182124243
-ATV Cameron Highlands	58220	13873	109	80	1	Cameron Valley tea plantation, Kuala Terla, Hulu Telom, 39200	+60135342002
+ATV Cameron Highlands	58220	13873	109	80	0	Cameron Valley tea plantation, Kuala Terla, Hulu Telom, 39200	+60135342002
 Andy Golden Hills Holiday Apartment	25770	57967	17	80	1	Tanah Rata, 39000	+60193803492
 Balai Polis Brinchang	38713	53393	48	80	1	Jalan Besar, Tanah Rata	+6054911222
 Cameron Highlands	734	27158	7	80	0	Cameron Highlands,Malaysia, Pahang Tua	
@@ -352,7 +352,7 @@ Kg Raja Chinese Temple	54419	228	232	80	1	Hulu Telom
 Mah Meri Art Gallery	29502	59639	46	80	1	No 29 & 30, 1st Floor, Main Road, Tanah Rata, 39000	+60162038601
 McCafé	39321	51943	10	80	0	Lot Pt 3275, Mukim Tanah Rata, 39000, Daerah Cameron Highlands, Pahang Darul Makmur.	
 PIZZA HUT DELIVERY CAMERON HIGHLANDS	38479	52496	47	80	0	No 13, Cameron Centrum, 39100 Brinchang, Cameron Highlands, Pahang	
-Peony Apartment	62526	14891	1	80	1	peony square, Hulu Telom, 39000	+60128661393
+Peony Apartment	62526	14891	1	80	0	peony square, Hulu Telom, 39000	+60128661393
 Skechers Cameron Centrum	38525	52668	289	80	1	F9WQ+2R, Brinchang, 39000	
 Smoke House Cameron Highlands	30515	61175	1	80	1	Tanah Rata	
 Stesen Pemantauan Radionuklid RN42	24923	60777	133	80	1	Tanah Rata	
@@ -492,8 +492,8 @@ Hotel Planters Cameron	38053	55232	1	76	1	40 Jalan Besar, Tanah Rata, 39100	+605
 Meiko Strawberry Souvenir Shop	38132	55291	73	76	1	75, Batu 43, Green Cow, 39100 Cameron Highlands, Tanah Rata	+60126937629
 Num Song Holiday Apartments	36141	56924	1	76	0	40 Main Road , Tanah Rata, 39000	
 Opah Strawberries & Jams (Cameron Highlands)	32688	65262	2	76	0	No 30 Kampung Taman Sedia, Tanah Rata, 39000	+6054915194
-Pasar malam tanah rata	26220	58295	147	76	1	Tanah Rata Resort Sdn Bhd, 62 Persiaran Greenhill, Ipoh, 30300	
-Pasar malam tanah rata	38206	53862	147	76	1	Tanah Rata Resort Sdn Bhd, 62 Persiaran Greenhill, Ipoh, 30300	
+Pasar malam tanah rata	26220	58295	147	76	0	Tanah Rata Resort Sdn Bhd, 62 Persiaran Greenhill, Ipoh, 30300	
+Pasar malam tanah rata	38206	53862	147	76	0	Tanah Rata Resort Sdn Bhd, 62 Persiaran Greenhill, Ipoh, 30300	
 SomerHomes	25890	58927	77	76	1	2, Jalan Golden Hills 9, Tanah Rata, 39000	+60182039487
 The Hidden Gems'ite	34901	53798	375	76	1	Jalan Kemunting, Brinchang, Tanah Rata, 39000	+60127168913
 Bukit Brinchang, Cameron Highlands	42433	32124	64	75	0	Cameron Highlands	

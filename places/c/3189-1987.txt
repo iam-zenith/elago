@@ -79,7 +79,7 @@ LBS Music World	5694	15196	457	99	1	10-H, Jalan Rumbia, Bayan Lepas, 11900	+6017
 La Val Beauty Center	18153	12419	23	99	1	H-2A, 1, Lorong Bayan Indah 2, Bayan Lepas, 11900	+60164090251
 Levi's	17202	15085	239	99	1	1F, 100-103, Queensbay Mall, 100, Persiaran Bayan Indah, Bayan Lepas, 11900	+6046180553
 Lim & Nyu Dental Surgery	17891	14292	35	99	1	31, Persiaran Bayan Indah, Bayan Lepas, 11900	+601136586188
-Lovisa	17584	14285	228	99	1	100 GF, 64, Persiaran Bayan Indah, Bayan Lepas, 14300	+60392121435
+Lovisa	17584	14285	228	99	0	100 GF, 64, Persiaran Bayan Indah, Bayan Lepas, 14300	+60392121435
 MAC Cosmetics	18050	16006	96	99	1	Lot GF-87, 100, Persiaran Bayan Lepas, 11900	+6046180071
 Maybank	7065	15567	328	99	0	1-1-28 i-Avenue, Medan Kampung Relau 1, Bayan Lepas, 11900	+6046410052
 McDonald's	5660	14905	203	99	0	3A-G-19, Kompleks Bukit Jambul, Jalan Rumbia, Bayan Lepas, 11900	+6046116041
@@ -204,11 +204,11 @@ Bj Court Condominium	6573	14720	6	98	1	Jalan Rumbia, Bayan Lepas, 11900	+6012535
 Blok5 Food Drink	3117	27007	2	98	1	Blok5, Bayan Lepas, 11900	+60172666325
 Boat Noodle	17522	14268	3	98	1	3F-19B, 100, Persiaran Bayan Indah, Bayan Lepas, 11900	+601126019755
 Brands Outlet Queensbay Mall	17965	15868	239	98	0	First Floor, Lot 1F-81 & 1F-82, No.100, Persiaran Bayan Indah, Bayan Lepas, 11900	+6046431879
-Bsn	11195	11649	178	98	1	Jalan Ilmu, Universiti Sains, Bayan Lepas, 11600	+6048669976
+Bsn	11195	11649	178	98	0	Jalan Ilmu, Universiti Sains, Bayan Lepas, 11600	+6048669976
 CIMB Bank	17066	14976	178	98	1	Queensbay Mall, LG 9 & 10, Lower Ground Floor, 100, Persiaran Bayan Indah, Bayan Lepas, 11900	+60362047788
 CanRidge	14921	11080	287	98	1	7, Persiaran Pantai Jerjak 6, Bayan Lepas, 11900	+60189437922
 Capital O 91118 Chalet Seri Idaman	5051	55634	1	98	1	Jalan Teluk tempoyak, Batu Maung Penang, Penang-Island	
-Caren不好不介绍	17157	6342	395	98	1	6 Jalan Perda Selatan, Bukit Mertajam, 14000	+60124731699
+Caren不好不介绍	17157	6342	395	98	0	6 Jalan Perda Selatan, Bukit Mertajam, 14000	+60124731699
 Caren不好不介绍	14039	6899	395	98	0	6 Jalan Perda Selatan, Bukit Mertajam, 14000	+60124731699
 Century Bay Private Residence	16452	6467	1	98	1	No.5, Lintang Pantai Jerjak, Gelugor, 11700	+60164163515
 Cheng Choo Tze	1342	54304	145	98	1	67, Block K, Mukim 12, Jalan, Batu Maung Hwy, 11960	
@@ -283,7 +283,7 @@ QuayWest Residence	20735	7924	6	98	0	Persiaran Bayan Indah, Gelugor, 11900	+6045
 Queens Hall	17413	15424	147	98	1	100, Persiaran Bayan Baru, Bayan Lepas, 11900	+6046468888
 RHB Bank Berhad	2969	25599	512	98	1	No. 42A, B, C, Jalan Tengah, Bayan Lepas, 11950	+6046421880
 Radzidah Hokkien Mee	5012	14766	16	98	1	Bayan Lepas, 11900	+60175777089
-Robataya Izakaya	17522	13937	164	98	1	2F-02, 100, Persiaran Bayan Indah, Bayan Lepas, 14300	+601111740577
+Robataya Izakaya	17522	13937	164	98	0	2F-02, 100, Persiaran Bayan Indah, Bayan Lepas, 14300	+601111740577
 S.K. Seri Permai	407	25672	40	98	0	Jalan Tengah, Bayan Lepas, 11900	+6046433009
 San Francisco Coffee	17243	14356	28	98	1	1F-153/153A, 100, Persiaran Bayan Indah, Bayan Lepas, 11900	+6042401133
 Seong Optometrist Sdn. Bhd	13442	819	327	98	1	559 Jalan Sungai Dua, Gelugor, 11700	+6046564885
@@ -358,7 +358,7 @@ Genki Ramen	773	18179	164	97	1	NO. 1-1-3A, One Sky Penang, Tingkat Mahsuri 2, Ba
 Honda Impian X	4898	20354	268	97	1	10, Jalan Mahsuri, Bayan Lepas, 11950	+60164554885
 Idealite	17567	14209	184	97	1	Queensbay Mall, Bayan Lepas, 11900	+6046431228
 Idrus Ikan Bakar	20969	68	226	97	0	Idrus Ikan Bakar Depan Polis Marin, 3, Lebuh Raya Sungai Nibong, Gelugor, 11700	+60124528858
-Ilaollao Queensbay	17635	15082	167	97	1	Queensbay Mall, Bayan Lepas, 14300	+60361439892
+Ilaollao Queensbay	17635	15082	167	97	0	Queensbay Mall, Bayan Lepas, 14300	+60361439892
 Ina Mee Sotong	1723	21189	74	97	1	Bayan Lepas, 11900	+60125711584
 Infinity Chiropractic and Physiotherapy Centre	11053	13554	550	97	1	1-1-15, The Sun, Tingkat Bukit Kecil 3, Bayan Lepas, 11900	+60127978818
 Info Trek - Penang	17197	16161	596	97	1	Heyu Queensbay Mall, 1 Medan Bayan Indah, Bayan Lepas, 11900	+6046468488
@@ -428,7 +428,7 @@ BJ Bakery House (WhatsApp Preorder)	7498	13952	68	96	1	35, Lorong Relau 1, Bayan
 BP Healthcare	8106	15796	525	96	1	Ideal Avenue 1-1-1 Medan Kampung Relau 1, Jalan Tun Dr Awang, Bayan Lepas, 11900	+6046410803
 Blue Orchid Pantai Seagate	12089	31014	95	96	0	Bayan Lepas, 11900	+60194949444
 Bread History	17794	16010	68	96	0	Lot 3F-05(01, 100, Persiaran Bayan Indah, Bayan Lepas, 11900	+6046887170
-Caren不好不介绍	15081	9596	395	96	1	6 Jalan Perda Timur, Bukit Mertajam, 14000	+60124731699
+Caren不好不介绍	15081	9596	395	96	0	6 Jalan Perda Timur, Bukit Mertajam, 14000	+60124731699
 Chian Soon Tyre Battery	7440	12378	104	96	1	20 - 22, Lebuh Nipah 5, Bayan Lepas, 11900	+6046463150
 Chimac Station	19627	16069	177	96	1	SU-G-18, Queens Commercial Q1, 11900, Bayan Lepas	+60147412671
 Corner 21	9921	9410	11	96	1	21, Jalan Nipah, Bayan Lepas, 11900	+60124758022
@@ -474,7 +474,7 @@ Masjid Umar Abdul Aziz	347	54153	36	96	0	Jalan Batu Maung, 11960
 Mini-Circuits Technologies 明凱科技	6280	44415	72	96	1	18 Medan Bayan Lepas, 11900	+6046462828
 Nail World Queensbay Mall	17390	14922	214	96	0	2F-37, Persiaran Bayan Indah, Bayan Lepas, 11900	+6046423482
 Nibong Cafe & Restaurant	13562	8698	2	96	1	1A, Jalan Aziz Ibrahim, Bayan Lepas, 11900	+60143479159
-Ogawa	17533	14585	135	96	1	LG 125-126, Persiaran Bayan Indah, Bayan Lepas, 10000	+6042401186
+Ogawa	17533	14585	135	96	0	LG 125-126, Persiaran Bayan Indah, Bayan Lepas, 10000	+6042401186
 Padini	17959	15909	239	96	1	Lot GF-62, Ground Floor, 100, Persiaran Bayan Indah, Bayan Lepas, 11900	+6046438996
 Pen Mutiara Hotel and Restaurant	4693	50861	429	96	0	Batu Maung	
 Poh Kong	17413	14568	228	96	1	Queensbay Mall Lot Gf 119 & Gf 120, Persiaran Bayan Indah, Bayan Lepas, 11900	+6046411560
@@ -487,11 +487,11 @@ Seagate Global Business Services	2435	20960	380	96	1	1-16-7, Suntech@Cybercity L
 Shell Out & Tomyam Seafood	1957	28856	95	96	1	12 Jalan Mahsuri, Bayan Lepas, 11950	+60174131565
 SmileBay Dental Surgery	17498	11685	35	96	1	A-16, 2, Lorong Bayan Indah 4, Bayan Lepas, 11900	+60124381321
 St. Jude Medical	10843	32750	88	96	1	Plot 102, Bayan Lepas, 11900	+6017149742900
-Sukhothai Thai Food	17516	15609	3	96	1	100, Persiaran Bayan Indah, Bayan Lepas, 14300	
+Sukhothai Thai Food	17516	15609	3	96	0	100, Persiaran Bayan Indah, Bayan Lepas, 14300	
 Sunny Ville Condominium - Block B	17931	1182	6	96	0	Lobby, 1, Block B, Jalan Batu Uban, Gelugor, 11700	+60164132060
 Sunshine Retail Penang	2639	20722	92	96	0	1 Lintang Bayan Lepas 1, 11900	+6046411111
 Super Sonic Motor Enterprise	10877	12258	268	96	1	767, Jalan Sultan Azlan Shah, Bayan Lepas, 11900	+60124891236
-Sushi Tei	17589	13970	175	96	1	Plaza Gurney 170-06-01 Persiaran Gurney, Bayan Lepas, 10250	+6042261486
+Sushi Tei	17589	13970	175	96	0	Plaza Gurney 170-06-01 Persiaran Gurney, Bayan Lepas, 10250	+6042261486
 Sweet Soup House	1057	18865	229	96	1	1-1-11A, Tingkat Mahsuri 5, Bayan Lepas, 11950	
 Taman Pekaka Playground	8123	2068	64	96	0	Jalan Pekaka 1, Gelugor, 11700	
 Taste Delight Cafe 味锦	7554	9237	28	96	1	Block 6-G-23 Tingkat Nipah, Lorong Nipah 4, Bayan Lepas, 11900	+60142598218
@@ -513,7 +513,7 @@ Affin Bank Berhad	2178	24731	237	95	1	No. 124 & 126, Jalan Mayang Pasir, Bayan L
 Apartment Halaman Kenanga	7299	6709	6	95	0	Lengkok Nipah 3, Gelugor, 11700	+6046434685
 Ayam Gepuk Original	12538	953	2	95	1	723-A-G Business Park, Gelugor, 11700	+60194653784
 Bask Bear Coffee	12520	962	10	95	1	723 B-G, Vanda Business Park, Jalan Sungai Dua, Gelugor, 11700	+60184082415
-Bata	7662	15424	289	95	1	LOT 16H-G FARLIM BUSINESS CTR BANDAR BARU AYER ITAM, PENANG, 11500	
+Bata	7662	15424	289	95	0	LOT 16H-G FARLIM BUSINESS CTR BANDAR BARU AYER ITAM, PENANG, 11500	
 Bayan Lepas Elite Education Tuition Childcare 精英教育 补习&托育 槟城峇六拜 HQ总行	11178	11886	433	95	1	751A,Jalan Sultan Azlan Shah, Taman Sri Nibong, Penang, Bayan Lepas, 11900	+60124277100
 Bayu Shellout & Ikan Bakar	7730	45099	95	95	1	Bayan Lepas, 11900	+601113083706
 BelloHair Bukit jambul	6326	15136	224	95	1	Jalan Rumbia, Bayan Lepas, 11900	+60128483988
@@ -565,7 +565,7 @@ Medilodge Nursing Home	3089	28512	314	95	1	149 Jalan Sultan Azlan Shah, Bayan Le
 Mr and Mrs Fruit	7492	15185	116	95	1	1-01-42, ideal Avenue, Medan Kampung Relau 1, 11900 Bayan Lepas, Penang	+60125660329
 Muzium Perang Batu Maung	3879	54029	112	95	1	Batu Maung	
 NL Vape Bayan Baru	2406	20127	286	95	1	36,1St Floor,Jalan Mahsuri Bandar Bayan Baru Bayan Lepas, 11900	+601136551869
-NS Nasi Kandar QueensBay	17401	13288	60	95	1	90-G, Persiaran Bayan Indah, Bayan Lepas, 14300	+6044100505
+NS Nasi Kandar QueensBay	17401	13288	60	95	0	90-G, Persiaran Bayan Indah, Bayan Lepas, 14300	+6044100505
 Nasi Kandar Pelita	11986	1121	2	95	0	Gelugor, 11700	+6046564602
 Nasi Lemak Sambal Lesung	1962	20589	2	95	1	66, Jalan Mayang Pasir 1, Bayan Lepas, 11950	+60124954399
 OYO D Pearl Hotel	13471	8523	1	95	1	572, Jalan Sultan Azlan Shah, Bayan Lepas, 11900	+60104011393
@@ -579,7 +579,7 @@ RHB Bank Bayan Point	8521	15698	178	95	0	15-G-5 & 15-G-6, Bayan Point, Medan Kam
 RHB Group	5728	14878	355	95	1	15 Medan Kampung Relau, Bayan Lepas, 11900	+60392068118
 Runnymede Group of Companies Gallery	15774	2524	77	95	1	554, Jalan Sultan Azlan Shah, Gelugor, 11700	+6046598899
 SMK Sungai Nibong	9067	14082	102	95	1	Lebuh Nipah 2, Bayan Lepas, 11900	+6046463206
-Sanmina SCI	6838	42625	211	95	1	CARI SENDIRI, Bayan Lepas, 13600	+60162674636
+Sanmina SCI	6838	42625	211	95	0	CARI SENDIRI, Bayan Lepas, 13600	+60162674636
 SenQ Digital Station	17498	14410	259	95	1	Queensbay Mall, Lot 2F-07, Second Floor, No. 100, Persiaran Bayan Indah, Bayan Lepas, 11900	+6046411052
 Suatantra Buddhist Association	8374	6488	145	95	1	23, Lengkok Nipah 2, Bayan Lepas, 11900	+60124085102
 Sungai Nibong Express Bus Terminal	12828	7816	388	95	1	Jalan Sultan Azlan Shah, Kampung Dua Bukit, Gelugor, 11900	+6046592099
@@ -661,7 +661,7 @@ Sunshine Square	2931	20722	4	94	0	Jalan Mayang Pasir, Bayan Lepas, 11900
 Supercut	17578	15149	111	94	1	Queensbay Mall, Lot 2F-88- South Zone, No, 100, Persiaran Bayan Indah, Bayan Lepas, 11900	+601111486038
 Surau Al-Ubudiah Bukit Gedung	711	27332	36	94	1	11900 Jalan Mayang Pasir, Bayan Lepas	
 Sweet-i	11445	1702	11	94	1	No 727F, Jalan Sungai Dua, Gelugor, 11700	+60124853627
-Swez Brasserie	17436	12761	429	94	1	1, Sorok Bayan Indah, Bayan Lepas, 14300	+6046121111
+Swez Brasserie	17436	12761	429	94	0	1, Sorok Bayan Indah, Bayan Lepas, 14300	+6046121111
 TNB Bayan Baru	1803	20493	437	94	1	Off jalan mahsuri, Bayan Lepas, 11950	
 Ta-jai Thai Food	11441	2663	3	94	0	21, Lintang Merak, Gelugor, 11700	+60164690305
 Tadika Jaya Gemilang	14517	7564	106	94	1	14, Jalan Pantai Jerjak 7, Bayan Lepas, 11900	+6046552658
@@ -675,7 +675,7 @@ U-Freight Sdn Bhd	4755	47592	72	94	1	98 Solok Bayan Lepas, 11900
 Wendy Hair Zone	2150	20218	111	94	1	60, Jalan Mahsuri, Bayan Lepas, 11950	+60165515543
 Western digital PN1	7611	23243	236	94	1	Lintang Kampung Jawa, Bayan Lepas, 11900	+60197650477
 Yi Liang Cafe	13903	2693	2	94	1	481-B MK13, Lorong Sungai Dua, Gelugor, 11700	+60164601113
-六鼎轩	17624	13818	11	94	1	Queensbay mall, Bayan Lepas, 11600	
+六鼎轩	17624	13818	11	94	0	Queensbay mall, Bayan Lepas, 11600	
 檀香寺	2343	27722	27	94	1	132, Jalan Sultan Azlan Shah, 11900 Bayan Lepas,  Penang, Malaysia.	+6046414822
 A Dental	10490	16552	35	93	1	303-1-29, Krystal Point, Jalan Sultan Azlan Shah, Bayan Lepas, 11900	+60168883490
 Amazonian Fitness	8061	15295	49	93	1	17-1-32, 17-2-32, Bayan Point, Medan Kampung Relau, Bayan Lepas, 11900	+60103757146
@@ -683,7 +683,7 @@ Astaka Bukit Gedung	294	28133	147	93	0	Persiaran Mayang Pasir 5, Bayan Lepas, 11
 Awe Nasi Ayam Budu	5603	16751	44	93	1	no 10 (u-1, Belakang, Solok Mahsuri 2, Bayan Lepas, 11950	+60125849670
 Be The Fringe Hair Salon	6371	14639	224	93	1	6 Jalan Rumbia, Bayan Lepas, 11900	+60174585268
 Berkat Dkm. Cafe	2087	24880	409	93	1	128, Jalan Mayang Pasir, Bayan Lepas, 11950	+601162208934
-BlueSea Phone Hub	13790	9444	11	93	1	18 Lorong Pauh Jaya 2/3, Permatang Pauh, 13500	+60109491028
+BlueSea Phone Hub	13790	9444	11	0	0	18 Lorong Pauh Jaya 2/3, Permatang Pauh, 13500	+60109491028
 Busan Chicken	17527	15237	177	93	1	3F-41, Level 3, 100, Persiaran Bayan Indah, Bayan Lepas, 11900	+60142401175
 Carezone Beauty Sunny Point	18016	284	23	93	0	8-G-3, Sunny Point Complex, Jalan Batu Uban, Gelugor, 11700	+60194219800
 Carleur	15064	5173	45	93	1	558E, Jalan Batu Uban, Gelugor, 11700	+60125115781
@@ -705,7 +705,7 @@ Juara Mart	2315	24080	31	93	1	98-G, Jalan Mayang Pasir, Bayan Lepas, 11950	+6046
 KATOLEC Malaysia Sdn. Bhd	11846	21239	72	93	1	117 Jalan Kampung Jawa, Bayan Lepas, 11900	+6046432826
 Kedai Kakak Bising	3327	23171	16	93	1	72, Medan Mayang Pasir, Bayan Lepas, 11900	+60105360976
 Klinik Kesihatan Sungai Dua	10535	6880	34	93	0	Sungai Dua, Gelugor	+6046422201
-Komtar Level 65 (Helipad)	15393	21710	324	93	1	Jalan Penang, Bayan Lepas, 10000	
+Komtar Level 65 (Helipad)	15393	21710	324	93	0	Jalan Penang, Bayan Lepas, 10000	
 Kopi Cedok Penang	546	27306	10	93	1	Bayan Lepas, 11900	+601123590437
 Leader Range Technology	6815	24860	124	93	1	Plot 1A, Lintang Kampung Jawa, Bayan Lepas, 11900	+6046425755
 Lucky Gardens Apartment	10348	11357	243	93	1	Lebuh Nipah 1, Sungai Nibong, Bayan Lepas, 11900	
@@ -733,7 +733,7 @@ Toll Global Forwarding	4932	26060	244	93	1	No. 114-114A Level. 2, RC Engineering
 Trufit Malaysia	20815	1224	49	93	1	3 Persiaran Bayan Indah, Bayan Lepas, 11900	+60127182912
 VIP 11 Auto Centre	3447	21060	157	93	1	26 & 28, Jalan Mayang Pasir, Bayan Lepas, 11950	+60145332000
 Veil's Beauty Care Centre	9227	3417	224	93	1	No. 5 First Floor Pekaka Place Taman, Lorong Pekaka, Gelugor, 11700	+60164984918
-Yan Florist	5631	20485	73	93	1	No. 14,Jalan Mahsuri,Bayan Baru, Bayan Lepas, 11960	+6046446021
+Yan Florist	5631	20485	73	93	0	No. 14,Jalan Mahsuri,Bayan Baru, Bayan Lepas, 11960	+6046446021
 Zomakai Cafe	11679	961	28	93	1	1st Floor, Desa University Complex, Jalan Sungai Dua, Gelugor, 11700	+60147976515
 新城小馆。杂菜饭	9221	3266	11	93	1	1 Lorong Merak 1, Gelugor, 11700	
 根 Gen SPA	642	18964	23	93	1	1 Tingkat Mahsuri 4, Bayan Lepas, 11950	
@@ -775,7 +775,7 @@ Sekolah Kebangsaan Bayan Baru	4674	17999	40	92	0	Lorong Mahsuri 7, Bayan Lepas, 
 Shahjalyn Enterprise	927	53694	156	92	1	7110 Jalan Permatang Damar Laut ( Pasar Mlm permatang hari jumaat) Bayan Lepas, Batu Maung, 11960	+60105301030
 Shihlin Taiwan Street Food	18090	16080	551	92	1	Lot LG-69, QueensBay, Persiaran Bayan Indah, Bayan Lepas, 11900	+60392123628
 Shito-Ryu Karate-Do Yoshin-Kan	14114	658	317	92	1	85D-3-18 85D-3, 18, Jalan Sungai Dua, Gelugor, 11700	+601140467000
-Siriwan Thai Seafood Restaurant	11986	17037	3	92	1	77 Jalan Baru, Perai, 13700	+6043977710
+Siriwan Thai Seafood Restaurant	11986	17037	3	92	0	77 Jalan Baru, Perai, 13700	+6043977710
 Smart Tint Auto Accessories	7947	15123	87	92	1	1-1-52, Ideal Avenue, Jalan Tun Dr. Awang, Bayan Lepas, 11900	+60164199979
 Ssambap	11628	17054	186	92	1	1-1-24 Krystal Point, Bayan Lepas, 11900	+6046370693
 Starbuck Malaysia 1F Queensbay Mall	17788	15946	10	92	0	Bayan Lepas	
@@ -789,9 +789,9 @@ Uncle Lim's Recipe Bayan Baru	1496	21065	11	92	1	LG03-1B, Lintang, Jalan Mayang 
 Uptown bayan baru penang | Penang Island	1217	21902	475	92	1	Jalan Mayang Pasir, Bayan Lepas, 11900	+60124664640
 Villa Emas Condominium	18932	10121	6	92	0	Persiaran Bayan Indah, Bayan Lepas, 11900	+6046561155
 双溪里蒙天橋下現煮粿條湯第二代	5512	19990	399	92	1	Jalan Mahsuri, Bayan Lepas, 11950	
-梁记河粉	17163	15330	2	92	1	3f-08(23, Queens hall, 100, Persiaran Bayan Indah, Bayan Lepas, 14300	+60164419448
+梁记河粉	17163	15330	2	92	0	3f-08(23, Queens hall, 100, Persiaran Bayan Indah, Bayan Lepas, 14300	+60164419448
 Balai Polis Queensbay	18452	11833	48	91	0	E-32A-1, Lorong Bayan Indah 2, Bayan Lepas, 11900	+6046468522
-BingBing Korean Bingsu	6058	14832	177	91	1	LG-K32 Lower Ground Floor, Sunway Carnival Mall, 3068, Jalan Todak, Pusat, 13700 Seberang Jaya, Pulau pinang, Bayan Lepas	+601156728699
+BingBing Korean Bingsu	6058	14832	177	91	0	LG-K32 Lower Ground Floor, Sunway Carnival Mall, 3068, Jalan Todak, Pusat, 13700 Seberang Jaya, Pulau pinang, Bayan Lepas	+601156728699
 Bread History	2491	21039	68	91	1	11 Persiaran Mayang Pasir 3, Bayan Lepas, 11950	+6046116797
 CYC Mega Leisure	17766	15803	312	91	1	Queensbay Mall, 100 Persiaran Bayan Indah, Bayan Lepas, 11900	
 Ceva Logistics Sdn Bhd	3032	41746	244	91	1	Plot 73B & 73C, Lintang Bayan Lepas 3, 11900	
@@ -816,7 +816,7 @@ McDonald's	7167	18608	32	91	1	McDonald's Sunshine Square, Bayan Lepas, 11950
 Micasa Educare Centre	14915	11769	287	91	1	8, Persiaran Pantai Jerjak 4, Bayan Lepas, 11700	+60124309217
 NH Tyre Service Centre	15854	10859	150	91	1	60, Jalan Aziz Ibrahim, Bayan Lepas, 11900	+6045264079
 Opulent Solutions Sdn. Bhd.	10592	33048	124	91	1	Plot 111, Bayan Lepas Industrial Park, Lebuh Raya, 11900	+6046408698
-Origins	17595	14776	96	91	1	100, Persiaran Bayan Indah, Bayan Lepas, 14300	+6046411102
+Origins	17595	14776	96	91	0	100, Persiaran Bayan Indah, Bayan Lepas, 14300	+6046411102
 Paradigm Fitness Penang	20041	15243	49	91	1	3-G-1 Q2, Queens Residences, Persiaran Bayan Indah, Bayan Lepas, 11900	+60194236150
 Parking	6968	14611	24	91	1	3-3A-10, 4-4-86, Kompleks Bukit Jambul, Bayan Lepas, 11900	
 Pekaka Square	9034	3169	243	91	1	2 Lebuh Pekaka 3, Gelugor, 11700	
@@ -839,7 +839,7 @@ Urban Republic	17868	15733	53	91	1	Lot 2F-91,92,93 &, 93A, Persiaran Bayan Indah
 VTCA Penang Vocational Training Centre	5103	19749	56	91	1	42 Jalan Mahsuri, Bayan Lepas, 11950	+60179969434
 Voir Gallery	17373	14863	239	91	1	GF-01, GF-03A, Queensbay Mall, 100, Persiaran Bayan Indah, Bayan Lepas, 11900	+6046411705
 gaint bayan Baru	1040	24746	92	91	1	Jalan Mayang Pasir, Bayan Lepas	+60172795312
-香港仔車仔麵 HK Boy Cart Noodle - Penang	4027	48375	573	91	1	Unit 73-1-1, Ideal@The One, Jalan Mahsuri, Bayan Lepas, 11950	+60127112275
+香港仔車仔麵 HK Boy Cart Noodle - Penang	4027	48375	573	91	0	Unit 73-1-1, Ideal@The One, Jalan Mahsuri, Bayan Lepas, 11950	+60127112275
 3C Car Wash	7145	14404	404	90	1	Lorong Relau 1, Bayan Lepas, 11900	+60134745487
 79 Store Parts and Accessories	4090	51410	268	90	1	1, Southbay Plaza, 1-1-6 & 1-1-7, Cangkat Batu Maung, 11960	+601110177979
 A Encyclopedia	5717	14878	206	90	1	FB 3A Kompleks Bukit Jambul Jalan Rumbia, Kampung Seberang Paya, Bayan Lepas, 11900	+60143090505
@@ -908,15 +908,15 @@ Zoomax Auto	6286	20769	61	90	1	2-C, Jalan Sultan Azlan Shah, Bayan Lepas, 11900	
 yumcha	2463	20797	10	90	1	1-G-12A, Suntech @ Penang Cybercity, Lintang Mayang Pasir 3, Bayan Lepas, 11950	+601112449718
 新格成咖啡店	8789	11058	10	90	1	37, Lebuh Nipah 1, Bayan Lepas, 11900	
 美食直播平台	8800	3113	2	90	1	Lebuh Pekaka 1, Gelugor, 11700	+6046560915
-輝煌茶餐室	15348	9787	242	90	1	66 Lorong Ipoh, Jelutong, 11600	+60105658813
+輝煌茶餐室	15348	9787	242	90	0	66 Lorong Ipoh, Jelutong, 11600	+60105658813
 鼎盛美食中心Top Taste 29 Restaurant	7543	19989	2	90	1	29 Solok Kampung Jawa 2, Bayan Lepas, 11900	+601110809621
 Banh Mi Ut	17470	14171	552	89	1	Golden Triangel, 3 Persiaran Bayan Indah, Bayan Lepas, 11900	+6046116877
 Borneo Health & Reflexology Centre	187	18573	23	89	1	39, Tingkat Mahsuri 1, Bayan Lepas, 11950	+60175569556
-Brow Signature	18585	2395	224	89	1	2 Lorong Jelutong, 11600	+60139900301
+Brow Signature	18585	2395	224	89	0	2 Lorong Jelutong, 11600	+60139900301
 CEO Advisory	8823	15465	355	89	1	1 Medan Kampung Relau, Bayan Lepas, 11900	+60146506878
 CEO Advisory	18022	11767	355	89	1	1 Medan Kampung Relau, Bayan Lepas, 11900	+60146506878
 Clarion Malaysia	13937	19493	405	89	1	Clarion (Malaysia) Sdn. Bhd. 197001001034 (10339-K) Phase 3, Free Industrial Zone, Bayan Lepas, 11900	
-Estee Lauder	17771	15752	96	89	1	100, Persiaran Bayan Indah, Bayan Lepas, 14300	+6046428550
+Estee Lauder	17771	15752	96	89	0	100, Persiaran Bayan Indah, Bayan Lepas, 14300	+6046428550
 FoodLoft Bistro + Wine Bar	18164	12141	213	89	1	2 Lorong Bayan Indah 2, Bayan Lepas, 11900	+60323362190
 Foreverwin Enterprise	14028	666	222	89	1	87-G-19, Jalan Sungai Dua, Gelugor, 11700	+60146000380
 Frontier Dental	22607	2911	35	89	1	3-G-08 (Ground Floor), Queens Residences Q2, Jalan Bayan Indah, Bayan Lepas, 11900	+60143451943
@@ -968,9 +968,9 @@ Taman Sri Nibong Recreational Park	11246	13675	27	89	1	Brands Outlet Queensbay M
 Taman Sri Nibong Recreational Park	18574	17999	27	89	1	Brands Outlet Queensbay Mall, 81 Persiaran Bayan Indah, Bayan Lepas, 11900	
 TeaAroi Queensbay	17396	15737	58	89	1	Queensbay Mall, 100 Persiaran Bayan Indah, Bayan Lepas, 11900	+60164854222
 Tomyam Adik Beradik	11093	1893	2	89	1	725B, Jalan Sungai Dua, Gelugor, 11700	+601169719899
-Toyota TopMark Penang - Prima Pearl Auto	1143	24093	61	89	1	"2, Jalan Kedidi 2, Sungai Ara, Palmax Light Industries", Bayan Lepas, 69817	+601110186420
-Vanda Business Park	2230	51514	72	89	1	723 Jalan Sungai Dua, Gelugor, 11700	
-WangPaw Pet Food	17425	14058	177	89	1	Lebuh Batu Maung, Bayan Lepas, 11960	+60123606639
+Toyota TopMark Penang - Prima Pearl Auto	1143	24093	61	89	0	"2, Jalan Kedidi 2, Sungai Ara, Palmax Light Industries", Bayan Lepas, 69817	+601110186420
+Vanda Business Park	2230	51514	72	89	0	723 Jalan Sungai Dua, Gelugor, 11700	
+WangPaw Pet Food	17425	14058	177	89	0	Lebuh Batu Maung, Bayan Lepas, 11960	+60123606639
 Yamaha Perfect Time Music	5830	15223	266	89	1	10-D, Jalan Rumbia, Bayan Lepas, 11900	+60125079906
 Yomie's Rice X Yogurt - Penang 有米酸奶	18039	14140	659	89	1	Neway @ Queensbay Mall, 23 Persiaran Bayan Indah, Bayan Lepas, 11900	+60167238623
 Zen Vision	3544	21037	327	89	1	20 Jalan Mayang Pasir, Bayan Lepas, 11950	+60164182867
@@ -1087,7 +1087,7 @@ SEC Sungai Dua Superstore	11951	785	135	87	1	Desa Universiti Commercial Complex,
 Sanggar Bimbingan Permai Penang	5382	15335	50	87	1	12 G, Jalan Tun Dr Awang, Bayan Lepas, 11900	+60162477306
 Setia 88 Auto Care	8322	19906	87	87	1	27, Lorong Kampung Jawa, Bayan Lepas, 11950	+60125643618
 Ss Mobile Concept Store S/B	6183	14740	53	87	1	12M Jalan Rumbia, Bayan Lepas, 11900	+60124302241
-Sungai Dua Night Market	10797	2414	196	87	1	1, Jalan Sungai Dua, Gelugor, 13800	+6042762662
+Sungai Dua Night Market	10797	2414	196	87	0	1, Jalan Sungai Dua, Gelugor, 13800	+6042762662
 Sunshine Square Herbal Tea	2600	20605	245	87	0	94, Lintang Mayang Pasir 3, Bayan Lepas, 11950	
 Suria Indah Holiday	5950	14305	8	87	1	3A-4-43, Kompleks Bukit Jambul, Jalan Rumbia, Bayan Lepas, 11900	+6046433585
 T&T Kitchen Utensil Supplies	7378	15376	360	87	1	1-1-6, Ideal Avenue, Medan Kampung Relau 1, Bayan Lepas, 11900	+6046381381
@@ -1103,7 +1103,7 @@ Young Ones Shopping	2423	20135	135	87	1	42 - 44, Jalan Mahsuri, Bayan Lepas, 119
 好运美食 Good Luck Cuisine	18608	14551	11	87	1	48 Jalan Mahsuri, Bayan Lepas, 11950	+60166797520
 新南香鸡饭面小吃馆	2435	20438	44	87	1	80 Lintang Mayang Pasir 1, Bayan Lepas, 11950	+60125039581
 淨土宗檳城道場	5751	8171	90	87	1	23 Solok Bukit Jambul 4, Bayan Lepas, 11900	+60149844818
-老地方面馆(亚罗士打正宗全蛋面)	819	18355	2	87	1	50 Lebuh Campbell, George Town, 10100	+60172310755
+老地方面馆(亚罗士打正宗全蛋面)	819	18355	2	87	0	50 Lebuh Campbell, George Town, 10100	+60172310755
 35 Century Park	18170	5093	6	86	0	Century Park Apartment, Persiaran Batu Uban, Gelugor, 11900	+60194117569
 Bayan Baru Western Delight	1882	21557	74	86	1	Stall No. 17, Kompleks Sri Selera, Lintang Mayang Pasir 4, Bayan Lepas, 11900	+60184719139
 Body Glove	17470	14839	239	86	1	Queensbay Mall, 100, Persiaran Bayan Indah, Bayan Lepas, 11900	+6046407929
@@ -1123,7 +1123,7 @@ Fooji Canteen 福七食堂 Bayan Lepas	18153	12145	44	86	0	D11-1, Lorong Bayan I
 Hitomi Hair Care Center	11895	1203	111	86	1	723 N-1, Vanda Business Park, Jalan Sungai Dua, Gelugor, 11700	+6043735173
 ITW Meritex Sdn Bhd	12942	19217	632	86	1	Bayan Lepas Free Industrial Zone Phase 3, 11900	+6048207100
 Intel, Penang	14813	19315	438	86	1	Intel Penang, Halaman Kg Jawa, Free Industrial Zone Phase 3, Bayan Lepas, 11900	+6042537337
-IrisPro Penang	11406	16855	157	86	1	551 Jalan Masjid Negeri, Bayan Lepas, 11600	+601155807313
+IrisPro Penang	11406	16855	157	86	0	551 Jalan Masjid Negeri, Bayan Lepas, 11600	+601155807313
 Joe's Gourmet Bistro	5603	15331	2	86	1	Joe's Gourmet Bistro, Penang BJ Nightmarket, Jalan Tun Dr Awang, Bukit Jambul, Bayan Lepas, Pulau Pinang, 11900	+60124693375
 Joyful Month Sdn. Bhd.	1376	11678	511	86	1	1C, Lengkok Bukit Jambul, Bayan Lepas, 11900	+601113368768
 Jse Gadget Penang	6053	14952	53	86	1	3A-1-19, 1st Floor, JSE Gadget, Kompleks Bukit Jambul, Jalan Rumbia, Bayan Lepas, 11900	+60146041248
@@ -1170,7 +1170,7 @@ Auliya Gallery	2571	25452	239	85	1	No. 48, Tingkat 1, Jalan Tengah, Taman Sri Tu
 BUNNY Thai Kitchen And Bar	17726	12996	3	85	1	39 Persiaran Bayan Indah, Bayan Lepas, 11900	+60164465426
 Bhar Dental	8237	17470	35	85	1	1P, Sungai Nibong Hwy, Bayan Lepas, 11900	+6046446555
 Budget Hotel	13363	8459	1	85	1	572, Jalan Sultan Azlan Shah, Bayan Lepas, 11900	+6046590809
-C'est La Vie	17487	15107	247	85	1	Bayan Lepas, 14300	+60125884568
+C'est La Vie	17487	15107	247	85	0	Bayan Lepas, 14300	+60125884568
 CEO Kitchen Penang	1012	18755	6	85	0	1-1-15 Ground Floor, Tingkat Mahsuri 5, Bayan Lepas, 11950	+60102315233
 CTOS Service Centre Penang	18517	12478	6	85	0	G-17-3, Lorong Bayan Indah 1, Bayan Lepas, 11900	+60327228833
 Cai Gen Xiang Vegetarian Food	2053	21627	184	85	1	Kompleks Sri Selera, Lintang Mayang Pasir 3, Bayan Lepas, 11900	+60134163833
@@ -1256,7 +1256,7 @@ Western Union	8390	19408	94	85	1	5 7 9 And 11 Lorong Kampung Jawa Bandar, Bandar
 Western Union	14915	9521	94	85	1	33 35 And 37 Jalan Pantai Jerjak 13, Jalan Pantai Jerjak 13 Sungai Nibong, Sg Nibong, 11900	+6046586000
 Yijian Confinement Food Delivery	7868	15838	276	85	1	1-2-7 I-Avenue,Medan Kampung Relau 1, Jalan Tun Dr Awang, Bayan Lepas, 11900	+60164403938
 camLine Sdn Bhd	540	18704	26	85	1	2-3-3A, 1 Square, Tingkat Mahsuri, Bayan Lepas, 11950	+6042409960
-小娘惹 Queenbay Mall	17431	14589	44	85	1	Jalan Sungai Ara 4, Bayan Lepas	
+小娘惹 Queenbay Mall	17431	14589	44	85	0	Jalan Sungai Ara 4, Bayan Lepas	
 老家鱼头米粉	4977	19723	11	85	1	50, Lorong Mahsuri 10, Bayan Lepas, 11950	+60164528383
 3Q MRC Junior	17026	8424	287	84	1	65, Jalan Pantai Jerjak 6, Bayan Lepas, 11900	+60164818862
 Abe Weay Nasi Kukus Ayam Berempah	13886	11407	74	84	1	Pantai Jerjak, Bayan Lepas, 11700	+60194704982
@@ -1338,7 +1338,7 @@ Vistana Penang Bukit Jambul	6297	12864	1	83	1	213 Jalan Bukit Gambir, Bayan Lepa
 WAYNE LEE-Kimochi Hair Studio	6923	41032	224	83	0	4e Jalan Medan Bayan Lepas, 11900	+60164119279
 YiJian Wellness	7662	15784	281	83	1	1-2-7 I-Avenue,Medan Kampung Relau, 1, Jalan Tun Dr Awang, Bayan Lepas, 11900	+60124909039
 显灵宫	14887	10058	145	83	0	130, Jalan Aziz Ibrahim, Bayan Lepas, 11700	
-槟城大同华小 SJKC Tar Thong, Penang	9733	9192	40	83	1	Jalan Sungai  Nipah, Bayan Lepas, 11000	+6048662195
+槟城大同华小 SJKC Tar Thong, Penang	9733	9192	40	83	0	Jalan Sungai  Nipah, Bayan Lepas, 11000	+6048662195
 AME Events	3390	15319	72	82	1	28, Jalan Tun Dr Awang, Bayan Lepas, 11900	+60124247047
 Arrow Components M	8266	24994	262	82	1	285, Pintasan Kampung Jawa 2, Bayan Lepas, 11900	+6046455116
 Bahtera Santai Ikan Bakar	21549	6476	16	82	1	Persiaran Bayan Mutiara, Gelugor, 11900	+60164107807
@@ -1425,7 +1425,7 @@ Active Yoga	18534	12319	411	80	1	G-19, 3, Lorong Bayan Indah 1, Bayan Lepas, 119
 Adrianna Ikan Bakar -Bayan Lepas- Citarasa Sebenar Kuala Perlis, P. Pinang	1905	29723	2	80	1	Jalan Tokong Ular, Bayan Lepas, 11900	+601110801011
 Ah Bah Ko Noodle Stall (oriental forest)	14250	9477	409	80	1	22, Lorong Aziz Ibrahim, Bayan Lepas, 11900	+60164146404
 Al Nazeef Laundry Services	9022	2745	283	80	1	Ground Floor, 28, Jalan Pekaka 1, Gelugor, 11700	+6046570026
-CRUSH Ladies Hair & Spa	5757	14704	224	80	1	1 Lorong Bertam Ria 2, Kepala Batas, 13200	+60143797902
+CRUSH Ladies Hair & Spa	5757	14704	224	80	0	1 Lorong Bertam Ria 2, Kepala Batas, 13200	+60143797902
 CelcomDigi Express Store Queensbay Mall	17783	15623	288	80	0	LG 127&128, Queensbay Mall, Bayan Indah, Bayan Lepas 11900 Pulau Pinang	
 CelcomDigi Store Bayan Baru	2327	20983	288	80	0	1B-G-08 and 1B-G-09, Ground Floor, One Precint Lengkok Mayang Pasir, Bayan Lepas, Pulau Pinang, 11950, Malaysia, Malaysia	
 Cortex Imaging Machine Vision	5319	22962	233	80	1	27 Jalan Sultan Azlan Shah, Bayan Lepas, 11950	+6046110110
@@ -1468,7 +1468,7 @@ TXY Daycare	10291	10422	287	80	1	11A, Medan Nipah, Bayan Lepas, 11900	+601647016
 Test Tooling Solutions Group	8965	24669	124	80	1	Plot 234, Lebuh Kampung Jawa, Bayan Lepas, 11900	+6046466966
 Top Secret Marketing M - Bayan Baru	5136	20333	104	80	1	Jalan Mahsuri, Bayan Lepas, 11950	+6046422999
 Topman	17783	15407	239	80	1	Lot GF51, Queensbay Mall,No 100, Queens Bay,Persiaran Bayan Indah, Bayan Lepas, 11900	+6046431450
-Toyo Tires	3032	19757	87	80	1	Bayan Lepas, 40460	+60357408668
+Toyo Tires	3032	19757	87	80	0	Bayan Lepas, 40460	+60357408668
 Vans	17089	15400	289	80	1	3F-37, Persiaran Bayan Indah, Bayan Lepas, 11900	+6046469240
 Vinstella	18107	16066	228	80	0	L1, 1F86, Queensbay Mall, 100, Persiaran Bayan Indah, Bayan Lepas, 11900	
 Walat Burger	8095	11670	203	80	0	Taman Lip Sin, Bayan Lepas	
@@ -1516,7 +1516,7 @@ TNB PMU Bayan Lepas 275/132 kV	7856	43767	243	79	1	Pencawang Masuk Utama, Bayan 
 Alliance Bank	3771	15296	328	78	0	Ground & Mezzanine Floor, 20 & 20A, Jalan Tun Dr Awang, Bayan Lepas, 11900	+60355169988
 Anggerik Spa & Beauty	876	24409	23	78	1	F9, No. 78, Jalan Tengah, Bayan Lepas, 11900	+60126297329
 Aziz Tomyam & Western Food	2116	29137	44	78	0	Jalan Tokong Ular, Bayan Lepas, 11900	
-Baby Sifu	9375	7872	68	78	1	322 Jalan Kuala Ketil, Sungai Petani, 08000	+60105678541
+Baby Sifu	9375	7872	68	78	0	322 Jalan Kuala Ketil, Sungai Petani, 08000	+60105678541
 Cherry Hair Saloon	6098	16286	111	78	1	126, Lebuh Mahsuri, Bayan Lepas, 11950	+6046431718
 Cuckoo Bayan Lepas	2963	40651	430	78	1	4 Lintang Bayan Lepas 4, 11900	+60123455285
 D'Smart Tuition Center	5592	13189	287	78	1	Jalan Bukit Gambir, Bayan Lepas, 11900	+60124092219
@@ -1733,7 +1733,7 @@ Gravybaby @ Queensbay Mall	17527	14448	364	77	0	Persiaran Bayan Indah, Bayan Lep
 Greatech (M) Sdn Bhd	6195	23720	26	77	0	Plot 287B,Lengkok Kampung Jawa 1, Bayn Lepas, 11900	+6046463260
 Gsc Maxx	5159	24350	65	77	0	3F-50, 3F, Persiaran Bayan Indah, Sungai Nibong, Pulau Pinang, Bayan Lepas, 11900	+6046460987
 Guardian Pharmacy	5836	14429	181	77	0	Kompleks Bukit Jambul, Bayan Lepas, 11900	
-Gurney Plaza	18602	1514	92	77	0	170, Solok Gurney 1, George Town, 11000	
+Gurney Plaza	18602	1514	92	0	0	170, Solok Gurney 1, George Town, 11000	
 Gym @ One Precinct	4551	24281	49	77	0	4 Lebuh Mayang Pasir, Bayan Lepas, 11950	
 H. K. Gourmet Kitchen	5654	15167	11	77	0	12A Jalan Rumbia, Bayan Lepas, 11900	
 HAZUKIDO	17550	15200	68	77	0	Queensbay Mall, Bayan Lepas, 11900	
@@ -1900,7 +1900,7 @@ Petron	4863	15372	122	77	0	4565 Jalan Tun Dr Awang, Bayan Lepas, 11900	+60464150
 Petron	14711	5769	122	77	0	26A Jalan Sultan Azlan Shah, Bayan Lepas, 11900	+6046560093
 Philips Lumileds Lighting Company - P2	239	44549	236	77	1	3 Lintang Bayan Lepas 8, 11900	+6046163085
 Pho Vietz	17663	16091	552	77	0	Queensbay Mall, Bayan Lepas, 11900	
-Pineng Malaysia	7310	14967	135	77	1	Jalan Kampar, Bayan Lepas, 30250	+6052557050
+Pineng Malaysia	7310	14967	135	77	0	Jalan Kampar, Bayan Lepas, 30250	+6052557050
 Pink Elephant	17715	16025	167	77	0	Queensbay Mall, Bayan Lepas, 11900	
 Plexus Seaside	9193	38821	26	77	1	Bayan Lepas Free Industrial Zone, 11900	+6046321100
 Poliklinik I-Care	14870	9575	159	77	0	Jalan Pantai Jerjak 13, Gelugor, 11700	+6046563993
@@ -1910,7 +1910,7 @@ Posto Cafe	2332	50972	16	77	0	Jalan Batu Maung, 11960
 Print Bistro	4977	24833	211	77	0	PSDC Level 5, Bayan Lepas, 11900	+6046438899
 Priority Cargo Sdn. Bhd.	8487	18776	244	77	1	2 Lorong Kampung Jawa, Bayan Lepas, 11900	+6046445860
 Prism+	17584	14017	144	77	0	2F-11 &2F-12 Queensbay Mall, Bayan Lepas, 11900	
-Proton Wakil Servis	9597	15444	150	77	1	70C, Sungai Nibong Hwy, Bayan Lepas, 14300	+60174841001
+Proton Wakil Servis	9597	15444	150	77	0	70C, Sungai Nibong Hwy, Bayan Lepas, 14300	+60174841001
 Public Bank	8396	19467	328	77	0	5, 7, 9 & 11, Lorong Kampung Jawa, Bayan Baru, 11950	+6046438200
 Public Watch (Sunshine Square)	3106	20312	638	77	0	Atrium, Level 1, Sunshine Square, Bayan Baru, 11950	+6046434661
 Pure Mart	7765	15967	31	77	1	Jalan Tun Dr. Awang, Bayan Lepas, 11900	+6046410506
@@ -2147,7 +2147,7 @@ Little Angels Music School	10040	16370	266	75	1	303-2, 24, Jalan Sultan Azlan Sh
 Micro Modular System	3634	45846	262	75	1	84A, Lintang Bayan Lepas 9, 11900	+6046460888
 N4 Camera Store	17111	14912	366	75	1	LG-97,Queensbay Mall, 100,Persiaran Bayan Indah, Bayan Lepas, 11900	+6046465606
 Nz Kak Inah and Bread Station	12105	9470	291	75	1	D43&41 Astaka Medan Suri, Jalan Sultan Azlan Shah, Bayan Lepas, 11900	+601128570725
-Queens Food Flea	17527	14219	147	75	1	Persiaran Bayan Indah, Bayan Lepas, 14300	+6046468888
+Queens Food Flea	17527	14219	147	75	0	Persiaran Bayan Indah, Bayan Lepas, 14300	+6046468888
 RumahKu Airport	7025	12629	1	75	1	The CEO, 31-12-29, Lebuh Nipah 7, Bayan Lepas, 11900	+60122751128
 Samsonite	17771	13646	599	75	1	Gf-69, Queensbay Mall, 100, Persiaran Bayan Indah, Bayan Lepas, 11900	+6046421072
 Sekolah Men Bukit Jambul	5796	3693	102	75	1	Bukit Jambul, Gelugor	
@@ -2167,21 +2167,21 @@ Winter Warmers @ Queensbay Mall	17265	13810	2	75	1	GF - 06, Persiaran Bayan Baru
 AT Precision Tooling Sdn Bhd	3271	38000	233	74	1	Plot 49, Hilir Sungai Kluang 2, Bayan Lepas, 11900	+6046440828
 Asia File	5620	35555	243	74	1	Hilir Sungai Kluang 2, Kawasan Perindustrian, Bayan Lepas, 11900	+6042810170
 Asiaeuro Wines & Spirits Sdn. Bhd	18084	12414	247	74	1	10 Lorong Bayan Indah 2, Bayan Lepas, 11900	+6046451188
-Baby Sumo	5029	51477	164	74	1	39 Jalan Icon City, Bukit Mertajam, 14000	+6045057443
+Baby Sumo	5029	51477	164	74	0	39 Jalan Icon City, Bukit Mertajam, 14000	+6045057443
 Bayan point cafe	8697	15218	2	74	1	17-1-16, Bayan Point, Pulau Pinang11900, 17-G-17, Medan Kampung Relau, Bayan Lepas	+60189406428
 Beaunic Skin Theraphy	18659	12120	224	74	1	F-8, 1, Lorong Bayan Indah 1, Bayan Lepas, 11900	+60128683758
 Bollore Logistics	17976	14150	244	74	1	Bayan Bay, 48-1 & 48-2, Persiaran Bayan Indah, Bayan Lepas, 11900	+6046415678
 Bukit Jambul Country Club	495	13131	14	74	1	2, Jalan Bukit Jambul, Bayan Lepas, 11900	+6046442255
 Bukit Jambul,Penang.	6769	7841	64	74	0	Bayan Lepas	
 Butik Ayu's Jelita	404	24127	239	74	1	F12 1st Floor, Giant Hypermarket, Bayan Lepas, 11950	+60134377711
-Carbon Fries	9648	14927	74	74	1	2297 BLOK A, MK12, Bayan Lepas, 11960	+60132040423
-Ck Lighting Sdn Bhd Butterworth	12498	802	358	74	0	4, Jalan Sungai Dua Utama 1, Taman Sungai Dua Utama, Gelugor, 13800	
+Carbon Fries	9648	14927	74	74	0	2297 BLOK A, MK12, Bayan Lepas, 11960	+60132040423
+Ck Lighting Sdn Bhd Butterworth	12498	802	358	0	0	4, Jalan Sungai Dua Utama 1, Taman Sungai Dua Utama, Gelugor, 13800	
 Dennis - CARRO Penang	7611	15476	61	74	1	1-1-41, KOMPLEX, I-avenue, Medan Kampung Relau 1, Bayan Lepas, 11900	+60162996736
 DocuXpress	5307	24997	222	74	1	Level 2 PSDC Building, 1, Jalan Sultan Azlan Shah, Bayan Lepas, 11900	+60133881881
 FHDA Batu Uban	15359	4245	146	74	1	556-X, Jalan Batu Uban, Gelugor, 11700	+601133068184
 Flextronics	9659	27068	243	74	1	13 Lebuhraya Kampung Jawa, Bayan Lepas, 11900	+6046469466
 GAP Queensbay	17334	14824	239	74	1	GF52, 53, 53A, 55 & 56, 100 Persiaran Bayan Indah, Queensbay Mall, Bayan Lepas, 11900	+6046423217
-GOKUL Namahatta - Iskcon	13112	2714	264	74	1	NO.286, JALAN BUDIMAN 1, TAMAN KULIM BARU, Gelugor, 09000	+60124003799
+GOKUL Namahatta - Iskcon	13112	2714	264	0	0	NO.286, JALAN BUDIMAN 1, TAMAN KULIM BARU, Gelugor, 09000	+60124003799
 Hairstory International	3174	24350	224	74	0	1 Lebuh Sungai Tiram 1, Bayan Lepas, 11900	
 House Of Healin Bayan Baru	2377	24159	224	74	1	Tingkat 1, Atas MediAsia Clinic, 106a Jalan Mayang Pasir Sebaris Corum View Hotel, Bayan Lepas, 11950	+60195686879
 Humandy	18369	11919	482	74	1	3 Lorong Bayan Indah 2, Bayan Lepas, 11900	+60124302270
@@ -2210,14 +2210,14 @@ Petron Sungai Nibong	14910	5940	124	74	0	Bayan Lepas
 Pusat Pengajian Komunikasi, Universiti Sains Malaysia	3999	12668	63	74	1	Bayan Lepas	
 SSBC Sungai Nibong	2281	28894	98	74	0	10 Jalan Sultan Azlan Shah, Bayan Lepas, 11950	
 SSBC Sungai Nibong	12788	7684	98	74	0	10 Jalan Sultan Azlan Shah, Bayan Lepas, 11950	
-ST Development Technology Sdn Bhd	3840	51600	575	74	1	16 Jalan Sungai Pinang, Jelutong, 11600	
+ST Development Technology Sdn Bhd	3840	51600	575	74	0	16 Jalan Sungai Pinang, Jelutong, 11600	
 Spice Kitchen & Bar Autocity	18073	32000	2	74	0	1 Jalan Perusahaan, Perai, 13600	+60126401832
 Step Up Learning Centre	9483	10388	427	74	1	44, Lebuhraya Nipah, Bayan Lepas, 11900	+60164418068
 The HAIR	20838	1671	111	74	1	01-01-21 , PERSIARAN BAYAN MUTIARA 1, THE ZEN, Gelugor, 11900	+60175023421
 The Sanctuary Bungalows	17305	4607	80	74	0	The Sanctuary, Solok Batu Uban 1, Gelugor, 11700	
 The Speech Academy	18767	11361	287	74	1	110-02-23A Persiaran Bayan Indah Bayan Lepas, 11900	+6046084185
 Venice Beauty Spa	5449	13060	224	74	1	215-2-5, Krystal Square, Jalan Bukit Gambir, Bayan Lepas, 11900	+60165371070
-Yadira	3948	22672	310	74	1	Taman Bukit Kinrara, Bayan Lepas, 47100	+601162158187
+Yadira	3948	22672	310	74	0	Taman Bukit Kinrara, Bayan Lepas, 47100	+601162158187
 kedai kopi Jalil	9603	14976	10	74	0	Exit Bulatantun Dr Awang & 6 & Jalan Sultan Azlan Shah & Bulatan Tun Dr Awang, Bayan Lepas, 11900	
 康和中医诊所	15536	8000	281	74	1	5, Jalan Pantai Jerjak 8, Bayan Lepas, 11900	+60149672767
 Babadil Barbershop	13812	1611	110	73	1	Premis, 519, Lorong Sungai Dua, Gelugor, 11700	+60108477868
@@ -2281,7 +2281,7 @@ Ekonomi Tomyam	11332	1330	2	72	1	674-B, Jalan Sungai Dua, Gelugor, 11700	+601744
 Electro Rent	12629	22283	384	72	1	Plot 253, Jalan Kampung Jawa, Bayan Lepas, 11900	+6046146000
 Elso Technologies Sdn. Bhd.	6456	15449	262	72	1	8E, First Floor, Jalan Tun Dr Awang, Bayan Lepas, 11900	+6046301166
 Fella Design Penang	12117	10762	86	72	1	237D-2, Jalan Sultan Azlan Shah, Bayan Lepas, 11900	+6046456258
-Fresh Home 鲜家	3993	22617	360	72	1	9 Tingkat Teluk Kumbar 2, Bayan Lepas, 11920	+60149420454
+Fresh Home 鲜家	3993	22617	360	0	0	9 Tingkat Teluk Kumbar 2, Bayan Lepas, 11920	+60149420454
 GL Top Restaurant Scuba	17931	14177	5	72	1	31 Persiaran Bayan Indah, Bayan Lepas, 11900	+6046384379
 Good Luck Bak Kut Teh	2321	20171	11	72	1	50, Jalan Mahsuri, Bayan Lepas, 11950	+60164528383
 Hair Perfect	18244	13287	110	72	1	Bayan Bay 5, Ground floor, Persiaran Bayan Ind, Bayan, Bayan Lepas, 11900	+60198138275
@@ -2316,10 +2316,10 @@ Tomyam Sri Binjai	13397	8263	44	72	1	572, Jalan Sultan Azlan Shah, Bayan Lepas, 
 Tuah cafe	3020	23432	2	72	1	83, Tingkat Mayang Pasir, Bayan Lepas, 11900	+60125607796
 Xing Fu Tang 幸福堂 White House Georgetown	17783	13462	58	72	1	23 Persiaran Bayan Indah, Bayan Lepas, 11900	+6046117725
 rooots	665	18791	49	72	1	No. 2-3-29, Tingkat Mahsuri, Bayan Lepas, 11950	+60108314818
-小刺客Little Snack Ninja	2935	22879	74	72	1	19 Lintang Paya Terubung 3, Air Hitam, 11500	+60164090851
+小刺客Little Snack Ninja	2935	22879	74	72	0	19 Lintang Paya Terubung 3, Air Hitam, 11500	+60164090851
 1-Square Carpark	142	18148	24	71	0	2, Tingkat Mahsuri 1, Bayan Lepas, 11950	
 AMETEK Engineered Materials	3390	37839	124	71	1	48, Hilir Sungai Kluang 2, Bayan Lepas, 11900	+6046433062
-AP5B	5023	24837	5	71	1	No 2, M Vista Jalan Muzium Perang, Batu Maung, 11960	+60139803007
+AP5B	5023	24837	5	71	0	No 2, M Vista Jalan Muzium Perang, Batu Maung, 11960	+60139803007
 BL Pets Centre	6428	25793	273	71	1	101-E, Lintang Kampung Jawa, Bayan Lepas, 11900	+60104646748
 Bayan Baru	2213	19968	23	71	1	30 Lintang Mayang Pasir 1, Bayan Lepas, 11950	+60195595841
 Celcom Blue Cube,Queensbay Mall	17652	15825	92	71	0	Bayan Lepas	
@@ -2334,7 +2334,7 @@ Hilton Hawaiian Village Waikiki Beach Resort	17851	13354	1	71	0	2005 Kalia Road,
 Inari Integrated Systems	11189	18589	26	71	1	Plot 201, Phase 3, Bayan Lepas FTZ, Lebuh Kampung Jawa, 11900	+6046456618
 J&T Express Sunny Point-PEN404 Gelugor Batu Uban near USM	17970	232	244	71	1	5 Jalan Batu Uban 1, Gelugor, 11700	+60124481165
 Jebat Alteration & Tailoring	6064	14949	6	71	0	3A-02-77, Kompleks Bukit Jambul, Jalan Rumbia, Bayan Lepas, 11900	+60134291023
-Klinik Perdana	13385	702	34	71	1	Bangunan Kedai Wakaf Lanas, Lot 585, Gelugor, 16800	+6097861000
+Klinik Perdana	13385	702	34	71	0	Bangunan Kedai Wakaf Lanas, Lot 585, Gelugor, 16800	+6097861000
 Leeza Tomyam	5319	15054	3	71	1	G-S5,G-S7, KOMPLEKS BUKIT JAMBUL, Jalan Rumbia, Bayan Lepas, 11900	+60198594889
 Ling Ling Fashion Sewing School	9341	15383	287	71	1	564 - C Jalan Sultan Azlan Shah, Bayan Lepas, 11900	+60164402411
 Marcus Chess Academy	17868	14525	287	71	1	45-2, Persiaran Bayan Indah, Bayan Lepas, 11900	+60132582768
@@ -2758,7 +2758,7 @@ Bluemetal Industries	5785	26429	262	59	0	Block I, Wisma Blue Metal, 106, Lintang
 Bluunis Queensbay	17589	14425	224	59	0	2F 140 & 141, Persiaran Bayan Indah, Bayan Lepas, 11900	+601800882868
 Cathryn Tan Makeup Studio	9073	3368	363	59	0	2-2-7, Lebuh Pekaka 1, Gelugor, 11700	+60174372898
 Cherie Hearts Playschool	6695	4037	106	59	0	No. 14, Lintang Pekaka Dua, Gelugor, 11700	+6046576805
-Coway Bayan Lepas - Agent CikNa	12737	10313	6	59	0	Coway Bayan Lepas, 78, Lintang Bayan, Bayan Baru, 11900 Bayan Lepas, Pulau Pinang	+60172698414
+Coway Bayan Lepas - Agent CikNa	12737	10313	6	0	0	Coway Bayan Lepas, 78, Lintang Bayan, Bayan Baru, 11900 Bayan Lepas, Pulau Pinang	+60172698414
 DB Schenker	1416	40667	244	59	0	Plot 80 (A),Phase IV, MK 12, Lintang Bayan Lepas 6, 11900	+6046517057
 GSH Precision Technology	4283	40340	438	59	0	3, Lintang Bayan Lepas 1, 11900	+6046443939
 Haris Motorsport	9562	15158	134	59	0	70 D, Lintang Bukit Kecil, Bayan Lepas, 11900	+60184046717

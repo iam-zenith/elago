@@ -41,8 +41,8 @@ Hartasuma Sdn Bhd	63942	18089	448	88	1	Lot 29, Jalan Sungai Pinang 4/8, Pelabuha
 Pejabat POS Kg. Pulau Indah	56314	37394	82	88	1	Pelabuhan Klang	
 West Port - Liquid Bulk Terminal	52258	15966	690	88	1	Pelabuhan Klang	+60331011799
 Klinik Mediviron Pulau Indah 16JAM	57412	32596	159	87	0	Pelabuhan Klang	+60331012151
-Surau Nurul Mina Westports	42575	28191	36	87	1	West Port Businesses Centre, Pelabuhan Klang, 42000	
-Feoso Oil	53134	14684	601	86	1	Lot 55710, Jalan Kenanga 1, Pelabuhan Barat, Pulau Indah, Pelabuhan Klang, 42000	+60123830799
+Surau Nurul Mina Westports	42575	28191	36	87	0	West Port Businesses Centre, Pelabuhan Klang, 42000	
+Feoso Oil	53134	14684	601	86	0	Lot 55710, Jalan Kenanga 1, Pelabuhan Barat, Pulau Indah, Pelabuhan Klang, 42000	+60123830799
 Chef Tako Pulau Indah	58800	39757	32	85	1	Jalan Rahmat, Pulau Indah Pulau Indah, Pelabuhan Klang, 42920	+60132164868
 Petron	44646	26164	41	85	1	Lebuhraya, Pelabuhan Klang	+60333721887
 R&R Pulau Indah	51689	23613	307	85	0	Jalan Perigi Nanas 8/7, Taman Perindustrian Pulau Indah, Pelabuhan Klang, 42907	
@@ -108,16 +108,16 @@ Afico Terminal Venture Berhad	31271	64306	316	71	0	Persiaran Port Klang Free Zon
 Malaysia Smelting Corporation Berhad	54402	26011	419	71	1	Lot 6, 8 & 9, Jalan Perigi Nanas 6/1, Taman Perindustrian Pulau Indah, 42920 Pulau Indah, Pelabuhan Klang	
 Rumah sewa Ikhwan Engineering	44265	43938	243	71	0	Lot 5263, Pelabuhan Klang	+601110574984
 Thaikun Noodle	62549	36486	3	71	1	Persiaran Sultan Abdul Aziz, Kampung Teluk Nipah, Pelabuhan Klang, 42920	+60194573430
-Dexion Asia Sdn Bhd	57395	16102	236	70	1	No. 5,Jalan Ambang 2/3, Taman Horizon Hills,Horizon Hills, Pelabuhan Klang, 79100	+6072379221
+Dexion Asia Sdn Bhd	57395	16102	236	0	0	No. 5,Jalan Ambang 2/3, Taman Horizon Hills,Horizon Hills, Pelabuhan Klang, 79100	+6072379221
 Laundrybar Self Service Laundry	62634	27666	100	69	0	LOT 5118-A, JALAN PERSIARAN MASJID SULTAN, KAMPUNG SUNGAI PINANG, PULAU INDAH, Pelabuhan Klang, 42000	+601300820018
 Nasi Kerabu Pasar Basah	64301	26160	95	69	0	Persiaran Sultan Abdul Aziz, Pelabuhan Klang, 42920	+60172606017
 Nasi Lemak Corner P.Indah	61423	32400	121	69	0	jalan sidang mohd noor, kg.sungai pinang, pulau indah, Pelabuhan Klang, 42000	+601113359953
 Pulau Indah 180 Malaysia	49658	27086	42	69	0	16 Jalan Perigi Nanas 8/7, Pelabuhan Klang, 42920	+60331012020
-Bright Series Sdn Bhd	36096	57687	316	68	0	Top Bright Logistics (M) Sdn. Bhd., 232 Jalan Batu Unjur 7, Klang, 41200	+60331023243
+Bright Series Sdn Bhd	36096	57687	316	0	0	Top Bright Logistics (M) Sdn. Bhd., 232 Jalan Batu Unjur 7, Klang, 41200	+60331023243
 Harbour View Worldwide Hotel	33211	53760	1	68	0	Jalan FZ 3-P5 Persiaran Sultan Abdul Aziz Pulau Indah, Pelabuhan Klang, 42920	+601128943478
 Hextar Chemicals Sdn. Bhd.	46267	27041	45	68	0	3 Jalan Perigi Nanas 8/3, Pelabuhan Klang, 42920	+60331013333
 Warung Alif	65399	25125	16	68	0	5696, Persiaran Masjid Sultan, Pelabuhan Klang, 42920	+60197730069
-Westports Auditorium	43156	27920	129	68	0	00 Jalan Orkid 3, 42000 Pelabuhan Klang, Selangor, Malaysia	+60192946705
+Westports Auditorium	43156	27920	129	0	0	00 Jalan Orkid 3, 42000 Pelabuhan Klang, Selangor, Malaysia	+60192946705
 Beng Sheng Motorsports	60580	17874	87	67	0	Lot 100, Jalan Sungai Pinang 5/5, Pelabuhan Klang, 42920	+601115165348
 Bossku Cafe Pulau Indah	54584	39316	17	67	0	Lot 4836, Jln Dato Harun, Pelabuhan Klang, 42920	+60163115256
 Kart Food Industries	52025	22012	55	67	0	Jalan Perigi Nanas 6/1, Pelabuhan Klang, 42920	+60331011982
@@ -159,7 +159,7 @@ SAGA TRUCK	54596	26041	6	54	0	JALAN PERIGI NENAS 8/7, TAMAN PERINDUSTRIAN PULAU 
 Smart Fert Sdn Bhd	49100	28898	131	54	0	Port Klang, Selangor, PT 137998, Jalan Perigi Nanas 8/7, Pelabuhan Klang, 42920	+601125831983
 Terminal Bersama Sdn. Bhd.	49402	14486	45	54	0	Terminal Lapang, Jalan Logi Pertokimia, Selangor, Pelabuhan Klang, 42920	+60331011132
 Usedcomputer Malaysia: E-waste Recycling	60290	18569	45	54	0	E-waste Drop Off Location : Lot 166, Jalan Sungai Pinang 5/6, Taman Perindustrian Pulau Indah Fasa 2, 42920 Pelabuhan Klang,  Selangor Darul Ehsan, Malaysia	+60333259555
-V-MAX ASIA Pacific	63846	17024	632	54	0	7 Jalan PP 15/7, Puchong, 47130	+60173838137
+V-MAX ASIA Pacific	63846	17024	632	0	0	7 Jalan PP 15/7, Puchong, 47130	+60173838137
 EMS Garage	64091	26349	45	53	0	Persiaran Sultan Abdul Aziz, Pelabuhan Klang, 42920	+60165093282
 Island Lobster	62998	39070	45	53	0	Lot 5061, Jalan Datuk Ahmad Razali, Kg. Sg. Pinang, Pelabuhan Klang, 42920	+60104211421
 KAB STEEL	57025	16066	522	53	0	26 Jalan Sungai Pinang 5/4, Pelabuhan Klang, 42920	+60163051192

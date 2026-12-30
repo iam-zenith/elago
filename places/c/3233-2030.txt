@@ -21,13 +21,13 @@ Klinik Adham Cawangan Bandar Penawar	45846	6436	159	98	1	3 Jalan Jelutong 1, Tan
 Lias Tyre Auto - Desaru Utama	40459	3623	150	98	1	12 Jalan kempas 2, taman desaru utama Bandar Penawar, Tanjung Surat, 81930	+60107056941
 Nasi Ayam Hainan Desaru	50716	6720	11	98	1	16, Jalan Cengal 1, Tanjung Surat, 82200	+60167004091
 Restoran Asri Rosmerah	48036	6326	2	98	0	147, Jalan Cengal 1, Tanjung Surat, 82200	
-Restoran Aunty G	48776	6357	2	98	1	123, Jalan Beringin 1, Tanjung Surat, 82200	+60177976009
+Restoran Aunty G	48776	6357	2	98	0	123, Jalan Beringin 1, Tanjung Surat, 82200	+60177976009
 Sanmart	51035	6812	31	98	1	13A-01, Jalan Cengal 1, Tanjung Surat, 81930	+60137681011
 The Mesh Restaurant	41346	4222	292	98	1	Level G, Four Points by Sheraton Desaru, Jalan Kempas 2, Tanjung Surat, 81930	+60172399163
 YAM 918	51199	6887	11	98	1	Jalan Cengal 1, Tanjung Surat, 82200	+60108833065
 AF AUTO CARE - Bandar Penawar,Desaru	40647	3794	150	97	1	20,22 Jalan Kempas 2 Tmn Desaru Utama, Tanjung Surat, 81930	+60182418588
 Cafe Desaru Utama	42416	6687	28	97	1	Desaru, Tanjung Surat, 81930	+60197462447
-De Ocean Villa	50198	5367	80	97	1	Tanjung Surat, 82200	+60167780949
+De Ocean Villa	50198	5367	80	97	0	Tanjung Surat, 82200	+60167780949
 Desaru 1 一 品香美食阁	40988	5580	11	97	1	93, Jalan Kempas 1, Tanjung Surat, 81930	+60143033373
 Eyendra Optometry	53236	7932	327	97	1	20, Jalan Semarak 1, Tanjung Surat, 81930	+60137056578
 Hotel Eco	50443	6624	1	97	1	No. 12, 02, Jalan Cengal 1, Tanjung Surat, 81930	+60127571708
@@ -67,7 +67,7 @@ Lembaga Bandaran Johor Tenggara	59334	19924	133	92	1	Jalan Dato' Hj. Hassan Yunu
 RHB Bank Bandar Penawar	40282	3889	178	92	1	21, Jalan Kempas 1, Tanjung Surat, 81930	+60392068118
 Taman Permata Penawar	55608	16395	64	92	0	Jalan Dato Wan Idris, Tanjung Surat, 81930	+6078221212
 Bank Islam Malaysia Berhad - Bandar Penawar	42888	6615	178	91	0	43 & 45, Jalan Kempas 3, Tanjung Surat, 81930	+6078380011
-Restaurant Nur Tahara	41261	6371	2	91	1	1 Jalan Kempas Indah 6/4, Tebrau, 81300	+60176481407
+Restaurant Nur Tahara	41261	6371	2	0	0	1 Jalan Kempas Indah 6/4, Tebrau, 81300	+60176481407
 Restoran Akbar Utama	41727	6276	32	91	1	no 126 Jalan Kempas 2 Taman Desaru Utama Bandar Penawar, Tanjung Surat, 81930	+60127027342
 Desaru 899 Car Wash	46119	6404	274	90	1	17, Jln Jelutong 1, Tanjung Surat, 82200	+601120648198
 Desaru Kopitiam SKS	42154	5884	16	90	1	Jalan Kempas 2, Tanjung Surat, 82200	+60167809555
@@ -78,9 +78,9 @@ Spot On Famili Inn Ombak Rindu	40920	7853	1	90	1	9, Jalan Kempas 3, Tanjung Sura
 Teratak Penawar	34349	168	72	90	1	Taman Fertigasi Kejora, Tanjung Surat, 81930	+60197230473
 Dewan Kejora Bandar Penawar	59312	18623	72	89	1	Tanjung Surat, 81930	+6078221601
 First Choice Optic	41261	5341	258	89	1	90, Jalan Kempas 2, Tanjung Surat, 81930	+6078280024
-Pejabat Pos Bandar Penawar	60052	19586	82	89	1	JKR 670, Jalan Dato Hj. Hassan Yunus, Tanjung Surat, 81900	+601300300300
+Pejabat Pos Bandar Penawar	60052	19586	82	89	0	JKR 670, Jalan Dato Hj. Hassan Yunus, Tanjung Surat, 81900	+601300300300
 Sekolah Menengah Sains Kota Tinggi	55347	11482	102	89	0	Tanjung Surat, 82200	+6078222475
-E22 SDE - Penawar Toll Plaza	30333	2966	307	88	1	SDE, Bandar Penawar, 82200	+6078612222
+E22 SDE - Penawar Toll Plaza	30333	2966	307	88	0	SDE, Bandar Penawar, 82200	+6078612222
 K2 Hotel Desaru	45898	6383	100	88	1	7-1 Jalan Jelutong 1, Tanjung Surat, 81930	+6078861224
 Klinik Pergigian Medissa	42882	6600	35	88	1	Jalan Kempas 3, Tanjung Surat, 82200	+60104003661
 Marrybrown	58681	20395	32	88	1	Pusat Bandar Penawar, Bandar Penawar, Desaru, Tanjung Surat, 81930	+6078221135
@@ -88,7 +88,7 @@ PBT Pengerang, Bandar Penawar, Johor.	41506	4789	133	88	1	No 7, Jalan Kempas 1, 
 Rossie Aesthetic Desaru	52468	7405	23	88	1	No 1, 1st Floor, Jalan Semarak 1, Taman Desaru Utama, Bandar Penawar, Tanjung Surat, 81930	+60179942699
 Rossie Aesthetic Desaru	56638	21615	23	88	1	No 1, 1st Floor, Jalan Semarak 1, Taman Desaru Utama, Bandar Penawar, Tanjung Surat, 81930	+60179942699
 SK Bandar Penawar	55210	20314	50	88	1	Tanjung Surat, 81930	+6078221084
-Tourism KEJORA Department	59198	19950	8	88	1	Unit Pengurusan Fasiliti, Kejora Headquarters, Bandar Penawar Kota Tingg, 81900, Jalan Dato Haji Hasan Yunus, Tanjung Surat, 81930	+6078843000
+Tourism KEJORA Department	59198	19950	8	88	0	Unit Pengurusan Fasiliti, Kejora Headquarters, Bandar Penawar Kota Tingg, 81900, Jalan Dato Haji Hasan Yunus, Tanjung Surat, 81930	+6078843000
 Klinik Kesihatan Bandar Penawar	61798	21358	34	87	0	No.5, Jalan Pembangunan, Tanjung Surat, 81930	+6078225887
 Nasi Ayam Lepau Bandar Penawar	49379	6455	152	87	1	147 Jalan Jelutong 1, Tanjung Surat, 81930	+601110889221
 Tenggaratelecentreskscitymallbandarpenawar	42058	5909	98	87	1	G-11, Ground Floor, SKS CITY MALL, Jalan Kempas 1, 81930 Bandar Penawar, Tanjung Surat	
@@ -101,7 +101,7 @@ Apam Balik Warisan Bandar Penawar	46370	6433	10	85	1	Jalan Kempas 5, Tanjung Sur
 Chan Furniture - Desaru	47376	6382	86	85	1	67&69, Jln Jelutong 1, Tanjung Surat, 81930	+6078336028
 Eco-Shop	47854	6360	13	85	0	83, 85, 87 (Ground & 1St Floor, Jln Jelutong 1, Tanjung Surat, 81930	+6072830123
 Hotel Kita	51132	6865	1	85	1	A9-02, Jalan Cengal 1, Tanjung Surat, 81930	+6078861651
-Jabatan Pendaftaran Negara	57856	20079	133	85	1	Bangunan Kejora, Aras 3, Jalan Dato Haji Hassan Yunus 1, Bandar Penawar, Johor, Tanjung Surat, 81900	+6078227317
+Jabatan Pendaftaran Negara	57856	20079	133	85	0	Bangunan Kejora, Aras 3, Jalan Dato Haji Hassan Yunus 1, Bandar Penawar, Johor, Tanjung Surat, 81900	+6078227317
 Little Abd Desaru Utama - Little Huffaz	52536	7497	50	85	1	19, Jalan Semarak 1, Taman Desaru Utama, Bandar Penawar, Tanjung Surat, 81930	+601128962804
 Muslim Homestay Desaru - Free Wi-Fi	51387	1460	1	85	1	22, Jalan Meranti 1, Bandar Penawar, 81930	+60197070005
 NHS Motor	46558	6416	268	85	1	No 27, Jln Jelutong 1, Tanjung Surat, 81930	+6078861800
@@ -221,7 +221,7 @@ Laman Selera DU Kabin	50625	2373	815	74	0	PTB9326 Jalan Persiaran Desaru Utama, 
 Pasti Al Farabi III	56661	22763	106	74	1	13, Jalan Setia, Tanjung Surat, 81930	+60196413720
 Terminal Bas And Teksi Bandar Penawar	58231	20248	4	74	0	BANDAR PENAWAR, Tanjung Surat	
 Bilik Penolong Pengarah Eksekutif Muzium Nelayan Tanjung Balau, Desaru	59295	19788	29	73	1	Tanjung Surat	
-Chea-Ee Industries	44845	14392	86	73	1	81900 Lot PTB 1477, Jalan Industri B Kawasan Industri Fasa II Jalan Dato Onn, Bandar Penawar Kota Tinggi Johor, Tanjung Surat, 81930	+6078225757
+Chea-Ee Industries	44845	14392	86	73	0	81900 Lot PTB 1477, Jalan Industri B Kawasan Industri Fasa II Jalan Dato Onn, Bandar Penawar Kota Tinggi Johor, Tanjung Surat, 81930	+6078225757
 Coway Bandar Penawar	50767	6765	12	73	1	Coway Bandar Penawar @ CikNa, Jalan Cengal 1, Taman Desaru Utama, 82200 Bandar Penawar, Johor, Tanjung Surat	+60172698414
 Klinik Johor 16 Jam Bandar Penawar	49123	6368	159	73	1	135, Jln Jelutong 1, Tanjung Surat, 81930	+60107680136
 Pak Din Chef Desaru	43127	6446	147	73	1	Jalan Kempas 5, Tanjung Surat, 81930	+60174371596
@@ -236,7 +236,7 @@ Sekolah Menengah Kebangsaan Bandar Penawar	59505	20970	50	72	1	Tanjung Surat
 Bandar Penawar Desaru Johor	45561	4324	64	71	0	Tanjung Surat	
 Bandar Penawar Desaru Johor	50767	6738	64	71	0	Tanjung Surat	
 Rasta Vape	51000	20259	2	71	0	Pusat Bandar Penawar Jalan Dato On, Tanjung Surat, 81930	+601110042678
-Broasted by SugarBun, Bandar Penawar	41375	6016	32	70	1	2 Jalan Bukit Kempas Utama, Johor Bahru, 81200	+60167331655
+Broasted by SugarBun, Bandar Penawar	41375	6016	32	70	0	2 Jalan Bukit Kempas Utama, Johor Bahru, 81200	+60167331655
 KOPINIKASI	50966	20632	10	70	1	Gerai No 5, Bazar Awam, Tanjung Surat, 81930	+60138812280
 Klinik Idaman	59403	21007	181	70	1	No.A-3, Kedai Pusat Bandar, Jalan Dato Onn, Tanjung Surat, 81930	+601155565317
 Mara Professional College	51842	12659	56	70	1	Jalan Ungku Abdul Aziz, Tanjung Surat, 81930	+6078842222

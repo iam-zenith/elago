@@ -21,7 +21,7 @@ Warung Laksa Buyong, Ulu Langat	61633	58352	44	97	1	Jalan Sungai Lui, Hulu Langa
 Batu 18 Hulu Langat	52337	63846	64	96	0	22 Jalan Hulu Langat, 43100	
 Changkat Telang	52804	63207	72	96	1	49, 49, B52, Hulu Langat, 43100	+60162423157
 KK Super Mart	932	34541	31	96	1	No: 10, Jalan UP 1/5, Melawati, 68000	+60162281822
-Kemensah Chalet & Waterfall	932	21732	80	96	1	Jalan kg orang asli kg kemensah, Hulu Langat, 68000	
+Kemensah Chalet & Waterfall	932	21732	80	96	0	Jalan kg orang asli kg kemensah, Hulu Langat, 68000	
 Klinik Ukay Perdana (Dr Abd Hakam Abdah)	727	34910	295	96	1	24, Jalan UP 1/5, Melawati, 68000	+60341628052
 Restoran Ali Maju	2765	32045	60	96	0	No. 20 & 21, No. 20 & 21, Jalan UP 1/1, Melawati, 68000	+60341025036
 Restoran Nasi Vanggey Ukay Perdana	2383	32214	291	96	1	26 Jalan U P 1/2, Melawati, 68000	+60125295656
@@ -43,7 +43,7 @@ KGB Camp	9710	25064	444	93	0	Lot 18572, Kg Kemensah, Jalan Taman Zooview, Hulu K
 Keedsflix Preschool Ukay Perdana	1837	32242	106	93	1	Block C, Spring Ville Apartment, SC-0110, Jalan UP 1/1D, Melawati, 68000	+60102666179
 Satay Sedap Ukay Perdana	170	34741	2	93	1	24, Jalan UP 1/7, Melawati, 68000	+60123636278
 Semanis Bakeri	51535	63950	68	93	1	AG-02, (Tingkat Bawah) Blok A, Batu 18, Jalan Impian Warisan 3, Hulu Langat, 43100	+60135711183
-Surau Ar-Raudhah	8624	29372	36	93	1	Persiaran Sierra Ukay, Melawati, 68000	+60127798122
+Surau Ar-Raudhah	8624	29372	36	93	0	Persiaran Sierra Ukay, Melawati, 68000	+60127798122
 Tom Yam - Ukay Perdana	2372	31980	44	93	1	Jalan UP 1/2, Melawati	
 Laila Seafood	58220	41979	2	92	1	Hulu Langat, 43100	+60194825769
 MFA College	1467	31964	287	92	1	unit c-1-28 blok c kondo, Spring Ville Apartment, Jalan UP 1/1D, Melawati, 68000	+60341619138
@@ -53,14 +53,14 @@ Smart Reader Kids Ukay Perdana	546	34375	106	92	1	No.1, 1A, Jalan UP1/6, Melawat
 Beringin Cabin	62281	52542	1	91	1	PT 13611, Batu 19 Kampung Perdik, Jalan Hulu Langat, 43100	+60135909373
 Cabin Lubuk Batu Pecah	61303	32494	42	91	1	batu 21 kg lubuk manggis, Hulu Langat	
 Campsite atok am	64557	21014	375	91	1	Lot 3460, batu 22 sungai lopo, Hulu Langat, 43100	+60192108221
-Kasturi Cabin	58612	57087	815	91	1	kampung lubuk kelubi, Hulu Langat, 53100	+60122522235
-Masjid Al Hidayah Taman Melawati Hulu Kelang Selangor	16002	18355	36	91	1	Masjid Al-Hidayah Jalan Melawati 5 Taman Melawati, 53100	
+Kasturi Cabin	58612	57087	815	91	0	kampung lubuk kelubi, Hulu Langat, 53100	+60122522235
+Masjid Al Hidayah Taman Melawati Hulu Kelang Selangor	16002	18355	36	0	0	Masjid Al-Hidayah Jalan Melawati 5 Taman Melawati, 53100	
 Masjid Kampung Kuala Perdik	58083	55520	36	91	1	Kampung Kuala Perdik, Hulu Langat, 43100	+60193870986
 Post Centre Ukay Perdana	1308	32779	82	91	1	Melawati	+60341629360
 Taman Ukay Perdana	739	37462	77	91	1	jalan up 1/5, Melawati, 68000	
 Camelia Event Space	2099	32120	127	90	1	Melawati	+60126646840
 Kampung Padang	58589	41052	77	90	1	Batu 20, Hulu Langat	
-Kemensah Valley Recreation and Chalet	1387	20600	375	90	1	Jalan Taman Zooview, Ampang, 68000	+60123270679
+Kemensah Valley Recreation and Chalet	1387	20600	375	90	0	Jalan Taman Zooview, Ampang, 68000	+60123270679
 Laundry Hub	1194	33602	100	90	1	Jalan UP 1/1, Melawati, 68000	+60162146770
 Sierra Manggis Event Space	62190	29449	1	90	1	3581, Jalan Pangsun, Batu 21, Hulu Langat, 43100	+60192631293
 TanahTara - A Celebration	52804	63680	1	90	1	21 Jalan Hulu Langat, 43100	+60169839715
@@ -144,7 +144,7 @@ Rumah Kebun Camping Ground	36556	62337	375	79	1	Batu 14, Majlis Perbandaran Kaja
 UK Gym Fitness Center - Ukay Perdana	147	34972	49	79	1	32, 18, Jalan UP 1/7, Melawati, 68000	+60196110165
 Ag Manggis Cottage	53020	63217	180	78	0	2i Jalan Hulu Langat, 43100	
 Choon Hwa School	52394	64053	50	78	0	25 Jalan Hulu Langat, 43100	
-Hulu Langat Home Stay Eco Farm	57030	61925	1	78	1	24 Jalan Sungai Besi, Bandar Kuala Lumpur, 55100	+60163948400
+Hulu Langat Home Stay Eco Farm	57030	61925	1	78	0	24 Jalan Sungai Besi, Bandar Kuala Lumpur, 55100	+60163948400
 Jerang Agro Farm	58208	64701	131	78	0	LOT 1522 BATU 19, 1/4, Jalan Sungai Lui, Jalan Sg. Jerang, Hulu Langat, 43100	+60196667358
 Keedsflix Quranic Centre Ukay Perdana	1911	31947	287	78	1	No 5-1A 1st floor, Taman Ukay Perdana, Jln. UP 1/3, Melawati, 68000	+60196188136
 Pusat Tuisyen Al-Hafiz Taman Ukay Perdana, Ampang, Selangor.	1939	31769	56	78	1	JALAN UP 1/1,TAMAN UKAY PERDANA, Melawati, 68000	+60163534921
@@ -175,7 +175,7 @@ Serenia Gardens, SU2	8226	29851	45	77	0	Jalan Sierra Ukay 2, Ampang, 68000
 Soi 55 Thai Kitchen	2287	32256	3	77	0	22 Jalan UP 1/2, Ampang, 68000	
 Soseol	1621	32314	321	77	0	SC-SG-21 Spring Villa Apartment, Ampang, 68000	
 Spring Ville Apartment Blok B	1382	32659	123	77	0	Jalan UP 1/1D, Ulu Kelang, 68000	
-Surau Al-Insaniah Kampung Padang	59044	39738	36	77	1	Hulu Langat, 43000	
+Surau Al-Insaniah Kampung Padang	59044	39738	36	77	0	Hulu Langat, 43000	
 TKC NURSERY & DAYCARE CENTRE UKAY PERDANA	2741	32112	609	77	1	SC-SG16, JLN UP1/1D, Kuala Lumpur, 68000	+60123243611
 Villa Duta Condominium, Bukit antarabangsa	1768	27706	123	77	0	Jalan Bukit Mulia, Bukit Anyarabangsa, Ampang, 68000	
 Warung Nasi Lemak & Kuih Muih Nur Shafiqa (Wardana)	1746	29800	74	77	0	Jalan UP2/1, Ampang, 68000	
@@ -203,12 +203,12 @@ Bukit Ukay Perdana.	2941	29850	64	74	0	Melawati
 Cemara Jaya Construction Sdn Bhd	335	35032	430	74	0	31a Jalan 1/6, Ampang, 68000	
 Orchard Homestay Hulu Langat	60160	61915	70	74	1	Batu 18.5 Kampung Jawa, Hulu Langat, 43100	+60192071944
 Pusat Didikan Al-Istiqamah	329	34292	287	74	1	No 6-1A, Taman Ukay Perdana, Jalan UP 1/7, Melawati, 68000	+60192871036
-Taman Sari Bed and Breakfast	55978	58980	64	74	0	Batu, 18, Jalan Hulu Langat Jaya 2/2, 43200	+60192714299
+Taman Sari Bed and Breakfast	55978	58980	64	0	0	Batu, 18, Jalan Hulu Langat Jaya 2/2, 43200	+60192714299
 Behave Ampang	2088	31543	362	73	1	2-3A, Jalan UP 1/2, Melawati, 68000	+60148478117
 Beit Hanoun Studio	1257	32866	49	73	1	19, Jalan UP 1/8, Melawati, 68000	+60192140405
 Desa Tuah Homestay and TNT Stable	60495	55958	0	73	1	Lot 2668, Kg Kuala Perdik Seberang, Jalan Ulu Lui Batu 18, Hulu Langat, 43100	+60122689119
 Pasar Juadah Ukay Perdana 4	352	34652	461	73	1	Melawati	
-Penapis Air Coway Promosi	2486	27900	135	73	1	Penapis Air Coway Promosi By Shima Jalan Mamanda Kecil 1, Kampung Melayu Ampang, 68000 Ampang, Selangor, Pandan Indah	+60133405759
+Penapis Air Coway Promosi	2486	27900	135	73	0	Penapis Air Coway Promosi By Shima Jalan Mamanda Kecil 1, Kampung Melayu Ampang, 68000 Ampang, Selangor, Pandan Indah	+60133405759
 Sungai Kemensah	483	21999	129	73	0	Jalan Taman Zooview, Ampang	
 Taman Ukay Perdana 2 Ampang Selangor	2469	29987	27	73	0	Jalan Up 2 1, Melawati	
 Kem Latihan & Rekreasi Sungai Congkak	48546	30951	375	72	0	Sungai Congkak, 43100	+60163948400
@@ -225,7 +225,7 @@ Kg Jawa Bt 18 Hulu Langat	57924	61811	64	71	0	Hulu Langat
 Klinik Desa Hulu Kelang(Kg Pasir)	1586	27344	188	71	1	Melawati	
 Masjid Pangsun, Batu 23 Hulu Langat	64148	22554	36	71	1	Hulu Langat	
 Surau Al Jannah Taman Impian Warisan	51615	63797	36	71	1	Hulu Langat, 43100	
-ATV Adventure Park, Kemensah	7315	23661	42	70	1	Jalan Taman Zooview, Melawati, 68000	+60206738247
+ATV Adventure Park, Kemensah	7315	23661	42	70	0	Jalan Taman Zooview, Melawati, 68000	+60206738247
 Astra Orchard Villa Hulu Langat Homestay	58903	53273	1	70	1	Lot 2510, Bt 19 3/4, Kg Lubok Kelubi, Hulu Langat, 43100	+601121848089
 Jururawat, Fisioterapi & Rawatan Body Alignment - HICNursing	2099	32340	284	70	1	21 Jalan UP 1/3, Melawati, 68000	+601111697571
 Kg Lubuk Kelubi	57491	47160	64	70	0	Hulu Langat	+60176583412
@@ -249,7 +249,7 @@ Two Sungai Residence	52104	34537	17	68	0	Lot 3489, Jalan Sungai Congkak, Hulu La
 Astra Orchard Villa Hulu Langat Homestay	57969	49655	1	67	0	Lot 2510, Bt 19 3/4, Kg Lubok Kelubi, Hulu Langat, 43100	+601121848089
 D'Congkak Resort	53390	36702	375	67	0	3 Jalan Sungai Congkak, Hulu Langat, 43100	+60196649266
 Future Associates	801	34756	349	67	0	20 Jalan UP 1/5, Melawati, 68000	+60341475800
-Kia Spectra Promotion	50915	13184	87	67	0	G&M no 6, Jalan memanda 7 ampang point G&M no 6, Jalan memanda 7, Majlis Perbandaran Kajang, 68000	+60122797262
+Kia Spectra Promotion	50915	13184	87	0	0	G&M no 6, Jalan memanda 7 ampang point G&M no 6, Jalan memanda 7, Majlis Perbandaran Kajang, 68000	+60122797262
 Klinik Desa Batu 18	52075	64844	188	67	0	Jalan Hulu Langat, 43100	+60390213210
 LK Auto Car and Tyre Services	1876	31818	61	67	0	No. 1 - G, Jln. UP 1/3, Melawati, 68000	+60341050212
 Atfal Kids	972	34349	106	66	0	2-1A, Jalan UP 1/5, Melawati, 68000	+60341616974
@@ -260,7 +260,7 @@ Sierra Hijauan by IJM Land	4351	32224	77	66	0	Jalan UP5/7, Ukay Perdana, Melawat
 The Dobi Ukay Perdana	284	34393	100	66	0	8 G, Jalan UP 1/7, Melawati, 68000	+60122716919
 Leypark corner	59630	59267	147	65	0	Bt 19 kg kuala perdik, Hulu Langat, 43100	+60127802032
 Asli Adventure Camp	64221	21021	375	64	0	Hulu Langat, 43100	+60136799276
-Halal Mart Zpr	1456	27253	45	64	0	1 Jalan Ukay 2, Ampang, 68000	+60134312466
+Halal Mart Zpr	1456	27253	45	0	0	1 Jalan Ukay 2, Ampang, 68000	+60134312466
 Ladang Agro Nusa Alam	56030	62224	450	64	0	Lot 2266, Jalan Sungai Lui, Batu 18, Kampung Jawa, Hulu Langat, 43100	+60189663780
 TPW Harga Lagi Baik	36852	53264	135	64	0	A-3-3A, Emerald Avenue, Jalan PS 11, Prima Selayang, Batu Caves, 61800	+60168582435
 My Happy BUGER Batu 18	52832	63605	203	63	0	18 Jalan Hulu Langat, 43100	+60173373755
@@ -310,6 +310,6 @@ Surau Az Zunnur	2594	29401	36	0	0	Pangsapuri Sri Wira, Melawati, 68000	+60192670
 KadKahwin Ampang	2628	32098	222	52	0	19 Jalan U P 1/2, Melawati, 68000	+60328573473
 Maxdent Academy	2053	32015	6	52	0	11 Jalan UP 1/3, Melawati, 68000	+601170286234
 Warong Selera D'Bonda	56092	62262	20	52	0	Jalan Sungai Lui, Kampung Tanjong Paoh, 43100 Hulu Langat, Selangor	+60183810514
-Ladang Wadi Birhah	58510	46336	101	50	0	19 Jalan 2, Cheras, 43200	+60192891381
+Ladang Wadi Birhah	58510	46336	101	0	0	19 Jalan 2, Cheras, 43200	+60192891381
 Xtremo Adventure Park	60187	60612	42	47	0	Lot 2266, Batu 18, Jalan Sungai Lui, Hulu Langat, 43100	+60189003737
 Blitz and Co Central Kitchen	159	35021	229	43	0	32-2B, Jalan UP 1/7, Melawati, 68000	+60166715961

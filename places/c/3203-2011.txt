@@ -131,7 +131,7 @@ SC Neighbourhood Market, Sg. Buloh	40225	18132	13	99	0	Lot1, Jalan Dataran Villa
 SMK Bandar Baru Sungai Buloh	35831	32312	50	99	0	Jalan BRP 1/10, Sungai Buloh, 47000	+60361568482
 SMK Bukit Rahman Putra	31344	14778	50	99	0	No. 1, Jalan BRP 7/1, Bukit Rahman Putra, Sungai Buloh, 47000	+60361574670
 Salai Buloh	36056	33573	2	99	1	No. 5 Gerai MBSA Jalan Kuala Selangor/Sungai Buloh Seksyen U19, 47000	+601133157805
-Sate Kajang Hj. Samuri (Jejantas Sg Buloh)	54453	45646	108	99	1	SB Overhead Bridge, S-14SB, S-16-SB & S- 18, Petaling Jaya, 46000	+60167108483
+Sate Kajang Hj. Samuri (Jejantas Sg Buloh)	54453	45646	108	99	0	SB Overhead Bridge, S-14SB, S-16-SB & S- 18, Petaling Jaya, 46000	+60167108483
 Shell	36238	33124	41	99	0	Lot Pt4087 Bdr Baru Sg Buloh, Sungai Buloh, 47000	+60361401314
 Shell	47405	41529	41	99	0	Bt 3 Kg Baru Sec U19 Sg Buloh, Sungai Buloh, 40160	+60361562468
 Shell	58231	41313	41	99	0	10-3a Jalan PJU, Petaling Jaya, 47830	+60125268061
@@ -286,7 +286,7 @@ Visionex Optometrist	9978	48110	327	98	1	3-G, Jalan Eserina, U16/AA Elmina East,
 Warung Che Bunga	47616	25896	16	98	1	jalan kampung melayu sungai buloh medan selera, 47000	+60123402274
 Welly Complex @ Sungai Buloh (Showroom)	36352	29711	268	98	1	4, Jalan BRP 1/6, Sungai Buloh, 47000	+60361561768
 World Fitness Gym	36147	29293	49	98	1	59, 27-59, Jalan BRP 1/4, Sungai Buloh, 47000	+60361504155
-Yessir Tyres Solution	296	64776	104	98	1	Jln Elektron U16/L, Shah Alam, 40170	+60192622980
+Yessir Tyres Solution	296	64776	104	98	0	Jln Elektron U16/L, Shah Alam, 40170	+60192622980
 ZF Salai	17800	8863	2	98	1	18, Jalan Kuang, 48050	+60186690448
 Zul Erwan Veterinary Clinic	43827	30542	282	98	1	28 Jalan Nautika B U20/B, Sungai Buloh, 40160	+60361489700
 iRenew Mobile Sg Buloh	43815	31002	53	98	0	Seksyen U20, 25, Jalan Nautika U20/A, Sungai Buloh, 40160	+60102466818
@@ -377,7 +377,7 @@ Subway	38059	29341	170	97	1	2390, Jalan 1A-1, Bdr Baru Sg Bulo, Seksyen U20, Sun
 Sungai Buloh Guan Yin Temple	41659	42209	257	97	1	1675, Jalan Perkhidmatan U19, Sungai Buloh, 40160	+60361564617
 Supermax Corporation Berhad	38098	11324	124	97	1	Putra Industrial Park, Lot 38, Jalan BRP 9/2a, Sungai Buloh, 47000	+60361452328
 Surau Al-Muhajirin Mutiara Subang	16685	51575	36	97	0	Shah Alam, 40150	+60192143101
-Surau Nurul Iman Kampung Sri Indah Sg Buloh	44089	17640	36	97	0	54200, Jalan 15/56 AU3 Keramat, Sungai Buloh, 47000	
+Surau Nurul Iman Kampung Sri Indah Sg Buloh	44089	17640	36	0	0	54200, Jalan 15/56 AU3 Keramat, Sungai Buloh, 47000	
 Surau Qardul Hasan	53265	31017	36	97	1	Sungai Buloh, 47000	
 Sutera Damansara Ria 3	58840	47634	80	97	1	Jln PJU 10/17, Petaling Jaya, 47830	
 Tadika Taska Amal Soleh	39639	17454	106	97	1	35-1, Jalan Dataran Villa Putra 1, Sungai Buloh, 47000	+60139183804
@@ -424,7 +424,7 @@ GS Cycle	59591	40363	268	96	1	N 002 - N 005 GF, VISTA SHOP, Jalan PJU 10/2b, Pet
 Hair Depot	60165	47831	619	96	1	No. 36G, Ground Floor, Jalan Tun Mohd Fuad, Petaling Jaya, 52200	+60367311572
 Hazam Frozen	15456	58279	13	96	1	43, Jalan Musytari Am U5/Am, Shah Alam, 40150	+60193186997
 Honda Service Centre Sg. Buloh	18625	32126	243	96	0	Jalan Kuala, Sungai Buloh, 47000	
-Hospital Al-Sultan Abdullah	59784	22053	275	96	1	Hospital Al-Sultan Abdullah, Universiti Teknologi MARA, Puncak Alam, 42300	+60333963000
+Hospital Al-Sultan Abdullah	59784	22053	275	96	0	Hospital Al-Sultan Abdullah, Universiti Teknologi MARA, Puncak Alam, 42300	+60333963000
 Imarah Auto SDN BHD	13511	25873	150	96	1	2, Jln Kuala Selangor, Sungai Buloh, 47000	+60360385904
 KD Dynamic Auto Sdn. Bhd	42495	61898	61	96	1	14, Jalan TSB 10, Taman Industri, Petaling Jaya, 47000	+60361597373
 Klinik Pergigian AN NAJAH - Tasik Biru	7389	2134	35	96	1	Tasik Biru, A-1-4, Jalan Laguna Biru 1 Taman Tasik Biru, Rawang, 48050	+601165778271
@@ -488,7 +488,7 @@ Zarra Nasi Ayam	32656	36686	16	96	0	9, Jalan U19/C, Sungai Buloh, 47000
 Ziqi Barber	58879	41135	110	96	1	G005, SEASON SQUARE, Jalan PJU 10/3C, Petaling Jaya, 47830	+60189501074
 严木中医诊所 Well -Mart	33388	1172	281	96	1	3-a, Jalan S.P 12a, Sungai Buloh, 47000	+60163288337
 和记海鲜饭店	41597	39325	11	96	1	Lot 4129 & 4139, Jalan Perkhidmatan, Kampung Baru Sungai Buloh, 47830	+60123562600
-福顺肉骨茶	47547	42523	11	96	1	Jalan Sungai Buloh, 47100	+60129754156
+福顺肉骨茶	47547	42523	11	96	0	Jalan Sungai Buloh, 47100	+60129754156
 聚味點心樓 Restaurant Jumei Dim Sum	41437	39691	329	96	1	Perkhidmatan Kampung Baru, 3 Jalan Perkhidmatan U19, Sungai Buloh, 40160	+60361403119
 7-Eleven	15445	47455	31	95	1	Subang Bestari, Shah Alam, 40150	+60361413148
 99 Speedmart	57503	38758	13	95	0	No: 1 & 3 (Ground Floor Jalan PJU 10/10B, PJU 10, Petaling Jaya, 47800	+60333626863
@@ -624,7 +624,7 @@ Little Leaders	23672	54247	106	94	0	Jalan Nova K U5/K, Shah Alam, 40150	+6017470
 Little Qalifa Child Care Centre Elmina	10017	48128	106	94	1	AA U16/AA, 3-1 Jalan Eserina, Persiaran Elmina, Shah Alam, 40160	+60123260601
 Lola Fitness Studio	44976	63340	49	94	1	PEUGEOT Kota Damansara, 3 Jalan Teknologi, Petaling Jaya, 47810	+60182558455
 MK Sound Acc	64232	39022	105	94	1	2 Jalan PJU 10/9C, Petaling Jaya, 47830	+60129108505
-Maahad Az-Zein Al-Makki	8550	36906	287	94	1	PT 184, Jalan Parit Baru, Kg Bukit Kuching Tengah, Sungai Buloh, 45800	+60133393112
+Maahad Az-Zein Al-Makki	8550	36906	287	94	0	PT 184, Jalan Parit Baru, Kg Bukit Kuching Tengah, Sungai Buloh, 45800	+60133393112
 Makan Time	45266	63905	10	94	1	Jalan Teknologi 3/9, Petaling Jaya, 47810	+60133239366
 Manjaku	38155	29489	386	94	1	No.2386-2387, Jalan 1A/1, Bandar Baru, Sungai Buloh, 47000	+60361402329
 Masjid Jamek Sungai Plong	15637	29440	36	94	0	Masjid Jamek Sungai Plong KM 26, Sungai Buloh, 47000	+60135700085
@@ -635,7 +635,7 @@ My Prajna	36107	23181	90	94	1	49, Jalan BRP 4/7, Sungai Buloh, 47000	+6016228494
 Nasi Kukus Che'taa	11536	40698	16	94	1	LOT 1850, 1A, Jln Gajah 24, Sungai Buloh, 40160	+60198411242
 Novel Furniture Sdn Bhd	32875	50110	86	94	1	Lot 2360, Jalan Khalifah Zakaria 2, Shah Alam, 47000	+60361405080
 Poliklinik Iman	20929	10517	188	94	1	14, Jln Melati, Kuang, 48050	+60360399867
-Post Centre Paya Jaras - Tapak Pasar Malam	25116	37053	861	94	0	Pasar Malam Batu 3, 9 Jalan Mutiara Subang 1, Subang Jaya, 47500	+60166050075
+Post Centre Paya Jaras - Tapak Pasar Malam	25116	37053	861	0	0	Pasar Malam Batu 3, 9 Jalan Mutiara Subang 1, Subang Jaya, 47500	+60166050075
 Powerplus Enterprise	35151	3308	87	94	1	No 20, 1, Jalan Saujana Akasia, Sungai Buloh, 47000	+60122770476
 Prosperous Nursery	36813	14182	298	94	1	40, Jalan BRP 7, Sungai Buloh, 47000	+60192358517
 Pusat Tahfiz Az Zahrah Lilbanat	21469	62018	287	94	1	25, Jalan Matahari Z U5/Z, Shah Alam, 40150	+60176393257
@@ -682,7 +682,7 @@ eRobotclub STEAM Robotics Learning Centre	45221	64479	603	94	1	12 Jalan Teknolog
 聚軒鮮味飯館	41545	39428	11	94	1	Sungai Buloh, 47000	+60361561817
 ANR Barber Shop	58812	40836	110	93	1	Season Square, Lot G-067, Jalan PJU 10/3C, Petaling Jaya, 47830	+60189404277
 Adarasa Cafe (Branch Kuang)	17464	13262	2	93	1	Berhadapan Petronas Kuang, Lot 2391-A4, Jalan Besar Kuang, Kg Damai, 47000	+60192744920
-Agro Bank	38217	29749	328	93	1	Bangunan UMNO, Sungai Buloh, 47830	+60361567207
+Agro Bank	38217	29749	328	93	0	Bangunan UMNO, Sungai Buloh, 47830	+60361567207
 Akademi Tahfiz Al-Khawarizmi	23875	54406	90	93	1	14-3, Jalan Nova K U5/K, Shah Alam, 40150	+60148804315
 Alive Hardware Trading -M Sdn Bhd	33535	44681	71	93	1	872 Jalan Kampung Baru, Sungai Buloh, 40160	+60122377044
 Alwi's Food	41940	30550	2	93	0	87, Jalan Nautika B U20/B, Sungai Buloh, 40160	+601159818303
@@ -707,7 +707,7 @@ Kaki-Kaki Reflexology	32585	17189	508	93	1	3, Jalan BRP 6/12, Bukit Rahman Putra
 Kampung baru,sungai buloh	35801	45058	64	93	0	sungai buloh, Ijok, 47000	+601123523240
 Kay's Steak & Lobster (Elmina)	8692	47939	76	93	1	27G Jalan Eserina Y U16/Y, Elmina Business Park Elmina, Shah Alam, 40160	+60378590009
 Kecemasan Hospital Sungai Buloh	29502	37060	248	93	1	Sungai Buloh	
-Khaleeda homestay cabin house	24365	51366	70	93	1	12 Jalan Pangsoon, Hulu Langat, 43100	+60192675929
+Khaleeda homestay cabin house	24365	51366	70	93	0	12 Jalan Pangsoon, Hulu Langat, 43100	+60192675929
 Kian Contract Sdn Bhd	42860	12664	1039	93	1	No. 1 (Lot 47) Jalan PBI 4, Perindustrian Bukit Indah, Sungai Buloh, 47000	+60361512533
 Klinik Eryna	25270	54377	34	93	1	36, Jalan Nova U5/N, Shah Alam, 40150	+60192909502
 Klinik Pergigian 32Gigi	35396	28929	35	93	1	38, Jalan BRP 1/2, Sungai Buloh, 47000	+60102449229
@@ -747,7 +747,7 @@ RR Dynamic Auto Services & Parts	33734	35567	150	93	0	No 2092, Jalan 3/1, Sungai
 Rekamega Hardware	1035	37992	71	93	1	Lot 1462, Jln Kubu Gajah, Sungai Buloh, 47000	+60102251462
 Restoran Nasi Ayam Kak Siti 7	46580	29160	16	93	1	Jalan Kusta, Sungai Buloh, 47000	
 Restoran Pishangg Emas	898	27499	2	93	1	1195b, Jalan Merbau Sempak, Sungai Buloh, 47000	+60192141662
-Ros Thai Tomyam and Seafood	57793	41366	3	93	1	Ros Thai Tomyam & Seafood, Petaling Jaya, 47100	+60193955818
+Ros Thai Tomyam and Seafood	57793	41366	3	93	0	Ros Thai Tomyam & Seafood, Petaling Jaya, 47100	+60193955818
 RumaBukit	23682	2367	28	93	1	RumaBukit, Batu 19, Kuang, 48050	+60194990298
 SEPET Yard PASSO	1114	28759	87	93	1	No.1A Lot 1865, Sungai Buloh, 47000	+60183736295
 SK Sungai Pelong	20486	31060	40	93	0	Sungai Buloh, 40160	+60360383576
@@ -839,7 +839,7 @@ TWI South East Asia	18130	54084	233	92	1	2 Jalan Utarid D U5/D, Shah Alam, 40150
 Tahfiz Az Zahra Lilbanin	15524	29860	52	92	1	Lot No.170, PT51583, Batu 16, Sungai Buloh, 47000	+60124419765
 Taman Abadi Tanah Perkuburan Batu 17 Kuang	18511	15322	64	92	0	Kuang	
 Taska Imanina Genius	528	64322	106	92	0	1A Jalan Elektron M U16/M, Shah Alam, 40160	+60104486862
-Thai-Pore Malaysia	64273	63905	138	92	1	13 Jalan Rajawali 3, Puchong, 47170	+60378052296
+Thai-Pore Malaysia	64273	63905	138	0	0	13 Jalan Rajawali 3, Puchong, 47170	+60378052296
 The Store Sungai Buloh	37393	30833	73	92	1	Kompleks, Sungai Buloh, 47000	+60361577896
 Top Sky Furniture	30788	48690	241	92	1	Lot 49H & 49i Jalan Kampung, Kampung Baru Sungai, 47000, Sungai Buloh, 40160	+60361482877
 Toyota Kota Damansara	48304	46659	61	92	1	Lot 998, Jalan Subang, Sungai Buloh, 47000	+60361567988
@@ -887,7 +887,7 @@ King's Confectionery	37410	30650	68	91	1	Basement Floor, Kompleks Sg. Buloh, No.
 Klinik Dhaka	41477	39638	34	91	1	No. 4137, Jalan Perkhidmatan U19, Sungai Buloh, 47000	+60361414213
 Klinik Pergigian Supreme	59511	40550	35	91	1	N-008, Vista Shop, Jalan PJU 10/2b, Petaling Jaya, 47830	+601112271154
 Klinik Suami Isteri	46194	54928	188	91	1	60 Jalan Pekaka 8/3, Petaling Jaya, 47810	+60166653367
-Kolam Memancing Kampung Kijang - Kuala Pegang	36949	42136	109	91	1	Kampung Kijang, 09110, Sungai Buloh	+60136511299
+Kolam Memancing Kampung Kijang - Kuala Pegang	36949	42136	109	91	0	Kampung Kijang, 09110, Sungai Buloh	+60136511299
 Kota Damansara Community Forest Reserve	50102	60536	27	91	1	Jalan Merbah 10/1, Petaling Jaya, 47810	
 Laura Medina Cafe	24257	54825	28	91	1	17 Jalan Nova U5/N, Shah Alam, 40150	+60199832905
 Law Practice of Junny Erfisyahry	24286	54792	342	91	1	36-2, Jalan Nova K U5/K, Shah Alam, 40150	+60377344515
@@ -966,7 +966,7 @@ Kedai Makanan Wan Zhen	41579	40018	11	90	1	Lot 4148, Jalan Perkhidmatan, Kampung
 Kin Tatt Auto Service	41802	38309	150	90	1	Jalan Perkhidmatan U19, Sungai Buloh, 40160	+60123175922
 Kingoya Enterprise Sdn. Bhd.	27966	64081	262	90	1	43, Jalan Bulan U5/166, Shah Alam, 40150	+60378450187
 Lenser Asia	63693	62075	233	90	1	No. 20, Jalan PJU 3/49, Sunway Damansara, Petaling Jaya, 47810	+60378037887
-Masjid RRIM	33291	65298	36	90	1	148 Jalan Ampang, KLCC, 50450 Bandar Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia	
+Masjid RRIM	33291	65298	36	90	0	148 Jalan Ampang, KLCC, 50450 Bandar Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia	
 Mee Racun Titan	36107	33307	2	90	1	Medan Selera MBSA, Sungai Buloh, 47000	+60182611466
 Mighty Utan Toys	23125	48975	356	90	0	6893-G, Sek U5, Lot 71157, Persiaran Atmosfera, Shah Alam, 40150	+601123369369
 Moonleaf Medicare Centre (AIHI LIFE CARE)	54197	54947	314	90	1	36, SECTION 9, Jalan Rimba Riang 9/10, Petaling Jaya, 47810	+60129300233
@@ -976,7 +976,7 @@ PETRON R&R SgBuloh arah selatan	55347	46333	32	90	0	Petaling Jaya
 PSSCM Pusat Latihan Kuang	21458	4030	49	90	1	2002, Jalan Kuang, 48050	+60133053626
 Parcel Express Asia	7845	2060	244	90	1	No B02-18-A, Blok B, Jalan Laguna Biru 1, Rawang, 48050	+601158505745
 Pasar Sungai Buloh	41380	39445	252	90	1	Sungai Buloh	
-Pejabat cawangan MBSA BRP Sungai Buloh	34764	29488	133	90	1	20 Jalan Bukit Rimau, Shah Alam, 40460	
+Pejabat cawangan MBSA BRP Sungai Buloh	34764	29488	133	90	0	20 Jalan Bukit Rimau, Shah Alam, 40460	
 Pertubuhan Kuil Sri Maha Muthu Mariamman	41887	37570	264	90	1	Sungai Buloh, 40160	
 Po Po Food Court 寶寶美食館	36613	10843	11	90	1	173 Jalan MP 1, Sungai Buloh, 47000	+60196008115
 Poliklinik Famili dan Medi Kulit	39890	41445	159	90	1	31G, jalan kati EU 19/E, Sungai Buloh, 40160	+60361405388
@@ -1054,7 +1054,7 @@ Mr. Absorber Sungai Buloh	44054	30623	150	89	1	Seksyen U20, No. 17-G, Jalan Naut
 Mrt Sg Buloh	50323	32680	4	89	1	Petaling Jaya	+60378852585
 NIQ Engineering Sdn Bhd	20935	62520	482	89	1	Jalan Matahari AAU5/AA, Shah Alam, 40150	+60192370802
 Nadi Intelek - X	404	63844	287	89	1	23 Jalan Elektron U16/34, Shah Alam, 40160	+60139884267
-Nasi AJ Ayam Cincang Denai Alam	387	63851	16	89	1	23, Jalan neutron U16/Q, Shah Alam, 40170	+60142041419
+Nasi AJ Ayam Cincang Denai Alam	387	63851	16	89	0	23, Jalan neutron U16/Q, Shah Alam, 40170	+60142041419
 Ninjaz Sungai Buloh	39059	29529	53	89	1	No. 361, Ground Floor, Jalan 1A/3, Fasa 1A Bandar Baru Sungai Buloh, Seksyen U20, 40160	+60189888050
 Nur Iman Seafood	42131	20033	2	89	1	Jalan Kusta, Sungai Buloh, 47000	+60173224099
 Padangs On Wheels	24632	55508	108	89	1	63-1, Jalan Nova K U5/K, Shah Alam, 40150	+60378317712
@@ -1159,7 +1159,7 @@ Shell Damansara Damai	62127	39068	41	88	1	2 Jalan PJU 10/10C, Petaling Jaya, 478
 Shell Damansara Damai	58492	38490	41	88	1	2 Jalan PJU 10/10C, Petaling Jaya, 47830	+60125268061
 Soffi Autopart	57765	37988	87	88	1	36, Jalan PJU 10/10d, Petaling Jaya, 47830	+60133451700
 Splendid Auto Services	358	63583	150	88	1	No. 25-G, Jalan Neutron Q U16/Q, Seksyen U16, Shah Alam, 40160	+60102397730
-Stargaze C&M	25878	62929	124	88	1	U5, No.2 & 2-1, Jalan T U5/T, Seksyen, Shah Alam, 47301	+60122606623
+Stargaze C&M	25878	62929	124	88	0	U5, No.2 & 2-1, Jalan T U5/T, Seksyen, Shah Alam, 47301	+60122606623
 Surau Elmina Valley, City of Elmina	802	54831	36	88	1	Elmina Valley, Shah Alam, 40160	
 Suria Infiniti Sdn Bhd	58612	41294	816	88	1	S-001A, SEASON SQUARE, Jalan PJU 10/3C, Petaling Jaya, 47830	+60361505399
 Syukri Nursery&landscape	47058	24665	298	88	1	35377 jalan kampung melayu batu 13, Sungai Buloh, 47000	+60169260034
@@ -1210,9 +1210,9 @@ Joy Fit 321 Nutrition Club	26493	64572	188	87	1	21-1, Jalan Bulan U5/BR, Shah Al
 KL Podcast Studio (Damansara Damai)	58595	40342	362	87	1	F-085, season square, Jalan PJU 10/3C, Petaling Jaya, 47830	+60173399720
 KZ Auto Service Centre	17151	65249	150	87	1	11, Jalan Pluto Az U5/Az, Shah Alam, 40150	+60122879899
 Kg. Setia, Kuang, Selangor	14995	5863	64	87	0	Kuang	+60162555255
-Kimma Sdn. Bhd.	60143	47802	96	87	1	B-7-09 BLK B, ATIVO PLAZA, NO.1, JLN PJU 9/1, BANDAR SRI DAMANSARA, Petaling Jaya	+60367311572
+Kimma Sdn. Bhd.	60143	47802	96	87	0	B-7-09 BLK B, ATIVO PLAZA, NO.1, JLN PJU 9/1, BANDAR SRI DAMANSARA, Petaling Jaya	+60367311572
 Klinik Famili Sofia	22027	35033	159	87	1	11,Jalan U 19/A, Taman Sri Buloh, Paya Jaras, Sungai Buloh, 47000, 40700	+60361431831
-Klinik Kesihatan Jengka 8	46199	34275	34	87	1	KLINIK KESIHATAN FELDA JENGKA 8, Sungai Buloh, 27000	+6092081555
+Klinik Kesihatan Jengka 8	46199	34275	34	87	0	KLINIK KESIHATAN FELDA JENGKA 8, Sungai Buloh, 27000	+6092081555
 Klinik Kesihatan Paya Jaras,Sg Buloh	28046	37668	133	87	0	Kg Paya Jaras Tengah, Sungai Buloh, 47000	+60361579135
 Klinik Perwira	38094	29293	34	87	0	Lot 2390, Jalan 1a/1, Sungai Buloh, 47000	+60361564738
 Lavin Home Sdn Bhd	41187	27306	86	87	1	Lot 448, 449, Jalan Perusahaan 2, Sungai Buloh, 47000	+60361431834
@@ -1238,8 +1238,8 @@ Restoran Mandeh	17641	13598	32	87	1	Kuang	+60123058135
 Restoran Siddiq	7895	2210	60	87	0	17, Jalan Laguna Biru 1, Rawang, 48050	+60360879506
 Restoran Tai Soon Curry House	36505	41448	2	87	1	438, Jalan Taiping, Sungai Buloh, 40160	+60122953488
 Restoran Zularies	15365	39725	16	87	1	Lot 2883, Jalan Paya Jaras, Sungai Buloh, 40160	+60142366353
-Rs venture auto sdn bhd	41813	63582	150	87	1	9, Jalan TSB 2, Petaling Jaya, 47800	+60123248622
-S&C Steel M Sdn Bhd	38399	42345	293	87	1	No.73a, Jalan KP5, Kawasan Perindustrian Kota Puteri, Sungai Buloh, 48100	+60122514818
+Rs venture auto sdn bhd	41813	63582	150	87	0	9, Jalan TSB 2, Petaling Jaya, 47800	+60123248622
+S&C Steel M Sdn Bhd	38399	42345	293	0	0	No.73a, Jalan KP5, Kawasan Perindustrian Kota Puteri, Sungai Buloh, 48100	+60122514818
 SC Galleria Sunway Damansara	62975	63923	61	87	1	Tech Park, 30 Jalan PJU 3/46 Sunway Damansara, Petaling Jaya, 47810	+60164454594
 Shaari Tomyam	1058	32641	3	87	1	347, Jalan Merbau Sempak, Sungai Buloh, 47000	+60182769401
 Shalani Carpets Sdn Bhd	43388	25707	338	87	1	Lot 1566, Jalan Kusta, Sungai Buloh, 47000	+60361565112
@@ -1268,7 +1268,7 @@ ALDO Kitchen & Home Furnishing	28182	65009	289	86	1	46 Jalan Bulan U5/168, Shah 
 Al-Amin Tropicana School	44299	30635	261	86	1	16-2, Jalan Nautika B U20/B, Sungai Buloh, 40160	
 Asfa Tomyam Seafood	35083	34381	2	86	1	2135, Jalan 3/1, Sungai Buloh, 47000	+60361560021
 Ayyam Subang	15047	62144	44	86	1	5 Jalan Uranus AG U5/Ag, Shah Alam, 40150	+601112248393
-Balai Polis Sungai Plong	14387	27180	48	86	1	Bandar Sungai Long Police Station, 2 Jalan SL 1/13, Kajang, 43000	+60360383322
+Balai Polis Sungai Plong	14387	27180	48	0	0	Bandar Sungai Long Police Station, 2 Jalan SL 1/13, Kajang, 43000	+60360383322
 Bestro Engineering	13181	56003	45	86	1	27 Jalan Uranus AJ U5/Aj, Shah Alam, 40150	+60378326922
 Bestro Engineering	13778	60840	45	86	1	27 Jalan Uranus AJ U5/Aj, Shah Alam, 40150	+60378326922
 Bilik Mayat Hospital Sg Buloh	51592	23648	243	86	1	Sungai Buloh	
@@ -1367,7 +1367,7 @@ De Asian Cafe	60040	38664	44	85	1	Petaling Jaya, 47830	+60122771113
 De Maketto Supermarket	47826	39299	910	85	1	G-G-01A, K1, K2, K4, Ground Level, Sqwhere Block G, Dataran Prestij Sqwhere, Jalan Sungai Buloh, Seksyen U19, Shah Alam, 40160	+60361439822
 Dewan Meranti MBSA	37261	22922	232	85	1	Jalan 1D, Fasa 1, Bandar Baru Sungai Buloh, Seksyen, 47000	
 Dobi Bubblelab	45818	56410	100	85	1	12, Jalan Pekaka 8/3, Petaling Jaya, 47810	+60166180088
-Dream Works Innovation Sdn Bhd	7514	27499	857	85	1	31 JALAN 15/23 TAMAN PERINDUSTRIAN TIONG NAM SEKSYEN 15, Shah Alam, 40200	+60378872118
+Dream Works Innovation Sdn Bhd	7514	27499	857	0	0	31 JALAN 15/23 TAMAN PERINDUSTRIAN TIONG NAM SEKSYEN 15, Shah Alam, 40200	+60378872118
 Fit Zone Gym	51080	25269	49	85	1	1f Jalan DBI 1, Sungai Buloh, 47000	+60192210231
 GLXY BUILDERS Sdn Bhd	45476	40045	135	85	1	Lot 57, Jalan Baru Sungai Buloh, 47000	+60321169797
 GPS Movers Sdn Bhd (HQ)	25110	51032	336	85	1	42, Jalan Nova U5/62, Shah Alam, 40150	+60178889509
@@ -1411,7 +1411,7 @@ Mitsubishi Motors Sg Buloh & Rawang Esperance Motors	47132	28838	61	85	1	29 Jala
 Miwawa Sdn. Bhd.	37592	19128	441	85	1	16, Jln Sb Jaya 7, Sungai Buloh, 47000	+60123227150
 Motoren Performance Auto	25298	63458	45	85	1	U5, No 13G Jalan Bulan BL U5/BL, Seksyen, Shah Alam, 40150	+60175763209
 MyMechanic - Car Repairs And Bodywork	13403	62718	189	85	1	Lot 3374-H Jln Tembusu, Shah Alam, 40150	+60327791084
-MyMechanic - Janie Auto Body Works	13300	63549	491	85	1	U 5, pillar no. 51 Laxmi Nagar, Shah Alam, 40170	+60102277549
+MyMechanic - Janie Auto Body Works	13300	63549	491	85	0	U 5, pillar no. 51 Laxmi Nagar, Shah Alam, 40170	+60102277549
 MyMechanic - Multi Brand Car Service Center Selangor	34007	35195	189	85	1	Lot 2126, Jalan 3/1, Bandar Baru, Sungai Buloh, Selangor, 47000	+60327791084
 MyMechanic Car Battery & Repair	19671	33582	396	85	1	55, Jalan Rambutan, Taman Paya Jaras Permai, Selangor, 47000	+60102277549
 MyMechanic Car Repairs & Garage	41733	28843	189	85	1	Bandar Baru Sungai Buloh, Selangor, 47000	+60392121214
@@ -1459,13 +1459,13 @@ Zolano Design Sdn Bhd	43582	43964	687	85	1	Lot 2248 - A, Kampung Baru, Sungai Bu
 Zr Kitchen	13374	3146	203	85	1	ZR kitchen lorong setia 7, Rawang, 48050	+60122532236
 lah seafood	39299	30043	2	85	1	Jalan Besar Bandar Baru Sungai Buloh, 47000	+60185705942
 §卍威靈宮卍§	38741	3879	90	85	1	98 Jalan MP 51, Sungai Buloh, 47000	
-厨房小子	40766	38838	11	85	1	no 8 gerai MPS  jalan ulu 1, Batu Caves, 68100	+60124513195
+厨房小子	40766	38838	11	85	0	no 8 gerai MPS  jalan ulu 1, Batu Caves, 68100	+60124513195
 诸家面馆 Zhuka Noodle	26481	64055	2	85	0	1, Jalan Bulan BR U5/BR, Shah Alam, 40150	+601133862708
 陳銘記	41733	39006	2	85	1	4123, Jalan Market, Sungai Buloh, 40160	
 AAT Garage	27590	61621	150	84	1	25 Jalan Suria X U5/X, Shah Alam, 40150	+60122906811
 Aldee Auto Services	17903	9242	150	84	1	Lot 19344-1 & 2, Jalan Kampung, Kuang, 47000	+60123772400
 Aman Putri	8254	22848	77	84	1	35 Jalan Aman Damai G U17/G, Sungai Buloh, 40160	+60162219834
-Aman Putri	6883	27540	77	84	1	2 Jalan Setia Damai U13/14G, Shah Alam, 40170	+60162219834
+Aman Putri	6883	27540	77	0	0	2 Jalan Setia Damai U13/14G, Shah Alam, 40170	+60162219834
 BRP Bakery Ingredients	35510	30121	68	84	1	21, Jalan BRP 1/3, Bukit Rahman Putra, Sungai Buloh, 47000	+60361564535
 Babajii Corner	61263	33052	2	84	1	Lot 101, Jalan D/A 1, Sungai Buloh, 47000	+60163636576
 Baby and Playschool 3 Sister	18135	50309	106	84	1	62, Jalan Utarid U5/6, Shah Alam, 40150	+60102960805
@@ -1578,7 +1578,7 @@ Kedai Makan Kubu Gajah	1058	33716	44	83	0	347, Jalan Merbau Sempak, Sungai Buloh
 Kg Baru Subang	15422	58976	64	83	0	Shah Alam	
 Kg Kubu Gajah Luar	7782	30659	64	83	0	Sungai Buloh	
 Kg Kubu Gajah Luar	9028	31782	64	83	0	Sungai Buloh	
-Kg chap	15536	47052	13	83	1	bekelam, Shah Alam, 21700	+60179296738
+Kg chap	15536	47052	13	83	0	bekelam, Shah Alam, 21700	+60179296738
 Klinik Elminna	6765	24171	34	83	0	7 Jalan Aman Damai H U17/H, Sungai Buloh, 40160	+60123897907
 Kopi Bendang	33325	35641	32	0	0	Parit 4 Sg Hj Dorani, Sungai Besar, 45300	+601133120134
 Korea Wainscoting	47564	41398	338	83	0	AL 121 13th Miles, Kuala Lumpur, 47000	
@@ -1594,7 +1594,7 @@ MPC Corner	36915	11884	2	83	1	3, Persiaran Bukit Rahman Putra 1, Sungai Buloh, 4
 Malaysian Sheet Glass - NSG Group	28478	30591	16	83	1	Sungai Buloh	+60361565011
 Malaysian Sheet Glass - NSG Group	37717	26306	16	83	1	Sungai Buloh	+60361565011
 Mamasab Bakery Hub	20866	65120	68	83	1	14, Jalan Zuhrah U5/150 Taman Subang Murni, Seksyen U5, Shah Alam, 40150	+60177912132
-Mohd Chan Express	54442	45747	11	83	1	Lot No. SGBOBR-CL6, Sungai Buloh Overhead Bridge Restaurant (OBR, Lebuhraya Utara-Selatan, Petaling Jaya, 46000	+60142606683
+Mohd Chan Express	54442	45747	11	83	0	Lot No. SGBOBR-CL6, Sungai Buloh Overhead Bridge Restaurant (OBR, Lebuhraya Utara-Selatan, Petaling Jaya, 46000	+60142606683
 Novo Green	46233	54427	6	83	0	32 Jalan Sungai Buloh, Petaling Jaya, 47810	
 OAK Kopitiam - Subang Bestari	24405	54352	2	83	1	31-1, Jalan Nova K U5/K, Shah Alam, 40150	+60163366553
 Optik Sightcare	32767	17083	258	83	1	11, Jalan BRP 6/12, Sungai Buloh, 40160	+60107901182
@@ -1618,15 +1618,15 @@ Soon Soon Lee Lee Rare Aroids & Plants Nursery	49066	48569	480	83	1	Lot 23, Jln 
 Spilla Studio	58669	40100	222	83	1	D, season square, G166, Jalan PJU 10/3C, Petaling Jaya, 47830	+60102266114
 Sri Mahamariamman Temple	33365	64542	264	83	1	Lembaga Getah Malaysia, Jalan Hevea, Petaling Jaya, 40160	+60126661675
 Sungai Buloh Hospital	63954	22768	275	83	1	Sungai Buloh	
-Suntiga Concrete Sdn Bhd	39964	21075	45	83	1	105 Jalan Pudu, Bandar Kuala Lumpur, 50200	+60392814428
+Suntiga Concrete Sdn Bhd	39964	21075	45	83	0	105 Jalan Pudu, Bandar Kuala Lumpur, 50200	+60392814428
 Surau Al-Firdaus Subang Bestari	26646	58639	36	83	1	Shah Alam	
-T-Place 好爷味	44424	26039	2	83	1	32-G, Jalan Eco Santuari 8/2B, Persiaran Eco Sanctuary, 42500 Telok Panglima Garang, Selangor, Malaysia, Sungai Buloh	+60146877828
+T-Place 好爷味	44424	26039	2	83	0	32-G, Jalan Eco Santuari 8/2B, Persiaran Eco Sanctuary, 42500 Telok Panglima Garang, Selangor, Malaysia, Sungai Buloh	+60146877828
 TW AUDiO ASIA	45630	63413	45	83	1	PEUGEOT Kota Damansara, 3 Jalan Teknologi, Petaling Jaya, 47810	+60361512366
 Tadika Hifaa Cilik	39463	26003	106	83	1	555-1, Jalan 1b/2, Sungai Buloh, 47000	+60197778199
 Taman Desa Riang,damansara Damai	62646	45208	27	83	1	28 Jalan PJU 10/8B, Petaling Jaya, 47830	+60126990248
 Taman Subang Intan	13903	48071	129	83	0	Seksyen U5, Shah Alam, 40150	
 Taman Subang Pelangi	12635	58552	27	83	1	Shah Alam, 40150	+60149685683
-The Signature Calliebrow Studio	46642	54294	224	83	1	United Point, Jln Lang Emas, Batu, 52100	+601131236078
+The Signature Calliebrow Studio	46642	54294	224	83	0	United Point, Jln Lang Emas, Batu, 52100	+601131236078
 Vip Car Accessories Services	58464	38224	150	83	1	7, Jalan PJU 10/10d, Petaling Jaya, 47830	+60361406381
 Vivo Pizza • Temu Elmina	8686	48015	47	83	1	35, Jalan Eserina Y U16/Y, Elmina, Shah Alam, 40160	+60165245205
 Volutionz Autoworks Sdn Bhd - Volvo Specialist	41096	64717	150	83	1	45, Jalan TSB 2, Petaling Jaya, 47810	+60123777259
@@ -1646,23 +1646,23 @@ Damansara Damai	59351	39679	32	82	0	jln pju10/10 season square, damansara damai,
 Dapur Bujang Lapuk	14603	45861	2	82	1	Lot 156, Jalan Teratai Utama, Kampung Paya Jaras Hilir, Shah Alam, 47000	+60173831071
 Dewan Bedah Hospital Sg Buloh	51672	23391	275	82	1	Sungai Buloh	
 ESP Wrapz Autospa	47183	28921	274	82	1	25G, Jalan LGSB 1/2, off, Jalan Hospital, Sungai Buloh, 47000	+601159553216
-Ecostyle Salon	49152	40959	224	82	1	2B Persiaran Anggerik Vanilla, Shah Alam, 40460	+60358876228
+Ecostyle Salon	49152	40959	224	82	0	2B Persiaran Anggerik Vanilla, Shah Alam, 40460	+60358876228
 GT Wrap Sticker Specialist	42717	30440	150	82	0	No.66-G Jalan Nautika BU20/B SEKSYEN U20, Sungai Buloh, 40160	+60129768818
 Gabungan AQRS Berhad	44794	63676	227	82	1	58-2, Blok G, Bistari De'Kota, G-58-G & G-58-1 & G, Jalan Teknologi 3/9, Petaling Jaya, 47810	+60361418181
 Gym Galaksi	14000	61470	109	82	0	Jalan Uranus U5 125, Shah Alam	
 Hanie's Cafe	35794	29880	16	82	1	27, Jalan BRP 1/5, Sungai Buloh, 47000	+60173157784
 Hs Nada Sdn Bhd	25952	2773	72	82	1	LOT 2701, Lorong Dato Mat Junan, Batu 19, Kuang, Sungai Buloh, 48050	+60192196610
-Ignition Lab	46876	29021	98	82	1	3197, Jalan Penchala Indah, Kampung Bukit Lanjan, Sungai Buloh, 60000	+60122217484
+Ignition Lab	46876	29021	98	82	0	3197, Jalan Penchala Indah, Kampung Bukit Lanjan, Sungai Buloh, 60000	+60122217484
 Isan Furniture Manufacturing Sdn Bhd	37893	42695	86	82	1	Lot 2669 & 2670, Jalan Kampung, Kampung Baru Sungai Buloh, 47000	+60361570602
 Itronic Mobile Trading	63749	39512	53	82	1	A-01-02, SPHERE Damansara, Jalan PJU 10/9, Petaling Jaya, 47830	+60162586910
 Jln Hospital ,sg.buloh,selangor	47206	29042	275	82	1	Sungai Buloh	
 Kebun Cinta	46984	54736	28	82	0	12 Jalan Pekaka 8/4, Petaling Jaya, 47810	
 Kedai Karpet D-Joey Zulkifli	52923	40806	151	82	1	A012, A013, A014, Apartment Harmoni, Damansara Damai, Petaling Jaya, Selangor, 47830	+601114065671
-Klinik Ratnam	41494	39626	34	82	1	22, Jalan Market, Sungai Buloh, 08000	+6092554784
+Klinik Ratnam	41494	39626	34	82	0	22, Jalan Market, Sungai Buloh, 08000	+6092554784
 Koperasi Kariah Assahabah Selangor Berhad KOPAS	45590	59936	13	82	0	Jalan nuri 7/1, kota damansara, Petaling Jaya, 47810	
 Kualiti Alam Hijau Sdn Bhd	57560	38535	360	82	1	NO 43, JALAN PJU 10/10C, SAUJANA DAMANSARA, PJU 10, DAMANSARA DAMAI, Petaling Jaya, 47830	+60127911130
 MRT Depot Sungai Buloh	40225	50522	448	82	1	Sungai Buloh	
-Mao Kee Supplies	38877	38354	135	82	1	Medan Selera New Hong Kong \njalan perdana 7  taman indah perdana kepong, Batu, 52100	+60186616867
+Mao Kee Supplies	38877	38354	135	82	0	Medan Selera New Hong Kong \njalan perdana 7  taman indah perdana kepong, Batu, 52100	+60186616867
 Masjid Kampung Kubu Gajah	1046	34880	36	82	1	Sungai Buloh, 40160	
 Master Patin Tempoyak Vs Tomyam Chiang Mai	15473	58568	2	82	1	33, Jalan Musytari Am U5/Am, Shah Alam, 40150	+60179747307
 Motorcycle Audio by AES	45619	63584	268	82	1	PEUGEOT Kota Damansara, 3 Jalan Teknologi, Petaling Jaya, 47810	+60192663735
@@ -1721,10 +1721,10 @@ Dao Heong Restaurant	33553	16966	152	81	1	48A, Jalan BRP 6/11, Sungai Buloh, 470
 Dapur Mak Tok Rawang	39890	17870	2	81	1	Jalan Bj2, Taman Perindustrian Belmas Johan, Sungai Buloh, 48000	+60103180795
 Delima Tani (M) Sdn. Bhd.	40180	40283	298	81	1	23 Jalan Besar, Sungai Buloh, 40160	+60102211387
 E & L Delite	59022	40443	358	81	1	No. G-078 (Ground floor, SEASON SQUARE, Jalan PJU 10/3C, Petaling Jaya, 47830	+60123512613
-EKI Welding	7526	24382	68	81	1	8 Jalan Dataran 8/1G, Shah Alam, 40000	+60175574790
+EKI Welding	7526	24382	68	0	0	8 Jalan Dataran 8/1G, Shah Alam, 40000	+60175574790
 Exotic Mods Sdn Bhd	64796	64614	150	81	1	2, Jalan PJU 3/45, Sunway Damansara Technology Park, Petaling Jaya, 47810	+60173780028
 Ez Family Pets	64210	39283	376	81	1	E-G, 5D, Jalan PJU 10/9d, Petaling Jaya, 47830	+60137836960
-Felco Medical Supplies Sdn Bhd	42319	65056	477	81	1	Sekitar 26, Petaling Jaya, 40400	+60355251225
+Felco Medical Supplies Sdn Bhd	42319	65056	477	81	0	Sekitar 26, Petaling Jaya, 40400	+60355251225
 Fresh Cup Station	13061	47609	135	81	1	Jalan asteroid U5, Shah Alam, 40150	+60133046014
 Grand Airiz Sg Buloh	8419	44292	302	81	1	Shah Alam	
 Growmax Technology Stone	32944	47885	904	81	1	AL34A, Jalan Industri, Sungai Buloh, 47000	+60122963393
@@ -1756,7 +1756,7 @@ Park Avenue Condominium	59375	43395	6	81	0	Jln PJU 10/1, Petaling Jaya, 47830	+6
 Pasti Ummi	7481	2223	106	81	1	A-02-11, Tingkat, 1, Jalan Laguna Biru 1, Rawang, 48050	+60137742919
 Peace Garden Cafe	32910	15570	28	81	1	11 Jalan BRP 7/2, Sungai Buloh, 47000	+60361505125
 Perhebat	45238	34890	133	81	1	2602 Jalan Baru Sungai Buloh, Sungai Buloh New Village, 40160	+60361569412
-Perodua	47280	20937	61	81	1	Lot 28808, Persiaran E1/1, Seri Pristana, Sungai Buloh, 47000	+60361284801
+Perodua	47280	20937	61	81	0	Lot 28808, Persiaran E1/1, Seri Pristana, Sungai Buloh, 47000	+60361284801
 Pesuruhjaya Sumpah Subang Bestari	24206	54856	272	81	1	36-2, 1st Floor, Jalan Nova K U5/K Nova Business Centre, Shah Alam, 40150	+60183701802
 Proton 3S Jawira Sdn Bhd - Sg. Buloh	32938	45018	61	81	1	Lot 983, Jalan Kampung Baru Sungai Buloh, 40150	+60361436662
 Pusat Pakar Perubatan Uitm, Sungai Buloh, Selangor	59630	21957	56	81	0	Jalan Hospital, Sungai Buloh, Selangor, 47000	
@@ -1772,7 +1772,7 @@ Sheng Hup Li Engineering Sdn Bhd	38473	18171	233	81	1	Jalan Sb Jaya 15, Sungai B
 Stesen KTM Sungai Buloh	44617	22641	446	81	1	Sungai Buloh	
 Sunway Rymba Hills	64494	60484	17	81	1	Sunway Damansara, Petaling Jaya, 47810	+60361416888
 Swag Studio	44896	63906	72	81	1	F51-1 Block F, Bestari De Kota, Jalan Teknologi 3/9 PJU 5, Petaling Jaya, 47810	+60361505846
-Top Idea HomeWare Corner	15701	46993	430	81	1	258 Jalan Ipoh, Bandar Kuala Lumpur, 50300	+60340430505
+Top Idea HomeWare Corner	15701	46993	430	81	0	258 Jalan Ipoh, Bandar Kuala Lumpur, 50300	+60340430505
 Urban Park 2	59130	44832	27	81	1	Damansara Damai, Petaling Jaya, 47830	
 Wad Ccu, Hospital Pakar Uitm Sungai Buloh	59608	22008	275	81	1	Sungai Buloh	
 Wan Nasi Berlauk warisan poknik	20582	62378	121	81	1	3, Jalan Matahari U5/117, Shah Alam, 40150	+60176535196
@@ -1896,7 +1896,7 @@ Glorious Sanctuary Assembly of God	39577	41043	145	79	1	12&12A,Jalan Kati U19/F 
 Green Concerns Sdn Bhd	45209	13431	26	79	0	Lot L 41, (PT. 19694), Jalan PBI 3, Jalan Perindustrian Bukit Indah 2, Sungai Buloh, 47000	+60122521399
 Hbm motosport	16423	29610	61	79	1	Lot 228/7, Sungai Buloh, 40160	+60123226507
 ID Klinik Hsgb	52127	22941	188	79	0	Jalan Hospital, Sungai Buloh	
-IGO Group	59619	39827	259	79	0	C-8-18, CENTUM @ OASIS CORPORATE PARK,  OASIS DAMANSARA, JALAN PJU 1A/2, Petaling Jaya, 47301	+60376104288
+IGO Group	59619	39827	259	0	0	C-8-18, CENTUM @ OASIS CORPORATE PARK,  OASIS DAMANSARA, JALAN PJU 1A/2, Petaling Jaya, 47301	+60376104288
 Jaymie Bundle	25353	54296	239	79	0	36 Jalan Nova U5/75C, Shah Alam, 40150	+60133660690
 Junspeed Auto	38792	39706	417	79	0	Welfare Road, Sungai Buloh, 47000	
 KK Super Mart Bandar Baru Sungai Buloh	38656	29244	31	79	1	No. 371, Jalan 1a/3, Sungai Buloh, 47000	+60163208052
@@ -1915,7 +1915,7 @@ Nanie Hair Beauty Salon	59978	39216	224	79	1	Block-L 1, Vista Apartment, Jalan P
 Nano Battery Sdn Bhd	36010	30066	360	79	1	NO 41, Jalan BRP 1/5, Sungai Buloh, 47000	+60122912611
 Nusa Subang	14927	47676	20	79	0	Off Persiaran Angkasa, Shah Alam, 40150	
 OTAI Burger Damansara	45493	55698	74	79	1	28a Jalan Pekaka 8/3, Petaling Jaya, 47810	+60139564229
-OncoCare Cancer Centre - Malaysia	52207	23351	658	79	1	OncoCare Cancer Centre @ Thomson Hospital Kota Damansara, 11, Jalan Teknologi, Taman Sains Selangor, 1, PJU 5, Kota Damansara, Petaling Jaya, 47810	+60361487250
+OncoCare Cancer Centre - Malaysia	52207	23351	658	79	0	OncoCare Cancer Centre @ Thomson Hospital Kota Damansara, 11, Jalan Teknologi, Taman Sains Selangor, 1, PJU 5, Kota Damansara, Petaling Jaya, 47810	+60361487250
 Pasar Malam Bukit Subang	2724	60562	196	79	1	Shah Alam	
 Pets Room	59210	37935	315	79	1	C012, Jln PJU 10/2A, Petaling Jaya, 47830	+60361431067
 Practimax Sdn Bhd	13943	50594	124	79	1	3, Jalan Utarid U5/13, Shah Alam, 40150	+60378462886
@@ -1926,7 +1926,7 @@ RAVO	63232	62048	157	79	1	22A, Jalan PJU 3/49, Petaling Jaya, 47810	+60377337128
 Raschem.Ind	35868	1858	303	79	1	1 Jalan Akasia 2, Sungai Buloh, 47000	+60361560633
 Rohamas Pro Autoserv	64262	61632	150	79	1	Technology Park, No. 9, Jalan PJU 3/50, Petaling Jaya, 47810	+60378042707
 Ruangku Malaysia	45368	28673	6	79	0	Lot 2065, B2, Jalan Kusta, Kampung Jaya Industrial Area, Sungai Buloh, 47000	+60172776112
-SAAG Travel & Tours Sdn Bhd	14370	46952	8	79	1	5 Jalan SS 2/66, Petaling Jaya, 47300	+60123462720
+SAAG Travel & Tours Sdn Bhd	14370	46952	8	0	0	5 Jalan SS 2/66, Petaling Jaya, 47300	+60123462720
 Sena Diecasting Industries Sdn Bhd	44362	63147	72	79	1	72 Jalan TSB 9, Petaling Jaya, 47810	
 Sg Buloh Fruit Farm	41574	61656	298	79	1	Lot 47-B, Jalan Sungai Buloh, Petaling Jaya, 47000	+60197524033
 SierraMas Community Centre	58976	31436	232	79	0	Jalan Jermerlang Kuning, Sungai Buloh	
@@ -1949,7 +1949,7 @@ Akuarium Saujana Bukit Rahman Putra Sungai Buloh	29217	15667	390	78	1	54a Jalan 
 Angio Suite Hospital Sg Buloh	51410	23075	275	78	1	Hospital Sungai Buloh, 47000	
 Arf Auto Services	38513	24998	150	78	1	Jalan Besar Bandar Baru Sungai Buloh, 47000	+60132292585
 B2 Snooker	34366	45189	308	78	0	Masjid Al-muhajirin, 213 40160, Sungai Buloh, 52200	
-BFL Fitness & Education - FISAF International Malaysia	64341	528	49	78	1	3 Jalan Sri Hartamas 1, Kuala Lumpur, 50480	+60142244036
+BFL Fitness & Education - FISAF International Malaysia	64341	528	49	0	0	3 Jalan Sri Hartamas 1, Kuala Lumpur, 50480	+60142244036
 Bandar Baru Sungai Buloh, Selangor	37023	23283	64	78	0	Bandar Baru Sungai Buloh, 47000	
 CK Care Centre	47985	61169	314	78	1	18, Jalan Nuri 7/16, Petaling Jaya, 47810	+60132566666
 Carcoating Resources	25116	65204	274	78	1	1 Jalan Bulan BS U5/BS, Shah Alam, 40150	+60162159808
@@ -1995,7 +1995,7 @@ Rimbun Bayu Villa	19803	22514	6	78	0	2, Lot 2932-11, Batu 17, Lrg Jering, Sungai
 SCP Automation	22397	62452	136	78	1	55, Jalan Matahari Aa U5/Aa, Shah Alam, 40150	+60378450129
 Safari Office System	35634	41906	86	78	1	17 Jalan Sungai Buloh, 47000	+60129210819
 Sekolah Rendah Islam An-Najihin	2849	61006	52	78	1	SEKSYEN U16, NO 20B PUSAT PERNIAGAAN TEMPATAN, Jalan Metafasa U16/5, Shah Alam, 40160	+60196676038
-Sin Nursery	39281	65254	73	78	0	53 Jalan Subang 2, Subang Jaya, 47600	
+Sin Nursery	39281	65254	73	0	0	53 Jalan Subang 2, Subang Jaya, 47600	
 Sofea's Cat Kingdom	45488	55718	142	78	1	30-G, Jalan Pekaka 8/3 seksyen 8, Petaling Jaya, 47810	+60195577334
 Sovaira Fitness Studio	26185	65516	42	78	1	42-2, Jalan Bulan BT U5/BT, Shah Alam, 40150	+60122573066
 Sovaire Studio	26185	65516	443	78	0	42 Jalan Bulan U5/171, Shah Alam, 40150	
@@ -2018,7 +2018,7 @@ WakSam Garage	17942	57937	150	78	0	39, 21, Jalan Waruna Ar U5/Ar, Shah Alam, 401
 Ward 52 HSB	53236	20192	188	78	0	Pusat Kawalan Kusta Negara, Jalan Hospital, Sungai Buloh, 47000	
 ZAZA Homestay	21629	8084	70	78	1	3369, Lorong Temu, Kuang, 48050	+60176700624
 madrasah tafsirsunnah	14944	61476	56	78	0	B-8 , Jalan Uranus AH U5/AH, Shah Alam	
-247 Wash Solutions	30430	585	115	77	0	10, Jalan Wawasan 2/22, Puchong, 47100	+60188708701
+247 Wash Solutions	30430	585	115	0	0	10, Jalan Wawasan 2/22, Puchong, 47100	+60188708701
 29 Food Court (29 美食中心)	41653	39771	117	77	0	Plot 16-17, Jalan Perkhidmatan, Sungai Buloh, 47000	
 4Fingers Crispy Chicken	37689	28830	152	77	0	Jalan 1A/3, Sungai Buloh, 47000	
 4U-Tech Corporation Sdn. Bhd	45454	56037	188	77	1	28a, Jalan Pekaka 8/3, Kota Damansara, Petaling Jaya, 47810	+60361405258
@@ -2060,10 +2060,10 @@ Anjung D Tasek Biru	10507	2099	95	77	0	Taman Tasik Biru, Rawang	+60109898759
 Anuar Burger Bukit Rahman Putra BRP7	32717	15826	203	77	1	Jalan BRP 7/2, Sungai Buloh, 47000	+60182997926
 Apartment Matahari	19501	61762	123	77	0	No.1, Shah Alam, 40150	
 Apong Pillar Trading	44128	23964	441	77	0	81, Jalan Kampung Melayu Batu 13, Sungai Buloh, 47000	+60173645410
-Applebee Playschool	57645	42265	670	77	0	Jalan Rejang 15, Sri Rampai, 53300	
+Applebee Playschool	57645	42265	670	0	0	Jalan Rejang 15, Sri Rampai, 53300	
 Applebee Suasana Damai	57702	42486	106	77	0	Jalan PJU 10/1, Petaling Jaya, 47830	
 Applo 阿波罗茶餐室	48224	44512	11	77	0	Jalan Public, Sg Buloh, 47000	
-Arcmatic Sdn Bhd	35157	2713	136	77	0	24, Jalan TPP 6/13, Taman Perindustrian Puchong,, 47100	+60380602666
+Arcmatic Sdn Bhd	35157	2713	136	0	0	24, Jalan TPP 6/13, Taman Perindustrian Puchong,, 47100	+60380602666
 Aria Cafe	47542	39469	28	77	0	2143 Jalan Welfare, Shah Alam, 40160	
 Artakdesign sales & services	42325	61195	86	77	0	No 7, Sungai Buloh, 47000	+60361567800
 Asrama Guru SJKC Sungai Buloh	40436	41260	287	77	1	35-40, Jalan Public, Sungai Buloh, 40160	
@@ -2200,7 +2200,7 @@ Engtex Sdn Bhd	37540	11832	26	77	1	Lot 36,jln BRP 9/2B, Putra Industrial Park, B
 Enigma Display Sdn Bhd	40288	18915	45	77	0	20, 22, 22A, Jalan S.B. Jaya 1, Taman Industri S.B. Jaya, Sungai Buloh, 47000	+60361405150
 Enzo Kopitiam	51917	23036	28	77	0	Hospital Sungai Buloh, Jalan Hospital, 47000	
 Eye Smile Optometrist Elmina	9045	48156	258	77	0	NO 43-G, SHAH ALAM, 40160	+60179011482
-Ezytronic Sdn Bhd	34053	2727	380	77	0	29, Jalan PPU 2A, Puchong, 47100	+60123587654
+Ezytronic Sdn Bhd	34053	2727	380	0	0	29, Jalan PPU 2A, Puchong, 47100	+60123587654
 Family Mart Nadayu 801	25036	64442	31	77	0	18, Jalan Bulan Bm U5/Bm, Bandar Pinggiran Subang, Shah Alam, 40150	
 Farah’s Place	26089	13350	42	77	0	Jalan Melati, Rawang, 48050	
 Farmasi Damai	59619	37557	181	77	0	Damansara Damai, 47830	
@@ -2431,7 +2431,7 @@ Perpustakaan Uitm Kampus Sungai Buloh "Fakulti Perubatan & Pergigian"	60028	2228
 Persatuan Penduduk Flora 3 (No Reg:0344-06-SEL)	13380	46256	232	77	1	3 Jalan Asteroid U5/30D, Shah Alam, 40150	+60169025626
 Persatuan dan Kebudayaan Sosial Kaum India	39628	30952	331	77	0	512 Jalan Perusahaan 3, Shah Alam, 40160	
 Pertubuhan Pemulihan Dalam Komuniti Sinar Harapan	12589	59181	482	77	1	80, Jalan Uranus U5/122c, Shah Alam, 40150	+60378325002
-Perunding Ehsan	44942	56166	45	77	0	15B, Jalan PJS10/24, Taman Sri Subang, Petaling Jaya, 46000	+60356312451
+Perunding Ehsan	44942	56166	45	0	0	15B, Jalan PJS10/24, Taman Sri Subang, Petaling Jaya, 46000	+60356312451
 Petals2u Florist Bukit Rahman Putra	33126	16628	499	77	1	No 30, Jalan BRP 6/13, Sungai Buloh, 47000	+601171156337
 Petals2u Florist Sungai Buloh	36602	30751	499	77	0	No 30, Jalan BRP 6/13, Sungai Buloh, 47000	+601164179709
 Petron Bukit Rahman Putra	36414	29095	122	77	0	Jalan BRP 1/4, Bukit Rahman Putra, Sungai Buloh, 47000	
@@ -2512,7 +2512,7 @@ Selera D'Penang	37711	28635	74	77	0	Jalan 1A/3, Bandar Baru Sungai Buloh, 47000
 Selera Thai Seafood	22442	64782	3	77	0	59, Jalan Zuhrah BH U5/BH, Shah Alam, 40150	
 Senheng	44401	31012	86	77	0	No. 39-G, 39-1, 40-G & 40-1, Jalan Nautika U20/A, Seksyen U20, Pusat Komesil TSB, Sungai Buloh, 40160	+60126954840
 Seri Aman Heights	61798	30487	300	77	0	Jalan SA1, Seri Aman Heights, Petaling Jaya, 47000	
-Shariq Partners (M) Sdn Bhd	40567	44196	355	77	1	Brem Mall Jalan Kepong, Sungai Buloh, 52000	+60362547220
+Shariq Partners (M) Sdn Bhd	40567	44196	355	77	0	Brem Mall Jalan Kepong, Sungai Buloh, 52000	+60362547220
 Shawerma Habibi	62572	38885	176	77	0	The zizz @damansara north, jalan pju 10/1A, Petaling Jaya, 47830	
 Sherin Superfood	21088	62372	32	77	0	12 Jalan Matahari AA U5/AA, Shah Alam, 40150	
 Shine Hub Car wash and detailing center	18226	53586	404	77	0	20 Jalan Utarid U5/D, Shah Alam, 40150	
@@ -2524,7 +2524,7 @@ Smart Rack System Marketing Sdn Bhd	40874	63792	236	77	1	No.25, Jalan Perindustr
 Snow Car Wash	59357	41352	150	77	0	B2 Perdana Condo, Petaling Jaya, 47820	
 Soi 55 Thai Kitchen (Elmina)	9551	48076	3	77	0	21 Jalan Eserina AA U16/AA, Shah Alam, 40160	
 Sonia Pekaka Kota Damansara	48554	51629	300	77	0	Jalan Pekaka 8/1, Petaling Jaya, Selangor, 47810	
-Soundlife Hearing PJ	51421	38898	295	77	0	Ground Floor, 80, Jalan SS2/55, SS 2, Petaling Jaya, 47300	+60378656687
+Soundlife Hearing PJ	51421	38898	295	0	0	Ground Floor, 80, Jalan SS2/55, SS 2, Petaling Jaya, 47300	+60378656687
 Speed Kinetic Performance Store	64335	39417	268	77	0	Tingkat 1, Lot 2932, Jl Sungai Penchala, Kuala Lumpur, 60000	+60126110832
 Speedmart 99	33098	17245	31	77	0	Bukit Rahman Putra, sg buloh	+60361422736
 Sports Planet Sungai Buloh	41949	25727	458	77	0	Lot 1564, Kampung Jaya Industrial, Sungai Buloh, 47000	+60361572136
@@ -2556,7 +2556,7 @@ Swimming Pool@My Desire Musk	46694	54875	217	77	0	Seksyen 8, Petaling Jaya, 4781
 T.B.H Group	35959	45115	86	77	0	AL3, Jalan Kampung Baru, Kampung Baru Sungai Buloh, 47000	+60163338630
 T6	47297	28711	244	77	0	Jalan LGSB 1/1, Sungai Buluh, 47000	
 TBC elektrik SDN BHD	39048	30108	86	77	0	398,399, 47000	+60361401289
-TSK CURTAIN GALLERY	36141	4022	449	77	0	56, Jalan Puteri 2/2, puchong, 47100	+60124394327
+TSK CURTAIN GALLERY	36141	4022	449	0	0	56, Jalan Puteri 2/2, puchong, 47100	+60124394327
 TZ Daichi Sdn Bhd	27875	64128	26	77	1	no.37 Jalan Bulan U5/166, Shah Alam, 40150	+60192107611
 Tadika Taska Delima Ilmu	16964	51642	63	77	0	3, Jalan Utarid U5/9, Shah Alam, 40150	+60192296574
 Taman Aman Putri	6041	26603	300	77	0	No. 2-35-G, Jalan Aman Damai G, U17/G, Shah Alam, Selangor, 47000	
@@ -2575,7 +2575,7 @@ The Coffee Bean & Tea Leaf	9398	48584	10	77	0	57, Jalan Eserina Y U16/Y, Shah Al
 The Gorpis @ The Zizz	61673	38889	162	77	0	Jalan PJU 10/1A, Petaling Jaya, 47830	
 The Mora Bakery	9420	48175	68	77	0	AA U16/AA, No.35-1, First Floor, Shah Alam, 40150	
 The Raw Studio By Metal Bees	62788	63014	113	77	0	33, Jalan PJU 3/48, Sunway Damansara Technology, Petaling Jaya, 47810	
-Thermarite Sdn Bhd	63345	63383	72	77	1	No. 91A, Jalan Ipoh, Petaling Jaya, 51200	+60378808639
+Thermarite Sdn Bhd	63345	63383	72	77	0	No. 91A, Jalan Ipoh, Petaling Jaya, 51200	+60378808639
 Thrift On Wheels	60444	47052	321	77	0	53, Petaling Jaya	+60361445076
 Thrishakthi Pooja & Boutique	15519	60202	31	77	1	4, Jalan Bumi Aw U5/Aw, Shah Alam, 40150	+60123732048
 Tian Yuan Fang Kopitiam	40669	38798	11	77	0	207, Jalan Welfare, Shah Alam, 40160	
@@ -2704,10 +2704,10 @@ Omphalos Pest Services	25435	64210	464	76	1	No. 9, Jalan Bulan U5/Bp, Shah Alam,
 PPKI SK Subang Bestari	24245	54813	50	76	0	17 Jalan Nova U5/N, Shah Alam, 40150	+60378457401
 Pasar Kemboja	1183	40832	196	76	1	Sungai Buloh	
 Pasar Tani Fama Kota Damansara	45647	63382	235	76	1	C23,34,36,Pasar Tani Kota Damansara,Jalan Teknologi 3/2,Kota Damansara,47810 Petaling Jaya Selangor	
-Proton Professional Deal	47877	45599	61	76	1	Proton Sungai Buloh 3s Centre- (Jawira Sdn Bhd), 47000	+601120648212
+Proton Professional Deal	47877	45599	61	0	0	Proton Sungai Buloh 3s Centre- (Jawira Sdn Bhd), 47000	+601120648212
 Pusat Servis Kereta C. A. Choy	35333	5338	150	76	1	Lot 2011C, Jalan Matang Pagar, Sungai Buloh, 47000	+60192777958
 S11 F&B Group	25389	64013	2	76	0	No. 1, 1, Jalan Bulan U5/Bp, Shah Alam, 40150	
-SANY Malaysia	14768	49592	45	76	1	Batu 9, jalan klang lama, seri setia, 46000 petaling jaya, selangor., Shah Alam	+60126067844
+SANY Malaysia	14768	49592	45	76	0	Batu 9, jalan klang lama, seri setia, 46000 petaling jaya, selangor., Shah Alam	+60126067844
 SMM Landscape Sdn Bhd	48622	44637	73	76	1	Lot 16 & 17, Jalan Subang, Sungai Buloh, 47000	+60123390485
 SP Energy Sdn. Bhd.	63772	62897	601	76	1	17, Jalan PJU 3/48, Petaling Jaya, 47810	+60378046066
 Sabihah Wealth Management	63010	47855	135	76	1	No 13-, Jln PJU 10/18, Petaling Jaya, 47830	+60126769494
@@ -2787,7 +2787,7 @@ Newlong Sdn. Bhd	63760	64844	262	75	1	No. 2A, Jalan PJU 3/45, Sunway Damansara T
 Ngee Cycle	40885	63652	91	75	1	9 Jalan TSB 1, Petaling Jaya, 47810	+60361412564
 Nur Yaqin Maju Enterprise	4295	57925	2	75	1	Gutherie Corridor Expressway Sdn Bhd Kawasan Rehat dan Rawat SB7, Shah Alam, 40150	+60182515756
 Perniagaan Sungho	36010	29935	135	75	1	43 Jalan BRP 1/5, Sungai Buloh, 40160	+60361565822
-Pestec	12373	52023	233	75	1	Wisma Masyhur 2, 3 Jalan Semantan, Damansara Heights, 50490 Kuala Lumpur	+60378452186
+Pestec	12373	52023	233	75	0	Wisma Masyhur 2, 3 Jalan Semantan, Damansara Heights, 50490 Kuala Lumpur	+60378452186
 Pondok Zahratul Uloom	13118	44023	56	75	1	PT 49022, Jalan Delima 7, Shah Alam, 40160	+60176393257
 Psr Mini Desa Subang	17766	58028	31	75	0	Jalan Waruna AR U5/A, Shah Alam	
 Pusat Tahfiz Al-khair	24132	43808	50	75	1	1 Jalan Tempayan Emas 2, Sungai Buloh, 40160	+60163439608
@@ -2829,11 +2829,11 @@ Cine Studio Sdn Bhd	40225	18346	65	74	1	No.3 Jalan Dataran Villa Putra 1, Datara
 Depot Simpanan Pertahanan	38173	33340	132	74	0	Sungai Buloh, 47000	
 Dobi wash	14381	46047	100	74	1	7, Persiaran Delima, Shah Alam, 47000	+60186602315
 Eazy Car Autoworks	11002	24163	150	74	1	NO 6, Pasar Peladang Lot 14645, KM27, Jln Kuala Selangor, Sungai Buloh, 47000	+60139202925
-Eco LED-Ideal LED Lighting	38189	19505	358	74	1	6 Jalan TS 6/4, Subang Jaya, 47600	+60123368808
+Eco LED-Ideal LED Lighting	38189	19505	358	0	0	6 Jalan TS 6/4, Subang Jaya, 47600	+60123368808
 Emmie Kitchen	46034	42332	28	74	1	2177L, Jalan Baru Sungai Buloh, 40160	+60361512821
 Emzeka Trading	25526	37021	360	74	1	6 Jalan Paya Jaras, Sungai Buloh, 40160	+60128007902
 Emzeka Trading	24399	35548	360	74	1	6 Jalan Paya Jaras, Sungai Buloh, 40160	+60128007902
-Farm Fresh Sg Buloh/Damansara	45141	23168	31	74	1	P1-01-08, THE ZIZZ, JALAN PJU 10/1A, DAMANSARA DAMAI, 47830 PETALING JAYA, SELANGOR	+60193885440
+Farm Fresh Sg Buloh/Damansara	45141	23168	31	0	0	P1-01-08, THE ZIZZ, JALAN PJU 10/1A, DAMANSARA DAMAI, 47830 PETALING JAYA, SELANGOR	+60193885440
 Fika Flower	46255	24759	729	74	1	Fika Flower Landscape Lot 119, Kampung Melayu Malta, Kg Melayu 47000 Sg Buloh Selangor, Sungai Buloh	+60148232043
 Fit Motor Accessories	20770	34259	268	74	0	13-1, Jalan Cempedak, Sungai Buloh, 47000	+60183379456
 Fitrah Perkasa	53174	43015	45	74	1	G, 102, Jalan PJU 10/4c, Petaling Jaya, 47830	+60193783100
@@ -2860,7 +2860,7 @@ Naz Medan Resources	1689	56573	463	74	1	5-G-6, Pangsapuri Teratai, Shah Alam, 40
 Obara Station	35748	33278	2	74	1	Lot 1, gerai MBSA, Jln Kuala Selangor, Sungai Buloh, 47000	+60183635680
 Persiaran Atmosfera	17538	48599	307	74	0	Persiaran Atmosfera, Shah Alam	
 Persiaran Atmosfera	15018	47339	307	74	0	Persiaran Atmosfera, Shah Alam	
-Pikzern Marketing Sdn Bhd	27704	64701	13	74	1	No. 31, Jalan Bulan U5/4, Shah Alam, 40170	+60378452248
+Pikzern Marketing Sdn Bhd	27704	64701	13	74	0	No. 31, Jalan Bulan U5/4, Shah Alam, 40170	+60378452248
 Poliklinik Hidayah (Dr. Puan Rozimah Osman)	46194	57705	159	74	0	Jln. Nuri 7B, Petaling Jaya	
 Pusaco Industrial Supplies Sdn Bhd	64227	62605	233	74	1	14 Jalan PJU 3/48, Petaling Jaya, 47810	+60378808899
 Pusat Pakaian Ayu Bundle	17566	13327	239	74	0	Jalan Kuang, 47000	
@@ -2877,7 +2877,7 @@ SK Magic Sungai Buloh By Aijim	32386	13954	12	74	1	Jalan BRP 1/3, Bukit Rahman P
 Salphy Pharmacy	32284	36384	181	74	1	Jalan Liter U19/D, Sungai Buloh, 47000	+60361401644
 Sbk Car Services Centre	59442	40816	104	74	1	Jalan PJU 10/2b, Petaling Jaya, 47830	+60123732121
 Sekolah Rendah Agama Merbau Sempak	255	24213	63	74	0	Sungai Buloh	
-Sekolah Rendah Islam Ibnu Sina	21498	62805	40	74	1	1 Jalan Bunga Matahari 2/3, Shah Alam, 40000	+60378430934
+Sekolah Rendah Islam Ibnu Sina	21498	62805	40	0	0	1 Jalan Bunga Matahari 2/3, Shah Alam, 40000	+60378430934
 Selera Impian	46102	57993	16	74	0	Jalan Nuri 7/1, Petaling Jaya, 47810	+60123620017
 Sky one motorsport	63977	39431	150	74	1	11A Jalan PJU 10/9A, Petaling Jaya, 47830	+60163760028
 Surau Abu Bakar Assiddiq Bayu Apartment	54050	41212	36	74	1	Petaling Jaya	
@@ -2949,7 +2949,7 @@ Tadika Mayang Sari Montessori	34531	29737	106	73	1	1, Jalan BRP 1/8, Sungai Bulo
 Taman Rimba Riang	48548	62505	27	73	0	Seksyen 9 Kota Damansara, Petaling Jaya	
 Telltale Studios Sdn Bhd	62799	47490	626	73	1	1, Jln PJU 10/5B, Petaling Jaya, 47830	+60104000822
 The Masculine Barber	34708	29478	110	73	1	3 Jalan BRP 2/1 B, Sungai Buloh, 40160	+60183599129
-Ummu wana85SATAY Ikan/lokcing kelantan,sosej VIRAL THAI,satar IKAN.	48651	53046	135	73	0	JLN NUSARIA 10/10 TMN NUSANTARA, Petaling Jaya, 79200	+60129297254
+Ummu wana85SATAY Ikan/lokcing kelantan,sosej VIRAL THAI,satar IKAN.	48651	53046	135	0	0	JLN NUSARIA 10/10 TMN NUSANTARA, Petaling Jaya, 79200	+60129297254
 Warung Kak Siti	47456	26275	2	73	0	Jalan Kusta, Sungai Buloh, 47000	
 Warung Pak Walit	16895	62529	121	73	0	Jalan Kejora U5/118, Shah Alam, 40150	+60192335472
 X-RAY Department,Hospital Sg Buloh	51859	23071	275	73	1	Sg buloh, Sungai Buloh	
@@ -3001,7 +3001,7 @@ Petronas Perhentian Sg. Buloh	39190	6160	41	72	1	Sungai Buloh
 Polyfaber - Liquid Photopolymer for Flexo and Stamp	41506	13501	303	72	1	21 Jalan Biu 2, Sungai Buloh, 47000	+60361508118
 Pusat Jagaan Darul Sakinah Angkasa	47462	58390	98	72	1	20, Jalan Nuri 7/8, Petaling Jaya, 47810	+60361516380
 RIM Nursery SDN BHD	12970	37034	71	72	1	LOT 2828, JALAN MAWAR 1, PAYA JARAS HILIR, Sungai Buloh, 47000	+60361572412
-RS Motorsport	43998	59197	87	72	0	256 Jalan 5,Taman Perindustrian Ehsan Jaya 52100 Kuala Lumpur, Kepong	+60133389546
+RS Motorsport	43998	59197	87	0	0	256 Jalan 5,Taman Perindustrian Ehsan Jaya 52100 Kuala Lumpur, Kepong	+60133389546
 Recarts Imaging Sdn Bhd	64210	63319	402	72	1	10, Jalan PJU 3/47, Petaling Jaya, 47810	+60122886523
 Rehab Hospital Sg Buloh	52474	20518	275	72	1	Sungai Buloh	
 Restoran Ah Soon	60393	35033	11	72	1	No. 122, Desa Aman, Batu 11, Jalan Sungai Buloh, 47000 Selangor Darul Ehsan, Petaling Jaya	+60361403510
@@ -3039,7 +3039,7 @@ AMG Autoworks	27141	64573	150	71	1	13, Jln Bulan U5/167, Shah Alam, 40150	+60112
 Advanced Inkjet Print	41506	13501	222	71	0	21 Jalan Biu 2, Sungai Buloh, 47000	+60109143882
 Al-Madeena Maju	39697	940	60	71	0	Sungai Buloh	
 Amee furniture	18176	30868	604	71	1	Lot 235 batu16, Jln Kuala Selangor, Sungai Buloh, 40160	+60187827429
-Aqua Solar : Solar Water Heater Manufacturer	35242	46816	816	71	1	29 Jalan SR 3/2C, Rawang, 48000	+60367365421
+Aqua Solar : Solar Water Heater Manufacturer	35242	46816	816	0	0	29 Jalan SR 3/2C, Rawang, 48000	+60367365421
 Aquarium Arshad	13505	40414	173	71	1	Jln Kubu Gajah, Sungai Buloh, 47000	
 Autowasche Detailing	267	64115	404	71	1	u17, q, 17, Persiaran Neutron, Shah Alam, 40160	+60142156236
 Central Kitchen Boat Noodle	64619	62970	276	71	0	U5FB,Sunway Damansara, Petaling Jaya	
@@ -3146,7 +3146,7 @@ Kedai Makan Depan Sekolah	47501	26543	16	70	1	Sungai Buloh
 Keyya's Kitchen	16936	38384	364	70	1	Jalan Zon Mawar, Sungai Buloh, 47000	+60182246211
 Kilang Kmc Packaging Sdn Bhd	12640	49803	45	70	1	SEKSYEN U5 SHAH ALAM, 40150	+60378452328
 Kim Kee Restaurant	46307	38800	44	70	1	Jalan Welfare, Sungai Buloh, 40160	+60162272554
-Klinik Dr Ko - Ara Damansara, PJ	54243	41483	34	70	1	A-1-3, Block A, Ground Floor, Pacific Place Commercial Centre, Jalan PJU 1A/4, Ara Damansara, Petaling Jaya, 47301	+60378590806
+Klinik Dr Ko - Ara Damansara, PJ	54243	41483	34	0	0	A-1-3, Block A, Ground Floor, Pacific Place Commercial Centre, Jalan PJU 1A/4, Ara Damansara, Petaling Jaya, 47301	+60378590806
 Klinik Wakaf An-nur & Pusat Dialysis Sungai Buloh	33007	36312	381	70	0	Klinik Wakaf An-nur & Pusat Dialysis, Jalan 3/2, Sungai Buloh, 47000	
 Kopi Angkesan	39225	25577	10	70	1	Jalan Besar Bandar Baru, Sungai Buloh, 47000	+60177080109
 L.A De'Licious	15456	58509	68	70	1	NO 35-G, Jalan Musytari Am U5/Am, Shah Alam, 40150	+60105288221
@@ -3274,7 +3274,7 @@ Kedai Emas dan Permata Sri Anggun	42899	30973	228	68	0	Sek 20, 55-G, Jalan Nauti
 Klinik Pergigian Tiew	38849	30139	35	68	0	No. 397A, Jalan 1A/1, Bandar Baru, Sungai Buloh, 47000	+60361569908
 Lily Rich Spa Beauty & Health Centre	13357	57956	23	68	0	Jalan Uranus U5/128d, Shah Alam, 40150	+60192296632
 Lily Salon	38531	29173	224	68	0	375, Jalan 1a/3, Sungai Buloh, 47000	+60361563311
-Mac World Industries Sdn Bhd	48958	47097	45	68	0	3-11, Block B, Phileo Damansara II,  No. 15, Jalan 16/11 Off Jalan Damansara, Petaling Jaya, 46350	+60379547059
+Mac World Industries Sdn Bhd	48958	47097	45	0	0	3-11, Block B, Phileo Damansara II,  No. 15, Jalan 16/11 Off Jalan Damansara, Petaling Jaya, 46350	+60379547059
 Mazda Sungai Buloh (Sales Showroom)	46683	28833	61	68	0	Lot 27 & 28, Jalan LGSB 1/2, Off, Jalan Hospital, Sungai Buloh, 47000	+60126010277
 Nur Alia Hair & Beauty Saloon	45596	64077	224	68	0	PEUGEOT Kota Damansara, 3 Jalan Teknologi, Petaling Jaya, 47810	+601123671906
 OLO Design 36O	47792	43381	187	68	0	18, Jalan Gelen Ku19/K, Sungai Buloh, 40160	+60148445514
@@ -3321,7 +3321,7 @@ Flakeshield Sdn Bhd	13483	56444	560	67	0	Mah Sing Intergrated Industry Park, 21,
 Glass and Carpentry	43218	42051	865	67	0	Lot 2229, Jalan Khalifah Zakaria 2, Sungai Buloh, 47000	+60178464656
 Hai Sun Nursery Trading	31465	16558	73	67	0	PLOT 6 , JALAN BRP 7 TAMAN, Sungai Buloh, 47000	+60192248057
 Hwa Guan Metal Sdn Bhd	12538	51589	72	67	0	No. 6, Jalan Utarid U5/14, Seksyen U5, Shah Alam, 40150	+60378473063
-J Empire Car Plate	55472	39021	61	67	0	2 Jalan PJU 1A/43G, Petaling Jaya, 47301	+60167361518
+J Empire Car Plate	55472	39021	61	0	0	2 Jalan PJU 1A/43G, Petaling Jaya, 47301	+60167361518
 Kaklong Emyflorist	944	39879	6	67	0	7 Jalan Kubu Gajah, Sungai Buloh, 40160	+60172774068
 Kedai Makan Al-Afiq	29246	44165	2	67	0	Lorong Khalifah Zakaria 3, Sungai Buloh, 40160	+60102729323
 L & N Office Systems	42694	46447	135	67	0	Al 2773, Kg. Baru Sg. Buloh, Sungai Buloh, 47000	+60361563340
@@ -3344,11 +3344,11 @@ Restoran Aboh Patin Tempoyak | Sungai Buloh • Selangor | Patin Temerloh Pedas 
 Restoran Nasi Kukus Utara	35476	7396	2	67	0	88, Jalan MP 27, Sungai Buloh, 47000	+60192080540
 Right Deal Industrial Sdn Bhd	44811	22956	45	67	0	35 Jalan Kampung Melayu Sungai Buloh, 47000	+60167732620
 Rizq Santan	53424	40939	594	67	0	D-G-19, Plaza Suria, Jalan PJU 10/4a, Petaling Jaya, 47830	+60183147343
-Roti Canai Kari Kambing Perindu_RCK_	61713	36922	2	67	0	JALAN 7/154D OFF DESA CHERAS 56000 KUALA LUMPUR, Petaling Jaya	+60193682658
+Roti Canai Kari Kambing Perindu_RCK_	61713	36922	2	0	0	JALAN 7/154D OFF DESA CHERAS 56000 KUALA LUMPUR, Petaling Jaya	+60193682658
 SENHENG Malaysia	43263	30995	144	67	0	41 Jalan Nautika A U20/A, Sungai Buloh, 40160	+601110882397
 Seri Rumbia Homestay	12020	23366	70	67	0	Ladang Baru, Lot 2572A, Lorong Rumbia, Sungai Buloh, 47000	+60176673049
 Shun Yi Sdn. Bhd.	64409	36357	360	67	0	Lot 9677, Kawasan Perindustrian Desa Aman, Batu 11, Desa Aman, Selangor, Petaling Jaya, 47000	+60361572288
-Sk Magic Gombak	15348	42598	12	67	0	Jalan Prima SG 3/2, Prima Seri Gombak, 68100 Batu Caves, Selangor, Shah Alam	+601162077595
+Sk Magic Gombak	15348	42598	12	0	0	Jalan Prima SG 3/2, Prima Seri Gombak, 68100 Batu Caves, Selangor, Shah Alam	+601162077595
 Surau Al-Mawaddah Azalea Taman Putra	29838	7347	90	67	0	75 Jalan Taman Putra 2, Sungai Buloh, 47000	
 Surau Kg Setia	15957	7561	243	67	0	Kuang, Rawang, 48000	
 T. Spanar Auto Services	1103	27453	150	67	0	6, Jalan Merbau Sempak, Sungai Buloh, 47000	+60162102658
@@ -3417,7 +3417,7 @@ Stickershouz	42490	30488	222	66	0	67-1, Jalan Nautika B U20/B, Sungai Buloh, 401
 Surau Assobirin	12805	59239	36	66	0	Shah Alam, 40150	
 Surau Saiful Islam	42308	12455	36	66	0	Unnamed Road, Sungai Buloh, 47000	
 Syarikat Rimba Kota SDN. BHD.	53851	60012	72	66	0	Jalan Merbah 10/1, Kota Damansara, 47810 Petaling Jaya, Selangor	+60163054542
-TERA	53611	53583	233	66	0	Lot 873, Jalan Subang 8, Taman Perindustrian Subang, 47620 Subang Jaya, Selangor, Petaling Jaya	+60361518236
+TERA	53611	53583	233	0	0	Lot 873, Jalan Subang 8, Taman Perindustrian Subang, 47620 Subang Jaya, Selangor, Petaling Jaya	+60361518236
 Tai Ma Group of Company	30076	14495	45	66	0	Lot, 3195 & 3196, Jalan BRP 7/1, Bukit Rahman Putra, Selangor, Sungai Buloh, 47000	+60172051661
 Teraju Tiga Group Sdn Bhd	18232	53494	124	66	0	No. 24, Jalan Utarid D U5/D Mah Sing Integrated Industrial Park Seksyen, Shah Alam, 40150	+60138663229
 Tropicana Badminton Academy	41874	30242	24	66	0	70, Jalan Nautika B U20/B, Sungai Buloh, 47000	
@@ -3432,7 +3432,7 @@ Zaz Garage Motorsport	26095	37258	268	66	0	LOT 2983, A1, Jalan Paya Jaras Tengah
 cabello hombre barber shop	7042	25153	110	66	0	Jalan Aman Damai K U17/K, Sungai Buloh, 47000	+60176125822
 holm concept m sdn bhd	47888	42876	86	66	0	3, Jalan Gelen Ju19/J, Sungai Buloh, 40160	+60136711270
 常记茶餐厅 Chang Kee Kopi Shop	37762	18924	10	66	0	Perkhidmatan Tayar SB Jaya, 4 Jalan SB Jaya 7, Sungai Buloh, 47000	+60361450068
-意林阁 De Mona Gallery	59619	39827	135	66	0	C-2-03 Centum@Oasis Corporate Park, No 2, Jalan PJU 1A/2, Ara Damansara Petaling Jaya, Malaysia, 47301	+60123537485
+意林阁 De Mona Gallery	59619	39827	135	0	0	C-2-03 Centum@Oasis Corporate Park, No 2, Jalan PJU 1A/2, Ara Damansara Petaling Jaya, Malaysia, 47301	+60123537485
 法济关神坛 KL Selangor	25275	65204	90	66	0	No. 8-G, Jalan Bulan U5/BQ, Seksyen U5, Shah Alam, 40150	+601110996079
 素食堂	39606	29896	184	66	0	406 Jalan Perusahaan 2, Sungai Buloh, 47000	+60102218035
 AS Garage	18665	11761	150	65	0	17597d, Lorong Lili, Kuang, 48050	+601121626461
@@ -3485,7 +3485,7 @@ Pasar segar peladang	11395	24718	13	65	0	Pertubuhan peladang sungai pelong, Sung
 Perusahaan Getah Amal	34093	43523	124	65	0	Lot 861, Kampung Baru Sungai Buloh,, Jalan Khalifah Zakaria 2, 47000	+601123055189
 Petals2u Florist Sungai Buloh Premium	16884	37549	72	65	0	No 30, Jalan BRP 6/13, Shah Alam, 47000	+601171156337
 Pusat Jagaan Warga Tua Sri Tanjung	18124	14212	278	65	0	2990-A, Lorong Melati, Kampung Damai, Kuang, 48050	+60182098986
-Pusat Latihan Srs Skills Centre	37387	21748	56	65	0	6C , Jalan 22/1,Persiaran Jubli Perak, Sekysen 22, Sungai Buloh, 40300	+60355679847
+Pusat Latihan Srs Skills Centre	37387	21748	56	0	0	6C , Jalan 22/1,Persiaran Jubli Perak, Sekysen 22, Sungai Buloh, 40300	+60355679847
 Pusat Sumber SMK Damansara Damai 1	60251	45147	137	65	0	Damansara Damai, Petaling Jaya, 47830	
 Range Pharma	43031	63192	236	65	0	4 Jalan TSB 11, Petaling Jaya, 47810	+60361568708
 Restoran Al Faize Nasi Kandar	40647	39391	60	65	0	Sungai Buloh, 47000	
@@ -3522,7 +3522,7 @@ CKY Stainless Steel	42296	40652	522	64	0	Lot.2627-C, Jalan Perkhidmatan U19, Jln
 Chesue Frozen Food	16878	57952	229	64	0	35g Jalan Musytari AP U5/Ap, Shah Alam, 40150	+60192671927
 Dobi Bubblelab Pinggiran Subang (Self-service laundry)	14740	61690	100	64	0	2, Jalan Uranus Ah U5/Ah, Shah Alam, 40150	+60102201905
 E Leven Automotive Audio Accessories	34377	35048	280	64	0	2111, Jalan 3/1, Sungai Buloh, 47000	+60192338990
-Edusentral at Setia Alam	53538	40873	243	64	0	J-2-6, Pacific Place, Commercial Centre, Jalan PJU 1A/4A, Ara Damansara, Petaling Jaya, 47301	+60162187082
+Edusentral at Setia Alam	53538	40873	243	0	0	J-2-6, Pacific Place, Commercial Centre, Jalan PJU 1A/4A, Ara Damansara, Petaling Jaya, 47301	+60162187082
 Global Wakaf Al-Quran	2674	64793	135	64	0	2 Jalan Elektron U16/32D, Shah Alam, 40160	+60127099628
 Habibi Grill-Bangsar	29701	37596	2	64	0	Lot 3065, Jalan Kuala Selangor, Kampung Paya Jaras Hulu, 47000 Sungai Buloh, Selangor	+60183144907
 Hatrah Canopy & Event	3254	28587	72	64	0	1096, Lorong 8, Kampung Merbau Sempak, Sungai Buloh, 47000	+60192254523
@@ -3555,7 +3555,7 @@ R Garage & Autoparts	17322	27532	150	64	0	200 Jalan Tempinis 3, Sungai Buloh, 40
 Restoran Mutiara Satu Maju	46813	55309	2	64	0	80 G, Jalan Pekaka 8/3, Petaling Jaya, 47810	+60123359178
 Rizq Teja Resources	13010	51746	572	64	0	20 Jalan Utarid D U5/D, Shah Alam, 40150	+60122797641
 SOVN Malaysia	43383	51432	917	64	0	lot 940, jalan kampung baru sungai buloh, Petaling Jaya, 47000	+601700818813
-Showroom Nissan TSB	43986	31105	61	64	0	19 Jalan 21, Kepong, 52100	+60361515579
+Showroom Nissan TSB	43986	31105	61	0	0	19 Jalan 21, Kepong, 52100	+60361515579
 Surau al sobbirin,Puteri Subang	17060	61955	10	64	0	Taman Puteri Subang U5, Shah Alam	
 Tadika Priyah	22544	35325	106	64	0	2 Jalan U19/11, Sungai Buloh, 40160	+60355198260
 TempurungCafe@Subang Bestari	24018	50895	2	64	0	65g Jalan Nova U5/73, Shah Alam, 40150	+60193915747
@@ -3670,7 +3670,7 @@ Restoran Pak Tam Junior	21419	35182	16	62	0	4, Jalan U19/3, Sungai Buloh, 47000	
 SEERS Health	17624	55473	188	62	0	1 Jalan Utarid U5/18, Shah Alam, 40150	+60126088871
 Sucresmocoffee	48418	46362	68	62	0	Jalan DC 4/5,Desa Coalfields, 47000 Sungai Buloh, Selangor\n	+60146336526
 Sungai Buloh	61013	42172	64	62	0	Petaling Jaya	+601123008284
-Sunsource Energy Sdn Bhd	48970	47076	816	62	0	Unit 13A-11, Block B, Phileo Damansara 2, No.15, Jalan 16/11, Petaling Jaya, 46350	+60194356048
+Sunsource Energy Sdn Bhd	48970	47076	816	0	0	Unit 13A-11, Block B, Phileo Damansara 2, No.15, Jalan 16/11, Petaling Jaya, 46350	+60194356048
 Surau Zolkifli Al-Ansar	8578	8748	145	62	0	Kuang	
 Suri Damai Sdn. Bhd	36704	12290	4	62	0	No. 23, Jalan Brp 9/1B, Sungai Buloh, 47000	+60361563106
 Tadika Junior Sri Ceria	32773	19473	106	62	0	No. 2, Jln BRP 6/2, Sungai Buloh, 47000	+60122421668
@@ -3719,7 +3719,7 @@ Ju Home Concept	33353	17011	86	61	0	38A, Jalan BRP 6/11, Sungai Buloh, 47000	+60
 KRC Teratak NGAJI	22527	36052	98	61	0	9 Jalan U19/A, Sungai Buloh, 40160	+60163359234
 Karuppiah Hair Dressing Saloon	33189	36331	110	61	0	2072, Jalan 3/2, Sungai Buloh, 47000	+60163651934
 Klinik Pergigian Teoh	44725	64262	35	61	0	Bestari De Kota, 19 G, Jalan Teknologi 3/9, Petaling Jaya, 47810	+60361421421
-Koyoto - Spine Care Shop	28444	64755	419	61	0	11 Jalan Anggerik Vanilla T 31/T, Shah Alam, 40460	+60378467192
+Koyoto - Spine Care Shop	28444	64755	419	0	0	11 Jalan Anggerik Vanilla T 31/T, Shah Alam, 40460	+60378467192
 LM Little Mozart Music Academy (Malaysia)	17544	57954	25	61	0	13a Jalan Waruna U5/132, Shah Alam, 40150	+60166529787
 MRC Kids Sungai Buloh	33484	16653	106	61	0	39 Jalan BRP 6/13, Sungai Buloh, 40160	+60125161830
 MZ Unisex Hair Saloon	36556	25331	224	61	0	Lot 2833-B1 Jalan sungai buloh Batu 15,kampung paya jaras hilir, 47000	+60172471645
@@ -3832,7 +3832,7 @@ Trip Jalan Jalan	8692	27392	8	60	0	No 6-5-1 Jalan Aman Damai H U17 /H Aman Putri
 Warong Pak Long, Sg Plong	18409	31189	10	60	0	Sungai Buloh	
 YGT	25019	53509	266	60	0	6-3, Jalan Nova U5/N, Shah Alam, 40150	+60192554714
 小长沙手工鲜米粉 (Xiao Chang Sha Mi Fen) - Sungai Buloh 分行	35123	29038	2	60	0	26a, Jalan BRP 1/2, Sungai Buloh, 47000	+60143606550
-猪阁亮 Master Pork	65444	35212	11	60	0	17 Jalan Batu Nilam 34, Klang, 41200	+60126901558
+猪阁亮 Master Pork	65444	35212	11	0	0	17 Jalan Batu Nilam 34, Klang, 41200	+60126901558
 99 Tyre Auto & Car Care Service	38832	41941	87	59	0	19, Jalan Kati G U19/G, Sungai Buloh, 40160	+60172883795
 A&W Malaysia - Official	45266	64606	32	59	0	30 Jalan Teknologi 3/9, Petaling Jaya, 47810	+60361565092
 ABC Educare Centre	18836	55055	133	59	0	NO 2, Jalan Nova U5/58, Shah Alam, 40150	+60174861336
@@ -3887,7 +3887,7 @@ Pasar Raya Pinnacle	47689	40672	294	59	0	17 Jalan Sungai Buloh, 47000	+601622709
 Point S Malaysia	63049	64868	104	59	0	31 Jalan PJU 3/45, Petaling Jaya, 47810	+60125509051
 Prestige Wealth Advisors	45909	63442	373	59	0	1 Jalan Nuri 7/22C, Petaling Jaya, 47810	+60361407275
 Prosignal Engineering	24086	54704	354	59	0	NO. 12, Jalan Nova K U5/K, Shah Alam, 40150	+601126101779
-Proton Klang Valley Best Deal	19285	29902	61	59	0	Lot 983, Jalan Subang,Kampung Baru Sungai Buloh Seksyen U4 Sungai Buloh, 40160	+60123776982
+Proton Klang Valley Best Deal	19285	29902	61	0	0	Lot 983, Jalan Subang,Kampung Baru Sungai Buloh Seksyen U4 Sungai Buloh, 40160	+60123776982
 Pusat rawatan al hikmah	1246	33369	466	59	0	Jalan Kubu Gajah, Sungai Buloh, 40160	+60182372719
 RE Tech Consulting Engineers	17936	57942	45	59	0	no 25a & seksyen, Jalan Waruna Ar U5/Ar & Jalan Waruna U5/31, Shah Alam, 40150	+60378314278
 Richmor Cafe	45078	64405	28	59	0	PEUGEOT Kota Damansara, 3 Jalan Teknologi, Petaling Jaya, 47810	+60126869200
@@ -3920,7 +3920,7 @@ Butik Pengantin Sadie	33450	1182	239	58	0	7, 1, Jalan S.P 12a, Sungai Buloh, 470
 Christine Nail Bar/Lash	36346	30193	224	58	0	12 Jalan BRP 1/6, Sungai Buloh, 40160	+60127049905
 Cocolikes by Chef Alwi	41796	30579	44	58	0	89, Jalan Nautika B U20/B, Sungai Buloh, 40160	+601113086849
 Coeus Systems Sdn Bhd	43167	63930	438	58	0	No.1, Persiaran Sungai Buloh, Taman Industri Sungai Buloh, Kota Damansara, Petaling Jaya, 47810	+60361573773
-Covide malaysia sdn bhd	42348	42236	181	58	0	109 Block A , Glomac Business Centre . Jalan ss 6/1, Petaling Jaya, 47301	+60162388699
+Covide malaysia sdn bhd	42348	42236	181	0	0	109 Block A , Glomac Business Centre . Jalan ss 6/1, Petaling Jaya, 47301	+60162388699
 D'Cendana Restaurant	18750	9655	3	58	0	Lot 3024 Lorong Melati, Kg. Damai, Kuang, 47000 Sungai Buloh	+60126958752
 D'Lipat Servis	18881	43821	100	58	0	LOT 3311, 18, Jln Teratai 2, Sungai Buloh, 47000	+601165100265
 De Akrab Maju Cafe	45937	24270	16	58	0	Lot 116, Jalan Kampung Melayu Bt 13 Sungai Buloh, 47000	+60193652485
@@ -3935,7 +3935,7 @@ Geovege Sdn Bhd	37466	19924	6	58	0	7 Jalan SB Jaya 2, Sungai Buloh, 47000	+60122
 Happy Family Laundry	7754	1965	100	58	0	1-9, Jalan Laguna Biru 1, Rawang, 48050	+60122484006
 Hasil Laut Segar - SER Empire	733	37822	13	58	0	Jalan Gajah 13 Kg Kubu Gajah, Sungai Buloh, 47000	+60176690625
 Hentian rehat behrang	59505	49070	307	0	0	Petaling Jaya	
-Infaq Madrasah MAHWU	45061	30458	98	58	0	Najman Sport, 5 Jalan Ppaj 2/8, Puncak Alam, 42300	
+Infaq Madrasah MAHWU	45061	30458	98	0	0	Najman Sport, 5 Jalan Ppaj 2/8, Puncak Alam, 42300	
 J Unistyle Hairstudio	39976	17984	111	58	0	11-1, Jalan Dataran Villa Putra 1 Taman Villa Putra Sungai Buloh, 47000	+60132786282
 JS Memory Travel & Tours Sdn Bhd	36681	19360	8	58	0	Lot-G-8,Mydin Mall,Mydin Sina Kota Emporium,Bangunan Sinar Kota,Jalan Tun Perak, Sungai Buloh, 50050	+60320221229
 Jalinan Harapan by NP	52315	23615	98	58	0	20 Jalan Hospital, Sungai Buloh, 47000	+60198065951
@@ -3981,7 +3981,7 @@ The Zizz Barbershop	62162	38647	110	58	0	P2-01-07, The Zizz, Jalan PJU 10/1a, Da
 Umrah dan Kembara Muslim	43491	30900	8	58	0	No 5A, Jalan Liter DU19/D, Bandar Baru Fasa 3 Sungai Buloh, Seksyen U19 40160, Sungai Buloh, Selangor, Malaysia 40160 Shah Alam, 47000	
 Vending Machine With MOBIS Resources	58305	38894	575	58	0	35 Jalan PJU 10/10B, Petaling Jaya, 47830	+60132990028
 Wai Tuck Enterprise	40328	39103	150	58	0	Lot 274, Jalan Besar, Kg Merbau Sempak, Sungai Buloh, 40160	+60183911514
-Wayson Wong - Hong Leong Assurance	48958	47097	355	58	0	Level 2, Tower B, PJ City Development, No 15 A, Jalan 219, Seksyen51A, Petaling Jaya, 46100	+60146282678
+Wayson Wong - Hong Leong Assurance	48958	47097	355	0	0	Level 2, Tower B, PJ City Development, No 15 A, Jalan 219, Seksyen51A, Petaling Jaya, 46100	+60146282678
 Wiff welding n kontrakter	22425	36564	45	58	0	2 Jalan U19/12A, Sungai Buloh, 40160	+60149727370
 YOKOFU Dimsum	25241	63483	329	58	0	9, Jalan Bulan BL U5/BL, Shah Alam, 40150	+60123995416
 ZhongYi Granite SDN BHD	47456	45022	72	58	0	Lot 2201 kampung baru sungai buloh, 47000	+60182258985
@@ -3997,7 +3997,7 @@ Ascot Tea House	32830	17027	44	57	0	13, Jalan BRP 6/12, Sungai Buloh, 40160	+603
 Bida Idaman	26356	62027	301	57	0	19-G, Jalan Suria S U5/S, Shah Alam, 40150	+60182305461
 Cheaper.my	41221	27280	360	57	0	448 Jalan Perusahaan 2, Sungai Buloh, 47000	+60196421080
 Cop Geyrek tyre&servis center	53230	38514	104	57	0	jalan pju 10/13, Petaling Jaya, 47830	+60165226901
-Coway Elmina - Agent Sofiah	39344	29827	12	57	0	354 Jalan 1A/3, Sungai Buloh, 47000	+60132035590
+Coway Elmina - Agent Sofiah	39344	29827	12	0	0	354 Jalan 1A/3, Sungai Buloh, 47000	+60132035590
 Coway Sungai Buloh	43827	30962	12	57	0	25 Jalan Nautika A U20/A, Sungai Buloh, 40160	+601110344380
 Durian musang king	40123	39685	2	57	0	Jalan Besar, U19, Kampung Baru Sungai Buloh, 40160 Sungai Buloh, Selangor, Malaysia	+60163721372
 Ekilat Fast Loan	55682	38640	279	57	0	1 Jalan PJU 10/10A, Petaling Jaya, 47830	+60196497789
@@ -4018,7 +4018,7 @@ Judah Electrical Sdn Bhd	41608	63554	360	57	0	4 JALAN TSB2 ,TAMAN PERINDUSTRIAN 
 KCL Auto Service Centre	13471	57370	150	57	0	5 Jalan Utarid U5/27, Shah Alam, 40150	+60164762868
 KDT Machinery Sdn Bhd	42865	30372	262	57	0	47 Jalan Nautika B U20/B, Sungai Buloh, 40160	+60361480120
 Key Wei Dim Sum 奇味点心	26504	64045	11	57	0	3 Jalan Bulan BR U5/BR, Shah Alam, 40150	+60166083808
-Khazana Kitchen cabinet specialist	18033	56764	187	57	0	238A, jalan 5D, Kg Baru Subang, 40100 Shah Alam, Selangor.	+60104325250
+Khazana Kitchen cabinet specialist	18033	56764	187	0	0	238A, jalan 5D, Kg Baru Subang, 40100 Shah Alam, Selangor.	+60104325250
 Kingden Coatings	32079	43343	840	57	0	Lot 820C, Jalan Khalifah Zakaria 2, Sungai Buloh, 47000	+60163384832
 Likebug Hidayah	64825	35696	135	57	0	Lot.9677A, Kawasan Perindustrian Desa Aman, Batu 11, Desa Aman, Petaling Jaya, 47000	+60123238231
 Lorong Setia 4	21060	3788	64	57	0	2143, Lorong Setia 4, Kuang, 48050	
@@ -4053,7 +4053,7 @@ TQ plastic	17373	56274	632	57	0	40 42 44 & 46, Jalan Utarid U5/19 Seksyen U5, Sh
 TWK Tyre & Auto Service	42034	30361	150	57	0	No. 89GJalan Nautika B U20/B, Selangor, Sungai Buloh, 47000	+60173135813
 Tadika Montessori Sinar Gemilang (Cawangan Bukit Rahman Putra)	32620	18198	50	57	0	1, Jln BRP 6/9a, Sungai Buloh, 47000	+60162111311
 Taiyoshoji Malaysia Sdn Bhd	17100	65495	135	57	0	21b Jalan Pluto U5/140, Shah Alam, 40150	+60127191409
-Taruc Old Foyer	15803	64936	129	57	0	77, Lorong Lembah Permai 3, Shah Alam, 11200	+60164403349
+Taruc Old Foyer	15803	64936	129	0	0	77, Lorong Lembah Permai 3, Shah Alam, 11200	+60164403349
 Taugedel	57935	40778	28	57	0	BT-29, Terminal Bas Wan's Sentral, Jalan PJU 10/3a, Petaling Jaya, 47830	+60102277014
 Thomas and friends merchandize	59591	40105	6	57	0	Tok Yem's Street Mall, Petaling Jaya	+60173187242
 Towing Sungai Buloh & Damansara	14500	11493	189	57	0	Lot 2366 Lorong ros Batu 17 3/4 kuang, Rawang, 48050	+60193033080
@@ -4069,7 +4069,7 @@ Al Kauthar Eduqids Plaza Suria	53561	41599	106	56	0	Plaza Suria, DM-27, Jalan PJ
 Amanda Tomyam	35356	3560	3	56	0	21/1, Jalan Akasia, Sungai Buloh, 47000	+60361513899
 Angkatan Dakwah Antarabangsa Malaysia - ADAM	57884	38888	98	56	0	30-2 Lot 130, Jalan Sebalik, Sungai Pelong, 47000 Sungai Buloh, Selangor Darul  Ehsan.	+60133486666
 Apek Exhaust	13949	61236	150	56	0	37a, Jalan Uranus, Shah Alam, 40150	+60178801492
-Artcage Rent Sdn. Bhd.	62879	36240	205	56	0	18 Jalan BS 4/2, Seri Kembangan, 43300	+601136693396
+Artcage Rent Sdn. Bhd.	62879	36240	205	0	0	18 Jalan BS 4/2, Seri Kembangan, 43300	+601136693396
 Asrama kolej sains kesihatan sg.buloh block A	49089	23236	63	0	0	Sungai Buloh	
 Autospa Erabaru 1	23318	34629	274	56	0	Jalan Paya Jaras Hilir, Sungai Buloh, 47000	+60193131791
 Azimcetakbaju	29935	49386	463	56	0	No A63, Kampung Melayu Seri Kundang, Rawang, 47000	+60182599635
@@ -4259,7 +4259,7 @@ Kleen Industrial Products Sdn Bhd	15064	52423	303	54	0	No.74, Jalan Utarid U5/19
 Kleen Industrial Products Sdn Bhd	19768	48938	303	54	0	No.74, Jalan Utarid U5/19, Mah Sing Integrated Industrial Park, Shah Alam, 40150	+60378458833
 Mamasab kota damansara	15041	60064	44	54	0	2 Jalan Uranus U5/128, Shah Alam, 40150	+60196937307
 Masjid Terapung	17646	59196	36	0	0	Shah Alam	
-Messrs Siti Rohaizan Alias & Associates	53538	40873	342	54	0	6a Jalan 8/1, Batu Caves, 68100	+601121961258
+Messrs Siti Rohaizan Alias & Associates	53538	40873	342	0	0	6a Jalan 8/1, Batu Caves, 68100	+601121961258
 Miro's Lounge	26646	62411	109	54	0	Jalan Gemilang BG U13/BG, Shah Alam, 40150	+60167112106
 Misi1314914	63983	62605	45	54	0	16 Jalan PJU 3/48, Petaling Jaya, 47810	
 Mohd Noor Agriculture & Farming	40328	39103	131	54	0	17 Jalan Sungai Buloh, 47000	+60166120479
@@ -4310,7 +4310,7 @@ Bang Chik Motorsport - B.C.M	53953	39260	134	53	0	30 Jalan PJU 10/14D, Petaling 
 Bastion Solution Sdn Bhd	59659	43354	380	53	0	C-6-08, Petaling Jaya, 47830	+60361512966
 Black Space Sdn Bhd	37103	12876	187	53	0	Kawasan Industrian, Lot.33, Jalan BRP 9/1a, Sungai Buloh, 47000	+60102148840
 Bonn Pro Enterprise	58152	38606	434	53	0	15, Jalan PJU 10/10c, Petaling Jaya, 47830	+60123820508
-CNB Amanah Berhad	56041	39639	341	53	0	1 Jalan PJU 8/5D, Petaling Jaya, 47820	+60182383191
+CNB Amanah Berhad	56041	39639	341	0	0	1 Jalan PJU 8/5D, Petaling Jaya, 47820	+60182383191
 Coway Sungai Buloh	32483	15876	12	53	0	21 Jalan BRP 7/2, Sungai Buloh, 47000	+60167714734
 Cuci Karpet Sg. Buloh	34059	1903	829	53	0	1 Jalan Akasia 2, Sungai Buloh, 47000	+60193288900
 DNS Garage	14017	21378	24	53	0	Lot 2464 E, Sungai Buloh	+10122358569
@@ -4511,7 +4511,7 @@ Pusat Tuisyen Segar Jasa	33438	1058	433	50	0	First Floor, 3, Jalan S.P 12a, Sung
 Qualitas Health Klinik Damai Medik	62196	47826	188	50	0	12A-1, JALAN PJU10/5A, Jln PJU 10/18, Petaling Jaya, 47830	+60361435800
 Saujana Akasia	35316	2345	314	50	0	Jalan Akasia 1, Saujana Akasia, Sungai Buloh, 47000	+60192309249
 Sazali Auto	17584	38452	61	50	0	Lot 2928, kg, Jalan Paya Jaras Hilir, Sungai Buloh, 47000	+60193113831
-Seafood Station	58566	40631	95	50	0	10b Jalan PJU 8/3, Petaling Jaya, 47820	+601140036695
+Seafood Station	58566	40631	95	0	0	10b Jalan PJU 8/3, Petaling Jaya, 47820	+601140036695
 Sejati House	21395	35805	2	50	0	24, Jalan U19/4, Sungai Buloh, 47000	+601111332942
 Shavelly Florist	37216	30912	73	50	0	B, Jalan Kuala Selangor, Pasaraya Hiong Kongsdn, Bandar Baru Sungai Buloh, 47000, Sungai Buloh, Selangor	+601120823622
 Superstar Genuine Advantage Sdn Bhd	32016	36726	150	50	0	No. Pt7831 (3)&(5), Jalan Liter DU19D, Jalan Kuala Selangor, Sebelah Bandar Baru Sungai Buloh, Fasa 3, 47000, Sungai Buloh, Selangor	+60361446176

@@ -9,7 +9,7 @@ Restoran Cerana Ikan Bakar Alai	1541	19040	95	99	1	Restoran Cerana, Telok Mas, 7
 SMKA Sharifah Rodziah	8396	20795	50	99	1	Jalan Telok Emas / Alai, Telok Mas, 75460	+6062618944
 Shell	49687	5906	41	99	0	71493 Lebuh AMJ, Ayer Molek, 77300	+60166776367
 Bengkel Kereta KF Auto Garage	9869	18032	150	98	1	Lot325, Jalan Tambak bugis, Telok Mas, 75460	+60192020495
-Cyaya Guesthouse	23068	15997	1	98	1	14473, Jalan Kesidang 1, Telok Mas, 75460	+60133311626
+Cyaya Guesthouse	23068	15997	1	98	0	14473, Jalan Kesidang 1, Telok Mas, 75460	+60133311626
 D'Muara Ikan Bakar Pernu/Umbai No 1	23506	29909	95	98	0	Medan Ikan Bakar Pernu/Umbai, 75460	+60148289544
 Dak Lin Celup Tepung	40663	41158	2	98	1	Lot1403, Jln Pantai Siring, Jasin, 77300	+60179973702
 Deli Muara Ikan Bakar	1985	18705	95	98	1	Jalan Sungai Punggor, Telok Mas, 75460	+60172556650
@@ -19,7 +19,7 @@ Masjid Al Wathoni	20622	19456	36	98	1	Jalan Masjid, Pernu, 75460
 Masjid Jamek Ar-Rahman Kg Pulai	49248	40767	36	98	1	Masjid Jamek Ar Rahman Kg Pulai KM16, Jalan Utama Melaka-Muar, 77300 Merlimau Melaka., Serkam	+6062617566
 Office MARDI Melaka	6286	525	307	98	1	Jalan Kandang/Bukit Lintang, 75460	+6062686977
 Pesona Ikan Bakar	23574	29822	95	98	1	Jln Medan Ikan Bakar, Pernu, 77300	+601115180890
-Putera Island Resort Pulau Besar Melaka	20895	61463	1	98	1	Putera Island Resort, Melaka, 75000	+60123455678
+Putera Island Resort Pulau Besar Melaka	20895	61463	1	98	0	Putera Island Resort, Melaka, 75000	+60123455678
 Restoran Ikan Bakar Parameswara	23415	30367	108	98	1	Ikan Bakar Parameswara, Jalan Medan Ikan Bakar Umbai, Pernu, 75460	+60199799903
 Roti Terbang Pojie	8345	765	16	98	1	Lot 905, Jalan Bukit Lintang, Kandang, 75460	+601111469086
 Warung Seri Pagi Melaka	33968	5875	121	98	1	Km Umbai 75460, 14, Lebuh AMJ, Bukit Lintang, 75400	+60123406372
@@ -44,7 +44,7 @@ Sekolah Kebangsaan Bendahara Seri Maharaja	1660	4212	40	96	1	Kg Kandang, 75460	+
 Surau Bukit Serkam	60478	36533	36	96	1	Serkam, 77300	+601126829318
 Taman Seri Telok Mas	16833	25717	77	96	1	5 Jalan Seri Emas 12, Telok Mas, 75460	+601123529303
 Umbai Grill Fish	23899	28692	95	96	1	Jalan Pernu 10, 75460	+60172853677
-Amira Soleha & Associates	35606	36944	95	95	1	No. 20-2, Tingkat 2,Jalan Kota Cemerlang 1,  Bangunan Kota Cemerlang, 75450 Ayer Keroh, Melaka., Umbai	+60176089873
+Amira Soleha & Associates	35606	36944	95	95	0	No. 20-2, Tingkat 2,Jalan Kota Cemerlang 1,  Bangunan Kota Cemerlang, 75450 Ayer Keroh, Melaka., Umbai	+60176089873
 Cuckoo Telok Mas - Pernu	15058	24964	45	95	1	9.6M . Cuckoo Telok Mas Agent, 75460	+60123455285
 Desa Qurnea Chalet Melaka	9989	4646	180	95	1	Tws Lot 413, km.9, Jalan Hj Othman, Kandang, 75460	+601112346122
 Homestay Kampong Pak Ali	29951	5433	1	95	1	"Batu 12, Lebuh Amj", Melaka, 75460	+60163124382
@@ -64,7 +64,7 @@ Limastiga Homestay	30133	13012	1	94	1	2046, Jalan Bukit Tembakau, Umbai, 75460	+
 Masjid Al-Aziz Kg Pernu	19029	26854	36	94	1	Pernu	
 Nooraidah Hj Isenin Asam Pedas Melaka - Telok Mas	12862	25482	16	94	1	Mukim Telok Mas Umbai, 75460	+60126990793
 SK Pulai	47837	39852	50	94	1	Serkam, 77300	+6062619268
-SRA Pernu	20275	25664	40	94	1	KM12 Kampung Pernu, 76450	+6062618236
+SRA Pernu	20275	25664	40	94	0	KM12 Kampung Pernu, 76450	+6062618236
 Sjkc Kuang Hwa,umbai,melaka	40823	35504	40	94	1	Jalan Umbai, Telok Mas, 77300	+6062619808
 Surau Hj Hasan Serkam Tengah	53134	42322	36	94	1	Km 18,Kg Serkam Tengah, Merlimau, 77300	
 Warung Yah D'Bulat	8828	17356	16	94	1	587-1 KM 8 Bukit Punggur Alai, Telok Mas, 75460	+60105464094
@@ -106,7 +106,7 @@ Pasar Tani Telok Mas	13653	26156	235	91	1	13, Jalan Seri Emas Utama, Telok Mas, 
 Radix Hallmart Merlimau	29320	12365	281	91	1	7326 Jalan Ros 12, Umbai, 77300	
 Roti Sarang Burung Umbai	28996	28909	121	91	1	Tokong Cina Umbai,Jalan Telok Mas, 77300	+60172345977
 Rumah Mak Embun	21111	16589	1	91	1	Lorong Haji Khamis, Pernu, 75460	+60123003266
-SJK (C) Kuang Yah	9426	18267	40	91	1	No. 1, Teluk Mas, 76450, Melaka, Telok Mas, 75460	+6062616740
+SJK (C) Kuang Yah	9426	18267	40	91	0	No. 1, Teluk Mas, 76450, Melaka, Telok Mas, 75460	+6062616740
 SK Bukit Tembakau	28649	20888	40	91	1	Jalan Paya Dalam / Umbai, Kampung Bukit Tembakau, 77300	+6062618330
 SK Serkam Darat	62606	34085	40	91	1	Serkam, 77300	+6062636217
 Sekolah Kebangsaan Alai	2719	14801	50	91	1	KM 8, Alai, Telok Mas, 75460	+6062682727
@@ -116,7 +116,7 @@ The Hut	59875	43267	1	91	1	M108, Serkam, 77300	+60169442694
 Balai Raya Umbai Pantai	33126	31087	232	90	1	Jalan Umbai, 77300	
 Kak Zu Homestay	32432	2693	70	90	1	KM 14 Jalan Haji Ismail Kampung Tengah, Bandaraya Melaka, 75460	+60132696481
 Kg Bukit Tembakau, Umbai	28541	22009	339	90	1	Umbai, 77300	
-Masjid Al Ehsan Kg Chohong	33956	9085	36	90	1	KM 40, Kampung Chohong, Umbai, 77000	
+Masjid Al Ehsan Kg Chohong	33956	9085	36	90	0	KM 40, Kampung Chohong, Umbai, 77000	
 Masjid Al-Faizin Kampung Bukit Tembakau	29309	18868	36	90	1	Jalan Paya Dalam / Umbai, 75460	+6047332476
 Paddy Puri Saoma	63823	39949	1	90	1	Paddy Puri Saoma, KM 19 Kg, Jalan Serkam Anak Air, 77300	+60105109194
 Petron	25144	26173	41	90	0	Umbai, 75460	+6062697536
@@ -144,7 +144,7 @@ Yean Hair and Beauty Salon	13408	26218	224	88	1	3-1, Jalan Seri Emas 1, Telok Ma
 五王宮	13391	25883	90	88	1	5 Jalan Seri Emas 4, Telok Mas, 75460	
 Durianfloatumbaimelaka	38570	34819	167	87	1	jalan mukim umbai, 77300	+60142369488
 Idham Mutiara Resort	37779	38864	1	87	1	Jalan Jeti Anjung Batu, Umbai, 77300	+601116166928
-Ikan Bakar Segar Hj Musa / Pak Tam	2082	18846	95	87	1	Taman Seri Kandang, Telok Mas, 75050	+60139275152
+Ikan Bakar Segar Hj Musa / Pak Tam	2082	18846	95	87	0	Taman Seri Kandang, Telok Mas, 75050	+60139275152
 Kiosk ummie kandang	790	3892	2	87	1	C8870 km8, 6, Jalan Kandang / Ayer Molek, 75460	+60138726088
 Nasour Inspire	23625	18143	222	87	1	61, Taman Seri emas 37, Taman seri Emas, Telok Mas, 75460	+601110613290
 NovieRa Partime Cafe	20883	11535	44	87	1	no 29 Gerai MBMB, Jalan Utama, Telok Mas, 75460	+60183539494
@@ -154,14 +154,14 @@ Restoran Seri Padi	9284	5748	2	87	1	Lebuh AMJ, Kandang, 75460	+60196652271
 Teratak Kampongstay	59511	41896	17	87	1	Km 18,Serkam Pantai,Merlimau, 77300	+60136322787
 Anjung Batu Jetty	35714	39763	8	86	1	Jalan Jeti Anjung Batu, Umbai	+60120100102
 Batang Rajang Hardware	5819	7552	71	86	1	GM 62, Lot 2005, Mukim, Kandang, 75460	+60173939177
-Cendol Sawit Melaka	21492	26769	28	86	1	12 Jalan Kampung Pantai, Melaka, 75300	
+Cendol Sawit Melaka	21492	26769	28	86	0	12 Jalan Kampung Pantai, Melaka, 75300	
 IKAN BAKAR Klasik Terapung Umbai	24769	31329	2	86	0	Perkampungan lkan Bakar Terapung Umbai baru, 77300	+60196812882
 Ikan Bakar Roselidi Alai	1865	18652	95	86	1	No.7 crystal bay alai, Telok Mas, 75460	+60196576068
 KaMpUnG SeRkAm DeSaKu PeRmAi	57895	39178	64	86	0	Serkam	
 Macs Tools & Hardware	13624	25536	71	86	1	6, Jalan Seri Emas 5, Telok Mas, 75460	+60162132847
 Nasour Inspire	13357	25952	222	86	1	37 Jalan Seri Emas 4, Telok Mas, 75460	+601110613290
 Parit Cawan Serkam Timur	62662	44315	64	86	0	Km18 serkam Timur 77300 Merlimau Melaka	
-Sekolah Kebangsaan Pulai	48423	38970	50	86	1	No. 1, Kampung Empat, Serkam, 75300	+6062824415
+Sekolah Kebangsaan Pulai	48423	38970	50	86	0	No. 1, Kampung Empat, Serkam, 75300	+6062824415
 Ikan Bakar Haji Nasir	1814	18805	16	85	1	Bakers Homestay Crystal Bay Alai, 95 Jalan Alai Perdana 21, Telok Mas, 75460	+6062634612
 Kg Bukit Tembakau, Umbai	29343	19020	339	85	1	Umbai, 77300	
 Mamasab Bakery Hub Sri Duyong Melaka	5524	2729	135	85	1	Mamasab Hub Sri Duyong Melaka\n, Kandang, 75460	+60126784043
@@ -307,7 +307,7 @@ Kg Tedong Barat	61126	35185	64	76	0	Serkam
 Mahawalani Resources Gold Plated Boutique	13812	25954	6	76	0	No 13 Medan Selera Telok Mas, Melaka, Pernu, 75460	+60197633541
 No22 jalan 2/27 taman seri duyong 2,melaka	779	779	80	76	0	22, Jalan SD 2/27, Kandang, 75460	
 Pekan Umbai, Melaka	26402	27137	64	76	0	Umbai	
-ProtonKini	59636	37376	61	76	1	5173, Jalan Tun Fatimah, 75250 Bachang, Malacca, Serkam	+60165506406
+ProtonKini	59636	37376	61	76	0	5173, Jalan Tun Fatimah, 75250 Bachang, Malacca, Serkam	+60165506406
 SB Ramlah Food Enterprise	47980	42299	124	76	1	SB Ramlah Food Enterprise, Jalan Kassim Subuh, Serkam, 77300	+6062619553
 Samudera Ikan Bakar	2184	19809	95	76	0	No.M8 D'muara , Taman Alai Perdana , Alai , 75460 Melaka, Telok Mas	+601118884332
 Sekolah Kebangsaan Bukit Tembakau	28336	21748	50	76	1	Umbai	
@@ -320,7 +320,7 @@ Kampung Bukit Punggur, Alai. Melaka	7043	17557	64	75	0	Telok Mas
 Kampung Serkam Merlimau	61496	37454	64	75	0	KM 18,KAMPUNG SERKAM TENGAH 77300 MERLIMAU,MELAKA	
 Kg Bukit Nibong,Paya Dalam	43332	993	64	75	0	Malacca City	
 Klinik Pergigian Telok Mas	17999	24793	159	75	1	Taman Sri Telok Mas, Pernu, 75460	+6062616337
-Lesen Memandu Melaka	4750	8224	296	75	1	Lebuh AMJ, Telok Mas, 75050	+60192757808
+Lesen Memandu Melaka	4750	8224	296	75	0	Lebuh AMJ, Telok Mas, 75050	+60192757808
 Masjid Al-Mukmin	34616	8909	36	75	1	Masjid Al Mukmin, Umbai, 77300	
 Masjid Jamek Ar-Rahman Kg Pulai, Melaka	54146	26342	36	75	1	kampung pulai, Merlimau	+6062617566
 Masjid Umbai	34155	29708	36	75	1	Umbai	
@@ -485,15 +485,15 @@ Surau Dato Haji Saaban	53082	29972	36	60	0	Serkam
 Ternakan SS Jaya Trading	28188	16884	836	60	0	Jalan Bukit Tasik, Umbai, 77300	+60173309211
 Ubatan Islam Melaka Perak	28581	12317	188	60	0	7286 Jalan Ros 10, Umbai, 77300	+60149261798
 Warung Coffee Kampung Kandang	3589	4446	2	60	0	506-1, jalan hj Yusuf dol, Kandang, 75460	+60136221223
-小豆屋画廊	19774	9526	46	60	0	1 Jalan PPM 10, Balai Panjang, 75250	+60176722859
+小豆屋画廊	19774	9526	46	0	0	1 Jalan PPM 10, Balai Panjang, 75250	+60176722859
 Ayam Segar Ustaz Al Hafiz	31283	11481	425	59	0	Jalan Balkis, Umbai, 77300	+60129855361
 Engjaya | Malacca City	30736	4929	452	59	0	No.2, Lot 1-82, Jalan TTC 2, Cheng Industrial Estate,Cheng, Bandaraya Melaka, 75250	+6063355228
-Fedora Management & Marketing	25247	26704	70	59	0	17 Jalan PM 4, Melaka, 75000	+60172732583
+Fedora Management & Marketing	25247	26704	70	0	0	17 Jalan PM 4, Melaka, 75000	+60172732583
 Ishak Kari & Co.	13607	25511	409	59	0	Jalan Seri Emas 5, Telok Mas, 75460	+6062615725
 Pulai At-Tin Garden	49094	42567	298	59	0	Km 16 Kampung Pulai Merlimau, Serkam, 77300	+601131130919
 Rumah Rehat Anjung Melayu	20827	26622	17	59	0	C 6571 Km 12, Pernu, 75460	+60176059389
 Surau Datuk Haji Saaban	54863	37814	36	0	0	Serkam	
-The BedChamber	28581	20624	298	59	0	1 Jalan BSJ 1, Melaka, 75400	+60103142463
+The BedChamber	28581	20624	298	0	0	1 Jalan BSJ 1, Melaka, 75400	+60103142463
 Bumi Pertama Engineering Sdn Bhd	18744	24311	6	58	0	Jalan Seri Emas 27, Pernu, 75460	+6062616229
 D’rhafal Homestay Alai	2212	11593	415	58	0	Km 7.6 Lorong Sentosa 2, Kg Alai, Telok Mas, 75460	+60182549684
 Ikan Bakar Hj Kassim CrystalBay	4670	18619	6	58	0	No 1, Plaza Crystal, Taman Alai Perdana, Telok Mas, 75460	+60176651957

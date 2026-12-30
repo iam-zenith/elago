@@ -81,7 +81,7 @@ Au's Cafe	3487	16567	2	98	1	873 atas, Jalan Belimbing 2, Seremban, 70100	+601646
 Balai Polis Paroi	34959	874	48	98	0	Jalan Nyatoh 1, Paroi, Ampangan, 70400	+6066773222
 Bank Simpanan Nasional	26481	14545	178	98	0	68, Jalan Taman Komersil Senawang 7, Taman Komersil Senawang, Ampangan, 70450	+60326131900
 Bosa Cafe	51023	12645	95	98	1	31 Jalan Siantan 2, Ampangan, 70400	+60196394854
-Cendol Leman Dawi	39498	45949	2	98	1	Jalan Tampin, Rantau, 72100	+60176992995
+Cendol Leman Dawi	39498	45949	2	98	0	Jalan Tampin, Rantau, 72100	+60176992995
 D' Muhibbah Station Ala Carte & Western	36107	23242	2	98	1	Jalan Coco Drive 3, Ampangan, 70450	
 D'Malee Seafood	16002	25073	95	98	1	Jalan Sri Mawar 12, Rantau, 70450	+601157764120
 Dataran Kemuning Senawang	26595	23069	16	98	1	Senawang, Ampangan, 70450	
@@ -134,7 +134,7 @@ Spa Bekam Ar Rayyan Senawang (Pakar Bekam Sunnah No 1 N9)	26601	14406	23	98	1	No
 TADIKA Cahaya Inovatif	31220	15597	106	98	1	272, Jalan Bandar Senawang 15, Ampangan, 70450	+60193947036
 Tadika Embun Mutiara	32858	3748	106	98	1	2, Lorong Bunga Raya 19/1, Ampangan, 70400	+60127736919
 Tok Wan Nasi Ayam Senawang	26777	14202	2	98	1	119-G, 5, Jalan Taman Komersial Senawang, Ampangan, 70450	+60182403074
-Warung De'Akasia	26118	45266	16	98	1	1865, Jalan Bbs 2/1d, Rantau, 70300	+60107847783
+Warung De'Akasia	26118	45266	16	98	0	1865, Jalan Bbs 2/1d, Rantau, 70300	+60107847783
 Yew Garden	7202	18598	298	98	1	Plot A, JALAN RAHANG BESAR, Seremban, 70100	+60129382700
 Yi Hang Hardware Sdn. Bhd.	35538	2811	71	98	1	Senawang Business Centre, 4, Jalan Bunga Raya 6, Ampangan, 70400	+6066772633
 快乐成记酒家	18676	35366	11	98	1	1, Jalan SJ 8/1, Rantau, 70450	+6066777735
@@ -178,7 +178,7 @@ Surau Taman Desa Ros	17323	8037	36	97	1	137, Jln Desa Ros 6, Ampangan, 70450
 THY Trading	22152	32098	87	97	1	Jalan Andalas 2, Rantau, 71450	+60126317716
 Tadika Aura Khalif	19507	15735	106	97	1	105-1, Jalan BPS 6, Ampangan, 70450	+60182701183
 Tadika Cahaya Aulad	17464	33817	106	97	1	6842, Jalan SJ 2/1e, Rantau, 70450	+60176162477
-Taman Melati Indah	20184	6531	27	97	1	Jalan Melati Indah 1, Ampangan	
+Taman Melati Indah	20184	6531	27	97	0	Jalan Melati Indah 1, Ampangan	
 Taman Seri Kiambang	18733	11669	77	97	1	50, Lorong Seri Kiambang 4/1, Ampangan, 70450	+60106641055
 The Coffee Bean & Tea Leaf	1934	386	10	97	0	Lot No: GE-01, Ground & First Floor, Centerpoint Seremban, Lot PT 9149 Jalan Dato' Siamang Gagap Seremban, 70100	+60125377125
 Tigo Ompek Food Park	24052	16501	147	97	1	6, Jalan Taman Komersial Senawang, Ampangan, 70450	+60193489750
@@ -237,7 +237,7 @@ pcbudgetseremban	27806	14019	259	96	1	No.380-1.Jalan Bandar Senawang 1 Pusat Ban
 拉杭新村早市场 Pasar Pagi Kampung Baru Rahang	9841	20637	135	96	1	KG BARU RAHANG（拉杭新村）, Rasah	+60166686311
 7-Eleven	1598	253	31	95	1	33 Jalan Dato Siamang Gagap, Seremban, 70100	
 Adoul Food Paradise	27488	352	16	95	1	73, Jln Casurina 1, Ampangan, 70400	+601139383446
-Apoi Garage	27204	7028	4	95	1	Paroi Blok A, Lot 36163, Jalan Selasih 5, Ampangan, 70400	+60133926147
+Apoi Garage	27204	7028	4	95	0	Paroi Blok A, Lot 36163, Jalan Selasih 5, Ampangan, 70400	+60133926147
 Bee Hin Auto Supply Sdn Bhd	12492	24780	61	95	1	6, Jalan Rahang, Rantau, 70450	+6066777677
 Billion DIY Hardware(002740044-A)	20389	16100	71	95	1	Jalan BPS4, Ampangan, 70450	+6066758891
 Bobs Barbershop	26880	23056	110	95	1	22g Jalan Kemuning 1, Ampangan, 70450	+60182101193
@@ -270,12 +270,12 @@ Omera Jelita Spa & Salon Muslimah	19894	15797	224	95	1	71-1F JALAN BPS 5 BANDAR 
 Pasar Tani Kekal Paroi	44521	5762	235	95	1	Lot 731, Pasar Tani Kekal Paroi, Km.12, Jalan Seremban - Kuala Pilah, Ampangan, 70400	+60136394248
 Pasar malam taman tuanku jaafar	28723	36032	252	95	1	Taman tuanku jaafar, Rantau, 71450	
 Perodua	13619	25258	61	95	1	340-342 Jalan Tampin, Taman Bukit Emas, Rantau, 70450	+6066788888
-Perodua Sales	24922	14201	61	95	1	Lot 154G & 155-1 Blok M, Jln TKS, Tmn Komersial Senawang, Ampangan, 70450	+6066773787
+Perodua Sales	24922	14201	61	0	0	Lot 154G & 155-1 Blok M, Jln TKS, Tmn Komersial Senawang, Ampangan, 70450	+6066773787
 Restoran Asia	22494	24213	2	95	0	341, Taman Senawang Jaya, Ampangan, 70450	+6066770667
 Sekolah Kebangsaan Taman Dusun Nyior, Seremban N9	3703	8304	50	95	0	Taman Dusun Nyior, Seremban, 70100	+6067646625
 Sekolah Rendah Kebangsaan Seremban Jaya	12196	36171	50	95	1	Rantau	
 Sekolah Rendah Kebangsaan Taman Seri Pagi	24974	10390	50	95	1	Taman Seri Pagi, Ampangan	+6066779348
-Senawang D'Cattleya	18887	21607	92	95	1	Jalan Cattleya 3 Persada Cattleya, Senawang, Ampangan	+60127023533
+Senawang D'Cattleya	18887	21607	92	95	0	Jalan Cattleya 3 Persada Cattleya, Senawang, Ampangan	+60127023533
 Senawang jaya motor	27005	23816	268	95	1	Jalan Cempaka, Ampangan, 70450	+6066779854
 Sjk T Ladang Senawang	32432	46422	50	95	1	No. 1, Jalan Tampin, Rantau, 71450	+6066776037
 Smart Point Auto Parts	30731	11891	150	95	1	No. 5, Tingkat Bawah, Pusat Perniagaan Ixora, Jalan P.P Ixora 1, Ampangan, 70450	+60162187026
@@ -694,7 +694,7 @@ Nms Business	26527	4485	72	88	1	78, Lorong Selasih 4/1, Ampangan, 70400	+6016716
 Ozi AutoGarage	31925	39663	150	88	1	2-35, Jalan Ttj S/B, Rantau, 71450	+60136026832
 Pro Q Cemerlang sdn bhd	23859	16825	872	88	1	No 15, Jalan komersil Senawang 8, Taman Komersil Senawang, Ampangan, 70450	+6066774531
 Rasa d’Kampong	1473	403	2	88	1	G-08, Centerpoint, Seremban, 70100	+601111222947
-Restoran Nasi Kandar Malawati	25969	43336	60	88	1	25, Lorong Bss 1/3a, Rantau, 70300	
+Restoran Nasi Kandar Malawati	25969	43336	60	88	0	25, Lorong Bss 1/3a, Rantau, 70300	
 Restoran Shafiq Lee Recipe Nasi Ayam Hainan	28472	13867	2	88	1	25, Jalan Bandar Senawang 1, Ampangan, 70450	+60176687830
 Restoran Zakwan Az	36129	8402	2	88	1	Jalan Lavender Heights 4, Ampangan, 70400	+60142306850
 Rks Sports Centre Senawang	31317	12923	42	88	1	5007, Persiaran Senawang 2, Ampangan, 70450	+6066788329
@@ -790,7 +790,7 @@ Pos Laju Service Centre Seremban	28927	15467	82	86	1	No. 148, Jalan Bdr Senawang
 Proxima Motors	2554	50	135	86	1	Jalan Dato Siamang Gagap, Seremban, 70400	+6067622529
 Pusat Servis Motosikal Zarriq Motorsport	1365	10184	134	86	1	491 Jalan Tuanku Antah, Seremban, 70100	+601164084828
 Pusat Tuisyen Khalifah Intelek Muda Senawang	18574	21516	433	86	1	5-2, SENAWANG D'CATTLEYA NO. 22, PERSADA CATTLEYA, Ampangan, 70450	+601155041250
-REDZA Tomyam	28148	35743	2	86	1	LOT 21323,JALAN TJ 1/2 71450 SEREMBAN,71450,SEREMBAN NEGERE SEMBILAN, Rantau	
+REDZA Tomyam	28148	35743	2	86	0	LOT 21323,JALAN TJ 1/2 71450 SEREMBAN,71450,SEREMBAN NEGERE SEMBILAN, Rantau	
 Restaurant Nayra	29348	12793	2	86	1	445-G, Jalan Bandar Senawang 18, Ampangan, 70450	+60123760773
 Restoran Aishah Tomyam and Seafood	21845	24816	3	86	1	NO 12 JALAN CATTLEYA 10 PUSAT PERNIAGAAN SENAWANG JAYA 2 SENAWANG, Rantau, 70450	+60176443261
 Restoran shahzayn maju	31368	12012	44	86	1	22, Jalan PP Ixora 3, Ampangan, 70450	+6066780849
@@ -801,7 +801,7 @@ Syarikat Perniagaan Moh Guan Hin Kee	3277	17520	367	86	1	885, Jalan Belimbing 1,
 TYSL Tayar Trading Sdn. Bhd.	1512	11517	104	86	1	431, Jalan Tuanku Antah, Seremban, 70100	+6067672822
 Taman Cattleya	19513	22294	27	86	1	Jalan Cattleya 5, Taman Cattleya, Ampangan, 70450	
 Taman Desa Ixora	34611	15857	98	86	1	Lorong Desa Ixora 1/21, Ampangan, 70450	
-Taman Desa Ros	17021	8265	27	86	1	Jalan desa ros 2, Ampangan	
+Taman Desa Ros	17021	8265	27	86	0	Jalan desa ros 2, Ampangan	
 Taska Idaman Baiduri	25082	44283	106	86	1	no 278, lorong pinggirann1A bdr, Rantau, 71450	+60176649307
 Taska Mumtaz Ameena 1	18887	15278	84	86	1	No. 80 Jalan Kekwa 11 Taman Setia Hati, Ampangan, 70470	+60136837753
 Tigo ompek senawang	24445	16877	20	86	1	14a, Jalan Taman Komersial Senawang, Ampangan, 70450	+60194591753
@@ -811,7 +811,7 @@ Wat Patummongkun,seremban	6041	18960	257	86	1	33a,Batu 3,Off Jalan Tampin,70100 
 Wise Tailor	14512	27725	239	86	1	No. 7, Jalan Pusat Perdagangan Bukit Emas 2-1, Rantau, 70450	+60173703338
 芙蓉拉杭新村伏英馆	9284	21064	145	86	1	MY Negeri Sembilan Seremban NO 76, Ampangan, 70450	+60126821666
 Adyna Corner	22180	15802	16	85	1	Jalan Melor 3, Ampangan, 70450	
-Al Baghdadi Learning Center Matahari Heights	30463	10733	63	85	1	311/1, Jalan Matahari 1/2, Ampangan	+60182600829
+Al Baghdadi Learning Center Matahari Heights	30463	10733	63	85	0	311/1, Jalan Matahari 1/2, Ampangan	+60182600829
 CU2 Hair Salon	20445	16649	224	85	1	34-1, Jalan BPS3, Ampangan, 70450	+60169000615
 Conti Motors - Mercedes BMW Volkswagen Audi Mini Volvo Specialist	4346	24769	189	85	1	Lot 13484, Jalan Layang Layang 20, Seremban, 70450	+60123510844
 Continental Tyre Malaysia	28171	12396	87	85	1	Continental CN AUTO TYRE (SENAWANG) SDN BHD, NO. 329, 330 & 331, JALAN BANDAR SENAWANG 1, PUSAT BANDAR SENAWANG, Ampangan, 70450	+6066718472
@@ -945,7 +945,7 @@ Binjai auto work Sdn.bhd	42194	4573	1032	82	1	Ampangan	+60173032736
 Dhia Cotton Lotus Seremban Jaya	13561	29275	239	82	1	12264, Jln Seremban Jaya, Rantau, 70450	+60103044417
 FL Home Concept Design	18955	35299	316	82	1	50, Jalan SJ 8/1b, Rantau, 70450	+601134443131
 Freightwatch G Patomotoh Security Services	12680	25725	45	82	1	No 24, 1st Floor, Jalan Tampin, Rantau, 70450	+6066772000
-Imoogi Co. Malaysia	20599	18000	87	82	1	11 Jalan Equine, Seri Kembangan, 43300	+60129768370
+Imoogi Co. Malaysia	20599	18000	87	82	0	11 Jalan Equine, Seri Kembangan, 43300	+60129768370
 JJT MOTOR	26299	33685	268	82	1	Jalan Tj 1/4b, Rantau, 71450	+601163501211
 Jabatan Perikanan Negeri Sembilan	22988	19985	133	82	1	Lot 999. Jalan Munsyi Ahmad, Ampangan, 70450	+60128322228
 Jakel Senawang	20826	16920	239	82	1	1, Jalan, Jalan BPS2, Ampangan, 70450	+6066750835
@@ -1015,7 +1015,7 @@ Taman Seremban Selatan	21083	43684	64	81	0	Rantau
 gerai kak ngah	16702	22824	147	81	1	Gerai No. 1, Medan Selera Taman Sri Mawar, Ampangan, 70450	+601128294639
 tmn tunku najihah,senawang	26561	38782	188	81	1	Rantau	+6066798061
 民宿	20155	40657	6	81	0	886, Jalan SJ 9/7, Rantau, 70300	+60122835710
-知知港美香民宿 - Homestay Titi	16628	14336	1	81	1	45 Jalan Besar, Tampin, 73000	+60126057287
+知知港美香民宿 - Homestay Titi	16628	14336	1	81	0	45 Jalan Besar, Tampin, 73000	+60126057287
 稻田腳印課堂	10894	24784	106	81	0	614, Persiaran Layang-layang 2, Rantau, 70450	
 9 Lake Restaurant	34531	2619	2	80	0	Taman Tasik Jaya, Ampangan, 70400	
 ALPRO Pharmacy Taman Tuanku Jaafar	29946	36812	181	80	1	528, Jalan 1/3 Taman Tuanku Jaafar, Sungai Gadut, Rantau, 71450	+60196658923
@@ -1084,7 +1084,7 @@ Cuckoo Senawang	19188	23032	45	79	1	27-4 Cuckoo Senawang, Ampangan, 70450	+60123
 Dewan D'ark Taman Seri Kasih, Senawang, Negeri Sembilan.	16611	17673	232	79	0	10 Jalan Sri Kasih 1, Ampangan, 70450	
 ECS Murukku	22050	38864	13	79	1	2278 Jalan SJ 10/1, Rantau, 70450	+60173394307
 Galeri Hajra Senawang (774022-P)	20838	16937	105	79	1	GEDUNG TEKSTIL JAKEL SENAWANG, Persiaran Senawang 1, Ampangan, 70450	+6066750835
-HP Auto Service	22300	33252	150	79	1	No. 65, Jalan Lombong Emas 5, Jalan Tun Dr. Ismail, Rantau, 70200	+60166000682
+HP Auto Service	22300	33252	150	79	0	No. 65, Jalan Lombong Emas 5, Jalan Tun Dr. Ismail, Rantau, 70200	+60166000682
 Har Tech Auto Service	40584	46369	150	79	1	No 90 Jln TJ 3/2C Kawasan Perindustrian Tuanku Jaafar 3 Senawang Link Sungai Gadut	+60197580564
 Hari Hari Senawang	20582	16437	239	79	1	No. 20, 21, 22, Jalan BPS3, Ampangan, 70450	+6066750138
 Hentian Sebelah Senawang	31453	61813	32	79	1	North-South Expy, Rantau, 71450	+601800880000
@@ -1160,7 +1160,7 @@ Restoran Syuhada	27056	12803	2	78	1	No. 21, Jalan Sri Pagi 1, Ampangan, 70450	+6
 Roslan Hardware	32057	39130	71	78	1	21, Jalan Ttj S/A, Rantau, 71450	+60133900787
 Rumah Makan Perpateh	26891	14442	2	78	0	1, Jalan Bandar Senawang 1, Ampangan, 70450	
 Satay Kajang 1917 Malaysia Cawangan Garden homes,Seremban 2	23415	16974	16	78	1	2, Jalan S2 E3, Garden Homes, 70300 Seremban, Negeri Sembilan, Rasah	+60172630239
-Sekolah Kebangsaan Tampin N.Sembilan	3743	17587	50	78	1	Jalan Tampin Seremban, Rasah, 73000	
+Sekolah Kebangsaan Tampin N.Sembilan	3743	17587	50	78	0	Jalan Tampin Seremban, Rasah, 73000	
 Siragency	25787	13834	270	78	1	143-2 Jalan Taman Komersial Senawang 1, Ampangan, 70450	+60136631566
 Skttj1	32608	38828	50	78	0	Taman Tuanku Jaafar, Rantau	
 Suntec Autotint Senawang	28273	13805	157	78	1	368-G, Jalan Bandar Senawang 1, Ampangan, 70450	+60183820686
@@ -1380,7 +1380,7 @@ Royal Vapor	24405	45188	286	77	0	1944 Jalan Bss 2/1a, Seremban, 71450
 Ryaniez Moments Bridal & Photography	26237	14206	412	77	0	113-1, Dataran Senawang, Seremban, 70200	+60192044408
 SJ N-Nine 龙城九州美食中心	17584	35752	44	77	0	Taman Seremban Jaya, Kampung Dalam, 70450	
 SS Cool Tint Shop	318	10081	150	77	0	No 183, Seremban, 70100	+6067615769
-Sahtiya Vani Perodua Sales - HQ	3003	9779	61	77	1	Lot 64 & 64-1 , Jalan PKBB 4, \n  Pusat Komersial Bukit Blossom\n, Seremban, 70100	+60122351021
+Sahtiya Vani Perodua Sales - HQ	3003	9779	61	0	0	Lot 64 & 64-1 , Jalan PKBB 4, \n  Pusat Komersial Bukit Blossom\n, Seremban, 70100	+60122351021
 Sajian Bang Long	25275	44632	139	77	0	1893, Jln Bbs 2/1c, Sg Gadut, 71450	
 Sajian Bonda	32659	39651	2	77	1	Jalan Tuanku Jaafar Selatan, Rantau, 71450	+60192927317
 Sanya.RTW	25713	14190	310	77	0	94G Jalan Taman Komersial Senawang 4, Seremban, 70450	
@@ -1460,7 +1460,7 @@ DSantai Berapi Kitchen	32267	50906	16	76	0	No.1, Gerai MBS, Jalan Senawang Perda
 First Q Snooker	28666	22840	308	76	1	NO. 5 & 6, TAMAN DESA ANGGERIK SENAWANG, Ampangan, 70450	+60182227315
 Floral Crystal Event Space	18773	21043	302	76	1	No.1, Jalan Cattleya 5, Ampangan, 70450	+60167709146
 GR Sports Centre	17066	35045	109	76	1	Lot 13579, Jalan SJ 3/11, Rantau, 70450	+60162762262
-Gintell Seremban Prima	25907	40282	188	76	1	G17 & G18, Ground Floor, Seremban Prima, Lot 4973, Jalan Dato Bandar Tunggal, 70000 Seremban, Negeri Sembilan	+60129062588
+Gintell Seremban Prima	25907	40282	188	76	0	G17 & G18, Ground Floor, Seremban Prima, Lot 4973, Jalan Dato Bandar Tunggal, 70000 Seremban, Negeri Sembilan	+60129062588
 JY Beauty Studio	4448	24470	23	76	1	19, Lorong Merpati 1/2, Rasah, 70100	+60183756796
 Kaw Industri Ringan Tmn Tasek	37034	3808	150	76	0	MZ Induk Auto No.11 Jln Bunga Raya 4, Industrial Ringan Tmn Tasik Jaya, Ampangan, 70400	
 Kays Car Wash	20002	36548	404	76	1	28, Jalan SJ 8/1b, Rantau, 71450	+60183155851
@@ -1476,7 +1476,7 @@ LionMas kipmall	36545	7072	144	76	0	No. 1 Jalan KLS 1, KIP Mart Lavender Senawan
 MPH Bookstores	23591	16093	194	76	0	Lot A1-A5, Giant Hypermarket Senawang, Lot 1571, Jalan Senawang, Ampangan, 70450	+6066780587
 Mamasab Mini Outlet Senawang	23933	21739	6	76	0	JALAN KEMUNING 10, Ampangan, 70450	+60166308988
 Mee Bandung Muar	38143	16970	28	76	1	250 Jalan D'Belsa 6, Ampangan, 70400	+60129789529
-Nasi Ayam Hainan SG	19103	22120	2	76	1	6 Jalan Seremban-Tampin, Pedas, 71300	+60126735837
+Nasi Ayam Hainan SG	19103	22120	2	76	0	6 Jalan Seremban-Tampin, Pedas, 71300	+60126735837
 Oh Pasarku	27425	23029	13	76	1	54-G, Jln Dataran Kemuning 2, Ampangan, 70450	+60139394235
 Pajak Gadai Islam Seremban Rahang	5393	17846	361	76	1	Lot 4587,4518 & 4588 (Aras bawah),Jalan Tuanku Antah, Seremban, 70100	+60172342578
 Pakar Pemasangan Cermin Kereta ABU BAKAR	32113	39732	24	76	0	43 Jalan TTJ S/B, Rantau, 71450	
@@ -1503,7 +1503,7 @@ Asam Pedas Kuali Tigo Ompek	23881	16616	147	75	1	Lot 1572, 7, Jalan Taman Komers
 Bbq Kambing Sarajevo	30685	3273	2	75	0	21, Jalan Bunga Raya 16, Ampangan, 70400	+60126181708
 C&S Home Pet Boarding Seremban	25344	40868	142	75	1	1605, Jalan SJ 10/12, Rantau, 70450	+60125070511
 C-Pak Cergas Sdn Bhd	34730	12477	632	75	1	16 Jalan Bunga Tanjung 2, Ampangan, 70400	+6066785629
-Dapur Warisan ANF	14517	27711	44	75	1	Sendayan 3, 298G Jalan Pusat Perdagangan, 6, Pusat Dagangan Sendayan, Rantau, 71950	+601123789404
+Dapur Warisan ANF	14517	27711	44	75	0	Sendayan 3, 298G Jalan Pusat Perdagangan, 6, Pusat Dagangan Sendayan, Rantau, 71950	+601123789404
 Dewan Orang Ramai, Taman Tuanku Jaafar	29480	37259	98	75	0	Taman Tuanku Jaafar, Rantau, 71450	
 Fon Pintar Senawang	19967	15812	384	75	1	76, Jalan BPS5, Ampangan, 70450	+60143210110
 Galeri Ustazah Asma Harun	19768	15341	239	75	1	96-G, Jalan BPS 6, Ampangan, 70450	+601120887932
@@ -1513,7 +1513,7 @@ Karate Dojo Seremban Jaya	22664	39842	317	75	1	1343 Jalan SJ 9/1, Rantau, 70450	
 Kedai Emas Sri Taipan	25013	14673	228	75	1	Jalan Taman Komersial Senawang 4, Ampangan, 70450	+6066787116
 Kedai Emas Vista	25599	14856	206	75	1	49 g, 7, Jalan Taman Komersial Senawang, Ampangan, 70450	+60162497131
 Kg Baru Block C	6377	2213	64	75	0	Seremban	
-LOVE Dance Studio	9472	59296	443	75	0	No 1734 Jalan SJ10/11 Taman Seremban Jaya, 70450	+60173561128
+LOVE Dance Studio	9472	59296	443	0	0	No 1734 Jalan SJ10/11 Taman Seremban Jaya, 70450	+60173561128
 Lavender Travel and Tours	36482	8993	8	75	1	Pusat Perniagaan, 107-1, Jalan Lavender Heights 1, Ampangan, 70450	+60193849239
 MR Pro Gadget	32580	20456	53	75	1	NO. 99 JALAN WIDURI INDAH 5 TAMAN WIDURI INDAH, Ampangan, 70450	+60126204359
 Melewar Event Hall	36402	9049	72	75	1	Pusat Perniagaan Lavander Heights, 115-1, Jalan Lavender Heights 1, Ampangan, 70400	+60135182900
@@ -1526,7 +1526,7 @@ Percetakan Yarmouk	25162	14572	222	75	1	83-G, Jalan Taman Komersial Senawang 4, 
 Petron Taman Tuanku Jaafar	32699	39924	41	75	0	Lot 8120, Jalan Sungai Gadut, Rantau, 71450	+6066773911
 Plus Three Solution Sdn Bhd - Cawangan Senawang	20633	16340	279	75	1	No. 35-1, Taman, Jalan BPS3, Ampangan, 70450	+60136390933
 Pusat Dobi Pro Shine	24467	23712	100	75	0	24, Jalan Kemuning 1, Ampangan, 70450	
-Rhinepro bandar baru bangi	49385	11784	274	75	1	1 Jalan P/10, Bandar Baru Bangi, 43650	
+Rhinepro bandar baru bangi	49385	11784	274	0	0	1 Jalan P/10, Bandar Baru Bangi, 43650	
 Safeguards Secure Solution	19825	22127	45	75	1	16, Jalan Cattleya 5, Ampangan, 70450	+60378770948
 Sekolah Kebangsaan Taman Tuanku Jaafar 2	32916	45058	50	75	0	Taman Tuanku Jaafar Sg Gadutseremban, Rantau, 71450	+6066787170
 Sekolah Tmn Sri Mawar	19393	22468	40	75	1	Lorong Senawang 1 1, Seremban	
@@ -1597,7 +1597,7 @@ Baulu & Cookies Station	36090	2787	68	73	0	24 Jalan Bunga Raya 6, Ampangan, 7040
 Bazaar Abah	25406	20958	2	73	0	32, Jalan Alamanda, Ampangan, 70450	+60143809362
 Bik garage	30322	51615	150	73	0	30, Jalan PS 1/5, Rantau, 71450	
 CN Courier Service Point	20735	38154	244	73	1	489 Jalan SJ 9/1, Rantau, 70450	+60109250405
-CelcomDigi Express Stores Aeon Nilai	20064	17019	452	73	1	KF-08, 1st Floor, Aeon Mall Nilai, 2, Persiaran Pusat Bandar, Putra Point, 71800 Bandar Baru Nilai, Negeri Sembilan, Ampangan	
+CelcomDigi Express Stores Aeon Nilai	20064	17019	452	73	0	KF-08, 1st Floor, Aeon Mall Nilai, 2, Persiaran Pusat Bandar, Putra Point, 71800 Bandar Baru Nilai, Negeri Sembilan, Ampangan	
 Coway Mattress Negeri Sembilan	24353	26159	151	73	1	112 Persiaran S2/1, Rasah, 70300	+60132401820
 D'Bara Steamboat & Grill	30799	11713	2	73	1	No. 7, Jalan P.P. Ixora, Pusat Perniagaan Ixora, Kawasan Perusahaan Senawang Baru, Ampangan, 70450	+60172821865
 DV Resources	13260	25682	45	73	1	1st floor, No. 351, Jalan Tampin, Rantau, 70450	+6066750642
@@ -1661,10 +1661,10 @@ Bintang Furniture Gallery Seremban	261	11009	86	72	1	187, Jalan Tuanku Antah, Se
 Dewan Orang Ramai Taman Seremban Jaya	17408	41165	232	72	0	Jalan SJ 6/4, Rantau, 70450	
 Dynapac - M Sdn Bhd	32802	12614	45	72	0	Lorong Bunga Tanjung 3 1, Ampangan, 70400	
 Felda Bukit Rokan , Gemencheh , NSDK	23728	16089	64	72	0	Ampangan	
-Furnace Athletic	28370	14301	49	72	1	Taipan Hardware, 12 Jalan Seri Putra 3/10, Bangi, 43000	+601136684743
+Furnace Athletic	28370	14301	49	0	0	Taipan Hardware, 12 Jalan Seri Putra 3/10, Bangi, 43000	+601136684743
 GM20 Groceries and Mini Cafe	12242	18783	135	72	1	15-G, Jalan Forest Heights 8, Ampangan, 70450	+60105432043
 Garden Homestay	18972	15165	70	72	1	83, Jalan Kekwa 11, Ampangan, 70450	+60123131202
-Genius Iman Preschool	29081	22717	50	72	1	12 Jalan Laman Kenanga 1/1, Nilai, 71800	+60178572712
+Genius Iman Preschool	29081	22717	50	0	0	12 Jalan Laman Kenanga 1/1, Nilai, 71800	+60178572712
 Hadi Honda N9	15684	27935	61	72	1	Wanija Classic (M) Sdn Bhd, 125A&125B Jalan Senawang, Rantau, 70450	+60133927112
 Kedai Komputer Y2Z Resources	19905	15983	380	72	1	77-G, Jalan BPS 5 Bandar Prima Senawang, Ampangan, 70450	+6066757878
 Kedai Lampu Hiasan Avalon	22789	15332	86	72	0	Top Lamp Sdn. Bhd., 8 Jalan Cempaka 2, Ampangan, 70450	
@@ -1766,7 +1766,7 @@ Butik Andaman D'Lieo	25179	12668	25	70	1	1st Floor, Pusat Komersial Cempaka, Jal
 Chop Ah Yu Workshop	21327	31929	150	70	1	4, 64, Jalan Andalas 1, 1/2 Miles, Jalan Tampin, Rantau, 70450	+6066772979
 Cosmo SKF Enterpirse	23842	23241	53	70	1	8, Jalan Kemuning 1, Ampangan, 70450	+60126220506
 Divine Home	19797	31017	86	70	1	42, Jalan Andalas 2, Senawang Light Industrial Area, Jalan Tampin Seremban, Rantau, 70450	+6066787617
-Exis Tech Sdn Bhd	38690	34123	26	70	1	Lot 26209, Jalan Tj 2/2, Rantau, 71450	+6066797420
+Exis Tech Sdn Bhd	38690	34123	26	70	0	Lot 26209, Jalan Tj 2/2, Rantau, 71450	+6066797420
 Flash Fix Senawang	36209	2264	53	70	1	32 Jalan Bunga Raya 7, Ampangan, 70400	+601170000078
 Halo Mobile SENAWANG	26493	13963	53	70	1	No 109 -G, 4, Jalan Taman Komersial Senawang, Ampangan, 70450	+60192276911
 Integrasi Pintar Sdn Bhd	24845	25842	72	70	1	Medan Perniagaan, 60, Jalan MSJ 3, Ampangan, 70450	+6066772141
@@ -2192,7 +2192,7 @@ Dewan Seminar Lavender	36443	9146	127	60	0	124 Jalan Lavender Heights 1, Ampanga
 Diamagnetic Physio Centre Seremban	26043	43415	188	60	0	34 Jalan BSS 1/3A, Rantau, 71450	+6066786634
 Gerai Kak Mar	26021	3193	2	60	0	Jalan Paroi - Senawang, Ampangan, 70400	+601115376093
 Inasari Harmoni Pet and Livestock	12732	18970	273	60	0	7 Jalan Forest Height 1, Ampangan, 70450	+6067678511
-Jauhari	29303	12698	86	60	0	SELANGOR, No 16, Jalan Wangsa Delima 10, Ampangan, 53300	+60133489139
+Jauhari	29303	12698	86	0	0	SELANGOR, No 16, Jalan Wangsa Delima 10, Ampangan, 53300	+60133489139
 Jus Berkah Buah Kaduka	32893	3533	6	60	0	79 Jalan Bunga Raya 17, Ampangan, 70400	+60122587073
 Kiddie Junior Preschool	26897	12603	84	60	0	22 Jalan Seri Pagi 3, Ampangan, 70450	
 LHM Auto Workshop	22602	31989	150	60	0	249, Jalan Andalas 1, Rantau, 70450	+60166500960
@@ -2250,7 +2250,7 @@ Kain Pasang House	15684	3356	367	59	0	117 Jalan Titiwangsa 2, Ampangan, 70400	+6
 Leyha Sree Car Wash & Services	11918	24778	274	59	0	Taman Bukit Emas, Seremban, 70450	+601111841924
 MR.DIY	13163	29019	38	59	0	LOT MA1, FIRST FLOOR, TESCO EXTRA SEREMBAN JAYA, 12264, Jln Seremban Jaya, Rantau, 74000	+60389611338
 Michelle Lazar Rahang Jaya	5057	14417	224	59	0	No. 14 Ground Floor, Persiaran Rahang Jaya, Seremban, 70100	+60162600023
-Mnn Carwash & Detailing Center Seremban	26777	14110	274	59	0	5 Jalan Saujana Sutera 1, Rasah, 70300	+60182335127
+Mnn Carwash & Detailing Center Seremban	26777	14110	274	0	0	5 Jalan Saujana Sutera 1, Rasah, 70300	+60182335127
 NHK Manufacturing	39031	12350	124	59	0	Lot 44 Persiaran Bunga Tanjung 1, Senawang Industrial Park, 70400, Seremban, Negeri Sembilan, Ampangan, 70450	+6066787495
 Pasar malam ampangan	8100	4879	243	0	0	Seremban	
 Pearl Haya Platinum Sdn. Bhd.	30884	12018	896	59	0	21 Jalan P. P. Ixora 3, Ampangan, 70450	+60196591212
@@ -2339,7 +2339,7 @@ Melt My Heart Dessert	23950	16597	229	57	0	Lot 1572, Jalan Komersial Senawang 7,
 NESQ	26311	22844	6	57	0	31 Jalan Kemuning 1, Ampangan, 70450	+60105685548
 Nak Dekor	36124	6572	6	57	0	Nak Dekor, 39-40G Jalan KLS 2, Kipmart Lavender Height, Ampangan, 70450	+60162244154
 Nasi Lemak D Mangga	33012	40483	121	57	0	31 Jalan TTJS, Rantau, 71450	+60169758180
-Noor Tea Door HQ	29445	12774	28	57	0	3787-1 Jalan RJ 6/10 Taman Rasah Jaya, 70300	+601165403225
+Noor Tea Door HQ	29445	12774	28	0	0	3787-1 Jalan RJ 6/10 Taman Rasah Jaya, 70300	+601165403225
 O and FM Air Conditioning Service	21373	37312	150	57	0	70450, 83, Jalan SJ 8/8a, Rantau, 70300	+60173081709
 Paroi Ayam Bakar Tempayan Naga	25907	2715	186	57	0	Jalan Selaseh 8 Kampung Sentosa Paroi , Paroi, Negeri Sembilan Malaysia, Ampangan, 70400	
 Pasti Al Haazim	34781	15621	106	57	0	236, Lorong Desa Ixora 1/19, Ampangan, 70450	+60129172423
@@ -2392,7 +2392,7 @@ Nabihda Insurance Agency	24189	44782	270	56	0	1846 Jalan BSS 2/2, Rantau, 71450	
 Nasi Lomak Simpang Tigo	38502	1197	267	56	0	Jalan Kuala Pilah 1, Ampangan, 70400	+60138184617
 Nine Over Ten Dot Biz	29571	15380	222	56	0	21 Jalan Kenanga 3, Ampangan, 70450	+601156286725
 One&One Salon	8539	24527	224	56	0	23 Lorong Tmn 1/1 Merpati off jln Tampin, Ampangan, 70450	+60120120120
-PT Reach International Sdn Bhd	35242	22508	124	56	0	5 Jalan Emas 1, Kajang, 43000	+60387333417
+PT Reach International Sdn Bhd	35242	22508	124	0	0	5 Jalan Emas 1, Kajang, 43000	+60387333417
 Pajak Gadai Pure Merit	22436	25433	361	56	0	Pusat Perniagaan, 3, 19, Jalan PPSJ 3-1, Rantau, 70450	+6066789238
 Paroi Ayam Bakar Tempayan Naga	24422	3331	186	56	0	Jalan Selaseh 8 Kampung Sentosa Paroi , Paroi, Negeri Sembilan Malaysia, Ampangan, 70400	
 Pasar Malam Taman Senawang Jaya	23420	13873	74	0	0	Ampangan	
@@ -2443,7 +2443,7 @@ Orak Asam Pedas dan Nasi Ayam	46142	5851	16	55	0	2 Jalan Kuala Pilah, Ampangan, 
 Pejabat Kesatuan Inspektor Kesihatan Semenanjung Malaysia	25725	14802	98	55	0	56-1, Jalan Taman Komersial Senawang 7, Ampangan, 70450	+60129282012
 Perniagaan Perabot Kim Yew	20867	38273	86	55	0	494, Jalan SJ 9/1, Rantau, 70450	+6066788146
 Petron Senawang Link	45340	46960	41	0	0	Rantau	
-Poh Cabinet Sdn Bhd	17658	36385	604	55	0	1 Jalan BBN 1/1A, Nilai, 71800	+60126392858
+Poh Cabinet Sdn Bhd	17658	36385	604	0	0	1 Jalan BBN 1/1A, Nilai, 71800	+60126392858
 Realme	21879	39655	53	55	0	527 Jalan SJ 9/1, Rantau, 70450	+60333593489
 Realme	25907	14006	53	55	0	98G Jalan Taman Komersial Senawang 4, Ampangan, 70450	+60333593489
 Rosli Smart Automotif	23500	33691	61	55	0	No 4, Bengkel MPS, Senawang Light Industry, Jalan Tampin, Seremban, 70450, Seremban, Negeri Sembilan, Rantau	+60192309961
@@ -2513,7 +2513,7 @@ AIM Kaizen Auto Senawang	17965	12961	383	53	0	Taman desa ixora senawang, Ampanga
 AIM Kaizen Auto Senawang	32221	15297	383	53	0	Taman desa ixora senawang, Ampangan, 70450	+60162320079
 Abahgarage performance	27300	28005	45	53	0	No 100 Jalan MSJ 5 kawasan perindusterian senawang 70450 seremban negeri sembilan, Ampangan	+60189663677
 Arissafiya D Boutique	26521	4490	239	53	0	78, Lorong Selasih 4/1, Ampangan, 70400	+601156463650
-Bella Carro Malaysia	31675	21010	61	53	0	NO 340 JALAN HARUAN 2 OAKLAND INDUSTRIAL PARK SEREMBAN 2, Rasah, 70300	+60102065480
+Bella Carro Malaysia	31675	21010	61	0	0	NO 340 JALAN HARUAN 2 OAKLAND INDUSTRIAL PARK SEREMBAN 2, Rasah, 70300	+60102065480
 Bobs Barbershop Stokis III	29070	18960	110	53	0	No.22-G, Jalan Kemuning 3, Taman Kemuning Senawang Senawang, Ampangan, 70450	+601139813841
 Chui Sai Furniture	30908	54507	86	53	0	No 27, 2/1, Jln Pinggiran Senawang, Rantau, 71450	+60133949202
 D'Niy Arts	17834	26318	225	53	0	No.53, Jalan, 4, Rantau, 70450	+60122313853

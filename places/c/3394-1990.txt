@@ -31,7 +31,7 @@ HOUSE 11	18967	51911	1	98	1	6 Jalan Kampung Jawa, Lahad Datu, 91100	+6089881007
 Harbour Town Lahad Datu	27699	50260	92	98	1	Lahad Datu	+6088436103
 Ibu Pejabat Polis Daerah Lahad Datu	29110	49262	48	98	1	Peti Surat No.60133, Jalan Kastam Baru, Lahad Datu, 91100	+6089881255
 Klinik Pergigian Shofiyyah	28143	50602	35	98	1	Bandar Singa Point, Jalan Pantai, Lahad Datu, 91100	+6089896554
-Mr. DIY	23779	50618	38	98	1	LOT 28,29, 30 & 31, BANDAR WILAYAH, Jalan Bunga Raya, Lahad Datu, 91000	+60389611338
+Mr. DIY	23779	50618	38	98	0	LOT 28,29, 30 & 31, BANDAR WILAYAH, Jalan Bunga Raya, Lahad Datu, 91000	+60389611338
 Ninso	16730	50794	13	98	0	No 1-20, 1-21, 1-222, 1-23, 1-23A, 1-23B & 1-23C, Ground Floor Phase 1 First Plam City Centre, 91100, Jalan Pantai, Lahad Datu	+60168301798
 Perpustakaan Lahad Datu	22004	48083	137	98	1	Lahad Datu, 91120	+6089885386
 Restoran Gembira	9466	42565	11	98	1	Tabanak, MDLD 3450 LOT 12 BANDAR, Jalan Segama, Lahad Datu, 91100	+6089896571
@@ -234,7 +234,7 @@ Idamansara lahad datu	28711	45704	6	86	0	Mile 4, Jalan Segama, Lahad Datu, 91100
 Ld One Auto Services	49726	40772	150	86	1	Lahad Datu, 91100	+60162184405
 Mesti Jadi Automotive LD	15581	30164	87	86	1	MDLD3242, Jln Dam, Dam Light Industrial Centre, Lahad Datu Town, 91100	+60126751662
 Pasar kain lahad datu	22898	50985	310	86	0	Jalan Pantai, Lahad Datu, 91100	
-Pejabat Pendidikan Daerah Lahad Datu	1695	47047	133	86	1	KM 3, Jalan Lahad Datu - Tawau, 91112	+6089881761
+Pejabat Pendidikan Daerah Lahad Datu	1695	47047	133	86	0	KM 3, Jalan Lahad Datu - Tawau, 91112	+6089881761
 Puspakom Lahad Datu	43809	40123	307	86	1	KM4 Jalan Tengah Nipah, Lahad Datu	
 Ramai Ramai Palm Heights	29069	31891	13	86	1	MDLD 9545 - 9548, Lot 22-25, Palm Heights, Phase 5, Jln Dam, Lahad Datu, 91100	+601163342525
 Rasa Real Cafe	23238	50988	32	86	1	Wisma Ramai Ramai, Jalan Bunga Raya, Lahad Datu, 91100	+60143556525
@@ -277,10 +277,10 @@ Megaridwan Cold Storage	7167	41414	245	83	1	Lahad Datu, 91100	+6089885750
 Palm Heights Mini Mart	32409	32573	31	83	1	Palm Heights, Lahad Datu, 91100	+6089896017
 Taman mewah	25531	34656	64	83	0	7293, Lrg Mings Garden 1, Lahad Datu, 91100	
 Batu 2, Kg.Durian	2286	37043	64	82	0	Kmpg Bugis bt2 Jln Durian Laha Datu, Lahad Datu	
-CF Chan Furniture Sdn. Bhd	10849	42377	86	82	1	Lahad Datu, 88000	+6089889561
+CF Chan Furniture Sdn. Bhd	10849	42377	86	82	0	Lahad Datu, 88000	+6089889561
 Chan Furniture	18380	46704	135	82	1	Lot 77, MDLD 3815 lot 77 Fajar centre, Lahad Datu, 91100	+60168261266
 Dam Road Mini Market	27431	43939	31	82	1	MDLD 2704,LOT 1,BLOCK E,HOPE LEY LIGHT IND, Lahad Datu, 91100	+60135462706
-F&A Express Perdana LD	32693	33824	244	82	1	Bandar Perdana Lorong 4, Lahad Datu	+601153308577
+F&A Express Perdana LD	32693	33824	244	82	0	Bandar Perdana Lorong 4, Lahad Datu	+601153308577
 Ho Kicthen	9966	41927	2	82	1	Jalan Segama, Lahad Datu, 91100	+6089884909
 Jpn Ldu	19114	46666	331	82	1	3981B Lorong Fajar 4, Lahad Datu, 91100	+6089883492
 Klinik Lahad Datu	19245	46958	188	82	1	MDLD 3505, Jalan Bunga Raya, Pekan, Lahad Datu, 91100	+6089886270
@@ -320,7 +320,7 @@ CelcomDigi Express Store Fajar Fasa 3, Lahad Datu	22334	49958	288	80	0	MDLD 3324
 D'Hawa Fashion	22448	50687	239	80	1	Lahad Datu, 91110	+60167142997
 Dyna Jaya Supermarket	24188	51417	245	80	1	Lahad Datu, 91100	+6089889963
 Econsave Lahad Datu 3	29240	40278	13	80	0	MDLD 7717-7722, Block D, Lahad Datu Square, Jln Dam, 91100	
-Gereja Pantekosta Imanuel	29434	40456	145	80	1	Jalan Kubota, Lahad Datu, 91000	
+Gereja Pantekosta Imanuel	29434	40456	145	80	0	Jalan Kubota, Lahad Datu, 91000	
 Kampung Panji	17982	52354	64	80	0	kampung panji, Jalan Pantai, Lahad Datu, 91100	
 Kedai Cermin Mata & Kanta Lekap - One Optometry (Lahad Datu)	20286	51503	327	80	1	Ground Floor, Darvel Bay Plaza, Jalan Teratai, Lahad Datu, 91100	+6089863095
 Klinik Desa Lamak	19188	46588	34	80	1	Lorong Fajar 4, Lahad Datu, 91100	
@@ -336,7 +336,7 @@ Kg Damai Jln Dam	24496	30783	64	79	0	Lahad Datu
 Kg Damai Jln Dam	25406	27685	64	79	0	Lahad Datu	
 Kopitiam Cafe	20497	52173	2	79	0	Lahad Datu, 91100	+6089887633
 Pasar Ayam Lahad Datu	23062	51419	74	79	1	Lahad Datu	
-Sekolah Menengah Agama Negeri Tahfiz Pekan Kunak	50153	53533	50	79	1	Peti Surat 96, Kunak, 91207	
+Sekolah Menengah Agama Negeri Tahfiz Pekan Kunak	50153	53533	50	79	0	Peti Surat 96, Kunak, 91207	
 Surau IPD Lahad Datu	28990	48963	36	79	1	Ibu Pejabat Polis Daerah Lahad Datu, 91111	
 Agri Borneo Fertilizer	47837	50455	124	78	1	Lot 31 & 31A, Miles 3.5, Jalan Kastam Baru Off Jalan Minyak, Sabah, Lahad Datu, 91110	+6089863111
 Atiera Martabak LELEH	56968	41915	28	78	1	Lot B15-10\nTaman Khazanah Indah\nLorong 17\nJalan Silabukan Tunku\nLahad Datu \nSabah.\n\n\n, 91100	+60149109859
@@ -444,7 +444,7 @@ Kg.burung Lahad Datu Sabah	23534	43177	80	74	0	jalan bakawali, Lahad Datu
 Klinik Permai Lahaddatu	44049	37870	34	74	0	Jalan Kampung Indah Jaya, Lahad Datu	
 Kpg Sarip Simunul	1775	58430	64	74	0	Lahad Datu Town	
 Kuarters Perumhan Kakitangan Hospital Lahad Datu	8561	49273	275	74	1	Lahad Datu	
-Nissan OTS Motor Lahad Datu	18647	45693	61	74	1	LOT 23 , BLOCK C, FAJAR CENTRE, MDLD 3288, Jalan Segama, Lahad Datu, 91000	+6089883703
+Nissan OTS Motor Lahad Datu	18647	45693	61	74	0	LOT 23 , BLOCK C, FAJAR CENTRE, MDLD 3288, Jalan Segama, Lahad Datu, 91000	+6089883703
 Padang bandaran ,Lahad Datu	20963	48088	458	74	0	Lahad Datu	
 Pejabat Pakar,hospital Lahad Datu	421	52967	275	74	1	Lahad Datu	
 Petronas	9733	42382	41	74	0	Jalan Public Villa, Lahad Datu, 91110	+6089882219
@@ -557,7 +557,7 @@ FH Clinic & Surgery	19330	46579	88	66	0	Lot 1-25, MDLD 10385, Ground Floor, Bloc
 Heng Fatt Medical Hall 恒發药行	9955	45270	188	66	0	MDLD 1088, Taman Public Villa, Raya 6, Lahad Datu, 91100	+60168193148
 JV Pavilion SDN BHD	19677	52476	272	66	0	Lot 4, 1st Floor Blok O, Phase IIIA, Darvel Bay Commercial Centre, Kg Panji, Lahad Datu, 91120	+60103843225
 LHQ Motor Station	18170	45072	134	66	0	Taman fajar Lahad datu Fajar, 91110	+601151108685
-Perodua Sales Lahad Datu	15735	44007	61	66	0	BORNEO & PENINSULAR AUTO SDN BHD, No.18 North Road, Lahad Datu, 91100	+601116015979
+Perodua Sales Lahad Datu	15735	44007	61	0	0	BORNEO & PENINSULAR AUTO SDN BHD, No.18 North Road, Lahad Datu, 91100	+601116015979
 Desa Integrated Food Industries	23552	51345	360	65	0	Wisma Ramai Ramai, Bandar Wilayah, Jalan Bunga Raya, Lahad Datu, 91100	+6089886830
 GDEX Lahad Datu	19797	46529	6	65	0	Lot 12, Block B, Mdld 6578, Lorong Airport Plaza, Lahad Datu, 91101	+6089885770
 Hpa Cawangan Lahad Datu	22710	50939	135	65	0	Lot 304, Ground Floor, Mdld 7051, Fasa 3, Jalan Silam, Lahad Datu, 91120	+6089862920

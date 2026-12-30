@@ -210,7 +210,7 @@ Restoran Sin Hai Ting Seafood	16082	42850	95	99	1	24, Jln Kurau, Perai, 13700	+6
 Restoran Wan Siti	42188	55527	2	99	1	No23, Lorong Perda Utama 3, Bukit Mertajam, 14000	+60194613087
 Richard's Top Taste Cafe	11883	39732	2	99	0	3 & 5 Taman Inderawasih, 13600 Perai, Butterworth Pulau Pinang	+60188744342
 Rider Coffee Cafe	17197	15394	28	99	1	6712-G, Tingkat Bawah, Block A Taman Mak Mandin, Butterworth, 13400	+60174747787
-Röhlig Logistics	20821	47085	244	99	1	Jalan Baru, Perai, 11900	+60379483500
+Röhlig Logistics	20821	47085	244	99	0	Jalan Baru, Perai, 11900	+60379483500
 SMK Tun Hussein Onn	25935	38460	50	99	0	Jln Siakap, Seberang Jaya, 13700	+6043975937
 STZ Tyre Station	6724	3373	104	99	1	6669, Jalan Bagan Ajam, Butterworth, 13000	+60177728538
 Salad Bowl Coffee House	9654	29159	2	99	1	4623, Jalan Chain Ferry, Butterworth, 12100	+6043232948
@@ -850,7 +850,7 @@ senQ Digital Station	20223	31244	144	96	1	Iora Sunway Carnival Mall, 3068 Jalan 
 北海王裕好路西天宫(新宫)	12447	7473	257	96	1	30, Lorong Tanjung Indah 4, Butterworth, 12300	+60124083574
 喜爱面 Joy Love Mee	7315	14337	11	96	1	3 Lorong Ceri 9, Butterworth, 13400	+60163332959
 国联茶餐室	1058	26245	242	96	1	3 Tingkat Bagan Baru 2, Butterworth, 12000	+60124323338
-大世界 Classic World	20610	48301	249	96	1	33 Lorong Prangin, George Town, 10100	+6042612764
+大世界 Classic World	20610	48301	249	96	0	33 Lorong Prangin, George Town, 10100	+6042612764
 平安浸信会社区中心	11872	39661	577	96	1	5 Tingkat Kikik 7, Perai, 13600	+601136425977
 德化道院	54283	53088	146	96	1	21 Jalan Permatang Rawa 1, Bukit Mertajam, 14000	+6045104932
 良记东炎面	11440	1263	399	96	1	Jalan Raja Uda, Butterworth, 13000	
@@ -1007,7 +1007,7 @@ Tat Ko Kitchen	9574	654	2	95	1	22A, Jalan Oren, Butterworth, 13000	+601124055584
 Team Printers Sdn Bhd	22454	53333	124	95	1	2614, Jalan Perusahaan Baru 1, Perai, 13600	+6043840300
 Tein Poh Kong Tempe)	55722	53963	257	95	1	413, Jln. Permatang Rawa, Bukit Mertajam, 14000	
 The Born Concept Auto	25850	49891	61	95	1	227 C, Jalan Baru, Jalan Kampung Teluk, Perai, 13700	+6043904312
-Toyota Bukit Mertajam Sales	43321	55105	61	95	1	2, Lorong Perda Utama 7, Bukit Mertajam, 14000	+6045308999
+Toyota Bukit Mertajam Sales	43321	55105	61	0	0	2, Lorong Perda Utama 7, Bukit Mertajam, 14000	+6045308999
 Union Dental Surgery	33985	53479	35	95	1	B2-02-22, Elevate, 1, Lrg Pauh Jaya 1/3, Permatang Pauh, 13500	+60103896191
 Uptown PERDA	40636	55350	5	95	1	PERDA, Permatang Pauh, 13600	+60164381137
 Wah Chan Gold & Jewellery	19797	31719	228	95	0	Lot GF-42, Ground Floor, Sunway Carnival Mall, 3068, Jalan Todak, Seberang Jaya, 13700	+6043986621
@@ -1108,7 +1108,7 @@ Lim Visioncare Centre	7003	3890	327	94	1	7101, Jalan Bagan Ajam, Butterworth, 13
 Ling Zhu Tang Dojo Arts Centre	57867	61722	90	94	1	115, Lrg Tembikai 1, Bukit Mertajam, 14000	+60165219306
 Liton Hair Zone	16668	41639	111	94	1	72, Jalan Kurau, Chai Leng Park, Butterworth, 13700, Perai, Pulau Pinang	+6043976039
 Loheng Curry Mee	10074	7694	2	94	1	2019, Jalan Raja Uda, Butterworth, 12300	+60174561308
-MAZDA SALES TEAM - Butterworth Penang	3533	13645	61	94	1	7331, Jalan Kampung Gajah, Butterworth, 12300	+60124693133
+MAZDA SALES TEAM - Butterworth Penang	3533	13645	61	0	0	7331, Jalan Kampung Gajah, Butterworth, 12300	+60124693133
 MBSP Park	45101	52707	27	94	1	Jalan Perda Barat, Bukit Mertajam, 14000	+60168451729
 MF Mart	30577	23147	239	94	0	NSL 1903, 1903, Jalan Arowana, Permatang Pauh, 13500	+6043982905
 MPSP Sports & Recreational Stadium	53748	61472	277	94	1	1 Jalan Betek, Bukit Mertajam, 14000	
@@ -1264,7 +1264,7 @@ Medicare Clinic Raja Uda	11281	9741	188	93	0	9, Jalan Villa Tanjung, Butterworth
 NEE Music Academy	8954	11162	266	93	1	11 & 13, Tingkat Mawar, 13 & 19, Tingkat Mawar, Jalan Raja Uda, Butterworth, 12300	+6043329433
 Nasi Kandar Hidayah	21173	32070	60	93	0	38-39, Jalan Todak 4 Bandar Seberang Jaya, 13700	+6046881545
 Netstat Digital Centre	26424	51741	98	93	1	Pangsapuri Pinang Laguna, Perai, 13700	+60108079818
-Ocbc	64961	57146	178	93	1	Jalan Sungai Rambai, Bukit Mertajam, 83000	+60383175000
+Ocbc	64961	57146	178	93	0	Jalan Sungai Rambai, Bukit Mertajam, 83000	+60383175000
 P44 Autoworks	34189	30464	150	93	1	1575, Jl. Permatang Janggus, Permatang Pauh, 13500	+60194736121
 Pasar Awam Bandar Seberang Jaya	22357	35641	13	93	1	4, Jalan Tenggiri, Seberang Jaya, 13700	+60194000363
 Pasar Malam Sembilang	19786	27407	196	93	1	Persiaran Sembilang, Seberang Jaya	
@@ -1522,7 +1522,7 @@ Havoc Tattoo	21310	48060	182	91	1	2-88, 2828, Jln Baru, Perai, 13600	+6012439339
 Heng Tai Locksmith	14597	42593	558	91	1	50, Jalan Gan Chai Leng, Perai, 13700	+60174997276
 Highpack Machinery Sdn. Bhd.	30827	5037	124	91	1	1277, Jalan Perusahaan Sungai Lokan 3, Butterworth, 13800	+6043242396
 Ho Child Specialist Clinic	56143	62774	188	91	1	15 Lorong Tembikai 6, Bukit Mertajam, 14000	+6045306092
-Hong Leong Bank	47132	956	178	91	1	5 Jalan KLUANG KAW 19 41400 KLANG Klang Selangor, Butterworth	+60333414063
+Hong Leong Bank	47132	956	178	91	0	5 Jalan KLUANG KAW 19 41400 KLANG Klang Selangor, Butterworth	+60333414063
 In House Clinic -Ann Joo Steel Berhad	3111	44445	522	91	1	Lot 1236, Prai Industrial Estate, Perai, 13600	+6043888300
 Jabatan Bangunan MBSP	46285	52555	133	91	1	6th Floor, City Tower Jalan Perda Utama, Bukit Mertajam, 14000	
 Jabatan Radiologi, Hospital Seberang Jaya	27636	35529	275	91	0	Seberang Jaya	
@@ -1624,7 +1624,7 @@ Bengkel Besi Permatang Pauh	49931	8239	56	90	1	Permatang Pauh	+60124580901
 Brainy Bunch	42166	55948	106	90	1	Lorong Perda Utama 3, Bukit Mertajam, 14000	+60162291685
 Burghub Bandar Perda	46000	54799	32	90	1	50, Jalan Perda Barat, Bukit Mertajam, 14000	+60199481109
 CM Coffee House	54812	59400	28	90	1	Ground Floor, 94, Jalan Tembikai, Bukit Mertajam, 14000	+60124258108
-Casa Sanitary Ware Sdn Bhd	17385	16246	430	90	1	14 Jalan Bagan Jermal, George Town, 10250	+6043321199
+Casa Sanitary Ware Sdn Bhd	17385	16246	430	90	0	14 Jalan Bagan Jermal, George Town, 10250	+6043321199
 Cipta Kimia Sdn Bhd	21571	22884	303	90	1	4550, Jln Permatang Pauh, Butterworth, 13400	+6043337184
 Citarasa Cafe Tepi Highway	24638	30560	16	90	1	Arie Tepi Highway, 2 Lorong Sembilang 13, Seberang Jaya, 13700	
 Comfort Nursing Home	44873	2975	314	90	1	37, Lorong Murni 6, Butterworth, 13800	+6043562996
@@ -1664,7 +1664,7 @@ Mont Ebony Sdn Bhd	28871	31826	72	90	1	1525, Jalan Kelasah, Seberang Jaya, 13700
 Mutiara Occupational Therapy Centre	15320	37540	466	90	1	18, Lintang Kurau 5, Perai, 13700	+60124200468
 Mydin Wahab Enterprise	10074	40812	13	90	1	2914 & 2915 Jalan Perai, 13600	+6043972915
 Nasi Kandar Deen Mutiara (Sungai Dua)	44777	1642	60	90	1	32, Jalan Murni 1, Butterworth, 13800	+60105189597
-Nasi Kandar Ultraman	30481	14282	139	90	1	Jalan Pantai, Permatang Pauh, 12000	
+Nasi Kandar Ultraman	30481	14282	139	90	0	Jalan Pantai, Permatang Pauh, 12000	
 Nasi MELAYU 24 Jam @ WARUNG CAFE	45437	57309	44	90	1	Jalan Permatang Batu, Bukit Mertajam, 14000	
 New Town Kopitiam	20599	33383	28	90	1	39, Jalan Todak 2, Seberang Jaya, 13700	+6043979239
 OUM Penang	21014	34283	56	90	1	1 Lebuh Tenggiri 2, Seberang Jaya, 13700	+60133173006
@@ -1836,7 +1836,7 @@ SamPan Ikan Bakar	36448	44601	16	89	1	No. 26, Ground Floor, Pusat Komersial Perm
 Saseong Taekwondo Club	55005	57958	317	89	1	33b, Jalan Tembikai, Bukit Mertajam, 14000	+60124085303
 Shaklee Products	21259	34219	188	89	1	81, 83 & 85, Jln Todak 6, Seberang Jaya, 13700	+6043838261
 Sizana Cafe( Whatsapp only)	19990	33707	2	89	1	5 & 6, Jalan Todak 5, Pusat Bandar Sunway, Seberang Jaya, 13700	+60195718644
-Sri Raja Muniswarar Temple Penang	16998	44666	264	89	1	Penang Road Famous Laksa, 5 Lebuh Keng Kwee, George Town, 10100	
+Sri Raja Muniswarar Temple Penang	16998	44666	264	89	0	Penang Road Famous Laksa, 5 Lebuh Keng Kwee, George Town, 10100	
 Street Cafe	30094	26288	28	89	1	Medan selera, nomo 1, Seberang Jaya, 13500	+60194360560
 Sungai Wang Hardware Trading	29616	59318	71	89	1	No. 59 & 61, Ground Floor, Jalan Nagasari 1, Taman Nagasari, Perai, Butterworth, 13600	+6043974299
 Super Art Trophy	1120	21526	191	89	1	4073, 4074, Jalan Kampung Benggali, Butterworth, 12200	+60104676005
@@ -2021,10 +2021,10 @@ Ah Mo Fruit & Coffee Shop	5176	16959	116	87	1	7257, Lorong Chempa, Butterworth, 
 Allen Hair Studio	54732	60325	111	87	1	100, Jalan Tembikai, Bukit Mertajam, 14000	+60124018513
 Alliance Contract Manufacturing	17294	26587	124	87	1	2006, Jalan Jelawat, Seberang Jaya, 13700	+6042912888
 Anieza Cafe	29383	58139	2	87	1	3039, Lorong Nagasari 5, Perai, 13600	+60194114971
-Annie Danceworld	20337	10504	443	87	1	3 Taman Perak, George Town, 10150	+60194118515
+Annie Danceworld	20337	10504	443	87	0	3 Taman Perak, George Town, 10150	+60194118515
 Aumovio Components Malaysia	12237	54417	340	87	1	2455, Mk.1, Lorong Perusahaan 2A, Prai Industrial Estate, Perai, 13600	
 Auraciel Medihealth Physio and Stroke Centre	12282	39884	284	87	1	27, Tingkat Kikik 7, Perai, 13600	+60146502127
-Ban Kan Restaurant 万鎵小厨小吃店	21236	47952	44	87	1	21 Lebuh Relau, Bayan Lepas, 11900	+60124423586
+Ban Kan Restaurant 万鎵小厨小吃店	21236	47952	44	87	0	21 Lebuh Relau, Bayan Lepas, 11900	+60124423586
 Beatles Shoppe	42137	55884	239	87	0	G-03, Kondominium Prominence, Bukit Mertajam, 14000	+60174781343
 Bonbeau	49743	55157	305	87	1	58 Jalan Perda Selatan, Bukit Mertajam, 14000	+60124942889
 Calvary Assembly	13613	4979	145	87	1	24,26, Lorong Teras Jaya 2, Butterworth, 13400	+60175799922
@@ -2077,7 +2077,7 @@ NYH HALL	53714	60550	72	87	1	11 Lorong Tembikai 6, Bukit Mertajam, 14000	+601747
 Nasi Campur Pokok Nyok	54300	54249	44	87	1	Bukit Mertajam, 14000	+60162388571
 Nichii	20821	32682	239	87	0	Seberang Jaya, 13700	+6043904711
 Nissan KeanSeng - Jalan Baru Butterworth	31857	53114	150	87	0	996, Jalan Baru, Seberang Perai, 13700	+60125572333
-Oh Gunting Bar 剪吧!	14796	3611	224	87	1	22A Lorong Seri Impian 10, Bukit Mertajam, 14000	+60164214638
+Oh Gunting Bar 剪吧!	14796	3611	224	0	0	22A Lorong Seri Impian 10, Bukit Mertajam, 14000	+60164214638
 Organic Nation Grocery Store	15325	41589	31	87	1	28, Medan kurau 2, Seberang Jaya, 13700	+60165100626
 Osk Sport Center and Badminton Academy	19848	1681	265	87	0	Jln Bagan Lalang, Butterworth, 13400	+60125757795
 Pcoms Centre (PG0263240-M)	43298	55127	380	87	1	6 Lorong Perda Utama 7, Bukit Mertajam, 14000	+60125517859
@@ -2150,7 +2150,7 @@ route 69 cafe	45118	54274	16	87	1	2, Lorong Perda Utama 11, Bukit Mertajam, 1400
 Abg Jit Ikan Bakar	42644	38870	16	86	1	Lot 2277, Jln Permatang Nibong, Seberang Perai, 13500	+60133644030
 Ahmad Qimi Kusyen	62532	57751	61	86	1	565 Jalan Sungai Rambai, Bukit Mertajam, 14000	+601114410836
 Akademi Memandu	15860	43224	296	86	1	6, Jln Kurau, Perai, 13700	+6043901334
-Anails Salon and Academy	4602	16243	214	86	1	7207 Ground Floor Komplex Perniagaan Seri Cemerlang, Jalan Kampung Paya, Butterworth, 13200	+60173883161
+Anails Salon and Academy	4602	16243	214	86	0	7207 Ground Floor Komplex Perniagaan Seri Cemerlang, Jalan Kampung Paya, Butterworth, 13200	+60173883161
 BSC Rehab Centre	10632	20068	284	86	1	Bagan Specialist Centre, Butterworth, 13400	+6043710000
 Ban Leng Air Conditioning Engineering	54306	57831	143	86	1	9, Lebuh Nangka 2, Bukit Mertajam, 14000	+6045397966
 Bank Muamalat	20667	32759	178	86	0	Ground 1st & 2nd Floor No. 27 & 28 Jalan Todak 2 Bandar Sunway Seberang Jaya Perai Seberang Jaya, 13700	+60326005500
@@ -2164,7 +2164,7 @@ Cook Idea Sa Ho Fen	16133	42720	11	86	1	28, Jln Kurau, Perai, 13700	+60126358510
 Coway Butterworth	17	23393	12	86	1	4071 Jalan Bagan Luar, Butterworth, 12200	+601139361243
 D' Pokok Asam Kitchen	34895	36408	2	86	1	275 mk 4, Permatang Pauh, 13500	+60174080004
 De Hauss Restaurant	48856	55019	2	86	1	G06, De'Rendezvous, Jalan Perda Selatan, Bukit Mertajam, 14000	+60124249773
-De Josè Nail Beauty 美容 美甲 养生 纹绣	17322	8930	224	86	1	No 141 Jalan Damai 34200 Parit Buntar Perak, Butterworth	+60102001130
+De Josè Nail Beauty 美容 美甲 养生 纹绣	17322	8930	224	86	0	No 141 Jalan Damai 34200 Parit Buntar Perak, Butterworth	+60102001130
 Destiny Baby Confinement Care Centre	54556	65155	188	86	1	6 Medan Tembikai, Bukit Mertajam, 14000	+60124385123
 Don Coffee Bukit Mertajam Penang	33832	53447	10	86	1	15 Lorong Pauh Jaya 3/3, Permatang Pauh, 13500	
 Dr WEE Clinic Bukit Mertajam	55967	60861	88	86	1	3411 GF, Jalan Kulim, Taman Bukit Mas, Bukit Mertajam, 14000	+60174688898
@@ -2177,7 +2177,7 @@ Guardian Food and Cafe Center	4994	16074	11	86	1	4157, Jalan Kampung Paya, Butte
 HS Hai Hin Auto Parts	36545	22376	87	86	1	1643, Jalan Kubang Semang, Permatang Pauh, 13500	+6043909387
 Hanshing Industries Sdn. Bhd.	15678	53133	45	86	1	2615 Tingkat Perusahaan 3 Prai Industrial Park, Perai, 13600	+6043905228
 Homestyle Kopitiam	19825	33360	10	86	1	G 11 Jalan Todak 3, Bukit Mertajam, Seberang Jaya, 13700	+60124276174
-Honda Utara Sales	12731	40919	61	86	1	17, Jalan Chain Ferry, Perai, 13700	+60124486855
+Honda Utara Sales	12731	40919	61	0	0	17, Jalan Chain Ferry, Perai, 13700	+60124486855
 Honey Bee Kindergarten Seberang Jaya	27323	43662	106	86	1	2 Lorong Sutera 2, Seberang Jaya, 13700	+60124152049
 Hong Leong Bank	11884	39825	178	86	1	9 Tingkat Kikik 7, Perai, 13600	+6043993134
 Intensity Hair Specialist and Academy	14819	3842	224	86	0	7191 & 7192,Ground Floor, Jalan Kampung Baru, Butterworth, 13400	+6043130684
@@ -2298,7 +2298,7 @@ Dragonway Furniture Fittings	14433	3701	241	85	1	1, Lintang Teratai, Butterworth
 Elna Sonic (M) Sdn Bhd	21367	64197	441	85	1	2480 Tingkat Perusahaan 6, Perai, 13600	+6043992916
 Endress+Hauser (M) Sdn Bhd (Penang)	47359	56932	857	85	1	No. 7, Grd. & 1st Floor, Jalan Perda Barat, Kawasan Perniagaan Perda Barat, Bukit Mertajam, 14000	+6045485908
 Enhance Education Language Sdn Bhd	7514	896	63	85	1	7379 Jalan Bagan Ajam, Butterworth, 13000	+6043234748
-Evertools Industrial Supply SDN BHD	32045	2436	6	85	0	19, Jalan Mewah 2, Butterworth, 12100	+6043580663
+Evertools Industrial Supply SDN BHD	32045	2436	6	0	0	19, Jalan Mewah 2, Butterworth, 12100	+6043580663
 Firstrate Enterprise	7901	14336	361	85	1	39B Jalan Pusat Perniagaan Raja Uda 4, Butterworth, 12300	+60125558441
 Gen Wellness Raja Uda	19359	46432	23	85	0	SKR Business Point, 146A Jalan Raja Uda, Butterworth, 12300	+60109011136
 Hainan Lao Wang Laksa	14392	36970	2	85	1	Perai, 13700	+60178654665
@@ -2376,7 +2376,7 @@ Sra KAFA Masjid Daerah SPT	44520	53297	36	85	1	Bukit Mertajam
 Ss Warung Purnama Indah Kari Itik Ayam Kampung	57315	35107	152	85	1	Jalan Permatang Nibong, Permatang Pauh, 13500	+60164015468
 Sub Print Station Sdn Bhd	58527	57075	135	85	1	Lot 3460, Jln Padang Lallang, Bukit Mertajam, 14000	+60164169988
 Sugawa Sdn. Bhd.	57184	61672	360	85	1	No.7 & 9, Lorong Tembikai 8, Bukit Mertajam, 14000	+601300881263
-Summer Spring Latin Dance Academy	44487	7837	443	85	1	1 Jalan Sungai Dua, Gelugor, 11700	+60124736111
+Summer Spring Latin Dance Academy	44487	7837	443	85	0	1 Jalan Sungai Dua, Gelugor, 11700	+60124736111
 Surau Al-Istiqamah Taman Desa Murni	44857	4682	36	85	1	Butterworth, 13800	
 Surf7.net Penang Web Design Services	18147	10849	564	85	1	55, Lengkok Segar Jaya, Butterworth, 13400	+6043327277
 Swift Integrated Logistics Sdn Bhd	28182	7187	4	85	1	Swift Integrated Logistics Sdn Bhd Acku Industrial Area, Jln Bagan Lallang, Butterworth, 13400	+6043142020
@@ -2509,7 +2509,7 @@ Sekolah Kebangsaan Bandar Baru Perda	43946	50558	254	84	1	Jalan Perda Barat, Buk
 Sekolah Sinar Harapan	54949	52698	232	84	0	Bukit Mertajam, 14000	+6045397568
 Shivan Temple, Jalan Siram	5359	20443	264	84	1	Butterworth	
 Smart Modular Technologies	16152	29707	426	84	1	Plot 18, Lrg Jelawat 4, Butterworth, 13700	+6043992909
-Spacebar Above	4363	16164	72	84	1	6701-1, Jalan Kampung Paya, Butterworth, 11200	+60142180086
+Spacebar Above	4363	16164	72	84	0	6701-1, Jalan Kampung Paya, Butterworth, 11200	+60142180086
 Sun Protection	12202	46731	262	84	1	2022, Solok Perusahaan 1, Perai, 13600	+6043981888
 Superwash venture Detailing & Car wash	41335	61790	404	84	1	no108 lorong kerjasama 1 taman kerjasama, Bukit Mertajam, 14000	+60103411195
 TOP EYE	34042	50580	258	84	1	19 Lorong Pauh Jaya 3/3, Permatang Pauh, 13500	+60146688142
@@ -2526,9 +2526,9 @@ Ureka Learning Center	10917	5136	287	84	0	6879-C, 3rd Floor, Butterworth, 12300
 Ustaz Mutalib Maarof - Yayasan An-Nahdhoh Pulau Pinang	64563	27828	146	84	1	843 MUKIM 5, KAMPUNG PETANI, KUBANG SEMANG, 14400	+60195906504
 V Garden Cafe	20747	10500	28	84	0	19 Jalan Sentral 4, Butterworth, 13400	
 Veera Hair Salon	25019	26346	111	84	1	Lot G11 & G12, 2762, Lotus’s, 2762, Persiaran Sembilang, Seberang Jaya, 13700	+60127091308
-Volvo	10416	47614	87	84	1	Perai, 10150	+6042817300
+Volvo	10416	47614	87	84	0	Perai, 10150	+6042817300
 Wise Pharmacy Sdn Bhd	2884	20763	181	84	1	5093, 3110, Butterworth, 12200	+6043331168
-双味之屋	8215	12618	2	84	1	，GM07，PASAR AWAM，TMN CHAI LENG ，PERAI, Butterworth, 13700	+60124555382
+双味之屋	8215	12618	2	84	0	，GM07，PASAR AWAM，TMN CHAI LENG ，PERAI, Butterworth, 13700	+60124555382
 好友鸡饭(亚参汤)	13864	4350	11	84	1	Butterworth	+6043246119
 富山檀香。协胜贸易	14529	7754	6	84	0	7430 Lorong Seri Tanjung 1, Butterworth, 13400	+6043133519
 慈仁佛堂	56484	60496	101	84	1	56, Persiaran Janggus, Bukit Mertajam, 14000	+601136151192
@@ -2561,7 +2561,7 @@ First Olympic Enterprise	54778	60121	191	83	1	126, Jalan Tembikai, Bukit Mertaja
 FixPanic Penang Lcd Skrin	41694	55302	53	83	1	11 Lorong Perda Utama 2, Bukit Mertajam, 14000	+60146259567
 GEMZ Intelligence Hub - GEMZ Intelligence Assessment - Powered by Verbatoria AI Penang	8999	955	554	83	1	65-Level 2, Pusat Perniagaan Oren, Jalan Merbau, Butterworth, 13000	+60103910038
 Gemilang 6618 Cafe	52525	62177	28	83	0	1550, Jalan Nangka, Bukit Mertajam, 14000	+60165302944
-HSP Power Systems	8180	25667	262	83	1	PMT 1287, Kawasan Perusahaan Sungai Lokan,  Jalan Perusahaan Sungai Lokan 3, 13800 Butterworth	+6043562623
+HSP Power Systems	8180	25667	262	0	0	PMT 1287, Kawasan Perusahaan Sungai Lokan,  Jalan Perusahaan Sungai Lokan 3, 13800 Butterworth	+6043562623
 Hareef Tomyam & Ikan Bakar	56735	56883	2	83	1	Bukit Mertajam, 14000	+60125649010
 Hygea Lifestyle Station	19245	13188	525	83	1	7456, Jln Bagan Lalang, Butterworth, 13400	+60125836363
 Inland Revenue Board	47064	54992	133	83	1	20 Jalan Perda Selatan, Bukit Mertajam, 14000	+6045307010
@@ -2608,7 +2608,7 @@ Sakae Sushi	18841	33518	164	83	1	Sunway Carnival Mall, 3068, Jalan Todak, Sebera
 Sekolah Kebangsaan Taman Inderawasih	11093	37528	50	83	1	Perai	+6043973570
 Seriously Addictive Mathematics Raja Uda	10308	8127	287	83	1	11, Jalan Tanjung Jaya 1,Off Raja Uda, Butterworth, 12300	+60124263727
 Siangpack Sdn Bhd	25747	61127	419	83	1	253 Jalan Perusahaan, Prai Industrial Estate, Perai, 13600	+60124523789
-Signature Superbike Penang	24701	8928	268	83	1	NO 1664 JALAN BESAR, Permatang Pauh, 14100	+6045088599
+Signature Superbike Penang	24701	8928	268	83	0	NO 1664 JALAN BESAR, Permatang Pauh, 14100	+6045088599
 Sin Hock Soon Transport	11286	17806	244	83	1	5203 Jalan Mak Mandin Mak Mandin Industrial Estate Seberang Perai, 179-241, Jalan Mak Mandin, Butterworth, 13400	+6043233235
 Sri Selva Vinayagar Hindu Temple Devasthanam	7412	39397	264	83	1	Jalan Perai, 13600	+60125408251
 Sunrise Paper Sdn Bhd	25429	58815	211	83	1	3 Lorong Perusahaan Baru, Perai, 13600	+6043992882
@@ -2628,7 +2628,7 @@ Traditional Curry Mee	62566	60880	2	83	1	1636, Kg Sungai Rambai, Bukit Mertajam,
 V Care Nursing & Healthcare Centre	6377	23018	314	83	1	19, Jalan Bagan 29 Taman Galeri, Butterworth, 13400	+60164417545
 Wei Siong Group	53185	54253	488	83	1	2 Lorong Perda Timur 2, Bukit Mertajam, 14000	+60146046324
 Wonder Hardware	22454	36882	71	83	1	50, Jalan Tenggiri, Seberang Jaya, 13700	+60174960343
-Workshop SG 2 auto	33723	49931	859	83	1	Butterworth, Pulau Pinang, Malaysia, 13400	+60194507909
+Workshop SG 2 auto	33723	49931	859	83	0	Butterworth, Pulau Pinang, Malaysia, 13400	+60194507909
 duarule	32358	54888	239	83	1	Lot G-07A MYDIN MALL BUKIT MERTAJAM, Perai, 13600	+60135025098
 北馬洪氏燉煌堂	16725	10855	6	83	0	Lot 1079, Butterworth, 13400	+6043316688
 喂食街	16810	41189	2	83	1	86, Jln Kurau, Perai, 13700	+60174122213
@@ -2855,7 +2855,7 @@ ChaiLeng Park Pharmacy	14375	41933	188	80	1	35 Medan Kurau 1, Perai, 13700	+6043
 Chop Sang Guan	739	26769	494	80	1	2, Tingkat Bagan Baru 4 Jalan Heng Choon Thian, 6, Tingkat Bagan Baru 3, Butterworth, 12000	+6043328925
 Collection O Near Sunway Karnival Mall Formerly Rest Haven	53720	57109	1	80	1	Lebuh Nangka 1, Taman Desa Damai, Bukit Mertajam, Central Seberang Perai District, Seberang Perai, Penang, Malaysia, Bukit Mertajam	
 Continental Tyre Malaysia	61747	57556	87	80	1	Continental SLC TYRES (PG) SDN BHD, 1818, JALAN SUNGAI RAMBAI, BUKIT MERTAJAM, 14000	+6045383182
-Coway Butterworth Authorized Agent - Norfa	9762	8278	12	80	1	111B Jalan Raja Uda, Butterworth, 12200	+601161640566
+Coway Butterworth Authorized Agent - Norfa	9762	8278	12	0	0	111B Jalan Raja Uda, Butterworth, 12200	+601161640566
 Coway Permatang Pauh	34235	29020	12	80	1	2762 Persiaran Sembilang, Seberang Jaya, 13700	+60133604003
 DHL Express Service Point	7936	14254	461	80	1	No. 198G, Jalan Raja Uda, Pusat Perniagaan Raja Uda, Butterworth, 12300	+60197771712
 Dancenter Bukit Mertajam Formerly Rest Haven	54403	57333	1	80	1	Lebuh Nangka 1, Taman Desa Damai, Bandar Perda, Seberang Perai Tengah, Seberang Perai, Pulau Pinang, Malaysia, Penang-Island	
@@ -2878,7 +2878,7 @@ Karaoke Gemilang Sekeluarga	21617	32202	249	80	1	15-1 Jalan Todak 6, Seberang Ja
 Karaoke Gemilang Sekeluarga	19950	29969	249	80	1	15-1 Jalan Todak 6, Seberang Jaya, 13700	+601159854878
 Kedai Emas Hairi	42524	55514	228	80	1	28, Lorong Perda Utama 4, Bukit Mertajam, 14000	+60125942144
 Kedai Kopi Soon Lee Heng	15809	6304	10	80	0	25, Jalan Dedap, Butterworth, 13400	+60169212468
-KeedsFlix Teluk Air Tawar	1860	22272	106	80	1	JALAN BAYU AMAN, TAMAN BAYU AMAN, Butterworth, 13050	+60143745256
+KeedsFlix Teluk Air Tawar	1860	22272	106	80	0	JALAN BAYU AMAN, TAMAN BAYU AMAN, Butterworth, 13050	+60143745256
 LCSP Workshop SDN BHD 林 全 喷 漆 车 厂 有 限 公 司	30896	1164	150	80	0	19 Lorong Perusahaan Sungai Lokan 3, Butterworth, 13400	
 Lovisa	19677	31990	228	80	0	3068, Jalan Todak Pusat Bandar Seberang Jaya, Sunway Carnival Mall, Pulau Pinang, 13700	
 Malakoff Prai Power Plant	1778	48911	437	80	1	Malakoff Prai Power Plant, Jalan Perusahaan 1, Perai, 13600	+6043975600
@@ -2892,7 +2892,7 @@ Mu Spine Health TCM	14831	5492	281	80	1	6070, Jalan Ong Yi How, Butterworth, 134
 Nani Putu Piring Pokok Ketapang	358	23092	2	80	1	Jalan Telekom, Butterworth, 12000	+60174519080
 Nanyang Neon Signs Sdn. Bhd.	3447	25992	420	80	1	5059, Jalan Siram, Butterworth, 12100	+60164782000
 Nasi Kandar Aliyar	15629	42499	60	80	0	G-08, Jln Kurau, Perai, 13700	+6043988786
-Nur Dlicious	2889	15631	68	80	1	No.1, Gerai Perda, Jalan Sg Dua, 13800 Butterworth, Pulau Pinang.	+60174094090
+Nur Dlicious	2889	15631	68	80	0	No.1, Gerai Perda, Jalan Sg Dua, 13800 Butterworth, Pulau Pinang.	+60174094090
 OYO 89461 Cp Hotel	7480	13764	1	80	1	Lorong Ceri 4, Jalan Raja Uda, Taman Aman Jaya, Butterworth	
 OliveHouse Bandar Sunway	38070	53622	28	80	1	17 Jalan Todak 2, Seberang Jaya, 13700	+60194136488
 Omiya Beauty & Wellness Centre	11149	4573	224	80	1	Kawasan Perusahaan Jalan Raja Uda, 6962,Jalan ong yi how, Jalan Raja Uda, Butterworth, 12300	+60197289643
@@ -2909,7 +2909,7 @@ Pasar Awam Sementara Seberang Jaya	19023	34563	62	80	1	Seberang Jaya
 Pasaraya Subham	9619	37736	13	80	1	2938-2939, Jalan Perai, Taman Inderawasih, Perai, 13600	+6043904475
 Pearl Tower	1973	23271	6	80	0	Ria Apartment, Lebuh Kampung Benggali, Butterworth, 12200	+60102777126
 Pengkalan Steel Engineering Enterprise	45710	8517	522	80	1	Jalan Sungai Dua 914A/TO, Permatang Pauh, 14000	+60174288495
-Perodua Sales Chesmond Butterworth	20798	46465	61	80	1	1262, MK1, DMM Sales SDN BHD, Jln Baru, Perai, 13700	+60125195635
+Perodua Sales Chesmond Butterworth	20798	46465	61	0	0	1262, MK1, DMM Sales SDN BHD, Jln Baru, Perai, 13700	+60125195635
 Pet Garden - CarniWealth	55353	57676	273	80	1	No.16 (Ground Floor, Lebuh Keranji, Bukit Mertajam, 14000	+601110967672
 Poh heng Car Interior Specialist	54204	53869	189	80	1	11 Jalan Permatang Rawa 1, Bukit Mertajam, 14000	+60143027315
 Politeknik Seberang Perai Perpustakaan	21680	20756	137	80	1	Jalan Permatang Pauh, Pematang Pauh, Pulau Pinang, 13500	
@@ -2963,7 +2963,7 @@ Azmeera Tomyam	41636	54505	44	79	1	7200, Jln Perda Utama, Bukit Mertajam, 14000	
 B Jaya Industrial Hardware Sdn. Bhd	13283	39731	71	79	1	63 Jalan Chain Ferry, Perai, 13700	+6043800333
 BM City Room & Apartment	48509	55659	80	79	0	30 Jalan Perda Selatan, Bukit Mertajam, 14000	
 Biz Process Solutions	21662	31186	426	79	1	B-6, Sunway Business Park, 1, Jln Todak 4, Seberang Jaya, 13700	+60124509630
-Blue Pillar Online	19205	46876	56	79	1	Floor Depot PMS, 4866 Jalan Permatang Pauh, Butterworth, 13400	+60124671315
+Blue Pillar Online	19205	46876	56	79	0	Floor Depot PMS, 4866 Jalan Permatang Pauh, Butterworth, 13400	+60124671315
 Border's Tea	42029	55294	28	79	1	18, Lorong Perda Utama 3, Bukit Mertajam, 14000	+60134565920
 Busana Fesyen Rozyta	43445	55679	337	79	1	30, Lorong Perda Utama 7, Bukit Mertajam, 14000	+601124004067
 COCO Furniture Marketing	60063	57394	86	79	0	526, Jln Sungai Rambai, Bukit Mertajam, 14000	+6045381330
@@ -2978,7 +2978,7 @@ Drs. Wong and Partners Dental Surgeons	9915	7217	35	79	1	Ground Floor, 5027, Jal
 ELDA	14984	42811	86	79	1	26, Jalan Gan Chai Leng, Perai, 13700	+6043995708
 Easy Wood - Penang	52764	52580	6	79	0	31 Lorong Perda Timur 2, Bukit Mertajam, 14000	+6045303052
 Epcc Summit	48617	56048	145	79	1	Tingkat 1, 28, Jln. Permatang Rawa, Bukit Mertajam, 14000	+6046583489
-Fariz Cafe	12117	20180	2	79	1	No 4054 Mk, 15, Jln Permatang Pauh, Butterworth, 13200	+60173614779
+Fariz Cafe	12117	20180	2	79	0	No 4054 Mk, 15, Jln Permatang Pauh, Butterworth, 13200	+60173614779
 Fu Xiang Mini Market	15445	7214	135	79	1	19 Jalan Dedap 2, Butterworth, 13400	+6043237830
 Golden FRESH Fruits	4192	33813	116	79	1	No. 35, 5th Cross Street Colombo - 11, Butterworth	+8801712450827
 Guang De Gong Temple	25253	23003	145	79	1	25, Bandar Perai Permatang Pauh,13500 Pulau Pinang, 13700	
@@ -3060,7 +3060,7 @@ Daily Gain Teleshop Sdn Bhd	9904	7163	384	78	1	5030, Jalan Raja Uda, Butterworth
 Dermaga Restaurant	20667	20852	2	78	1	7370, Lorong Ampang Jajar 2, Taman Ampang Jajar Permatang Pauh, Butterworth, 13400	+60125830296
 Dewan Pengajian Al Imam Asy Syafi'i	10842	40918	287	78	1	167, Medan Kikik 1, Perai, 13600	+60163834538
 Dewan Seberang Jaya	25133	30377	147	78	0	Agrofest 2016 Tapak Ekspo Seberang Jaya	
-Doremi Music Home	38894	60109	266	78	1	236, Jalan Taman Kerjasama,\nTaman Kerjasama\n, Bukit Mertajam, 34000	+60195223307
+Doremi Music Home	38894	60109	266	78	0	236, Jalan Taman Kerjasama,\nTaman Kerjasama\n, Bukit Mertajam, 34000	+60195223307
 Duopharma	54420	52539	181	78	1	7, Lorong Perda Timur 7, Bukit Mertajam, 14000	+6045300619
 E3 Studio	16889	7329	443	78	1	Jalan Ong Yi How, Butterworth, 12200	+60174751916
 EC Pneumatic & Hardware Company - 734353w	12083	40550	318	78	1	2749 Jalan Chain Ferry, Perai, 13600	+60125282779
@@ -3635,7 +3635,7 @@ Mueeza Smart Tahfiz	24115	37408	28	77	1	5 Lorong Lampam 3, Seberang Jaya, 13700	
 Murali & Associates	6758	17351	26	77	0	92A,  Jalan Raja Uda, Butterworth, 12300	
 Muthu Tea Corner	8999	40130	28	77	0	2958 北赖老街, Perai, 13600	
 MuzArt Raja Uda	11440	9694	287	77	0	No. 48 (Ground Floor), Lorong Tanjung Aman 2, Butterworth, 12300	
-My Chemist Pharmacy -Bagan Ajam	989	32900	181	77	1	7102, Jalan Bagan Ajam, Butterworth, 13000	+60169211278
+My Chemist Pharmacy -Bagan Ajam	989	32900	181	77	0	7102, Jalan Bagan Ajam, Butterworth, 13000	+60169211278
 My Chemist Pharmacy -Bagan Ajam	8368	2158	181	77	1	7102, Jalan Bagan Ajam, Butterworth, 13000	+60169211278
 MyHome Sauna Marketing	54687	58942	403	77	1	148, Jalan Tembikai, Taman Bakti, Bukit Mertajam, 14000	+60124296891
 N. SHYAMA & CO	1689	17969	342	77	0	No. 7078, Tingkat Satu, Jalan Kampung Gajah, Butterworth, 12200	
@@ -3717,7 +3717,7 @@ Perai Exhibition Convention Centre	20206	31841	589	77	1	3068 Jalan Todak, Perai,
 Perkhidmatan Kredit Komuniti Penang Century Progress Sdn Bhd	20604	33515	279	77	1	42, TINGKAT BAWAH, Jalan Todak 2, Seberang Jaya, 13700	+60169470888
 Permata Apartment	44509	52192	123	77	0	Jalan Perda Utama, Bukit Mertajam, 14000	
 Perniagaaan Kereta Lee Kiang Heng	5745	6369	553	77	1	1992, Jalan Bagan Jermal, Butterworth, 12300	+6043310800
-Perodua Sales Northern	5626	30301	189	77	0	1 Lorong Limbungan Indah 1, Butterworth, 12100	+60103996848
+Perodua Sales Northern	5626	30301	189	0	0	1 Lorong Limbungan Indah 1, Butterworth, 12100	+60103996848
 Pet Luxe 臻宠	10149	6850	315	77	1	6939, Jalan Raja Uda, Taman Sin Tat, Butterworth, 12300	+60172216888
 Petron	37467	48411	122	77	1	Jalan Permatang Pauh, Bukit Mertajam, 14000	+601300228211
 Petron	16554	26927	122	77	1	Jalan Jelawat, Butterworth	+6043908887
@@ -4300,8 +4300,8 @@ SMK Sama Gagah or known as Same Strong High School	28040	14639	102	75	0	Sekolah 
 Saigon Bowl Sunway Carnival	19825	55366	552	75	0	LG - K43A, Sunway Carnival Mall, Jalan Todak, Seberang Jaya, 13700	+60174431352
 San and Associates	11565	40422	342	75	1	No. 10 , 2nd Floor, Tingkat Kikik 7, Perai, 13600	+6043977577
 Saniza Holding Sdn Bhd	21515	32250	45	75	1	No 17-2 Jalan Todak 6 Seberang Jaya, 13700	+60194096488
-Sekolah Rendah Kebangsaan Sungai Bakap	3891	45785	50	75	1	Sungai Bakap, Perai, 14200	
-Setia One Family Clinic - Sitiawan branch	14392	34770	188	75	1	No.2 (TINGKAT BAWAH), Perai, 32000	+60102114515
+Sekolah Rendah Kebangsaan Sungai Bakap	3891	45785	50	75	0	Sungai Bakap, Perai, 14200	
+Setia One Family Clinic - Sitiawan branch	14392	34770	188	75	0	No.2 (TINGKAT BAWAH), Perai, 32000	+60102114515
 Smart Autoworks	54004	53620	150	75	1	23, Lorong Perda Timur 5, Bukit Mertajam, 14000	+60183545081
 St Mark's Church	20286	45931	145	75	1	1, NB Plaza, Jln Baru, Perai, 13700	+60195889990
 Super Cushion Trading	5541	6298	150	75	1	4774, Jalan Bagan Jermal, Butterworth, 12300	+60123355761
@@ -4323,13 +4323,13 @@ Umi Katering Bandar Perda	55643	50704	291	75	0	5 Lorong Perda Timur 17, Bukit Me
 Vape Feel Omega	21617	31442	339	75	1	A-G-6, SUNWAY BUSINESS PARK SEBERANG JAYA, 13700	+60108885151
 Victoria Patisserie Bakery	15649	11066	68	75	1	35 Lorong Mak Mandin Jaya 8, Butterworth, 13400	+60124009818
 Vvworld	24814	26749	312	75	1	Lot G1, No 2762, Persiaran Sembilang, Seberang Jaya, 13700	+6043900505
-Warong Tok Din Sutera Port Seberang Jaya	29104	42309	16	75	1	jalan perdana, Seberang Jaya, 14200	+601163920646
+Warong Tok Din Sutera Port Seberang Jaya	29104	42309	16	75	0	jalan perdana, Seberang Jaya, 14200	+601163920646
 Xu Hair Studio	48281	56376	111	75	1	6, Lorong Perda Selatan 1, Bukit Mertajam, 14000	+60174731800
 YK Healthcare Station 温中医馆	12219	9691	506	75	1	15, Jalan Bunga Tanjung 7, Butterworth, 12300	+60176140056
 Zell-V	21458	32679	224	75	0	No. 29, Ground Floor, Kompleks Sunway Perdana, Jln Todak 6, Seberang Jaya, 13700	+60124859838
 inderawashi Food Court	12407	39642	10	75	0	Jalan Chain Feery, Taman Inderawasih, Perai, 12100	
 古早味六叔潮州手工鱼丸	54050	57980	121	75	1	2 Lorong Nangka 2, Bukit Mertajam, 14000	+60184663565
-富贵 Jeff 杰富哥(殡葬规划顾问)	28814	5470	11	75	1	196, Jln Balik Pulau, Butterworth, 11500	+60165198840
+富贵 Jeff 杰富哥(殡葬规划顾问)	28814	5470	11	75	0	196, Jln Balik Pulau, Butterworth, 11500	+60165198840
 泰吃公煮炒	9613	8016	2	75	1	7371 Jalan Raja Uda, Butterworth, 12300	+60178599688
 红毛井	6690	17269	80	75	1	Jalan Telaga Air, Butterworth, 12200	+6043329100
 23 Motors	28643	51172	61	74	1	No. 1641, Mukim 6, Jln Baru, Perai, 13700	+6043808811
@@ -4449,7 +4449,7 @@ Castiel Diamond (Penang)	35476	64408	228	73	1	31-2, Lorong Setia Sentral 1 Taman
 Chew Kok Pin Used Car	56798	56673	61	73	1	425, Jln Padang Lallang, Bukit Mertajam, 14000	+60172011148
 Chinese Taipei School	17311	38417	50	73	1	16 Lorong Kurau 1, Perai, 13700	+6043973078
 Coway Seberang Perai	33280	24064	12	73	1	Coway Seberang Perai @ Arib Talib, Jalan Chain Ferry, Taman Inderawasih, 13700 Perai, Pulau Pinang, Permatang Pauh	+60194310811
-Dongfeng Juru	5558	30317	45	73	1	Lot 6673, Jalan Kebun Nenas, Bukit Tengah, Butterworth, 14000	+60125488678
+Dongfeng Juru	5558	30317	45	73	0	Lot 6673, Jalan Kebun Nenas, Bukit Tengah, Butterworth, 14000	+60125488678
 Dunlopillo Suite Sunway Carnival Mall	15223	44160	86	73	1	Sunway Carnival Mall, Level 2F-36 , Jalan Todak Pusat Bandar, Seberang Jaya, 13700	+60126008198
 Elite Academia	10581	8169	287	73	1	No. 25(A-B), 27(A-B), Jalan Tanjung Jaya 1, Taman Tanjung Jaya, Butterworth, 12300	+6043313310
 Eon Bank	44561	1896	178	73	1	32 & 34, Lorong Murni 10, Taman Desa Murni, Butterworth, 13800	+6043562688
@@ -4475,7 +4475,7 @@ LBI Motor	16588	27699	61	73	1	Lot 5356,Jalan Jelawat, Seberang Jaya, 13700	+6043
 LKT Cemerlang Sdn.Bhd.	7605	13421	144	73	1	3, Jalan Ceri, Butterworth, 12300	+60174025577
 Lean Shen Enterprise	56723	62224	181	73	1	20, Lrg Tembikai 1, Bukit Mertajam, 14000	+60164838867
 Little Grass Day Care and Learning Centre	14171	7402	278	73	1	2, Lorong Seri Tanjung 2, Butterworth, 12300	+60124968981
-Loovon Design	64358	54946	430	73	1	No 1-16, Medan Pauh Jaya, Jalan Baru, 13700 Perai, Pulau Pinang., Permatang Pauh	+60164233802
+Loovon Design	64358	54946	430	73	0	No 1-16, Medan Pauh Jaya, Jalan Baru, 13700 Perai, Pulau Pinang., Permatang Pauh	+60164233802
 M/S Unipipes Sdn. Bhd	24485	56565	45	73	1	486 Lorong Perusahaan Baru 2B, Perai, 13600	+6043903816
 MGS Venture Motorsports	54960	54501	134	73	1	434, Jln. Permatang Rawa, Bukit Mertajam, 14000	+60149024646
 MJ3 Car Wash and Detailing Centre	14228	38360	274	73	1	43, Lorong Kurau 1, Perai, 13700	+60103778758
@@ -4515,7 +4515,7 @@ Surau Kampung Bukit Kecil	64187	63100	145	73	1	Kg Sungai Rambai, Bukit Mertajam,
 Surco Enterprise	42034	62544	360	73	1	1326 & 1327, Jalan Bukit Tengah, Bukit Mertajam, 14000	+60124805528
 TSS Sales and Service	27482	37154	144	73	1	25, Jalan Kelisa Emas 1, Seberang Jaya, 13700	+60124882671
 Tadika Anggerik Biru	54806	51321	106	73	1	46, Lorong Perda Timur 9, Bukit Mertajam, 14000	+60174777549
-Tadika Didik Ilmu	21077	31892	50	73	1	no  21,23 ,Lorong 41 ,Taman Guar Perahu, Seberang Jaya, 14400	+6045211220
+Tadika Didik Ilmu	21077	31892	50	0	0	no  21,23 ,Lorong 41 ,Taman Guar Perahu, Seberang Jaya, 14400	+6045211220
 Taman Inderawasih	11087	38025	42	73	0	2-22 Persiaran Kikik 3, Taman Inderawasih, Perai, 13600	
 Tea Bay Cafe	14899	4101	242	73	0	Ground Floor, No. 7348, 7348, Jalan Kampung Baru, Butterworth, 13400	
 Thai Original Boat Noodles	13345	5333	3	73	1	36,lorong Teras jaya 9, kawasan perniagaan Teras jaya, 13400, butterworth	+60164213587
@@ -4562,9 +4562,9 @@ Dewan Masjid Mak Mandin	11730	15425	36	72	1	Butterworth
 Dwc Suspension Lab	36545	44667	87	72	1	No.15 (Tingkat 1)Pusat Kormesial Permatang Pauh,Jalan Permatang Pauh, 13500	+60195712866
 EQ Packaging Sdn Bhd	12231	18128	124	72	1	Lorong Mak Mandin 3, Butterworth, 13400	+60128566811
 Fakulti Kejuruteraan Awam, Universiti Teknologi MARA - Pulau Pinang	34133	43520	63	72	1	Permatang Pauh	
-Gajas Putih Gp Group	30139	40465	336	72	1	2 Jalan Industri Beringin, Bukit Mertajam, 14100	
+Gajas Putih Gp Group	30139	40465	336	72	0	2 Jalan Industri Beringin, Bukit Mertajam, 14100	
 Girl Warm Heart Beauty House	7077	15614	224	72	1	127A,First Floor, Pusat Perniagaan Raja Uda, Jalan Raja Uda, Butterworth, 12300	+60183135748
-Homestay Idaman @ Penang	39452	55648	1	72	1	Taman Pauh Permatang Pauh, 13700	+601156630793
+Homestay Idaman @ Penang	39452	55648	1	72	0	Taman Pauh Permatang Pauh, 13700	+601156630793
 Ideal Hair Salon	13909	5387	111	72	1	18, Lorong Teras Jaya 9, Butterworth, 13400	+60124211255
 J&T CARGO Malaysia - Northern Region	20957	34061	244	72	0	4b Jalan Todak 4, Seberang Jaya, 13700	
 Jeynie Beauty Centre	52696	57864	224	72	0	38 1st Floor, Jalan Nangka, Bukit Mertajam, 14000	+60124332185
@@ -4604,8 +4604,8 @@ SSB Daycare Center	10433	10758	278	72	1	52, Jalan Bunga Tanjung 1, Butterworth, 
 Seberang Jaya Pasar Pagi	22522	35828	74	72	1	Pasar Pagi Seberang Jaya	
 Skynet Btw	19894	49289	82	72	0	17g Jalan Perai Jaya 5, 13600	
 Smart Port Mayura Bistr0	11759	36032	5	72	0	Smart Port MaYuRa BisTr0, Butterworth, 13700	
-Smk Mak Mandin	46876	446	50	72	1	Mak Mandin, Butterworth, 13400	
-Solfelix Feline Concept	43605	50588	142	72	1	72-2-49, Arena Curve, Jalan Persiaran Mahsuri, \nBayan Lepas, Bukit Mertajam, 11950	+60136289126
+Smk Mak Mandin	46876	446	50	72	0	Mak Mandin, Butterworth, 13400	
+Solfelix Feline Concept	43605	50588	142	72	0	72-2-49, Arena Curve, Jalan Persiaran Mahsuri, \nBayan Lepas, Bukit Mertajam, 11950	+60136289126
 Sound Dj Accessories	18085	7603	87	72	1	No 60, Lorong Mesra Permai 4, Butterworth, 13400	+60174524567
 Speak Thai Center	6030	18801	427	72	1	27A, Raja Uda4, Pusat Perniagaan Raja Uda, Jalan Raja Uda, Butterworth, 12300	+60189435152
 Speedy Oscar Car Wash	34940	35753	274	72	1	Jln Permatang Pauh, 14000	+60134088372
@@ -4662,7 +4662,7 @@ Coway Butterworth	14000	5844	12	71	1	Aunty Kim, 30 Lorong Teras Jaya 7, Butterwo
 Coway Seberang Perai	12828	40433	12	71	1	Coway Seberang Perai @ Arib Talib, Jalan Chain Ferry, Taman Inderawasih, 13700 Perai, Pulau Pinang, Permatang Pauh	+60194310811
 Day Care Hospital Seberang Jaya	32449	54419	275	71	1	Jalan Tun Hussin Onn, Seberang Jaya	
 Day Care Hospital Seberang Jaya	26145	36170	275	71	1	Jalan Tun Hussin Onn, Seberang Jaya	
-De Skin Beauty & Spa	18869	7411	224	71	1	10 Jalan Lembah Permai 4, Bukit Mertajam, 14000	+60165001293
+De Skin Beauty & Spa	18869	7411	224	0	0	10 Jalan Lembah Permai 4, Bukit Mertajam, 14000	+60165001293
 EQ Children Development Centre	10786	21509	50	71	1	25 Jalan Bagan 10, Butterworth, 13400	+60125216881
 Elite Gym Fitness	47746	55146	49	71	1	12 Jalan Perda Selatan 2, Bukit Mertajam, 14000	+60194217919
 Emas Pinang Enterprise	7105	3561	279	71	1	Tingkat Bawah, 7165, Jalan Bagan Ajam, Butterworth, 13000	+6043246322
@@ -4750,7 +4750,7 @@ The Pavilon Shopping Mall Kuala Lumpur	10996	41989	92	71	0	Medan Kikik 1, Perai
 Tip Top Fried Chicken	9659	8161	152	71	1	4351, Jalan Raja Uda, Butterworth, 12300	+60174779788
 TnO Institute of Commerce	1097	23379	287	71	1	12, Lebuh Kampung Benggali, Butterworth, 12000	+60163487888
 Tuna Skate Plaza	25389	35532	444	71	0	Unnamed Road, Seberang Jaya, 13700	
-VIN MOTOR Workshop	14301	14157	150	71	1	Lot 1160,No 40J,Sg.Seluang,Paya Besar, Butterworth, 09600	+60164703949
+VIN MOTOR Workshop	14301	14157	150	71	0	Lot 1160,No 40J,Sg.Seluang,Paya Besar, Butterworth, 09600	+60164703949
 Vita Fit Station	12128	40481	188	71	1	1st Floor, 2747, Jalan Chain Ferry, Perai, 13600	+60164155385
 Wad Bersalin Hospital Seberang Jaya	3732	11479	275	71	1	Butterworth	
 YK OPTICAL(Seberang Jaya)	20610	33291	258	71	0	NO 36 TKT BAWAH, Jalan Todak 2, Seberang Jaya, 13700	+60124956826
@@ -4826,7 +4826,7 @@ Kementerian Dalam Negeri, Wisma Pantai, Butterworth	6160	17738	133	70	0	Wisma Pa
 Klinik Mesra Seberang Jaya (Scan Baby/Sakit Puan)	20724	28724	188	70	1	12, Jalan Sembilang 2, Seberang Jaya, 13700	+60146432848
 Klinik Pakar Perubatan Ho	50676	57930	34	70	1	1597, Jalan Kebun Sireh, Bukit Mertajam, 14000	+60123820112
 Komunajaya Sdn. Bhd	13835	20559	244	70	1	3615 Jalan Permatang Pauh, Butterworth, 13400	+6043104176
-Kulim Hi-tech Park	47263	53909	129	70	1	Suite 301 - 302, 3rd Floor, Bukit Mertajam, 09000	+6044032420
+Kulim Hi-tech Park	47263	53909	129	70	0	Suite 301 - 302, 3rd Floor, Bukit Mertajam, 09000	+6044032420
 LPG Office Supplies	55586	56889	194	70	0	1396, 1397, Jln Padang Lallang, Bukit Mertajam, 14000	+6045300178
 Lao San Tong Bak Kut Teh	9455	7671	2	70	1	MY Pulau Pinang Butterworth Jalan Raja Uda, 1, Lorong Perniagaan Melur, 12300	+60125515767
 Lembaga Pemasaran Pertanian Persekutuan	10353	46640	307	70	1	2442, Tingkat Perusahaan 1, Perai, 13600	+6043907222
@@ -4837,7 +4837,7 @@ Masjid Jamek Al-Falah	47183	8428	36	70	0	Permatang Pauh, 13500
 Merry Nail Beauty Spa	58572	59067	224	70	1	26 Tingkat Betek 2, Bukit Mertajam, 14000	+60176786233
 Mesrajaya Resources	20809	32188	279	70	1	18-5, Jalan Todak 2, Seberang Jaya, 13700	+6043994789
 Miaou City	48071	56112	273	70	1	no.5, 5, Lorong Perda Selatan 1, Bukit Mertajam, 14000	+60199181312
-Mitsubishi	6138	4618	87	70	1	No. 32, Lorong Perwira Indah 3, Taman Perwira Indah, Butterworth, 14000	+6045089001
+Mitsubishi	6138	4618	87	0	0	No. 32, Lorong Perwira Indah 3, Taman Perwira Indah, Butterworth, 14000	+6045089001
 Mpkk Makmandin	12668	11079	307	70	0	lot5795,tkt mak mandin 1 tmn segar indah, Butterworth	
 Muhibbah Stationery	20451	32504	194	70	1	No.1, Tingkat Bawah, Jalan Todak 2, Seberang Jaya, 13700	+6043993588
 N2 Physiotherapy and Wellness Centre	58060	61749	284	70	1	125, Lrg Tembikai 1, Bukit Mertajam, 14000	+6045109014
@@ -4845,7 +4845,7 @@ Namiya Beauty Slimming Centre	19182	7772	460	70	1	Taman Mesra floor 7491 lrg, Lo
 Nasi Ayam Pak Nan	20542	28576	152	70	1	Jalan Sembilang 2, Seberang Jaya, 13700	+601124188387
 Nasi Kandar Pokok Kayu	49595	55170	2	70	1	52 & 54, Jalan Perda Selatan, Bukit Mertajam, 14000	+60177221202
 Nauraz Beauty Center	48458	54669	224	70	1	G-27, Ground Floor, De’ Rendezvous, Jalan Perda Selatan, Bukit Mertajam, 14000	+601110622477
-Niagamatic Logistics	63374	19200	186	70	1	Permit 0087 Kampung Tok Sani, Butterworth, 13400	+60169426800
+Niagamatic Logistics	63374	19200	186	70	0	Permit 0087 Kampung Tok Sani, Butterworth, 13400	+60169426800
 Optimum Nutrition	20070	31712	395	70	1	Iora Sunway Carnival Mall, 3068 Jalan Todak 2, Seberang Jaya, 13700	+601800888462
 Orchid	20736	28398	111	70	1	Tingkat 1, 24, Jalan Sembilang 2, Seberang Jaya, 13700	+60164569714
 PFTIA Youth 槟州家具商会青年团	28546	31999	98	70	1	11 Lorong Kelasah 1, Seberang Jaya, 13700	+60179548163
@@ -4924,7 +4924,7 @@ Gintell Sunway Carnival Mall	19666	31990	360	69	0	Lot 1F-17A, First Floor, Sunwa
 Glamora	34070	29268	340	69	0	no 1622 jalan permatang janggus, Permatang Pauh, 13500	+601110707683
 Golden Claypot Restaurant	18778	40529	2	69	0	No.18 & 20, Jalan Kurau, Seberang Jaya, 13700	+6043983388
 HISnearness, Penang	35271	54816	145	69	0	Jalan Lestari, Permatang Pauh, 13600	+60124781202
-Honda Northern Cars Sales	17112	57184	61	69	0	2447, Lorong Perusahaan 6a, Perai, 13600	+60164317102
+Honda Northern Cars Sales	17112	57184	61	0	0	2447, Lorong Perusahaan 6a, Perai, 13600	+60164317102
 I Possible Agency	10956	40830	270	69	0	165, 1st floor, Medan Kikik 1, Perai, 13700	+60103999269
 IWK Perai	21156	31970	98	69	0	JALAN TODAK, Seberang Jaya	+6043983828
 Inner Peace Beauty Salon Academy	11275	3537	224	69	0	18 Lorong Teras Jaya, Butterworth, 13400	+60134002288
@@ -5146,7 +5146,7 @@ Supercut Sunway Carnival Mall	20024	31665	110	67	0	Sunway Carnival Shopping Comp
 Surau Kampung Tok Sani	25564	3151	36	67	0	Jln Kampung Tok Sani, Butterworth, 13800	
 Surprise Homestay Butterworth	2263	21737	1	67	0	3640 Jalan Pak Abu, Butterworth, 12000	+60124982245
 Suruhanjaya Koperasi Malaysia Wilayah Bukit Mertajam	65308	60416	133	67	0	No. JKR 541, Jalan Chan Ewe Pin, Bukit Mertajam, 14000	+6045385432
-Taco Bell Batu Kawan, Penang	52861	32972	6	67	0	Pusat Komersial Borealis, 22A, Jln Borealis 4, Bandar Cassia, 14100, Pulau Pinang, Bandar Tanjung Bungah	
+Taco Bell Batu Kawan, Penang	52861	32972	6	0	0	Pusat Komersial Borealis, 22A, Jln Borealis 4, Bandar Cassia, 14100, Pulau Pinang, Bandar Tanjung Bungah	
 Tamtam Burger Bandar Perda	41699	55214	32	67	0	7, Lorong Perda Utama 2, Bukit Mertajam, 14000	+60135519169
 Tanah Perkuburan Islam Masjid Bagan Jermal	4784	8663	36	67	0	1, Jalan Mohd Saad, Butterworth, 12300	
 TeamPME Corporation Sdn Bhd | HQ	20900	33962	270	67	0	2, Jln Todak 4, Seberang Jaya, 13700	+6043999000
@@ -5244,7 +5244,7 @@ Vogue Hair Cut and Beauty Salon	41636	55434	224	66	0	18, Lorong Perda Utama 2, B
 AKS Malaysia - Staple Food, Masala Mix, Spices & More	18693	18178	44	65	0	5095, Mak Mandin Industrial Estate, Butterworth, 13400	+6043333000
 AST Herbs 益生堂药材行	11457	4251	135	65	0	15 Lucky Park, Jalan Ong Yi How, Butterworth, 13000	+6043310436
 Adambo Barbershop	36852	47349	110	65	0	327 Kampung Pertama, Permatang Pauh, 13500	+60124328480
-Aizat Toyota Sales Advisor	43304	55187	61	65	0	4 Lorong Perda Utama 7, Bukit Mertajam, 14000	+601114457618
+Aizat Toyota Sales Advisor	43304	55187	61	0	0	4 Lorong Perda Utama 7, Bukit Mertajam, 14000	+601114457618
 Anba and Associates	4556	9180	272	65	0	2nd Floor, 7, Lorong Jermal Indah, Butterworth, 12300	+6043313257
 Bagan Printers Sdn Bhd	17089	17422	222	65	0	Industrial Estate, Lorong Mak Mandin 6, Butterworth, 13400	+6043333306
 Balinese Classique Spa	10302	40934	224	65	0	Lot 2918, 1st Floor, Jalan Perai, Taman Inderawasih, 13600	+60103712207
@@ -5602,7 +5602,7 @@ ABG BEST Corner	48252	55763	32	61	0	16 Jalan Perda Selatan, Bukit Mertajam, 1400
 ADK Mutiara Workshop	45886	2177	150	61	0	32, Lorong Murni 7, Butterworth, 13800	+60192669985
 Amaron Car Battery Shop	4710	16274	87	61	0	Jalan kampung paya Komplek Perniagaan, Butterworth, 12300	+60165036553
 Amdee Event Space	21447	33102	72	61	0	No 45, (2nd Floor, Pusat Komersial, Perai Pulau Pinang MY, Jln Todak 6, Seberang Jaya, 13700	+601157853109
-Ar-Rizqin Homestay	54789	60591	1	61	0	No 15, Lorong 18, Taman Chempedak, Bukit Mertajam, 13310	
+Ar-Rizqin Homestay	54789	60591	1	0	0	No 15, Lorong 18, Taman Chempedak, Bukit Mertajam, 13310	
 Ayam Goreng Korner	54397	57152	74	61	0	51, Lebuh Nangka 1, Bukit Mertajam, 14000	+601158566406
 BASE Studio	20189	33613	49	61	0	1C, Jalan Todak 5, Seberang Jaya, 13700	+60124747414
 Balik Pulau Duri Durian	46580	53760	385	61	0	972, Jalan Baru, Bukit Mertajam, 13700	+60175570371
@@ -5698,12 +5698,12 @@ Atarashii Sushi Restaurant	21498	48237	164	60	0	Pacific Megamal Perai, 2828 Jala
 Autobacs Ventures	54266	54285	87	60	0	489, 490, 491, 492 & 493, Jln. Permatang Rawa, Bukit Mertajam, 14000	+6045391539
 Azlina & Alfian	2560	15839	342	60	0	7078 Lorong Kampung Gajah 2, Butterworth, 12200	+6043312320
 BentoYa 弁当屋	11093	3767	164	60	0	4753,Jalan Raja Uda, Butterworth, 12300	+60174887487
-Bio Natural Marketing Sdn Bhd	19279	1515	281	60	0	7d Jalan Cengal 2/1A, Sungai Petani, 08000	+60198257888
+Bio Natural Marketing Sdn Bhd	19279	1515	281	0	0	7d Jalan Cengal 2/1A, Sungai Petani, 08000	+60198257888
 Bravo Hair Studio	14483	5761	224	60	0	26 Lorong Teras Jaya, Butterworth, 13400	+60125856061
 Burnbakar Kitchen	20742	28988	2	60	0	2, Lengkok Sembilang, Seberang Jaya, 13700	+60173376061
 Chai Leng Park Food Court	15411	40915	74	60	0	Lebuh Kurau 5, Perai, 13700	+60124772035
 Colt Engineering Sdn. Bhd	26612	62925	233	60	0	Plot 48, Lorong Perusahaan Sepuluh, Kawasan Perusahaan, Bukit Mertajam, 13600	+6043995239
-Coway Butterworth - Agent Fira	15860	4096	12	60	0	6993, Jalan Ong Yi How, Taman Teratai, 13400 Butterworth, Pulau Pinang	+601126331138
+Coway Butterworth - Agent Fira	15860	4096	12	0	0	6993, Jalan Ong Yi How, Taman Teratai, 13400 Butterworth, Pulau Pinang	+601126331138
 D'monte Child Care	17778	10980	278	60	0	25 & 27, Lorong Segar Jaya 2, Butterworth, 13400	+60143388619
 DMJ Kidz Occupational Therapy	57645	61740	287	60	0	103, Lrg Tembikai 1, Bukit Mertajam, 14000	+601112446092
 Dewan Bagan Jermal	8868	6939	129	60	0	Tingkat Melur 1, Butterworth, 12300	
@@ -5725,7 +5725,7 @@ Homestay Pak Long Siakap Seberang Jaya Pulau Pinang	23364	41660	70	60	0	27 Taman
 Inderawasih Mart	7492	39512	135	60	0	Jalan Perai, 13600	+60139607113
 Infitech Mobile Shop	7873	1084	384	60	0	Kiosk P6 Lotus, PMT 7528, Jalan Bagan Ajam, Butterworth, 13000	+60179339299
 Izumi Engine Parts Sdn. Bhd.	6872	14503	87	60	0	16, Lorong Ceri 6, Butterworth, 12300	+6043107878
-Jimmy Iroll Ipoh 012-4911999	22073	2000	61	60	0	1 Jalan Perniagaan 1, Bukit Mertajam, 14000	+60124911999
+Jimmy Iroll Ipoh 012-4911999	22073	2000	61	0	0	1 Jalan Perniagaan 1, Bukit Mertajam, 14000	+60124911999
 Johor Bahru Flour Mill	11270	54401	262	60	0	Mukim 1, 2429, Tingkat Perusahaan 2, Perai, 13600	+6043999018
 Joo Tractor Sdn Bhd	40208	59621	6	60	0	21, Lintang Kerjasama, Taman Kerjasama, Bukit Tengah, 14000 Bukit Mertajam, Pulau Pinang.	+60194446744
 Kampung Bagan Serai Permatang Pauh	26424	26815	64	60	0	Seberang Jaya, 13500	+60102112890
@@ -5777,7 +5777,7 @@ ANEZA CAFE	32216	56767	10	59	0	20 Jalan Nagasari 1, Perai, 13600	+60134818971
 Aikka Paint Malaysia @ 604-3321933	3168	21645	307	59	0	6609, Butterworth, 12200	+6043318933
 Alloytool	29645	56804	262	59	0	24-26, Lorong Nagasari 9, Perai, 13600	+6043972388
 Angeloh Art Studio	9676	22838	46	59	0	21 TINGKAT, 1, Jalan Bagan 25, Butterworth, 13400	+60164157535
-Ariq Corner	50801	54896	2	59	0	1 Lorong Merbau Indah 8, Butterworth, 13800	+60162154553
+Ariq Corner	50801	54896	2	0	0	1 Lorong Merbau Indah 8, Butterworth, 13800	+60162154553
 Arizal Jailani & Co.	47217	55095	342	59	0	2nd Floor, 1-B, Lorong Perda Selatan 2, Bukit Mertajam, 14000	+6045309191
 BM City Alisha homestay	49572	55224	1	59	0	50 Jalan Perda Selatan, Bukit Mertajam, 14000	+60164252351
 Belkron Trading Sdn Bhd	20803	33946	72	59	0	18 Jalan Todak 3, Seberang Jaya, 13700	+6043972113
@@ -5839,7 +5839,7 @@ Penang Industrial, factory, warehouse sale and rent	11969	40695	520	59	0	2754 Ja
 Penguatkuasaan Seberang Jaya	13568	34776	133	59	0	Tkt 2 Bangunan Kwsp, Seberang Jaya	+6043992000
 Penguatkuasaan Seberang Jaya	19763	34914	133	59	0	Tkt 2 Bangunan Kwsp, Seberang Jaya	+6043992000
 Perodua Azril	5057	30351	61	59	0	1 Lorong Limbungan Indah 1, Butterworth, 12100	+60124247844
-Perodua Sales Utara	17948	28492	61	59	0	Jln Jelawat, Seberang Jaya, 13700	+60164952626
+Perodua Sales Utara	17948	28492	61	0	0	Jln Jelawat, Seberang Jaya, 13700	+60164952626
 Perpustakaan Sk Seberang Jaya	22095	43730	137	0	0	SK Seberang Jaya, Perai, 13700	
 Picasso Sunway Carnival	19956	32199	258	59	0	LG-K3, SUNWAY CARNIVAL MALL ,3068 JALAN TODAK,PUSAT BANDAR , SEBERANG JAYA ,PULAU PINANG	+6043841143
 Popular	51342	53420	194	59	0	Perda City Mall, Bukit Mertajam, 14000	+6045376122
@@ -5883,7 +5883,7 @@ De Belle Beauty and Slimming Centre	59676	64182	224	58	0	Jalan Betek, Kawasan Pe
 Ecca Collection	41961	55222	545	58	0	10 Lorong Perda Utama 3, Bukit Mertajam, 14000	+6045370821
 Energetic beauty saloon	14210	42104	224	58	0	11a Tingkat Kurau 4, Perai, 13700	+60124206938
 Eng Kong Container Services	20440	13587	244	58	0	Lot 1332 Mukim, 14, Jln Bagan Lalang, Butterworth, 13400	+6043249268
-Epic Computer Technology	54232	56415	259	58	0	15, First Floor , Jalan Hijauan Hills 2 , Hijauan Hills, Bukit Mertajam, 14120	+601155537520
+Epic Computer Technology	54232	56415	259	0	0	15, First Floor , Jalan Hijauan Hills 2 , Hijauan Hills, Bukit Mertajam, 14120	+601155537520
 Fair Cost Mart	23228	32350	13	58	0	Jalan Tenggiri, Seberang Jaya, 13700	+60124400786
 GLH Holidays	6257	18252	8	58	0	Pusat Perniagaan Raja Uda, 61, Jalan Raja Uda, Butterworth, 12300	+6043101888
 GoFit	20138	30946	49	58	0	2F-09, Sunway Carnival Mall, 3068, Jalan Todak, Seberang Jaya, 13700	+601300222348
@@ -6074,7 +6074,7 @@ Brenda Nail Art Design and Academy	8942	11277	214	56	0	1st Flr, 19, Jalan Raja U
 Butik Bulan Bintang Penang	44435	50431	6	56	0	5 Lorong Perda Timur 6, Bukit Mertajam, 14000	+60102181174
 CETM Electrotest	13550	42208	262	56	0	103, Jalan Gan Chai Leng, Perai, 13700	+60129218078
 Chung Seng Motor	60870	57498	87	56	0	No. 518,Pulau Pinang, Jalan Sungai Rambai, Bukit Mertajam, 14000	+60124267777
-Coway Butterworth Authorized Agent - Min	7651	14870	135	56	0	No. 7009, Jln Telaga Air, Seksyen 2, Butterworth, 12300	+601135133611
+Coway Butterworth Authorized Agent - Min	7651	14870	135	0	0	No. 7009, Jln Telaga Air, Seksyen 2, Butterworth, 12300	+601135133611
 Daiwa Malaysia	45033	58372	246	56	0	1929, Jalan Industri Permatang Batu, Permatang Batu, 14000 Bukit Mertajam, Penang.	
 De Murni Homestay	44532	481	38	56	0	50, Lorong Murni 11, Butterworth, 13800	+60125568670
 Destiny Crystal Enterprise	7168	18447	249	56	0	1 Jalan Raja Uda, Butterworth, 12200	+60124100075
@@ -6256,7 +6256,7 @@ Chris Business Solution Sdn Bhd	7600	15424	426	54	0	29 Jalan Raja Uda, Butterwor
 Chris Business Solution Sdn Bhd	7475	19296	426	54	0	29 Jalan Raja Uda, Butterworth, 12200	+60125832356
 Chuan Huat Trading & Transport Agent	16287	481	8	54	0	No. 2, Lorong Segemal 4, Taman Segemal, Butterworth, 13400	+6043312429
 Chung Ling Butterworth Library - 北海锺灵中学图书馆	17573	13434	137	54	0	SMJK Chung Ling Butterworth, Jalan Ong Yi How, 13400	+6043244363
-Coway Permatang Pauh - Agent Fira	32261	25019	12	54	0	Coway permatang pauh byfirazakaria Mukim 4, 1519, Jln Permatang Pauh, Kampung Bagan Serai, 13500 Permatang Pauh, Pulau Pinang	+601126331138
+Coway Permatang Pauh - Agent Fira	32261	25019	12	0	0	Coway permatang pauh byfirazakaria Mukim 4, 1519, Jln Permatang Pauh, Kampung Bagan Serai, 13500 Permatang Pauh, Pulau Pinang	+601126331138
 Cuckoo Bukit Mertajam	46740	55187	12	54	0	20 Jalan Perda Barat 1, Bukit Mertajam, 14000	+60164652842
 Cycle Process Sdn. Bhd.	11378	51706	72	54	0	993, Solok Perusahaan 3, Perai, 13600	+60164149466
 D Flooring & Wallcovering Enterprise	17504	7603	338	54	0	38, First Floor, Lorong Mesra Permai 4, Butterworth, 13400	+60164479868
@@ -6354,7 +6354,7 @@ Bemat Takoyaki Casa Prima	29246	43617	164	53	0	Jalan Perdana, Seberang Jaya, 137
 Cari Bella Buat Loan	54869	57650	355	53	0	26 Jalan Tembikai, Bukit Mertajam, 14000	+60124558109
 Cheong Seng Machinery and Engineering Works	2258	37966	541	53	0	No.3788, Jalan Bagan Dalam, Perai, 12100	+6043242388
 Consulate Of Nepal, Penang	11469	40768	133	53	0	2752 Jalan Chain Ferry, Perai, 13600	+6043994378
-Coway Butterworth Authorized Agent - Syifaa	2491	23218	12	53	0	No. 7009, Jln Telaga Air, Seksyen 2, 12200 Butterworth, Pulau Pinang	+60199802805
+Coway Butterworth Authorized Agent - Syifaa	2491	23218	12	0	0	No. 7009, Jln Telaga Air, Seksyen 2, 12200 Butterworth, Pulau Pinang	+60199802805
 Dr. Oetker Ristorante Pizza Malaysia	46973	54983	47	53	0	2 Jalan Perda Selatan, Bukit Mertajam, 14000	+60178133730
 EKSA Politeknik Seberang Perai	37177	50114	56	0	0	Politeknik seberang Perai, Permatang Pauh, 13500	+6045383322
 Earth Foods Fertilizer	28148	31859	131	53	0	11, Lorong Kelasah 2, Seberang Jaya, 13700	+6043974888
@@ -6473,7 +6473,7 @@ Metro Vending Sdn. Bhd.	21128	47504	262	52	0	No 2401, Mukim 6, Kubang Menerong, 
 Mettaseed Sunny Holistic Education Kindergarten	51996	64458	6	52	0	1 Lorong Gemilang Jaya 2, Bukit Mertajam, 14000	+601126283568
 Mobile Outlet	21800	47773	53	52	0	No G104, Megamall Pinang Shopping Complex, 2828, Jln Baru, Perai, 13600	+60195418888
 Muhibah Livestock Sdn Bhd	13994	4152	360	52	0	7055, Jalan Ong Yi How, Butterworth, 13400	+60134668869
-Muliani Leeya Takaful Advisor	20645	32240	239	52	0	Vanda Business Park, 723 Jalan Sungai Dua, Gelugor, 11700	+60123757899
+Muliani Leeya Takaful Advisor	20645	32240	239	0	0	Vanda Business Park, 723 Jalan Sungai Dua, Gelugor, 11700	+60123757899
 NU Perfect Route	13681	4981	224	52	0	22-Tingkat 1 Lorong Teras Jaya 2 Kawasan Perindustrian Ringgan, Jalan Ong Yi How, Butterworth, 13400	+60174810677
 Nan Barber Shop	57679	63171	110	52	0	Gerai A, 8, Lorong Tembikai 2, Bukit Mertajam, 14000	+60143996570
 Nii Sweet Collections	21640	47853	239	52	0	Megamall Penang, 2828, Jln Baru, Perai, 13600	+60174888751
@@ -6484,7 +6484,7 @@ OSK Harbour Place Sales Gallery @ Butterworth	1257	31817	77	52	0	Lot 2449 & 2450
 One Gajetto Enterprise	54966	54621	45	52	0	NO433 (GROUND FLOOR), Bukit Mertajam, 14000	+60174170859
 Paradigm Event & Mice Sdn. Bhd.	13369	7250	72	52	0	7471, Jalan Tanjung Indah, Butterworth, 13400	+60125288456
 Penaga Sama Jiwa Sdn. Bhd.	12151	36003	72	52	0	4, Jalan Kikik, Perai, 13600	+6043991311
-Penang 96 Turbo Rebuild & Upgrade	28631	23520	6	52	0	6 Jalan Cenderawasih 2, Nibong Tebal, 14300	+60179677074
+Penang 96 Turbo Rebuild & Upgrade	28631	23520	6	0	0	6 Jalan Cenderawasih 2, Nibong Tebal, 14300	+60179677074
 Penang Holiao 槟城好料	54186	51743	6	52	0	68 Bandar Perda, Bukit Mertajam, 14000	+60125191002
 Perabot Pak Global Enterprise	53726	54465	241	52	0	513, Lorong Perda Timur 1, Bukit Mertajam, 14000	+60172295073
 Pharmacy @ Klinik Kesihatan Seberang Jaya	20639	35107	188	0	0	Seberang Jaya	

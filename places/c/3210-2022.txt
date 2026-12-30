@@ -12,15 +12,15 @@ KFC	64768	2207	32	99	1	Lot No G14 & G15, Utama, 1, Jalan Inang 3, Paya Rumput, 7
 KFC	40971	47254	32	99	1	G &1st Floor, No. 24, Jalan Nirwana 2, Bukit Rambai, 76400	+6063153029
 Klinik Asy-Syuraa	21890	24639	669	99	1	Jalan Seri Buana 3, Tangga Batu, 76400	+60182899060
 Klinik Kesihatan Tanjong Kling	21606	31206	34	99	1	Kg Gelam, Tangga Batu, 76400	+6063511333
-Kopi K Cafe	47394	45300	10	99	1	Lot 18423 Jalan Muhibbah 5 Taman Muhibbah, Bukit Rambai, 75200	+60138510308
+Kopi K Cafe	47394	45300	10	99	0	Lot 18423 Jalan Muhibbah 5 Taman Muhibbah, Bukit Rambai, 75200	+60138510308
 Masjid Tun Mohd Khalil Yaakub	53242	15032	36	99	1	9, Jalan Tanjung Minyak, 75250	
 McDonald's Bandar Utama Cheng	64523	2933	203	99	0	Utama MV, 75, Jalan Inang, Paya Rumput, 76450	+6063323587
-Melantak Steak Hub	49743	49884	76	99	1	208, Jln Klebang Kecil, Klebang Besar, 75200	+60122270216
+Melantak Steak Hub	49743	49884	76	99	0	208, Jln Klebang Kecil, Klebang Besar, 75200	+60122270216
 Mix and Grilled Cafe	50836	51090	2	99	1	55, Jln KU 2, Klebang Besar, 75200	+60176210136
 Oriental Melaka Straits Medical Centre	63475	57424	275	99	0	Pusat Perubatan, Klebang Kechil, 75200	+6063158888
 Puteri Bay Hotel Melaka	14722	41117	1	99	1	Pantai Puteri, Mukim, Tanjung Kling, 76400	+6063535555
 Puteri Qashrina Chalet Merchandise Shop	12652	36930	1	99	0	Malaysia Federal Rte 141, Tanjung Kling, 76400	+60173061116
-Rekta Habitat	61810	35986	70	99	1	Jln Pulau Gadong, Melaka, 75200	+60105518058
+Rekta Habitat	61810	35986	70	99	0	Jln Pulau Gadong, Melaka, 75200	+60105518058
 Shell	4511	2510	41	99	0	Km 19 Sg Udang, Sungai Udang, 76300	+6063517004
 Shell	52417	49436	41	99	0	5695 C Klebang Besar, 75200	+6063155777
 Balai Polis Batang Tiga	43531	47739	48	98	1	Exit Jalan Klebang Besar, Bukit Rambai, 75250	+6063152222
@@ -39,7 +39,7 @@ Masjid Al-Rahmah	29997	25280	36	98	1	Jalan Teruna 4, Bukit Rambai, 75250
 Restoran Oyster Dae Dee	56302	49403	44	98	1	Jalan Pulau Gadong, Klebang Besar, 75250	+60102324300
 SK Pantai Kundor	7184	24061	40	98	1	Tangga Batu, 76400	+6063510323
 SK Taman Bukit Rambai	31488	19928	40	98	1	Jalan Tangga, Bukit Rambai, 75260	+6063517211
-SK Tanjung Minyak 2	48264	12777	50	98	1	2 Jalan TMU 10, Tanjung Minyak, 75400	+6063367970
+SK Tanjung Minyak 2	48264	12777	50	98	0	2 Jalan TMU 10, Tanjung Minyak, 75400	+6063367970
 Spring Corner Restaurant	31414	47019	2	98	1	spring corner, 9214, Tanjung Kling, 76400	+6063155994
 Straits Mansion Melaka Beach Club	27995	48095	5	98	1	Lot 2251, Jalan Tanjung Kling, 76400	+60183109946
 Surau Al Faizin Taman Cheng Setia Melaka	57457	2483	90	98	1	Jalan CS 8, Taman Cheng Setia, Paya Rumput, 76450	
@@ -48,7 +48,7 @@ Taman Peruna	1377	6380	64	98	0	7, Jalan Wira Utama, Sungai Udang	+604110005000
 U.n.i Klinik Pulau Gadong	58396	42143	188	98	1	3, Jalan SPG, 2, Jalan Pulau Gadong, Melaka, 75200	+60183544550
 九二八咖啡店	65268	10724	10	98	1	1-1/1,jalan cheng perdana 1/21a taman cheng perdana, Paya Rumput, 75250	+60133305384
 走·Kampung屋	62543	24239	147	98	1	No. 7238-C, Jalan Gaong Piring, Batu 5, Cheng, Bertam, 75250 Melaka.	+601110812665
-Ailin Retirement Home	46791	48251	314	97	1	5313 Taman Tay Boon Seng, Klebang Besar, 75200	
+Ailin Retirement Home	46791	48251	314	97	0	5313 Taman Tay Boon Seng, Klebang Besar, 75200	
 Aisy Asyura Resources	2884	1111	222	97	1	10 & 10-1, Jalan Psu 7, Sungai Udang, 76300	+601116515050
 Al customz	56143	13673	87	97	1	1165 jalan sungai air hitam, Tanjung Minyak, 75250	+60129730102
 Al-Majeed Quran Centre	40715	47087	433	97	1	36 Jalan Nirwana 2, Bukit Rambai, 75260	+60176596107
@@ -76,7 +76,7 @@ Secret Recipe	64739	2525	2	97	1	Jalan Inang 3 G8 & G9, Tesco Melaka Cheng 1, Pay
 Smk Bukit Rambai	32784	19310	102	97	1	Jalan Bukit Rambai, 75250	+6063517977
 Subway	64904	2597	170	97	1	1, Jalan Inang 3, G07, Taman Paya Rumput Utama, 75460	+6063355388
 Tangga Batu Laundry	21139	24568	100	97	1	29, Jalan Sri Buana 2, Tangga Batu, 76400	+60172688221
-Warung Matahari	46120	48426	2	97	1	35, Jln Klebang Kecil, Bukit Rambai, 75200	+60197497915
+Warung Matahari	46120	48426	2	97	0	35, Jln Klebang Kecil, Bukit Rambai, 75200	+60197497915
 Yong Tau Foo Umar And Maznah	41318	15246	2	97	1	61, JALAN RAMBAI JAYA 2 , TAMAN RAMBAI JAYA, Tanjung Minyak, 75250	+60176386310
 马六甲 玉虛宮 Geok Hu Keng	65501	56845	257	97	1	2½, Klebang Kechil, 75200	+60196657972
 7-Eleven	64620	2963	31	96	0	1 Taman Paya Rumput Perdana No 58, 76450	
@@ -86,11 +86,11 @@ Aroma klasik	50710	51009	44	96	1	Aroma klasik, 27, Jln KU 2, Klebang Besar, 7500
 Asam Pedas Al-Fateh	26800	47024	16	96	1	No 1, Medan Selera, Tanjung Kling, 76400	+60136206209
 Balai Polis Tanjung Minyak	51672	14329	48	96	1	Jalan Utama, Tanjung Minyak, 75260	+6063353222
 Barberista Barbershop	64284	6162	110	96	1	21A No, 19, Jalan Cheng Perdana 1, Paya Rumput, 75250	+601115292525
-Butik Anakku (Klebang)	40851	47263	386	96	1	No.31 JALAN KU2, TAMAN KLEBANG UTAMA, KLEBANG BESAR, 75200	+6062886811
-Elders Home Care Centre	46091	47117	314	96	1	5219, Jalan Taman Muhibbah, Bukit Rambai, 75200	+60179881948
+Butik Anakku (Klebang)	40851	47263	386	96	0	No.31 JALAN KU2, TAMAN KLEBANG UTAMA, KLEBANG BESAR, 75200	+6062886811
+Elders Home Care Centre	46091	47117	314	96	0	5219, Jalan Taman Muhibbah, Bukit Rambai, 75200	+60179881948
 Impressive Wood	37791	2709	129	96	1	1 Jalan PBR 33, Tanjung Minyak, 75400	+60162204995
 Jendela Spa	61229	666	23	96	1	26, Jalan PE 35, Paya Rumput, 76450	+60167782562
-Julajuli Homestay Melaka	63846	32960	1	96	1	Meta Gadong,Taman Bertam  Perdana, 75200	+60192767471
+Julajuli Homestay Melaka	63846	32960	1	96	0	Meta Gadong,Taman Bertam  Perdana, 75200	+60192767471
 Kanseng 康生中醫	64744	3403	181	96	1	67 Jalan Inang 4, Paya Rumput, 76450	+6063356731
 Kedai Belacan Cincaluk Seri Murni	38417	46855	13	96	1	41, Jln Klebang Kecil, Bukit Rambai, 76400	+60108794110
 Klinik Al' Azhim Klebang	40720	47139	34	96	1	No 36, Jalan Nirwana 2, Taman Nirwana, Bukit Rambai, 76400	+6063153707
@@ -102,14 +102,14 @@ Meng Tyre and Auto Service Center	61741	887	150	96	1	No.2, Jalan PE 35, Paya Rum
 Michelle Soo Authentic Nyonya Chang	46481	28309	147	96	0	492-2 Batu 6 3/4, Bukit Rambai, Jalan Batang Tiga, 75250	+60176995750
 Milo Kepal Viral	23022	44726	2	96	1	Ais kepal milo, Jalan Kampung Bukit Gedung, Tanjung Kling, 76400	+60147240493
 Nyonya Delight Homestyle Cooked Food	39497	46993	2	96	0	2199-C, KM8, Jalan Batang Tiga, Bukit Rambai, 76400	+60163659775
-Orchard Villa	55415	35130	80	96	1	Jalan Kampung Setulang Daeng, Klebang Besar, 75200	+60126045194
+Orchard Villa	55415	35130	80	96	0	Jalan Kampung Setulang Daeng, Klebang Besar, 75200	+60126045194
 Oriental Nilam College of Nursing and Health Sciences	64883	58417	892	96	0	Pusat Perubatan, Bandaraya Melaka, 75200	+6063340008
 PETRONAS Taman Rambai Utama	46626	15902	41	96	0	Lot PT 4033, HS(M) 1201, Mukim, Tanjung Minyak, 75250	+60122552735
 Petronas Penapisan Melaka Sdn. Bhd.	5512	6736	233	96	1	Bangunan Pentadbiran Persiaran Penapisan, Sungai Udang, 76300	
 Pusat Pengajian Al-Quran	21981	24600	52	96	1	Tangga Batu, 76400	+60164123605
 Restaurant Xi Lin Men 喜临门茶餐室	64881	56963	11	96	1	5060, Jalan Jed 1, Klebang Kechil, 75200	+60166124525
 Restoran Cheng Maju	62998	14498	2	96	1	7217c, Jalan Tanjung Minyak, Cheng, 75250	+60136202377
-Riviera Bay	27585	48136	1	96	1	Tanjung Klimg, Tanjung Kling, 75400	+60136130016
+Riviera Bay	27585	48136	1	96	0	Tanjung Klimg, Tanjung Kling, 75400	+60136130016
 Sekolah Rendah Islam Annuriah Addiniah	7543	4930	50	96	1	Sekolah rendah islam annuriah addiniah, Sungai Udang, 76300	+601133589923
 TEKO Delights Klebang	49646	50058	2	96	1	Klebang Besar, 76400	+60133614870
 Taman cheng setia	55671	2372	64	96	0	24, Jalan Cs 3, Paya Rumput, 76450	+6063173236
@@ -124,9 +124,9 @@ Cheng Ho Jiak Food Court	63601	2842	147	95	0	Lot 310, Jalan Bertam Jaya 2, Paya 
 EOE Art Centre	65040	3306	535	95	1	Utama, 55-1, Jalan Inang 4, Paya Rumput, 76450	+60122722071
 Evo Optometry	58260	16053	258	95	1	36, Jln Cheng Indah 8, 75260	+6063357188
 Family Store Klebang	41443	47360	13	95	1	Jalan Nirwana 2, Bukit Rambai, 76400	+6063155161
-H&H 2	64421	35695	1	95	1	51 Jalan GP 5, Bertam, 75200	+60126399105
+H&H 2	64421	35695	1	0	0	51 Jalan GP 5, Bertam, 75200	+60126399105
 Institut Koreksional Malaysia, Tg Kling, Melaka	21845	50132	133	95	1	Jalan pekan tanjung 2, Tanjung Kling	
-Keria Hj. Daud	48742	49064	74	95	1	Jln Klebang Kecil, Bukit Rambai, 75200	+60126997327
+Keria Hj. Daud	48742	49064	74	95	0	Jln Klebang Kecil, Bukit Rambai, 75200	+60126997327
 Klinik Impian	50324	21447	188	95	1	RIA, 2, Jalan TMR 1, Tanjung Minyak, 75260	+601133005054
 Klinik Liysha	42933	18984	188	95	1	55 Jalan Rambai Jaya 21, Bukit Rambai, 75260	+60103877101
 Lozira Collection	4129	1819	239	95	1	No. 15, Jalan PSU 2, Sungai Udang, 76300	+60108694023
@@ -145,25 +145,25 @@ Star Life Pharma	63442	56835	181	95	1	Pusat Perubatan, Straits Medical Centre, O
 Tadika Gadong Perdana	63539	34778	106	95	1	No 2, Jalan GP 7, Jalan Pulau Gadong, Bertam, 75250	+60196677661
 Taman Bukit Rambai, Melaka	31078	25116	64	95	0	Bukit Rambai	+601115041640
 US Pizza - Cheng	64796	6392	47	95	1	14, Jalan Cheng Baru 1, Paya Rumput, 75250	+6063122235
-YST Tyre and Auto Service	62566	35507	87	95	1	28, Jalan GP 1, Melaka, 75200	+6063329606
+YST Tyre and Auto Service	62566	35507	87	0	0	28, Jalan GP 1, Melaka, 75200	+6063329606
 Zahra's Nasi Arab	51473	18241	2	95	1	No.5, Jalan STM 1, Tanjung Minyak, 75250	+60189728313
 Asam Pedas Claypot Klebang	46187	48450	16	94	1	76400 35, Jalan Klebang Besar/Klebang Kecil 4 Medan niaga mbmb jln pantai klebang klebang besar, 35, Jln Klebang Kecil, Bukit Rambai, 75200	+60172651499
 Asam Pedas Pokok Ketapang	12492	37283	2	94	1	2145-2 km 13.5 pantai rombang, Tanjung Kling, 76400	+601127073656
 BR Auto Garage	22169	25006	150	94	1	21, Jalan Seri Buana 4, Tangga Batu, 76400	+60126969060
 BUMBU & BUTTER CAFE Tjg Minyak	50568	18249	2	94	1	46, Jln TMS 8, Tanjung Minyak, 75250	+601136523476
 Black Shop Barber Klebang	50051	50537	110	94	1	17 jalan ku 2 taman klebang utama, Klebang Besar, 75200	+6062886691
-Butik Anakku (Klebang)	36192	46431	386	94	1	No.31 JALAN KU2, TAMAN KLEBANG UTAMA, KLEBANG BESAR, 75200	+6062886811
+Butik Anakku (Klebang)	36192	46431	386	94	0	No.31 JALAN KU2, TAMAN KLEBANG UTAMA, KLEBANG BESAR, 75200	+6062886811
 Evo Optometry	61047	15223	258	94	1	36 Jalan Cheng Jaya 7, 75260	+60122528988
 GL Bakery Ingredients Supplies - sungai udang	3794	1567	68	94	0	NO. 32, JALAN PSU 5, PLAZA SUNGAI UDANG, 76300	+60193388590
 Grandhome Development	65399	10679	243	94	1	No. 2-1, Tingkat 2, Jalan Cheng Perdana 1/1A, 75260	+6063123322
-Homestay D'Klebang Bandar Melaka	49379	46537	70	94	1	45 Jalan Meranti 3, Klebang Besar, 75200	+60126999021
+Homestay D'Klebang Bandar Melaka	49379	46537	70	0	0	45 Jalan Meranti 3, Klebang Besar, 75200	+60126999021
 Kilang Beras Hon Li (m) S/B	39372	14005	109	94	1	Lot 5500, jln pbr 41, Bukit Rambai	
 Klinik Kesihatan Cheng	64187	7480	188	94	0	Paya Rumput, 75250	+6063123333
 Klinik Kesihatan Klebang Besar	58379	51572	35	94	1	Jalan Klebang Besar, 75200	+6063154144
 Masjid Al-Hilal Pantai Rombang	11969	35879	36	94	0	Pantai Rombang, Tanjung Kling, 76400	
 Masjid Ar Rabbani Tangga Batu Pekan	19791	25277	90	94	0	Masjid Tangga Batu Pekan, 2 Jalan Tangga, 76400	+60132896486
 Oxxka Tyre	47729	34584	104	94	1	13, Jalan Rt 5, Taman, Jalan RT 1, Bukit Rambai, 75260	+60138476692
-Pantai Klebang	47439	50777	22	94	1	Unnamed Road, 75200, Klebang Besar	
+Pantai Klebang	47439	50777	22	94	0	Unnamed Road, 75200, Klebang Besar	
 Pasar Malam Sungai Udang	3606	2281	252	94	1	Bandar Sungai Udang, Bukit Rambai, 76300	
 Rockstar Tint and Sticker Shop	50227	21092	124	94	1	14, Jalan TMR 1, Tanjung Minyak, 75260	+60172796150
 Ruby Gallery Guesthouse	56075	51225	17	94	1	6031, Jalan Bayu, Klebang Besar, 75200	+60173011031
@@ -172,7 +172,7 @@ Surau Al-Islah	63100	4894	36	94	1	Paya Rumput, 76450
 Tai Auto Accessories & Air Cond Service	51421	17610	135	94	1	12, Jalan Tmj 5, Tanjung Minyak, 75260	+60166681618
 Taman Cheng Perdana	63675	10763	64	94	0	taman cheng perdana	
 Taman Rambai Tengah	48031	34902	27	94	1	Jalan RT 1, Bukit Rambai, 75260	
-The Kembali Luxury Villa	50329	48824	80	94	1	7603, Lorong Mawar 1, Klebang Besar, 75200	+60126318668
+The Kembali Luxury Villa	50329	48824	80	0	0	7603, Lorong Mawar 1, Klebang Besar, 75200	+60126318668
 The Next Chapter	61832	54502	28	94	1	G7, GS Condo Ruby Shoplots, Block Vanda, Klebang Kechil, 75200	+60126017008
 Yong Tau Foo Gelombang Biru	65337	30352	20	94	1	33, Jln Bertam Perdana 9, 75250	+60174960640
 小妹乡村鸳鸯烧鱼 PG Village Ikan Bakar	55705	36827	95	94	1	29-4(Lorong4) Jln Setulang Daeng Pulau Gadong 75250 Melaka, Klebang Besar	+601111202522
@@ -182,7 +182,7 @@ Axis Eyewar Group Sdn Bhd	4062	2089	327	93	1	No. 37, Jalan PSU 2, Plaza Sungai U
 BONDA Playschool & Preschool Tanjung Minyak	58937	16347	106	93	1	1 Jalan Cheng Indah 1, 75260	+601135221124
 Black Queinz Kitchen	50824	51050	2	93	1	51, Jln KU 2, Klebang Besar, 75200	+60196637664
 Bong Motors	39901	16252	268	93	1	1, Jalan Rambai Jaya 2, Tanjung Minyak, 75250	+60149422660
-Cuckoo Klebang	52570	47437	430	93	1	27-4 Cuckoo Klebang Agent, Klebang Besar, 75300	+60123455285
+Cuckoo Klebang	52570	47437	430	93	0	27-4 Cuckoo Klebang Agent, Klebang Besar, 75300	+60123455285
 GQ Agro Farm	56820	25036	298	93	1	Solok Air Hitam马来西亚 Melaka, Bukit Rambai, 75260	+60166279158
 Jena's Nyonya Taste	65172	8008	11	93	1	2, Jalan Cheng Baru 1, 75250	+60126800926
 Kafe Pondok Santapan Melaka	51137	18809	28	93	1	31, Jalan STM 1, Tanjung Minyak, 75260	+60169348101
@@ -200,17 +200,17 @@ Masjid Bilal Bin Rabah (Masjid Tanjung Kling)	24917	47041	36	93	1	Kampung Tanjun
 New Best Packaging	47286	16632	3	93	1	74 Jalan Lesung Batu Jaya 4, Melaka Pindah, 78000	+60196221717
 Nurhomestay Melaka	64067	45490	1	93	1	4 Jalan Pokok Mangga 25, Melaka, 75200	+60126944086
 Nurul Huda	12498	23641	135	93	0	KEDAI KEREPEK KAK NURUL,BATU 10 1/2, KAMPUNG PAYA RUMPUT JAYA, 76300	
-Otai Barbershop	49982	49718	110	93	1	Jln Klebang Kecil, Klebang Besar, 75200	+60176558482
+Otai Barbershop	49982	49718	110	93	0	Jln Klebang Kecil, Klebang Besar, 75200	+60176558482
 Pantai Puteri, Tanjung Keling, Melaka.	14711	40634	22	93	1	Tanjung Kling	+60172304736
 Petron Tanjung Keling	14114	24126	41	93	1	Km 12, Bukit Darat, Melaka, 76400	+6063518037
 SJC Cafe and Bakery	31027	23422	10	93	1	Jalan Perawan 2, Bukit Rambai, 75260	+60143320234
 SSA Photocopy Centre	41323	15146	222	93	1	Jalan Rambai Jaya 2, Tanjung Minyak, 75250	+601110638093
 Sekolah Kebangsaan Lereh	30670	47311	40	93	0	Sekolah Kebangsaan Lereh, Tanjung Kling, 76400	+6063154264
-Shalom Care Center	46910	45796	45	93	1	5196 Jalan Muhibbah 6, Klebang Besar, 75200	+60122651254
-Surau Pengkalan Perigi	16076	43565	36	93	1	Jalan Pantai Puteri/Pengkalan, Tangga Batu, 75400	
+Shalom Care Center	46910	45796	45	0	0	5196 Jalan Muhibbah 6, Klebang Besar, 75200	+60122651254
+Surau Pengkalan Perigi	16076	43565	36	93	0	Jalan Pantai Puteri/Pengkalan, Tangga Batu, 75400	
 Tadika Victoria Montessori	59551	53365	106	93	1	C5908, Jalan Gembira Klebang Besar, Klebang Kechil, 75200	+601157691516
 Taman Cheng Setia	57758	2579	77	93	0	Paya Rumput	+6063173236
-Teja Alif Steakhouse	44168	47019	2	93	1	6A, no 16, 16-1, Jalan Pantai Emas, Klebang Besar, 75200	+60126525476
+Teja Alif Steakhouse	44168	47019	2	93	0	6A, no 16, 16-1, Jalan Pantai Emas, Klebang Besar, 75200	+60126525476
 The Titan Barbershop	64608	5647	110	93	1	No 8, Jalan CB 1, Paya Rumput, 75260	+60106632976
 Tranquility Spa & Wellness	53009	50654	23	93	0	Level 7, Birkin International Hotel, LOT 12191, KAWASAN BANDAR XLV, 75200 Melaka, Klebang Besar	+60123793945
 Yong Tau Foo Pantai Puteri	14677	40370	16	93	1	Gerai No.1 Medan Selera Pantai Rombang, Tanjung Kling, 76400	+60175541877
@@ -241,7 +241,7 @@ Taman Klebang Jaya	63152	52253	77	92	1	Taman klebang jaya, Klebang Kechil, 75200
 Terminal Minyak Melaka (PETRONAS)	6092	26055	72	92	1	Jalan Tangga Batu/Pantai Kundu, 76400	
 Tesco Melaka Cheng | Malacca City	64944	2336	92	92	1	No 1 Jalan Inang 3 Taman Paya Rumput Utama, 75460	+60177593474
 Al Farisi Residence	48497	18223	1	91	1	15 Jalan RU 4, Tanjung Minyak, 75260	+60196945953
-Arriana Homestay	49339	46601	70	91	1	47, Jalan Meranti 3, Klebang Besar, 75200	+60136935138
+Arriana Homestay	49339	46601	70	0	0	47, Jalan Meranti 3, Klebang Besar, 75200	+60136935138
 CIMB Bank	65484	11196	178	91	0	Taman Perdana, 2-C, Lorong 1 Jalan Cheng Perdana 1/32a, 75250	+6063125343
 Dominant Energy Sdn Bhd	35549	6683	45	91	1	Tanjung Minyak	
 Dsr Grooming Autospa & Detailer	65371	8821	274	91	1	80 Jalan CB 1, Cheng, 75250	+60193336873
@@ -284,13 +284,13 @@ Msr bundle	31249	19731	223	90	1	Bukit Rambai, 75260	+60122420906
 Restoran Nasi Lemak Western	52713	52457	2	90	1	139, Jln KU 2, Klebang Besar, 75200	+60129844372
 Restoran Sri Muda	44367	15248	2	90	1	Tanjung Minyak, 75260	+60122761765
 SJK Ting Hwa	62964	32125	40	90	0	Jln Pulau Gadong, Bertam, 75260	+6063351432
-Sekolah Menengah Kebangsaan Klebang Besar	44930	44402	50	90	1	Klebang Besar, Bukit Rambai, 75200	+6063151014
+Sekolah Menengah Kebangsaan Klebang Besar	44930	44402	50	90	0	Klebang Besar, Bukit Rambai, 75200	+6063151014
 Sk Kg Gelam, Melaka	21060	31224	50	90	1	Tangga Batu	
 Soon Ann Car Auto and Accessories	51939	17413	124	90	1	Jalan Tm 2, Tanjung Minyak, 75250	+60129817107
 Surau Al Amin Taman Rambai Utama	48128	18934	36	90	1	Taman Rambai Utama, Tanjung Minyak	
 Surau An Nur	49209	20036	36	90	1	Tanjung Minyak, 75260	
 Surau Nurul Ehsan	54579	20528	36	90	1	Jalan Tanjung Minyak 16, 75260	
-Taman Seri Tanjong,Tg Kling Melaka	20906	33302	64	90	0	28 Jalan Seri Tanjung 2, Tanjung Kling, 75400	
+Taman Seri Tanjong,Tg Kling Melaka	20906	33302	64	0	0	28 Jalan Seri Tanjung 2, Tanjung Kling, 75400	
 Taman Tanjong Minyak Perdana	43411	978	64	90	0	Tanjung Minyak	
 Tanjung Keling Beach	7788	28518	22	90	1	Jalan Pantai Kundur/Pantai Rom, Tangga Batu, 76400	
 Top Capital Trading	65512	2955	307	90	1	37 Jalan Inang 3, Paya Rumput, 76450	+60105056799
@@ -323,7 +323,7 @@ Straits View Lodge	9943	32014	1	89	1	Batu 8, Pantai Puteri, Tangga Batu, 76400	+
 Tadika Jaim Al Ikhwan	62133	11668	106	89	1	1, Jalan Cheng Jaya 5, 75260	
 Taman Cheng Indah	58510	16321	77	89	1	1 Jalan Cheng Indah 1, 75260	
 Taman Peruna	4653	4932	64	89	0	7, jalan Wira 5, Sungai Udang, 76300	+604110005000
-顺興茶餐室	62736	35212	44	89	1	40 Jalan GP 1, Bertam, 75200	
+顺興茶餐室	62736	35212	44	0	0	40 Jalan GP 1, Bertam, 75200	
 Abang Adik Service Suite	58885	52954	1	88	1	5919C, Jalan Klebang Besar, Klebang Besar, Klebang Kechil, 75250	+60136464777
 Anas Seafood	28535	46816	44	88	1	Kampung Lereh, Tanjung Kling, 76400	+60166361735
 Bintang Coffee 德隆咖啡	54903	19693	10	88	1	16 Jalan TM 13, Tanjung Minyak, 75260	+60173120533
@@ -337,8 +337,8 @@ KMS Industries Supply	39037	576	71	88	1	8, Jalan Industri TMP 5, Tanjung Minyak,
 Kafe Dua Lima Sembilan	30839	19844	16	88	1	Jalan Tangga Batu, Bukit Rambai, 76400	+60179776265
 Kamogawa Yakiniku Restaurant	63692	2521	164	88	1	lot 310, 2, Jalan Bertam Jaya 2, Paya Rumput, 76450	+60178799854
 Kedai Makan Nasir Sarip	60171	1045	121	88	1	Jalan Bertam Jaya 2, Paya Rumput, 76450	+60178834843
-Klinik & Surgeri Haqira - Melaka	60404	1809	34	88	1	10, Jalan Industri TMP 2,  Perindustrian Tanjung Minyak, Perdana, Paya Rumput, 75460	+60175271710
-Klinik Prima Bertam Perdana Melaka	63903	32713	88	88	1	No. 56, Jalan BP 1 Taman Bertam Perdana, 75200	+6063350669
+Klinik & Surgeri Haqira - Melaka	60404	1809	34	0	0	10, Jalan Industri TMP 2,  Perindustrian Tanjung Minyak, Perdana, Paya Rumput, 75460	+60175271710
+Klinik Prima Bertam Perdana Melaka	63903	32713	88	0	0	No. 56, Jalan BP 1 Taman Bertam Perdana, 75200	+6063350669
 Lagenda Condominium	60291	54267	6	88	0	Jalan Klebang, Klebang Kechil, 75200	+60102435396
 Little Green Land Cafe	44094	46601	28	88	1	30, Jalan Pantai Emas 1, Bukit Rambai, 75200	+60126391240
 Masjid Klebang Besar	52639	48690	36	88	1	Melaka, Klebang Besar	
@@ -346,16 +346,16 @@ Montfort Youth Centre	29718	9310	540	88	1	Kampung Baru Ayer Salak, Bukit Rambai,
 O' Jun	64944	6926	111	88	1	34, Jalan Cheng Baru 1, Paya Rumput, 75250	+6063121329
 One Automax	65240	30482	87	88	1	31, Jalan Bertam Perdana 10, Taman Bertam Perdana Melacca Mall, 75260	+60126810099
 PD Kg. Batang Tiga, Bukit Rambai, Melaka	44123	41453	137	88	1	KM 8, Jalan Bukit Rambai, Kampung Batang Tiga Timur, 75250	+6063155204
-Pantai Emas Laundry Dobi	44265	47085	100	88	1	6A, 18, Jalan Pantai Emas, Bukit Rambai, 75200	+60133809280
+Pantai Emas Laundry Dobi	44265	47085	100	88	0	6A, 18, Jalan Pantai Emas, Bukit Rambai, 75200	+60133809280
 Restoran Deko Rasa Thai and Melayu	57156	46553	3	88	1	Klebang Besar, 75200	+60102512694
 Sunday Ice Cafe 星期日茶冰室	56183	50847	28	88	1	5795-2,Jalan Pulau Gadong, Klebang Besar	
 Surau As Syakirin	49476	14985	36	88	1	4, Jalan Tmj 18, Tanjung Minyak, 75250	
 Surau At Takwa Taman Bukit Rambai Seksyen 2	31624	18864	36	88	1	Bukit Rambai	
-Warong kak ainon	46193	48414	44	88	1	Klebang Kecil, 35, Jln Klebang Kecil, Bukit Rambai, 75200	+601123289058
+Warong kak ainon	46193	48414	44	88	0	Klebang Kecil, 35, Jln Klebang Kecil, Bukit Rambai, 75200	+601123289058
 Wilson Chicken Rice Pandan Malim	59556	42640	11	88	1	4 Jalan PGJ 4, Melaka, 75200	
 星明发美食坊	64865	11175	2	88	1	26, Jalan CP 2, Cheng, 75250	+60166763936
 马六甲双溪于浪华文小学 S.J.K.(C)Sungai Udang,Malacca	4687	1824	40	88	0	SJKC Sungai Udang 双溪于浪华文小学, 76300	+6063512205
-Ah Sen Motor	51791	49480	134	87	1	Lot 331, Jln Klebang Kecil, Klebang Besar, 75200	+60122646290
+Ah Sen Motor	51791	49480	134	87	0	Lot 331, Jln Klebang Kecil, Klebang Besar, 75200	+60122646290
 Ai - CHA Klebang Utamaa	50665	51029	10	87	1	45, Jln KU 2, Klebang Besar, 75200	+60166735340
 Aoya Premium Villa	57161	4227	1	87	1	31, Jalan CS 14, Paya Rumput, 76450	+60164339314
 Balai Bomba Dan Penyelamat Tangga Batu	28547	20875	326	87	1	Jalan Tangga Batu, Taman Bukit Rambai, 75250 Melaka	+6063517994
@@ -383,7 +383,7 @@ Winco Precision Engineering	36169	5017	136	87	1	No, 4, Jalan TP 4, Tanjung Minya
 Yusri Air Conditioner	50192	21146	150	87	1	75260, Jalan TMR 1, Tanjung Minyak, 75200	+60169968493
 Z & Y Station	59471	15597	28	87	1	Z&Y STATION, Melaka, 75260	+601116971279
 A Sports Arena	56832	50689	458	86	1	Jln Klebang Kecil, Klebang Besar, 75200	+6063366099
-Air Balang Abang Khairul	48748	49532	74	86	1	P4 Kabin @ Klebang Besar, 75200	+601127565244
+Air Balang Abang Khairul	48748	49532	74	86	0	P4 Kabin @ Klebang Besar, 75200	+601127565244
 Ayu Muslimah Spa and Salon	51524	17414	96	86	1	4, Jalan Tmj 5, Tanjung Minyak, 75250	+60173106612
 Boss Angeline	63328	14591	274	86	1	10 Jalan TBC 12A, Cheng, 75250	+60133056363
 Dian Homestay	63328	38027	1	86	1	29 Jalan GB 3, Melaka, 75200	+601170767404
@@ -392,7 +392,7 @@ Eco-Shop Tanjung Minyak	57878	15967	31	86	0	Cheng, 75260
 Eye to Eye Cheng	65291	2842	327	86	1	43, Jalan Inang 3, Paya Rumput, 76450	+60182038001
 Gerai Lek Lu Corner	29422	24857	74	86	1	Jalan Teruna 1, Bukit Rambai, 75260	+60105365562
 Homestay Cottage Malacca	64352	52532	70	86	1	8, Jalan Klebang Jaya 1, Klebang Kechil, 75200	+60136549115
-Kafe Nelayan Ikan Bakar dan Seafood	7788	28961	2	86	1	8676 Jalan Pantai Belimbing, 76100	+60109165384
+Kafe Nelayan Ikan Bakar dan Seafood	7788	28961	2	86	0	8676 Jalan Pantai Belimbing, 76100	+60109165384
 Kiosk Hentian Bas Pantai Puteri	12424	36896	28	86	1	Malaysia Federal Rte 141, Tanjung Kling, 76400	+60138781082
 Klebang Beach Resort Melaka	36471	46639	1	86	1	92-1,KM9,Batang Tiga, Tanjung Kling, Malacca, Bukit Rambai, 76400	+6063155888
 Kreatif Permata Child Care Centre	64790	3403	84	86	1	65 Jalan Inang 4, Paya Rumput, 76450	+60199304578
@@ -410,7 +410,7 @@ Tadika JAIM Taman Rambai Indah	36448	16876	106	86	1	Balai Raya, Bukit Rambai, 75
 Taman Rambai Harmoni	47576	25309	64	86	0	Jalan RH 1, Bukit Rambai, 75250	
 Taman Rambai Idaman	28575	15264	64	86	0	Taman Rambai Idaman, Bukit Rambai	
 Warung Mek Joh	16509	43511	139	86	1	2183-1, Jalan Pengkalan Perigi, Tanjung Kling, 76400	+60162561960
-Warung Tuah Melaka	11633	12411	2	86	1	Batu 7½ lebuh amj  paya rumput 76450 melaka, Sungai Udang	+60183672150
+Warung Tuah Melaka	11633	12411	2	86	0	Batu 7½ lebuh amj  paya rumput 76450 melaka, Sungai Udang	+60183672150
 Ayer Salak-Sjkc St Mary	28188	11126	40	85	1	Bukit Rambai	
 Belacan Cencaluk 40 Melaka	34013	46792	74	85	0	Gerai 40, Jalan Klebang Besar, Tanjung Kling, Bukit Rambai, 76400	+601126998499
 CNI Enterprise (M) Sdn Bhd	59391	32	135	85	1	9, Jalan PE 3, Melaka, 76450	+601155546264
@@ -418,10 +418,10 @@ CT Tay Car AirCond Service	64847	56819	150	85	1	Klebang Kechil, 75200	+601662742
 Carro (Formerly known as myTukar) [Inspection Centre] - Melaka	61337	7014	49	85	1	16, Jalan TTC 38, Cheng, 75250	+60162996736
 ES World Enterprise | BOS Pages	22346	24825	509	85	1	8, Jalan Seri Buana 4, Taman Tangga Batu Perdana, 76400 Tanjong Kling Melaka	+60169500388
 Everclean Laundry Shop	3777	1425	100	85	1	No. 5, 30, Jalan Psu 1, Sungai Udang, 76300	+60126361777
-GP Daily Fresh Mart	62526	35608	13	85	1	24, Jalan GP 1, Melaka, 75200	+601126734513
+GP Daily Fresh Mart	62526	35608	13	0	0	24, Jalan GP 1, Melaka, 75200	+601126734513
 Global Executive Academy	50101	50498	554	85	1	35 (block b), Jalan Ku 2, Taman Klebang Utama, 75200 Malacca, Melaka	+6043512014
-Golden Ikan Bakar Klebang Melaka	47092	48636	95	85	1	Medan selera tun ali ,gerai no.10, Melaka, 75300	+60105331550
-Golden Ikan Bakar Klebang Melaka	51012	51288	95	85	1	Medan selera tun ali ,gerai no.10, Melaka, 75300	+60105331550
+Golden Ikan Bakar Klebang Melaka	47092	48636	95	85	0	Medan selera tun ali ,gerai no.10, Melaka, 75300	+60105331550
+Golden Ikan Bakar Klebang Melaka	51012	51288	95	85	0	Medan selera tun ali ,gerai no.10, Melaka, 75300	+60105331550
 Hexachase Packaging Sdn Bhd (Plant 2)	36130	46531	1042	85	1	5A, Jalan TTC 30, Melaka, 75260	+6063371201
 Klinik Liysha | Dermatology & Medical Clinic Melaka	45010	15593	188	85	1	No 55, Jalan Rambai Jaya 29, Taman Rambai Jaya, Bukit Rambai, 75260	+60103877101
 Laguna Lounge Melaka	54152	49663	216	85	1	Tube Hotel (Roof Top, Jln Klebang Kecil, Klebang Besar, 75200	+60143805293
@@ -447,10 +447,10 @@ Azlina House Restaurant	39099	468	16	84	1	No 6, Jalan Industri TMP 5, Tanjung Mi
 Cempaka Chalet & Homestay Melaka	15683	43111	70	84	1	Lot 617, Jalan Pengkalan Perigi, Tanjung Kling, 76400	+60176680670
 Cempaka Chalet & Homestay Melaka	18415	43800	70	84	1	Lot 617, Jalan Pengkalan Perigi, Tanjung Kling, 76400	+60176680670
 Cuckoo Sungai Udang	2241	224	430	84	1	Klinik Usrati Sungai Udang, 1 Jalan Kerambit 2, 76300	+60123455285
-D.A.D AutoMobile	60905	5181	61	84	1	Lot 403, Jalan Durian Daun Lama, Kampung Durian Daun Lama, 75400 Melaka, Batu Berendam, 75250	+60123764986
+D.A.D AutoMobile	60905	5181	61	84	0	Lot 403, Jalan Durian Daun Lama, Kampung Durian Daun Lama, 75400 Melaka, Batu Berendam, 75250	+60123764986
 Dhammacakka Buddhist Vihara (Bukit Rambai Buddhist Temple)	41414	47498	90	84	1	4583-C,(Batu 5 3/4) Bukit Rambai ,75250 Melaka, Klebang Kechil	+60126683545
 Everly Resort Hotel Malacca	27556	47750	1	84	1	10km Jalan Tanjung Kling, 76400	+6063153888
-Funfair UK	47689	53026	27	84	1	Jalan Klebang, Klebang Besar, 75200	
+Funfair UK	47689	53026	27	84	0	Jalan Klebang, Klebang Besar, 75200	
 Jeti Nelayan Sungai Lereh	34952	47509	334	84	0	Jalan Lereh, Spring Garden Sg Lereh, Tanjung Kling, 76400	
 Kafe Nelayan	44191	40482	2	84	1	jalan pantai Kundor\n, Tangga Batu, 76400	+601136772898
 Kedai Makan Haris	34833	18022	2	84	1	Medan Selera Awam Datin Fatimah, Bukit Rambai, 75250	+60126866987
@@ -468,10 +468,10 @@ Taman Desa Cheng Perdana	59500	7450	64	84	0	1, 2, JALAN CP 1, 44, TAMAN DESA, Pa
 Taman Pasir Emas klebang. 75200	47234	42902	64	84	0	Jln Pe 2, Bukit Rambai, 75200	+60103180228
 Taman Rim Mutiara	44891	26275	64	84	0	Js 841,jln rm5,taman Rim Mutiara, 77700,jasin Melaka, Bukit Rambai	
 The Baruh Glamping	10587	33462	375	84	1	Jalan, Tanjung Kling, 76400	+60193889015
-The Coco Journey	50744	42042	1	84	1	Lot 276, Mukim Klebang Besar, 75200	+601188880276
+The Coco Journey	50744	42042	1	84	0	Lot 276, Mukim Klebang Besar, 75200	+601188880276
 The Happy Cone Ice Cream Catering	63550	38071	1	84	1	Homestay Gadong Bahagia, 6 Jalan Markisa 4, Melaka, 75200	+60196865820
 Vin Team Hair Saloon	51473	18313	224	84	1	9 Jalan STM 1, Tanjung Minyak, 75260	+60166892993
-Warung Kak Ita Corner	48662	49141	2	84	1	Jln Klebang Kecil, Bukit Rambai, 75200	+601123289058
+Warung Kak Ita Corner	48662	49141	2	84	0	Jln Klebang Kecil, Bukit Rambai, 75200	+601123289058
 YHI Advanti - M Sdn.bhd.	42382	6988	340	84	0	Jalan Pbr 28, Tanjung Minyak	
 Yewgadget melaka	51279	51428	53	84	0	28 Jalan KU 6, Klebang Besar, 75200	+60172681197
 iPET Grooming House 爱宠	65205	3331	315	84	0	47 Jalan Inang 4, Paya Rumput, 76450	
@@ -489,14 +489,14 @@ Klinik komuniti Tanjung Minyak	49852	19917	34	83	1	24, Jalan Tms 1, Tanjung Miny
 Kompleks Japerun Klebang	56979	55504	133	83	1	Kompleks Japerun Klebang, Jalan Gangsa 1, Klebang Besar, 75200	+6062886336
 Kuali Kabin	48577	49480	2	83	1	2, Jln KU 2, Klebang Besar, 75200	+60145056525
 Medivest Sdn Bhd	39133	3607	72	83	1	Tanjung Minyak, 76450	+60199664088
-Pak Lan Corner	44094	46855	121	83	1	33 Jalan Pe 2, Bukit Rambai, 75200	+60176595103
-Pak Lan Corner	47007	43774	121	83	1	33 Jalan Pe 2, Bukit Rambai, 75200	+60176595103
+Pak Lan Corner	44094	46855	121	83	0	33 Jalan Pe 2, Bukit Rambai, 75200	+60176595103
+Pak Lan Corner	47007	43774	121	83	0	33 Jalan Pe 2, Bukit Rambai, 75200	+60176595103
 Pintu Kayu Melaka & Negeri 9 Wooden door	51501	18252	301	83	1	NO 6 JALAN PUSAT PERDAGANGAN BUKIT EMAS 2, Tanjung Minyak	+60196722299
 SJK Cheng	65177	15353	40	83	0	No. 1, Jalan Cheng, 75250, Cheng, Melaka, 76450	+6063358714
-SNS Hotel	50807	14895	1	83	1	9367, Jalan Padang Jambu, Bkt.Sebukor, Bukit Baru, 75150	+60142284453
+SNS Hotel	50807	14895	1	83	0	9367, Jalan Padang Jambu, Bkt.Sebukor, Bukit Baru, 75150	+60142284453
 Sekolah Kebangsaan Kampong Gelam	23233	35333	50	83	1	KM 13, Tanjong KlingMelaka, Tanjung Kling, 76400	+6063511160
 Seri Sahabat Bistro	65251	10192	2	83	1	1-15, Jalan Cheng Perdana 1/1a, 75250	+60163904570
-Surau Madrasah Addiniah	49470	49259	36	83	1	Jln Klebang Kecil, Klebang Besar, 75200	+6067524149
+Surau Madrasah Addiniah	49470	49259	36	83	0	Jln Klebang Kecil, Klebang Besar, 75200	+6067524149
 Taman Bertam Indah	48383	2593	27	83	0	3 Jalan Bertam Indah, Tanjung Minyak, 76450	
 Tanjung Minyak Coconut shake	49783	17698	2	83	1	Jalan TMJ 4 Taman Tanjung Minyak Jaya Melaka, 75260	+60176741286
 Tibarat Sdn. Bhd.	63909	1326	135	83	1	883, Jalan Bertam Ulu Persimpangan Cheng Off, 75250, Paya Rumput, 76450	+60106005588
@@ -504,14 +504,14 @@ Arena Petanque Hang Jebat	20627	31235	129	82	0	8101, Lorong Ghaffar Baba 1, Tanj
 Caltex Taman Paya Emas	29519	28514	41	82	1	1 Jalan Teruna Tampan, Bukit Rambai, 75260	+6062885775
 Champa Cuisine	51467	51488	152	82	1	jalan KU2, Klebang Besar, 75200	+60134132042
 EBSF Tackle	50540	50890	299	82	1	39-2, Jalan KU2, Taman Klebang Utama, Klebang Besar, 75200	+60175121887
-Gerai Pak Lang Laksa Penang	51615	47888	2	82	1	no319-2 jalan haji paklang kadir, kampung permatang, batu 4, Klebang Besar, 75200	+60173834450
-Golden Coast Cafeteria	43980	46713	20	82	1	JALAN PANTAI EMAS, Paya Rumput, 75200	+601155522786
+Gerai Pak Lang Laksa Penang	51615	47888	2	82	0	no319-2 jalan haji paklang kadir, kampung permatang, batu 4, Klebang Besar, 75200	+60173834450
+Golden Coast Cafeteria	43980	46713	20	82	0	JALAN PANTAI EMAS, Paya Rumput, 75200	+601155522786
 Homestay Bonda Klebang Melaka	41033	45968	1	82	1	Taman Nirwana, Batang Tiga, Bukit Rambai, 76400	+60176407660
 Jen’s Nails Beauty	65268	30511	214	82	1	29-1 10, Jln Bertam Perdana, 75250	+60166343885
 Kampung Tangga Batu, Melaka.	15553	22916	64	82	0	Tangga Batu	+60172685098
 Kek Lapis Elzha Home Premium	49391	17919	55	82	1	49, Jalan RU 2, Tanjung Minyak, 75250	+60136614220
 Kembau Klebang Melaka Homestay	41488	44972	1	82	1	11 Jalan Nirwana 11, Bukit Rambai, 75260	+60163305142
-Kolej Komuniti Tangga Batu	47354	48435	56	82	1	Lot 423, Jalan SS1, Jalan Taman Sayang Selasih, Bukit Rambai, 75200	+6063152952
+Kolej Komuniti Tangga Batu	47354	48435	56	0	0	Lot 423, Jalan SS1, Jalan Taman Sayang Selasih, Bukit Rambai, 75200	+6063152952
 LaporBox Cafe	49493	49953	28	82	1	No.7, Jalan KU1, Klebang Besar, 75200	+60109053229
 Masjid Al-Ghufran Bertam Ulu	51990	912	36	82	1	Paya Rumput, 76450	+6044319839
 Masjid Pokok Asam	37239	47370	36	82	1	47, Jln Klebang Kecil, Bukit Rambai, 76400	
@@ -529,7 +529,7 @@ Warung Ekin Aidil	21890	29575	2	82	1	Tanjung Kling, 76400	+60196054593
 homestay sg udang melaka	131	2148	70	82	1	45, Jalan TP 15, Sungai Udang, 76300	+60192869607
 Amzai Tom Yam Restoran	13374	38579	44	81	1	Lot 2153, batu 8 1/2 pantai puteri, Tanjung Kling, 76400	+60194695590
 Chapel of St. Joseph, Pulau Gadong (1948)	57037	38074	348	81	0	Jalan Kampung Setulang Daeng, Klebang Besar, 75200	
-Dialog Fabricators Sdn Bhd	34491	5152	243	81	1	3 Jalan PM 15, Melaka, 75000	
+Dialog Fabricators Sdn Bhd	34491	5152	243	81	0	3 Jalan PM 15, Melaka, 75000	
 Geok Hong Tien Temple (玉皇殿) -Jade Emperor Temple	16804	18999	90	81	1	No 728, Batu 10, Tangga Batu, 76400, Malacca	
 Handal Gemilang Sdn Bhd	38035	5597	440	81	1	No.9, Jalan Industri TMP9, Taman Perindustrian Tanjung Minyak Perdana, 75260	+60126285396
 Kedai Gunting Rambut Azrul	50352	18119	110	81	1	24, Jln TMS 8, Tanjung Minyak, 75260	+60129351746
@@ -543,7 +543,7 @@ SRA Bukit Rambai	43309	25986	287	81	1	Bukit Rambai, 75260	+60173482014
 Surau Al-Hidayah	1957	6312	36	81	1	Sungai Udang, 76300	+60172122096
 Surau Bukit Saleh Tangga Batu	12737	15067	36	81	1	Sungai Udang	
 Surau Tuan Guru Haji Aman Baba	13437	4018	90	81	1	Sungai Udang	
-Tadika Pintar Al Azhim	63061	32409	50	81	1	1a Jalan BP 8, Bertam, 75200	+60126271258
+Tadika Pintar Al Azhim	63061	32409	50	81	0	1a Jalan BP 8, Bertam, 75200	+60126271258
 Taman Bertam Perdana	64051	28866	64	81	0	Bertam	+60128056696
 Taman Tanjung Minyak Setia	49391	19361	64	81	0	23, Lorong 1 Jalan Tms 2, Tanjung Minyak, 75250	
 Teknogas - M Sdn Bhd	10734	18788	303	81	1	Pelabuhan Tg Bruas Malacca, Tanjung Kling, 76400	+6063513302
@@ -556,7 +556,7 @@ FamilyMart	41119	47208	31	80	0	20, Jalan Nirwana 2, Taman Nirwana, 75200 Tanjung
 FamilyMart	45004	15636	31	80	0	No. 33, Jalan Rambai Jaya 29, Taman Rambai Jaya, 75260 Melaka	
 Giant	42654	45728	13	80	1	No. 2-3, Jalan Nirwana 2, Taman Nirwana, Batang Tiga Klebang, Bukit Rambai, 75250	+6063151066
 Homestay Bonda Klebang Melaka - Four-Bedroom House	40715	46820	70	80	1	Tanjung Kling	+60176407660
-Jebat Street Klebang Melaka	44339	48913	72	80	1	JEBAT STREET ENTERPRISE\nNo 57-1, Jalan Ku 2, Taman Klebang Utama, Klebang Besar, 75200	+601110583677
+Jebat Street Klebang Melaka	44339	48913	72	80	0	JEBAT STREET ENTERPRISE\nNo 57-1, Jalan Ku 2, Taman Klebang Utama, Klebang Besar, 75200	+601110583677
 Julaybeeb Cafe	37643	46622	28	80	1	5, Tanjung Kling, 76400	+60192284000
 Kafe Takoyaki Jalanan Sungai Udang Melaka	2810	1658	164	80	1	9 Jalan Bandar Baru Sungai Udang, 76300	+60149842604
 Kedai Pendekar Gasing	56308	49251	31	80	0	Jalan Pulau Gadong, Klebang Besar	
@@ -581,12 +581,12 @@ kampung paya mengkuang 3 bukit rambai	42086	23118	64	80	0	Bukit Rambai, 75260	+6
 Ark de glory	53015	52711	1	79	1	154, Jln KU 2, Klebang Besar, 75200	+6062886635
 Cipot Garage	52314	46570	274	79	0	7701, Jalan Taman Mawar, Klebang Besar, 75200	+60169204910
 Colonial Mansion Villa	44640	48056	72	79	0	3145 Klebang Besar, 75200	+60176722859
-D'pinang Homestay Melaka	38587	46145	1	79	1	23 Jalan Siantan 2/3C, Melaka, 75200	+60187854751
+D'pinang Homestay Melaka	38587	46145	1	0	0	23 Jalan Siantan 2/3C, Melaka, 75200	+60187854751
 Dapo Rempah by Best Ct	64375	31896	2	79	1	22B, Jalan BP 1 Taman Bertam Perdana, 75250	+60126031046
 Fimmex Trading Sdn. Bhd	36096	6795	72	79	1	No. 2 & 4, Jalan TP 2, Kawasan Perindustrian Bukit, Tanjung Minyak, 75250	+6063516020
 HONOR Experience Store @ Lotus's Melaka Cheng	65120	2286	53	79	0	LOT NO.G28, Ground Floor, Lotus's @Melaka Cheng, Paya Rumput, 75460	+601139393956
 Hian Seng Keng Pantai Kundur	12896	32257	257	79	1	Persiaran Tanah Merah Jaya, Tangga Batu, 76400	+601128996332
-Kedai lampu perhiasan melaka	30077	46820	358	79	1	jalan kampung pantai, Melaka, 75200	+601116351752
+Kedai lampu perhiasan melaka	30077	46820	358	79	0	jalan kampung pantai, Melaka, 75200	+601116351752
 LW Suspension	51592	18178	104	79	1	1, Jalan STM 1, Tanjung Minyak, 75250	+60143999135
 Masjid Kampung Hulu,Melaka	51479	11995	36	79	1	Tanjung Minyak	
 Pak Lah Homestay	59118	42393	1	79	1	Jaya, No. 10, Jalan Pgj 3, Melaka, 75200	+60139089230
@@ -613,7 +613,7 @@ NJ Sepakat carwash	24041	32346	274	78	0	1 Jalan Kampung Hulu, Melaka, 75200
 Nisa Homestay	61001	38537	70	78	1	16, Jalan Markisa 4, Melaka, 75250	+60192079675
 Olala bola food station	43872	15044	2	78	1	9, Jalan Rambai Jaya 29, Tanjung Minyak, 75250	+60178471007
 Pak Lah Homestay	57065	48274	1	78	1	3 Jalan Taman Pulau Gadong, Klebang Besar, 75200	+60136289875
-Patty And Bun	51615	49414	2	78	1	330-1, Taman Mayfair Klebang Besar, 75200	+60134970572
+Patty And Bun	51615	49414	2	78	0	330-1, Taman Mayfair Klebang Besar, 75200	+60134970572
 Perabot Haji Hussin	49573	22636	86	78	1	59, Jalan ASR 1, Tanjung Minyak, 75250	+60102769029
 Premier Montessori Klebang	59004	52934	50	78	1	4669c, Jalan Taman Union, Klebang Besar, 75200	+60126831020
 Restoran Maulana HQ	4249	2110	2	78	0	SJK(C, 9, Jalan Psu 2, Sungai Udang, 76300	
@@ -661,13 +661,13 @@ Kampung Tanah Merah Jaya	16776	31230	64	77	0	7 Jalan TKL 7, Melaka, 75200
 Kampung Tangga Batu	17430	20949	300	77	0	Jalan Tangga Batu, Tanjung Kling, 76300	
 Kedai Makan Ali Osman	3720	1322	2	77	1	Jalan PSU 5, Sungai Udang, 76300	+60135557503
 Kenangan Coffee Bandar Utama Cheng	65120	2501	28	77	0	No. 7, (Ground Floor), Taman Paya Rumput, Bandar Utama Cheng, 76450	
-Klebang 54 Villa	48867	46692	1	77	0	54 Jalan Meranti 3, Malacca, 75200	
+Klebang 54 Villa	48867	46692	1	0	0	54 Jalan Meranti 3, Malacca, 75200	
 Klinik Desa Tangga Batu	16884	23202	188	77	1	Tangga, Tangga Batu	+6064414080
 Klinik Wira Medik	4203	1752	159	77	0	No 15, Jln PSU 2, Plaza Sg Udang, Melaka, 76300	+6063516033
 Kopi Dan Cerita	41989	47301	28	77	0	Jalan Tanjung Kling, Malacca, 75260	
 Kuih Bakar Kak Burok	57924	44111	55	77	0	2, Jalan GM 1, Malacca, 75200	
 Kumon Taman Paya Rumput Utama	64614	3104	287	77	0	No 68, Jln Inang 4, Paya Rumput, 76450	
-LIVIO Learning Centre	35919	47582	433	77	1	15A, Eredia road Portuguese Settlement, Melaka, 75050	+60176958434
+LIVIO Learning Centre	35919	47582	433	77	0	15A, Eredia road Portuguese Settlement, Melaka, 75050	+60176958434
 Lotus's	64802	2436	92	77	0	1 Jalan Inang 3, Melaka, 75460	+6063363121
 MAXIBI I.T. SOLUTIONS (Kedai Komputer)	44805	15696	380	77	1	No 43, Jalan Rambai Jaya 29, Taman Rambai Jaya, Tanjung Minyak, 75250	+6063500321
 Mammabunz	64756	1982	68	77	0	33, Malacca, 76450	
@@ -726,21 +726,21 @@ ProGstar_Cafe	55159	15664	28	76	1	11708 Jalan Tanjung Minyak, 75250
 Pusat Anak Permata Negara Sungai Udang	181	8346	106	76	0	18 Jalan Wira Ria 4, Sungai Udang, 75400	
 Pusat Anak Permata Negara Sungai Udang	3020	5731	106	76	0	18 Jalan Wira Ria 4, Sungai Udang, 75400	
 Sekolah Kebangsaan Sungai Udang, Melaka	14364	10561	50	76	1	Tanjung Kling	
-Surau Al-Naim Taman Sayang Selaseh	48577	46437	36	76	1	Jalan Meranti 3, Klebang Besar, 75200	
+Surau Al-Naim Taman Sayang Selaseh	48577	46437	36	0	0	Jalan Meranti 3, Klebang Besar, 75200	
 Swimming Pool	36391	47549	217	76	0	Kelebang Beach Resort, 92-1, Km9, Jalan Batang Tiga, Tanjong Kling, 76400 Melaka, Bukit Rambai, 75260	
 Tadika dan Taska Iman Mutiara	41790	45505	106	76	1	No 18 & 20, Jalan Nirwana 10, Bukit Rambai, 76400	+60122464657
 Taman Bertam Perdana, Melaka	62901	27804	64	76	0	Bertam	
 Taman Gembira	59465	53437	27	76	0	Jalan Gembira Klebang Besar, Klebang Kechil, 75200	
 Taman Rambai Murni 2.bkt Rambai.melaka	36528	20778	64	76	0	Bukit Rambai	+60146267037
 Taman Rambai Setia , Melaka	38212	17497	64	76	0	Bukit Rambai	
-Taman Sayang Selasih	48446	46252	64	76	0	Jalan Meranti 3, Klebang Besar, 75200	
+Taman Sayang Selasih	48446	46252	64	0	0	Jalan Meranti 3, Klebang Besar, 75200	
 Taman Seri Gadong	56786	47412	64	76	0	Klebang Besar	
 Taman Tanjung Indah Tanjung Minyak	55381	15440	64	76	0	Tanjung Minyak	
 Tangga Batu Permai	20315	24509	73	76	0	No 32, Tangga Batu, 78300	
 Taska Permata Kemas	52570	24283	40	76	0	8 Jalan SR 1/8, Bukit Rambai, 75260	
 Taska Permata Perpaduan	61587	4100	106	76	0	Jalan Bertam Jaya 17, Paya Rumput, 76450	+6063123715
 Tip Top IT Tanjung Minyak	50181	17997	380	76	1	22, Jln TMS 8, Tanjung Minyak, 75250	+60166282342
-古魯蒙豬腸粉	62850	35125	32	76	1	46 Jalan GP 1, Bertam, 75200	+601110560705
+古魯蒙豬腸粉	62850	35125	32	0	0	46 Jalan GP 1, Bertam, 75200	+601110560705
 Along Sempang Station	50079	19672	147	75	1	Jalan Perawan, Taman Bukit Rambai, 75250	+601153757259
 CollectCo RG Melaka Store	64915	31027	286	75	1	3, Jln Bertam Perdana 10, 75250	+60102616174
 Dheeya Homestay	58550	16374	70	75	1	1 Jalan Cheng Indah 1, 75260	+601110101771
@@ -768,7 +768,7 @@ Tapak Terbuka Pantai Klebang 1	48719	49163	147	75	0	Jln Klebang Kecil, Klebang B
 YC Air-cond & Wiring Service	49305	22821	150	75	1	No 13, Jalan ASR 1, Taman Arked Seri Rambai, Bukit Rambai, 75260	+60166839126
 Yeeco Panel Sdn Bhd	34718	12253	71	75	1	9703 Jalan PBR 6, Bukit Rambai, 75260	
 136 家乡美食&小吃	28102	8815	2	74	0	78-C , Lorong 3, Bukit Rambai, 75250	+60102889488
-Agent Coway Tangga Batu	21453	24592	12	74	1	21 Jalan Tangga 1, Tangga Batu, 76400	+601126331138
+Agent Coway Tangga Batu	21453	24592	12	0	0	21 Jalan Tangga 1, Tangga Batu, 76400	+601126331138
 Arab Vape station	51529	18142	53	74	1	9, Jalan STM 1, Tanjung Minyak, 75250	+60123376629
 Ayu Deqna Enterprise	64534	5333	2	74	1	No18A, 1, Jalan Taman Cheng Baru, Paya Rumput, 76450	+60129044409
 Bradik D'Corner	13522	16187	2	74	0	Batu 10 1/2, Jalan Tangga Batu, Sungai Udang, 76400	+60179390937
@@ -780,7 +780,7 @@ Kampung Balik Bukit, Tanjung Kling	20895	50335	64	74	0	Tanjung Kling
 Kampung Klebang Kecil	63459	53693	64	74	0	Klebang Kechil	+60123284275
 Kampung Paya Mengkuang,bukit Rambai,melaka	43115	21176	64	74	0	batu 7 1/2, Bukit Rambai, 75250	
 Kedai Buah Pemborong Dan Pembekal Pisang	45546	15770	116	74	0	Lot 1584, Jalan Tanjung Minyak, 75250	+601110666765
-Medina Homestay	45670	47312	1	74	1	TAMAN PASIR EMAS, Klebang Besar, 75200	+60167156448
+Medina Homestay	45670	47312	1	74	0	TAMAN PASIR EMAS, Klebang Besar, 75200	+60167156448
 Mutiara Chalet	44999	19046	1	74	0	BT 23, Kg Balik Batu, Tanjung Minyak, 78300	
 Nellysa Boutique	51137	51276	239	74	1	71, Jln KU 2, Klebang Besar, 75200	+60146565103
 PASAR MINI Muhammad	49305	22821	135	74	0	6 Jalan Seri Rambai 1/2, Bukit Rambai, 75260	+60199510525
@@ -789,12 +789,12 @@ Pasar Basah Pantai Putri	13989	40174	22	74	1	Tanjung Kling
 Pasar Malam Rambai Utama	49197	17176	74	74	1	Taman Rambai Utama, Tanjung Minyak, 75250	
 Pejabat Urusan Zafa Kiramas Group	58459	172	45	74	1	48 Jalan Pe 1, Paya Rumput, 76450	+6063377951
 Petronas Melaka Lube Blending Plant	10188	15703	41	74	1	Sungai Udang, 76400	+60182498824
-Petronas Penapisan Melaka Sdn. Bhd.	46074	4301	233	74	1	Bangunan Pentadbiran Persiaran Penapisan, Sungai Udang, 76300	
+Petronas Penapisan Melaka Sdn. Bhd.	46074	4301	233	74	0	Bangunan Pentadbiran Persiaran Penapisan, Sungai Udang, 76300	
 RosHani Chalet	15627	43086	1	74	0	Lot 618, jalan pengkalan perigi,75400 tg kling melaka, Tanjung Kling	+60163703707
 SMK Klebang Besar	44919	43935	50	74	0	767, Jalan Taman Orkid, Bukit Rambai, 75200	+6063151014
 Sk Lereh	30958	46957	10	74	1	Bukit Rambai	
 Sk Lereh	46278	44415	10	74	1	Bukit Rambai	
-Surau Cheng Perdana	63346	4911	243	74	1	Taman Cheng Perdana, Paya Rumput, 75150	
+Surau Cheng Perdana	63346	4911	243	74	0	Taman Cheng Perdana, Paya Rumput, 75150	
 Surau Jamaatulhairiah	21481	21986	36	74	1	Tangga Batu, 76400	
 TKR Manufacturing	9966	19425	124	74	1	lot 11, Tangga Batu, 76400	+6063516050
 Taman Tangga Batu Perdana	16668	24097	64	74	0	Tangga Batu, 76400	
@@ -803,7 +803,7 @@ Tokura Sdn Bhd-Premium Quality Steel Tubing & Piping	10581	18462	72	74	1	Lot 14 
 Warung Che Lah Tg Kling	23244	46811	2	74	0	9240, Jalan Tanjung Bruas, Tanjung Kling, 76400	
 Warung Pak Atan	19069	31022	74	74	0	511, Jalan Gelam Ria, Tanjung Kling, 76400	+60183703923
 Amanpon's Homestay	61064	38141	70	73	1	5, Jalan Markisa 3, Jalan Pulau Gadong, Melaka, 75250	+60122700841
-Au Nona Sourdough Pizza	64000	34992	842	73	1	Dun Huang Dim Sum Kota Syahbandar, 8 Jalan Kpks 5, Melaka, 75200	+601158702938
+Au Nona Sourdough Pizza	64000	34992	842	0	0	Dun Huang Dim Sum Kota Syahbandar, 8 Jalan Kpks 5, Melaka, 75200	+601158702938
 Betta Pets Sdn Bhd (HQ)	64944	10784	273	73	1	No. Lot 59(A) Jalan Perdana 1, 1 C, Taman Desa Cheng Perdana 1, 75250	+60149379288
 Bukit Rambai Tg Minyak Malacca	43485	2000	64	73	0	Tanjung Minyak	
 Cahaya Mala	64341	31865	13	73	1	NO 14 JALAN BP 1, Jln Pulau Gadong, Bertam, 75250	+6063346317
@@ -831,7 +831,7 @@ Tanah Perkuburan Tanjung Kling	19848	43084	307	73	0	Lorong Pusara Aman, Tanjung 
 Uptown Jebat Street Pantai Klebang	44646	49869	22	73	0	Uptown Jebat Street Pantai Klebang, Klebang Besar	
 Zielmark Sdn. Bhd.	17976	23452	72	73	1	No. 2,Medan, Tangga Batu, 76400	+6063514248
 Air Liquide Malaysia	8766	17925	303	72	1	Lot PT2317, No 21, Jalan Ptb 1, Tangga Batu, 76400	+6063513510
-Cayana Villa	48071	47618	80	72	1	4910, Jalan Taman Cempaka, Klebang Besar, 75200	+60126127444
+Cayana Villa	48071	47618	80	72	0	4910, Jalan Taman Cempaka, Klebang Besar, 75200	+60126127444
 IceBing Dessert	65222	2885	167	72	1	47 Jalan Inang 3, Paya Rumput, 76450	+6063351768
 Kampung Pantai Kundor, Tangga Batu	16440	23133	64	72	0	38 Jalan Lama Balik Bukit, Tangga Batu, 76400	
 Kampung Paya Luboh	20406	21512	64	72	0	Batu 9 3/4, Jalan Kampung Paya Luboh, Tangga Batu, 76400	
@@ -842,13 +842,13 @@ Kg Pinang B	35049	45747	64	72	0	Bukit Rambai
 Kg Tengah, Bukit Rambai	47024	26335	64	72	0	Bukit Rambai	
 Kg. Lereh, Tg Kling	31408	45675	64	72	0	Tanjung Kling	
 Ma'had Tahfiz Kasyful-Ulum Melaka	36591	16678	52	72	1	12 Jalan Rambai Indah, Bukit Rambai, 75260	+6063533737
-Nazirah Homestay with Private Pool	48270	43684	70	72	1	Jln Muhibbah 8, Bukit Rambai, 75200	+60132855389
+Nazirah Homestay with Private Pool	48270	43684	70	0	0	Jln Muhibbah 8, Bukit Rambai, 75200	+60132855389
 P C World Sdn Bhd	64238	6043	259	72	1	29, Jln Cheng Perdana 1/21A, Paya Rumput, 75250	+6063123987
 Pak Lang Terapi	57401	16027	391	72	1	No 6, 1, Jln Cheng Indah 8, 75260	+60149987323
 Pasar Malam Sungai Udang	33843	18482	252	72	0	Bandar Sungai Udang, Bukit Rambai, 76300	
 Pro Motor Works	64221	824	134	72	0	32A Jalan PRB 2, Paya Rumput, 76450	
 QY Frozen Food	62412	6530	55	72	1	19 Jalan TTC 18, Cheng, 75260	+60167027867
-RosHani Chalet	18659	43971	1	72	1	Lot 618, jalan pengkalan perigi,75400 tg kling melaka, Tanjung Kling	+60163703707
+RosHani Chalet	18659	43971	1	72	0	Lot 618, jalan pengkalan perigi,75400 tg kling melaka, Tanjung Kling	+60163703707
 Sekolah Tunas Bakti Sungai Lereh,Melaka	35311	46445	620	72	0	Klebang Beach Resort Melaka, Kampung Gelam, 75250 Malakka, Bukit Rambai	
 Seri Sahabat Bistro - Cheng	62105	8197	2	72	1	Jalan Cheng Perdana 1/1, Taman Desa Cheng Perdana 1, 75260 Cheng, Melaka, Malaysia	+6062885447
 Sine Lai Trading	65075	30788	45	72	0	15, Jln Bertam Perdana 10, 75250	
@@ -865,7 +865,7 @@ Yamud Enterprise Sdn Bhd Melaka	51780	49003	61	72	0	331-1 Taman Mayfair,Jln Kleb
 AE Home Gallery	64290	5561	1	71	1	2 Jalan BJ 21, Paya Rumput, 76450	+60102205903
 Asam Pedas Kampung Win	35088	46496	16	71	1	No 2 & 3 hadapan, sg lereh, sekolah tunas bakti, Bukit Rambai, 76400	+60102765472
 Batu 10, Tangga Batu, Sg Udang, Melaka	16793	18499	64	71	0	Tangga Batu	
-CDD Formation House	54584	40106	52	71	1	33A, Jalan Kampung Tengah, Klebang Besar, 75200	+6063359624
+CDD Formation House	54584	40106	52	71	0	33A, Jalan Kampung Tengah, Klebang Besar, 75200	+6063359624
 Fire Speed Car Accessories	44811	15432	87	71	1	45, Jalan Rambai Jaya 29, Tanjung Minyak, 75260	+60163145814
 Green View Village Cafe	59181	40707	2	71	1	8706, BT5, jalan Pulau Gadong, Melaka, 75200	+601155083230
 Homestay Balqis Tangga Batu	13738	28691	1	71	1	Jalan Bukit Tempayan, Tangga Batu, 76400	+60126200926
@@ -896,21 +896,21 @@ Chan Furniture	64835	3209	86	70	1	No. 62A,Jalan Inang 4,Taman Paya Rumput Bahagi
 Coey Kuan hair & makeup studio	65416	8955	23	70	0	NO 80C-1 ,JALAN CBI ,TAMAN CHENG BARU 75260 MELAKA(FirstFloor)( 来来冰室）隔壁楼上	+60163468808
 D'Moncheh Muslim’s Homestay -Pantai Klebang Melaka	41244	47370	70	70	1	Taman Pinang Impian, Bukit Rambai	+60122223421
 D2 Homestay	44316	46125	70	70	1	13 Jalan Pantai Emas 3, Bukit Rambai, 75200	+60176039110
-Homestay Audy Melaka	20536	33385	1	70	1	15 Jalan Seri Tanjung 6, Tanjung Kling, 75400	+60126702709
+Homestay Audy Melaka	20536	33385	1	70	0	15 Jalan Seri Tanjung 6, Tanjung Kling, 75400	+60126702709
 JMZ Village Homestay	13766	5104	1	70	1	Jalan Paya Rumput Jaya/Sungai Udang, 76300	+60173239481
 Jojo Vape Station JVS	43007	21939	98	70	0	Lot 382, Batu 7 ½, Lorong Paya Mengkuang 2, Bukit Rambai, Tanjung Minyak, 75260	
 Kampung Gelam	23893	35077	287	70	0	Jalan Tangga Batu, Tanjung Kling	
 Kampung Pengkalan Lanjut, Melaka	32096	42422	64	70	0	Tanjung Kling	
 Kpg Ayer Salak, Melaka.	29320	9553	64	70	0	Bukit Rambai	
-Lspcm (Melaka) Sdn. Bhd.	41540	7965	45	70	1	Jalan PBR 25, Tanjung Minyak, 75400	+6063512909
+Lspcm (Melaka) Sdn. Bhd.	41540	7965	45	70	0	Jalan PBR 25, Tanjung Minyak, 75400	+6063512909
 Mat Murah Enterprise	50420	18172	144	70	1	Jalan Tmj 2, Tanjung Minyak, 75260	+601137761302
-MoCity Fun Park	49157	52093	271	70	1	PT435, Pekan Klebang Seksyen 2, Klebang Besar, 75200	+60162831874
+MoCity Fun Park	49157	52093	271	70	0	PT435, Pekan Klebang Seksyen 2, Klebang Besar, 75200	+60162831874
 PapanLaopan by PalletXpert	34742	13321	45	70	1	Lot 180, Jalan PBR 19, Bukit Rambai, 75250	+60175835887
 Pasar Malam Pantai Puteri , Tg Keling	15047	41124	22	70	0	Tg Kling, Tanjung Kling	
 Permai homestay klebang	41256	45031	1	70	1	27 Jalan Nirwana 6, Bukit Rambai, 75260	+60199097850
 SRA Batang Tiga Timur	43360	42943	278	70	1	KM 8, Jalan Bukit Rambai, 75260	+6063155824
 Sendi Mahir	59539	287	389	70	1	2, Jalan Pe 1, Paya Rumput, 76450	+6063321082
-Service Apartment at Riviera Bay Condominium	25293	44938	78	70	1	21 Jalan Tanjung Kling 1, 75400	+60193153828
+Service Apartment at Riviera Bay Condominium	25293	44938	78	70	0	21 Jalan Tanjung Kling 1, 75400	+60193153828
 Seventy 7 Klebang Container Cafe	48736	49347	28	70	0	Seventy 7 Klebang Container Cafe, Klebang Besar, 75200	
 Sing Yong Car Air Conditioning Service Centre	65416	9192	87	70	1	80F, Jalan Cheng Baru 1, 75250	+60129492134
 Sungai Udang Port Sdn. Bhd.	5466	7183	4	70	1	Bangunan Pentadbiran, Persiaran Penapisan, Sungai Udang, 76300	+6063512282
@@ -929,7 +929,7 @@ JM Fantasy	64728	2620	53	69	0	1, Jalan Inang 3, Paya Rumput, 76450	+60122479613
 Jimmy Mini Market	65422	30184	1009	69	0	39, JALAN BP 10, Bertam, 75260	+60162818440
 Karimoku	36312	18091	86	69	0	Lot No. 1, Bukit Rambai, 75250	+6063512301
 Kedai Emas Azirul Cheng	64796	2813	228	69	0	UTAMA, 63, Jalan Inang 3, Paya Rumput, 76450	+601140002488
-Kedai Jam Fame&Line Enterprise	52002	16696	194	69	0	1 Jalan Tun Fatimah 1, Melaka, 75400	+601111466411
+Kedai Jam Fame&Line Enterprise	52002	16696	194	0	0	1 Jalan Tun Fatimah 1, Melaka, 75400	+601111466411
 Kondo Pandan Wangi - Casuarina Park	62071	53196	6	69	0	Jalan Klebang, Klebang Kechil, 75200 Melaka, Malaysia	+60136263905
 Restoran Bertam Seafood	64409	31902	2	69	0	22, Jalan Bertam Perdana 1, 75250	+60123770400
 Surau Bukit Salleh Tangga Batu	19603	16462	36	69	0	Batu 10 1/2 Tangga Batu, 76300	
@@ -1052,7 +1052,7 @@ ROB Cafe & Bakery	4556	1428	6	63	0	Batu 11 1/2 Paya Rumput Jaya, Sungai Udang, 7
 Restoran Rambai Jaya 南美茶餐室	40248	16007	10	63	0	17, Jalan Rambai Jaya 2, Tanjung Minyak, 75250	+60149916062
 Rumah Puteh Melaka	33530	46894	72	63	0	7340, Jalan Spring 1, Taman Spring Garden Tanjung Kling, 76400	+60192281056
 SURAU Madrasah AD diniah	63249	57013	36	63	0	persiaran balik buluh Klebang besar	+60182328066
-Sapone Malaysia	45755	47216	135	63	0	5164, Jalan Muhibbah 1, Bukit Rambai, 75200	+60126018677
+Sapone Malaysia	45755	47216	135	0	0	5164, Jalan Muhibbah 1, Bukit Rambai, 75200	+60126018677
 Surau Al-Mubarak, Taman Pokok Mangga, Melaka	65416	42833	90	63	0	Melaka	+60196618694
 T_Tart	57093	47811	229	63	0	1 Lorong 3 Pulau Gadong 6, Klebang Besar, 75200	+601155597791
 TabbyHouse Petshop	41466	17524	142	63	0	Jalan kejora 2, Tanjung Minyak, 75260	+60166622710
@@ -1061,7 +1061,7 @@ UK Fun Park	48104	52408	271	63	0	MY Melaka Klebang PEKAN KLEBANG SEK 3 Lot no 12
 Warung Santai D'Ketapang	43986	46274	2	63	0	Jalan pantai emas, Klebang Besar	+60178873424
 ZQ Perfume	65126	7530	6	63	0	28 Lorong 5 Jalan CB 3, Cheng, 75250	+60197406991
 聚緣 • 妙寶	64847	36278	45	63	0	1 Jalan Kesidang 2/24, Melaka, 75200	+60168057699
-Amazing Beauty Skin Expert	62879	34972	224	62	0	No 50, Jalan GP1, Taman Gadong Perdana, Bertam, 75200	+60105441321
+Amazing Beauty Skin Expert	62879	34972	224	0	0	No 50, Jalan GP1, Taman Gadong Perdana, Bertam, 75200	+60105441321
 Chua HUP Huat Sdn Bhd	11189	28677	138	62	0	76400 9557-C, Bukit Tempayan Tangga Batu Melaka Melaka	+6063511287
 Green Pulp Paper Industry	40658	13984	632	62	0	No. 7009, Jalan PBR 42, Kawasan Perindustrian Bukit Rambai Fasa 5, Tanjung Minyak, 75250	+6063531516
 Kampung Daya Wawasan Gedung Lalang	38513	23163	64	62	0	Jalan Gedung Lalang, Bukit Rambai, 75260	
@@ -1107,7 +1107,7 @@ Aurafit Fitness Studio	65495	30107	673	60	0	47, Jln Bertam Perdana 10, 75250	+60
 BA&NYA Heritage Cafe	57429	48498	28	60	0	2 Jalan Pulau Gadong 6, Klebang Besar, 75200	+60162200506
 Bengkel kereta melaka	43337	17178	189	60	0	Taman Rambai Jaya, Tanjung Minyak, Melaka, Malaysia, 75260	+601121144287
 Community Learning Center GPM Melaka	54516	20790	146	60	0	19 Jalan TM 6, Tanjung Minyak, 75260	+601155542406
-DINO Funland & Events	64859	31028	127	60	0	1 Lorong 1 Jalan BP 11, Bertam, 75200	+60126076128
+DINO Funland & Events	64859	31028	127	0	0	1 Lorong 1 Jalan BP 11, Bertam, 75200	+60126076128
 Daily2 Laundry	24160	46035	100	60	0	1 Jalan Taman Tanjung Keling 1, Tanjung Kling, 75400	+60126286897
 Dapur Alhijra	65501	11430	147	60	0	No 2B Jalan Cheng Perdan 1/1B, \nTaman Cheng Perdana 1.\n75260 Melaka	+601111245874
 Gin Q Auto Service	49026	23286	150	60	0	Jalan ASR 1, Tanjung Minyak, 75260	+601168297619
@@ -1139,7 +1139,7 @@ HS tyre	65388	8874	104	59	0	80, Jalan Cheng Baru 1, 75250	+6063122799
 Halpa Ravinto Car Service	16697	24417	189	59	0	18 Jalan Tangga, Tangga Batu, 76400	+60133210674
 Imperial Steel Drum Manufacturers Sdn Bhd	21583	31292	72	59	0	6 Jalan Tun Tan Cheng Lock, Melaka, 75200	+6063516523
 J Iris Snow Wash	6706	4636	274	59	0	Jalan Hj Abd. Halim, Sungai Udang, 76300	+601155050438
-NR Homestay Melaka	15434	41763	70	59	0	Kesidang Mas, 6 Jalan Kesidang 3, Melaka, 75200	+601151457801
+NR Homestay Melaka	15434	41763	70	0	0	Kesidang Mas, 6 Jalan Kesidang 3, Melaka, 75200	+601151457801
 Pakya Motorsports	29729	14353	87	59	0	482-1 km7 tmn orkid klebang besar 75200	+60173296992
 Pertubuhan Darul Ikhlas	57087	19969	98	59	0	Madrasah Ar-Rabbaniyah Darul Ikhlas, Masjidurrahman BT 11 1/2 KGTM 24 Tanah Merah Krubong, Tanjung Minyak, 75450	+601110692454
 PokDe Homestay	14990	37945	70	59	0	10, Jalan PP 3, Tanjung Kling, 76400	+60196216252
@@ -1170,7 +1170,7 @@ Teoh Kitchen	48645	17761	11	58	0	16 Jalan RU 2, Tanjung Minyak, 75260	+601117761
 ZUSEN Hardware	61520	711	71	58	0	24 Jalan Pe 35, Paya Rumput, 76450	+6063124490
 Adunan Komersil Sdn Bhd	37342	3459	86	57	0	Plot 8 Fasa 4 C, Jalan PBR 33, Kawasan Perindustrian Bukit, Tanjung Minyak, 75250	+6063519367
 Alees Tomyam Klasik	65012	7499	3	57	0	52, Jalan Cheng Baru 1, Paya Rumput, 75260	+601120895650
-Bakso Kaget	63584	36385	2	57	0	Jalan GP 4, Melaka, 75200	+601165569213
+Bakso Kaget	63584	36385	2	0	0	Jalan GP 4, Melaka, 75200	+601165569213
 Blue Ocean Restaurant	49043	49132	95	57	0	NO 41,jalan besar klebang, Klebang Besar, 75200	+60178880000
 Cheng Lock Cafe	4283	1018	11	57	0	74-1 KAMPUNG BARU SUNGAI UDANG\n, 76300	+60165330026
 Gadang Brother Resources	51496	1875	522	57	0	Jalan Wakaf, Paya Rumput, 76450	+60133972803
@@ -1212,14 +1212,14 @@ Seni Grafik Pro	31180	26939	239	56	0	16, Jalan Teruna Jaya, Bukit Rambai, 75250	
 Surau Nur Yusra	47013	21431	36	56	0	75250, Unnamed Road, Tanjung Minyak, 75260	
 Syedila Enterprise	3043	910	419	56	0	7154 Jalan Seri Terendak 4, Sungai Udang, 75400	+60169205352
 True Jesus Church (TJC) Melaka	63727	10776	145	56	0	2, Jalan Cheng Perdana 1/6, 75250	+60132079110
-sate aisy hana pulau gadong	62998	36627	2	56	0	25, Jalan GP 2, Melaka, 75200	+60172674223
+sate aisy hana pulau gadong	62998	36627	2	0	0	25, Jalan GP 2, Melaka, 75200	+60172674223
 丹绒明也福德庙	48668	12021	257	56	0	2, Jalan Tmu 2, Tanjung Minyak, 76450	+60166264413
 Aladin Lamp & Electrical	58578	251	241	55	0	42, Jalan Pe 1, Paya Rumput, 76450	+601172213301
 Arena BRPC, Taman Bukit Rambai Seksyen 2	31101	17103	6	55	0	Jalan BR, Bukit Rambai, 75250	+60136482866
 BKY Hardware Station	58538	234	71	55	0	44, Jalan Pe 1, Paya Rumput, 76450	+6063368435
 Clean Zone Laundry	44668	15340	45	55	0	11 Jalan Ru 7A, Tanjung Minyak, 75260	+60163435949
 Coway Lubuk China	64551	2963	135	55	0	75 Jalan Inang 3, Paya Rumput, 76450	+60178241407
-CrownMall	62799	36256	147	55	0	Jalan GP 4, Melaka, 75200	+601165569213
+CrownMall	62799	36256	147	0	0	Jalan GP 4, Melaka, 75200	+601165569213
 Cuckoo Taiping	25014	46528	12	55	0	749, Jalan Pekan Tanjung 1, 76400 Tanjung Kling, Melaka	+60173606770
 Hing Auto Service	50386	17743	150	55	0	1, Jalan Tmj 1, Tanjung Minyak, 75250	+60102316819
 Homestay Datok Private Pool	64216	26819	70	55	0	Lot 12-4, 21, Jln Bertam Perdana, 75250	+601120745145
@@ -1228,7 +1228,7 @@ Kedai Makanan dan Minuman Yi Jia	62896	34943	11	55	0	54, Jalan GP 1, Melaka, 752
 King Kong Furniture	47758	25203	86	55	0	No.22,24,26,28,30,32,34,36, JALAN RH1, TMN RAMBAI HARMONI, 75250, Bukit Rambai	+6063354449
 M Auto Cheng Car Wash	64517	10973	404	55	0	21A, No 17 & 17/1, Jalan CP 1, Cheng, 75250	+60163019102
 MOKDE Pengkalan Balak Melaka	56581	49800	6	55	0	Gerai No 1, Pengkalan Balak 3, Masjid Tanah ,78300 Melaka, Klebang Besar	+60184050960
-Mamadil Outlet Syazzira	64454	31678	23	55	0	16-1 Jalan BP 1, Bertam, 75200	
+Mamadil Outlet Syazzira	64454	31678	23	0	0	16-1 Jalan BP 1, Bertam, 75200	
 Naluri Alam Group	59482	30	124	55	0	5 Jalan Pe 3, Paya Rumput, 76450	+6063322166
 Nichi Auto Enterprise Sdn Bhd	65149	7649	45	55	0	62-1 Jalan CB 1, Cheng, 75250	+6062885554
 PG Fruit Farm	58260	46906	101	55	0	Jalan Kampung Pulau Gadong, Cheng	+60106529072
@@ -1269,7 +1269,7 @@ Surau An Nuriah	62901	51670	36	0	0	Klebang Kecil, Klebang Kechil
 TITIM Travel Melaka	14296	22721	8	54	0	3, Jalan Tangga Batu 1/2, 76400	+60133377789
 Teratak Sumayyah Homestay	64694	40273	70	54	0	47, Jalan Pokok Mangga 10 F, Balai Panjang, 75250	+60126374858
 Warung Santai Asean	65308	38453	2	54	0	WARUNG SANTAI ASEAN\nJALAN ASEAN 14a,TAMAN ASEAN\n75250 MALIM, MELAKA	+60126208035
-Apek Quek Takoyaki	62645	35315	32	53	0	34, Jalan GP 1, Bertam, 75200	+60106636181
+Apek Quek Takoyaki	62645	35315	32	0	0	34, Jalan GP 1, Bertam, 75200	+60106636181
 Apollo coffee	10444	29397	2	53	0	9557-C, Bukit Tempayan, Tangga Batu, 76400	+60193613552
 Ayam Penyet Mampir	64802	30914	2	53	0	Jalan bp 1 75250 bertam	+60172339123
 Cafe Lamanku	43127	25931	2	53	0	No 409-2 Batu 7 1/4, Bukit Rambai, 75250	+60196818249
@@ -1290,7 +1290,7 @@ Pusat Tuisyen Bijak Juara	65416	9044	433	53	0	Jalan Cheng Baru 1, 75250	+6017342
 Pusat Tuisyen HGTC | Malacca City	41966	16196	433	53	0	NO 3-1, Jalan 29, Tanjung Minyak, 75250	+6063573133
 Sang CGV	41762	47448	16	53	0	Gerai No 5, Medan Selera, Taman Rambai Utama Bukit Rambai 75200 Melaka Malaysia, Tanjung Minyak, 75250	+60135851721
 Stadium Asam Pedas	64841	2986	32	53	0	63 Jalan Inang 3, Paya Rumput, 76450	
-Stay99 House	62754	36429	1	53	0	11, Jalan GP 2, Melaka, 75200	+60182488812
+Stay99 House	62754	36429	1	0	0	11, Jalan GP 2, Melaka, 75200	+60182488812
 Taska Insyirah Ceria	48867	11693	106	53	0	24, Jalan Tmu 2, Tanjung Minyak, 75260	+60163577656
 Terendak Vapes Store	2998	917	286	53	0	34, Jalan Psu 1, Sungai Udang, 76300	+601153509991
 Twoherbs Cheng	65120	3426	23	53	0	17 Jalan Inang 4, Paya Rumput, 76450	+601126857267
@@ -1331,7 +1331,7 @@ Klinik Veterinar Klebang	44874	46998	282	51	0	19 Jalan Pantai Emas 6, Bukit Ramb
 Lira Homestay Melaka	36204	7939	70	51	0	19, Jalan BRP 3A, Tanjung Minyak, 75260	+60103572131
 Ng Hua Sdn Bhd	54533	36702	101	51	0	Lot 972, Lorong Pulau Gadong 5 Jalan Setulang Daing, Jalan Pulau Gadong, Klebang Besar, 75200	+6063346791
 Nur Hannah Collections	63777	40415	239	51	0	14, Jalan Pokok Mangga 10 F, Balai Panjang, 75250	+60136205116
-Pusat Tuisyen Anakku Maju	65120	30573	287	51	0	23-1 & 25-1 JALAN BP10, Jln Pulau Gadong, Bertam, 75200	+60173100331
+Pusat Tuisyen Anakku Maju	65120	30573	287	0	0	23-1 & 25-1 JALAN BP10, Jln Pulau Gadong, Bertam, 75200	+60173100331
 Sam Bundle	64443	31806	239	51	0	No 18 , Jalan BP1 Taman pulau gadong, Bertam, 75250	+60173064941
 rumakici	58066	40237	70	51	0	Jalan Setulang Daeng, Melaka, 75200	+60134453076
 Angah Corner	32193	19155	16	50	0	Jalan BR 2/1, Bukit Rambai, 75250	+60183242565

@@ -31,7 +31,7 @@ Aqua Clean Carwash & Detailing	24285	40384	404	96	1	Sebelah bhp, Merlimau, 77300
 FB Diner	29343	21424	2	96	1	JC 37, Jalan BMU 3, Merlimau, 77300	+601124740617
 Masjid Al Ghafur Merlimau Pasir	35714	36531	36	96	1	Jalan Merlimau / Batu Gajah, 77300	+60196553414
 Nazirul Wedding Planner	27152	31087	302	96	1	Jalan Anum 4, Merlimau, 77300	+60172307217
-Pasaraya Mega	26129	31091	245	96	1	1 Jalan Utama 2, Muar, 84000	
+Pasaraya Mega	26129	31091	245	0	0	1 Jalan Utama 2, Muar, 84000	
 Poliklinik Malaya, Merlimau	25975	30697	188	96	1	Jb 8061,Jalan Anum 1, Merlimau, 77300	+6062636128
 SJK Merlimau	23710	37758	40	96	0	Sjk (c) Merlimau, Jln Melaka, 77300	+6062631267
 Smile Auto Enterprise	22539	49923	150	96	1	km 25, jalan permatang serai, Jasin, 77300	+60176314192
@@ -50,7 +50,7 @@ Uitm Jasin	28615	22086	56	95	1	Merlimau
 66 Vision Optometry	28416	22122	327	94	1	Jalan Merlimau/Jasin, 77300	
 ABH Tint Studio	29684	22316	144	94	1	Merlimau, 77300	+60178892217
 Agrobank Merlimau	29052	22228	178	94	0	Agrobank Merlimau, JC108, Bandar Baru Merlimau Utara, Jalan Merlimau / Jasin, 77300	+6062633587
-Merlimau Burger Station	28961	22143	203	94	1	Jalan Merlimau,Jasin, 73000	+60175110228
+Merlimau Burger Station	28961	22143	203	94	0	Jalan Merlimau,Jasin, 73000	+60175110228
 Metal Fitness Center	29559	21967	49	94	1	JC 93, 94, JALAN BMU 4, Merlimau, 77300	+60126875457
 Muhammad Barbershop	27414	26560	110	94	1	Jalan Taman Harmoni 1, Merlimau, 77300	+60182304558
 MyKori Dessert Cafe	28888	21482	229	94	1	Merlimau, Ground Floor, JC14, Jalan BMU 1, 77300	+60176667890
@@ -61,7 +61,7 @@ Atroopers Station	29263	21789	414	93	1	No JC 40, Jalan BMU 3, Merlimau, 77300	+6
 Bradken Casting Sdn Bhd	14370	27792	522	93	1	Lot 20, Merlimau Industrial Estate, Merlimau, 77300, Merlimau, Melaka, Jasin	+6062632323
 Pusat Kokurikulum Melaka	56200	729	133	93	1	Pusat Kokurikulum Melaka, Johore Lama, 77300	+60137786321
 Restoran Al-Mashur	29280	22196	60	93	1	JC 52, Jalan BMU 3, Merlimau, 77300	+6062639473
-Sepet Bikestop	29292	21191	91	93	1	3 Jalan Mawar 3, Muar, 84000	
+Sepet Bikestop	29292	21191	91	0	0	3 Jalan Mawar 3, Muar, 84000	
 Sjkt Merlimau Melaka	28416	30925	50	93	1	SJKT MERLIMAU, 77300	+6062631195
 puteri chicken chop melaka	28313	24069	152	93	1	No15 Medan selera Merlimau point, 77300	+601161394676
 Debunga Petshop Merlimau	23341	39024	273	92	1	Jalan Melaka, Kampung Telok 77300 Merlimau Melaka	+60196238080
@@ -74,7 +74,7 @@ Perpustakaan Awam Merlimau	27278	25629	137	92	0	Merlimau	+6062632579
 Al Kauthar Merlimau	29855	20764	25	91	1	No. JC 154, Jalan BMU 7, Bandar Baru Merlimau Utara, 77300	+60138010376
 Bunga Manis Cafe (Route M110)	24712	37884	28	91	1	Jalan Jasin-Merlimau Arked Mara, 77300	+60123748182
 Kg Air Tawar Merlimau Melaka	41505	51729	64	91	0	KG. Air Tawar, Merlimau, 77300	
-Merlimau Night Market	29223	21732	196	91	1	Jalan Bandar Baru Merlimau Utara 2, 77000	+60132626661
+Merlimau Night Market	29223	21732	196	91	0	Jalan Bandar Baru Merlimau Utara 2, 77000	+60132626661
 ONEXOX	29383	22072	156	91	1	JC 116, Tingkat Bawah, Jalan BMU 2, Merlimau, 77300	+6062638888
 Pusat Islam	25047	21257	90	91	1	Merlimau, 77300	+601127535379
 SMK Dato' Abdul Rahman Yakub	25941	28416	102	91	0	Jalan Merlimau / Jasin, 77300	+6062631407
@@ -186,7 +186,7 @@ Warung 3 Beradik Warisan Songit	24980	35318	2	81	1	Jb571 batu 14 1/2, Jalan Merl
 FamilyMart	26117	43159	31	80	0	JC 19, Jalan BMU 1, Bandar Baru Merlimau Utara, 77300 Merlimau, Melaka	
 Kampung Sempang Pantai,Merlimau	9671	45031	64	80	0	Sempang	
 McCafé	29190	20649	10	80	0	PT 6370, Jalan BMU 1, Bandar Baru Merlimau Utara, 77300 Merlimau, Melaka	
-Pasaraya Sejati	22607	38708	13	80	1	1 Jalan Bunga Raya, Muar, 84400	+6062632377
+Pasaraya Sejati	22607	38708	13	80	0	1 Jalan Bunga Raya, Muar, 84400	+6062632377
 Politeknik Merlimau Melaka	24644	35889	137	80	0	Kementerian Pengajian Tinggi, K.B. no 1031, Pejabat Pos Merlimau, Merlimau, Melaka, 77300	
 RF Homestay with Private Pool	30111	23987	70	80	1	JC1374, Jalan bestari 4, Merlimau, 77300	+60196263374
 Surau Bandar Merlimau	23414	37639	243	80	0	Surau Bandar Merlimau, 77300	+6062635887
@@ -203,7 +203,7 @@ Surau Al-Munawwarah, Taman Merlimau Permai	21828	37657	90	78	0	PT 6271, JALAN ME
 Taman Sri Pertam, Air Tawar Merlimau, Melaka	49647	41568	64	78	0	Sebatu	
 7-Eleven	22789	38965	31	77	0	7 Eleven, Merlimau, 77300	
 Ain Homestay	27010	24977	70	77	1	3371, Jalan Mu 9, Merlimau, 77300	+60137062918
-Alpro Clinic Jasin Bestari	10655	40844	188	77	1	JC 168 JALAN BUNGA RAYA BANDAR JASIN BESTARI, Sempang, 77000	+60198600828
+Alpro Clinic Jasin Bestari	10655	40844	188	77	0	JC 168 JALAN BUNGA RAYA BANDAR JASIN BESTARI, Sempang, 77000	+60198600828
 Ayam Geprek SNA Kitchen	23370	25689	16	77	0	Taman Merlimau Permai, 77300	
 Cendol Tempurung Sebatu	62566	54376	2	77	0	KM29, Kampung Sebatu, Sungai Rambai, 77400	
 Dobi Bubblelab Merlimau (Self-service laundry)	29093	22231	100	77	1	109, Jalan BMU 2, Merlimau, 77300	+60146633424
@@ -218,7 +218,7 @@ Nasi Ayam Penyet Merlimau/Muar	24320	41162	108	77	0	Jalan Masjid Jamek Merlimau,
 Perigi Portugis	21196	47227	5	77	0	lot 4094,lorong perigi portugis jln pengkalan samak, Merlimau, 77300	
 Pirate Coffee Merlimau	27944	25001	202	77	0	Taman Merlimau Fasa 1, 75460	
 Politeknik Merlimau Melaka	620	9059	63	77	0	Merlimau, 77300	
-Restoran Norizan Soto	29104	44928	2	77	1	Jalan Melaka - Muar, Merlimau, 84000	+60126340869
+Restoran Norizan Soto	29104	44928	2	77	0	Jalan Melaka - Muar, Merlimau, 84000	+60126340869
 St.james's Church, Melimau Melaka	21254	37104	348	77	1	Merlimau	
 Taman Muhibbah Fasa 8	28768	32381	64	77	0	Fasa 8b, JC 3195, Jalan Muhibbah 9c, Merlimau, 77300	
 Taman Seri Pertam	42325	49848	64	77	0	Sebatu, 77300	
@@ -310,7 +310,7 @@ Warung Arafah	16185	46013	10	67	0	Makam Tun Teja, Jalan, Merlimau, 77300	+601155
 Project Theory Concept	29069	22151	2	66	0	JC 50, Jalan BMU 3, Merlimau, 77300	+60129377868
 Taska Kemas Kg. Merlimau Barat	22867	36314	106	66	0	Merlimau, 77300	
 Al Bathal Foods	49214	38381	2	65	0	JC 3280, MHH FASA 2, KAWASAN PERINDUSTRIAN MELAKA HALAL HUB SERKAM MERLIMAU, Jasin, 77300	
-Coway Merlimau-Agent Eyna	24433	36888	12	65	0	Jalan Utama, Pekan Merlimau, 77300 Merlimau, Melaka	+60129962307
+Coway Merlimau-Agent Eyna	24433	36888	12	0	0	Jalan Utama, Pekan Merlimau, 77300 Merlimau, Melaka	+60129962307
 Vape express merlimau	27727	24300	286	65	0	Jb2919, jalan mu 1,Taman merlimau utara Merlimau, 77300	+60162419624
 Warung Asam Pedas Melaung	3344	39129	28	65	0	Km 20, tambak lama, Tedong, 77300	+60142618172
 Al-Juna Bakery	29240	21855	68	64	0	JC 57, Tingkat Bawah, Jalan BMU 3, Merlimau, 77300	+60162206160

@@ -70,16 +70,16 @@ Kamunting Premix Plant	55489	20032	377	94	1	PT4188, Jalan Perusahaan 3, Asam Kum
 Kovil Sri Maha Sivalayam Aulong Temple	60427	45636	264	94	1	Lorong 6, Kampung Baru Aulong, Asam Kumbang, 34000	
 Sweet Secrets Cake House	63624	47559	68	94	1	36, Jalan Taman Pertama 2, Asam Kumbang, 34000	+601161044931
 Taman Paduka Setia	59630	57769	77	94	1	Jalan Paduka Setia, Asam Kumbang, 34000	
-Taman Saujana Jaya	64551	37469	77	94	1	448, Jalan Saujana, Asam Kumbang, 81000	
+Taman Saujana Jaya	64551	37469	77	94	0	448, Jalan Saujana, Asam Kumbang, 81000	
 Taman Simpang Bakti, Simpang	55637	62740	243	94	1	Lrg SB1, Asam Kumbang, 34700	
 买kaya 角	60944	48348	68	94	1	1106d, Lorong 45, Asam Kumbang, 34000	+60125956940
 兴隆咖啡馆	56786	46508	2	94	1	540, Jalan Pasar, Kampung Baru Aulong, Asam Kumbang, 34000	
 Acecourt Auto S/B @ Ford Motor Company	63720	64480	61	93	1	"No. 18992, Jalan Simpang Batu 2 1/2", Asam Kumbang, 34000	+6058481999
 GIATMARA Taiping	51774	33837	50	93	1	Lot 20834, Jalan Logam 6, Kawasan Perindustrian, Asam Kumbang, 34600	+6058912045
 HCS Agrochem	56991	62849	413	93	1	10 Lorong SB 10, Asam Kumbang, 34700	+60175650933
-Kari Ikan Sembilang Udang Galah Menggelupor (Roadside Outlet)	27062	12086	16	93	1	1 Jalan Medan Kamunting, 34600	+60126965605
+Kari Ikan Sembilang Udang Galah Menggelupor (Roadside Outlet)	27062	12086	16	93	0	1 Jalan Medan Kamunting, 34600	+60126965605
 Kilang Arang Kayu Kuala Sepetang Charcoal Factory	1433	58339	8	93	1	Jalan Matang Kuala Sepetang, Jebong, 34650	+60125145023
-Masjid Al-A'la	33331	25237	36	93	1	Kg. Air Puteh, 34700	
+Masjid Al-A'la	33331	25237	36	93	0	Kg. Air Puteh, 34700	
 Mee udang mak teh kuala Sepetang	10410	56218	74	93	1	Kuala Sepetang, Jebong	+6058582270
 Pusat Eko Matang Mangrove Forest Reserve, Kuala Sepetang	734	56391	204	93	0	Jebong	+60125145023
 Restoran Haryati	59284	13891	2	93	1	43, Lorong Pk 7, Asam Kumbang, 34600	+6058912584
@@ -133,7 +133,7 @@ Nice Education 优品教培中心 (Taiping)	64881	46766	287	89	1	322, Tingkat, 1
 Restoran Gulai Kawah corner	37694	36689	2	89	1	58, Lrg 1, Jebong, 34700	+60175440983
 Taman Seri Larut	48804	64697	27	89	1	Lorong 7, Jebong, 34700	
 Tok Wan Signature	64517	13906	74	89	1	131B, Lorong Pakawali, Asam Kumbang, 34600	+60146011430
-Wonder Farm Mushroom	30651	30527	101	89	1	lot 1626, Lrg 1, Kg. Air Puteh, 34700	+60164483813
+Wonder Farm Mushroom	30651	30527	101	89	0	lot 1626, Lrg 1, Kg. Air Puteh, 34700	+60164483813
 Zhen Heng Hardware	64688	60425	45	89	1	45 Lorong Pengkalan Maju 2, Pengkalan Aor, 34000	+6058471742
 昌發海鮮樓	62219	45870	44	89	1	356 Jalan Taman Kami, Asam Kumbang, 34000	+60124998770
 艋舺脚(新板)	49999	65032	2	89	1	28 Regat Simpang, Asam Kumbang, 34700	
@@ -146,7 +146,7 @@ The Bbq Garage	59141	13884	28	88	1	60 Jalan Kamunting, 34600
 学优补习中心	57731	58486	287	88	1	RPT, 9, Susur Paduka Setia 1, Jalan Paduka Setia, Asam Kumbang, 34000	+60165138683
 Amer Proton Kamunting	54436	13795	61	87	0	Lot 34482, Jalan Perusahaan 3, Asam Kumbang, 34600	+60134532535
 Beng Kamunting Auto Service	60558	17009	189	87	1	LOT 18884, Jalan Perusahaan 8, Asam Kumbang, 34600	+60193360811
-Giant	54579	39239	13	87	1	Lot 23831 Jalan Perusahaan 3, Kawasan Perindustrian Kamunting 3, Asam Kumbang	+6058051344
+Giant	54579	39239	13	87	0	Lot 23831 Jalan Perusahaan 3, Kawasan Perindustrian Kamunting 3, Asam Kumbang	+6058051344
 Go Holiday Taiping Homestay	59488	61720	1	87	1	65 Lorong SB 2, Asam Kumbang, 34700	+60165572093
 Kansai Sancora Paints Sdn Bhd	57662	14045	419	87	1	Lot 8206, Kawasan Perusahaan Kamunting, 34600	+6058918777
 Kedai Basikal Zul	65431	35576	91	87	0	537 Jalan Panglima Jaya, Asam Kumbang, 34000	+601111883979
@@ -240,7 +240,7 @@ Taman Pertama, Taiping	64734	47837	27	79	0	Taman Pertama, Asam Kumbang, 34000
 Tmn Mewah, Kamunting	59528	23452	64	79	0	Asam Kumbang	
 太平后廊昭惠庙	61126	47104	145	79	0	Jalan Sultan, Asam Kumbang, 34000	
 太平后廊金英祖師	62902	49226	90	79	1	14 Lorong M/B 16, Taman, Jalan Medan Bersatu, Asam Kumbang, 34000	+60167629953
-AlifsMart Garden	64472	53660	135	78	1	Lot A02, TF Value-Mart Taiping, Jalan Perusahaan 3, Kawasan Perindustrian Kamunting Raya, 34600 Kamunting Perak, Asam Kumbang	+60189560933
+AlifsMart Garden	64472	53660	135	0	0	Lot A02, TF Value-Mart Taiping, Jalan Perusahaan 3, Kawasan Perindustrian Kamunting Raya, 34600 Kamunting Perak, Asam Kumbang	+60189560933
 Deena Seafood	65268	15811	20	78	0	Lorong Teratai, Asam Kumbang, 34600	
 Kampung Aulong Lama	58356	53312	64	78	0	Kampung Aulong Lama, Asam Kumbang, 34000	
 Lakar Hijau "Design & Printing"	64858	5330	475	78	0	2322 Jalan Kolam 11, Asam Kumbang, 34600	+60175487226
@@ -259,7 +259,7 @@ Atas Momentum 小食光能量站	53157	51875	28	77	0	No 13, Tingkat 2, Lorong Be
 Aun Tong cafe, Malaysia's Most Historical Coffee Mill (since 1933)	49396	41215	10	77	0	8A, Jalan Assam Kumbang, Taiping, 34000	+6058075189
 Bawal Power Sempoi	58988	14412	2	77	0	Lot 2497, Taiping, 34600	+601135331741
 D Fish Home Centre	64011	47635	273	77	0	44, Jalan Taman Pertama 2, Taiping, 34000	
-FAME Futsal	49152	45055	109	77	0	Jalan Perusahaan 1, 34600 Kamunting, Perak, Asam Kumbang	
+FAME Futsal	49152	45055	109	0	0	Jalan Perusahaan 1, 34600 Kamunting, Perak, Asam Kumbang	
 Gather & Dine	53077	51859	28	77	0	No 9,, Lorong Simpang Bersatu 11, Taiping, 34700	
 Homepasta	65344	35535	28	77	0	499 Jalan Panglima, Taiping, 34000	
 Homestay Taman Yayasan	52861	22715	70	77	1	368, Lorong Yayasan 21, Asam Kumbang, 34600	+601172450612
@@ -359,7 +359,7 @@ Taman Kamunting Permai	65365	26344	27	73	0	32 Jalan Taman Kamunting Permai, Asam
 Taman Mewah Kmtg	61485	21950	64	73	0	Asam Kumbang	
 林豆水茶室	62395	50511	2	73	0	63, Jalan Medan Bersatu, Asam Kumbang, 34000	
 清云坛清水祖师公	59483	45775	145	73	1	113, 115, Lorong 6, Asam Kumbang, 34000	+60165339132
-Bos'Que Fried Chicken	59295	42405	152	72	1	Anjung Selera, TF Value Mart Taiping, Lot 23831, Jalan Perusahaan 3, Kawasan Perindustrian Kamunting 3, Kamunting Raya, 34600 Kamunting, Perak	+60129275592
+Bos'Que Fried Chicken	59295	42405	152	72	0	Anjung Selera, TF Value Mart Taiping, Lot 23831, Jalan Perusahaan 3, Kawasan Perindustrian Kamunting 3, Kamunting Raya, 34600 Kamunting, Perak	+60129275592
 Clean N Fresh Laundry	57753	58466	100	72	1	RPT Paduka Setia, 11, Susur Paduka Setia 1, Asam Kumbang, 34000	+60122038293
 JSP Anqin Ban and Homework Center	64750	47676	50	72	1	309, Jalan Taman Pertama 7, Asam Kumbang, 34000	+60166264196
 Jerneh Jaya 2 Enterprise	61041	22520	13	72	1	17, Lorong Mewah 8, Asam Kumbang, 34600	+6054620452
@@ -375,7 +375,7 @@ Hentian Gunung Semanggol	30606	62917	7	71	1	Matang
 HomeStay Taiping	61468	44439	1	71	1	762 Lorong 15, Asam Kumbang, 34000	+60194224821
 Mahyu Homestay	64722	39082	70	71	1	234, Jalan 20, Asam Kumbang, 34000	+60125943521
 Perumahan Awam Batu 2 1/2	64449	65359	77	71	0	Jalan Taman Kaya, Asam Kumbang	+60165052090
-SK Ayer Putih	34014	13808	254	71	1	SK Ayer Putih, Jalan Baru Ayer Putih, Kg. Pak Dollah, 34700	+6058915711
+SK Ayer Putih	34014	13808	254	71	0	SK Ayer Putih, Jalan Baru Ayer Putih, Kg. Pak Dollah, 34700	+6058915711
 Taiping TEKAH JAYA Homestay	54004	43520	1	71	1	8 Jalan TJ 2, Asam Kumbang, 34000	+60139316871
 Taman Long Jaafar, Kpg Boyan	63334	51459	64	71	0	Taiping	
 Taman Tasik Kamunting	58373	23436	27	71	0	Jalan Kamunting, Asam Kumbang	

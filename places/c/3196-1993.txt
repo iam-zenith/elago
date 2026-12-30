@@ -186,7 +186,7 @@ Snooker KWONG SAI	28478	42222	28	93	1	江沙广西会馆大厦, Kuala Kangsar, 3
 Taman kenas	21003	52024	77	93	1	D3, Kuala Kangsar, 33000	
 Tom Yum Celup Original Thai	38508	36623	2	93	1	Lot 7A,KPG, Kuala Kangsar, 33040	+601112547988
 成益冷藏食品批发/零售 Sheng Yik Frozen Food	8664	36575	945	93	1	22 Jalan Bunga Raya 7, Kuala Kangsar, 33000	+60125072778
-AMBA WATER FALL Campsite Batu Hampar	31578	41611	375	92	1	Batu Hampar, Kuala Kangsar, 33700	+60198503952
+AMBA WATER FALL Campsite Batu Hampar	31578	41611	375	92	0	Batu Hampar, Kuala Kangsar, 33700	+60198503952
 Bubble Tech Enterprise	29496	46280	53	92	1	15 Jalan Taman, Kuala Kangsar, 33000	+60146030333
 D Teratak Robeah	43269	50959	28	92	1	kawasan muzium di raja, Kuala Kangsar, 33000	+60194727450
 Dewan Penginapan Mahasiswa Maipk	35248	57957	69	92	1	DPM Maipk Block A, 1345 Persiaran Puteri 3/16, Kuala Kangsar, 33000	
@@ -198,7 +198,7 @@ Masjid Hidayatul Ummah	35170	26647	36	92	0	Kuala Kangsar, 33000
 Pejabat Veterinar Daerah Kuala Kangsar	18437	41498	282	92	1	Jalan Taiping, Kuala Kangsar, 33000	+6057761119
 Restoran Saudiah Ali Nasi Kandar	31141	42757	60	92	1	Jalan Khoo Leng Yan, Kuala Kangsar, 33000	+60134659744
 Restoran Syiok	32677	40596	2	92	1	1998, Jalan Daeng Selili, Kuala Kangsar, 33000	+60135365157
-Rimbun spa	35373	44074	23	92	1	Restaurant Rimbun, 52 Jalan Koperasi 1, Ipoh, 31400	
+Rimbun spa	35373	44074	23	0	0	Restaurant Rimbun, 52 Jalan Koperasi 1, Ipoh, 31400	
 SK Sayong	44632	39399	63	92	0	Sayong	
 Stesen MARDI Kuala Kangsar	6325	48642	72	92	1	Kuala Kangsar, 33000	+6057749000
 Taman Kuala Kangsar	22522	29640	64	92	0	Kuala Kangsar	
@@ -316,7 +316,7 @@ Yap Motor K.K Sdn Bhd	28074	41723	61	86	1	Jalan Taiping, Kuala Kangsar, 33000	+6
 38 taman sri pelangi kuala kangsar	18352	61446	77	85	1	34, Persiaran Pelangi 1, Kuala Kangsar, 33000	
 Al-Basha Mesir Restaurant	19080	42025	75	85	1	Lot, 37A, Jalan Taiping, Kuala Kangsar, 33000	+6057768082
 Balai Bomba Dan Penyelamat Kuala Kangsar	20907	42176	326	85	0	Balai Bomba dan Penyelamat Kuala Kangsar, Jalan Taiping, 33000	+6057764444
-Bazaar Kurma Sumayyah	11634	40576	135	85	1	No 8281, Jalan Suda Bahagia\n, Kampung Buaya, 33300	+601115863588
+Bazaar Kurma Sumayyah	11634	40576	135	85	0	No 8281, Jalan Suda Bahagia\n, Kampung Buaya, 33300	+601115863588
 Chun Gym	30117	49817	49	85	1	Lt 2105D 18jalan bukit kerajaan, Kuala Kangsar, 33000	+60125429097
 Dewn Bendahara, Wisma MPKK, Kuala Kangsar	31801	41881	133	85	1	Kuala Kangsar	
 Farmasi Chandan	30805	50623	181	85	1	No. 10, Persiaran Chandan 1, Kuala Kangsar, 33000	+6057700544
@@ -474,7 +474,7 @@ Masjid Jame Almarbawi Lubuk Merbau	10427	38129	36	79	1	Kg Lubuk Merbau, Kuala Ka
 Mokti's	31112	42490	167	79	1	G-24, Kuala Kangsar, 33000	+601172692515
 No. 30,Taman Sheikh Tahir	22812	38739	80	79	0	No.30, Taman Sheikh Tahir, Kuala Kangsar, 33000	
 Police Ipd Kuala Kangsar	31749	41133	48	79	0	Jalan Taiping, Kuala Kangsar, 33000	
-Polytechnic Muadzam Shah	32067	50710	56	79	1	Lebuhraya Tun Abdul Razak, Kuala Kangsar, 26700	+60174235236
+Polytechnic Muadzam Shah	32067	50710	56	79	0	Lebuhraya Tun Abdul Razak, Kuala Kangsar, 26700	+60174235236
 RISDA Kuala Kangsar District Office	24542	43199	307	79	1	48, Jalan Dato Sagor, Kuala Kangsar, 33000	+6057731000
 Rama Vilaas	30970	42727	60	79	1	G-14, Kuala Kangsar, 33000	+60165493097
 Restoran Nasi Kandar Anisa	32688	41369	60	79	1	33000, 1-14, Jalan Temenggong Wan Hassan, Kuala Kangsar	+60165902908
@@ -516,7 +516,7 @@ Galeri Seni Raja Shahriman	25184	40861	46	77	0	2, Jalan Istana Bukit Chandan, 33
 Gardenku	25128	39588	73	77	0	Jalan Taiping, Kuala Kangsar, 33000	
 Gelanggang Petanque JKR Kuala Kangsar	34087	37033	42	77	0	52, Jalan Daeng Selili, Kuala Kangsar, 33000	
 Gerai Makan Simpang, Kuala Kangsar, Perak.	10836	41999	121	77	0	Jalan Taiping, Kuala Kangsar, 33000	
-Hi Cut Professional Salon	23563	41964	111	77	1	33300, 1, Jalan Taiping, Kuala Kangsar, 33000	+60149142990
+Hi Cut Professional Salon	23563	41964	111	77	0	33300, 1, Jalan Taiping, Kuala Kangsar, 33000	+60149142990
 Hi-Home Hardware & Electrical	26948	50760	71	77	0	Persiaran Taman Chandan Putri 8/1, Kuala Kangsar, 33000	+6057700181
 Hotel Ezi Inn, Kuala Kangsar	25463	41633	1	77	0	No 51&52, Kuala Kangsar, 33000	+6057771111
 I-KA Kitchen Design	15633	41716	71	77	0	NO. 2, TAMAN TALANG, KUALA KANGSAR, 33000	+6057773112
@@ -618,7 +618,7 @@ Masjid Ubaidiah Kuala Kangsar	38696	48203	90	75	1	Kuala Kangsar
 Master Mobile Repair	32205	42821	380	75	1	28, Jalan Kangsar, Kuala Kangsar, 33000	+60146036738
 Mini Stadium Kuala Kangsar	33416	39139	277	75	1	Kuala Kangsar, 33000	
 Pasar Malam RPA 1	20457	52884	252	75	1	Jalan Sultan Iskandar Shah, Kuala Kangsar	
-Poliklinik Pangkor	31408	50438	188	75	1	No. 446, Lorong Belakang, 32300 Pangkor, PerakNo. 446, Lorong Belakang, 32300, Pangkor, Perak, Kuala Kangsar	+6056851796
+Poliklinik Pangkor	31408	50438	188	75	0	No. 446, Lorong Belakang, 32300 Pangkor, PerakNo. 446, Lorong Belakang, 32300, Pangkor, Perak, Kuala Kangsar	+6056851796
 SK Magic Kuala Kangsar	22078	47328	12	75	1	25 Persiaran Bendahara 3, Kuala Kangsar, 33000	+60137255792
 Sk Rambai Tujuh	14029	43869	50	75	1	Kuala Kangsar	+6057762310
 Surau Al-Aman, Taman Jasa	18824	48687	98	75	0	Kuala Kangsar	
@@ -842,7 +842,7 @@ Surau Big School MCKK	29587	38668	90	63	0	Kuala Kangsar
 Surau Kota Lama Kanan	37705	32385	36	63	0	37, Jalan Masjid, Kuala Kangsar, 33040	
 Warung Moyang	37506	18985	16	63	0	No 28 3/4, Kuala Kangsar, 33000	+60173890374
 X Com Enterprise	31379	42433	357	63	0	11 Persiaran Bendahara, Kuala Kangsar, 33000	+60124642656
-萬和壇三教法院(華師傅)	32768	51930	90	63	0	52 Laluan Menglembu 4, Ipoh, 31450	+60182273968
+萬和壇三教法院(華師傅)	32768	51930	90	0	0	52 Laluan Menglembu 4, Ipoh, 31450	+60182273968
 Casa_Idaman1805	34964	53905	1	62	0	No 1805, Persiaran Puteri 3/28, Taman Chandan Puteri 3, Kuala Kangsar, 33000	+60129769924
 Homestay Sayong, Kuala Kangsar	53714	48166	70	62	0	No 17B Kampung Sayong Masjid, 33040	+60135974731
 Kg Sayong Tengah	44914	40947	64	62	0	SAYONG TENGAH, Kampung NO 52 KG, lorong ismailliah, 33040	
@@ -950,7 +950,7 @@ Pusat Latihan Komputer Karisma	31038	43144	596	56	0	No. 7, Atas Terminal Bas Kua
 Rksn Maju Jaya Ent.	47848	2645	45	56	0	NO.4, KEDAI KOPERASI, PERSATUAN PENDUDUK DESA SERI ISKANDAR, Sayong, 33600	+60125100568
 Warong Kek Jaya	31106	42998	68	56	0	57, Persiaran Bendahara 3, Kuala Kangsar, 33000	+6057765818
 江沙晶晶幼儿园	18124	64350	50	56	0	273 Jalan Sultan Iskandar, Kuala Kangsar, 33000	+60165201608
-祯圆茶苑 Zhen Yuen Cha Yuan	29058	38573	242	56	0	4 Jalan Lintang 1, Sungai Siput, 31100	+60195412698
+祯圆茶苑 Zhen Yuen Cha Yuan	29058	38573	242	0	0	4 Jalan Lintang 1, Sungai Siput, 31100	+60195412698
 88 Corner	31197	49490	2	55	0	1 Persiaran Chandan Putri, Kuala Kangsar, 33000	+60133828072
 AMANI Tom Yam	35373	54309	2	55	0	1169, Persiaran Puteri 3/2, Kuala Kangsar, 33000	+601139562395
 Afiat Spa	18358	41858	23	55	0	jalan taiping, kuala kangsar, 33000	+60125220145

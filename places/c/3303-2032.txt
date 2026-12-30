@@ -6,9 +6,9 @@ St. Mark's Chapel	53543	15995	679	97	1	Jalan Kuching - Serian, 93250
 Petronas	25150	381	41	96	0	Lot 650, Block 3, Sentah, Segu Land District, Batu 12, Jalan Kuching - Serian, Siburan, 93250	+6082614794
 Rajah Charles Brooke Memorial Hospital	14700	12817	275	95	0	Batu 13, Jalan Puncak Borneo, Siburan, 93250	+6082611123
 St. Augustine's Church	33234	34315	679	95	1	Kuching, 94200	
-V Valley Cafe	12094	33965	28	94	1	Jalan Puncak Borneo 15th mile, Kuching, 93250	+60168882099
-Kelab Paintball Mambong	35083	35486	465	93	1	Kampung Mambong, Jalan Mambong-Sarig, Kuching, 93250	+60198484248
-Kuarters Penjara Puncak Borneo	18653	25527	133	93	1	Borneo Restu Sdn Bhd, 18 Jalan Stutong, Kuching, 93250	
+V Valley Cafe	12094	33965	28	94	0	Jalan Puncak Borneo 15th mile, Kuching, 93250	+60168882099
+Kelab Paintball Mambong	35083	35486	465	93	0	Kampung Mambong, Jalan Mambong-Sarig, Kuching, 93250	+60198484248
+Kuarters Penjara Puncak Borneo	18653	25527	133	93	0	Borneo Restu Sdn Bhd, 18 Jalan Stutong, Kuching, 93250	
 Sarawak Biodiversity Centre	15189	9956	518	93	1	KM20 Jalan Borneo Heights Semengoh, Kuching, 94200	+6082610610
 Unique Titan Machinery	42086	12048	541	93	1	L841, 14th miles, Jln Kuching -Serian, Jalan Kampung Pengiran, Siburan, 93250	+6082611110
 Sk St Francis Xavier,Seratau	54294	18752	348	92	1	Siburan	
@@ -25,7 +25,7 @@ Kolej Sains Kesihatan Bersekutu Kuching	13988	14560	56	84	1	Lot 221, Batu 13 Jal
 Petronas Batu 13 Kuching-Serian	30810	8852	28	84	1	Siburan	
 Petronas Batu 13 Kuching-Serian	36784	9266	28	84	0	Siburan	
 TLC International Preschool - Siburan	27773	5182	50	84	1	17 Lorong 1, Siburan, 94200	+60168282147
-Suzy Hair and Beauty Studio	12060	33975	224	82	1	Ground Floor Sublot 17 (Survey Lot 1390) 15th Mile, Jalan Puncak Borneo, Kuching, 93250	+60126473859
+Suzy Hair and Beauty Studio	12060	33975	224	82	0	Ground Floor Sublot 17 (Survey Lot 1390) 15th Mile, Jalan Puncak Borneo, Kuching, 93250	+60126473859
 penjara puncak Borneo	19450	26095	243	82	0	Siburan, 93450	
 Anglican Worship Centre	39378	9380	679	81	0	29 Jalan Muhibbah, Kuching, 93400	
 Semenggoh Orang Utan Sanctuary	8908	3639	333	81	1	Kuching	
@@ -35,7 +35,7 @@ BEM Taman Sri Muhibbah	36835	9219	145	78	0	Jalan Kuching - Serian, Siburan, 9325
 Hospital Mental Batu 7	29735	8429	275	78	1	Siburan	
 KONAK MANAH HOME Supplies	36135	8941	430	77	1	14 Lorong 1, Kuching, 93250	+601115035752
 Semenggoh Wildlife Centre	16383	4384	15	77	1	Jalan Puncak Borneo, Kuching, 93250	+6082618324
-Ibu Pejabat Penjara Sarawak	18847	24259	133	76	1	KM 23, Jalan Puncak Borneo, Siburan, 93250	+6082614005
+Ibu Pejabat Penjara Sarawak	18847	24259	133	76	0	KM 23, Jalan Puncak Borneo, Siburan, 93250	+6082614005
 Kpg Seratau!	53982	18361	64	76	0	Siburan	
 Taman Sri Arjuna	13949	1177	64	76	0	Lorong 14 Kampung Sri Arjuna, Kuching, 93250	
 Beishi Trading Co	62941	23472	538	75	0	Lot 989 Block 5, Jalan Kuching-Serian, Sentah Segu land District, 94200	+60138661936
@@ -46,7 +46,7 @@ Sinar Food Court	15092	15290	147	75	0	Jalan Puncak Borneo, Siburan, 93250
 Warong Bik Jas	27005	5138	139	75	0	Batu 12 Jalan Kuching / Serian., Siburan, 93250	
 Kampung Petag	28757	61735	64	74	0	Kuching	
 Kampung Punau	3891	48160	64	74	0	Siburan	
-SK Semenggok	30788	9256	50	74	1	D/A Ppdk Padawan, Lorong 17, Off Jalan Kapor Kuching, Siburan, 93150	+6082614178
+SK Semenggok	30788	9256	50	0	0	D/A Ppdk Padawan, Lorong 17, Off Jalan Kapor Kuching, Siburan, 93150	+6082614178
 Catholic Memorial Park	14233	23077	307	73	0	13th Miles	
 Institut Latihan Kementerian Kesihatan Malaysia Kuching, Sarawak Official	14478	11412	6	73	0	Lot 221, Batu 13 1/2, KM 22,Jalan Puncak Borneo, Siburan, 93250	+6082628990
 Kampung Petag	29155	59672	64	73	0	Kuching	
@@ -65,7 +65,7 @@ Kpg jawa Semenggok	26857	5699	64	70	0	Siburan
 Masjid Darul Ibadah, Pulapol Kuching, Sarawak	11565	30042	36	70	1	Siburan	
 Klinik Ibu & Anak, Rajah Charles Brooke Memorial Hospital, Jln Puncak Borneo, Kuching.	59733	12995	34	69	0	Kuching	
 Rumah Kanak-Kanak	26794	10648	133	69	0	Peti Surat 3293, KM 12, Jalan Kuching / Serian, Siburan, 93250	+6082625055
-SK Sitang Petag	28609	61742	50	69	0	D/A Ppdk Padawan, lorong 17, Off Jalan Kapor Kuching, 93150	+6082656101
+SK Sitang Petag	28609	61742	50	0	0	D/A Ppdk Padawan, lorong 17, Off Jalan Kapor Kuching, 93150	+6082656101
 莲兴花园Lian Hin Garden trading	65524	24862	73	69	0	5 Jalan Batu Bata, Kuching, 93200	+60198569548
 Seventh-Day Adventist Church, Kpg Tarat Mawang	31061	5802	145	68	0	Kpg Tarat Mawang, Siburan	
 Kampung Seratau	54010	18541	64	67	0	Siburan	

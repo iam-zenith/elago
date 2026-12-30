@@ -34,7 +34,7 @@ Pahang Raub Tong Nam Bee	59648	54352	2	98	1	55, Jalan Tun Razak, Raub, 27600	+60
 Pekan Sehari Raub	59232	53011	252	98	1	Jalan Padang, Raub, 27600	
 Petronas Raub	52127	42423	41	98	0	KM 3, Jln Cheroh - Batu Malim, Raub, 27600	+601300888181
 Pin Cha	59977	54148	28	98	1	Dewan MCA, Jalan Tun Razak, Raub, 27600	+601121994369
-Ratha Baru Restaurant	59608	54846	2	98	1	82, Jalan Tun Razak, 26700, Raub, Pahang, 80, Jalan Tun Razak, 27600	+6093561651
+Ratha Baru Restaurant	59608	54846	2	98	0	82, Jalan Tun Razak, 26700, Raub, Pahang, 80, Jalan Tun Razak, 27600	+6093561651
 Raub Bus Terminal	58555	50761	388	98	1	Jalan Dato Abdullah, Raub, 27600	
 Shero Fitness Studio	57702	53826	49	98	1	Raub, 27600	+60169863347
 Sultan Abu Bakar Mosque	59926	44346	36	98	1	Masjid Sultan Abu Bakar, Jalan Tengku Abdul Samad, Raub, 27600	+60166276612
@@ -119,7 +119,7 @@ Masjid Mahabbah	52423	43429	36	93	1	KM 2.5, Jln Cheroh - Batu Malim, Raub, 27600
 Monica Homestay Raub	59591	58724	39	93	1	Taman Lee Man, Raub, 27600	
 Padang Milo Raub	57138	46348	42	93	1	Jalan Tengku Abdul Samad, Raub, 27600	
 Puspakom Raub	51660	33661	133	93	1	Gali	+6093550088
-Tunas Manja Raub	63749	50436	135	93	1	Raub, 26800	+6093562333
+Tunas Manja Raub	63749	50436	135	93	0	Raub, 26800	+6093562333
 Wong Hon Kee	51732	40878	11	93	0	Jalan Cheroh, Raub, 27600	+6093553596
 Yim Kopi	59762	54046	10	93	1	HADAPAN, 43, Lorong Tun Razak, Raub, 27600	+601113393978
 武吉公满蔡豆腐批发商	56547	34950	16	0	0	121 Jalan Bukit, Kajang, 43000	+6093553048
@@ -167,7 +167,7 @@ Hotline Telecommunication Trading	59500	53714	156	89	1	No. 30, Jalan Tun Razak, 
 LS Motor Perodua Raub	59983	55409	61	89	1	Perodua pusat perniagaan Inderapura, Raub, 27600	+6093562328
 Mahkamah Sesyen Raub	57992	54803	345	89	1	Raub	+6093552741
 Public Bank Raub	63704	49795	178	89	0	18, Jalan Lipis, Raub, 27600	+6093553471
-Restoran Ehsan	64637	49152	60	89	1	29 Jalan Tun Ismail, Raub, 25000	+6095157289
+Restoran Ehsan	64637	49152	60	89	0	29 Jalan Tun Ismail, Raub, 25000	+6095157289
 劳勿恩纳中医馆 M.E. Care Tcm Raub	57326	42057	281	89	1	96, Lorong Putra Raub 2, 27600	+60109889686
 Bank Islam Malaysia Berhad - Raub	60148	55684	178	88	1	16474, Jalan Tras, Raub, 27600	+6093450120
 Eco-Shop	58328	50799	31	88	1	Jalan Perdagangan 4, Raub, 27600	
@@ -255,7 +255,7 @@ Taman bandar raub	57361	42855	298	82	0	Gali
 Tealive	57742	43192	28	82	0	118, Lorong Putra Raub 2, 27600	+6093563412
 客廣坊	59624	54058	2	82	1	35, Jalan Tun Razak, Raub, 27600	+60167282713
 都赖华校	49396	40517	50	82	1	都赖, Gali, 27670	+6093615560
-Biobenua Teknoloji Sdn. Bhd.	63220	50136	889	81	1	Lot A-108, Kenanga Avanue, Nusa Dusun Orchard Resort, KM.51, Kuala Linggi, 78200 Kuala Sungai Baru, Melaka, Raub	+60173997770
+Biobenua Teknoloji Sdn. Bhd.	63220	50136	889	81	0	Lot A-108, Kenanga Avanue, Nusa Dusun Orchard Resort, KM.51, Kuala Linggi, 78200 Kuala Sungai Baru, Melaka, Raub	+60173997770
 IchiZen Japanese Restaurant	57566	54393	175	81	1	No. 9, Raub, 27600	+60182393353
 Oriental Tit Tar Raub (Tit Tar 跌打)	57047	42072	550	81	1	No 30, Lorong Putra Raub 1, 27600	+60163333787
 Pejabat Hutan Daerah Raub	56268	44038	133	81	1	Pejabat Hutan Daerah Raub, Rotan Tunggal, Gali, 27600	+6093551060
@@ -275,7 +275,7 @@ YS Auto Service Centre	51501	40159	150	81	1	NO.8, TINGKAT BAWAH KAMPUNG, Raub, 2
 银城健康素食馆	64563	49685	184	81	1	Raub	+60199886383
 Bata	58976	50997	289	80	1	36, JALAN DATO' ABDULLAH, RAUB, 27600	
 CelcomDigi Express Lite Store Raub	59568	54563	288	80	0	No 59, Tun Razak, Raub 27600 Pahang	
-Cuckoo Raub	57162	56052	45	80	1	27-4 Cuckoo Raub Agent, 27300	+60123455285
+Cuckoo Raub	57162	56052	45	80	0	27-4 Cuckoo Raub Agent, 27300	+60123455285
 FamilyMart	57304	43370	31	80	0	No. 111, Lorong Putra Raub 2, Pusat Perniagaan Putra Raub, 27600 Raub, Pahang	
 KFC RAUB 2	59494	55125	32	80	0	No.1, Pusat Perniagaan Raub, 27600 Raub	
 Lee Kim Chuan Insurance 吕金宏保险	63368	49830	270	80	1	No 67 1st Floor, Raub, 27600	+60189036606

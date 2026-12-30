@@ -20,7 +20,7 @@ Kashkha	56286	23770	310	99	1	Lot G79, Ground Floor, Mitsui Outlet Park, 64000 Se
 Kashkha	63209	51139	310	99	1	Kuala Lumpur International Airport Terminal 2, 27, 43900, Sepang, 64000	+601135950156
 Marimekko	56479	22653	239	99	1	G-80, Ground Floor, Mitsui Outlet Park KLIA Sepang, Persiaran Komersial, 64000 KLIA Sepang, Selangor	+60129883027
 Masjid Sultan Abdul Samad	55722	17570	36	99	0	Jalan Klia 1, Kuala Lumpur International Airport, 64000	+60388864282
-McDonald's	62413	50395	203	99	1	Low Cost Carrier Terminal 43909 Jalan Klia S3, Kuala Lumpur International Airport, 43900	+60387060492
+McDonald's	62413	50395	203	99	0	Low Cost Carrier Terminal 43909 Jalan Klia S3, Kuala Lumpur International Airport, 43900	+60387060492
 McDonald's	65035	53911	203	99	0	Lot L3-47 - L3-50 & L3-33, Level 3, Gateway @ KLIA, 2, H.S (D) 7429, PT, Lapangan Terbang Antarabangsa Kuala Lumpur, No 13, Bandar, Kuala Lumpur International Airport, 64000	+60387871462
 McDonald's Petronas KLIA DT	60877	34844	32	99	0	Lot PT 3906, Jalan Terminal KLIA (Outbound), 64000, Sepang	+60393880012
 Michael Kors	64711	53798	105	99	1	Kuala Lumpur International Airport Terminal 2 (KLIA T2), 64000	+60387787253
@@ -157,7 +157,7 @@ VOIR @ Mitsui Outlet Park KLIA	56251	23249	239	92	0	Lot F30, First Floor, Mitsui
 World Game Museum	63084	51050	414	92	1	Level 2 Mezannine KLIA2, Kuala Lumpur International Airport, 43900	
 Aigner	56086	23564	25	91	0	G28B, Mitsui Outlet Park KLIA Sepang, Persiaran Komersial, Kuala Lumpur International Airport, 64000	+60387871113
 Ed Hardy	56786	22315	25	91	1	G72, Mitsui Outlet Park, Kuala Lumpur International Airport	+601112262652
-G-Mart Autocity Subang	62208	5584	383	91	1	Lot 2801, Seksyen U6, Kampung Melayu Subang, Labu, 40150	+60193434882
+G-Mart Autocity Subang	62208	5584	383	91	0	Lot 2801, Seksyen U6, Kampung Melayu Subang, Labu, 40150	+60193434882
 Boat Noodle	62458	50592	44	90	1	L3-52, Gateway KLIA, Terminal KLIA2, Kuala Lumpur International Airport, 64000	+601160992578
 Bread Story	63465	49115	68	90	1	Kuala Lumpur International Airport	
 Flight Club (International Departures, Contact Pier, KLIA Terminal 1)	64944	53563	2	90	1	CPI-4-A04, Contact Pier International, Terminal 1, Sepang 64000,Selangor, Kuala Lumpur International Airport	+60387760909
@@ -181,10 +181,10 @@ Bumbu Desa Malaysia - KLIA2	63351	50620	108	88	0	S-2-3-L07, Depart Hall KLIA 2, 
 FN CarWash	40709	4622	274	88	1	Jalan Masjid, Rancanggan Tanah Belia, Bukit Changgang, Banting, 42700	+60163345382
 FUIYOH! It’s UNCLE ROGER - KLIA2 Food District	62435	50220	44	88	1	Lot 33 & 47, K1), Food District, Level 3, KLIA T2 Departure Ln, Kuala Lumpur International Airport, 64000	
 Fitflop	56667	23078	289	88	1	G88, Mitsui Outlet Park, Kuala Lumpur International Airport	+60172098055
-Hidayah Centre Foundation Selangor	65535	0	146	88	1	18 Jalan SS 19/6, Subang Jaya, 47500	+60138178159
+Hidayah Centre Foundation Selangor	65535	0	146	0	0	18 Jalan SS 19/6, Subang Jaya, 47500	+60138178159
 NCT Smart Industrial Park	21139	51036	77	88	1	Jalan Langat Lestari, Sepang, 64000	+60193733387
 Oji Asia Packaging Sdn Bhd	37324	6630	692	88	1	Banting	+60331825312
-Polo Haus	62703	49215	25	88	1	Kuala Lumpur International Airport, 31650	+6053217643
+Polo Haus	62703	49215	25	88	0	Kuala Lumpur International Airport, 31650	+6053217643
 Stadium Hoki Taman Daya	63675	51135	1075	88	1	Kuala Lumpur International Airport	
 Suria Industrial Park Sales Gallery	62372	7491	77	88	1	Jalan SIP 1, Labu, 43900	+601111332123
 港都香港 KD Hongkong Restaurant	62731	50047	11	88	0	L2M-23, Level 2M, Terminal klia2, KL International Airport, Jalan klia2/1, Kuala Lumpur International Airport, 64000	+60387878104
@@ -426,7 +426,7 @@ Renoma	56439	23668	239	77	0	Mitsui Outlet Park KLIA, G02, Persiaran Komersial, K
 Restoran Al-Fidha	41187	8249	60	77	0	Jalan Lu 2/2, Banting, 42700	
 Restoran Nasi Kandar Haliza	62156	8012	60	77	0	Jalan SIP 1, Sepang, 43900	
 Restoran Planet Seafood Jueliey Tomyam	44453	6386	3	77	0	2, Jalan Murni 1/2, Taman Langat Murni, Banting, 42700	
-Restoran Sari Ratu	52946	13750	44	77	0	Jalan SS6/5A, Kelana Jaya, 47301	+60378064122
+Restoran Sari Ratu	52946	13750	44	0	0	Jalan SS6/5A, Kelana Jaya, 47301	+60378064122
 Richeese Factory	61861	49612	152	77	0	L2-15 A, Sepang, 43900	
 Roaming Man	62634	51053	6	77	0	Lot 3-2 Departure Hall, Sepang, 64000	+60327159971
 Rojak SS15 Subang Jaya	62275	7929	74	77	0	Jalan SIP 1, Sepang, 43900	
@@ -503,11 +503,11 @@ Taman Langat Utama.Banting Selangor	42939	7724	64	74	0	Banting
 Aerotel Kuala Lumpur's Bar	62907	50226	2	73	1	Level 2M, gateway@klia2, Terminal klia2, Kuala Lumpur International Airport, 64000	+60387780808
 Anggun WORLD GOLD - KEDAI EMAS Banting	44987	6421	228	73	1	16 Jalan Murni 1/3, Banting, 42700	+60183762269
 Ayam Goreng Lambong Langat Murni	45829	7823	2	73	1	Jalan Murni 1, Banting, 42700	+60169559155
-College IHKM	1206	64991	287	73	1	No 13-2, Jalan Dagang SB 4/3, Taman Sg Besi Indah, Seri Kembangan, 43300	+60194433431
+College IHKM	1206	64991	287	0	0	No 13-2, Jalan Dagang SB 4/3, Taman Sg Besi Indah, Seri Kembangan, 43300	+60194433431
 Kampung labohan dagang,banting	8590	9708	64	73	0	Banting	
 Mh Mizan enterprise	43178	4315	101	73	0	Lorong Bunga Raya, Banting, 42700	+60178467159
 Nasi Dagang Ori Ganu Kak Jah	45204	7076	74	73	1	Jalan Murni 1, Taman Langat Murni, Bukit Changgang, Banting, 42700	+60188724420
-Our Deen Travel & Tours Sdn Bhd	40260	1888	8	73	1	12 Jalan Pinggiran Putra 4A/1, Dengkil, 43000	+60128917760
+Our Deen Travel & Tours Sdn Bhd	40260	1888	8	0	0	12 Jalan Pinggiran Putra 4A/1, Dengkil, 43000	+60128917760
 Padini Concept Store	61803	50296	239	73	0	Gateway Klia2, Kuala Lumpur International Airport, 43900	
 Sri Thurobatthi Amman Temple, Morib	15496	11467	264	73	1	Jalan Ladang Kilkee, Banting, 42700	
 Wita Corner Seafood	44999	6024	2	73	1	30, Jalan Murni 1/2, Banting, 43900	+601155014017
@@ -526,7 +526,7 @@ AF Bubur Ayam	45436	7504	32	70	1	Jalan Murni 1, Banting, 42700	+601151630228
 Air Tebu	45761	7564	2	70	0	Tmn Langat Murni Bukit Changgang Banting,Malaysia, 42700	
 Balai Polis Klia	53953	12178	48	70	1	Klia, Banting	
 D'Pudding Palace	40721	1090	68	70	1	Lot 2, Rancangan Tanah Belia, Banting, 42700	+60164663441
-Gintell KL East Mall	56234	23121	246	70	1	2 Jalan Lingkaran Tengah 2, Setapak, 53100	+601137510352
+Gintell KL East Mall	56234	23121	246	0	0	2 Jalan Lingkaran Tengah 2, Setapak, 53100	+601137510352
 Hot & Roll @ Mitsui Outlet Park KLIA	56684	23080	32	70	0	Persiaran Komersial, Kuala Lumpur International Airport, 64000	
 Kian Law Tayar Dan Bateri Servis	44652	5714	150	70	1	27, Jalan Murni 1/1, Banting, 42700	+60196066221
 Laundry Hub - Langat Murni	44276	6236	100	70	0	5a, Jalan Murni 1/1, Banting, 42700	
@@ -583,7 +583,7 @@ Yong Sheng Gift Shop	56814	27354	73	57	0	Lot No. L3-22, Level 3, Gateway@KLIA2, 
 Aquarium custom & lobster	16861	10733	173	56	0	Lot 6644 jalan aman kampung labohan dagang, Banting	+60108161726
 Coway KLIA	63357	50654	12	56	0	Lot L2-73b, Gateway@KLIA2, Terminal KLIA2, KLIA2 Arrival Lane, Kuala Lumpur International Airport, 64000 Sepang, Selangor	+60133421377
 Homestay D'Lapang	45414	9405	70	56	0	7-10, bukit changgang, pangsapuri klia C, Jalan Pramugara, Banting, 42700	+60105272802
-Jelly Bunny	61935	49508	289	56	0	LG1.35, Sunway Pyramid,No.3 Jalan PJS11/15,Bandar Sunway, Kuala Lumpur International Airport, 47800	+60377224066
+Jelly Bunny	61935	49508	289	0	0	LG1.35, Sunway Pyramid,No.3 Jalan PJS11/15,Bandar Sunway, Kuala Lumpur International Airport, 47800	+60377224066
 Kampung Bukit Tadom	22357	3188	64	0	0	Banting	
 Villa Merajuk de Pujuk	46626	4447	17	56	0	2, Jalan LG3 1/32, Banting, 42700	+60192678303
 Anak Bijak Cerdik Tuition Centre - ABC	5950	6848	287	55	0	Jalan Masjid Lama, Banting, 42700	+601163856095
@@ -596,7 +596,7 @@ Maktabah Syamilah Enterprise	14785	875	222	54	0	Lot 3959, Jalan Sekolah, Banting
 Seri Udang Maju Tomyam Seafood	45113	6291	3	54	0	No22-A, Jalan Murni 1/3, Banting, 42700	+60196465509
 TIME Internet Kuala Langat	44646	5838	156	54	0	25 Jalan Murni 1/1, Banting, 42700	+601162077595
 A.K.P Homestay KLIA	42467	7974	1	53	0	Taman Langat Murni, Banting, 42700	+60126091092
-Jun Pack Packaging - JL	30270	13759	23	53	0	2 Jalan TPK 1/9, Puchong, 47180	+60162663563
+Jun Pack Packaging - JL	30270	13759	23	0	0	2 Jalan TPK 1/9, Puchong, 47180	+60162663563
 Mat Jali Autopart Banting	21754	30773	87	53	0	22 Jalan BSE 4/46, Banting, 42700	+60172482820
 BFF Label	56849	23517	239	52	0	Mitsui Outlet Park KLIA, Lot F74, 1st Floor, Persiaran Komersial, Kuala Lumpur International Airport, 64000	+60123656722
 Pandora	65302	53238	228	52	0	L3-36, Level 3 Gateway, Terminal KLIA 2, Kuala Lumpur International Airport, 64000	+60387878327

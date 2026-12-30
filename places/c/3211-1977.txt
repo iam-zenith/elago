@@ -144,7 +144,7 @@ Zaeman Nasi Kukus	48247	46993	44	93	1	Taman Bendahara, Panji, 16100
 pasar cabang 3 PC	44913	50582	121	93	1	Panji	
 taman pkink	58908	61183	64	93	0	Jalan Padang Tembak, Kemumin, 16100	
 BTPN,Pengkalan Chepa,Kelantan.	57657	42425	133	92	1	Jalan Maktab, Kemumin, 16100	+6097738688
-Fero Maltech Industries M Sdn. Bhd.	56564	42015	222	92	1	Lot PT 1428 Kawasan Perindustrian Pengkalan Chepa II, Panji, 15200	+6097731288
+Fero Maltech Industries M Sdn. Bhd.	56564	42015	222	92	0	Lot PT 1428 Kawasan Perindustrian Pengkalan Chepa II, Panji, 15200	+6097731288
 Klinik Desa Kampung Laut	10132	52052	34	92	0	Sungai Pinang16040, 16200	+6097257430
 Laman Haji Loh	27784	33484	129	92	1	Lot 502 Kampung Kedai Buloh, Jalan Kuala Besar, Badang, 15350	+60122588508
 Masjid Mukim Kuala Pat Amat	54061	33832	36	92	0	Kemumin	
@@ -219,7 +219,7 @@ Klinik Murni	36692	64209	159	89	1	1204, Taman Uda Murni, Jalan Pengkalan Chepa, 
 Klinik Pergigian Sofea	57053	60523	35	89	1	Pt 1126, Bangunan Rumah Kedai Taman Binaraya, Jalan Padang Tembak Pengkalan Chepa, Kemumin, 16100	+60143927099
 Kolej Uniti Kota Bharu	37523	32052	56	89	1	Kampus Kijang, Lot 1911, Jalan Pantai Cahaya Bulan, Badang, 15350	+6097747449
 Pasar pagi kedai buluh,pcb	29377	36215	72	89	1	Badang	
-Petron Melor	35709	63485	41	89	1	KM19, Melor, Jalan Pasir Puteh, Panji, 16400	+6097835835
+Petron Melor	35709	63485	41	89	0	KM19, Melor, Jalan Pasir Puteh, Panji, 16400	+6097835835
 Poliklinik Maya 24 Jam @ Klinik - Pengkalan Chepa	39310	57907	188	89	0	PT 1965 TINGKAT BAWAH KAMPUNG BAUNG PENGKALAN CHEPA, Panji, 16100	+60172002247
 Pusat Latihan Pasti Negeri Kelantan	25554	37165	287	89	1	Badang, 15350	+6097476802
 Queens Park	26242	62360	27	89	1	kota bharu kelantan, 15300	+60179351185
@@ -242,10 +242,10 @@ Rumah Cahaya PCB	44857	26338	17	88	1	Jalan PCB, Lot 11605, Kg.Semut Api, Badang,
 SMK Tanjong Chat	23199	61074	102	88	1	Jalan Tengku Ahmad Panglima Kota Bharu, 15400	+6097430626
 Universiti Malaysia Kelantan	49658	47618	56	88	0	Karung Berkunci 36 Pengkalan Chepa, Panji, 16100	+6097717000
 Warisan Kraftangan - Laman Warisan Seni Kampung Laut	10530	55498	225	88	0	Laman Seni Warisan Kampung Laut, Masjid Kampung Laut, Sungai Pinang, 16200	
-YTBarbershop Melor	35680	63466	110	88	1	YTBARBERSHOP MELOR. KEDAI MELOR, Peringat, 16400	+60179551228
+YTBarbershop Melor	35680	63466	110	88	0	YTBARBERSHOP MELOR. KEDAI MELOR, Peringat, 16400	+60179551228
 Batalion 8 PGA @ Pengkalan Chepa Kota Bharu Kelantan	58140	54640	132	87	1	Jalan Pengkalan Chepa, Kemumin	+60137885736
 Car Wash Petronas Tmn Uda Murni	37739	60475	404	87	1	PETRONAS Taman Uda Murni. Jalan Tok Guru, 745, Kota Bharu, Kelantan., Panji, 15400	+60139801080
-Car Wash Petronas Tmn Uda Murni	50539	43235	404	87	1	PETRONAS Taman Uda Murni. Jalan Tok Guru, 745, Kota Bharu, Kelantan., Panji, 15400	+60139801080
+Car Wash Petronas Tmn Uda Murni	50539	43235	404	87	0	PETRONAS Taman Uda Murni. Jalan Tok Guru, 745, Kota Bharu, Kelantan., Panji, 15400	+60139801080
 GALERI JA GUNTUNG (galeri senjata warisan kraf kayu & besi)	36869	64676	46	87	1	S/37, 674 G, Jln Tok Guru, Panji, 15400	+60169614090
 Kg. Keseng, Kuala Besar	14318	22911	64	87	0	Kg Keseng	+60179441113
 Klinik Kesihatan Badang	37646	29760	34	87	0	Lot1010, Jalan Pantai Cahaya Bulan, Badang, 15350	+6097730333
@@ -381,13 +381,13 @@ Klinik Desa Kampung Tikat	19575	55401	188	80	1	Badang	+6097714046
 Kuala besar,kota bharu	13511	22854	80	80	1	Badang	+60145069624
 McCafé	49760	48380	10	80	0	Jalan Bendahara 1/36, Taman Bendahara, Pengkalan Chepa, 16100, Kota Baru, Kelantan.	
 Murtabak Raja Lilian	55250	59558	55	80	1	Lot 5A, Kawasan Industri Mara (KIM) Fasa 3, Pengkalan Chepa, Jalan Usaha 3, Kemumin, 16100	+60139020520
-NJ SPORT	50619	47882	239	80	1	4134 K JALAN MERICAN, Panji, 15150	+60105201612
+NJ SPORT	50619	47882	239	80	0	4134 K JALAN MERICAN, Panji, 15150	+60105201612
 OYO 89653 Anisaa Inn	43861	53594	1	80	1	Kg Pkln. Nangka, Belakang Shell, Baung Pengkalan Chepa, Kota Bharu	
 PIZZA HUT DELIVERY PENGKALAN CHEPA (FCD)	48105	47801	47	80	0	PT 1085, Ground Floor, Taman Bendahara, Jalan Pengkalan Chepa, 16100 Kota Bharu, Kelantan	
 Pitstop Coffee	47917	47022	28	80	1	1117, Jln Pengkalan Chepa, Panji, 16100	+601110770040
 Restoran Shikin Nasi Ayam	48293	46919	2	80	1	Panji, 16100	+60199379439
 Sekolah Kebangsaan Pulau Beluru	1666	24417	50	80	1	SK Pulau Beluru Kampung Pulau Beluru, Tumpat, 16040	+6097962171
-Suriana Nasi Kukus	65268	50516	2	80	1	A06, Medan Selera, Jalan Hospital, Kota Bharu, 15200	+60143438628
+Suriana Nasi Kukus	65268	50516	2	80	0	A06, Medan Selera, Jalan Hospital, Kota Bharu, 15200	+60143438628
 City-Link Express	63294	58366	45	79	1	3150D Jalan 2/44 Kawasan Perindustrian Pengkalan Chepa II, Kemumin, 16100	+6097732688
 Frenz PetZone And Spa	38320	60084	273	79	1	Lot 12323, Kg. Gayong, Jln Tok Guru, Panji, 15200	+60199327553
 Gary Cafe	49430	47271	28	79	0	Taman Bendahara, Panji	
@@ -548,7 +548,7 @@ Padang Tembak	54880	56046	80	74	1	Jalan Padang Tembak, Kemumin	+6097777777
 Pasar Cabang Tiga Kedai Buluh	28842	37170	72	74	0	jalan pantai cahaya bulan, Kota Bharu	
 Pengkalan Chepa Mobile Network	52172	55664	53	74	1	Lot 1856 kampung landak, Kemumin, 16100	+601155500225
 Surau taman seri	56183	46079	36	74	1	Panji	
-TIARA PCB Homestay	41398	25639	1	74	1	Lot 11600,Jalan Bayu Perdana, Kampung Semut Api,PCB,15350 Kota Bharu, Kelantan, Badang	+60137497678
+TIARA PCB Homestay	41398	25639	1	74	0	Lot 11600,Jalan Bayu Perdana, Kampung Semut Api,PCB,15350 Kota Bharu, Kelantan, Badang	+60137497678
 Tabika Perpaduan Padang Tembak	59329	62550	40	74	1	Dewan Serbaguna, Depan Blok G 1, Jalan Padang Tembak, Kelantan, Kemumin, 16100	+60389341582
 Tiger Miles Milano	17015	64092	1	74	0	Lot 1837, Seksyen 29, Tanjung Chat, Kota Bharu, 15300	+6097421000
 VBS Trading	42210	53921	135	74	0	Lot 1007-C, Jalan Pengkalan Chepa, Kampung Baung, 15400, Kota Bahru, Kelantan, Malaysia, Panji	+6097742241
@@ -584,7 +584,7 @@ Sri Baung Maju Trading	39753	55988	135	73	1	LOT 2640,KAMPUNG BAUNG, Panji, 16100
 Taman Haji Mat pengkalan nangka	46398	56465	64	73	0	Panji	
 Zainun Nasi Kerabu Kg. Laut	7526	51495	10	73	0	Sungai Pinang, 16040	
 smk kg.laut	10530	55498	50	73	0	KG. LAUT 1, 16040 PALEKBANG, KELANTAN, Sungai Pinang	
-Amina Guest House 1	34889	31964	1	72	1	2317 TAMAN PPP, PADANG 9, Badang, 18000	+60179753674
+Amina Guest House 1	34889	31964	1	72	0	2317 TAMAN PPP, PADANG 9, Badang, 18000	+60179753674
 Asia Pacific Flight Training Sdn. Bhd	55364	43060	54	72	1	Lot PT 247 - 250, 636, 635 & 646, Simpang 3, Pengkalan Chepa, Panji, 16100	+6097738805
 Baihaqi Bhai Food the Village Cafe	29855	47464	399	72	0	Lot 1478, Kampung Binjai Baru, Kelantan, Malaysia, Badang	
 Balai Polis Cawangan Trafik Kota Bharu	53617	53138	133	72	1	Kemumin	
@@ -605,7 +605,7 @@ Kg Pulau Seratus,Tumpat	24752	52898	64	72	0	Sungai Pinang
 Kg. Pulau Panjang, Pengkalan Chepa	58077	36912	64	72	0	Kemumin	
 Masjid Teluk Renjuna	4437	23541	90	72	1	Pulau Teluk Renjuna, Tumpat	+60149202277
 Pasar Malam Jln Baru Taman Buaya Pcb	39515	30028	196	72	0	Badang	
-Penapis Air dan Udara Chungho Anda	49726	45408	12	72	1	Lot 400, Tingkat 2 Lembah Sireh, Kota, 15050	+60199408515
+Penapis Air dan Udara Chungho Anda	49726	45408	12	72	0	Lot 400, Tingkat 2 Lembah Sireh, Kota, 15050	+60199408515
 Pokloh's Guest House PCB	49078	31808	1	72	1	PT 400, Kg. Jaya Setia, Jalan Pantai Cahaya Bulan, Badang, 15350	+60179193200
 Restoran Kuning Rindu	7405	51401	16	72	0	Sungai Pinang, 16200	+60139144495
 SK Ab.Hadi	22380	53018	50	72	1	Jalan Pantai Cahaya Bulan, Badang, 15350	+6097418265
@@ -818,7 +818,7 @@ Nurins Optometry KB	23113	48801	327	57	0	PT 534, Tingkat 1(GF),Kg Penambang,Jala
 Nurins Optometry KB	26430	41032	327	57	0	PT 534, Tingkat 1(GF),Kg Penambang,Jalan PCB, Kota Bharu, 15350	+601159975899
 Roti Tempayan Kota Bharu	24775	61726	6	57	0	BERSEBELAHAN SK ZAINAB 1 KOTA BHARU, Panji, 15150	+60179193177
 Tok Ayah Akok dan Baulu	15189	61660	13	57	0	Lot 533  Kg. Badang, Off Lorong Masjid, Jalan Pantai Cahaya Bulan, 15350	+60199383305
-Coway Pengkalan Chepa - Agent CikNa	49669	48140	12	56	0	Coway Pengkalan Chepa @CikNa, Blok J, Taman Bendahara Pengkalan Chepa, 16100 Kota Bharu, Kelantan, Panji	+60172698414
+Coway Pengkalan Chepa - Agent CikNa	49669	48140	12	0	0	Coway Pengkalan Chepa @CikNa, Blok J, Taman Bendahara Pengkalan Chepa, 16100 Kota Bharu, Kelantan, Panji	+60172698414
 EJ STYLE Kota Bharu	48031	47231	25	56	0	2 Jalan Usaha 2, Kemumin, 16100	+60105526615
 Kereta Sewa Kota Bharu-Syaeda Car Rental	35891	59458	107	56	0	Jalan panji, 16100	+60139284043
 Masjid Tok Sadang	51672	38555	36	0	0	Kemumin	

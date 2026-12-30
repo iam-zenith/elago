@@ -86,7 +86,7 @@ Furbulous Hotel	15382	6640	142	95	1	No. 85 Tingkat, 1, Persiaran Seksyen 4/7, Ke
 GS Mart Tile Specialist	9494	30048	430	95	1	PMT3107 PERMATANG BERANGAN, Tasek Gelugor, 13300	+60186631316
 House Pharmacy (Farmasi House) Bertam Perdana 3	7947	182	181	95	1	29, Jalan Shahbandar 2, Kepala Batas, 13200	+60168846486
 Klinik Pergigian Sentosa Padang Serai	59699	7926	35	95	1	No. 2300, Jalan Serai Wangi 10, Taman Serai Wangi 3 & 4, 09400 Padang Serai, Kedah.	+60109152489
-LTPS FRWK	57435	10161	286	95	1	BERTAM, Padang Serai, 13200	+60189004532
+LTPS FRWK	57435	10161	286	95	0	BERTAM, Padang Serai, 13200	+60189004532
 Masjid Al-Muhammadi, Taman Mahsuri	63885	19648	36	95	1	Taman Mahsuri, Padang Serai, 09400	+60195283819
 Masjid Jamek Al-Islah Pokok Tampang	21334	40219	36	95	0	Pokok Tampang, Tasek Gelugor, 13300	
 Poliklinik Damai	18694	7013	88	95	1	14 Persiaran Seksyen 4/4, Kepala Batas, 13200	+60173306873
@@ -110,7 +110,7 @@ GS Mart Tile Specialist	21089	32766	430	94	1	PMT3107 PERMATANG BERANGAN, Tasek G
 Hairlequin Beauty Salon	27119	34384	224	94	1	No.6A, Lorong Saga 1, Tasek Gelugor, 13300	+60195901092
 Honda Impian X - Zi Yang Auto	20206	32830	268	94	1	3002, 3003 & 3004 TAMAN, Jalan Hashim Awang, Tasek Gelugor, 13300	+601164427920
 Klinik Pergigian Glowsmile Bertam Perdana	7811	158	35	94	1	KLINIK PERGIGIAN GLOWSMILE 17, JLN SHAHBANDAR 2, Persiaran Bertam Perdana 3, Kepala Batas, 13200	+601110980026
-Klinik Pergigian Glugor	22915	33305	35	94	1	10A, 1st Floor, Jalan Gelugor, Tasek Gelugor, 11700	+6046586171
+Klinik Pergigian Glugor	22915	33305	35	94	0	10A, 1st Floor, Jalan Gelugor, Tasek Gelugor, 11700	+6046586171
 Kolej Tingkatan 6 Kulim	62202	13428	56	94	1	Taman Mahsuri, Padang Serai, 09400	
 Mannol Automaster Padang Serai - Rab Ceria Enterprise	63061	20429	150	94	1	No. 3475 Jalan Lagenda 1/6, Padang Serai, 09400	+60125136792
 Masjid At-Taqwa	3402	47402	36	94	1	5440, Jln Lahar Yooi, Tasek Gelugor, 13220	
@@ -228,7 +228,7 @@ Surau Al-Falah	22106	6985	36	89	1	Persiaran Seksyen 5/14, Kepala Batas, 13200
 Taman Mahsuri , Padang Serai	61206	15174	64	89	0	2657 Jalan Mahsuri 11/G, Padang Serai, 09400	
 Taman ria	65228	13054	64	89	0	1447, Jalan Ria 5, Padang Serai, 09400	
 Bestwey Dobi	58578	17410	100	88	1	no 55 lorong 2 taman serai ria, Padang Serai, 09400	+601110705124
-Great Win Trading	27119	34380	558	88	1	6, Lorong Saga 1, Tasek Gelugor, 13100	+60164161459
+Great Win Trading	27119	34380	558	0	0	6, Lorong Saga 1, Tasek Gelugor, 13100	+60164161459
 Kg. Lahar Yooi, Tasek Gelugor	2184	46797	64	88	0	Tasek Gelugor	+60174556324
 Klinik Bersatu Tasek Gelugor, Penang	26185	36667	188	88	1	Lorong Pasar 1, Tasek Gelugor, 13310	+6045737108
 Kompleks Klinikal	13772	5064	295	88	1	Institut Perubatan dan Pergigian Termaju, Kepala Batas, 13200	+6045622888
@@ -262,7 +262,7 @@ Shifter Autocraft Workshop Garage	15615	7440	150	87	1	12, Persiaran Seksyen 4/14
 Siam Ee Thai Koay Teow Soup	64961	65429	3	87	1	Lorong Makmur 2/5, Sungai Seluang, 09600	
 Tadika & Taska Permata Bijak Gemilang (TPBG)	53862	55398	106	87	1	1226, Lorong Permata 5/3, Lunas, 09600	+60103875893
 AA Cafe Bistro	56234	20208	32	86	1	No 2491, Jalan Lagenda 2/4, Padang Serai, 09400	+60174748313
-Darul Ma'arif	26914	47670	50	86	1	Madrasah Darul Maarif, Masjid aceh ara kuda 13400 Tasek Gelugor, Pulau Pinang	+601111177407
+Darul Ma'arif	26914	47670	50	86	0	Madrasah Darul Maarif, Masjid aceh ara kuda 13400 Tasek Gelugor, Pulau Pinang	+601111177407
 Fadil Garage Motorwork	62572	2775	150	86	1	No 16, Jalan Jaya, Taman Jaya, Padang Serai, 09400	+60125535110
 Faizi - Warung santai Bola	21225	55584	2	86	1	No 692, Padang Chempedak, Tasek Gelugor, 13310	+60175760960
 Fast Track Bertam Tuition Centre	14750	9004	287	86	1	25 Persiaran Seksyen 3/12, Kepala Batas, 13200	
@@ -290,7 +290,7 @@ Warung Pakndak Man	18119	40596	121	86	1	Tasek Gelugor, 13310	+60133944734
 Ability Hair Salon	29957	36729	111	85	1	2203, Jalan Besar, Tasek Gelugor, 13300	+60184627262
 Advantagre Intergrated Sdn Bhd	19501	7634	6	85	0	11 Persiaran Seksyen 4/5, Kepala Batas, 13200	+60125876799
 Amir BPL Insuran & Roadtax	53515	56069	6	85	0	Lorong permata 11/3, Lunas, 09600	+60194545873
-BHPetrol Sg Dua Southbound	261	34646	41	85	1	PMT 1170, Di KM 132.60, Lebuhraya Utara-Selatan (Arah Selatan), Permatang Pauh, 13500	+6043841306
+BHPetrol Sg Dua Southbound	261	34646	41	85	0	PMT 1170, Di KM 132.60, Lebuhraya Utara-Selatan (Arah Selatan), Permatang Pauh, 13500	+6043841306
 Boy Burger	15257	6681	203	85	1	Bandar Putra Bertam, Kepala Batas, 13200	+60194666979
 Busch Vacuum Solutions	64051	60469	262	85	1	28, Jalan Makmur 5/7, Lunas, 09600	+6044100484
 F.R Burger Tasek Gelugor	20491	32736	203	85	1	Jalan Hashim Awang, Tasek Gelugor, 13300	+60124688604
@@ -303,7 +303,7 @@ Pusat Tutor Fokus Ilmu Cikgu Zyla	19251	23426	287	85	1	1861, Lorong Seri Gelugor
 Sk Arowana Kedai Ikan Hiasan & Akuarium	33621	33408	173	85	1	No 2019, Tasek Gelugor, 13300	
 Surau An-Nur Taman Ria	64910	11516	36	85	1	Lorong Ria 11/6, Padang Serai, 09010	+6044092246
 Surau As-Syakirin	60637	12686	36	85	1	Jln Mahsuri 10/A, Padang Serai, 09400	+60125554528
-TotalEnergies Quartz Auto Services - Evo Boon Tyre Sdn Bhd	20030	32809	455	85	1	3005, Jalan Hashim Awang, Taman Gelugor Indah, Tasek Gelugor, 13000	+60194771939
+TotalEnergies Quartz Auto Services - Evo Boon Tyre Sdn Bhd	20030	32809	455	85	0	3005, Jalan Hashim Awang, Taman Gelugor Indah, Tasek Gelugor, 13000	+60194771939
 TotalEnergies Quartz Auto Services - ZEPS Tyre Enterprise	18619	6845	455	85	1	2, Jalan Persiaran Seksyen 4/4, Kepala Batas, 13200	+6045794480
 ABC Synergy Sdn. Bhd.	18688	32463	233	84	1	2771 Jalan Pokok Machang, Tasek Gelugor, 13300	+60199270797
 Amira Edora Cake House	54118	56349	68	84	1	1015, Lorong Permata 3/3, Lunas, 09600	+60175447763
@@ -429,7 +429,7 @@ Stall Cikjaa	14569	46124	6	79	0	3730,jalan pokok tampang,mukim 12, Tasek Gelugor
 Star'Ain Bertam	13846	14656	2	79	0	24 Lorong Bentara 7, Kepala Batas, 13200	+60194033248
 iLife Clinic Lunas	60478	56269	525	79	1	22, Jalan Permata 1, Lunas, 09600	+60123554828
 89 Car Air Cond Enterprise	62059	10303	143	78	0	5 & 6, Jalan Mahsuri 10/B, Padang Serai, 09400	+60194757873
-Castrol Bike Point - Zi Yang Motor	341	29750	134	78	1	Jalan Gelugor, Jalan Sena Jaya, Tasek Gelugor, 14300	+601164427920
+Castrol Bike Point - Zi Yang Motor	341	29750	134	78	0	Jalan Gelugor, Jalan Sena Jaya, Tasek Gelugor, 14300	+601164427920
 Hijrah Automobil	7458	106	150	78	1	1A, TKT BAWAH, Jalan Shahbandar 2, Kepala Batas, 13200	+60194456443
 KG Permatang Durian	62355	35807	64	78	0	Padang Serai	
 Kiss Babies Enterprise	56189	11471	386	78	1	15, Jalan Lagenda 1/1, Padang Serai, 09400	+60194342276
@@ -486,12 +486,12 @@ Homestay Tasek Gelugor	34002	15406	93	77	1	12, Lorong Sepadu Jaya 4/9, Tasek Glu
 Ilya TomYam	64984	9526	3	77	0	1359, Jalan Serai Wangi 13/6, Taman Serai Wangi, Padang Serai, 09400	
 Inside Scoop	8510	15971	167	77	0	No. 2A, Ground Floor, Kepala Batas, 13200	+60122563247
 Institut Latihan Perindustrian Kepala Batas	16414	4238	63	77	0	Kepala batas, 13200	+6045776100
-JM Automas - Honda Kulim 3S (Service)	57725	39571	624	77	0	65, Jalan KLC 3, Kulim Landmark Central, 09000	+60177372168
+JM Automas - Honda Kulim 3S (Service)	57725	39571	624	0	0	65, Jalan KLC 3, Kulim Landmark Central, 09000	+60177372168
 Jrm Holistik Stokis Seberang Perai Utara	34304	13385	403	77	0	No 210, JALAN SEPADU JAYA 2, TAMAN SEPADU JAYA, Tasek Gelugor, 13300	
 Jump Jump	58271	9540	109	77	0	No. 2385A, Ground Floor, 10, Jalan Serai Wangi 1, Taman Serai Wangi, Padang Serai, 09400	
 Kapokdesign	56046	11473	744	77	0	No. 16, Jalan Lagenda 1, Padang Serai, 09400	+60195766968
 Klinik Pakar Perunding	13516	5174	34	77	0	Jalan Tun Sheikh Hamdan, Kepala Batas, 13200	
-Klinik Putra Guar Chempedak	63328	6405	70	77	1	20 Jalan Indah 1, Gurun, 08800	+601165443891
+Klinik Putra Guar Chempedak	63328	6405	70	0	0	20 Jalan Indah 1, Gurun, 08800	+601165443891
 Kolej Al-Zahrawi, UiTM Kampus Bertam	10365	57	63	77	0	Persiaran Pendidikan Bertam Perdana, Kepala Batas, 13200	
 Kolej Kejuruteraan Bertam	4044	6614	63	77	1	Jalan Tun Hamdan Sheikh Tahir, Kepala Batas, 13200	
 Kolej Tingkatan 6 Kulim	59863	15349	56	77	0	Taman Mahsuri, Padang Serai, 09000	
@@ -559,7 +559,7 @@ Zus Coffee Tasek Gelugor	28700	27912	28	77	0	Jalan Kubang Menerong, Tasek Gelugo
 连福茶室wan tan mee	28148	35367	44	77	0	3049, Tasek Gelugor, 13300	
 AMS Autospec Tasek Gelugor	19387	22676	150	76	0	No 23, JALAN TASEK GELUGOR UTAMA 1 TAMAN TASEK GELUGOR UTAMA 13300 TASEK GELUGOR PULAU PINANG	+60174933256
 Bakso Medan Mbak Julia	14324	47271	2	76	0	Jalan Pokok Tampang, 13300 Tasek Gelugor, Pulau Pinang, Malaysia	
-Dheartkindergarden	59215	11283	106	76	1	939 Lorong Serindit 10/1, Kulim, 09000	+60198601458
+Dheartkindergarden	59215	11283	106	0	0	939 Lorong Serindit 10/1, Kulim, 09000	+60198601458
 Kampung NagaLilit@Pdg.Serai	63539	40631	64	76	0	Sungai Seluang	
 NCH Global Sdn. Bhd.	36317	20412	86	76	1	1516, Tingkat Selamat 5, Seberang Perai, 13300	+6045737173
 Ninetwofive Shellout	64438	22118	2	76	0	Taman Lagenda, Padang Serai, 09400	+60179184541
@@ -588,7 +588,7 @@ Perusahaan S.M.	11264	53621	68	75	1	13310 11, Padang Menora Tasek Gelugor Sebera
 QQ Tasek Gelugor	29542	38825	287	75	1	1, Lrg Haji Ahmad Jamil 10, Tasek Gelugor, 13300	+6045735003
 Rara Physio And Rehab Centre	17436	7193	284	75	1	10, Persiaran Seksyen 4/10, Kepala Batas, 13200	+60199993875
 SK Fresh & Frozen Food Market	64910	20390	50	75	1	Padang Serai	
-Surau Tok Sulaiman	31191	4707	36	75	1	Kepala Batas, 13100	
+Surau Tok Sulaiman	31191	4707	36	75	0	Kepala Batas, 13100	
 Tadika Chin Jen	25486	48473	106	75	1	LORONG BERTAM FLORA 3,TAMAN BERTAM FLORA, Kepala Batas, 13200	+60164304300
 Vapor World 88	18307	7196	144	75	1	15 Persiaran Seksyen 4/6, Kepala Batas, 13200	+60167413228
 Yak Aquarium	38576	21289	273	75	1	MY Pulau Pinang Tasek Glugor, 1471, Tingkat Selamat 5, Seberang Perai, 13300	+60124076304
@@ -632,7 +632,7 @@ Ar-Rayyan Fresh Mart	23762	32786	235	72	1	63, Jalan Komersial 2, Tasek Gelugor, 
 BroWans Bike Wash & Auto Detailing	17527	7296	6	72	0	12 Persiaran Seksyen 4/10, Kepala Batas, 13200	+60182883537
 Cafe UAK Paksy	1314	40464	2	72	1	Lubok Meriam, 708, Tasek Gelugor, 13220	+60174339359
 Continental Tyre Malaysia	58283	65246	87	72	1	57 Jalan Permai 1/4, Lunas, 09600	+6044580676
-Coway Tasek Gelugor - Agent CikNa	23608	32542	12	72	1	52 Jalan Komersial 2, Tasek Gelugor, 13300	+60172698414
+Coway Tasek Gelugor - Agent CikNa	23608	32542	12	0	0	52 Jalan Komersial 2, Tasek Gelugor, 13300	+60172698414
 Gelugor Heights	29417	39583	485	72	0	44 Jalan Haji Ahmad Jamil 1, Tasek Gelugor, 13300	+60164174336
 Koperasi Guru Besar Sk Pulau Pinang	19888	33074	6	72	0	6 Lorong Gelugor Indah 2, Tasek Gelugor, 13300	
 Laksa Buyung	34923	28967	2	72	0	2409 Kampung Selamat,Tasek Gelugor, 13300	+60134526245
@@ -643,7 +643,7 @@ Pin Wei Steel Sdn Bhd	37825	18235	86	72	0	1491, Tingkat Selamat 6, Seberang Pera
 Pusat Tuisyen Puncak Prima	18374	7195	433	72	1	No. Tingkat 1, 11, Jalan Persiaran Seksyen 4/6, Kepala Batas, 13200	+60195256646
 Sekolah Kebangsaan Pokok Tampang	17237	42058	50	72	1	Kampong Pokok Tampang	
 Spm Driving Academy Bertam pg Sdn Bhd	28273	5203	98	72	0	BERTAM, Kepala Batas, 13300	+6045751658
-Tadika Inovasi An Nur	2605	57618	106	72	0	3 Jalan Lembah Bujang 1, 08100	
+Tadika Inovasi An Nur	2605	57618	106	0	0	3 Jalan Lembah Bujang 1, 08100	
 Taman Bertam Perdana	15103	7599	64	72	0	Kepala Batas	
 Taman Rekreasi Sungai Jarak.	19814	40950	27	72	0	Jalan Permatang Manggis, Tasek Gelugor	
 The Stationery by Alias Salmah Enterprise	61758	20300	189	72	1	2978 Jalan Lagenda 3/6, Padang Serai, 09400	+60135291401

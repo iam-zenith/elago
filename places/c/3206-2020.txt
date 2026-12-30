@@ -62,7 +62,7 @@ Tanjung Tuan Recreational Forest	58453	35648	285	89	1	Jalan Pantai, Kuala Linggi
 ImanAdam Laguna Apartment	60268	13428	17	88	1	B3-4-5, Laguna Condo Resort Batu 9, Jalan Pantai, Teluk Kemang, Si Rusa, 71050	+60122621236
 Indian Stall Corner (Akka Kadai)	63977	19706	121	88	1	NO 12 , TAMAN ORKID , JALAN ORKID 3, BATU 9, Jalan Pantai, Pasir Panjang, 71050	+60127778699
 KK Super Mart Port Dickson	58795	1386	31	88	1	Lot 8/223, Jalan Pantai BT7 Teluk Kemang, Si Rusa, 71050	+60168683308
-Pantai Tanjung Tuan	59158	33058	22	88	1	Kampung Batu Dua, Kuala Linggi, 71000	
+Pantai Tanjung Tuan	59158	33058	22	88	0	Kampung Batu Dua, Kuala Linggi, 71000	
 Seri Bulan, BW PD Homes	58948	10279	70	88	1	Batu 8, Jalan Pantai, Pasir Panjang, 71050	+60178008638
 Sime Darby Sri Fajar Banglo	60154	18374	6	88	0	Pasir Panjang	
 Teluk Kemang Convenience Store	62975	15044	31	88	0	Pt 3912, Si Rusa	
@@ -71,7 +71,7 @@ Casa Rachado Beach Resort Port Dickson	60052	34613	1	87	1	Batu 10, Jalan Pantai,
 Restoran Top Seafood Port Dickson	63317	15675	11	87	0	1 Jalan Pantai, Pasir Panjang, 71050	+60193604011
 Sekolah Kebangsaan Teluk Kemang	60330	4405	50	87	1	Si Rusa	
 Tanjung Biru Condominium	59729	32971	6	87	0	Batu 10, Jalan Pantai, Kuala Linggi, 71050	+6066626659
-Dataran Teluk Kemang	58726	4408	365	86	1	7 Jalan Pantai, Port Dickson, 71000	
+Dataran Teluk Kemang	58726	4408	365	86	0	7 Jalan Pantai, Port Dickson, 71000	
 Hanazumi Food Station	59892	8117	2	86	1	Jalan Pantai 3, Si Rusa, 71050	+60173292114
 Jimat Tomyam	59118	2622	2	86	0	Si Rusa, 71050	+601169910980
 Kedai Bawah Pokok	63544	19221	44	86	1	Taman Orkid, Pasir Panjang	
@@ -83,7 +83,7 @@ Balai Bomba dan Penyelamat Telok Kemang	60046	6372	326	85	0	Jalan Pantai, Si Rus
 Balai Cerap, Baitul Hilal Port Dickson	57833	10907	331	85	1	Pd, Si Rusa	
 Laguna Damai Homestay 3BR PD - Pool View	60768	13654	0	85	1	Block B4, Laguna Condo Resort, Port Dickson,, 71050	+601139094110
 Pantai Cermin	60706	34090	22	85	1	batu 10, Jalan Pantai, Kuala Linggi, 71050	+601133209014
-Private Beach	58953	8843	22	85	1	PD Marina Resort, 5 Jalan Pantai, Port Dickson, 71000	+6066627228
+Private Beach	58953	8843	22	85	0	PD Marina Resort, 5 Jalan Pantai, Port Dickson, 71000	+6066627228
 Restoran Pak Kassim	64102	22594	2	85	0	10, Lorong Anika 1, Pasir Panjang, 71050	+601111137066
 FR Pee Dee Nasi Ayam Hainan	60865	10466	152	84	1	Jalan Coral 1, Si Rusa, 71050	+60173354767
 Helmet Bajet Teluk Kemang - MINTAGEAR GARAGE	64654	22397	268	84	1	No.47 (Ground Floor, Lorong Anika 2, Pasir Panjang, 71050	+60136007223
@@ -102,7 +102,7 @@ Upside-Down Port Dickson Sdn Bhd	61069	10479	46	82	0	15 Jalan 2/13, Si Rusa, 710
 Castrol Bike Point - Sam Hock Brothers Motor	60961	10962	134	81	1	22, Jalan Coral 1 Si Rusa, Jalan Pantai, 71050	+60196689194
 Hermosa Casa Teluk Kemang	63983	8866	17	81	1	1, Jalan Belida 1, Si Rusa, 71050	+60198168197
 Klinik Haiwan Catalena	64136	22849	282	81	1	14, LORONG ANIKA 1 TAMAN ANIKA TELUK KEMANG, Pasir Panjang, 71050	+60182575597
-Raja Dulang Port Dickson	63391	15823	2	81	1	4 Jalan Pantai, Port Dickson, 71000	+601111512053
+Raja Dulang Port Dickson	63391	15823	2	81	0	4 Jalan Pantai, Port Dickson, 71000	+601111512053
 Taman Arowana	61303	5139	27	81	0	Jalan Arowana 1, Si Rusa, 71000	
 Bazin Homestay Teluk Kemang	64239	17428	70	80	1	taman bunga kertas Fasa 2, Pasir Panjang, 71050	+60182128249
 Coral Vape	60950	10542	435	80	0	23 Jalan Coral 1, Si Rusa, 71050	
@@ -164,7 +164,7 @@ Rachado Villas	59232	35208	1	74	1	Lot 1150, Jalan Pantai Cermin Bt 10 1/2, Jalan
 Ruang Legar Koperasi Politeknik Port Dickson	63960	12955	63	74	1	KM 14 Jalan Pantai, Si Rusa	
 DNilS Villa Seafront	60933	19287	17	73	1	Lot 2185, Batu 9 1/2, Jalan, Pasir Panjang, 71050	+60179797992
 Hotel Lido	59909	7638	1	73	0	Jalan Pantai, Si Rusa, 71050	
-Mc Donalds	63260	11584	32	73	1	No. 3, Level 6, Jalan Ss 21/39, Si Rusa, 47400	
+Mc Donalds	63260	11584	32	0	0	No. 3, Level 6, Jalan Ss 21/39, Si Rusa, 47400	
 Pantai Port Dickson	60552	16218	22	73	0	Mulyo Hotel, 3 Jalan Pantai, Si Rusa, 71050	
 Pearl Villa Hotel & Resort	60546	6912	1	73	1	1, Jalan Baru Kemang, Si Rusa, 71050	+60162976700
 Selera Singgang Bonda	62720	14479	2	73	1	Polymall, No3, Pasir Panjang, 71050	+60122623138
@@ -180,7 +180,7 @@ Sushimie Kafe	61110	10306	2	71	1	09, Jalan Coral 1, Si Rusa, 71050	+601110630090
 香来閣	63345	15733	11	71	0	南林間1-5-15, Si Rusa	+81462597889
 Dewan Seminar Utama @ Klana Beach Resort	57850	10934	387	70	0	Si Rusa	
 Dyllas Villa	61497	20267	70	70	1	Dyllas Villa Taman Halcyon, 9th Mile, Jalan Pantai Teluk Kemang, Pasir Panjang, 71050	+60123051102
-NUBE Training Centre PD	59317	11776	56	70	1	5, Teluk Kemang, Si Rusa, 71000	+6066625207
+NUBE Training Centre PD	59317	11776	56	70	0	5, Teluk Kemang, Si Rusa, 71000	+6066625207
 Ramadhan Villa PD	61445	10003	78	70	1	1, Jalan Coral 3, Si Rusa, 71050	+60197278196
 Sri Menyingsing	60950	17175	1	70	0	Mulyo Hotel, 3 Jalan Pantai, Si Rusa, 71050	
 Chong Kee Fruit Stall	64046	20227	116	69	0	Jalan Pantai, Pasir Panjang, 71050	+601159533149
@@ -200,7 +200,7 @@ Kebun Cetak Sdn Bhd	64796	13632	463	66	0	10, Jalan Politeknik 1, Pasir Panjang, 
 Kondominium TNB	60939	20696	80	66	0	Pasir Panjang	
 Original batu8 coconut shake	59141	3102	2	66	0	Asam Pedas Kasih Ibu , Btu 8 , 71050 port dickson, Si Rusa	+60196014154
 Port Dickson Villa Homestay	59022	8971	1	66	0	8 Lorong Baru Kemang 1, Si Rusa, 71050	+60183999716
-Tadika ORKID Pintar	64136	19885	50	66	0	63; JALAN LAMAN ORKID 2/3, LAMAN ORKID, NILAI IMPIAN, Pasir Panjang, 71800	+60197591980
+Tadika ORKID Pintar	64136	19885	50	0	0	63; JALAN LAMAN ORKID 2/3, LAMAN ORKID, NILAI IMPIAN, Pasir Panjang, 71800	+60197591980
 Taman Bunga Kertas Fasa 2	63676	15656	64	66	0	Si Rusa, 71050	
 Homestay Khalisa Khayra Port Dickson	59829	15862	1	65	0	Odahs Homestay PD, 9 Jalan Pantai, Si Rusa, 71050	+60199023380
 D'Ceria Homestay	65273	23270	1	64	0	95 Lorong Anika 4, Pasir Panjang, 71250	+60196608325

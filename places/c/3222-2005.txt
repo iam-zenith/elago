@@ -91,7 +91,7 @@ Klinik Roslina	14870	15491	34	94	1	B2, Lorong Jaya Gading 12, Kuantan, 25150	+60
 Nasi Kukus Meq Klate	36841	4029	16	94	1	Lorong Pandan Damai 2/4, Kuantan, 25150	+601112545792
 Poliklinik Ar Razi	6644	19787	295	94	1	1, Lrg Seri Mahkota Aman 3/1, Kuantan, 26070	+6095486162
 SMK Seri Mahkota. KM 16, Jln Gambang. Kuantan	1285	24106	63	94	1	15 Jalan Gambang, Kuantan, 25150	
-Sk Chini Timur 1	36670	5116	50	94	1	SK (FELDA) CHINI TIMUR 1, Kuantan, 26690	+6094571552
+Sk Chini Timur 1	36670	5116	50	94	0	SK (FELDA) CHINI TIMUR 1, Kuantan, 26690	+6094571552
 Sun Hup Heng Tyre Service	51149	3802	104	94	1	5 Lorong Permatang Badak Perdana 1, Kuantan, 25150	+60122026131
 Surau Madrasah Al Hijrah Kg Seri Damai	41454	13692	36	94	1	Ds 6 Jalan Samsudin, Batu 7, Jalan Gambang, Kuantan, 25150	+60192627969
 TCM Kedai Ubat Tas Since 1983 达士药行 杜文杰医师	37211	4949	391	94	1	7 Jalan Gambang, Kuantan, 25150	+60129667028
@@ -377,7 +377,7 @@ Mr. D.I.Y Indera Sempurna	61662	30269	135	77	0	Lorong IS 102, Kuantan, 26060
 Nasi Berlauk Pagi Is	60029	28097	121	77	0	Jalan IS 4, Perkampungan Indera Sempurna, Kuantan, 25150	
 Nasi Kandar Afiz	38917	4728	16	77	0	Jalan Tas 2, Taman Tas, Kuantan, 25150	
 Nasi Kandar Al Nabeesa	58237	18867	16	77	0	Taman Seri Inderapura, Kuantan, 25150	
-Nizzam Handasa Services	50659	5232	869	77	1	BB-14, FIRST FLOOR, JALAN PUTRA SQUARE 3, PUTRA SQUARE, Kuantan, 25200	+60173255306
+Nizzam Handasa Services	50659	5232	869	0	0	BB-14, FIRST FLOOR, JALAN PUTRA SQUARE 3, PUTRA SQUARE, Kuantan, 25200	+60173255306
 Nuriqa Hair Salin	62668	32272	224	77	1	b20, Lrg IS 1, Kuantan, 26060	+601125533977
 One Naufal Printing	58663	18899	222	77	1	B14 Ground Floor, Lorong Seri Inderapura 8, Kuantan, 25150	+60195828597
 Pappajack Kuantan	13590	15907	361	77	0	B-12, JALAN JAYA GADING 1, KUANTAN, 26070	+60189541888
@@ -526,7 +526,7 @@ Lembaga Perindustrian Nanas Malaysia	30504	6073	133	71	1	B18, Tingkat, 1 2, Jln 
 Nippon Paint	62515	31828	135	71	1	Lrg IS 1, Kuantan, 26060	+60129817868
 Pak Jabit Tomyam ll	51917	31209	2	71	0	Utara Jaya, Lorong PUJ 1, Jalan PUJ, Kuantan, 25150	+60134183484
 Planet Sup Kak Ina Abe Yus	6508	19145	2	71	1	Medan Selera, Jalan Seri Mahkota Aman, Kuantan, 25150	+601110982432
-SMK Alor Akar, Kuantan, Pahang.	7765	22788	50	71	1	Jalan Tengku Muhamad Kuantan, Pahang., 25250	
+SMK Alor Akar, Kuantan, Pahang.	7765	22788	50	71	0	Jalan Tengku Muhamad Kuantan, Pahang., 25250	
 Surau Al Mukmin	37296	13333	36	71	1	Jalan Damai Satu, Kuantan, 25150	
 Surau Perumahan InderapuraJaya Kuantan Pahang	64739	19951	90	71	0	Inderapurajaya, Kuantan, 25150	+60182984723
 TY Bakery Ingredient	35749	5006	68	71	1	A9, Jalan Pandan Damai 3, Batu 7, Jalan Gambang, 26070 Kuantan.	+6095395528
@@ -556,7 +556,7 @@ Si Bulus Pet Centre	16654	16228	273	70	0	A24, LORONG 31, Jalan Jaya Gading, Kuan
 Tmn Sri Mahkota Aman Bt11 Jln Gmbg-ktn Phg	3919	18855	64	70	0	Kuantan	
 WS Auto Work Shop	51370	3702	150	70	1	6 Jalan Gambang, Kuantan, 26300	+60172286228
 Warung Laman De Norma	38047	8473	121	70	1	17 Jalan Seri Damai Aman 2, Kuantan, 25150	+601135902577
-Weng Soon Car Aircond Service	61934	1286	61	70	1	9/1354, Batu, 5, Jln Gambang, Kuantan, 25100	+6095366282
+Weng Soon Car Aircond Service	61934	1286	61	70	0	9/1354, Batu, 5, Jln Gambang, Kuantan, 25100	+6095366282
 88 Barbershop Kuantan	42899	3593	110	69	0	3 Lorong Taman Tas Ria 14, Kuantan, 25150	+60169897321
 Azlira Deco	62480	31702	187	69	0	B48 Lorong IS 1, Jalan Kuantan-Pekan, 25150	+60129526262
 Bundle B Store	27687	24786	239	69	0	Jalan Jaya Gading 3, Kuantan, 25990	+60104590801
@@ -732,7 +732,7 @@ Muslim Organic Mart Kuantan	15400	17074	360	58	0	No 54 dan 55, Bangunan LKNP, Ba
 NZ EduVentures Consultancy	37666	2136	222	58	0	38 Lorong Pandan Damai 1/27, Kuantan, 25150	+601159363535
 Nasi Kerabu Daun Herba	39736	4886	2	58	0	11 Jalan Gambang, Kuantan, 25150	+60198336785
 Pak Samad Kitchen	6513	19340	147	58	0	Gerai No 6 Pusat Jaja, Kuantan, 26070	+601126292807
-Service Laptop Kuantan	54420	5618	380	58	0	1 Jalan Seri Teruntum 1, Kuantan, 25100	+60183933139
+Service Laptop Kuantan	54420	5618	380	0	0	1 Jalan Seri Teruntum 1, Kuantan, 25100	+60183933139
 Taman Seri Inderapura	60057	19593	64	58	0	Nombor 46 lorong taman seri Inderapura 23, Kuantan, 25150	
 Wjd Snow Wash	54892	6627	404	58	0	C-1B, KG SRI DAMAI, Kuantan, 25150	+60162268706
 AZROY Murtabak Muslim	60569	1171	74	57	0	5 Jalan Lengkok, Kuantan, 25150	+60179680302

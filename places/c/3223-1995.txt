@@ -2,7 +2,7 @@ Shell	54334	5831	41	99	0	Paka (South Bound), Rasau, 23100	+60169844714
 Masjid Felda Kertih 1	25514	57319	36	98	1	23300, Felda Kerteh 1, Dungun, 22300	
 Klinik Kesihatan Ketengah Jaya	29821	61030	34	97	1	Ketengah Jaya Dungun, Rasau, 23300	+6098200233
 Masjid Jamek Felda Kerteh 5.	37853	62614	36	93	1	Masjid, Felda Kerteh 5, Rasau, 23300	
-SMK Ketengah Jaya	32449	62228	50	93	1	Rasau, 22300	+6098200150
+SMK Ketengah Jaya	32449	62228	50	93	0	Rasau, 22300	+6098200150
 Masjid Jamek Felda Kerteh 5, Kemaman	40083	62980	36	92	1	Rasau	
 Rasau Express Laundry	32147	57400	100	91	1	G23, Rasau, 23300	+601111989979
 Pisang Goreng Kawah aka Buluh	30025	57993	74	88	1	Mini RTC Ketengah Jaya, 2 Jalan Tembikai, Rasau, 23300	+60199289359
@@ -14,7 +14,7 @@ Bandar Ketengah Jaya	33707	61832	64	84	0	bandar ketengah jaya, dungun, Rasau, 23
 Surau Al Ihsan Ketengah Jaya	30799	54520	36	83	0	Taman Ehsan, Ketengah Jaya, Dungun, 23300	+60139565255
 Hentian Rehat Paka Terengganu	53441	5216	1	82	1	Rasau	
 Surau R&R Paka	54101	3935	36	81	0	Lebuhraya Pantai Timur 2, Rasau	
-Lan Char Kuey TEOW	29411	63516	2	80	1	22300, Unnamed Road, Rasau	+60132259573
+Lan Char Kuey TEOW	29411	63516	2	80	0	22300, Unnamed Road, Rasau	+60132259573
 AZ CAFE Station	38201	56824	28	79	0	11,felda kerteh 4\nketengah jaya\ndungun \nterengganu, 23300	+60134388806
 SK Kampung Baru Kerteh Rasau	42888	56993	50	0	0	Jalan Perumahan Taman Muhibbah, Dungun, 22300	+6098204151
 Surau Al-Huda, Kampung Semayor	40231	63762	36	78	1	Rasau	
@@ -26,7 +26,7 @@ Petron Bandar Ketengah Jaya	33240	55440	41	75	1	Petron, Jalan Jerangau - Jabor P
 Felda Kerteh1	26243	55722	64	74	0	Ketengah Jaya, Rasau, 23300	+60148084256
 Felda Kerteh 4 Ketengah Jaya Dungun Terengganu	38246	59468	64	72	0	Rasau	+60148084256
 Felda Kerteh 4 Ketengah Jaya Dungun Terengganu	35316	56753	64	72	0	Rasau	+60148084256
-Balai Polis Ketengah Jaya	34127	60358	48	71	1	Bandar Ketengah Jaya, Rasau, 22300	+6098201066
+Balai Polis Ketengah Jaya	34127	60358	48	71	0	Bandar Ketengah Jaya, Rasau, 22300	+6098201066
 Bandar Ketengah Jaya , Paka Terengganu	30663	63175	64	71	0	Rasau	
 Masjid Felda Kerteh 4	41090	54520	36	71	1	Kertih	
 R and R Paka	53264	6014	2	70	0	No 1 kawasan rehat & rawat paka, Rasau, 23100	
@@ -43,7 +43,7 @@ Azizroka Hardware Enterprise	38115	61120	71	58	0	felda kerteh 4,ketengah jaya,Du
 Kedai MeenDojek	29371	60983	2	58	0	No 1 hadapan klinik kesihatan, Rasau, 23300	+60129779639
 Anuar Mechanical Service	24422	54845	150	57	0	No 1 Bangunan JKKK Felda Kerteh 1 Ketengah Jaya, Dungun, 23300	+60139235587
 MeeSup Telo Gedik Kak Yoh K4	38826	57512	2	57	0	181 FELDA KERTEH 4 , KETENGAH JAYA, Rasau, 23300	
-Nelang Barbershop	37409	2109	110	57	0	Jalan Rajawali 2 Kampung Pulau Serai, Rasau, 23000	+60139194992
+Nelang Barbershop	37409	2109	110	0	0	Jalan Rajawali 2 Kampung Pulau Serai, Rasau, 23000	+60139194992
 Perpustakaan Awam Ketengah Jaya	30731	59565	137	0	0	Bandar Ketengah Jaya, Rasau, 23300	
 SK Ketengah Jaya II	25076	59003	50	0	0	SK Ketengah Jaya II Dungun, Rasau	+6098204986
 Pasar Malam Ketengah Jaya	32511	58822	74	0	0	Rasau	

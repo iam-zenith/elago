@@ -181,7 +181,7 @@ Ampang Superbowl - D Mall Seri Iskandar	64500	21650	368	86	1	SF-01-A, D Mall Ser
 Chorham Enterprise	60478	19853	227	86	1	18, Jalan PP 7, Bota, 32610	+60195134463
 Fahran cafe & restaurant	59676	19232	28	86	1	Bota	+60173686515
 J&L electric air cond & Accessories 杰荣汽车音响冷气装饰店	48276	22367	105	86	1	1 Persiaran Dataran 1, Bota, 32610	+60167645823
-Kopok Snack House	49123	23013	55	86	1	no 3, Dataran Persiaran 5, Bota	
+Kopok Snack House	49123	23013	55	86	0	no 3, Dataran Persiaran 5, Bota	
 Rahman's Corner	48122	22285	2	86	1	12A, Persiaran Dataran 1, Bota, 32600	+6053712486
 Richiamo Coffee Seri Iskandar	60023	19039	10	86	1	2 Jalan PP 2, Bota, 32610	+60176930138
 Rpa Changkat Sodang, Seri Iskandar	29548	19710	80	86	1	Bota	+60143466308
@@ -257,7 +257,7 @@ D' Haja Almira Gallery	51501	24001	25	80	1	No 8 Seri Iskandar Business Centre, B
 Econ2 Seri Iskandar	53862	22375	13	80	0	No.1, Persiaran Seri Iskandar Prima 1, Seri Iskandar Prima, 32600	
 Econsave Seri Iskandar	53828	22380	13	80	0	No.1, Persiaran Seri Iskandar Prima 1, Seri Iskandar Prima, 32610	
 FamilyMart	51143	23824	31	80	0	No. 2 & 3 (Ground Floor), Persiaran SIBC 2, Seri Iskandar Business Centre, 32610, Seri Iskandar, Perak	
-Hotel O Nk Impian	64489	23504	1	80	1	No. 1A 1B Jalan 1 Bandar Universiti 3, Bandar Universiti, Perak Tengah, Perak, Malaysia, Seri Iskandar	
+Hotel O Nk Impian	64489	23504	1	80	0	No. 1A 1B Jalan 1 Bandar Universiti 3, Bandar Universiti, Perak Tengah, Perak, Malaysia, Seri Iskandar	
 Ibu Pejabat Polis Daerah Perak Tengah	44845	18086	48	80	1	Bandar Baru Seri Iskandar, Bota	+6053771222
 Kafe Baba Seri Iskandar	58965	19920	28	80	1	2, Jalan PP 8, Bota, 32610	+60173721606
 Main Hall	54903	3184	63	80	1	Universiti Teknologi Petronas, Bandar Sri Iskandar, Belanja, 31750	
@@ -348,7 +348,7 @@ Kapallorek Artspace	52911	27866	46	76	1	Jalan Teknologi 2, Bota, 32600	+60124564
 Klinik Dr. Zakaria Dan Rakan	50471	27893	159	76	1	49, 27, Persiaran Iskandar Perdana, Bota, 32600	+60198604905
 Pasar Malam Taman Maju	60051	19253	252	76	1	Bota	
 Taman Iskandar Perdana	48850	26434	64	76	0	Bota	
-Travel DM Manjung	58845	18368	8	76	1	1 Jalan SM 1E/1, Sitiawan, 32040	+60178854001
+Travel DM Manjung	58845	18368	8	0	0	1 Jalan SM 1E/1, Sitiawan, 32040	+60178854001
 Universiti Teknologi Petronas, Bandar Seri Iskandar, Perak	59312	17715	56	76	1	Bota	
 ahmad studio	52491	24480	339	76	1	40, Persiaran SIBC 4, Bota, 32600	+60193382449
 Arkitek Azman Zainonabidin	48798	23054	545	75	1	19A, Persiaran Dataran 2, Bota, 32610	+6053712796
@@ -393,7 +393,7 @@ Desa Sri Iskandar. PERAK	27716	15788	64	72	0	Bota
 GardenCafe - Tesco Seri Iskandar	63328	20468	28	72	1	1 Jalan Bandar U 1, Bota, 32610	
 Iskandar Perdana Seksyen 8, Bandar Seri Iskandar	50830	31469	80	72	0	Taman Iskandar Perdana, Bota, 32610	
 Laman Bonda	20542	27068	129	72	0	No 10 Kampung Nasaruddin 32600, Bota Kanan	+60142570276
-Mee Rebus Cik Mah Kg Teluk Kepayang	46136	20916	13	72	1	22 Lorong Sena 2, Teluk Intan, 36000	+60102108006
+Mee Rebus Cik Mah Kg Teluk Kepayang	46136	20916	13	0	0	22 Lorong Sena 2, Teluk Intan, 36000	+60102108006
 Mesra Hati Services - Cybercafe & Photocopy Centre	52190	27307	467	72	0	No.399 Persiaran SIBC 14 , Bandar Seri Iskandar Bussiness Centre . Perak, Bota	
 Mujamada Grocer	51825	27239	13	72	1	386, Persiaran SIBC 13, Bota, 32600	+60197501545
 Persiaran Iskandar Perdana 46	51422	32602	77	72	0	SIDEC Seksyen 8, Bota	
@@ -577,4 +577,4 @@ Wide Agro Ventures Sdn Bhd	53850	25841	131	50	0	No. 435A, Persiaran SIBC 18, Bot
 Block 5 UTP	51831	7666	63	0	0	Bota, 32610	
 Pekan Jumaat Felcra Nasaruddin	7844	28616	64	0	0	Bota	
 Kamsis Siswi KPMSI	35014	11862	80	0	0	Seri Iskandar, Bota	
-Proton Deals Utara	55131	21905	61	32	0	Persiaran Seri Iskandar Prima 1, Bota, 32610	+60167102193
+Proton Deals Utara	55131	21905	61	0	0	Persiaran Seri Iskandar Prima 1, Bota, 32610	+60167102193

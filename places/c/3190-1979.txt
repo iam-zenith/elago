@@ -2,7 +2,7 @@ KFC	9842	25778	32	99	0	13, Taman Simpang Perdana 2 Jalan Alor Setar, Jalan Sunga
 Shell	64176	53912	41	99	1	7653 GM, Pendang, 06700	+60194000361
 Shell	20827	56589	41	99	0	Pekan Kota Sarang Semut, Sala Kechil, 06800	+6047692073
 Shell	7458	19588	41	99	0	Batu 6 1/2 Simpang Ampat, Pengkalan Kundor, 06650	+6047641216
-Smk Tunku Abd Aziz	1627	22757	50	99	1	Jalan Kampung Kangkong, Pengkalan Kundor, 05400	
+Smk Tunku Abd Aziz	1627	22757	50	99	0	Jalan Kampung Kangkong, Pengkalan Kundor, 05400	
 Thabrany's	18118	49908	28	99	1	No. 99, Km 15, Sala Kechil, 06800	+60125611571
 7-Eleven	21310	58201	31	98	1	No.50 Gf, Sala Kechil, 06700	+60321143264
 7-Eleven	9091	21608	31	98	0	No. 81, GF), Pekan, Kangkong, 06650	+60321143279
@@ -42,8 +42,8 @@ Masjid At Taqwa	11207	31252	36	92	0	Kangkong, 06650	+601114384303
 Pekan kota sarang semut	21585	59013	232	92	1	Sala Kechil, 06700	
 Pitstop Pendang Food Garage	61007	55272	28	92	1	413, Jln Pendang-Tanah Merah, Ayer Puteh, 06700	+601140361127
 Top Win Tyre and Battery Service Centre	21725	60814	104	92	1	Sala Kechil, 06700	+60125538529
-29, Taman Mayang Sari	5865	22919	243	91	1	29, taman mayang sari, Jalan Kampung Kangkong, Pengkalan Kundor, 05400	
-Aco Best Machinery Sdn Bhd	6343	12964	71	91	1	NO 48 & 49, TAMAN PERINDUSTRIAN RINGAN SIMPANG EMPAT, MUKIM, Pengkalan Kundor, 05400	+60164145190
+29, Taman Mayang Sari	5865	22919	243	91	0	29, taman mayang sari, Jalan Kampung Kangkong, Pengkalan Kundor, 05400	
+Aco Best Machinery Sdn Bhd	6343	12964	71	91	0	NO 48 & 49, TAMAN PERINDUSTRIAN RINGAN SIMPANG EMPAT, MUKIM, Pengkalan Kundor, 05400	+60164145190
 Balai polis Simpang Empat Alor Setar Kedah	8038	22555	48	91	0	PEKAN SIMPANG EMPAT ALOR SETAR KEDAH, Pengkalan Kundor, 06650	+6047326999
 Mihan Fresh Mart	33270	60868	13	91	0	Ayer Puteh	+60135841030
 Rumah Makan Percuma	5990	22487	2	91	1	17M, Jalan Kampung Kangkong, Kampung Tanah Seratus Simpang Empat, Pengkalan Kundor, 06650	+601110859060
@@ -54,7 +54,7 @@ Firdaus Homestay	11184	23949	1	90	1	40 Jalan Lada 7, Kangkong, 06650	+6011274928
 Ninjavan Simpang Empat Kangkong	7981	22062	244	90	1	NO 33A JALAN SIMPANG EMPAT KANGKONG SIMPANG EMPAT, Pengkalan Kundor, 06650	+60167003143
 SY Chin Mega	8704	23032	53	90	1	No 81a pekan, Alor Star, Kangkong, 06650	+60109349103
 DAYA (Pertubuhan Kebajikan Anak-anak Yatim Batu 9, Kedah)	15991	37844	146	89	1	KM.13, Jalan Alor Setar-Sungai Petani, 06650	+601127835591
-Decant Hub	23176	63563	224	89	1	Jalan Jubilee, Sala Kechil, 52200	+60174906168
+Decant Hub	23176	63563	224	89	0	Jalan Jubilee, Sala Kechil, 52200	+60174906168
 Kg Bukit Raya Pendang	60137	31594	64	89	0	Bukit Raya	
 Kg. Benua	3646	10242	64	89	0	Batu 5 1/2 Simpang Empat, Pengkalan Kundor, 06650	
 Masjid Kg Kokbah	48224	62063	36	89	1		
@@ -64,7 +64,7 @@ Pejabat Pendidikan Daerah Pendang	42376	18586	287	88	1	d/a SK Haji Abdul Rahman,
 Projek Kilat AOR	432	210	404	88	1	Jalan Butterworth, Pengkalan Kundor, 05400	+60174281497
 Restoran Sama Hadramawt	21714	59646	128	88	1	29, Jalan Utama Alor Setar-Sungai Petani, Sala Kechil, 06680	+60184646955
 SK Ayer Puteh	65524	60142	40	88	1	Jln Ayer Puteh, 06700	+6047590337
-Sk Buluh Lima	17288	48786	50	88	1	1, Kota Sarang Semut, 05400	+6047693231
+Sk Buluh Lima	17288	48786	50	88	0	1, Kota Sarang Semut, 05400	+6047693231
 Batu 8 Jalan Tokai	18284	18829	74	87	1	8 Jalan Tokai Jaya, Bukit Raya, 06660	
 Hentian Sebelah Ko'bah	55989	65451	307	87	1	Lebuhraya Utara - Selatan	
 Klinik Murali	23347	58736	159	87	1	223, 06800 Alor Setar, Sala Kechil, 06700	+6047691704
@@ -73,16 +73,16 @@ Rania Cafe	23256	63462	47	87	1		+60134178319
 Stesen Bas Kota Sarang Semut	21896	59952	388	87	0	Sala Kechil	
 Taman merpati tokai	17464	15511	243	87	1	54, Taman Merpati, Bukit Raya, 06650	
 YH Perfect Auto and Accessories	21259	58603	87	87	1	No 57, YH PERFECT AUTO & ACCESSORIES, Sala Kechil, 06800	+60109888912
-Awie Nasi Dalca Bawang	8306	23063	2	86	1	Alor Setar, Kedah, Malaysia, Pengkalan Kundor, 05460	+601134429898
+Awie Nasi Dalca Bawang	8306	23063	2	86	0	Alor Setar, Kedah, Malaysia, Pengkalan Kundor, 05460	+601134429898
 Kampung Rambai, Pendang Kedah	63908	17545	64	86	0	Guar Kepayang	
 Kedai Nasi Lemak Lebuhraya	58891	56805	147	86	0	Jalan Pendang, Ayer Puteh	
 Kg Lang Merah,Bkt Raya	50938	45260	64	86	0	Pendang, Kampong Pendang	
-PPK MADA C4 Kangkong	853	24107	133	86	1	117, Jalan Kampung Kangkong, Pengkalan Kundor, 05400	+6047641493
+PPK MADA C4 Kangkong	853	24107	133	86	0	117, Jalan Kampung Kangkong, Pengkalan Kundor, 05400	+6047641493
 Taman Kota Jaya	22726	58172	27	86	1	No 56,Taman Kota Jaya,Kota Sarang Semut., Sala Kechil	
 樂樂飲食中心 - ReRe Kopitiam	21111	59612	2	86	1	No 9, Jalan Tokong, Kota Sarang Semut, 06800 Alor Setar, Kedah., Sala Kechil	+601110761684
 Dobi Layan Diri Amsterdam	62805	54645	100	85	1	No 3, Persiaran Utama, Ayer Puteh, 06700	+60124042899
 Fit3's Burger	7224	21984	2	85	1	Jalan Kangkong Pekan, Pengkalan Kundor, 06650	+60126146179
-Kedai Tayar dan Bateri Wan Bin	9443	24488	104	85	1	100, Jalan Utama Alor Setar-Sungai Petani, Kangkong, 05400	+60174568781
+Kedai Tayar dan Bateri Wan Bin	9443	24488	104	85	0	100, Jalan Utama Alor Setar-Sungai Petani, Kangkong, 05400	+60174568781
 Kiaramas Holding	63977	53601	6	85	0	Wisma Kiaramas Holding, Ayer Puteh, 06700	+60125044122
 Ktm Kobah	52047	60441	446	85	0	Pendang	
 Min motorcycle shop	3578	8525	134	85	1	4 Jln simpang empat batu 5 1/2, Pengkalan Kundor, 06650	+60105278809
@@ -104,12 +104,12 @@ ANZ Legacy Auto	6251	24645	553	82	1	15, Taman Mayang Sari, Jalan Kangkong, Simpa
 Kg Masjid Tokai	9392	16447	36	82	1	Kangkong	
 MR. DIY	9989	25103	38	82	1	No.23, 24 25 & 26, Jalan Lada 15, Kangkong, 06650	+60389611338
 Masjid Batu Menunggul	60882	60201	90	82	1	Ayer Puteh	
-Masjid Simpang Empat Lama	5353	15343	36	82	1	Jalan Tandop, Pengkalan Kundor, 05400	
+Masjid Simpang Empat Lama	5353	15343	36	82	0	Jalan Tandop, Pengkalan Kundor, 05400	
 Nasi Lemak Legend Kota	18682	51214	2	82	1	No 105, Batu 9 1/2, Sala Kechil, 06800	+60175146096
 Sekolah Kebangsaan Darul Hikmah	48710	1532	50	82	0		
 Sekolah Menengah Kebangsaan Tunku Abdul Aziz	1465	23033	50	82	0	Pengkalan Kundor, 06650	+6047641213
 Tc-Great Sauce Specialist	6764	14369	276	82	1	100A,Batu 6,Simpang 4, Pengkalan Kundor, 06650	+6047643188
-老鼠仔海鲜	11411	20749	95	82	1	47, K130, Kangkong, 05400	+60195637222
+老鼠仔海鲜	11411	20749	95	82	0	47, K130, Kangkong, 05400	+60195637222
 Balai Polis Kota Sarang Semut	21290	57637	48	81	0	jalan Tandop, Sala Kechil, 06700	+6047691222
 Kedai Makan Buluh Lima	18622	50898	2	81	0	Sala Kechil, 06700	+60122943431
 Kg Kubang Jelai Pendang	42769	18670	64	81	0	Bukit Raya	
@@ -188,7 +188,7 @@ Pie Bundle Tol Pendang	58931	56913	6	74	0	Ayer Puteh	+60194102166
 Taman Cengkih Fasa 2	11701	19045	64	74	0	Kangkong	
 Umi Balqis Mart	58828	56233	13	74	1	2, Persiaran Seraya, Ayer Puteh, 06700	+60192222424
 文德学校	26669	18200	40	74	1	Jalan Tokai, Pekan Tokai, Pendang, Kedah., Bukit Raya	+6047642700
-Ayam Kampung ASLI Ku Ternak	35925	19346	152	73	1	No 53, Kg Kubang Pasu, TOKAI, Spg4, PENDANG, Alor Setar, 06600	+601137754518
+Ayam Kampung ASLI Ku Ternak	35925	19346	152	73	0	No 53, Kg Kubang Pasu, TOKAI, Spg4, PENDANG, Alor Setar, 06600	+601137754518
 Infak Madrasah	37244	64624	52	73	1	MADRASAH MAZAHIRUL ULUM, Jalan Kampung Bukit Choras, Kampung Dalam Baroh,  Kota Sarang Semut, Kedah, Sala Besar, 06800	+601132226603
 Kaf Outlet	58806	56368	68	73	0	No 1 Kompleks Perniagaan Seraya,Jalan Pendang Mukim Ayer Puteh 06700 Pendang Kedah	
 Kampung Masjid Tokai	30316	17636	36	73	1	Bukit Raya	
@@ -302,7 +302,7 @@ Coway Pendang	28159	28965	12	54	0	No.30, 30A & 31, Persiaran Pendang Square 1, P
 Kedai makan mak teh	4852	12454	2	54	0	jalan kangkong, Pengkalan Kundor, 06650	+60195699131
 Pasar tokai	28757	16240	135	0	0	Pendang	
 Wee Yang Auto	8863	24839	150	54	0	71 BATU 7 1/4, JALAN, Kangkong, 06650	+60124217965
-Adrian's Nail Studio	34	21841	224	53	0	135 Jalan Seri Tandop 1, Alor Setar, 05400	+60145333896
+Adrian's Nail Studio	34	21841	224	0	0	135 Jalan Seri Tandop 1, Alor Setar, 05400	+60145333896
 Bayan Homestay'	21435	19387	1	53	0	Taman Bayan, Pekan Tokai, Bukit Raya, 06660	+60194440814
 ES Sand and Stone	9659	26065	441	53	0	No 121A, Km 12, Jalan Sungai Petani, Kangkong, 06650	+601110019645
 Kampung Alor Pudak	8738	60332	64	53	0	Kampung Alor Pudak, Kota Sarang Semut, 06800	+601175010741

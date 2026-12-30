@@ -60,7 +60,7 @@ Sam Wang Auto Trading	42467	15708	61	97	1	358, Jalan Muar, Tangkak, 84900	+60123
 Taman Payamas, Tangkak, Johor	51000	7051	64	97	0	Tangkak	
 Taman Sri Nilam	48742	14194	77	97	1	Taman Sri Nilam, Tangkak, 84900	
 Taman Tangkak Jaya	54442	10643	77	97	1	Jalan Cempaka, Tangkak, 84900	+60176926499
-Wong Specialist Clinic	44202	12575	188	97	1	22 Jalan IPT 1, Padang Temu, 75050	+6062812000
+Wong Specialist Clinic	44202	12575	188	0	0	22 Jalan IPT 1, Padang Temu, 75050	+6062812000
 Yi Long Bakery and Confectionery	43946	13764	68	97	1	No. 8, Jalan Solok, Tangkak, 84900	+60126888776
 Yi Sheng Tangkak	47945	8246	105	97	1	396 Jalan Payamas, Tangkak, 84900	
 东海酒楼 (东甲)	39685	10150	44	97	1	351 Jalan Pelangi 1, Tangkak, 84900	+6069781415
@@ -162,7 +162,7 @@ White House Beauty Salon	51774	21983	111	91	1	No.7, Tingkat Satu, Jalan Tangkak 
 顺记亚参鱼	48036	8730	11	91	1	Tangkak, 84900	+601118977226
 CK Tangkak Auto Sdn. Bhd.	34207	8642	61	90	1	Jalan Sialang, Tangkak, 84900	+60197823223
 Ipd Ledang	43747	12921	48	90	1	Tangkak, 84900	+6069781222
-Little Caliphs Bukit Gambir	51723	21961	287	90	1	11 Jalan Gambir 1, Grisek, 84800	+60197103788
+Little Caliphs Bukit Gambir	51723	21961	287	0	0	11 Jalan Gambir 1, Grisek, 84800	+60197103788
 PIZZA HUT DELIVERY TANGKAK (FCD)	46757	7943	47	90	0	No. 23, Ground & 1st floor, Jalan Perniagaan Payamas, Pusat Perniagaan Payamas, 84900 Tangkak, Johor	
 Seri Kasih Cafe Tangkak	39435	33131	28	90	1	no 11, jalan anjung emas, Tangkak, 84900	
 Seri Kasih Cafe Tangkak	38763	14126	28	90	1	11 Jalan Emas, Tangkak, 84900	
@@ -195,7 +195,7 @@ BeanToast Cafe	48804	9496	11	88	1	6, Jalan Hospital, Tangkak, 84900	+6069782203
 Bubble Gulpy Enterprise	45437	12225	28	88	1	No. 5, Hentian Bas & Teksi Bandar, Tangkak, 84900	+60143386080
 Kedai Kain Dan Langsir Matahari sdn bhd	48862	8433	239	88	1	337 Jalan Payamas, Tangkak, 84900	+60127675276
 Keedsflix Preschool	43895	10808	106	88	1	No 8, Tingkat Bawah, Jalan Besar, Tangkak, 84900	+60197500585
-Klinik Pergigian Guna	43582	13287	35	88	1	No. 12, Jalan Besar, Tangkak, 77000	+6065292364
+Klinik Pergigian Guna	43582	13287	35	88	0	No. 12, Jalan Besar, Tangkak, 77000	+6065292364
 Legend Fitness	45857	11724	49	88	1	No 1 & 2 ,Tingkat, 1, Jln Abdul Ghani, Tangkak, 84900	+60125555416
 Ophir Auto	38929	11083	61	88	1	Lot 7303, Jln Sialang, Tangkak, 84900	+6069783345
 Pejabat Pertanian Daerah Tangkak	44873	14805	133	88	1	Pejabat Pertanian Daerah Tangkak, Jalan Solok, 84900	+6069786570
@@ -251,11 +251,11 @@ Shell	40527	35710	41	85	1	Jln Muar - Tangkak, Jalan Sungai Mati, 84400	+60697545
 Taman Mega Ria	36448	22495	27	85	0	Tangkak	
 Taman Tangkak Emas, Tangkak	59096	8479	27	85	1	97 Jalan Dahlia 2, Tangkak, 84900	
 Teh & Soda	38081	15252	138	85	1	Lot 8541 B, Jalan Naib Long, Tangkak, 84900	+60167217116
-Telekung Siti Khadijah Melaka	51069	6097	310	85	1	39 Jalan Lagenda 1, Melaka, 75400	+60106000864
+Telekung Siti Khadijah Melaka	51069	6097	310	0	0	39 Jalan Lagenda 1, Melaka, 75400	+60106000864
 如意海鲜楼	45807	9675	95	85	1	Tangkak	+60167988428
 Big 10 Freshmart	41818	16293	13	84	1	No 6, Tingkat Bawah, Jalan Naib Long, Tangkak, 84900	+60123597010
 Daira Gadget	45260	11393	53	84	0	94, Jalan Payamas, Tangkak, 84900	+60105315626
-Everlasting健康购物站 - HQ	36209	29423	13	84	1	16037 Jalan Teknologi 6, Tangkak, 84900	+60197327833
+Everlasting健康购物站 - HQ	36209	29423	13	84	0	16037 Jalan Teknologi 6, Tangkak, 84900	+60197327833
 K.Kumaran Grocer Tangkak	53430	9804	13	84	1	28, Jalan Hospital, Taman Tangkak Jaya, 84900	+6069783091
 Mahkamah Majistret Tangkak	40839	11633	345	84	0	Jalan Sialang, Tangkak, 84900	+6069782700
 Masjid Tangkak	41710	10815	133	84	0	Tangkak	
@@ -273,7 +273,7 @@ Warung Ari Roti Canai Terbang	35987	20619	28	84	1	2,tiang11, jalan seri makmur, 
 天天吃云吞面 - 老厝茶餐室	52917	12022	242	84	0	1 Jalan Tangkak Jaya 7, 84900	
 老厝茶室	52787	11953	242	84	0	1 Jalan Tangkak Jaya 7, 84900	
 Boss Eyewear	48514	9609	258	83	1	9, Jalan Hospital, Tangkak, 84900	+60166960538
-Channel Electronics M Sdn. Bhd.	35788	30857	250	83	1	16036 Jalan Teknologi 6, Tangkak, 84900	+6069789788
+Channel Electronics M Sdn. Bhd.	35788	30857	250	83	0	16036 Jalan Teknologi 6, Tangkak, 84900	+6069789788
 Create Hub	54152	8972	619	83	1	No 1315, Jalan Bidara 10, Tangkak, 84900	+6069791001
 De Andong and Senah Homestay	37330	20591	1	83	1	No 23, 30, Jalan Sri Anjung, Tangkak, 84900	+60177421973
 Food Pitstop Tangkak	32882	8173	239	83	1	KAFE KMJ PAYAMAS, Tangkak, 84900	+60177958644
@@ -291,7 +291,7 @@ Fettydonut	42006	16932	126	82	1	fettydonut, Tangkak, 84900	+60126865197
 Fresco	48156	9706	31	82	0	Tangkak, 84900	
 Kim Yuan Chicken Rice Shop	45585	10979	152	82	0	17, Jalan Payamas, Tangkak, 84900	
 Klinik Desa Seri Maamor	34872	20439	34	82	1	Jalan Parit Padang Cerek, Tangkak	
-Nafas Mall, Tg. Agas	53987	12725	92	82	1	Nafas Mall, Lot 3153 Jalan Kesang, Tg. Agas, Ledang, Johor, Tangkak, 84000	+6069544291
+Nafas Mall, Tg. Agas	53987	12725	92	82	0	Nafas Mall, Lot 3153 Jalan Kesang, Tg. Agas, Ledang, Johor, Tangkak, 84000	+6069544291
 Optimal Hardware	37825	24148	71	82	1	MY Johor Tangkak Kampung Anjung Batu Jalan Dato Ngah, Pusat Perniagaan OPTIMAL HARDWARE (M) SDN BHD 恒星五金（马）有限公司 No: 8 & 9, 84900	+60162070722
 Surau An Nur Kg. Bukit Kecil	35054	11322	36	82	1	Tangkak, 84900	
 Taman Alam Indah	45318	3232	243	82	0	16 Jalan Alam Indah 1, Tangkak, 84900	
@@ -410,8 +410,8 @@ Wong Seng Kek	44931	14542	281	76	1	144, Jalan Solok, Tangkak, 84900	+60126256546
 小牛碌碌	51484	6469	74	76	0	18 Taman Lagenda 84900,tangkak Johor	
 茧云宫 Kian Hoon Kiong Temple	48173	9423	145	76	1	Jalan Padang Lalang, Tangkak, 84900	
 Abim Best	36227	9394	55	75	1	3, Jalan Intan 2, Tangkak, 84900	+60168889957
-D'Teratak Tomyam & Seafood	49914	4187	3	75	1	Jalan Indah 1, Tangkak	+6069789752
-Dreams Dance & Music Studio	38399	24832	443	75	1	44-1 Jalan CB 1, Cheng, 75250	+60169065358
+D'Teratak Tomyam & Seafood	49914	4187	3	75	0	Jalan Indah 1, Tangkak	+6069789752
+Dreams Dance & Music Studio	38399	24832	443	0	0	44-1 Jalan CB 1, Cheng, 75250	+60169065358
 Fat Food At Tangkak	40266	18875	16	75	0	1 Jalan Muar 1, Tangkak, 84900	
 Kampung Anjung Batu	38302	21831	471	75	0	Jalan Muar-Segamat, Tangkak, 84900	
 Multi Net Resources Sdn Bhd	47508	2867	250	75	1	55, Taman Tangkak Jaya, 84900	+6069784191
@@ -465,7 +465,7 @@ Yeok Lee Chin Kopitiam 兴兴茶餐室	42757	15596	11	73	1	283, Jalan Muar, Tang
 D'Aroma Restoran, Tangkak	41876	16246	2	72	0	5 Jalan Naib Long, Tangkak, 84900	+60196803600
 Fairytale Art Studio	53054	9741	129	72	1	24-1, Jalan Tanjong, Tangkak, 84900	+60177776968
 KG PenGkaLan bEsar,TangkAK jOhor	34685	24478	64	72	0	Tangkak	
-KW MOTOR Bukit Gambir	43616	10560	268	72	1	2 Jalan Gambir 1, Grisek, 84800	+60122864045
+KW MOTOR Bukit Gambir	43616	10560	268	0	0	2 Jalan Gambir 1, Grisek, 84800	+60122864045
 Kg Sialang, Tangkak Johor	21509	488	64	72	0	Tangkak	
 Kg. Payamas, Tangkak, Johor	49663	3654	64	72	0	Tangkak	
 Kg.Solok,Tangkak,Johor.	44384	14079	80	72	1	8 Jalan Solok, Tangkak, 84900	+60107010337
@@ -489,7 +489,7 @@ Taman Sri Ledang, Tangkak	35703	6894	64	71	0	Jalan Bukit Kecil, Tangkak, 84900
 The Star Playground Tangkak	49840	5395	135	71	1	1 Jalan Payamas, Tangkak, 84900	+60126638101
 Tmn Sentosa 2, Tangkak	42518	4844	64	71	0	Tangkak	
 Warung Yes Boss	49994	24277	16	71	0	J187, Tangkak, 84900	+601110824023
-Yitoa Technology (M) Sdn Bhd.	35846	31164	124	71	1	Lot 16036 & 16037, Jalan Teknologi 6, Kawasan Perindustrian Tangkak, 84900, Tangkak, Johor	+601112763082
+Yitoa Technology (M) Sdn Bhd.	35846	31164	124	71	0	Lot 16036 & 16037, Jalan Teknologi 6, Kawasan Perindustrian Tangkak, 84900, Tangkak, Johor	+601112763082
 BIG Pharmacy Tangkak	44213	14072	181	70	1	No. 41A & 42, Jalan Solok, Tangkak, 84900	+60167097486
 Cendol Mak Siti	38485	20829	229	70	1	2 Jalan Sri Anjung 1, Tangkak, 84900	+60176333252
 Kedai Buah Buahan Tangkak	47058	8908	116	70	1	251, Jalan Payamas, Tangkak, 84900	+60166313551
@@ -497,8 +497,8 @@ Kedai Makan Asam Pedas Tangkak	54362	10054	11	70	1	no 49, Jalan Tanjung, Tangkak
 M Beauty	52724	12525	23	70	1	18 Jalan Tangkak Jaya 7, 84900	+60149203728
 Masjid Nur Ain Kampung Paya Kepong	14597	48148	36	70	1	Tangkak	
 Open snow wash	38718	11036	274	70	0	Lot 7303, Jln Sialang, Tangkak, 84900	
-PPID Tangkak Rasmi	42359	9970	133	70	1	Pejabat Pendidikan Islam Daerah Tangkak, D/A Sekolah Agama Bukit Gambir, Jalan Besar, Bukit Gambir, Grisek, 84800	+6069766266
-Pajak Gadai Pagoh Sdn Bhd	42876	10240	361	70	1	No 301-13 Tingkat Bawah, Jalan Besar Pagoh 84600 Muar, Tangkak	+6069747822
+PPID Tangkak Rasmi	42359	9970	133	70	0	Pejabat Pendidikan Islam Daerah Tangkak, D/A Sekolah Agama Bukit Gambir, Jalan Besar, Bukit Gambir, Grisek, 84800	+6069766266
+Pajak Gadai Pagoh Sdn Bhd	42876	10240	361	70	0	No 301-13 Tingkat Bawah, Jalan Besar Pagoh 84600 Muar, Tangkak	+6069747822
 Plaza Tol Tangkak	38849	29470	307	70	0	Lebuhraya Utara - Selatan, Tangkak, 84900	
 Pusat Hemodialisis Ar-Raudhah	37956	24600	381	70	1	No.19, Jalan Dato' Ngah Pusat Perniagaan, Tangkak, 84900	+6069789951
 Pusat Jagaan An-Nour	34730	8684	106	70	0	No 38 GF, Jalan Sialang, Tangkak, 84900	
@@ -604,8 +604,8 @@ Sunabah photography & Bridal gallery	50403	6433	316	62	0	23 Jalan Payamas 3/2, T
 Tadika Akhtar	55176	7873	50	62	0	20 Jalan Wawasan 2/1, Tangkak, 84900	+60176895930
 东甲金山榴莲	45318	9932	147	62	0	396 Jalan Payamas, Tangkak, 84900	+60126591899
 Aneka Tom Yam	38178	10652	44	61	0	57, Jalan Pelangi 13, Tangkak, 84900	+66143238323
-Coway Tangkak Authorized Agent - Syifaa	43263	13376	12	61	0	Coway Tangkak, Jalan Muar, Kampung Padang Lalang, Tangkak, Johor, 84900	+60199802805
-Liang Travel & Tours Sdn. Bhd. 光亮旅游有限公司	49413	4686	130	61	0	32 Jalan Indah 17/2, Muar, 84000	+601111883232
+Coway Tangkak Authorized Agent - Syifaa	43263	13376	12	0	0	Coway Tangkak, Jalan Muar, Kampung Padang Lalang, Tangkak, Johor, 84900	+60199802805
+Liang Travel & Tours Sdn. Bhd. 光亮旅游有限公司	49413	4686	130	0	0	32 Jalan Indah 17/2, Muar, 84000	+601111883232
 S-Gadget Tangkak	46654	8010	53	61	0	18-G, Jalan Perniagaan Payamas, Tangkak, 84900	+6069782708
 Sekolah Agama Payamas	55233	205	52	61	0	Kg Payamas Dalam, Tangkak, 84900	
 Sinaran Tomyam	36949	10022	2	61	0	73, Jln Sialang, Tangkak, 84900	+60136637315
@@ -614,7 +614,7 @@ Taska Ar- Rayyan -Tangkak	49982	5166	84	61	0	7 Jalan Payamas, Tangkak, 84900	+60
 Yew Wah Marketing	39970	15689	246	61	0	LC 300, Jalan Mega Mas 1, Tangkak, 84900	+60172063939
 七爺矫脊推拿中心	47780	2686	23	61	0	44 Jalan NG Chin Kee, Grisek, 84800	+60197622326
 泉记•鸡饭•炖汤QuenKeeChickenRice	52434	9653	152	61	0	12, Jalan Tanjong, Tangkak, 84900	+60162827928
-Coway Tangkak - Agent CikNa	41744	11434	12	60	0	Coway Tangkak @CikNa, Jalan Perniagaan Payamas Pusat Perniagaan, Jalan Payamas, 84900 Tangkak, Johor	+60172698414
+Coway Tangkak - Agent CikNa	41744	11434	12	0	0	Coway Tangkak @CikNa, Jalan Perniagaan Payamas Pusat Perniagaan, Jalan Payamas, 84900 Tangkak, Johor	+60172698414
 Genius Star Tuition & Learning Centres	39918	9753	287	60	0	360(A, Jalan Pelangi 1, Tangkak, 84900	+60177928880
 Gereja Methodist Tangkak	46791	8815	90	60	0	84900 Tangkak, Johor	
 His and Her Eating House	49646	6048	2	60	0	6, Jalan Payamas, Tangkak, 84900	+60129123533
@@ -707,7 +707,7 @@ Warung Bakso Harapan	42211	17622	108	55	0	10, Jalan Muar, Tangkak, 84900	+601728
 武吉港脚女人坊 LADY Multi MUAR	56974	12614	310	55	0	342 ,TAMAN KANGKAR BARU, Tangkak, 84400	+60122782785
 耀记烧腊鸡饭	47792	8744	2	55	0	12 Jalan Kemajuan, Tangkak, 84900	+60189063323
 AM PM Pharmacy	53811	9895	181	54	0	38, Jalan Tanjong, Tangkak, 84900	+601110659286
-D'za Homestay Harmoni Vista Pagoh	36266	5843	1	54	0	39, Jalan Harmoni Vista 3, Tangkak, 84600	+60197664935
+D'za Homestay Harmoni Vista Pagoh	36266	5843	1	0	0	39, Jalan Harmoni Vista 3, Tangkak, 84600	+60197664935
 DST Auto Store	43354	15559	87	54	0	LC 289, Jalan Muar, Tangkak, 84900	+60105453550
 Homestay AZ Tangkak	37256	22365	1	54	0	12 Jalan Mega, Tangkak, 84900	+60127767482
 Homestay Tangkak	48446	3222	1	54	0	No 1076, Taman Tangkak Jaya, 84900	+60123113288

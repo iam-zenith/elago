@@ -3,7 +3,7 @@ Prestavest Kulim	14307	14635	27	99	1	Lot 483, Sungai Kob, Karangan, 09700	+60174
 Masjid Muhammad Al Fateh	2047	5513	36	98	0	3500, Jalan Mutiara 4, Padang China, 09700	+60192327000
 Petronas Sungai Kob	3060	10430	41	98	0	Petronas, 5840, Jln Kulim-Mahang, Padang China, 09700	+6044036573
 SMK Taman Mutiara	4825	4164	261	98	0	SMK Taman Mutiara, Jalan Mutiara 6, Padang China, 09700	+6044032270
-Nathan Buddle Car Wash	2952	9115	404	97	1	99, Jalan Mutiara Biru, Padang China, 09600	+60167672221
+Nathan Buddle Car Wash	2952	9115	404	97	0	99, Jalan Mutiara Biru, Padang China, 09600	+60167672221
 SK Sungai Kob	8669	9493	40	97	1	Jln Kulim-Mahang, Karangan, 09700	+6044056572
 ABC Buah Sg. Kob	6013	10007	28	96	1	Padang China, 09700	+60125375480
 Sekolah Menengah Kebangsaan Sungai Kob	3185	11089	63	95	1	Karangan, Padang China	
@@ -27,7 +27,7 @@ SMA Madrasah Ihsaniah	18079	5208	50	91	1	11, K809, Karangan, 09700	+60194788538
 Kg Gunung Bongsu	54044	56986	64	90	0	Kampong Sungai Pasir	
 Nadi Felda Gunung Bongsu	47411	58870	287	90	1	Felda gunung bongsu Karangan, 09700	+601165387173
 Klinik Kesihatan Karangan	17413	10160	34	89	1	Karangan	+6044056261
-Restoran Ismayatie Nasi Campur dan Nasi Ayam	18778	9239	16	89	1	RESTORAN ISMAYATIE, SIMPANG 3, Karangan, 09790	+601133663545
+Restoran Ismayatie Nasi Campur dan Nasi Ayam	18778	9239	16	89	0	RESTORAN ISMAYATIE, SIMPANG 3, Karangan, 09790	+601133663545
 Pesto Pizza Sungai Kob	597	3267	47	88	1	Jalan Mutiara Biru, Taman Mutiara Sungai Kob, Padang China, 09700	+60134300051
 Pesto Pizza Sungai Kob	3754	10191	47	88	1	Jalan Mutiara Biru, Taman Mutiara Sungai Kob, Padang China, 09700	+60134300051
 Restoran roti canai janggut	3839	8547	2	88	1	244 Jalan Mutiara 1/2, Padang China, 09700	+60163215276
@@ -35,7 +35,7 @@ D Sara Fried Chicken	3885	10165	152	87	1	Jalan Mutiara Biru, 1, Taman Mutiara, P
 Masjid Felda Gunung Bongsu	47519	57413	36	87	1	Kulim, Karangan, 09700	
 Surau Kampung Jangkang	15803	2752	36	87	1	Karangan, 09700	+60164519109
 Taman Mutiara,Sg Kob	4545	3468	27	87	1	901 Jalan Mutiara 12/3, Padang China, 09700	+60195499803
-kiang huat motor	4038	9552	268	87	1	266, Jalan Mutiara Biru, Padang China, 09600	+60124747245
+kiang huat motor	4038	9552	268	87	0	266, Jalan Mutiara Biru, Padang China, 09600	+60124747245
 Kuil Sri Maha Mariamman	19797	4191	264	86	1	Jalan Kampung Maryland, Karangan, 09700	+60182005295
 Taman Mutiara,Sg Kob	24035	30726	27	86	0	901 Jalan Mutiara 12/3, Padang China, 09700	+60195499803
 Asrama SMK Sungai Kob	3345	10856	287	85	0	Asrama Smk Sungai Kob Karangan, Padang China, 09700	+6044023552
@@ -46,7 +46,7 @@ FB Rasmi ADTEC JTM Kampus Kulim	28410	16682	56	84	1	Lot 635, Jalan Mahang, Karan
 Lamb Cartel Cafe	22789	14296	2	84	0	9 Jalan Perdana Heights 2/2, Sungai Petani, 08000	
 Masjid Al-Falah	39668	27204	36	83	1	09700, Kulim, Kedah, Karangan	
 Taman Sungai Kob 2	6781	7358	64	83	0	239, Jalan Desa Kob, Karangan, 09700	+60104697208
-食为民 Swm restaurant	24456	15603	2	83	1	185, pusat perniagaan putra, jalan putra & pusat perniagaan putra, kelang lama 09000 Kulim Kedah, Padang China	+60124212659
+食为民 Swm restaurant	24456	15603	2	83	0	185, pusat perniagaan putra, jalan putra & pusat perniagaan putra, kelang lama 09000 Kulim Kedah, Padang China	+60124212659
 Awang Burger Sgk.	2923	9488	203	82	1	no 53, Jalan Mutiara 2/1, Padang China, 09700	+60194216599
 Pekan Karangan	24189	15635	64	82	0	Kulim	
 Taman Sungai Kob	3760	8877	64	82	0	Padang China	
@@ -83,7 +83,7 @@ Paccayadhamma Forest Monastery	26919	28390	257	71	0	Lot 1528, Kampong Kemunting,
 Pejabat Pos Karangan	24126	15372	82	71	1	JKR 186, Jalan Raya, Karangan, 09700	+601300300300
 Rainbow Hi-Fi Centre	4146	9636	150	71	0	267 Jalan Mutiara Biru, Padang China, 09700	
 Sungai Kob,Karangan,Kulim	9181	7102	64	71	0	Karangan	
-T' Kenali Fried Chicken	3908	8696	28	71	1	302, Jalan Mutiara Biru, Padang China, 09600	+601133521754
+T' Kenali Fried Chicken	3908	8696	28	71	0	302, Jalan Mutiara Biru, Padang China, 09600	+601133521754
 Balai Polis Sg Kob	14336	10667	492	70	0	Karangan	
 ECR Office Solutions	3305	9585	31	0	0	25 Jalan Mutiara 3/1, Skudai, 81300	+60183969533
 Inapan Desa Homestay SS	7986	12085	70	70	1	LOT 902 KAMPUNG BARU SUNGAI KOB, Padang China, 09700	+60102215687
@@ -126,7 +126,7 @@ Kedai Kek Lady Bird House	4181	9828	28	59	0	Jalan Mutiara Biru, Padang China, 09
 My Postt / Roadtax2home	3254	9317	461	59	0	61, Jalan Mutiara 2/1, Padang China, 09700	+60175108705
 Petronas Taman Seluang	5785	10080	124	59	0	LOT 73, TAMAN SELUANG, KELANG LAMA, Padang China, 09000	+6044907954
 Tadika Perpaduan Taman Mutiara	1746	2371	106	59	0	3193, Jalan Mutiara 5/5, Padang China, 09600	
-HAI Motorcycle Enterprise	3430	5056	417	58	0	588, Jalan Kemuning 1, Taman Kemuning, Kedah, Kulim, 09000	+60164417740
+HAI Motorcycle Enterprise	3430	5056	417	0	0	588, Jalan Kemuning 1, Taman Kemuning, Kedah, Kulim, 09000	+60164417740
 Napier Utara	58384	20591	836	58	0	Jalan Sedim - Selarong Panjang, Kulim, 09700	+60174318322
 Paktam Crab N Prawn Char Koay Teow	3885	10106	2	58	0	8 Jalan Mutiara 6, Padang China, 09700	+60134091798
 Econo jaya Taman Mutiara Karangan Kulim	3032	8437	31	57	0	114, Jalan Mutiara Biru, Padang China, 09600	+6044050091

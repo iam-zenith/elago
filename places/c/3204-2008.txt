@@ -108,14 +108,14 @@ Ulu Yam Lama	31499	46369	2	94	1	Jln Hulu Yam, Hulu Yam Lama,44300 Batang Kali,Se
 XM Freshmart	41830	37998	13	94	1	Jalan Mahagoni 7/2A, Batang Kali, 44200	+60173891683
 源记驰名卤面@Ulu Yam	29724	44463	11	94	1	Ulu Yam Lama, 44300	+60126641454
 真好吃卤面店 Jin Hojak	29906	44535	2	94	1	12 Jalan Ulu Yam, 44300	+60123291420
-Balai Polis Btg Kali	28285	33631	133	93	1	Jalan Baharu, Batang Kali, 41300	+60360573322
+Balai Polis Btg Kali	28285	33631	133	93	0	Jalan Baharu, Batang Kali, 41300	+60360573322
 Continental Tyre Malaysia	44731	42473	87	93	1	90 Jalan Ara 1, Batang Kali, 44300	+60175953393
 Dek Cha Cafe	41011	37964	58	93	1	9, Oasis Street Mall, 1, Jalan Mahagoni, Batang Kali, 44300	+60145263579
 Desa Alam Ria	44014	33402	64	93	0	Jalan Genting Highland, Batang Kali, 44300	
 Gold Magic Hair	23222	12804	111	93	1	21, Jalan Kuala Kali, Batang Kali, 44200	+60123161929
 Helen Beauty	43781	39127	224	93	1	69, Jln Mahagoni 7/4, Batang Kali, 44300	+60104229093
 Hoho Farm	34583	49498	101	93	1	29, Jalan Patin 2, Ulu Yam, 44300	+60126687978
-Homestay Batang Kali - Homestay Ibu	29656	31732	70	93	1	Lot 27A, Batang Kali, 43000	+60124672253
+Homestay Batang Kali - Homestay Ibu	29656	31732	70	93	0	Lot 27A, Batang Kali, 43000	+60124672253
 IT Net Enterprise	42945	39217	259	93	1	41, Jln Mahagoni 7/2, Batang Kali, 44300	+60360572611
 Ikon Kafe	42086	38959	28	93	1	31 Jalan Mahogani 7/3, Batang Kali, 44300	
 Jin Hojak Ulu Yam Loh Mee	29912	44411	11	93	1	12, Jalan besar Ulu Yam lama, 44300	+60123291420
@@ -200,7 +200,7 @@ Warung Bang Bob	26436	43106	2	89	1	No 36g, Ulu Yam, 44300	+601119564607
 Balai Polis Ulu Yam Baru	30742	62532	48	88	1	Jalan Besar Ulu Yam	
 Fish Story Aquarium	27664	33588	299	88	1	NO.8,JALAN JATI UTAMA 2,BANDAR BATANG KALI,44300 BATANG KALI,SELANGOR	+60123865700
 Klinik Desa Batang Kali	31724	34338	34	88	0	Jalan Ulu Yam Baru, Batang Kali, 25000	+60360421842
-Klinik Pergigian Hwong, Batang Kali	38326	37619	35	88	1	29 Lorong Meranti 1, Bandar Kuala Lumpur, 55100	+60360572826
+Klinik Pergigian Hwong, Batang Kali	38326	37619	35	0	0	29 Lorong Meranti 1, Bandar Kuala Lumpur, 55100	+60360572826
 L Speed One Auto Electric and Services	39088	37837	150	88	1	No 23 ,Jalan Meranti 1A, Seksyen 3, Batang Kali, 44300	+60168887860
 LYS Hardware	38360	38095	71	88	1	43, Jalan Meranti 1, Batang Kali, 44300	+60189440885
 Ligamas Utama	43082	39215	135	88	1	4 Jalan Mahagoni 7/2A, Batang Kali, 44300	+60172561878
@@ -240,7 +240,7 @@ Klinik Pergigian Dr. Ling	42012	39427	35	85	1	No.69 (Tingkat Bawah, Jalan Merant
 LL Aluminium Glass Enterprise Batang kali	27699	33845	236	85	1	No.5, Jalan Jati Utama 1, Bandar Utama, Batang Kali, 44300	
 LL Aluminium Glass Enterprise Batang kali	39464	38540	236	85	1	5 Jalan Meranti 1, Batang Kali, 44300	
 Perniagaan Cermin Mata Utama	40578	38436	258	85	1	9, Jalan Meranti 2a, Batang Kali, 44300	+601121849285
-Sunflower Laundry Station	32768	22016	100	85	1	C2-19 Park Avenue Business Center, Petaling Jaya, 47830	+60122228416
+Sunflower Laundry Station	32768	22016	100	85	0	C2-19 Park Avenue Business Center, Petaling Jaya, 47830	+60122228416
 TELOR mamak Maberuk Bistro	40994	39042	2	85	1	31, Jalan Meranti 2, Batang Kali, 44300	
 Tadika Dzul Iman Batang Kali	40277	38719	50	85	1	Batang Kali	+60173913800
 Taman Desa Alam Ria Sg Masin Batang Kali	44362	33248	64	85	0	Desa alam Ria, Batang Kali	
@@ -323,7 +323,7 @@ Restoran Songkhla Thai Seafood	29821	64898	3	80	1	No 47, Ulu Yam, 48200	+6011287
 Restoran xin weng heng	41944	59914	2	80	0	39, B113, Ulu Yam, 44300	
 SATAY DESA	24388	5604	116	80	1	Jalan hulu yam batang kali, Rasa, 44300	+60132626265
 SK Rasa	25355	8697	40	80	0	Jalan Kuala Lumpur - Ipoh, Rasa, 44200	+60360573344
-SRITI Al-Farabi Pengerang	36158	38398	50	80	1	No. 44 Jalan Dahlia 5, Taman Sri Penawar, Batang Kali, 81930	+60134047511
+SRITI Al-Farabi Pengerang	36158	38398	50	0	0	No. 44 Jalan Dahlia 5, Taman Sri Penawar, Batang Kali, 81930	+60134047511
 Segi Fresh Batang Kali	42780	38083	13	80	1	22-16, Jln Mahagoni 7/4, Batang Kali, 44200	+60129986971
 Studio ZumbaClass Ana	42763	39060	49	80	1	29-1 JALAN MAHAGONI 7/2 SEKSYEN 4, BANDAR UTAMA BATANG KALI, 44300	+60107909284
 TELOR mamak Al Salma	44726	40914	2	80	1	Jalan Mahagoni 2a/6, Batang Kali, 44300	+60108060789
@@ -349,7 +349,7 @@ Warong Dusun Tok Ayah	40288	33831	2	79	0	Lot 407, Jalan Besar, Kampung Sentosa, 
 新发喜海鲜	44316	41038	44	79	1	12 Jalan Mahagoni 2A, Batang Kali, 44300	+60123211461
 Bandar Baru Batang Kali	37131	40504	64	78	0	Batang Kali	
 Double Star Marketing	40356	39345	222	78	1	No 11, Jalan Meranti 2C Seksyen 3, Batang Kali, 44300	+60108112373
-Hutlista 2 Training Center	61496	45075	109	78	1	4 Jalan Sungai Tua, Batu Caves, 68100	+60147136893
+Hutlista 2 Training Center	61496	45075	109	78	0	4 Jalan Sungai Tua, Batu Caves, 68100	+60147136893
 Kg Rasa	22232	14141	64	78	0	Kg Chuang,Rasa.	
 Klinik Desa Genting Malek	45152	34439	34	78	1	Kampung Genting Malek, Batang Kali	+6054543221
 Kolam pancing ikan siakap	25849	50027	217	78	0	Kampung batu 30, Ulu Yam	
@@ -593,7 +593,7 @@ Ladies Gym Mrs fitness	43633	41260	49	59	0	1 Jalan Ara 2, Batang Kali, 44300	+60
 Lapar cafe batang kali	39970	39613	2	59	0	No 29, Jalan Meranti 2b, Batang Kali, 44300	+60132031935
 Pizza Hut Delivery	42723	39553	47	59	0	45, Jln Mahagoni 7/1, Batang Kali, 44200	+601300882525
 Sup Tulang Daging Cincang	45914	64583	2	59	0	Jalan Kaloi 1a, Ulu Yam, 44300	+60109488633
-The Yeangs Sdn Bhd	36864	38024	243	59	0	8 Jalan Watan 8, Ampang, 68000	+60342512925
+The Yeangs Sdn Bhd	36864	38024	243	0	0	8 Jalan Watan 8, Ampang, 68000	+60342512925
 Tukkun Empayar	17766	13963	6	59	0	1 Jalan Keruing 2E, Batang Kali, 44200	+601152050150
 restoran sri serumpun	40464	38137	16	59	0	Kedai No, 1, medan selera bandar utama, Batang Kali, 44300	+60123340125
 豪廷128海鲜饭店	40118	45390	2	59	0	27 Jalan Meranti 8A, Ulu Yam, 44300	+60127387452

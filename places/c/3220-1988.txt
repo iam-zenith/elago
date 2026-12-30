@@ -1,11 +1,11 @@
 Cendol Parking Dalam	64198	28485	74	97	1	9778, T102, Bukit Payung, 21400	+60196193762
 Institut Memandu Bitara	65529	2526	296	97	1	Jln Kuala Berang, Kepong, 21070	+6096196770
-Masjid Kg Tasek	59818	21733	36	97	1	Jalan Mawar, Jalan Mawar, Kuala Terengganu, 81100	
+Masjid Kg Tasek	59818	21733	36	97	0	Jalan Mawar, Jalan Mawar, Kuala Terengganu, 81100	
 Warong Rakyat	64295	18078	16	97	1	2274 Kampung Wakaf Dua, Bukit Payong, Marang, 21400	+60177146543
 Kompleks Akademi Al-Quran Amalillah (Akmal) Hq	52753	32555	254	96	1	LOT 2121, JALAN TEBAKANG, Alur Limbat, 21400	+60139482698
 Madrasatul Quran Kubang Bujuk, Kuala Terengganu	53173	1853	56	96	1	Madrasatul Quran Kubang Bujuk Serada, 20050	+6096102489
 Taman Zety Roses	27983	58455	129	96	1	Lot 3877 Kampung Tanjung Aur, Jalan Pantai Ali, Kuala Telemong, 21700	+60149636891
-Warung Santai D' River	18437	38225	2	96	1	Kuala Telemung, 23200	+60139115064
+Warung Santai D' River	18437	38225	2	96	0	Kuala Telemung, 23200	+60139115064
 Terengganu Cultural Village	32648	10567	501	95	1	Terengganu State Museum, Paluh, 20566	
 ACSN auto garage	61280	21198	150	93	1	lot 4743-c kampung tasik, bukit payung, Marang, 21400	+60169414134
 Apam Balik Poksu	46136	42188	2	93	1	Marang, 21400	+60145123728
@@ -38,7 +38,7 @@ Kampung Cepoh , Kuala Telemong	19575	52143	243	87	1	Lot,kg Chepoh, Kuala Telemon
 Kg Tebakang, Bkt Payong	52963	30956	64	87	0	Kg. Tebakang bukit payong, Alur Limbat, 21400	+60139006158
 Kg Tebakang, Bkt Payong	55216	31628	64	87	0	Kg. Tebakang bukit payong, Alur Limbat, 21400	+60139006158
 Homestay Kuala Terengganu Ada Kolam - Lazia Home	65239	4229	70	86	0	Lot 60887 Jalan Masjid, Serada, 20050	+60127462170
-Kari Kepala Ikan	18676	38228	291	86	1	Lot 881, Jalan Kubang Ikan Chendering, Cenering, 21080	+60164442664
+Kari Kepala Ikan	18676	38228	291	86	0	Lot 881, Jalan Kubang Ikan Chendering, Cenering, 21080	+60164442664
 SK Simpang Rawai	51797	44680	50	86	1	Alur Limbat, 21400	+6096191168
 SMK Padang Midin	65211	29067	261	86	1	Sekolah Menengah Kebangsaan Padang Midin, Batu Buruk, 21400	
 Solah Tinted	52844	44487	87	86	1	939, T102, Alur Limbat, 21400	+60199759594
@@ -55,12 +55,12 @@ Sekolah Kebangsaan Kuala Telemong	17573	34552	50	84	0	Kampung Kuala Telemong, Ku
 Surau Al-Ikhlas,Padang Pak Wan,Jalan Pasir Tinggi	48127	42219	36	84	1	Kg Padang Pak Wan,Rawai, Alor Limbat, 21400	
 Klinik Desa Kg. Tebakang	52422	29373	133	83	1	Alur Limbat, 21400	+6096197559
 Klinik Desa Serada	37210	2716	34	83	1	Kampung Serada Air Jernih, 21070	+6096156117
-Masjid Al-Hidayah, Kg Banggol Karah	22738	10806	36	83	1	Kg Banggol Karah, Serada, 20050	
+Masjid Al-Hidayah, Kg Banggol Karah	22738	10806	36	83	0	Kg Banggol Karah, Serada, 20050	
 Taman Perdana Jaya	31419	5940	77	83	0	13, 13, T101, Serada, 21070	
 Grafix Studio	64670	28619	222	82	1	Lot 1081, Jalan Rawai, Kg Padang Air Deras, Bukit Payung, 21400	+60146945543
 Kampung Padang Limau Nipis	35720	42829	64	82	0	Taman Desa Salam,Padang Limau Nipis, Rawai.Bukit Payong, Alur Limbat, 21400	
 Nasi Lemak Maya	53782	43078	2	82	1	960-B KAMPUNG RAWAI BUKIT PAYONG, Alur Limbat, 21400	+601116332899
-Amiexa Coffee	33615	10303	475	81	1	No 1, Lot 753, Kampung Banggol Karah, Serada, Kuala Terengganu, 20050	+601121499489
+Amiexa Coffee	33615	10303	475	81	0	No 1, Lot 753, Kampung Banggol Karah, Serada, Kuala Terengganu, 20050	+601121499489
 Kenanga Salai	25332	46242	6	81	0	LOT 4779 A, Kampung Pantai Ali, 21070 Kuala Berang, Terengganu, Alur Limbat	+60173534894
 Kg Padang Air Deras, Bukit Payong, Marang, Trg.	64813	28056	64	81	0	Bukit Payung	
 SK Pulau Manis Kuala Terengganu	19200	9324	254	81	1	Jalan Kuala Telemong, Serada, 21500	+6096141270
@@ -76,7 +76,7 @@ Taman Shah Bandarkuala Terengganu	57355	37996	64	80	0	Alur Limbat
 homestay kuala terengganu	64449	2193	70	80	1	Lorong Tok Hakim 3, Kepong, 21070	+60142122785
 AD Homestay	64073	2383	70	79	1	Hajjah Wook, lot 1433 Lorong Tok Hakim 1 Lorong, Jalan Masjid, Kepong, 21400	+60173211696
 Kampung Tasek	50232	23507	64	79	0	Bukit Payong, Alur Limbat, 21400	
-The Payang Hotel	34713	3758	1	79	1	Kampung Cina Hotel, 178 Jalan Kampung Cina, Kuala Terengganu, 20100	+60133381919
+The Payang Hotel	34713	3758	1	79	0	Kampung Cina Hotel, 178 Jalan Kampung Cina, Kuala Terengganu, 20100	+60133381919
 kg tasek,bukit payong,Terengganu..	59704	16962	64	79	0	Alur Limbat	
 415 Used Clothing Warehouse	59670	33463	239	78	0	3593 Kampung Binjai Bongkok, Bukit Payong, 21400 Marang, Terengganu Darul Iman, Alur Limbat	+60149999415
 Letrik Jack-Lite Padang Midin/ Gong Badak	65416	7831	358	78	1	Lot 14931 (A), Kampung Padang Midin, Jalan Kuala Berang, Kepong, 21300	+6096285618
@@ -154,7 +154,7 @@ Surau Haji Awang	56797	39696	145	66	0	668, T102, Alur Limbat, 21400	+60111142510
 D'luxury Homestay	63787	29244	77	65	0	D'luxury Homestay, Bukit Payung	+601111141374
 Surau Hj Hamid	19410	16668	145	65	0	Kuala Terengganu, 21210	
 Surau Kubur Kampung Padang Limau Nipis	32603	45074	36	65	0	Alur Limbat	
-Coway Kuala Nerus Authorized Agent - Norfa	20525	57201	12	64	0	Lot PT 35834-1, Dataran Austin Jalan Austin 2, Wakaf Tembesu, 21300 Kuala Terengganu, Terengganu.	+601161640566
+Coway Kuala Nerus Authorized Agent - Norfa	20525	57201	12	0	0	Lot PT 35834-1, Dataran Austin Jalan Austin 2, Wakaf Tembesu, 21300 Kuala Terengganu, Terengganu.	+601161640566
 Klinik Kesihatan Kg Baharu	37108	2604	34	64	0	Serada	
 Man Santan Segar	25799	18355	13	64	0	T101, Serada, 21070	+601120729447
 Masjid Kampung Bukit Tadok	17647	34571	36	64	0	Kampung Bukit Tadok, Kuala Telemung, 21210	

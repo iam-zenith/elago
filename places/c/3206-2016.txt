@@ -14,7 +14,7 @@ Shell	56001	41852	41	99	1	North-South Expy Toll road, Labu, 71900	+60137642422
 Shell	11781	6851	41	99	0	Lot 969 Hsd Pekan Nilai, 71800	+6067991454
 Shell	19939	442	41	99	0	Lot No Pt 6338 Bdr Baru Nilai, 71800	+6067998902
 7-Eleven KTM Nilai	16048	6872	31	98	0	1, Jalan Terminal Nilai 1, 71800	+6067996639
-Akademi Kepimpinan Pengajian Tinggi	1786	58602	56	98	1	Lebuh nested, Labu, 71350	+6067997474
+Akademi Kepimpinan Pengajian Tinggi	1786	58602	56	98	0	Lebuh nested, Labu, 71350	+6067997474
 Caltex Bandar Baru Nilai	19706	863	41	98	0	Lot 7510, Jalan BBN 4/1, Nilai, 71800	+6067991323
 Cendol BMI Sejak 1985	13869	7196	74	98	1	no 3, Nilai, 71800	+60122771985
 Gastrohub Cafe and Event Space	14148	585	2	98	1	Persiaran Korporat, Nilai, 71800	+60138072038
@@ -59,17 +59,17 @@ Petronas	17322	4645	41	95	0	Jalan Terminal Nilai, Bandar Baru, 71800	+6067994308
 Sekolah Kebangsaan Labu	35048	40869	50	95	1	Labu Bt.10	+6067914008
 Seng Kong Tyre Auto Service	12668	1911	45	95	1	LOT 27445, JALAN BBN 5/1A, TMN, Nilai, 71800	+60182253330
 A&W Malaysia - Official	39293	34632	32	94	0	R&R (South bound) KM 274.4 70000, Exit Lebuhraya Utara - Selatan, Seremban, Labu, 71900	+6067911049
-Aneka Selera Batu 8 Labu	54727	50974	16	94	1	7236, Jalan Labu, Kampung Masjid, 70200, Jalan Labu	+601112339298
+Aneka Selera Batu 8 Labu	54727	50974	16	94	0	7236, Jalan Labu, Kampung Masjid, 70200, Jalan Labu	+601112339298
 Bazar Rakyat Desa Cempaka	2218	4359	147	94	1	Jalan Nilai Santalia, 71800	
 Kolej Tunku Kurshiah	12053	60509	102	94	0	Tunku Kursiah College, Bandar Enstek, Labu, 71760	+6067979800
 Kopi Kondok Power	13829	13820	28	94	1	LOT 2205C JALAN LABU BATU 13, Nilai, 71800	+601121214721
-Laboo Landscapes (Nursery)	53975	50927	298	94	1	Jalan Labu, 70300	+60172256945
-Masjid Kariah Kampung LBJ	5984	62432	36	94	1	Felda Lbj, Labu, 71350	
+Laboo Landscapes (Nursery)	53975	50927	298	94	0	Jalan Labu, 70300	+60172256945
+Masjid Kariah Kampung LBJ	5984	62432	36	94	0	Felda Lbj, Labu, 71350	
 Masjid Lama Nilai	12434	6993	36	94	0	Jalan Besar, Pekan Nilai Lama, 71800	+60147390787
 Nasi Lemak Hjh Sawyah	19399	468	2	94	1	7511, Persiaran Utama, Nilai, 71800	+60123501847
 Sekolah Kebangsaan Desa Jasmin	8976	5411	50	94	0	7734-7759 Jalan Bbn 5/3b, Kampung Bukit Kadir, Nilai, 71800	
 Taman Awam Nilai	903	3095	27	94	0	Persiaran Korporat, Nilai, 71800	+601800121212
-Warung Tok Mat Lihut	54306	50933	28	94	1	7236, Jalan Labu, 70200	+60186641920
+Warung Tok Mat Lihut	54306	50933	28	94	0	7236, Jalan Labu, 70200	+60186641920
 A&W R&R Seremban South	39264	34679	32	93	0	PLUS Expressway Exit, Lebuhraya Utara-Selatan, Labu, 71900	+6067911049
 ELT Library	17720	63065	137	93	1	English Language Teaching Centre, Labu, 71890	+6067979000
 IPG Kampus Pendidikan Teknik, Bandar Enstek, Negeri Sembilan	16065	59170	518	93	1	Labu	
@@ -85,7 +85,7 @@ AFN Motorworks	8419	4812	150	92	1	KEDAI, PT 8050, Jalan BBN 5/3b, Nilai, 71800	+
 Ainul Tomyam	8436	4789	2	92	1	PT 8057 JALAN BBN 5/3B TAMAN DESA JASMIN, NILAI, NEGERI SEMBILAN, 71800	+60107005539
 Isuzu Nilai	18511	262	61	92	1	PT 7523, Jalan BBN 4/1A Desa Jasmin Putra Nilai, 71800	+60163233517
 Klinik Mambau	34423	42463	88	92	1	8 Jalan Besar, Labu, 71900	+6066322453
-Kolej MARA Banting Selangor	18045	26572	50	92	1	Jalan Labuhan Dagang, Bukit Changgang, 42700	+60331491304
+Kolej MARA Banting Selangor	18045	26572	50	92	0	Jalan Labuhan Dagang, Bukit Changgang, 42700	+60331491304
 Maahad Tahfiz Al Quran An Najihah	2674	34476	52	92	1	Lot 13504, Jalan Salak, Nilai, 71800	+60133331120
 Maun Garage	8124	4938	150	92	1	Jasmin Avenue, PT8047, Jalan BBN 5/3b, Nilai, 71800	+60122766735
 MyIT Computer	10211	24	259	92	1	A18, 1st Floor, 9 Avenue,, Taman Koporat, Nilai, 71800	+6067948278
@@ -99,7 +99,7 @@ Cik Lavender Perfume Nilai	10649	276	96	91	1	LOT G40, GROUND FLOOR, Nilai, 71800
 English Language Teaching Centre	17908	63027	427	91	1	Kompleks Pendidikan Bandar Enstek	+6067979000
 FOS	10683	91	239	91	1	Unit GR-Shop 4,5 & 6, Taman, Persiaran Korporat, Nilai, 71800	+6067940375
 Hospital Tuanku Jaafar Seremban	18938	3070	275	91	1	Nilai	
-Kopee Tapok	6024	59827	28	91	1	Jalan Dato' Shahardan, Labu, 71350	+601125043464
+Kopee Tapok	6024	59827	28	91	0	Jalan Dato' Shahardan, Labu, 71350	+601125043464
 NurAyunie Seafood	10604	3711	95	91	1	PT 7723, Jalan BBN 5/2b, Nilai, 71800	+60172653930
 Restaurant 2278	18267	415	11	91	1	Jalan BBN 4/1, Nilai, 71800	+60123683103
 Surau Petronas Hentian Seremban	50050	40244	36	91	0	PETRONAS, 3 Jalan Tun Dr. Ismail, Seremban, 70200	
@@ -121,7 +121,7 @@ Nilai Canai Corner	19745	2426	2	89	1	811, Jalan Besar Nilai, 71800	+60176153439
 Nilai Santalia Apartment	2741	5384	6	89	0	Jalan Nilai Santalia, 71800	+60168788645
 Petronas @ RnR Seremban Arah Selatan	40260	35821	41	89	0	KM 274.4, Lebuhraya Kuala Lumpur-Seremban, Peti Surat 48, Labu	
 Restaurant Tiong Hwa	58396	52066	2	89	1	Kampung Baru Batu 8, Labu, 71900	+601158923918
-SK L B Johnson	5085	64995	50	89	1	No. 1, Kampung LB. Johnson, Labu, 71350	+6067914382
+SK L B Johnson	5085	64995	50	89	0	No. 1, Kampung LB. Johnson, Labu, 71350	+6067914382
 Hari-Hari Nilai	15860	6960	239	88	0	Lot 4, 5 & 6, Jalan Besar Nilai, 71800	+6067996318
 Hill and Chill Coffee	5939	8485	10	88	1	2301, 3265, Nilai, 71800	+60127533204
 Pusat Pendidikan Al	34002	45024	56	88	1	Jalan Labu, 71900	+6067911141
@@ -140,12 +140,12 @@ Sunrise Steel Supplies & Engineering	17521	3	71	87	1	Lot No 7533, Jalan BBN 4/1A
 Taman Nilai Setia	13431	12302	64	87	0	Nilai, 71800	
 Al-Ikhsan	10592	171	246	86	1	A11 & A12, First Floor 9 Avenue Taman Korporat Putra Nilai, 71800	+60197509331
 BEYOND Aroma Beauty | Nilai	13909	7323	23	86	1	80, Jalan Besar Nilai, 71800	+60129863533
-Kodai Hijau	54596	50932	2	86	1	7236, Jalan Labu, 70200	+60126621598
+Kodai Hijau	54596	50932	2	86	0	7236, Jalan Labu, 70200	+60126621598
 Proton E.MAS Nilai - LHM EVOLVE SDN BHD	6405	5031	61	86	1	26844, Jalan BBN 5/4A Taman Desa Jasmin, Bandar Baru Nilai, 71800	+60128699920
 Formula One Bed and Breakfast	5802	16686	1	85	1	140, Jalan Laman Kemboja 1/2, Nilai, 71800	+6067948300
 Highway Quarry Sdn bhd	32603	19574	704	85	1	Seremban	+60123003002
 Hiraq Cafe	20326	777	16	85	1	Rumah Rakyat, Nilai, 71800	+60132262928
-Iex Hair Studio	35640	43820	224	85	1	No.34 Tingkat Bawah Jalan Taman Indah 2, 6/11 Taman Indah, Labu, 73000	+601156673876
+Iex Hair Studio	35640	43820	224	85	0	No.34 Tingkat Bawah Jalan Taman Indah 2, 6/11 Taman Indah, Labu, 73000	+601156673876
 Kodai Moto Cino Amin	58117	50626	268	85	1	Bt 8 Labu	
 Nilai Gospel Chapel	16008	5558	145	85	1	Lot 6895, Jalan Besar, Nilai, 71800	+60162223501
 Batu 8, Labu, Negeri Sembilan	59346	51385	64	84	0	Labu	+60122565259
@@ -171,7 +171,7 @@ BateriHub Nilai	12242	7201	61	82	1	55 Jalan Besar Nilai, 71800	+601700816081
 D-Tobek KOLAM Pancing	20991	36425	109	82	1	1002, Jalan Kampung Pulau, Kampong Labu, 71900	+60126965199
 GreenGrass Villa Kemboja	5028	16357	1	82	1	77 Jalan Laman Kemboja 2, Nilai, 71800	+601188880420
 Kg Jerangkang Bt 10, Labu N.sembilan	17584	20876	64	82	0	Labu	
-Sekolah Rendah Integrasi Tahfiz Al-Quran Al-Irshad	34036	44985	50	82	1	10, Jalan Labu, 70300	
+Sekolah Rendah Integrasi Tahfiz Al-Quran Al-Irshad	34036	44985	50	82	0	10, Jalan Labu, 70300	
 Sime Darby Plantation, Ladang Labu	29695	45078	72	82	1	Persiaran Labu Utama, 71900	+6067911215
 Terminal Bus Nilai, Jalan Nilai	15707	6735	388	82	1	71800 Nilai, Negeri Sembilan	
 Batu 10,Pekan Labu,N9	40715	38611	64	81	0	Labu	
@@ -181,7 +181,7 @@ Kedai Emas Yong Lee	13710	7261	228	81	1	66, Jalan Besar Nilai, 71800	+6067995827
 Mitsubishi Nilai 3S Centre- Ban Lee Heng	13522	1417	61	81	1	Jalan BBN 5/1a, Nilai, 71800	+6067913700
 Soon Chong Motors	20127	1711	268	81	1	160, Jalan Besar Nilai, 71800	+6067991596
 Surau Al Ikhlas	19882	5936	36	81	0	Jalan Nilai Perdana 1, 71800	+6067944600
-Surau Kg Batu 9	49680	49997	36	81	1	Labu, 70300	
+Surau Kg Batu 9	49680	49997	36	81	0	Labu, 70300	
 Surau Nur Hidayah	11707	12510	36	81	1	Nilai, 71800	
 Yokohama Tire Service Center Nilai	18358	331	104	81	1	PT 7529, Jalan BBN 4/1a, Nilai, 71800	+60136633344
 Ban Lee Heng Motor (Nilai) Sdn Bhd	13659	599	61	80	0	Lot 27447, Jalan BBN 5/1a, Bandar Nilai Utama, 71800 Nilai, Negeri Sembilan	
@@ -315,7 +315,7 @@ Kps Car Wash	17960	368	274	72	0	7616 Jalan BBN 4/1, Nilai, 71800
 Little Caliphs Islamic Kindergarten	1262	20571	50	72	1	252, Jalan Laman Bakawali B/10, Nilai, 71800	+60136826500
 Multiplex Packaging Sdn. Bhd.	18944	4224	6	72	0	MULTIPLEX PACKAGING SDN BHD (341353-T) - No. 5, 7 & 9, Jalan Intan 1, Phase NU3A1, Nilai Utama Enterprise Park, 71800 Nilai, Negeri Sembilan, Malaysia	+6067996360
 PDK NILAI	19723	3773	98	72	1	Lot 2142,Bahagian A,Balai Penghulu Nilai, 71800	+6067972469
-SJK Ladang Kirby	50437	49735	254	72	1	Batu 9, Jalan Labu, 70300	+6067912646
+SJK Ladang Kirby	50437	49735	254	72	0	Batu 9, Jalan Labu, 70300	+6067912646
 KG Bukit Buak Labu Nilai	20695	22397	64	71	0	Nilai	
 Kampung Bukit Kadir Nilai	3111	10168	64	71	0	Nilai	
 Kampung Bukit Kadir Nilai	5040	12396	64	71	0	Nilai	
@@ -418,7 +418,7 @@ RH Santai Cafe	23187	8098	28	56	0	lot 2284 jalan nilai perdana 14, 71800	+601127
 Rumah Ngaji Rohani	5939	60872	287	56	0	166 Lorong Kekwa, Labu, 71760	+60192555722
 Sas burger patty cili api	16412	19134	203	56	0	Kedai Makan Pak Bidin Labu\n362, Kampung Kondok, 71900 Labu, Negeri Sembilan\nhttps://maps.app.goo.gl/7k1v39bRf6C7To6d7	+601123560132
 Taska Cinta Seriemas	1001	20945	278	56	0	284, Jln Laman Bakawali B/9, Nilai, 71800	+60105532523
-Toyota Nilai Sales Azlan	21043	5838	61	56	0	Lot 19745, Jln Nilai Perdana 7, 71800	+60128676926
+Toyota Nilai Sales Azlan	21043	5838	61	0	0	Lot 19745, Jln Nilai Perdana 7, 71800	+60128676926
 deli2go @Shell Select	50824	35315	31	0	0	R&R, Labu	
 Gelanggang Harimau Hikmah pssgmk	2201	33483	317	55	0	jalan Haji sidek, Nilai, 71800	+601128561106
 Guuphill Online Store	12378	7187	310	55	0	No 44A Pekan Lama Nilai, 71800	+60173640435
@@ -429,10 +429,10 @@ Kereta sewa nilai sepang	10353	3266	107	54	0	carwash, Lot 27430, Jalan BBN 5/2a,
 Night Sound Accessories	18824	589	45	54	0	Pt 7576, Jalan BBN 4/1a, Nilai, 71800	+60162828023
 Pusat Kegiatan Guru Nilai	17060	21057	50	54	0	Jalan Labu-nilai, 71900	+6067992878
 Angah Burger Jasmin	10387	3302	32	53	0	lot 27430, Jalan BBN 5/2a, Nilai, 71800	+60172304636
-Arifin Toyota Sales Nilai Sepang Putrajaya	21026	5851	61	53	0	Lot 19745, Jln Nilai Perdana 7, 71800	+60137725963
+Arifin Toyota Sales Nilai Sepang Putrajaya	21026	5851	61	0	0	Lot 19745, Jln Nilai Perdana 7, 71800	+60137725963
 Babu Bakery	19695	22960	68	53	0	No 51 kampung labu batu 10 labu, 71900	+601111119735
 SK. Dato’ Shah Bandar Abu Bakar	58402	50824	50	53	0	17 Jalan Labu, 71900	+6067992511
-Sk Magic Jiksoo Labu	34605	43000	359	53	0	882, Jalan Suriaman 3/1, 70300 Labu, Negeri Sembilan	+60169601805
+Sk Magic Jiksoo Labu	34605	43000	359	0	0	882, Jalan Suriaman 3/1, 70300 Labu, Negeri Sembilan	+60169601805
 Andaman Rizal Joshoa	21372	804	25	52	0	PT 4760, Jalan TS 1/19, Nilai, 71800	+60196777366
 Laman Mawar	7560	25051	6	52	0	Laman Mawar, 262, Jalan Laman Mawar A/11, Nilai, 71800	+6067990357
 Man Cendol	21731	142	2	52	0	1915, 3265, Bandar Baru Nilai, 71800 Nilai, Negeri Sembilan	+60132551699
@@ -443,7 +443,7 @@ Pusat Rawatan Islam Syifa Al Mustakim bandar baru nilai	11224	4002	188	52	0	7882
 Srjk Tamil Ladang Labu Bhgn 1	39133	34679	620	0	0	Labu	
 U Bengkel Mesin Motosikal	8174	4504	136	52	0	PT8008, Jalan BBN 5/3a, Nilai, 71800	+60126679521
 Water Life Filtration Enterprise	18068	364	124	52	0	7558, Jalan BBN 4/1a, Nilai, 71800	+60127388197
-Woodelemen X	13511	1354	604	52	0	24 Jalan Kemajuan 12/18, Petaling Jaya, 46200	+601162882147
+Woodelemen X	13511	1354	604	0	0	24 Jalan Kemajuan 12/18, Petaling Jaya, 46200	+601162882147
 Cheath Huat Engineering Works	16662	5477	45	51	0	155, Jalan Besar Nilai, 71800	+60196607371
 DD Fresh Meat Retail Shops	18289	366	13	51	0	Jalan BBN 4/1a, Nilai, 71800	+60126517365
 Dapur Kapten	2196	4656	147	51	0	Bazar Rakyat Desa Cempaka, Jalan Nilai Santalia, 71800	+60192067381
