@@ -4,7 +4,8 @@
    search or directions answers.
 
    When you upload a new version, raise the number below by one. */
-const VERSION = "elago-v144";
+const VERSION = "elago-v145";
+const PLACES = "places-1";                // the extra places: raise the number when the files in places/ change
 const VOICE_ENGINE = "voice-engine-1";   // Elara's voice: see the fetch handler below
 
 const APP_FILES = [
@@ -92,7 +93,7 @@ self.addEventListener("install", (event) => {
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith("elago-v") && k !== VERSION).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => (k.startsWith("elago-v") && k !== VERSION) || (k.startsWith("places-") && k !== PLACES)).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -112,8 +113,13 @@ self.addEventListener("fetch", (event) => {
   // Everything else (search, directions, traffic) goes straight to the network
   if (!isOwnFile) return;
 
-  // The places kept inside the Android app are on the phone already: no second copy of them
-  if (url.pathname.includes("/places/")) return;
+  // The extra places. Inside the Android app they're on the phone already: no second copy of them.
+  // On the website each piece is kept once fetched, so it's quick the next time and works offline.
+  if (url.pathname.includes("/places/")) {
+    if (!ALWAYS_LATEST) event.respondWith(caches.open(PLACES).then((cache) => cache.match(req).then((hit) => hit ||
+      fetch(req).then((res) => { if (res.ok) { const copy = res.clone(); event.waitUntil(cache.put(req, copy).catch(() => {})); } return res; }))));
+    return;
+  }
 
   // Elara's voice engine (about 30 MB): kept in its own store, so a new app version
   // doesn't download it again. Raise the number if the files in voice/ ever change.

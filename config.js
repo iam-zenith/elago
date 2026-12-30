@@ -29,7 +29,7 @@ window.ELAGO_CONFIG = {
   // About 900,000 places in Malaysia kept inside the Android app (Overture Maps, December 2026):
   // more pins on the map, and search and the nearby buttons find them without internet.
   // Set to false to leave them out.
-  morePlaces: false,
+  morePlaces: true,
 
   // Show the Earth as a 3D globe when zoomed far out (false = flat map)
   globe: true,
