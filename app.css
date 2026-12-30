@@ -390,7 +390,7 @@ body.explore-in .top, body.explore-in .side, body.explore-in .bottom { animation
 @keyframes fade-in { from { opacity: 0; } }
 @keyframes fade-up { from { opacity: 0; translate: 0 10px; } }
 /* The chosen place's pin drops in with a little bounce */
-.pin.is-selected svg { transform-origin: 50% 100%; animation: pin-drop 0.5s var(--ease-spring) both; }
+.pin.is-selected img { transform-origin: 50% 100%; animation: pin-drop 0.5s var(--ease-spring) both; }
 @keyframes pin-drop { 0% { opacity: 0; transform: translateY(-22px) scale(0.6); } 60% { opacity: 1; } }
 /* Buttons press in slightly, and colours change gently */
 button:not(.maplibregl-marker) {
@@ -485,10 +485,10 @@ button:not(.maplibregl-marker) {
   background: color-mix(in srgb, var(--c) 16%, var(--place-ring));
   box-shadow: 0 0 0 3px var(--place-ring);
 }
-.place-badge svg { width: 17px; height: 28px; fill: var(--c); stroke: none; }
+.place-badge .pin-pic { width: 26px; height: 33px; }
 .place-badge img { width: 40px; height: 40px; object-fit: contain; }
 .place-badge.has-logo { background: #fff; }
-.place-badge.has-logo svg { display: none; }
+.place-badge.has-logo .pin-pic { display: none; }
 .place-hero[hidden] ~ .place-head .place-badge { box-shadow: none; }
 .place-title { flex: 1; min-width: 0; padding-bottom: 2px; }
 .place-title h2 {
@@ -911,7 +911,7 @@ body.sheet-open .bottom, body.sheet-open .side, body.sheet-open .top, body.sheet
   display: grid; place-items: center;
   background: color-mix(in srgb, var(--c) 14%, transparent);
 }
-.result-badge svg { width: 14px; height: 24px; fill: var(--c); stroke: none; }
+.result-badge .pin-pic { width: 23px; height: 29px; }
 .result-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .result-text strong { font-size: 15.5px; font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .result-text span { font-size: 13px; color: var(--ink-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -1162,9 +1162,8 @@ body.page-open .panel { z-index: 12; top: calc(var(--page-top, 72px) + 10px); ma
 }
 
 /* ElaGo! pin: the dot sits exactly on the place */
-.pin { width: 30px; height: 50px; cursor: pointer; }
-.pin svg { width: 30px; height: 50px; fill: var(--navy); stroke: #fff; stroke-width: 1.6; filter: drop-shadow(0 3px 4px rgba(14,27,44,0.35)); overflow: visible; }
-.pin.is-dest svg, .pin.is-selected svg { fill: var(--pink); }
+.pin { width: 40px; height: 50.5px; cursor: pointer; }
+.pin img { display: block; width: 40px; height: 50.5px; filter: drop-shadow(0 2px 4px rgba(14,27,44,0.4)); }
 
 /* ---------- Scale bar: how far the map's distances are, no background ----------
    Phones: just above the bottom cards, on the left. Wide screens: beside the side panel. */
@@ -1551,7 +1550,7 @@ body.navigating :is(.ask-card, .toast)::before { display: none; }
   border-radius: 28px; padding: 22px 20px 18px; text-align: center;
   animation: panel-in 0.3s ease-out;
 }
-.arrive-pin svg { width: 30px; height: 50px; fill: var(--pink); stroke: #fff; stroke-width: 1.4; }
+.arrive-pin svg { width: 36px; height: 46px; fill: var(--pink); stroke: #fff; stroke-width: 1.4; overflow: visible; }
 .nav-arrive h2 { margin: 6px 0 2px; font-family: var(--font-round); font-size: 30px; font-weight: 800; color: var(--ink); }
 .nav-arrive p { margin: 0 0 14px; font-size: 15px; color: var(--ink-2); }
 .nav-arrive .btn-small { min-width: 140px; }
@@ -1823,14 +1822,14 @@ html.solid.over-space:not(.theme-dark) { --card-bg: #FFFFFF; }
 .solid .seg button { border-radius: 10px; }
 .solid :is(.panel-close, .panel-back, .sheet-close, .cat-clear) { border-radius: 13px; }
 /* Each kind of place has its own colour */
-.solid .chip[data-cat="food"] { --k: #E06A00; }
-.solid .chip[data-cat="coffee"] { --k: #8F5B2E; }
-.solid .chip[data-cat="transit"] { --k: #12877C; }
-.solid .chip[data-cat="parks"] { --k: #2A8F52; }
-.solid .chip[data-cat="culture"] { --k: #A97A00; }
-.solid .chip[data-cat="fuel"] { --k: #D0342C; }
-.solid .chip[data-cat="parking"] { --k: #1A73E8; }
-.solid .chip[data-cat="prayer"] { --k: #7258C8; }
+.solid .chip[data-cat="food"] { --k: #E3203F; }
+.solid .chip[data-cat="coffee"] { --k: #8F5038; }
+.solid .chip[data-cat="transit"] { --k: #1259E8; }
+.solid .chip[data-cat="parks"] { --k: #14934C; }
+.solid .chip[data-cat="culture"] { --k: #8A28DC; }
+.solid .chip[data-cat="fuel"] { --k: #DA560B; }
+.solid .chip[data-cat="parking"] { --k: #2540D6; }
+.solid .chip[data-cat="prayer"] { --k: #07868F; }
 .solid.theme-dark .chip[data-cat], .solid.over-space .chip[data-cat] { --k2: color-mix(in srgb, var(--k) 62%, #FFFFFF); }
 .solid .chip[data-cat]:not([aria-pressed="true"]) svg { color: var(--k2, var(--k)); }
 .solid .chip[data-cat][aria-pressed="true"] { background: var(--k); }

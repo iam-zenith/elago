@@ -375,8 +375,8 @@
     if (!map.getSource("results")) map.addSource("results", { type: "geojson", maxzoom: LINE_ZOOM, data: resultsFC() });
     if (!map.getLayer("results-pins")) {
       map.addLayer({ id: "results-pins", type: "symbol", source: "results",
-        layout: { "icon-image": ["concat", "poi-", ["get", "fam"]], "icon-size": 1.3,
-                  "icon-anchor": "bottom", "icon-offset": [0, window.ElagoStyle.PIN_DOT_LIFT],
+        layout: { "icon-image": ["concat", "poi-", ["get", "pin"]], "icon-size": 1.3,
+                  "icon-anchor": "bottom", "icon-offset": [0, window.ElagoStyle.PIN_TIP_LIFT],
                   "icon-allow-overlap": true, "symbol-sort-key": ["get", "rank"],
                   "text-field": ["get", "name"], "text-font": ["Noto Sans Bold"], "text-size": 11.5,
                   "text-max-width": 9, "text-anchor": "top", "text-offset": [0, 0.5], "text-optional": true },
@@ -979,7 +979,7 @@
   /* ---------- Places on the map ---------- */
 
   let place = null;          // the place whose card is open
-  let placeMarker = null;    // pink ElaGo! pin on the selected place
+  let placeMarker = null;    // the bigger pin on the selected place
   let addrAbort = null;
 
   /* About 900,000 places in Malaysia kept inside the app (places-worker.js, from Overture Maps) */
@@ -1281,6 +1281,7 @@
     const fam = window.ElagoStyle.familyOf(pl.cls);
     const card = $("placeCard");
     card.style.setProperty("--c", fam.color);
+    $("placePin").src = window.ElagoStyle.pinPicture(window.ElagoStyle.pinFor(pl));
     const sub = pretty(pl.subclass);
     // Skip the detail when it only repeats the type (e.g. "Café · Cafe")
     const plain = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -2639,7 +2640,7 @@
       b.type = "button";
       b.className = "result";
       b.style.setProperty("--c", (opts.color && opts.color(it)) || fam.color);
-      const badge = (opts.badge && opts.badge(it)) || '<svg viewBox="0 0 24 40"><use href="#pin-shape"/></svg>';
+      const badge = (opts.badge && opts.badge(it)) || '<img class="pin-pic" alt="" src="' + window.ElagoStyle.pinPicture(window.ElagoStyle.pinFor(it)) + '">';
       b.innerHTML = '<span class="result-badge" aria-hidden="true">' + badge + '</span>' +
         '<span class="result-text"><strong></strong><span></span></span><span class="result-dist"></span>';
       b.querySelector("strong").textContent = it.name;
@@ -2733,7 +2734,7 @@
       features: cat.items.map((it, i) => {
         const fam = window.ElagoStyle.familyOf(it.cls);
         return { type: "Feature", geometry: { type: "Point", coordinates: [it.lon, it.lat] },
-                 properties: { name: it.name, fam: fam.id, color: fam.color, rank: i, json: JSON.stringify(it) } };
+                 properties: { name: it.name, pin: window.ElagoStyle.pinFor(it), color: fam.color, rank: i, json: JSON.stringify(it) } };
       })
     };
   }
@@ -4155,9 +4156,11 @@
     if (!placeMarker) {
       const el = document.createElement("div");
       el.className = "pin is-selected";
-      el.innerHTML = '<svg viewBox="0 0 24 40" aria-hidden="true"><use href="#pin-shape"/></svg>';
-      placeMarker = new maplibregl.Marker({ element: el, anchor: "bottom", offset: [0, 50 * (4.5 / 40)] });
+      el.innerHTML = '<img alt="" draggable="false">';
+      placeMarker = new maplibregl.Marker({ element: el, anchor: "bottom" });      // the tip is the exact spot
     }
+    const pin = window.ElagoStyle.pinFor(pl);     // its own kind of pin; an address or a dropped pin: the pink one
+    placeMarker.getElement().querySelector("img").src = window.ElagoStyle.pinPicture(pin === "place" ? "chosen" : pin);
     placeMarker.setLngLat([pl.lon, pl.lat]).addTo(map);
   }
 
