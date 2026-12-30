@@ -519,7 +519,7 @@
   function sources() {
     const s = { omt: savedTiles() || { type: "vector", url: CFG.tiles } };
     // Places kept inside the app: app.js switches them on and answers these addresses
-    if (withMore()) s.more = { type: "vector", tiles: ["elagoplaces://{z}/{x}/{y}"], minzoom: 9, maxzoom: 18, bounds: [99.5, 0.8, 119.4, 7.5] };
+    if (withMore()) s.more = { type: "vector", tiles: ["elagoplaces://{z}/{x}/{y}"], minzoom: 9, maxzoom: 18 };
     if (CFG.elevation) {
       const dem = { type: "raster-dem", tiles: [CFG.elevation], encoding: "terrarium",
                     tileSize: 256, maxzoom: 15,

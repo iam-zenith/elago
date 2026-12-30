@@ -31,6 +31,12 @@ window.ELAGO_CONFIG = {
   // Set to false to leave them out.
   morePlaces: true,
 
+  // The same for the rest of the world: Overture's free public file (over 20 GB). ElaGo! reads only the
+  // small squares you look at, from zoom 15, and keeps the checked places on the device. Overture says this
+  // file is meant for trying out, so it may change or stop one day: then the map simply shows its usual pins.
+  // It sees which square of the map is asked for, never your position. Set to "" to leave it out.
+  worldPlaces: "https://overturemaps-extras-us-west-2.s3.us-west-2.amazonaws.com/",
+
   // Show the Earth as a 3D globe when zoomed far out (false = flat map)
   globe: true,
 

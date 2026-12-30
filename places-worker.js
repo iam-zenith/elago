@@ -7,6 +7,7 @@
      points.bin   every place in the same order: x, y, type (2 bytes each), score, on map (1 byte each; 2 = doubtful, only in the search)
      names.txt    their names in plain small letters; names2.txt the ones in other writing */
 "use strict";
+importScripts("places-world.js");                           // the rest of the world: ElagoWorld
 const HERE = "places/";
 let indexJob = null, searchJob = null, idle = 0;
 const cells = new Map();                                    // squares opened lately
@@ -79,11 +80,35 @@ async function wideTile(z, x, y) {
   return out;
 }
 
-async function tile(z, x, y) {
-  if (z < 14) return pack(await wideTile(z, x, y));
-  const main = z === 14 ? await wideTile(z, x, y).catch(() => []) : [];
-  return pack(main.concat(await closeTile(z, x, y)));
+// Malaysia's own list covers this box; Singapore and Brunei lie inside it, some squares are shared with them
+const inBox = (z, x, y, b) => { const n = 2 ** z, lon = (x + 0.5) / n * 360 - 180, lat = Math.atan(Math.sinh(Math.PI * (1 - 2 * (y + 0.5) / n))) * 180 / Math.PI; return lon > b[0] && lat > b[1] && lon < b[2] && lat < b[3]; };
+const MALAYSIA = [99, 0.4, 120, 8], SHARED = [[103.55, 1.13, 104.12, 1.49], [113.9, 3.9, 115.5, 5.2]];
+async function tile(z, x, y, who) {
+  const home = inBox(z, x, y, MALAYSIA);
+  if (z < 14) return pack(home ? await wideTile(z, x, y) : []);
+  const main = z === 14 && home ? await wideTile(z, x, y).catch(() => []) : [];
+  const own = home ? await closeTile(z, x, y) : [], up = 2 ** (z - 12);
+  const listed = home && (await index()).at.has(Math.floor(x / up) + "-" + Math.floor(y / up));
+  // The world's places from zoom 15: a city square can be a few MB the first time
+  if (z < 15 || !ElagoWorld.on() || (listed && !SHARED.some((b) => inBox(z, x, y, b)))) return pack(main.concat(own));
+  const world = await worldTile(z, x, y, listed, who).catch((e) => { if (own.length) return []; throw e; });
+  return pack(own.concat(world));
 }
+async function worldTile(z, x, y, listed, who) {
+  const up = 2 ** (z - 14), cx = Math.floor(x / up), cy = Math.floor(y / up), [grid, most] = SHOW[z], used = new Uint16Array(grid * grid), out = [];
+  for (const p of await ElagoWorld.square(cx, cy, listed ? "strict" : "yes", who)) {       // best known first
+    if (p[8]) continue;                                     // the map has its own pin for it
+    const fx = p[1] * up - (x - cx * up), fy = p[2] * up - (y - cy * up);
+    if (fx < 0 || fx >= 1 || fy < 0 || fy >= 1) continue;
+    const g = Math.floor(fy * grid) * grid + Math.floor(fx * grid);
+    if (used[g] >= most) continue;
+    used[g]++;
+    out.push([fx, fy, [p[0], p[4], p[3], p[6], p[7], 100 - p[5]]]);
+  }
+  return out;
+}
+const worldPlace = (w, p) => ({ name: p[0], lon: +((w.x + p[1]) / 16384 * 360 - 180).toFixed(6), lat: +(Math.atan(Math.sinh(Math.PI * (1 - 2 * (w.y + p[2]) / 16384))) * 180 / Math.PI).toFixed(6),
+  word: p[3], cls: p[4], addr: p[6], phone: p[7], score: p[5], world: 1 });
 
 async function closeTile(z, x, y) {
   const ix = await index(), up = 2 ** (z - ix.zoom), cx = Math.floor(x / up), cy = Math.floor(y / up), i = ix.at.get(cx + "-" + cy);
@@ -162,7 +187,7 @@ function spot(ix, pts, row) {
 }
 const km = (a, b, c, d) => { const x = (a - c) * 111.3 * Math.cos(b * Math.PI / 180), y = (b - d) * 110.6; return Math.sqrt(x * x + y * y); };
 async function details(ix, rows) {
-  return Promise.all(rows.map(async (r) => { const c = ix.cells[r.i], d = await cell(c[0] + "-" + c[1]); return placeFrom(ix, r.i, d.lines[r.row - ix.start[r.i]]); }));
+  return Promise.all(rows.map(async (r) => { if (r.place) return r.place; const c = ix.cells[r.i], d = await cell(c[0] + "-" + c[1]); return placeFrom(ix, r.i, d.lines[r.row - ix.start[r.i]]); }));
 }
 function best(list, limit) { return list.sort((a, b) => a.cost - b.cost).slice(0, limit); }
 
@@ -171,6 +196,12 @@ async function search(q, bias, limit) {
   if (want.length < 2) return [];
   const { ix, pts, at, names, other } = await searchData();
   const words = want.split(" "), hits = [];
+  for (const w of ElagoWorld.loaded()) for (const p of w.list) {       // around the places abroad you've looked at
+    const name = ElagoWorld.fold(p[0]);
+    if (!words.every((k) => (" " + name).includes(" " + k) || (/[^\x00-\x7f]/.test(k) && name.includes(k)))) continue;
+    const place = worldPlace(w, p), far = bias ? km(+bias[0], +bias[1], place.lon, place.lat) : 0;
+    hits.push({ place, cost: Math.log2(1 + far / 2) + (100 - p[5]) / 25 + Math.min(2, (name.length - want.length) / 20) - (name === want ? 4 : name.startsWith(want) ? 1.5 : 0) });
+  }
   const add = (row, name) => {
     const s = spot(ix, pts, row);
     if (!s.score) return;                                   // address and pin don't agree (tools/places/misplaced.cjs)
@@ -198,6 +229,16 @@ async function search(q, bias, limit) {
 }
 
 async function near(classes, lon, lat, radius, limit) {
+  const n = 16384, tx = Math.floor((lon + 180) / 360 * n), s0 = Math.sin(lat * Math.PI / 180), ty = Math.floor((0.5 - Math.log((1 + s0) / (1 - s0)) / (4 * Math.PI)) * n);
+  const mine = inBox(14, tx, ty, MALAYSIA) && (await index().then((d) => d.at.has((tx >> 2) + "-" + (ty >> 2)), () => true));
+  if (!mine) {
+    if (!ElagoWorld.on()) return [];
+    // The square you're in: waited for a moment only, the usual search answers meanwhile
+    await Promise.race([ElagoWorld.square(tx, ty, "yes", "near").catch(() => {}), new Promise((r) => setTimeout(r, 3500))]);
+    const found = [];
+    for (const w of ElagoWorld.loaded()) for (const p of w.list) if (classes.includes(p[4])) { const place = worldPlace(w, p), far = km(lon, lat, place.lon, place.lat); if (far <= radius) found.push({ place, cost: far }); }
+    return best(found, limit).map((h) => h.place);
+  }
   const [ix, pts] = await Promise.all([index(), points()]);
   const ok = ix.types.map((t) => classes.includes(t[1]) && !/^(beach|mountain|lake|hiking_trail|auditorium|performing_arts_venue)$/.test(t[0])), hits = [];
   const dx = radius / 110, x0 = (lon - dx + 180) / 360 * ix.n, x1 = (lon + dx + 180) / 360 * ix.n;
@@ -214,8 +255,10 @@ async function near(classes, lon, lat, radius, limit) {
   return details(ix, best(hits, limit));
 }
 
-const JOBS = { tile: (m) => tile(m.z, m.x, m.y), search: (m) => search(m.q, m.bias, m.limit), near: (m) => near(m.classes, m.lon, m.lat, m.radius, m.limit), ready: () => searchData().then(() => true) };
+const JOBS = { tile: (m) => tile(m.z, m.x, m.y, m.id), search: (m) => search(m.q, m.bias, m.limit), near: (m) => near(m.classes, m.lon, m.lat, m.radius, m.limit), ready: () => searchData().then(() => true) };
 if (typeof self !== "undefined" && typeof window === "undefined") self.onmessage = (e) => {
   const m = e.data;
+  if (m.op === "setup") { ElagoWorld.setup(m); return; }
+  if (m.op === "drop") { ElagoWorld.drop(m.of); return; }
   JOBS[m.op](m).then((r) => self.postMessage({ id: m.id, r }, r instanceof ArrayBuffer ? [r] : []), (err) => self.postMessage({ id: m.id, err: String(err) }));
 };

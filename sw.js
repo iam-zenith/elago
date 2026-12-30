@@ -4,7 +4,7 @@
    search or directions answers.
 
    When you upload a new version, raise the number below by one. */
-const VERSION = "elago-v150";
+const VERSION = "elago-v151";
 const PLACES = "places-4";                // the extra places: raise the number when the files in places/ change
 const VOICE_ENGINE = "voice-engine-1";   // Elara's voice: see the fetch handler below
 
@@ -21,6 +21,7 @@ const APP_FILES = [
   "nav-camera.js",
   "map-style.js",
   "places-worker.js",
+  "places-world.js",
   "test-mode.js",
   "avatar3d.js",
   "space.js",

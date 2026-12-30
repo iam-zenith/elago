@@ -175,9 +175,9 @@
     const last = store.get("lastPos", null);
     if (CFG.morePlaces && window.Worker) {
       window.ElagoStyle.morePlaces = true;
-      maplibregl.addProtocol("elagoplaces", async (req) => {
+      maplibregl.addProtocol("elagoplaces", async (req, stop) => {
         const [z, x, y] = req.url.slice(14).split("/").map(Number);
-        return { data: await more.ask({ op: "tile", z, x, y }).catch(() => new ArrayBuffer(0)) };
+        return { data: await more.ask({ op: "tile", z, x, y }, stop).catch(() => new ArrayBuffer(0)) };
       });
     }
     // Keep the library's own single background helper: more of them fight with the drawing. Measured on
@@ -1029,13 +1029,16 @@
   let placeMarker = null;    // the bigger pin on the selected place
   let addrAbort = null;
 
-  /* About 900,000 places in Malaysia kept inside the app (places-worker.js, from Overture Maps) */
+  /* Places from Overture Maps (places-worker.js): Malaysia's are kept inside the app, the rest of the world is
+     read square by square where you look (places-world.js) */
   const more = {
     worker: null, jobs: new Map(), n: 0,
-    ask(m) {
+    ask(m, stop) {
       if (!CFG.morePlaces || !window.Worker) return Promise.resolve([]);
       if (!more.worker) {
         more.worker = new Worker("places-worker.js");
+        const lessData = navigator.connection && navigator.connection.saveData;
+        more.worker.postMessage({ op: "setup", world: lessData ? "" : CFG.worldPlaces || "", tiles: CFG.tiles });
         more.worker.onmessage = (e) => {
           const j = more.jobs.get(e.data.id);
           more.jobs.delete(e.data.id);
@@ -1044,6 +1047,8 @@
         more.worker.onerror = () => { more.jobs.forEach((j) => j[1](new Error("places"))); more.jobs.clear(); };
       }
       m.id = ++more.n;
+      const id = m.id;
+      if (stop) stop.signal.addEventListener("abort", () => { if (more.jobs.has(id)) more.worker.postMessage({ op: "drop", of: id }); });
       return new Promise((ok, no) => { more.jobs.set(m.id, [ok, no]); more.worker.postMessage(m); });
     }
   };
@@ -1053,7 +1058,7 @@
     const kind = fam.id === "place" ? sub || tr("Place")
       : !sub || plain(fam.label).includes(plain(sub)) || plain(sub).includes(plain(fam.label)) ? fam.label : fam.label + " · " + sub;
     return { id: "more:" + p.lat.toFixed(5) + "," + p.lon.toFixed(5) + ":" + p.name, name: p.name, cls: p.cls, kind,
-             lon: p.lon, lat: p.lat, addr: p.addr || "", phone: p.phone || "" };
+             lon: p.lon, lat: p.lat, addr: p.addr || "", phone: p.phone || "", world: !!p.world };
   }
   const moreSearch = (q, bias, limit) => more.ask({ op: "search", q, bias, limit }).then((l) => mergePlaces(l.map(fromMore), [])).catch(() => []);
   // Two lists into one, taking turns, without showing the same place twice
@@ -2883,6 +2888,7 @@
       // A full list stops at its farthest place: beyond that there may be more
       cat.reach = Math.min(radius * 1000, osm.length >= 20 ? Math.max(...dist(osm)) : Infinity, kept.length >= 100 ? Math.max(...dist(kept)) : Infinity);
       if (failed) cat.reach = 0;
+      if (kept.some((it) => it.world)) cat.reach = Math.min(cat.reach, 1000);      // abroad only this square was read
       cat.centre = centre;
       cat.all = mergePlaces(osm, kept)
         .filter((it) => it.name !== "Unnamed place" && it.name !== tr("Unnamed place"))
