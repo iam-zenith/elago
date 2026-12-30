@@ -2390,7 +2390,11 @@
     const own = moreSearch(q, bias, 14);
     let online = [], failed = null;
     try { online = await searchOnline(q, bias, signal); } catch (err) { if (signal.aborted) throw err; failed = err; }
-    let kept = await own;
+    // On the website the list of kept places is a 9 MB download the first time: don't make the online answers wait for it
+    let late = false;
+    let kept = !online.length || window.ElagoAndroid ? await own
+      : await Promise.race([own, new Promise((ok) => setTimeout(() => { late = true; ok([]); }, 1200))]);
+    if (kept.length) late = false;
     // Several with one name ("Suria KLCC")? Those that only say a town come after those with a real address
     const plain = (it) => countryKey(it.name), vague = (it) => !/\d/.test(it.addr || "");
     const sure = new Set(online.concat(kept).filter((it) => !vague(it)).map(plain));
@@ -2403,6 +2407,7 @@
     if (exact > 0 && (areaAt >= 0 || online[0].cls)) online.unshift(online.splice(exact, 1)[0]);
     const all = withCountries(q, mergePlaces(online, kept));
     if (failed && !all.length) throw failed;
+    if (late) all.late = own;                     // they come in a moment (see runSearch)
     if (bias && /^\s*\d{4,6}\s*$/.test(q)) {      // a postcode: the areas with that number first, the nearest one on top
       const far = (it) => distanceM([+bias[0], +bias[1]], [it.lon, it.lat]);
       const areas = all.filter((it) => it.osmKey === "place" && it.name.split(/\s+/).includes(q.trim())).sort((a, b) => far(a) - far(b));
@@ -2565,7 +2570,8 @@
       const items = await searchPlaces(q, bias, ctrl.signal);
       done = true;
       if (seq !== search.seq) return;
-      rememberSearch(q.toLowerCase() + "|" + (bias || ""), items);
+      if (items.late) items.late.then((own) => { if (own.length && seq === search.seq && !$("searchSheet").hidden) runSearch(q); });
+      else rememberSearch(q.toLowerCase() + "|" + (bias || ""), items);
       if (!items.length) { renderList([]); setStatus("none", q); return; }
       setStatus(null);
       renderList(items, { header: null });
