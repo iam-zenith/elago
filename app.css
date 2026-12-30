@@ -27,8 +27,9 @@
   --ink: #0E1B2C;
   --ink-2: #3D4C5F;
   --ink-3: #6B7889;
-  --pink: #E3125C;
-  --pink-press: #C40E4F;
+  --accent: #7E2EEE;          /* the violet of Elara's star: main buttons, chosen things */
+  --accent-text: #7426E0;
+  --accent-press: #651FC8;
   --blue: #0A66FF;
   --route: #1A73E8;      /* directions line and chosen way of travelling */
   --navy: #17324F;
@@ -435,13 +436,13 @@ button:not(.maplibregl-marker) {
 }
 .btn-blue { background: var(--blue); box-shadow: 0 6px 16px -6px rgba(10,102,255,0.7); }
 .btn-go {
-  background: var(--pink);
+  background: var(--accent);
   font-family: var(--font-round);
   font-size: 18px;
   font-weight: 800;
-  box-shadow: 0 8px 18px -6px rgba(227,18,92,0.75), inset 0 1px 0 rgba(255,255,255,0.35);
+  box-shadow: 0 8px 18px -6px rgba(126,46,238,0.75), inset 0 1px 0 rgba(255,255,255,0.35);
 }
-.btn-go:active { background: var(--pink-press); }
+.btn-go:active { background: var(--accent-press); }
 
 /* Place card: photo, name, actions, tabs. Peeks up on phones, a tall panel on computers. */
 .place {
@@ -524,9 +525,9 @@ button:not(.maplibregl-marker) {
 .pa-lb { font-size: 12.5px; font-weight: 600; color: var(--ink-2); white-space: nowrap; }
 .pa:active .pa-ic { transform: scale(0.92); }
 .pa:focus-visible { outline: none; }
-.pa:focus-visible .pa-ic { outline: 2.5px solid var(--pink); outline-offset: 2px; }
-.pa-go .pa-ic { background: var(--pink); color: #fff; box-shadow: 0 6px 14px -6px rgba(227,18,92,0.8); }
-.pa-go .pa-lb { color: var(--pink); }
+.pa:focus-visible .pa-ic { outline: 2.5px solid var(--accent-text); outline-offset: 2px; }
+.pa-go .pa-ic { background: var(--accent); color: #fff; box-shadow: 0 6px 14px -6px rgba(126,46,238,0.8); }
+.pa-go .pa-lb { color: var(--accent-text); }
 .pa[aria-pressed="true"] .pa-ic { background: var(--c); color: #fff; }
 .pa[aria-pressed="true"] .pa-ic svg { fill: currentColor; }
 .pa-home[aria-pressed="true"] .pa-ic svg { fill: none; }
@@ -592,7 +593,7 @@ button:not(.maplibregl-marker) {
   font: inherit; font-size: 14.5px; color: var(--ink); text-align: left; text-decoration: none; cursor: pointer;
 }
 .info-row:hover { background: color-mix(in srgb, var(--ink) 6%, transparent); }
-.info-row:focus-visible { outline: 2px solid var(--pink); outline-offset: -2px; }
+.info-row:focus-visible { outline: 2px solid var(--accent-text); outline-offset: -2px; }
 .info-row > svg { width: 20px; height: 20px; flex: none; fill: none; stroke: var(--ink-3); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .info-text { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .info-row .info-chev { width: 18px; height: 18px; transition: transform 0.2s var(--ease-out); }
@@ -811,7 +812,7 @@ body.route-open .chips { display: none; }
   color: var(--navy);
 }
 .chip svg { width: 20px; height: 20px; }
-.chip[aria-pressed="true"] { background: var(--pink); color: #fff; border-color: rgba(255,255,255,0.5); }
+.chip[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: rgba(255,255,255,0.5); }
 
 
 /* ---------- Category result bar ---------- */
@@ -926,8 +927,8 @@ body.sheet-open .bottom, body.sheet-open .side, body.sheet-open .top, body.sheet
 }
 .row-act svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .row-act:hover { background: rgba(14,27,44,0.06); }
-.row-act-go { color: var(--pink); }
-.row-act-go:hover { background: rgba(227,18,92,0.10); }
+.row-act-go { color: var(--accent-text); }
+.row-act-go:hover { background: rgba(126,46,238,0.10); }
 .row-act-remove svg { width: 15px; height: 15px; }
 .result-badge .badge-icon { width: 21px; height: 21px; fill: none; stroke: var(--c); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .theme-dark .row-act:hover { background: rgba(255,255,255,0.08); }
@@ -950,9 +951,9 @@ section.sheet.page {
 .page-tabs button b { font-weight: 700; font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .page-tabs button b:empty { display: none; }
 .page-tabs button[aria-selected="true"] { background: var(--row-bg); color: var(--ink); box-shadow: 0 1px 4px rgba(14,27,44,0.15); }
-.page-tabs button[aria-selected="true"] svg { color: var(--pink); }
+.page-tabs button[aria-selected="true"] svg { color: var(--accent-text); }
 .theme-dark .page-tabs button[aria-selected="true"] { background: rgba(255,255,255,0.18); }
-.theme-dark .page-tabs button[aria-selected="true"] svg { color: #FF5C93; }
+.theme-dark .page-tabs button[aria-selected="true"] svg { color: var(--accent-text); }
 .page .results { padding-bottom: calc(var(--safe-b) + 20px); }
 .page .results li.has-actions { margin-bottom: 8px; padding-right: 4px; border-radius: 20px; background: var(--row-bg); border: 1px solid var(--row-line); }
 .page .result { min-height: 72px; padding: 10px 4px 10px 12px; border-radius: 20px; }
@@ -1012,8 +1013,8 @@ body.page-open .panel { z-index: 12; top: calc(var(--page-top, 72px) + 10px); ma
   border: 2px solid transparent;
   box-shadow: inset 0 0 0 1px rgba(14,27,44,0.08);
 }
-.type-card[aria-checked="true"] { color: var(--pink); }
-.type-card[aria-checked="true"] .type-thumb { border-color: var(--pink); }
+.type-card[aria-checked="true"] { color: var(--accent-text); }
+.type-card[aria-checked="true"] .type-thumb { border-color: var(--accent-text); }
 /* Little drawn previews of each map type */
 .thumb-default {
   background:
@@ -1552,7 +1553,7 @@ body.navigating :is(.ask-card, .toast)::before { display: none; }
   border-radius: 28px; padding: 22px 20px 18px; text-align: center;
   animation: panel-in 0.3s ease-out;
 }
-.arrive-pin svg { width: 36px; height: 46px; fill: var(--pink); stroke: #fff; stroke-width: 1.4; overflow: visible; }
+.arrive-pin svg { width: 36px; height: 46px; fill: var(--accent); stroke: #fff; stroke-width: 1.4; overflow: visible; }
 .nav-arrive h2 { margin: 6px 0 2px; font-family: var(--font-round); font-size: 30px; font-weight: 800; color: var(--ink); }
 .nav-arrive p { margin: 0 0 14px; font-size: 15px; color: var(--ink-2); }
 .nav-arrive .btn-small { min-width: 140px; }
@@ -1594,6 +1595,7 @@ g.me-arrow-shape { stroke: none; }
 
 /* ---------- Dark mode (Settings → Appearance) ---------- */
 .theme-dark {
+  --accent-text: #BE94FF;
   --ink: #EAF0F7;
   --ink-2: #B9C5D4;
   --ink-3: #8C9BAE;
@@ -1617,7 +1619,7 @@ g.me-arrow-shape { stroke: none; }
 }
 .theme-dark #map { background: radial-gradient(120% 90% at 50% 40%, #1A2C44 0%, #0B1422 60%, #060B14 100%); }
 .theme-dark .sheet, .theme-dark .panel { background: var(--sheet-bg); }
-/* On dark glass the pink and blue need to be lighter to stand out */
+/* On dark glass the violet and blue need to be lighter to stand out */
 .theme-dark .chip-home svg, .over-space .chip-home svg { color: #6FA8FF; }
 
 /* Light mode, zoomed out until dark space shows round the Earth (space.js): the buttons on the map
