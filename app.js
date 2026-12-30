@@ -628,18 +628,55 @@
     setLocateState();
     if (!loc.fix) setGps("wait", tr("Finding you…"));
 
-    loc.watchId = navigator.geolocation.watchPosition(onPosition, onPositionError, {
-      enableHighAccuracy: true,
-      maximumAge: 0
-    });
+    watchLocation();
 
     clearTimeout(loc.noFixTimer);
     loc.noFixTimer = setTimeout(() => {
       if (loc.on && !loc.fix) showNoSignal();
-    }, 20000);
+    }, isMobile ? 20000 : 10000);
+    clearInterval(loc.nudgeTimer);
+    if (!window.ElagoAndroid) loc.nudgeTimer = setInterval(nudgeLocation, 8000);
+  }
+
+  function watchLocation() {
+    if (loc.watchId != null) navigator.geolocation.clearWatch(loc.watchId);
+    loc.watchId = navigator.geolocation.watchPosition(onPosition, onPositionError, {
+      enableHighAccuracy: true,
+      maximumAge: 0
+    });
+  }
+
+  // Browsers can go silent: no position and no error (Chrome and Edge do while Windows itself hasn't
+  // said yes). Until the first position arrives, also ask for a quick rough one from Wi-Fi or masts.
+  function nudgeLocation() {
+    if (!loc.on || loc.fix) { clearInterval(loc.nudgeTimer); return; }
+    if (document.hidden) return;
+    navigator.geolocation.getCurrentPosition((p) => { if (loc.on && !loc.fix) onPosition(p); }, () => {},
+      { enableHighAccuracy: false, maximumAge: 60000, timeout: 7000 });
+  }
+
+  // Back from the settings (or another tab) and still no position: start asking afresh
+  function retryLocation() {
+    if (document.hidden || window.ElagoAndroid || !loc.on || loc.fix) return;
+    watchLocation();
+    nudgeLocation();
   }
 
   function showNoSignal() {
+    const windows = !isMobile && /Windows/.test(ua);
+    if (windows) {
+      showNotice("nosignal", {
+        icon: "i-nogps", tone: "warn", title: tr("This computer hasn't reported a location yet."),
+        text: tr("Allowing this website isn't always enough: Windows must also let your browser use your location."),
+        steps: [
+          tr("Open Windows Settings → Privacy & security → Location. Switch on Location services and “Let desktop apps access your location”, and your browser if it's in the list."),
+          tr("Click the icon just left of the web address, reset the Location permission and reload the page. If Windows asks too, choose Yes."),
+          tr("Still nothing? Check that Wi-Fi is on, then close every browser window and open it again.")
+        ],
+        action: { label: tr("Try again"), run: () => { hideNotice("nosignal"); startLocation(true); } }
+      });
+      return;
+    }
     showNotice("nosignal", {
       icon: "i-nogps", tone: "warn", title: tr("No GPS signal yet"),
       text: isMobile ? tr("ElaGo! is still looking for you. Buildings and tunnels block GPS.")
@@ -658,7 +695,11 @@
       speed: c.speed, course: c.heading, t: p.timestamp || Date.now(),
       alt: c.altitude, altAcc: c.altitudeAccuracy
     };
-    const first = !loc.fix;
+    const first = !loc.fix, was = loc.fix;
+    // A sudden rough reading (Wi-Fi or a phone mast) that still agrees with a good one from moments
+    // ago tells us nothing new: keep the good one, so the dot doesn't jump away from you
+    if (was && !nav.on && fix.acc > 100 && fix.acc > was.acc * 3 && Date.now() - loc.lastFixAt < 15000 &&
+        distanceM([was.lon, was.lat], [fix.lon, fix.lat]) <= fix.acc + was.acc) return;
     loc.fix = fix;
     loc.lastFixAt = Date.now();
     clearTimeout(loc.noFixTimer);
@@ -707,7 +748,10 @@
         // The app opens where you last were: if you're still there, there's nowhere to fly to
         const c = map.getCenter(), near = distanceM([c.lng, c.lat], [fix.lon, fix.lat]) < 60 && map.getZoom() > 15.9;
         map.once("moveend", () => { camBusy = false; });      // before the flight: a flight of no length ends at once
-        map.flyTo({ center: [fix.lon, fix.lat], zoom: Math.max(map.getZoom(), 16),
+        // A rough position: stay far enough out to see the whole circle you could be in
+        const box = map.getContainer(), fits = Math.log2(78271.5 * Math.cos(fix.lat * Math.PI / 180) *
+          0.6 * Math.min(box.clientWidth, box.clientHeight) / (2 * Math.max(fix.acc, 1)));
+        map.flyTo({ center: [fix.lon, fix.lat], zoom: fix.acc > 100 ? Math.max(3, Math.min(16, fits)) : Math.max(map.getZoom(), 16),
           duration: reduceMotion.matches || near ? 0 : 1400, essential: false });
       }
     } else {
@@ -8367,6 +8411,8 @@
     $("tabSaved").addEventListener("click", openSaved);
     $("searchSheet").addEventListener("pointerdown", closePanels);      // the profile menu can be open over the page
 
+    document.addEventListener("visibilitychange", retryLocation);
+    window.addEventListener("focus", retryLocation);
     window.addEventListener("online", updateOnline);
     window.addEventListener("offline", updateOnline);
     window.addEventListener("resize", updateLayout);
@@ -8388,11 +8434,14 @@
     let state = "prompt";
     try {
       if (navigator.permissions && navigator.permissions.query) {
-        state = (await navigator.permissions.query({ name: "geolocation" })).state;
+        const p = await navigator.permissions.query({ name: "geolocation" });
+        state = p.state;
+        // Allowed in the browser's own settings while the page is open: carry on by itself
+        p.onchange = () => { if (p.state === "granted" && !loc.fix && store.get("locOn", null) !== null) startLocation(false); };
       }
     } catch (e) { /* not supported: treat as unknown */ }
 
-    if (wanted && state !== "denied") {
+    if ((wanted && state !== "denied") || (wanted === null && state === "granted")) {
       startLocation(false); // turned on earlier: straight on (some browsers ask again by themselves)
     } else {
       $("turnOnCard").hidden = false;
