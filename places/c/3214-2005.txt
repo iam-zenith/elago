@@ -132,7 +132,7 @@ Kedai Emas Daud	50199	5443	228	79	1	26A, Lrg Mutiara 5, Chenor, 26400	+609466233
 Mamasab Bakery Mini	51177	5688	68	79	1	G8 Terminal Jengka Sentral, Chenor, 26400	+60174887251
 Pasar Tani Kekal	49459	4374	235	79	1	Pasar Tani Kekal BTAR Jengka, Jalan Delima, Chenor, 26400	+60360331175
 Pusat Latihan Pertahanan Awam Wilayah Timur	46478	5902	132	79	1	No. 1, Jalan Besar, Pahang, Chenor, 26400	+6094677991
-TNB Jengka	46558	8338	437	79	1	Chenor	
+TNB Jengka	46558	8338	437	79	0	Chenor	
 Gadgets World 666 Mydin Jengka	46461	2663	53	78	0	G-10, MYDIN JENGKA, LOT 27931, JLN LINTASAN SEMARAK, Chenor, 26400	+6094661666
 Hani Beauty Shop Jengka Pahang	45971	13684	6	78	0	No 172 Blok 8 Felda Terkis Jengka 22 26400 Bandar Jengka Pahang, Jenderak	
 Jengka & Co	61331	5526	2	78	1	No. 47, Jalan BDJS 5, Blok Dagangan Jengka Sejahtera, Chenor, 26400	+601121065651
@@ -173,7 +173,7 @@ Dewan Taman Jengka Impian	50932	21307	27	76	0	Taman Jengka Impian, Chenor, 26400
 Kg Jara,maran	48173	19277	64	76	0	Maran, Chenor	
 Masjid Sultan Haji Ahmad Shah	54072	9987	36	76	1	Chenor	
 Sri Kota Mini Market	50580	6420	13	76	0	Lorong Mutiara 1, Chenor, 26400	
-Fitrah Pengantin Enterprise	50756	12386	302	75	1	Jln Cekal, Chenor, 26400	+60199411977
+Fitrah Pengantin Enterprise	50756	12386	302	75	0	Jln Cekal, Chenor, 26400	+60199411977
 Jengka Karaoke Box	48412	5245	249	75	1	No 52-2 (Atas) Pusat Komersial, Chenor, 26400	+601131582533
 Jenka Makmur Enterprise	56866	26927	71	75	1	Lot 31, Kawasan Industri Fasa 3, Chenor, 26400	+6094664432
 My Creative Lab	60507	5824	6	75	0	No.17, Ground Floor & First Floor, Jalan BDJS 5, Blok Dagangan Jengka Sejahtera, Chenor, 26400	+601157745426
@@ -183,7 +183,7 @@ Rambo’s Fried Chicken Jengka	60284	5816	2	75	1	5, Jalan BDJS 5, Chenor, 26400	
 Rumie Komputer	60251	6718	438	75	1	No. 10, Tingkat Bawah Jln Bdjs 2, Blok Dagangan Jengka Sejahtera, Bandar Pusat Jengka, Chenor, 26400	+60134971713
 Taman Jengka Indah Fasa 6	58612	2125	243	75	0	Fasa 6, No. 3, Lorong TJI, 18, Jln Taman Jengka Indah, Chenor, 26400	
 Achik Char Kuey Teow	50454	4856	44	74	1	13, Lorong Mutiara 8, Chenor, 26400	+60169237029
-Bundle serbaneka alfateh	48179	10734	239	74	1	Kedai tepi jalan besar selepas Sek Ren BP, Chenor, 26400	+60127760024
+Bundle serbaneka alfateh	48179	10734	239	74	0	Kedai tepi jalan besar selepas Sek Ren BP, Chenor, 26400	+60127760024
 De' Serai Corner	49334	5434	2	74	0	no 9, nadi kota, bandar tun abd razak jengka, 2, Lor Baiduri 7, Chenor, 26400	
 Felda Raya Jengka 14, Pahang.	33183	33934	64	74	0	Maran	
 Felda Semarak, Jengka 15	48895	48739	64	74	0	Chenor	+6094666929
@@ -204,7 +204,7 @@ Felda Semarak, Jengka 15	50545	43603	64	72	0	Chenor	+6094666929
 Felda Sri Pagi J17	49094	6384	98	72	0	Simpang J17, Chenor	
 Kedai Elektrik Hj. Ibrahim	48799	5132	144	72	1	61, Lorong Baiduri 5, Chenor, 26400	+6094663494
 Kedai RM 2	48742	5704	252	72	0	Lorong Baiduri, Chenor, 26400	
-Pasar Nelayan Segar Jengka	41591	22385	299	72	1	Chenor	
+Pasar Nelayan Segar Jengka	41591	22385	299	72	0	Chenor	
 Surau Taman Desa Jaya. Jengka	50028	3636	90	72	1	Chenor	
 Umai Homestay	54789	14169	1	72	1	no 14, Lorong PS 2/14, Chenor, 26400	+60166186339
 Annasya tudung baby	49806	6627	386	71	1	A01-22 banggunan arked mara, Chenor, 26400	+60103639462
@@ -214,8 +214,8 @@ Laksa Telur Bersarang Garlic Oil	49066	6338	147	71	1	Jalan Jed, Chenor, 26400	+6
 Rs Zr Makmur	48406	6663	150	71	1	3, Lorong Jed 2, Chenor, 26400	+60145037878
 Alikhsan Mydin Jengka - MJA	47109	3339	92	70	0	Mydin Jengka, Chenor, 26400	+60137807528
 Balqis Tom Yam	50665	4520	44	0	0	Jalan Wawasan 3/4,Selangor, Taman Wawasan, Chenor, 68000	+60148189885
-KEDAI EMAS ZAIDI Gelanggi	58703	265	92	70	1	66 Lorong Baiduri 7, Chenor, 26400	+60199927748
-Kedai Makan Along Simpang	45340	37770	2	70	1	No 4 Jalan Simpang Jengka 14, Kampong Bengek	+60173852251
+KEDAI EMAS ZAIDI Gelanggi	58703	265	92	70	0	66 Lorong Baiduri 7, Chenor, 26400	+60199927748
+Kedai Makan Along Simpang	45340	37770	2	70	0	No 4 Jalan Simpang Jengka 14, Kampong Bengek	+60173852251
 Masjid Kolej Matrikulasi Teknikal Jengka Pahang	62651	25236	36	70	1	Chenor	
 NADA Delicious	49584	4909	28	70	1	3 Lorong Baiduri 4, Chenor, 26400	+601133049330
 Nasi Lemak Stall , Taman Permatang Syahbandar	56906	12428	32	70	0	Taman Permatang Syahbandar, Chenor, 26400	
@@ -238,7 +238,7 @@ Al Waasi Group Wakil Insurans Kenderaan	47895	5215	270	66	0	Lorong Intan 1, Chen
 DZC Jengka	50232	3578	28	66	0	K-06, Lorong TARBP 6, Tun Abdul Razak Business Park, Bandar Tun Abdul Razak, Jengka, Chenor	+60137377780
 Faraulah Cake & Cafe	48270	6017	68	66	0	No. 7, Lorong Baiduri 1, Chenor, 26400	+60199475104
 Kafe Kolej Mat Kilau	64756	17256	211	66	0	Chenor, 26400	
-Kilang Sawit Jengka 21	7920	26454	124	66	1	C123, FELDA Jengka 21, 26400	+60199100743
+Kilang Sawit Jengka 21	7920	26454	124	66	0	C123, FELDA Jengka 21, 26400	+60199100743
 Pasar Segar B5	45169	16259	62	66	0	Jalan Besar Sebelah Shell, Chenor	
 SweetNurse Uniform	48423	5624	514	66	0	NO 84 Tingkat, 1, Lorong Intan 2, Chenor, 26400	+60133331801
 Jusoh Dagang Sdn.Bhd.	41619	24081	71	65	0	Lot 28, Kawasan Perindustrian, Jalan Besar, Chenor, 26400	+601120566282

@@ -239,14 +239,14 @@ Kompleks Kraftangan AG	41113	15517	225	79	0	Lebuh AMJ, Taboh Naning
 Laptop Repair Melaka	65103	61868	380	79	1	Lot 806-A, Jalan Pengkalan Batek, Batu 15, 1/4, Kelemak, 78000	+60145144513
 Medan Selera Tom Yam Timor	39389	9030	2	79	1	Lot2884 Mukim, Taboh Naning, 78000	+6065520085
 Mee Kari Taman Mutiara	63755	64839	74	79	1	1538, Jalan Pengkalan / Machap Umbo, Kelemak, 78000	+60133299979
-NADI Kg Pegoh	62907	50161	156	79	1	Bt 16 1/4, Balai Raya Kg. Pegoh, 78000	+601165608446
+NADI Kg Pegoh	62907	50161	156	79	0	Bt 16 1/4, Balai Raya Kg. Pegoh, 78000	+601165608446
 NADI Kg. Kemus	44242	15720	307	79	0	Nadi Kg. Kemus,Taman Sri Naning, Taboh Naning, 78000	+601165608015
 Pasar Malam Bangunan Baru	65325	56504	74	79	1	Kelemak	
 Pekan Alor Gajah	60603	57612	64	79	0	Alor Gajah, Kelemak, 78000	
 Sembonia at Freeport A'Famosa Outlet	57912	11657	135	79	1	Lot No 8, Freeport A'Famosa Outlet, 11A, Jalan Kemus, Pegoh, 78000	+6065528010
 Kampung Sungai Buloh	20201	26741	64	78	0		
 Kg Padang Melekek	40271	32424	64	78	0	PT 231, Jalan Kampung Padang, Melekek, Malacca City	
-Sc Auto Service Enterprise	58186	51217	150	78	1	Jalan Iks Paya Datuk 4, Kelemak, 78000	+60167583699
+Sc Auto Service Enterprise	58186	51217	150	78	0	Jalan Iks Paya Datuk 4, Kelemak, 78000	+60167583699
 Sk Sungai Buloh Alor Gajah	18705	26222	50	78	1	SK Sungai Buloh, Kelemak, 78000	+6065528635
 Sk Sungai Buloh Alor Gajah	65200	56648	50	78	1	SK Sungai Buloh, Kelemak, 78000	+6065528635
 Warung Nasi Lemak Depan Masjid	64119	56902	16	78	1	Alor Gajah, Kelemak	
@@ -277,7 +277,7 @@ Kafe Staff UniKL Micet	39247	8872	211	77	0	Lot 1988, Alor Gajah, 78000
 Kedai Gunting Rambut Nathan Kompleks Jelatang	65046	57242	111	77	0	Kompleks Jelatang, Alor Gajah, 78000	
 Kenangan Coffee Alor Gajah	65382	57070	10	77	0	KM 24-1 Jalan Perniagaan Jelatang 1, Alor Gajah, 78000	
 Kg Jelatang, Alor Gajah Melaka	64973	53984	64	77	0	Kelemak	
-Klinik Kesihatan Ibuanak Alor Gajah	58714	59045	98	77	1	Klinik Kesihatan Ibu Dan Anak Alor Gajah, Melekek, 78000	
+Klinik Kesihatan Ibuanak Alor Gajah	58714	59045	98	77	0	Klinik Kesihatan Ibu Dan Anak Alor Gajah, Melekek, 78000	
 Klinik Union Medic (Tew)	64694	56863	762	77	0	Jalan Perniagaan Jelatang 1, Kelemak, 78000	
 Masjid Saga Kariah Ayer Pa'abas	27240	38873	36	77	0	Ayer Pa' Abas, 78000	
 Masjid Taboh Naning	39008	6107	36	77	1	Km 32, Taboh Naning, 78000	
@@ -339,7 +339,7 @@ Burger Station Dataran Keris	59881	57704	74	73	0	Kelemak
 D'Savoy A Famosa at Melaka	63311	13724	243	73	1	Villa D'Savoy, Jalan Kemus Simpang Ampat, Alor Gajah, Pegoh, 78000	+60166819955
 Kg Kelemak Dalam, Alor Gajah	48594	58816	64	73	0		
 Masjid Al-Ansar Kampung Baru Alor Gajah	61827	59660	36	73	1	Kelemak	
-Masjid Negara Kuala Lumpur	59852	21859	8	73	1	Masjid Negara, Bandar Kuala Lumpur	
+Masjid Negara Kuala Lumpur	59852	21859	8	73	0	Masjid Negara, Bandar Kuala Lumpur	
 Pi1m Kampung Kemus Taman Sri Naning	44242	15719	27	73	0	Jalan 1, Taboh Naning, 78000	
 SK Magic Alor Gajah By Aijim	62316	54848	12	73	1	AG 9495, Jalan Simpang 4, Rumah Awam Jalan Kolam Ayer, 78000 Alor Gajah, Malacca, Kampong Alor Gajah	+60137255792
 Sjkt Alor Gajah,malacca	59004	58292	50	73	1	Sungai Petai	
@@ -359,7 +359,7 @@ Taman Kelemak Perdana	59073	49496	232	72	0	KM 1847 jalan TKP 8 Taman Kelemak Per
 Tmn Sri Bayu, Alor Gajah	62492	56352	64	72	0	Kelemak	
 WATTA BUMI Bateri	57605	51503	189	72	1	KM 1580 ,JLN IKS KELEMAK,PAYA DATUK,ALOR GAJAH, 78000	+6065585633
 Warung Dodol Station	39714	10583	192	72	1	19, Lebuh AMJ, Taboh Naning, 78000	+60169971539
-Asam Pedas Paya Datok	55546	47342	139	71	1	Jalan Paya Datok / Simpang, Kelemak, 78000	+60198273729
+Asam Pedas Paya Datok	55546	47342	139	71	0	Jalan Paya Datok / Simpang, Kelemak, 78000	+60198273729
 Create, JKR	58372	5860	518	71	1	Pusat Kecemerlangan Dan Kejuruteraan JKR, Alor Gajah, Melaka, Taboh Naning	
 Kampung Air Pa'abas Alor Gajah,Melaka.	20599	36397	64	71	0	Ayer Pa' Abas	
 Kampung Brisu	1695	27062	64	71	0	Brisu	
@@ -367,7 +367,7 @@ Kg Bukit Payung,alor Gajah,melaka	38485	4880	64	71	0	Taboh Naning
 Mykōri Alor Gajah, Melaka	65246	56500	28	71	1	TN 8-G Jalan BBSE Taman Bandar Baru Simpang Ampat 78000 Alor Gajah, Melaka Pindah	+6065528621
 NADI Taman Kelemak Jaya	57685	61773	6	71	0	JALAN KELEMAK JAYA 8, TAMAN KELEMAK JAYA, 78000	
 Sekolah Kebangsaan Pegoh	62384	49535	40	71	1	Kampung Pegoh, Kelemak, 78000	+6065568408
-Selera Dapur Omak Den	37717	15994	2	71	1	No.3 Kedai Makan(MPAG) Jalan Jati Indah8, Simpang 4, Taboh Naning, 78000	+60162752741
+Selera Dapur Omak Den	37717	15994	2	71	0	No.3 Kedai Makan(MPAG) Jalan Jati Indah8, Simpang 4, Taboh Naning, 78000	+60162752741
 WanYana Autopart	26237	40362	87	71	1	Jalan Iks Air Paabas 2, Ayer Pa' Abas, 78000	+60192877078
 Amsyar Kitchen	53305	43009	16	70	0	Lebuh AMJ, Kelemak, 78000	
 Asrama Alor Gajah	47934	30034	1	70	1	Taman Koperasi Naning, Melekek, 78000	+60123512582

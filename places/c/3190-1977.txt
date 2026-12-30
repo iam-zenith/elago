@@ -415,7 +415,7 @@ Akim Coconut Shake	8180	26613	32	77	0	jalan anak bukit ke hotel tabung haji, Alo
 Anuar Rashid Design Lab Sdn Bhd	44163	16218	71	77	0	443, Taman Tabung Haji, Kepala Batas, 06200	+6047141699
 Aufa Homestay Alor Setar	27511	57352	70	77	1	A8, Lorong Vistana Indah 1, Alor Setar, 06500	+601110607964
 Ayaq Kopi	34552	4085	28	77	0	Jalan Changlun, Jitra, 06000	+601114478955
-Belleza Garden Homes, Kolej Heights Utara	37637	6506	243	77	1	Kolej Heights Utara, Naga, 06000	+60194508736
+Belleza Garden Homes, Kolej Heights Utara	37637	6506	243	77	0	Kolej Heights Utara, Naga, 06000	+60194508736
 Beswarp	34327	4516	160	77	0	No. 19, Jalan Seri Tunku 1, Jitra, 06000	
 Bukit Pinang Army Camp (6th Bgd RAMD & 513th RAW)	33388	23444	470	77	0	Jalan Bukit Pinang, Kepala Batas, Alor Star	+6047144016
 Car Wash Jalan Sultanah	9074	63729	404	77	0	Jalan Sultanah, Alor Star	+6047307407
@@ -505,7 +505,7 @@ Kg Pelubang Mukim Bukit Tinggi	53503	8815	64	76	0	Pelubang
 Klinik Dermatologi, Hospital Sultanah Bahiyah	26447	59392	34	76	0	Alor Setar	
 Kraftangan Caw.Kedah	24422	22483	45	76	0	10 Jalan Taman Kenyalang, Alor Setar, 05460	
 Little Caliphs Islamic Kindergarten	28319	56936	106	76	1	No 22-A, 256, Alor Setar, 06500	+60137886500
-Masjid Al ma'arif Tanjung Musang	62629	64140	243	76	1	Kampung Tanjung Musang,Pokok Sena ,Kedah, 06400	
+Masjid Al ma'arif Tanjung Musang	62629	64140	243	76	0	Kampung Tanjung Musang,Pokok Sena ,Kedah, 06400	
 Masjid Kepala Batas	31636	17804	36	76	1	Mukim Bukit Tinggi, 06000	
 No. 78, Taman Sri Makmur, Tok Jalai, Jalan Alor Rambai, 06000 Jitra, Kedah	37051	8811	80	76	0	Tok Jalai, No. 78, Jalan Alor Rambai, Bukit Tinggi, 06000	
 Pkg langgar	44902	62909	482	76	1	K133, Langgar, 06500	+6047877217
@@ -517,15 +517,15 @@ Taman Seri Astana	24852	57597	64	76	0	Alor Setar
 Taska Sinar Nur Kasih	33388	13610	50	76	1	Bangunan A-zahra, Kompleks Pentadbiran Kerajaan Persekutuan Anak Bukit, Alor Setar, Kedah., Jitra, 06320	+601110750970
 Unit Pemulihan Jantung	26283	59355	188	76	0	3rd Floor, Alor Setar	
 Wisma Bidara	2716	63255	243	76	1	Alor Setar	
-Abang Iwan Kitchen	12008	22985	2	75	1	Lot. 131, Batu 6, Titi Gajah, 06550	+60147145504
+Abang Iwan Kitchen	12008	22985	2	75	0	Lot. 131, Batu 6, Titi Gajah, 06550	+60147145504
 Airis Cottage	61638	62959	6	75	0	LOT 110, Jalan Telok Jamat, Alor Setar, 06500	+60194736854
 Al-Nile Tour & Travel	20941	56601	8	75	1	2a, K5, Alor Setar, 05350	+6047334023
 CIC	3151	62901	106	75	0	2000, Jalan Sultanah, Alor Setar, 05100	+6047311035
 Hospital Lama Alor Setar	796	64756	275	75	0	Persiaran Sultan Abdul Hamid, Alor Setar	
 Kampung Bukit Tinggi	40470	17401	64	75	0	Bukit Tinggi	
-Kampung Masjid Lama Mukim Lepai	38246	42258	316	75	1	Lot 1037, Mukim, Alor Setar, 05350	
+Kampung Masjid Lama Mukim Lepai	38246	42258	316	75	0	Lot 1037, Mukim, Alor Setar, 05350	
 Kereta Sewa Alor Setar	26339	57198	107	75	1	62A, KM 5 256, Alor Setar, 05460	+60174008804
-Lee Hardware & Machinery	22374	51906	71	75	1	83A, JALAN HUTAN KAMPUNG,KG.MASEH, 05350 ALOR SETAR, KEDAH.	+60173694636
+Lee Hardware & Machinery	22374	51906	71	75	0	83A, JALAN HUTAN KAMPUNG,KG.MASEH, 05350 ALOR SETAR, KEDAH.	+60173694636
 MOPD Hospital Sultanah Bahiyah	26703	59127	275	75	0	Alor Setar	
 Maileyna Homestay	24547	47482	70	75	1	Taman Mustika, 31, Lorong Mustika 2, Hutan Kampung, 05350	+60194739313
 Masjid Al-Husna	49208	12142	36	75	1	Pelubang, 06200	
@@ -543,7 +543,7 @@ BBHomestay - Bendangbayuhomestay	14341	63822	1	74	1	29 Lorong Bayu, Alor Setar, 
 Ct Collection Exclusive	31914	16373	239	74	0	1202, KM 13, 1/2, Jalan Jitra, Bukit Tinggi, 06200	+60124648272
 HAZ Homestay	11	46720	70	74	1	20, Jalan Dato Abdul Rahman 2, Alor Merah, 05250	+60134842626
 Jabatan Penilaian dan Perkhidmatan Harta	4682	32393	133	74	1	Aras 2, Zon C, Wisma Persekutuan, Pusat Pentadbiran Kerajaan Persekutuan, Bandar Muadzam Shah, Anak Bukit, 06550	+6047001900
-Kampong garage	61041	61512	189	74	1	km 175 kg tanjung musang, telok jamat, Alor Setar, 06400	+60194547801
+Kampong garage	61041	61512	189	74	0	km 175 kg tanjung musang, telok jamat, Alor Setar, 06400	+60194547801
 Kampung Maseh, Hutan Kampung	23711	49412	64	74	0	Jalan Hutan Kampung, Alor Setar	
 Kampung Naga Kepala Batas	15934	9546	64	74	0	Kampung Naga,Mukim Naga, Kepala Batas, 06200	
 Kg Lepai	34810	38039	64	74	0	Lepai	
@@ -556,7 +556,7 @@ Taman Alor Keladi	41489	64691	64	74	0	Langgar
 Taman Awana, Langgar, Alor Setar	31948	57765	64	74	0	Alor Setar	
 Taman Kubang Rotan Perdana	30275	17768	27	74	0	\nNo 41, Taman Kubang Rotan Perdana, Kubang Rotan	
 Tugu Pahlawan Alor Setar	1359	60462	6	74	0	Alor Setar	
-Yi Yi FaFa	5216	54977	121	74	1	2514, Jalan Tun Syed Shahabudin 5, Alor Setar, 05250	+60194771708
+Yi Yi FaFa	5216	54977	121	74	0	2514, Jalan Tun Syed Shahabudin 5, Alor Setar, 05250	+60194771708
 Al Hijrah Gemilang Stall & Kabin	37518	60028	45	73	1	88 Jalan Langgar, 05460	+60194265706
 Al Hijrah Gemilang Stall & Kabin	39838	55241	45	73	1	Bersebelahan Trafiklight Simpang 4 Langgar ke Sg Mati, 06500	+60194265706
 D'Bendang Bayu Homestay	3157	17426	1	0	0	lot 1686 kampung bohor tempoyak mukim kedawang, 07000	+601115434574
@@ -567,13 +567,13 @@ Farmasi Suria Kepala Batas	32791	9920	181	73	1	1151, Bukit Tinggi, 06200	+604714
 Jungle Village Snow Wash	21628	55403	274	73	0	Sebelah Sekolah Menengah Kebangsaan Hutan Kampong, Alor Setar, 05350	+60103703853
 JustSTAY Kak Zah Homestay Alor Setar	10842	63858	70	73	1	2927A, Taman Muhibbah, Alor Setar, 05350	+60194773127
 Kampung Hilir Kepala Batas	34650	19100	64	73	0	Bukit Tinggi	
-Langgaq Ayam Goreng	52400	60831	152	73	1	Jalan Langgar, 06400 Langgar, Kedah, Malaysia	+60175886616
+Langgaq Ayam Goreng	52400	60831	152	73	0	Jalan Langgar, 06400 Langgar, Kedah, Malaysia	+60175886616
 Padang Bola Kolej Tentera Udara	31977	24535	458	73	1	Bukit Tinggi	
 Pasar Sementara Hutan Kg	24206	46238	13	73	1	Hutan Kampung	
 Pool Lotus Homestay	30958	61856	70	73	1	No 143, 12, Jalan Indra, Alor Setar, 06500	+60125736242
 Taman Desa Mutiara Titi Gajah	11850	24323	64	73	0	Titi Gajah	
 Vila GROUP	21316	57074	227	73	1	Lot 279, No. 32, Jalan Hutan Kampung, Alor Setar, 05350	+601162810606
-Wan R&R Auto Service Centre	5000	30204	150	73	1	170, Lorong Bersatu Batu 5, Anak Bukit, 06550	+60195610097
+Wan R&R Auto Service Centre	5000	30204	150	73	0	170, Lorong Bersatu Batu 5, Anak Bukit, 06550	+60195610097
 Zawiyah Nuur Muhammady	39782	31625	36	73	1	Lot 99, Zawiyah Nuur Muhammady, Kg. Teluk Dalam, Bukit Pinang, 06200	+601153050313
 syahir perodua KEDAH	9489	25439	61	73	1	59VM+MC, Titi Gajah, 06550	+60195199667
 Acc Daycare Hospital Alor Setar	329	64770	275	72	1	Alor Setar	
@@ -600,21 +600,21 @@ Sekolah Kebangsaan Taman Aman,Anak Bukit,Alor Setar Kedah	7218	36860	50	72	1	065
 Snekbox Alor Setar	10973	64514	2	72	1	Jalan Sultanah, Alor Setar, 05350	+601128242094
 Taman Bayu Baru Fasa 2, Alor Setar	15405	62839	64	72	0	Alor Setar	
 Tmn Bayu Baru	16060	64611	64	72	0	Alor Setar	
-Zinon Food Industry	25509	41453	147	72	1	No 10 Batu 5 1/4, Jalan Hutan Kampung,, Kampung Bohor, 05350	+60125171792
+Zinon Food Industry	25509	41453	147	72	0	No 10 Batu 5 1/4, Jalan Hutan Kampung,, Kampung Bohor, 05350	+60125171792
 AlFateh Homestay	10484	64826	1	71	0	1353 Taman Rakyat, Alor Setar, 05350	
-Butik Jururawat Kedah	40727	58950	25	71	1	No 3 Jalan Sungai Mati Langgar, Alor Setar, 06500	+60136636325
+Butik Jururawat Kedah	40727	58950	25	71	0	No 3 Jalan Sungai Mati Langgar, Alor Setar, 06500	+60136636325
 Dewan Omq Kolej Tentera Udara	30543	27004	56	71	1	Kolej Tentera Udara, Bukit Pinang, 06200	
 Hospital Yan Kedah	27283	54983	275	71	1	Alor Setar	
 Kak chik Ais kacang no 1 pekan langgar	47155	62229	10	71	1	65 Jalan Langgar, 05460	+60174713718
 Kampung Hilir Kepala Batas	32272	17840	64	71	0	Bukit Tinggi	
 Kg Darat Hutan Kampung	22738	57271	64	71	0	Alor Setar	
 Labo Labo Steamboat & BBQ	3691	62742	186	71	1	2624 Lebuhraya Sultanah Bahiyah, Alor Setar, 05350	+60199355086
-Madet Auto Care	2008	35786	150	71	1	43 B, Tingkat bawah, Anak Bukit, 06550	+60192769981
-Malai Kenchana	17146	62462	415	71	1	Studio Malai Kenchana, Lot 7040, Alor Setar, 21400	+60199210112
+Madet Auto Care	2008	35786	150	71	0	43 B, Tingkat bawah, Anak Bukit, 06550	+60192769981
+Malai Kenchana	17146	62462	415	71	0	Studio Malai Kenchana, Lot 7040, Alor Setar, 21400	+60199210112
 Masjid Al Badar Jalan Langgar Alor Setar Kedah	30344	58153	36	71	0	Alor Setar	
-Nazwheels Auto Detailing	7895	62640	404	71	1	Lorong Fajar, 1, Jalan Sultanah, Alor Setar, 05350	+60145151312
+Nazwheels Auto Detailing	7895	62640	404	71	0	Lorong Fajar, 1, Jalan Sultanah, Alor Setar, 05350	+60145151312
 Pasar Tani Anak Bukit..	1598	34912	6	71	0	Anak Bukit	
-Pejabat Seksyen N1	35914	16760	243	71	1	Bukit Tinggi	
+Pejabat Seksyen N1	35914	16760	243	71	0	Bukit Tinggi	
 Pinang Jaya Trading Sdn Bhd	44197	28895	45	71	1	Lot 623, Jalan Pinang Jaya, Bukit Pinang, Bukit Tinggi, 06200	+6047145305
 Prissna Wellness & Therapy Centre	18761	61166	188	71	1	jalan hutan kampung, Alor Setar, 05460	+60134053213
 Surau Nurul Hikmah	45602	22349	36	71	1	Bukit Pinang, 06200	
@@ -644,7 +644,7 @@ Stesen Ktm Anak bukit	2906	34709	232	70	1	Jalan Anak Bukit, Alor Merah
 Taman Juita	21930	60320	27	70	1	24 Jalan Vistana 1, Alor Setar, 05460	+601110731006
 Taman Muhibbah Jln Sultanah AlorSetar Kedah	12873	62695	64	70	0	Jalan Sultanah, Alor Setar, 05350	
 Taman Rimba Alor Setar	5603	62447	64	70	0	Alor Setar	
-Waris'son Little Farm	25361	19326	827	70	1	98 A Batu 8 1/2 Bukit Pinang, Bukit Tinggi, 06200	+60126019841
+Waris'son Little Farm	25361	19326	827	70	0	98 A Batu 8 1/2 Bukit Pinang, Bukit Tinggi, 06200	+60126019841
 Brewdee Coffee & House	40612	24244	28	69	0	No. 3, Taman Pinang Utama, Jalan Taman Pinang Jaya, Bukit Tinggi, 06200	+60133239400
 Darul Uloom Al Hilmiah	22533	19482	52	69	0	197, Batu 7, Titi Besi Kepala Batas, Kedah, Titi Gajah, 06550	+6047145668
 Dodol Lebuhraya	26794	41939	124	69	0	North-South Expy, Jalan, Hutan Kampung, 05350	+60195786481

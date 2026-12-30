@@ -140,7 +140,7 @@ JNX Delivery Solution	10052	25363	244	77	0	B35, Jalan Lada 15, Simpang Empat, 06
 Jerami Western	14005	38244	28	77	0	Jalan Butterworth-Alor Setar, Kota Sarang Semut, 06650	
 KTM PENDANG	51922	60553	9	77	0	Jalan Kobah, Pendang, 06570	
 Kampung Benua	2912	10830	123	77	0	Batu 5 1/2, Alor Star, 06800	
-Kompleks Latihan Mada	10328	55037	113	77	1	Jalan Kuala Sala, Kota Sarang Semut, 06800	
+Kompleks Latihan Mada	10328	55037	113	77	0	Jalan Kuala Sala, Kota Sarang Semut, 06800	
 Lean Seng Trading	21586	58965	86	77	0	19-D&E Kota Sarang Semut, 06800	
 Masjid Al-Syakirin	25087	19679	36	77	0	Tokai, Pendang, 06660	
 Masjid Ar-Rahmah	12469	8780	36	77	0	Kampung Kepala Parit, Simpang Empat, 06650	
@@ -165,7 +165,7 @@ Ban Seng Hin Co. Rice Mill	22539	61516	124	76	1	Sala Kechil, 06700	+6047691226
 Kg. Jelai, Tokai, Kedah	52354	6586	64	76	0		
 Kg. Selarong Batang, Spg 4 Kangkong Alor Setar Kedah	11519	30656	64	76	0	jln sungai petani, Kangkong, 06650	
 Masjid al A,ala bt 6 spg empat pkl kundur.	5500	15325	36	76	0	Pengkalan Kundor	
-Nasi Gulai Temenung Panas	44202	63114	2	76	1	Jalan Ban Samad, Kobah, 06700	+60174846352
+Nasi Gulai Temenung Panas	44202	63114	2	76	0	Jalan Ban Samad, Kobah, 06700	+60174846352
 Taman Sri Jelai, Pekan Tokai	29172	18089	64	76	0	Bukit Raya	
 Warung Long Nora Nasi Kampung Ikan Bakar	18341	50419	28	76	0	1, Kota Sarang Semut, Sala Kechil, 05400	
 吉打十字港佛教会	5637	22995	98	76	1	吉打十字港佛教会 PERSATUAN BUDDHIST SIMPANG EMPAT, 29FM+JP, Simpang Empat, 06650 Simpang Empat, Kedah, Pengkalan Kundor	+6047641684
@@ -177,13 +177,13 @@ Moo Fresh Dairy Cafe	9522	21231	28	75	1	44, Jalan Tokai, Batu 6 3, 4, Kangkong, 
 Pekan Tokai, Pendang	29639	19190	64	75	0	Bukit Raya	
 Poh Beng Used Car	12123	32950	262	75	1	NO 151 BATU 7 3/4 JALAN KOTA SARANG SEMUT, Alor Setar, 06650	+6047646754
 Sekolah Kebangsaan Haji Hassan Itam	8778	23594	50	75	1	1, Kota Sarang Semut, Kangkong, 06650	+6047642079
-Soha Laundry	11952	19940	100	75	1	203, TAMAN CENGKIH FASA 2, Kangkong, 06650	+601111411485
+Soha Laundry	11952	19940	100	75	0	203, TAMAN CENGKIH FASA 2, Kangkong, 06650	+601111411485
 Taman Sri Merbuk,tokai, Kedah	22863	22859	64	75	0	simpang empat, alor setar, Bukit Raya	
 Taman Tokai Jaya, Simpang Empat, Pendang	20383	9853	64	75	0	Bukit Raya	
 Taman Tokai Jaya, Simpang Empat, Pendang	20986	18716	64	75	0	Bukit Raya	
 111乐乐Restaurant Thai	21054	59640	3	74	1	Jalan Tokong Cina, Sala Kechil	+60134686111
 Farmasi Sejahtera	9136	23949	181	74	1	No.1, Taman Simpang Jaya, Kangkong, 06650	+6047647104
-Masjid Kg Alor Besar	41500	42698	129	74	1	Tokai	
+Masjid Kg Alor Besar	41500	42698	129	74	0	Tokai	
 Pie Bundle Tol Pendang	58931	56913	6	74	0	Ayer Puteh	+60194102166
 Taman Cengkih Fasa 2	11701	19045	64	74	0	Kangkong	
 Umi Balqis Mart	58828	56233	13	74	1	2, Persiaran Seraya, Ayer Puteh, 06700	+60192222424
@@ -202,7 +202,7 @@ Island Hospital	4818	7914	275	72	1	George Town, Alor Setar
 KG Rambai, Pendang..	45732	7415	64	72	0		
 Kedai Ubat Kwang Chow	8578	21228	281	72	1	70，Jalan Tokai，Simpang Empat，06650 alor setar，Kedah., Kangkong	+6047642549
 Kg Kobah, Pendang Kedah	49618	61735	64	72	0	Pendang	
-OEG Exhaust	6104	15645	150	72	1	No. 33, Batu 6, Jalan Simpang Empat, 06650, Alor Setar, Kedah, Malaysia, Pengkalan Kundor	+601116803391
+OEG Exhaust	6104	15645	150	72	0	No. 33, Batu 6, Jalan Simpang Empat, 06650, Alor Setar, Kedah, Malaysia, Pengkalan Kundor	+601116803391
 Shell	17521	9561	41	72	1	Bukit Raya	
 Stesen Bas Simpang Empat	8533	22772	388	72	1	Kangkong	
 Taman Cengkih Fasa 2, Simpang Empat, Alor Setar, Kedah, Malaysia.	12231	19628	64	72	0	Kangkong	
@@ -271,7 +271,7 @@ Myfriend THREE CAFE	6883	19066	28	62	0	no227 batu 6 1/2 simpang empat kangkong, 
 Sin Hup Yu Motor	9244	24181	383	62	0	15 Jalan Simpang Empat-Alor Setar, Pengkalan Kundor, 06650	+60195001616
 Dataran Usahawan Kota Sarang Semut	22364	60066	72	61	1	Jln Pendang-Tanah Merah, Sala Kechil, 06700	
 Kai Shan Trading	60603	43571	452	61	0	28 Jalan Pendang-Bukit Raya, 06700	
-Plaza Tol Pendang	54458	56196	8	61	1	Ayer Puteh	
+Plaza Tol Pendang	54458	56196	8	61	0	Ayer Puteh	
 yuihh tokai cafe	20770	16422	2	61	0	no.89 kampung masjid tokai pendang kedah, Bukit Raya, 06660	+601117844547
 Jaya Motor	9147	21904	87	60	0	8K,PEKAN SIMPANG EMPAT DUA, JALAN TOKAI, Kangkong, 06650	+6047641230
 Teik Huat Canopy	20900	18168	71	60	0	2, Taman Tokai Jaya, Bukit Raya, 06660	+60124313176

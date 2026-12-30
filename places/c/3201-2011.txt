@@ -128,7 +128,7 @@ Fast and Fix Gadget	65115	4266	144	80	1	8a, Jalan Astana B 13/B, Puncak Alam, 42
 Homestay Intan, Kg Bukit Kapar, Klang	54687	53338	70	80	1	HOMESTAY INTAN, Lot 110033 Jalan Pinang Sebatang, Off, Jln Jaya Setia, Bandaraya Klang, 42200	+60173171509
 Nur Homestay	64904	18320	70	80	1	No 53, Lorong Gugusan Alam 7/21, Puncak Alam, 45010	+60133729600
 Taman Desa Bukit Permata	54129	63986	64	80	0	Jln Iskandar, Kapar, 42200	
-D'Max station	63920	57304	267	79	1	72, Jalan Setia Jaya, Kapar, 42200	+60129295508
+D'Max station	63920	57304	267	79	0	72, Jalan Setia Jaya, Kapar, 42200	+60129295508
 Kampung Bukit Kapar, Klang	64506	64815	64	79	0	Kapar	+60193923187
 Shah Alam 2 Bandar Puncak Alam Selangor	57429	14208	471	79	1	Lorong Az-Zaharah A16/A, Puncak Alam, 42300	+60193801138
 Alam Niaga Resources	58971	12796	45	78	1	24 Lorong Lautan Samudera 9/6, Puncak Alam, 42300	+60105383035
@@ -140,7 +140,7 @@ Kumon	57304	12990	63	78	1	1 Lorong Az-Zaharah B10/B, Puncak Alam, 42300	+6012276
 Mawarda Tomyam	57839	63582	2	78	0	Jalan Abdul Latif, Kapar	
 SEM Books and Stationeries	56104	12756	194	78	0	2 Jalan Alam Suria 15/2/1, Puncak Alam, 42300	+60122318774
 Ai-Cha	56467	11780	167	77	0	Dataran Suria, Puncak Alam, 42300	
-Arnab Kerayong	50397	42623	101	77	1	Jalan Dato Haji Shafie, Kampung Bukit Kerayong, 42200	+601115059406
+Arnab Kerayong	50397	42623	101	77	0	Jalan Dato Haji Shafie, Kampung Bukit Kerayong, 42200	+601115059406
 Asia Mart	55916	12811	13	77	0	Alam Suria, Puncak Alam, 42300	
 Bandar Puncak Alam	64261	15977	64	77	0	Puncak Alam	
 Books & cafe	56610	11696	28	77	0	19, jalan dataran suria, Bandar puncak alam, 42300	+60129388670
@@ -152,7 +152,7 @@ Di Alam Cafe	64597	4778	3	77	0	1–23, Jalan Astana A13/A, Bandar Puncak Alam, 4
 Fazz Gym And Fitness Center	56217	11875	49	77	1	No 31-2 Jalan Dataran Suria 15/7 Puncak Alam, Bandar Puncak Alam, 42300	+601120938932
 Hainan Village	61126	33647	502	77	0	Lor 9942, 9, Jalan Bukit Cerakah, Klang, 42300	
 Hanies Cafe 2	55301	12395	16	77	0	Jalan Dataran Suria 15/8, Bandar Puncak Alam, 42300	
-Hasya Closa	58419	8587	2	77	1	5 Jalan Alam Suria 16/1, Puncak Alam, 45800	+60104009707
+Hasya Closa	58419	8587	2	77	0	5 Jalan Alam Suria 16/1, Puncak Alam, 45800	+60104009707
 Hot'z Char Kuey Teow	55239	11141	16	77	0	Persiaran Puncak Alam 12, Bandar Puncak Alam, 42300	
 J&T Express (Dataran Suria)	56348	12702	82	77	0	Dataran Suria 15/7/1, Bandar Puncak Alam, 42300	+60122473263
 Kem Kopi	64309	1961	10	77	0	Jalan Astana 13/2, Bandar Puncak Alam, 42300	
@@ -186,7 +186,7 @@ Steps Garage	55170	7358	150	77	0	15 Jalan U15/5A, Shah Alam, 40170
 Surau R&R Bukit Kapar Southbound	48235	57736	36	77	0	West Coast Expressway, Kapar, 42200	
 Sushi Takoishu	51177	13556	164	77	0	Jalan Alam Suria 16/40, Bandar Puncak Alam, 42300	
 The Manis By Sha	64796	11510	68	77	0	Medan Selera, 5, Gerai UPEN-MPKS, Fasa 2, Bandar Puncak Alam, 42300	
-The Salwa Kitchen	49470	10580	44	77	1	33, Jalan Alam Suria 16/71, Bandar Puncak Alam, 42300	+60139994300
+The Salwa Kitchen	49470	10580	44	77	0	33, Jalan Alam Suria 16/71, Bandar Puncak Alam, 42300	+60139994300
 Top One Empire Cafe	55063	11368	3	77	0	Jalan Dataran Suria 15/8/3, Puncak Alam, 42300	
 Uni Carwash	55432	12565	404	77	0	Dataran Suria 15/7, Ujong Permatang, 42300	
 Vsmash Sports	63999	50239	246	77	0	Lot 2-1 & 3-1, Menara Symphony, Petaling Jaya, 46200	
@@ -195,7 +195,7 @@ Wak Gepuk Penyet	54459	11495	108	77	0	Persiaran Puncak Alam 12, Bandar Puncak Al
 Warung Berlauk/Kapcai Burger	57770	63917	203	77	1	Jalan Haji Abdul Latiff, Kapar, 42200	+601121911341
 markaz al ulum	56092	11982	56	77	0	41-2, JALAN DATARAN SURIA 15/7, PUNCAK ALAM, 42300	
 Balai Raya Taman Pekerti	26123	17221	27	76	0	Jalan 3, Jeram, 45800	
-Divider Char Kuey Teow Berapi	63999	65024	74	76	1	jalan limau lorong ciku 2, Kapar, 42200	+601135586789
+Divider Char Kuey Teow Berapi	63999	65024	74	76	0	jalan limau lorong ciku 2, Kapar, 42200	+601135586789
 Double Tea Puchong Utama	40948	43008	58	76	0	Lot RTE 01, Aeon Big Puchong Utama, Lot 4029, Persiaran Puchong Utama, 47100 puchong.	
 Lets Seafood Out Puncak Alam Reloaded	60558	10312	95	76	1	31 Jalan Alam Suria 15/2/1, Puncak Alam, 42300	+60176077287
 Puncak Alam Outdoor Bundle	56291	12312	25	76	1	Shah Alam 2, Puncak Alam, 42000	+60173743485
@@ -213,14 +213,14 @@ Padang Permainan, Fasa 2 Puncak Alam	63749	13901	398	74	0	8 Lorong Naluri Sukma 
 Sheeny Brilliant Child Care Centre	51979	13298	106	74	1	21, Jalan Alam Suria 16/37, Puncak Alam, 42300	+601110044173
 Tanah perkuburan Islam Masjid Nurul Amin Kampung Bukit Kuching Tengah	21054	488	36	74	1	Jalan Lamborne, Kuala Selangor, 45800	
 Taska & Tadika Nur Prisma	58231	13218	106	74	1	1 Lorong Lautan Samudera 9/6, Puncak Alam, 42300	+60123089985
-Warong Simpang 3	3538	18858	16	74	1	Jalan Simpang Tiga Jeram, 45800	+60196489769
+Warong Simpang 3	3538	18858	16	74	0	Jalan Simpang Tiga Jeram, 45800	+60196489769
 Dniz e-Mart and Catering	56439	12182	311	73	1	No 15, 01, Jln Dataran Suria 15/7/3, Puncak Alam, 42300	+60123034018
 Kompleks Akademi Bola Sepak Merah Kuning	62430	5842	277	73	0	No 1,jln U 15 /3SSU 15 PUNCAK PERDANA, Puncak Alam	
 MamaNik House	65086	4099	135	73	1	7 Jalan Astana A 13/A, Puncak Alam, 42300	+60199088278
 Nasi Ayam Puncak Alam	57753	13144	16	73	1	Lorong Az-zaharah B10/B, Puncak Alam, 42300	+60102858325
 Puncak Alam Archery Club	53839	63396	451	73	1	Persiaran Puncak Alam 4, 42300	+60149019769
 Puncak Alam Auto Parts Supply	57264	13300	87	73	0	1 Lorong Az-Zaharah 10/1A, Puncak Alam, 42300	+60333930618
-Roti Aishah	57651	61582	32	73	1	Lot 5348, jln hj. Abd. Latif, kg. Bukit kapar, 42200	+60136720321
+Roti Aishah	57651	61582	32	73	0	Lot 5348, jln hj. Abd. Latif, kg. Bukit kapar, 42200	+60136720321
 BNS Maju Curry House	65291	4870	60	72	0	Puncak Alam	
 Ma'ahad Tahfiz Quran Wal Imamah	52411	45376	63	72	0	Jalan Telaga	
 Nu Motor Sales and Services	56576	13611	134	72	0	20-1, Lorong Az-zaharah A10/A, Puncak Alam, 42300	+60132458328
@@ -229,14 +229,14 @@ Apis Motor Racing Works	57537	63385	150	71	1	Jalan Haji Abdul Latiff, Kapar, 422
 Bandar Puncak Alam, Fasa 3	65501	4465	64	71	0	18 Jalan Astana D 13/D, Puncak Alam, 42300	
 Cakera Purnama Residential	64267	9020	77	71	0	8 Lorong Cakera Purnama 12/2, Puncak Alam, 42300	
 Capang Garage	56946	11930	268	71	0	No 8.2, Jln Dataran Suria 15/7/2, Puncak Alam, 42300	+60136384577
-Halotelco Puncak Alam	51809	7902	467	71	1	Klinik Pergigian Suria Dental, 59 Jalan Dataran Suria 15/7/1, Puncak Alam, 45800	+60107923329
+Halotelco Puncak Alam	51809	7902	467	71	0	Klinik Pergigian Suria Dental, 59 Jalan Dataran Suria 15/7/1, Puncak Alam, 45800	+60107923329
 Kasuarina Salju Tangga 9	63380	5828	80	71	0	Lorong Kasuarina, Puncak Alam, 45010	
 Luize Baha Enterprise	56092	12412	135	71	1	30-1, Jln Dataran Suria 15/7/3, Puncak Alam, 42300	+60193379795
 Masjid Al Haram Makkah	63744	6750	36	71	1	Puncak Alam	
 Puncak Alam Homestay	54641	15416	70	71	1	2 Lorong Az-Zaharah 10/5, Puncak Alam, 42300	+60135418086
 Puncak Alam Music Academy	56433	12215	266	71	1	18-2, 15/7, 3, Jalan Dataran Suria, Puncak Alam, 42300	+60188745078
 Brainy Bunch Montessori Playschool Puncak Alam	62292	13432	106	70	1	55, Lorong Lautan Samudera 9/12, Puncak Alam, 42300	+601175915313
-Laman Ismail	49425	33143	74	70	1	LOT 149 JALAN BALAI RAYA KG SETIA, Jeram, 85400	+601159068990
+Laman Ismail	49425	33143	74	70	0	LOT 149 JALAN BALAI RAYA KG SETIA, Jeram, 85400	+601159068990
 Prasekolah SK BUKIT KAPAR	64011	61574	40	70	1	Prasekolah SK BUKIT KAPAR, Jalan Setia Jaya, Kg. Bukit Kapar, 42200	
 Poliklinik Shamsara	57182	13089	159	69	0	45-1, Lorong Az-zaharah B10/B, Puncak Alam, 42300	+60333932340
 Az-Zain Puncak Alam	55898	12180	304	68	0	23 Jalan Alam Suria 15/1/3, Puncak Alam, 42300	+60176711631

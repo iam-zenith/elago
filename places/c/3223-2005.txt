@@ -153,8 +153,8 @@ Kg. Cempaka	42610	48144	64	79	0	Penor
 Kg. Cempaka	42035	43727	64	79	0	Penor	
 Klinik Ar Raudhah 22 JAM Bandar Putri Kuantan	25793	30733	188	79	1	B-30 (Ground Floor, Kg Kempadang, Lorong Bandar Kuantan Putri 2, 26060	+6095344796
 Persatuan Penduduk Aspen Taman Kuantan Jaya	22807	19243	98	79	0	Aspen Taman Kuantan Jaya 26060, Kuantan	
-Perumahan Kempadang Utama	32250	3998	77	79	1	Taman Astaka Village, Kuantan, 26060	+60162006577
-Ri Barbershop Ent	28785	28368	110	79	1	Lorong Kempadang Perdana 33, Kuantan, 26060	+601161053465
+Perumahan Kempadang Utama	32250	3998	77	79	0	Taman Astaka Village, Kuantan, 26060	+60162006577
+Ri Barbershop Ent	28785	28368	110	79	0	Lorong Kempadang Perdana 33, Kuantan, 26060	+601161053465
 Rumah Anak Yatim & Asnaf Permata Al Kauthar Muqarrabin	32631	35850	98	79	1	2 Lorong Berjaya Permai 4, Kuantan, 26060	+60134897703
 Selesa Homestay kuantan	25122	29904	1	79	1	15 Lorong Kempadang Aman 85, Kuantan, 26060	+60126632833
 Tukang Jahit Kuantan	20769	30345	475	79	1	6 Lorong Sungai Soi Baru 9, Kuantan, 26060	+601135627269
@@ -183,7 +183,7 @@ Char Kuey Teow Ori Penang	32307	19890	399	77	0	183, Kuantan, 26060
 D Tajincatz	591	38619	142	77	0	Taman Inderapura Jaya, Kuantan, 26060	
 Dapur Sue Jaya	29752	38279	16	77	0	Lorong Bandar Kuantan Putri 24, 26060	
 Dedi Burger	295	38168	203	77	0	Lorong Inderapura Jaya 1, Kuantan, 25150	
-Dewan Orang Ramai Taman Berjaya Permai	32130	36481	232	77	1	Lorong Berjaya Permai 12, Kuantan, 26060	+60199889192
+Dewan Orang Ramai Taman Berjaya Permai	32130	36481	232	77	0	Lorong Berjaya Permai 12, Kuantan, 26060	+60199889192
 Eco Shop	35629	33649	294	77	0	No. 2, 4, 6, 8 & 10 (Ground Floor, Lorong Kempadang Indah 9/26, Kempadang Indah, Kempadang Bay, Kuantan, 26060	
 Eco-Shop Soi	20019	33608	31	77	0	Lorong Permatang Chengal, Kuantan, 26060	
 Ecoshop	18966	36544	31	77	0	Jalan Kempadang Soi, Kuantan, 26060	
@@ -197,7 +197,7 @@ Khas Mart	717	37858	735	77	0	A1 Perumahan Makmur Inderapura Jaya, Jalan Kuantan 
 Klinik Kesihatan Sungai Soi	33853	31468	634	77	0	3 Lorong Kempadang Perdana 7, Kuantan, 26060	
 Kompleks Pengembangan Tenun Pahang Diraja Kg.Soi	33018	29898	360	77	1	Jalan Kempadang Perdana 1, Kuantan, 25150	+60199389411
 Kopi Gam (Pizza)	35936	19060	47	77	0	Jalan kempadang, Kuantan, 25150	
-Kopi Mydee	31743	15074	10	77	1	Jalan Pak Mahat, Kuantan, 26060	+60193097419
+Kopi Mydee	31743	15074	10	77	0	Jalan Pak Mahat, Kuantan, 26060	+60193097419
 Krz Tyres & Services	33154	8861	150	77	0	Lorong Bandar Putra 17/1, Kuantan, 26060	
 Laundry Hub Inderapura Jaya	881	37777	115	77	0	Perumahan Makmur Inderapura Jaya, Jalan Kuantan - Pekan, 25150	
 Limau Jelly Viral	6275	36712	202	77	0	Jalan Inderapura Jaya, Kuantan, 25150	
@@ -230,7 +230,7 @@ Global Factor pengilang & pembekal alat tulis	32836	26674	72	76	1	Lot 9, Kawasan
 Masjid Negeri Pahang	32352	35589	36	76	1	Kuantan	
 Masjid Pantai Selamat	33376	28447	36	76	1	15 Jalan Pantai Sepat, Kuantan, 26060	
 Perkampungan Kempadang Aman	26925	28130	80	76	0	Jalan Kampung Kempadang Soi, Kuantan, 26060	
-Restoran Cikkambinn	32039	17750	20	76	1	Pt74343 jalan sungai soi 25150 kuantan	+60176513506
+Restoran Cikkambinn	32039	17750	20	76	0	Pt74343 jalan sungai soi 25150 kuantan	+60176513506
 Taman Sg Soi Jaya 2, Kuantan, Pahang Darul Makmur..	20230	40314	64	76	0	Kuantan	
 Taska Kemas Sg Soi	33712	32393	63	76	0	Jalan Kempadang Perdana Kg.Sg Soi, Kuantan, 25150	+60169458416
 taman suria aman, sg soi baru	20593	30533	27	76	0	9 Lorong Sungai Soi Baru 8, Kuantan, 26060	
@@ -251,15 +251,15 @@ Kg Sungai Derhaka Kuantan	29975	9582	127	74	0	Jalan Tanjung Lumpur, Kuantan
 Surau Al Amin Kampung Pahang	17937	46070	36	74	0	Jalan Tanjung Lumpur, Kuantan, 26060	+6092431181
 Surau Bandar Putra	36152	3877	36	74	1	Kuantan	
 Surau Kg Pahang	13516	48045	36	74	1	Kuantan	
-Zamaroza Auto Group	25611	15678	61	74	1	Jln Pak Mahat, Kuantan, 25150	+60179648100
+Zamaroza Auto Group	25611	15678	61	74	0	Jln Pak Mahat, Kuantan, 25150	+60179648100
 Aida's MUK Nasi Ayam	32370	22950	2	73	1	Lot 27937 simpang soi pantai sepat, Kuantan, 25150	+60173691291
 MZ garage	33695	2006	150	73	1	B32 Tingkat 1, Bangunan Kedai, Taman Astaka Village, 26060, Kuantan	+60199088585
-Restoran Impian Bella	33314	35725	2	73	1	43 Lorong Berjaya Permai 13, Kuantan, 26060	+60127574772
+Restoran Impian Bella	33314	35725	2	73	0	43 Lorong Berjaya Permai 13, Kuantan, 26060	+60127574772
 Taman Berjaya Permai Kempadang Kuantan Pahang	30373	31757	64	73	0	Kuantan	
 Yes Homestay	35578	17273	1	73	1	Lot 114424, Lorong Haji Ariffin, Kuantan, 26060	+60129588678
-Car Store	32164	16617	61	72	1	Lot 104136, Lorong, Jln Pak Mahat, Kuantan, 25150	+60139382363
+Car Store	32164	16617	61	72	0	Lot 104136, Lorong, Jln Pak Mahat, Kuantan, 25150	+60139382363
 Flat Perumahan Pak Mahat	24388	15349	64	72	0	Kuantan	
-Four'Az Barber	27995	27460	110	72	1	Lot 42442, Jln Sg Soi, Kuantan, 25150	+601126261756
+Four'Az Barber	27995	27460	110	72	0	Lot 42442, Jln Sg Soi, Kuantan, 25150	+601126261756
 Kampung Sungai Deraka	33376	5529	64	72	0	Kuantan	
 Kampung Sungai Deraka	31812	7842	64	72	0	Kuantan	
 Rahmah Nasi Kerabu	33376	20799	121	72	1	26060, Lot DH 1034, Kuantan	+60108143061
@@ -284,7 +284,7 @@ Deen ThreeKay Homestay	30583	20362	70	70	1	No.16 Lrg Pinggiran Putra 4/88, Taman
 Delima Hardware Supply -Kempadang branch	25310	30661	71	70	1	LOT 42453, JALAN SG SOI, Kampung Kempadang, 26060 , Pahang, Kuantan	+601125424950
 Health Lane Family Pharmacy Tanjung Lumpur	34423	7225	181	70	1	No A3, Jalan Bandar Putra 1A, Bandar Putra, 26060 Kuantan, Pahang	+601110572951
 Kedai Penapis Air El Fatih Pahang	29588	21686	45	70	1	jalan kempadan - kuantan, 25350	+60133666038
-Pondok D'Rimba	19711	39397	16	70	1	Lot 6004 Lorong Permatang Tebu Kg Sungai Soi, Kuantan, 26060	+60179713305
+Pondok D'Rimba	19711	39397	16	70	0	Lot 6004 Lorong Permatang Tebu Kg Sungai Soi, Kuantan, 26060	+60179713305
 Restoran SiangHari	36158	5865	2	70	1	22 Lorong Bandar Putra 1/9, Kuantan, 26060	+60149381760
 Sungai Soi Car Wash	19734	36211	274	70	0	Jalan Tanjung Lumpur, Kuantan	
 Surau Ar-Raudhah Kempadang Sejahtera	24308	32071	98	70	1	Kuantan	

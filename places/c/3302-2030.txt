@@ -466,7 +466,7 @@ Taka Cake House	64358	7807	68	77	0	No 350, Lot 9740, Taman Lee Ling, Kuching, 93
 Taka Cake House	61110	4973	68	77	0	No. 28-29, Synergy Square,  Jalan Matang, Kuching, 93050	+6082646633
 Taman Matang Jaya	62913	1614	300	77	0	Jalan Matang, Kuching, 93050	
 Taman Palma Indah	21134	3671	123	77	0	Jalan Matang, Kuching, 93050	
-Taman Yen Yen	61571	8229	300	77	1	Jalan Taman Yen Yen, Kuching	+60168649186
+Taman Yen Yen	61571	8229	300	77	0	Jalan Taman Yen Yen, Kuching	+60168649186
 Tasty Corner @ Matang Jaya	61235	5152	44	77	0	Taman Matang Jaya, Kuching, 93050	
 Tealive Malihah Suare	31550	17649	58	77	0	Jalan Batu Kawa - Matang, Kuching, 93050	
 Terminal 2 matang jaya	63704	12716	401	77	0	62, Kuching, 93050	
@@ -480,7 +480,7 @@ Wushiland Boba Kuching	62878	55927	28	77	0	SN 108, Emart Batu Kawa, Jalan Batu K
 Yoshi Cash & Carry Sdn Bhd	38792	55955	135	77	0	Jalan Semantan, Kuching, 93250	
 Awien beauty centre	63795	7362	224	76	1	Lot 9666, Taman Lee Ling, Jalan Matang, Kuching, 93050	+60138320323
 CS Mini Market	65382	6073	13	76	1	7321, Lorong Matang Jaya 6b, Kuching, 93050	+60165750888
-Double S Lubricants Enterprise	25913	41905	87	76	1	Lot 4693 Block 10 Matang Land District (Sublot No.5) Taman Moyan Jaya, 2, Jalan Batu Kawa - Matang, Kuching, 93250	+60135653030
+Double S Lubricants Enterprise	25913	41905	87	76	0	Lot 4693 Block 10 Matang Land District (Sublot No.5) Taman Moyan Jaya, 2, Jalan Batu Kawa - Matang, Kuching, 93250	+60135653030
 Excellence Surveillance Enterprise	41392	7335	489	76	0	3 Lorong Tun Ahmad Zaidi Adruce 20, Kuching, 93150	
 Family food corner	39264	55626	10	76	1	Jalan Batu Kawa, Kuching, 93250	+60183889260
 K.Zone Hair Saloon	26965	61518	224	76	1	Moyan square mall, Kuching, 93250	+60178059989
@@ -503,8 +503,8 @@ Taman How Ching	59193	62108	64	75	0	Jln Stephen Yong, Batu Kawa, Kuching
 Xin Pin Wei Cafe	25377	20196	11	75	1	SL 2, 3J, Jalan Matang, Kuching, 93050	+60146303131
 探烤记 The great chen restaurant	45801	55444	6	75	0	36 Jalan Batu Kawa, Kuching, 93250	+60168298567
 Bandar Baru Semariang	11861	8758	64	74	0	Kuching	
-Dapo kak Radiah	56985	41652	2	74	1	No. 569, Kampung Segedup, Jalan Kampung Segedup, Jalan Batu Kawa, Kuching, 93250	+601135245400
-HDR Autoworks	31977	11486	343	74	1	PRC Garden, Jln Matang, Kuching, 93050	+60169453839
+Dapo kak Radiah	56985	41652	2	74	0	No. 569, Kampung Segedup, Jalan Kampung Segedup, Jalan Batu Kawa, Kuching, 93250	+601135245400
+HDR Autoworks	31977	11486	343	74	0	PRC Garden, Jln Matang, Kuching, 93050	+60169453839
 J.S Hair&Beauty Studio	27062	24981	224	74	0	10 Lorong 2, Kuching, 93250	+60168511158
 Kampung Tengah Sungai Batu Kawa	40243	35393	64	74	0	Kuching	
 Kim Pang Garden	22460	37721	80	74	0	Jalan Kim Pang, Kuching	
@@ -520,7 +520,7 @@ Public Furniture Showroom Matang	64779	6289	86	74	1	65 Jalan Matang, Kuching, 93
 Smoky George's Smokehouse	63567	63849	186	74	1	217 Jalan Stephen Yong Link, Kuching, 93250	+60128487089
 Taman Banjaran Serapi Matang Sungai Tengah Kuching Sarawak	7708	14230	64	74	0	Taman Banjaran Serapi Matang Sungai Tengah Kuching, 93050	
 Taman Sri Perkasa	62941	11840	64	74	0	Lorong Taman Sri Perkasa 2E, Kuching	
-The King Hotpot & BBQ	64375	55280	11	74	1	76 Lorong 4, Kuching, 93250	+60178260252
+The King Hotpot & BBQ	64375	55280	11	74	0	76 Lorong 4, Kuching, 93250	+60178260252
 Wang Lai Seafood Cafe	65223	64087	2	74	1	Kuching City Mall, Jalan Stephen Yong Link, 93250	+60148786556
 myDobi Malihah	28870	20725	100	74	0	Malihah Shophouse, Jalan Belatok, Kuching, 93050	+60103833624
 主恩楼	53845	53438	145	74	0	Lorong Chungnion 2, Kuching, 93250	
@@ -549,7 +549,7 @@ Kpg sejijak,kch	57753	30681	64	72	0	Kuching
 Leong Mieng Enterprise	21264	1665	71	72	1	NO 279 MATANG ROAD 8 MILES 93050, Kuching	+6082642182
 Life Blind Masseur Services	62304	55907	172	72	1	164 D, Emart One Stop Shopping Mall 4th Mile, Jalan Batu Kawa, Kuching, 93250	+60132705758
 Mumtaz Kiddie Islamic Kindergarten	61069	1470	50	72	1	6A1 TAMAN MATANG JAYA, Kuching, 93050	+60109739797
-Prime Autoworks	28643	55648	150	72	1	Q502-2, Kuching, 93250	+60168901389
+Prime Autoworks	28643	55648	150	72	0	Q502-2, Kuching, 93250	+60168901389
 Public Furniture Gudang	59079	64508	86	72	1	LOT 1017, Jalan Datuk Stephen Yong Link, Kuching, 93250	+6082573927
 Seven On Seven Cafe	59516	5108	16	72	1	GF, Lot 93, Block 1, Jalan Matang, Kuching, 93050	+601114013338
 TK LAI Enterprise	50522	54678	360	72	1	12 Jalan Batu Kawa, Kuching, 93250	+60168901319
@@ -576,9 +576,9 @@ Scgarage Spray	23836	29389	150	71	0	Lorong Kim Shak, Kuching
 Taman Murni	27562	24876	64	71	0	Q502-2, Kuching, 93250	
 Teck Kong Car-Air Cond Service	59176	55006	24	71	0	Jalan Batu Kawa, Kuching, 93250	
 Zhung Tyres And Batteries Trading Company	59841	4965	150	71	1	Jalan Matang, Kuching, 93050	+601125181786
-boon fung auto air cond & electrical service	22391	61850	150	71	1	jalan tondong, Jalan Batu Kawa, Kuching, 93250	+60168952899
+boon fung auto air cond & electrical service	22391	61850	150	71	0	jalan tondong, Jalan Batu Kawa, Kuching, 93250	+60168952899
 Advance Synergy Realty	61696	6077	243	70	1	synergy square, Jalan Matang, Kuching, 93050	+60138331879
-Aiman Raihan Iphone's	59306	8760	53	70	1	3 Jalan Matang, Kuching, 93050	+601119377011
+Aiman Raihan Iphone's	59306	8760	53	70	0	3 Jalan Matang, Kuching, 93050	+601119377011
 Ashraf Coach Memandu	33559	3999	296	70	1	Lot 230, block 5, MLD, batu 7, Kuching, 93050	+60137024377
 BIG Pharmacy Batu Kawa	62532	55573	181	70	1	Lot 54, 55, 56, 57, Jalan Batu Kawa Pusat Komersial Emart Batu Kawa, Kuching, 93250	+60143040938
 C.J.Car Air Conditioning Company	46279	6614	72	70	1	Sublot 5, Survey Lot 3081, Phase 4, Lot 926, Block 5, MLD, Jalan Matang, Kuching, 93050	+60145815677
@@ -592,12 +592,12 @@ LEE LING Matang - Taman Yen Yen,Tmn Lee Ling,Tmn Sri Perkasa,Tmn Sri Matang	6088
 Matang Sport Centre	20314	5811	42	70	0	Q309, Kuching, 93050	
 Melody World Music	54704	47635	457	70	1	Level 2-13, Hock Lee Centre, Jalan Datuk Abang Abdul Rahim, Kuching, 93450	+6082627113
 PRC Garden	32056	12561	77	70	0	Lot 473 PH, Jalan MATANG, Kuching, 93050	
-Petra Vistana Matang	22835	51252	485	70	1	81 Lorong Moyan 4F1, Kuching, 93250	+601168681855
+Petra Vistana Matang	22835	51252	485	70	0	81 Lorong Moyan 4F1, Kuching, 93250	+601168681855
 Petronas Station Datuk Stephen Yong Link	59022	63448	41	70	1	217 Jalan Stephen Yong Link, Kuching, 93250	
 Surau Al-Ansar	60734	8777	36	70	1	Lor Taman Yen Yen 2A4, Kuching, 93050	
 Taman Sri Matang	30009	24026	199	70	0	15c Lorong 1B, Kuching, 93250	
 Taman Sri Matang	59460	17690	199	70	0	15c Lorong 1B, Kuching, 93250	
-Taska Di Rumah Cilik Kreatif 2	36738	4279	84	70	1	Taman samarindah samarahan, Kota Samarahan	+601114061528
+Taska Di Rumah Cilik Kreatif 2	36738	4279	84	70	0	Taman samarindah samarahan, Kota Samarahan	+601114061528
 Thai Soon Hang Sdn Bhd - KCH	35771	24362	71	70	1	4 Lorong 1, Kuching, 93250	+6082410599
 Victoria Motors	65513	65172	61	70	1	72B, Q420, Jln Stephen Yong, Kuching, 93250	+60146845478
 Vill Ice Cream	23125	20828	167	70	1	Lot 999, Lorong 7A2, Demak Laut Industrial Park, Kuching, 93050	+6082433717

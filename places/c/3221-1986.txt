@@ -214,7 +214,7 @@ Restoran Sup Utara	8601	55123	16	80	1	Jalan Kompleks Sukan, Kuala Nerus, 21300	+
 Stadium Gong Badak	5455	54916	277	80	1	Gong Badak, Kuala Nerus	+60109159960
 Surau Kg Pak Tijah	1888	45399	2	80	1	Kuala Nerus	
 Terengganu T-Shirt Printing	17601	52762	463	80	1	TERENGGANU T-SHIRT PRINTING\nJALAN TELUK KETAPANG,\nTAMAN PERUMAHAN TELAGA DAING, 21300, Kuala Nerus	+60139739306
-Fotostat 5 Sen Kuala Nerus	11064	52120	45	79	1	PT 2248 C, Jln Lapangan Terbang, Kg Duyung, Taman Chonang Jaya Seberang Takir, 21300 Kuala Terengganu, Terengganu, Kuala Nerus	+601117507872
+Fotostat 5 Sen Kuala Nerus	11064	52120	45	79	0	PT 2248 C, Jln Lapangan Terbang, Kg Duyung, Taman Chonang Jaya Seberang Takir, 21300 Kuala Terengganu, Terengganu, Kuala Nerus	+601117507872
 Kampung Telaga Batin	9733	44870	314	79	0	Lapangan Terbang Sultan Mahmud, Jalan Lapangan Terbang, Kuala Nerus, 21300	
 Kg Teluk Ketapang Seberang Takir	13784	53296	64	79	0	Kuala Nerus	
 Kg Teluk Ketapang Seberang Takir	13016	51099	64	79	0	Kuala Nerus	
@@ -227,11 +227,11 @@ Taman Desa YT Sdn Bhd	1154	52407	64	79	0	Kuala Nerus	+60126988243
 Warung Bidara Pok Man ICT	6391	39846	2	79	0	Jln Pantai Puteri, Kuala Nerus, 21300	
 Warung Mee Kari Samudera	6564	32583	28	79	0	Jln Pantai, Kuala Nerus, 21300	
 Bella Homestay	7691	35045	70	78	1	Jln Tok Jembal, Kuala Nerus, 21300	+60164219676
-EC Auto & Aircond Service	15877	65347	143	78	1	Lot 6865, Jln Bkt. Tok Beng, Kuala Nerus, 21300	+60146063063
-Kafe Kuca Gula	2042	44016	28	78	1	1238h, Jln Tok Jembal, Kuala Nerus, 21300	+601121618556
+EC Auto & Aircond Service	15877	65347	143	78	0	Lot 6865, Jln Bkt. Tok Beng, Kuala Nerus, 21300	+60146063063
+Kafe Kuca Gula	2042	44016	28	78	0	1238h, Jln Tok Jembal, Kuala Nerus, 21300	+601121618556
 Kedai Aluminium Termurah Terengganu	756	37440	683	78	1	Lot 11340 Jalan Kubang Badak, Kampung Tok Jembal, Kuala Nerus, 21300	+60145148383
 Klinik Haiwan KT	1791	53220	282	78	1	Satu Barisan dengan Pusat Dialisis Islah, PT 30862, Jalan Lapangan Terbang, Kuala Nerus, 21300	+60193219261
-Nasi Dagang D'Tapang	22101	57742	121	78	1	Jalan Teluk Ketapang, Kuala Nerus, 21300	+60199242319
+Nasi Dagang D'Tapang	22101	57742	121	78	0	Jalan Teluk Ketapang, Kuala Nerus, 21300	+60199242319
 Tasik Stadium Gong Badak	4397	55916	416	78	1	Kuala Nerus, 21300	
 Al Petra	495	54964	75	77	0	Wisma Khaleeda, Kuala Terengganu, 21300	
 Baan 133 Seafood	20189	60131	3	77	0	682, Jalan Fikri, Kuala Terengganu, 21300	
@@ -285,7 +285,7 @@ Taska Nuha Aufa	614	33173	106	74	1	18732 taman cenderawasih, Kuala Nerus, 21300	
 Cuckoo Mydin Mall Gong Badak	204	64615	124	73	0	LOT FP 12,TINGKAT 1 MYDIN MALL GONG BADAK KAMPUNG, Jalan Gong Pak Damat, Kuala Nerus, 21200	+60107680302
 D'Duyung Seafood	13528	55657	95	73	1	Jalan Tengku Ampuan Bariah, Kuala Nerus, 21300	+60182674237
 D'Takir Homestay 2	20263	58135	70	73	1	57, Jalan Rumah Murah, Kuala Nerus, 21300	+60179786092
-Ecig Steseng Gong Badak	9307	54529	286	73	1	LOT 14058A KG GONG CHONANG, Kuala Nerus, 21300	+60137722318
+Ecig Steseng Gong Badak	9307	54529	286	73	0	LOT 14058A KG GONG CHONANG, Kuala Nerus, 21300	+60137722318
 Homestay Murah Terengganu Linda	807	29915	1	73	1	Lot 53138, \nTaman Sri Putra 2,\n Kampung Tok Jembal Kubang Badak, Kuala Nerus, 21300	+60139120852
 Laman Estuary Homestay	5421	40786	70	73	1	Lot 30438, Kuala Nerus, 21300	+60139996959
 RS Auto Tech	13288	55659	6	73	0	Bengkel kereta - RS AUTO TECH, 8503-D, Jalan Lapangan Terbang, Kampung Duyung, Kuala Nerus, 21300	+60139480071
@@ -300,10 +300,10 @@ Sani Cafe	12623	40380	16	72	1	Jalan Pantai Airport, Kuala Nerus, 21300	+60199854
 Bollok Burger	13414	55549	28	71	1	13871, Jalan Tengku Ampuan Bariah, Kuala Nerus, 21300	+60179511533
 HappyHome Kuala Terengganu	85	63532	360	71	1	Jln Austin 3, Kuala Nerus, 21300	+6096662809
 Ikan Celup Tepung Teluk Ketapang	12828	40604	95	71	1	Jalan Ketapang Pantai, Kuala Nerus, 21300	+60162865720
-Majlis Sukan Pok Tijoh	2019	45418	98	71	1	Kuala Nerus	
+Majlis Sukan Pok Tijoh	2019	45418	98	71	0	Kuala Nerus	
 Rafana Cafe	1723	53498	16	71	1	Jalan Lapangan Terbang, Kuala Nerus, 21300	+60179247502
 Taman Sri Nerus	4460	58739	64	71	0	Jalan Tengku Omar, Kuala Nerus, 21300	
-Cucu Mat Tasek	12356	55703	95	70	1	1717, Kampung Bukit Kubang Jambu, Kuala Terengganu, Cabang Tiga, 20050	+60169412345
+Cucu Mat Tasek	12356	55703	95	70	0	1717, Kampung Bukit Kubang Jambu, Kuala Terengganu, Cabang Tiga, 20050	+60169412345
 Fizmie Bakery	9807	50560	68	70	1	21300, Taman Pinggiran Airport, Tingkat Bawah GM24305, Kuala Nerus	+6096621935
 Jajja Chinta Hair Care	375	63097	224	70	1	Gong badan, 35410 GROUND FLOOR JALAN DATARAN AUSTIN, Kuala Nerus, 21300	+60192929800
 KZ Travel Car Rental - TGG Airport	7281	46337	107	70	1	11 Jalan Sultan Mahmud, Kuala Terengganu, 20000	+60199833103

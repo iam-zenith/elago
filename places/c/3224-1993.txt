@@ -367,7 +367,7 @@ Bundle House	44202	49822	289	79	1	944-A Jalan Teluk Lipat, Kampung Teluk Lipat, 
 Daebak Chickeng Dungun	45192	55563	2	79	1	PT15816, Tingkat Bawah, Jalan Sura Gate, Kuala Dungun, 23000	+601129492990
 Farmasi LauTan Dungun	44976	53587	181	79	0	Lot 9976, Sura Gate Business Center, Kuala Dungun, 23000	
 Medan Selera No 8	43104	51884	28	79	1	Unnamed Road, Kuala Dungun, 23000	+60163056993
-Restaurant Wee	41181	14211	11	79	1	Jalan Kuala, Kuala Dungun	+60169337993
+Restaurant Wee	41181	14211	11	79	0	Jalan Kuala, Kuala Dungun	+60169337993
 Ria Mart - Dungun	32358	34188	135	79	1	No.25-28, Block C, Kompleks Perniagaan Sura Gate, 23000	+6098455988
 Route 132 Dungun WA Tyre & Service	26947	51008	150	79	1	PT18636 & PT 18637, G-Floor, Taman Darul Iman Utama, Kuala Dungun	+60169229384
 Surau Haji Wan Ahmad Bukit Chatak II	34605	46993	90	79	0	8 Jalan Nibong Stesen, Kuala Dungun, 23000	
@@ -381,8 +381,8 @@ D'Gate Barbershop	42916	53345	110	78	1	48, Jalan Haji Zainal Abidin, Kuala Dungu
 D'nung Beach Villa	44913	51669	22	78	1	47A Jalan Teluk Lipat, Kuala Dungun, 23000	+60123915056
 Gold Guard Tint Trading	46871	58134	87	78	1	LOT 7155, 1, Jalan Kenanga, Sura, 23000	+601161039103
 Homestay Seri Dungun	40908	44240	1	78	1	839, Jalan Ismail, Kg Molek, Kuala Dungun, 23000	+60179500506
-Juru Lekor	31812	25187	13	78	1	No 206, Kuala Dungun, 23000	+60107184042
-Kampung Padang Jambu,Dungun Terengganu	35203	42195	77	78	1	251 Lorong 3, Kuala Dungun, 23000	+60148410234
+Juru Lekor	31812	25187	13	78	0	No 206, Kuala Dungun, 23000	+60107184042
+Kampung Padang Jambu,Dungun Terengganu	35203	42195	77	78	0	251 Lorong 3, Kuala Dungun, 23000	+60148410234
 Kampung Pak Sabah, Dungun	36938	54392	64	78	0	Kuala Dungun	
 Kedai Emas Ariffin	43952	53008	228	78	1	Lot 9999, Tingkat Bawah, Kompleks PerniagaSura Gate, Kuala Dungun, 23000	+6098422866
 Kg Nibong Stesen, Dungun, Terengganu	35543	40403	64	78	0	Kuala Dungun	
@@ -390,7 +390,7 @@ Klinik Pergigian Ehsan	43275	52586	35	78	0	Jalan Haji Zainal Abidin, Kuala Dungu
 Maryam Char Kuey Teow	48964	29159	16	78	1	JALAN RAJAWALI, Kuala Dungun, 23050	+60139936217
 NB and Sabira Trading	40362	54847	68	78	1	8B, Tingkat Bawah Bangunan Maidam, Jalan Baru Pak Sabah, Kuala Dungun, 23000	+601143975240
 One Hundred Capital Sdn Bhd	41830	55941	355	78	1	LOT 3683 1ST FLOOR, Jalan Paka, Kuala Dungun, 23000	+60109242240
-Pasar Malam Sura Gate	36892	48993	196	78	1	Kuala Dungun	
+Pasar Malam Sura Gate	36892	48993	196	78	0	Kuala Dungun	
 Pasar Malam Sura Gate	41761	49802	196	78	1	Kuala Dungun	
 SK Balai Besar, Dungun	37785	55394	40	78	1	Sekolah Kebangsaan Balai Besar, Sura, 23000	+6098453424
 Sekolah Rendah Agama Bersepadu Zainal Abidin	32330	59462	51	78	0	Lorong Gelam, Jln Gong Pasir, Kuala Dungun, 23000	+60199323416
@@ -479,7 +479,7 @@ Taman Sura Tengah,Dungun	49920	63718	64	76	0	Sura
 Tayar terpakai sg.buaya dungun	42615	38955	233	76	1	Jalan Sungai Buaya, Kuala Dungun, 23000	+60148322872
 Tealive Jalan Sura Gate	45067	53744	147	76	0	Lot 10012, Tingkat Bawah (Ground, 23000, Jalan Sura Gate, Kuala Dungun	
 Tenggol Island Resort	44987	48647	1	76	1	939 Jalan Yahya Ahmad, Kuala Dungun, 23000	+6098484862
-Vecera Ceramics Dungun Sdn Bhd	34599	51642	71	76	1	Lot 8018, Batu 50, Jalan Paka, 23000 Dungun, Terengganu, Kuala Dungun	+60179895131
+Vecera Ceramics Dungun Sdn Bhd	34599	51642	71	76	0	Lot 8018, Batu 50, Jalan Paka, 23000 Dungun, Terengganu, Kuala Dungun	+60179895131
 Ayam 360 Dungun	36687	47268	152	75	1	Jalan Nibong Stesen, Kuala Dungun, 23000	+60145381120
 Azie Cafe	40965	55235	2	75	1	L51, Jalan Pak Sabah, Kuala Dungun, 23000	+60139804584
 Casa Tanjung Jara	52474	24301	17	75	1	2212, Jalan Pantai Teluk Bidara, Kuala Dungun, 23050	+60198451355
@@ -490,19 +490,19 @@ Kg. Molek	41090	44850	307	75	0	Jalan Bacik, Kuala Dungun, 23000
 Kompleks Lkim Dungun	49191	37220	133	75	0	Jalan Pasar, Kuala Dungun, 23000	
 Masjid Tengku Ampuan Intan	39355	47691	36	75	1	Kuala Dungun	
 Oceean Barbershop	27607	31864	110	75	1	No 3, Lot 70735, Nur Hidayah 4, Taman, Jalan Pelandang, Kuala Dungun, 23000	+60136546797
-Pasar Minggu Seberang Pintasan	51086	31308	196	75	1	Kuala Dungun	
+Pasar Minggu Seberang Pintasan	51086	31308	196	75	0	Kuala Dungun	
 Pejabat Maidam Daerah Dungun	40647	54855	133	75	1	3658 Jalan Baru Pak Sabah, Kuala Dungun, 23000	+6098452810
 Pusat Dialisis Dungun	44327	55204	381	75	1	Lot PT 15838 & 15839, Mukim, Kuala Dungun, 23000	+60193911136
 Pusat Integrasi Klien AADK	46899	41793	133	75	1	JKR 140, Jalan Yahya Ahmad, Kuala Dungun, 23000	+6098423162
 Putera Duyong Medan Ikan Bakar Kuala Dungun	50210	36899	2	75	0	Kuala Dungun	
 Smk Seri Paka	35919	18884	50	75	1	Kuala Dungun	
-Stor Tnb Dungun	38167	41970	232	75	1	Depan SMASID, Kuala Dungun	
+Stor Tnb Dungun	38167	41970	232	75	0	Depan SMASID, Kuala Dungun	
 TM Point Dungun	45135	45123	249	75	0	Jalan Yahya Ahmad, Kuala Dungun, 23000	
 Zulaikha Umairah Collection	39640	54390	310	75	1	Lot3596, Jalan Baru Pak Sabah, Kuala Dungun, 23000	+60148345425
 邢九二咖啡廳	48184	38761	10	75	1	154 Jalan Tambun, Kuala Dungun, 23000	+60109065915
 ABI DesiGN	53139	30912	463	74	1	Lot 4417-B KAMPUNG CACAR ,JALAN BESAR PAKA, Kuala Dungun, 23100	+6098278717
-Double AA Tyre Auto Service	37836	65468	104	74	1	4497, Jalan Gong Pasir - Balai Besar, Sura, 23000	+60145007728
-Eja's Pesona Boutique (	39275	45876	310	74	1	NO2 GERAI MPD,jalan sekolah pusat, Kuala Dungun, 23000	+60139623593
+Double AA Tyre Auto Service	37836	65468	104	74	0	4497, Jalan Gong Pasir - Balai Besar, Sura, 23000	+60145007728
+Eja's Pesona Boutique (	39275	45876	310	74	0	NO2 GERAI MPD,jalan sekolah pusat, Kuala Dungun, 23000	+60139623593
 FBS Guesthouse Dungun - Seaview & Aircond	50363	64354	70	74	1	Lot 13189, Jalan Pantai Sura, Kampung Sura Tengah, Dungun, 23000	+60189011193
 G9000 Mobile Accessories	42092	61993	105	74	0	LOT PT 18072, Pusat Perniagaan Sura Gate, 23000	+60189004390
 Kedai Djariz	36960	57845	2	74	1	Lorong Surau, 23000	+60139516486
@@ -515,13 +515,13 @@ Petronas	37074	59519	41	74	1	Sura
 Surau Ustaz Omar Shukri, Dungun	35498	21657	36	74	0	Jalan Ustaz Omar Shukri, 23000 Dungun, Terengganu, Kuala Dungun	
 TMG Mart Dungun	44344	54080	13	74	1	Unnamed Road, Kuala Dungun, 23000	+6095679888
 Allvision Dungun	40038	54151	327	73	1	PT 11776 tingkat bawah, Jalan Baru Pak Sabah, Kuala Dungun, 23000	+60174868085
-Anjung Sri Pengantin	37847	48755	412	73	1	875 kampung alur tembesu\n, Kuala Dungun, 23000	+60179249614
+Anjung Sri Pengantin	37847	48755	412	73	0	875 kampung alur tembesu\n, Kuala Dungun, 23000	+60179249614
 Balai Bomba dan Penyelamat Dungun	47615	38497	326	73	0	Jalan Sungai Penaga, Kuala Dungun, 23000	+6098484444
 Bukit Tebuk Tunnel	30867	40394	64	73	0	Kuala Dungun	
 Denza Sport	45932	43672	239	73	1	42, Jalan Besar, Kuala Dungun, 23000	+60199755560
 Heng M Brothers Kitchen	48714	38892	74	73	0	157-1 Jalan Tambun, Kuala Dungun, 23000	
 Kampung Batu Putih Pulau Serai	20127	27523	64	73	0	Kuala Dungun	
-Kedai tayar dungun	25719	35517	383	73	1	KEDAI TAYAR & SERVIS LOT 2988-3 JALAN BESAR PULAU SERAI,KAMPUNG PULAU SERAI, Kuala Dungun	+60143990048
+Kedai tayar dungun	25719	35517	383	73	0	KEDAI TAYAR & SERVIS LOT 2988-3 JALAN BESAR PULAU SERAI,KAMPUNG PULAU SERAI, Kuala Dungun	+60143990048
 Kg Pak Sabah, Dungun	36966	55332	64	73	0	Kuala Dungun	
 Kg Sungai Udang Dungun Terengganu	44561	40590	64	73	0	kg sungai udang, Kuala Dungun	
 Klinik Raihana	44816	53881	34	73	0	Lot pt 18092 ,kplk perniagaan sura gate, Kuala Dungun, 23000	
@@ -546,7 +546,7 @@ JPKK ALOR Tempoyak	25287	30814	30	72	0	Jalan Alor Tempoyak, Sura
 Kedai Emas Kamarulhadi	44310	53842	28	72	1	No 18081 Pusat Niaga Sura Gate, Kuala Dungun, 23000	+6098422864
 Kedai Makan Sri Jetty	47553	54806	2	72	1	Hadapan Imtiaz, No. 3, Gerai Pantai Teluk Lipat, Jalan Teluk Lipat, Kuala Dungun, 23000	+60129895396
 Kg Pak Sabah, Dungun	35276	54055	64	72	0	Kuala Dungun	
-Padang Bola Kampung Che Lijah	21549	50394	129	72	1	Jalan Bukit Besi - Dungun, Kuala Dungun, 23000	+60134501330
+Padang Bola Kampung Che Lijah	21549	50394	129	72	0	Jalan Bukit Besi - Dungun, Kuala Dungun, 23000	+60134501330
 Pattaya One	41438	59133	2	72	0	14A, Batu 48, Sura, 23000	
 Pejabat Penerangan Daerah Dungun	43798	46907	133	72	1	Jalan Mustaffa, Kuala Dungun, 23000	+6098481472
 PreciousZania Kindergarten	41477	59831	106	72	1	Tadika Preciouszania,184-C Jalan Intan,  23000 Dungun, Terengganu, Sura	+60186650205
@@ -558,7 +558,7 @@ Taska Permata Keluarga	44054	65336	50	72	1	116, Jalan Paka, Sura, 23000	+6098444
 49 Homestay	44225	42963	69	71	1	156, Jalan Panglima, Kuala Dungun, 23000	+60196544549
 AGC By IkaFendy	33513	61597	152	71	0	pt 7324 blok kedai taman rakyat jaya, Sura, 23000	+60145407343
 Bukit Tebok	30463	40527	64	71	0	Dungun	
-Chong Tee Trading Sdn. Bhd	26680	34827	321	71	1	Lot PT 10912, Kawasan Perindustrial, Kuala Dungun, 23000	+60129873279
+Chong Tee Trading Sdn. Bhd	26680	34827	321	71	0	Lot PT 10912, Kawasan Perindustrial, Kuala Dungun, 23000	+60129873279
 Coway Terengganu	44413	48383	92	71	1	Mesra Mall, Jalan Kemaman-Dungun, Daerah Kemaman, 24200 Kemasik, Terengganu, Kuala Dungun	+60164762614
 East Coast Computer Service	45090	48666	144	71	1	Address K-938, Jalan Teluk Lipat, 23000, Dungun, Terengganu View All 2 Branches, Kuala Dungun	+6098422560
 Kampung Seberang Pintasan	52901	33239	64	71	0	Kuala Dungun	
@@ -582,7 +582,7 @@ Maz Clear Spa & CAR Detailing	40578	53148	23	70	1	LOT 70662 Lorong 1,Jalan Alor 
 Nasi Beriani Damsyiq	45015	45824	2	70	1	KEDAI NASI KUKUS AYAM SAMBALADO SEBELAH BANK RAKYAT DUNGUN JLN YAHYA AHMAD 23000 DUNGUN TERENGGANU, Kuala Dungun	+60189084252
 Pasar Malam hari Isnin Dungun	44043	65346	16	70	1	Sura	
 Pusat Dialisis MAIDAM	40283	54783	159	70	1	Jalan Baru Pak Sabah, Kuala Dungun, 23000	+6098422350
-Riverbank Dungun Guesthouse & Cafe	39611	29729	89	70	1	A'KING JETTY , JALAN RAJAWALI,kuala dungun, 23000	+60172952590
+Riverbank Dungun Guesthouse & Cafe	39611	29729	89	70	0	A'KING JETTY , JALAN RAJAWALI,kuala dungun, 23000	+60172952590
 Surau Teluk Lipat, Dungun	46478	49655	36	70	1	Kuala Dungun	
 T&W Hardware Enterprise	48685	37999	71	70	1	K-61, Jalan Lim Teck Wan, Kuala Dungun, 23000	+60108995215
 Taska Suraya Intelek II	40379	47477	106	70	1	Lot 8102, 1, Jalan Merbuk, Kuala Dungun, 23000	+60139480551

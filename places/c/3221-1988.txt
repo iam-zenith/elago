@@ -218,7 +218,7 @@ Faez Manang Tyre & Auto One	5672	43551	104	79	1	pt16989 B batu 10 Kampung Padang
 Homestay Taman Mas, Bukit Payong	750	20241	70	79	1	No 88, Lot 5204, Jalan Taman Mas, Bukit Payong, Bukit Payung, 21400	+60198841577
 Kampung Che Jah,Marang	4261	57326	64	79	0	Alur Limbat	
 Kampung Wakaf Pakya Bukit Payung	13602	4581	64	79	0	Gelugur Kedai	
-Kg Surau Haji Yaacob,bkt payong marang (Terengganu)	18539	27498	127	79	1	Bukit Payung	
+Kg Surau Haji Yaacob,bkt payong marang (Terengganu)	18539	27498	127	79	0	Bukit Payung	
 Kg Tok Rimau	32016	21502	64	79	0	Kg Tok Rimau, Pengadang Buluh	
 Kompleks Ibu Tunggal Yayasan Pembangunan Keluarga Terengganu, Chendering	54323	315	133	79	0	Chendering, Rusila, 21080	
 Padang Bola Batu 10	6979	38298	458	0	0	10 Jalan Padang Golf, Kuala Kubu Baru, 44000	
@@ -234,14 +234,14 @@ Masjid Kristal Kuala Terengganu	30549	13998	36	78	1	Pulau Wan Man, Kuala Nerus, 
 MiMi Beauty Hair Salon	3936	24036	224	78	1	NO 4829 B KAMPUNG WAKAF DUA BUKIT PAYONG MARANG, Bukit Payung, 21400	+601169785899
 Warung Natasya Boss	27847	9446	16	78	1	Lot 1543, Pengadang Buluh, 21070	+60109210416
 7-Eleven	5376	25513	31	77	0	Bukit Payong, Marang, 21030	
-APIT Network	20992	11807	380	77	1	lot 927D, Pengadang Buluh, 21070	+601119468562
+APIT Network	20992	11807	380	77	0	lot 927D, Pengadang Buluh, 21070	+601119468562
 Abimo Hardware	1968	18474	71	77	0	Jalan Jabor - Al Muktafi Billah Shah, Bukit Payung, 21400	
 Akubig Venture	176	5682	241	77	1	Lot 109, Jln Kuala Berang, Kepong, 20400	+60178668322
 Bateriku.com	7765	34429	150	77	0	Lot 188B, Bukit Payung, 21400	
 Che Wan Tukang Motor	5865	42376	134	77	0	Jalan Kuala Berang, Bukit Payong, 21220	
 Chendering Inn	61047	279	83	77	0	Kampung Chendering, Kuala Terengganu, 21080	
 Dapo Station 266	1189	4008	16	77	0	Lot 970 Jalan Haji Kadir Kg Padang Midin, Bukit Payong, 20050	
-Drawa Senikayu	23682	14279	225	77	1	2204 A Kampung titian rawa kedai buluh, Pengadang Buluh, 21070	+60105750358
+Drawa Senikayu	23682	14279	225	77	0	2204 A Kampung titian rawa kedai buluh, Pengadang Buluh, 21070	+60105750358
 Gimnasium Gimnastik Bukit Payung	14449	30573	49	77	0	Majlis Sukan Negeri Lot 14283-A, Dewan Gimnasium, Jalan Undang, Kpg Mak Kemas, Bukit Payung, 21070	
 Hard Snip	37262	3967	111	77	0	1145-D Kampung Bukit Chendering, Kuala Terengganu, 21080	
 Hot Burger Pasaraya Seri Intan	6229	26921	203	77	0	bukit payong, Kuala Terengganu, 21400	
@@ -284,8 +284,8 @@ warung non tok dir	21913	4306	16	77	0	223, kuala terengganu, 21070
 Balai Polis Cendering Marang Terengganu	61713	446	48	76	1	Rusila	+6096174222
 Berek Balai Polis Chendering	61821	911	48	76	0	Rusila	
 Caltex Bukit Payong	6138	26370	41	76	0	Bukit Payung, 21400	+6096192349
-Jenk5 Motor	63698	22791	268	76	1	Jalan Taman Medan Jaya, Rusila, 21080	+601117871061
-Selera Kaki Lima	9534	19542	2	76	1	Lot 14412, Kampung Surau Haji Mat Zin, Bukit Payong, Bukit Payung, 21600	+601151697448
+Jenk5 Motor	63698	22791	268	76	0	Jalan Taman Medan Jaya, Rusila, 21080	+601117871061
+Selera Kaki Lima	9534	19542	2	76	0	Lot 14412, Kampung Surau Haji Mat Zin, Bukit Payong, Bukit Payung, 21600	+601151697448
 Tasnim Boutique	64876	21879	310	76	0	684-A Ru Rendang, Rusila, 21600	
 Annur Homestay	24831	1795	70	75	1	Lot 8356, Lorong Kemunting, Pengadang Buluh, 21070	+60145435942
 Daruliman Printing	9711	28975	222	75	1	4B, Kedai MDM, Bukit Payong, Bukit Payung, 21400	+60177715836
@@ -304,13 +304,13 @@ Taman Bukit Payung Utama	4846	26984	64	75	0	Bukit Payung
 Warung One Thai	63556	6429	16	75	0	Jalan Kuala Terengganu - Dungun, Kuala, Rusila, 21600	
 5399 kampung surau haji daud	35361	14692	36	74	1	5399 Jalan Penghulu Ismail, Kampung Surau Haji Daud, Pengadang Buluh, 21070	+60175760540
 Farmasi Desa Kedai Buloh	27528	9580	181	74	1	T100, Pengadang Buluh, 21070	+6096195226
-Fresco Cafe	14153	31430	28	74	1	Jalan Kampung Surau Haji Yaakob Kampung Mak Kemas Bukit Payong, Bukit Payung, 21400	+60197957295
-Hamra Marketing Hardware	62310	36868	71	74	1	Lot 1874, Kg. Rhu Rendang, Jln Bkt Kor, Marang, 21600	+60139798494
+Fresco Cafe	14153	31430	28	74	0	Jalan Kampung Surau Haji Yaakob Kampung Mak Kemas Bukit Payong, Bukit Payung, 21400	+60197957295
+Hamra Marketing Hardware	62310	36868	71	74	0	Lot 1874, Kg. Rhu Rendang, Jln Bkt Kor, Marang, 21600	+60139798494
 Kampung Surau Haji Mat Zin	6838	19121	36	74	1	Bukit Payung	
 Kampung Surau Panjang	31834	7503	36	74	1	Pengadang Buluh	
 Kedai Komputer Bukit Payong Sifu Tech	5871	26083	259	74	1	LOT 28-L, JLN KUALA BERANG PEKAN, Bukit Payung, 21400	+6096193045
 Masjid Kg Sena Rendang	16873	12996	36	74	1	Pengadang Buluh, 21400	
-Sikmokseriya Performance PART and Halfcut	1535	24194	87	74	1	Lot 825, Bukit Payung	+60189002947
+Sikmokseriya Performance PART and Halfcut	1535	24194	87	74	0	Lot 825, Bukit Payung	+60189002947
 Simpang 3 Kg Surau Panjang	27533	9333	36	74	1	21070, Pengadang Buluh	+60109210416
 Smk Padang Midin	3095	160	50	74	1	Jalan Kuala Berang, Kampung Gong Kiat, Kepong, 21070	
 Batu 9 Bukit Payong	8641	32514	64	73	0	Lebuhraya Pantai Timur - Fasa Ii, Bukit Payung	
@@ -336,7 +336,7 @@ Lereka Bina	3168	23682	301	72	1	NO. 7A, LOT 38, BANGUNAN MDM, Bukit Payung, 2140
 Masjid Kg Paya Resak	7918	4649	36	72	1	Kepong	
 Restoran Maidah Bt Payong	8374	29726	2	72	1	9, Jln Kuala Berang, Bukit Payung, 21400	+60189057568
 Sk Wakaf Tapai	5222	47006	50	72	1	JALAN KUALA BERANG, Bukit Payung, 21040	+6096801244
-Warung Sempadan Padang Midin	24422	32149	2	72	1	Jalan padang midin, Pengadang Buluh, 21400	+60199991900
+Warung Sempadan Padang Midin	24422	32149	2	72	0	Jalan padang midin, Pengadang Buluh, 21400	+60199991900
 ZB Powder Coating	29837	18981	45	72	0	lot 6748-c kg tok dir pengadang buloh, Pengadang Buluh, 21070	+60102163416
 msauto aircond Terengganu	50380	128	143	72	1	4763 Terengganu Halal Park, Cenering, 21080	+60189150383
 Ams Maju Bina Enterprise	1325	3940	301	71	1	B65 Kg Padang Midin, Kepong, 21400	+60199559406
@@ -345,7 +345,7 @@ KG Surau Haji Daud	38257	13539	36	71	1	Kuala Terengganu
 Kg Undang	24672	31317	64	71	0	Pengadang Buluh	
 Kg. Kubang Panjang, Gong Kiat	13898	1165	64	71	0	Pengadang baru, Gelugur Kedai, 21400	
 Klinik Kesihatan Kg Laut	36704	631	34	71	1	Jalan Kampung Laut Kuala Terengganu, Pengadang Buluh, 21080	+6096694064
-Kuali Panas Chendering Kt	54886	388	2	71	1	1150 Jalan Mawar 7, Cenering, 21080	+60189083030
+Kuali Panas Chendering Kt	54886	388	2	71	0	1150 Jalan Mawar 7, Cenering, 21080	+60189083030
 Masjid Haji Muda Kg.Binjai Rendah, Marang	5222	47252	36	71	1	Bukit Payung	+601118721408
 RI Battery Service	8322	33386	87	71	1	LOT 206A KAMPUNG BATU 9, BUKIT PAYONG, Bukit Payung, 21400	+60199837203
 TM Sports Arena	62810	20455	277	71	0	Kompleks TM Medan Jaya Rusila, 21080	
@@ -357,7 +357,7 @@ Dewan Majlis Daerah Marang	5120	26648	387	70	1	Bukit Payung
 Istana Syarqiyyah	55019	7080	828	70	0	Cenering, 21080	+6096216000
 Ketam Lembut	7042	29420	55	70	1	LOT5772 LORONG ALAMANDA TMN AL AMIN BUKIT PAYUNG, 21400	+60169868430
 Kg Tok Pong	26999	14687	64	70	0	Pengadang Buluh	
-Mee Sup Brother Sentap	13892	31502	2	70	1	Lot 8219a Kampung mak kemas bukit payong, Bukit Payung, 21400	+601111248269
+Mee Sup Brother Sentap	13892	31502	2	70	0	Lot 8219a Kampung mak kemas bukit payong, Bukit Payung, 21400	+601111248269
 Rhu Renggeh, Marang, Terengganu - Bibah Songket	64682	11358	22	70	1	Lot 1040, Rusila, 21080	+6096171853
 Taman Macang Lada	6689	8858	64	70	0	Jln Taman Macang Lada, Bukit Payung, 21400	
 Tanah Perkuburan Islam Kg Atas Tol	25150	1052	307	70	0	1318, T101, Pengadang Buluh, 20050	

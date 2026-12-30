@@ -385,9 +385,9 @@ Ampangan Car Electrical Service, Seremban	14649	63283	150	78	1	6143-1, Gedung La
 Chan Soon Transport and Trading Headquarters	18505	53263	244	78	1	Lot 31894, Batu 3 1/2 Jalan Jelebu Pantai, Ampangan, 71770	+6067630910
 Char Kuey Teow Stadium Paroi	22345	63899	2	78	1	1142, Jalan Kedidi, Seremban, 70400	+60102424535
 FTY Restaurant	34082	64052	2	78	1	1366, Jalan Cengal Tiga, Lorong Cengal 3/1, Ampangan, 70400	+60166824295
-Golden Sai Home Care Centre	5153	48443	314	78	1	10 Jalan RK 4/22, Rasah, 70300	+60169009582
-LaPaROTI	6746	61843	68	78	1	Lot 8068, Batu 2, Jln Jelebu, Seremban, 70400	+60166094504
-Manja Garden Homestay & Catering	9517	62173	291	78	1	No 2121, Lorong 1/1, Kampung Bahagia Jiboi, Ampangan	+60136202121
+Golden Sai Home Care Centre	5153	48443	314	78	0	10 Jalan RK 4/22, Rasah, 70300	+60169009582
+LaPaROTI	6746	61843	68	78	0	Lot 8068, Batu 2, Jln Jelebu, Seremban, 70400	+60166094504
+Manja Garden Homestay & Catering	9517	62173	291	78	0	No 2121, Lorong 1/1, Kampung Bahagia Jiboi, Ampangan	+60136202121
 Medan Selera Sikamat	7452	48318	16	78	0	Persiaran Desa Rhu 2, Jalan Sikamat, Seremban, 70400	
 Mia mio popia	22681	64143	2	78	1	6, Jalan Paroi - Senawang, Seremban, 70400	+60176151104
 Pusat Perabot SS Farhan Enterprise	13362	55588	86	78	1	17, Jalan Kayu Manis 3, Ampangan, 70400	+60175273574
@@ -419,7 +419,7 @@ Corner Mik Doohan.	7845	65325	210	77	0	Jalan Kg Ismail 2, 70400 Seremban, Negeri
 D&D Homestay	4289	39588	93	77	0	No 56, Seremban, 70400	
 D'Buloh Cafe	18551	65486	28	77	0	3708, Taman Sri Landak, Taman Negeri Ampangan, Seremban, 70400	
 Dewan Arena Cahaya Mata Catering(DCMC)	10120	53268	16	77	0	Jalan ujung Pasir, Sikamat, 70400	
-Dewan Astana Zemi	25458	57568	113	77	1	No 57, Jalan Palma Jaya 3, Seremban	+60192842499
+Dewan Astana Zemi	25458	57568	113	77	0	No 57, Jalan Palma Jaya 3, Seremban	+60192842499
 Farmasi Suria	24461	60257	181	77	1	396, Persiaran Rajawali, Ampangan, 70400	+6066778668
 GHome Furniture	1336	65172	86	77	0	Betaria Business Centre, Seremban	+6067610699
 GYM PARADISE SEREMBAN	22539	62184	49	77	0	64 Persiaran S2 B2, Seremban 2, 70300	
@@ -554,7 +554,7 @@ BajuBarn - No.1 Full-Custom T-Shirt Printing in Malaysia	85	57783	463	73	1	1, 17
 Bukit Puyuh, Lenggeng	6809	54592	64	73	0	Ampangan	
 Butik Bychefiza Seremban	23887	43738	310	73	1	1438, Jalan Warisan Puteri A50, Taman Warisan Puteri, Precinct 9, Ampangan, 70400	+60133405479
 Dollah Corner	34611	61437	2	73	0	Taman Panchor Jaya Fasa 6, Ampangan	
-Hydrotherapy Medicspa Al Izdihar	32955	55852	224	73	1	1600, Jalan Semarak 43, Ampangan, 70400	+60163754628
+Hydrotherapy Medicspa Al Izdihar	32955	55852	224	73	0	1600, Jalan Semarak 43, Ampangan, 70400	+60163754628
 KH Pets & Aquarium	16264	50839	273	73	1	5 Lorong Warisan Puteri A2, Ampangan, 70400	+60184664479
 Kampung Tok Nenek Den, K K.	887	44537	64	73	0	Ampangan	
 Kedai Mee Kolok	24826	60582	44	73	0	Jalan Cenderawasih 1, Ampangan, 70400	
@@ -578,7 +578,7 @@ Desa Dato Klana	34195	16813	64	72	0	Pantai
 Joe Cheese Hotdog	22834	63743	2	72	1	Unnamed Road, Seremban, 70400	+601110105241
 Kompleks Komuniti Desa	31243	18553	232	72	0	Kompleks Komuniti Desa, Pantai, 71770	
 Langit Rimba	46660	4238	0	72	1	Lot 27/3159 Village Kolam Air, Mukim Pantai, Jln Jelebu, Seremban, 71770	+60199113057
-Lemang Daun Lerek Rimba	7850	59082	2	72	1	Jln Jelebu, Seremban, 70400	+60172121793
+Lemang Daun Lerek Rimba	7850	59082	2	72	0	Jln Jelebu, Seremban, 70400	+60172121793
 SM Vokasional Ampangan	12748	65136	63	72	1	SM Vokasional Ampangan, Jalan Ampangan, 70400 Ampangan, Ampangan, Seremban	+6067624981
 Surau Dato' Klana	8732	65180	36	72	1	Jalan Ampangan, Seremban, 70400	+6067043171
 Tadika Syukur Ikhlas	38070	64083	106	72	1	883, Jalan Cengal 25/1, Ampangan, 70400	+601116999699
@@ -594,14 +594,14 @@ Alimart Seremban	15127	63054	223	71	0	49 Jalan Kuala Pilah, Ampangan, 70400	+606
 Bt 7 Kg Pantai	33046	30824	22	71	0	Bt 7 Kg Pantai, 71770	
 Dewan Tuanku Aishah Rohani, Nswo, Jalan Raja Ali, Seremban	33808	58754	146	71	0	Jalan Raja Ali, Ampangan	
 Islamic Taman Ampangan	34024	63742	60	71	0	1364 Lorong Cengal 3/3, Ampangan, 70400	
-Jelita ostrich farm	29923	38024	101	71	1	Lot 1504, Batu 6,Mukim Pantai,Jalan Jelebu, Seremban, 70400	+60192120365
+Jelita ostrich farm	29923	38024	101	71	0	Lot 1504, Batu 6,Mukim Pantai,Jalan Jelebu, Seremban, 70400	+60192120365
 Rina Snow Wash	7685	49548	135	71	0	Jalan Desa Rhu, Ampangan	
 Rodong Barbershop	6593	65046	110	71	1	No. 31, Medan Selera Benteng, Seremban, 70400	+60129873478
 SJK (C) Kg. Baru Pantai	35021	18127	427	71	0	Sjk (c) Kg. Baru Pantai, Jalan Seremban-jelebu, 71770	+6067677960
 SK Pantai	32784	18235	22	71	1	No. 1, Jalan Jelebu, Pantai, 71770	+6067646863
 Sekolah Berprestasi Tinggi SKKGV	15757	61079	40	71	1	Ampangan	
 Sekolah Kebangsaan Pantai	33598	18573	40	71	1	Batu 8, Jalan Seremban-jelebu, Pantai, 71770	+6067646863
-Selina Beauty HairSalon	7833	45980	224	71	1	Jalan Sri Pulai 26, Seremban, 70400	+60198222367
+Selina Beauty HairSalon	7833	45980	224	71	0	Jalan Sri Pulai 26, Seremban, 70400	+60198222367
 Smart Reader Kids Taman Sri Pulai	5273	53223	106	71	1	No. 456, 1, Jalan Sri Pulai 26, Ampangan, 70400	+60126365118
 Stadium Paroi, Seremban, Negeri Sembilan	22880	64304	6	71	0	Seremban	
 Stadium Star Of Paroi	22494	63428	6	71	0	Seremban	
@@ -613,7 +613,7 @@ Balai Raya Taman Sri Telawi	36437	60464	27	70	0	4 Jalan Sri Mawar 2/4, Ampangan,
 Bandar Baru Senawang	29889	57879	64	70	0	Ampangan	+60196382757
 Bandar Warisan Puteri	16867	47520	243	70	1	Bandar Warisan Puteri, Jalan Sikamat, Ampangan, 70400	+6067638878
 Clinique Iman	20747	61596	188	70	1	6 Jalan Angsana 2, Seremban, 70400	+6066797907
-D Nuruls Hair and Beauty Salon	12811	45199	224	70	1	Apartment Seremban Putra Sikamat Jalan Sikamat Lama, Jalan Sikamat, Ampangan, 70400	+60149119639
+D Nuruls Hair and Beauty Salon	12811	45199	224	70	0	Apartment Seremban Putra Sikamat Jalan Sikamat Lama, Jalan Sikamat, Ampangan, 70400	+60149119639
 Dayang Zureen Kafe	12304	63660	2	70	1	Jalan Seremban-Kuala Pilah, 70400	+601162191838
 Deen Singgang Tomyam Seafood	10979	51887	95	70	0	Jalan Ujong Pasir, Ampangan, 70400	
 Kampung Baru Sungai Kepong	21003	60359	64	70	0	Seremban	

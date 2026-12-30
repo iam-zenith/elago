@@ -514,7 +514,7 @@ Poliklinik seri alam	51752	733	188	78	0	Jalan sena 2 taman rinting, Masai
 Popeye and Gym Fitness	36693	2056	49	78	1	Jalan Kempas 16, Masai, 81750	+60137673039
 Prima Dialysis Masai	63795	8418	381	78	1	NO 17, 19 & 19-01, Jalan Masai Utama 2, Taman Masai Utama, 81750 Masai, Joh	+6072541688
 Senibong Cove	23893	1714	6	78	0	No. 1 Persiaran Senibong, Senibong Cove, Masai, 81750	
-Teluk Jawa Aquaculture Trading	37416	13300	390	78	1	88, Kampung Teluk Jawa, Masai, 81750	+60167797797
+Teluk Jawa Aquaculture Trading	37416	13300	390	78	0	88, Kampung Teluk Jawa, Masai, 81750	+60167797797
 Tropicana Park	34212	308	27	78	0	Jln Kota, Masai, 81750	
 Wealight Food	33723	582	2	78	0	10, Taman, Jalan Kota 1/4, Masai, 81750	+6073824053
 YOL Motorwork	62265	7609	134	78	1	87 Jalan Masai Utama 2, 81750	+601136746393
@@ -579,7 +579,7 @@ Nasikandar Sham bistro	33479	2551	2	77	1	Johor Mart Kota Puteri, 1 Jalan Jelatan
 Nonies Corner	52360	99	16	77	0	Jalan Sena 2, Masai, 81750	
 Owl Coffee	65120	4708	28	77	0	No 8, Masai, 81750	+60127707724
 PMG clinic	50631	14431	634	77	0	BLOK A1, Persiaran Pantai, Masai, 81750	
-Pasar Malam Taman Rinting	51586	3852	196	77	1	Jalan Sena 12, Masai, 81750	
+Pasar Malam Taman Rinting	51586	3852	196	77	0	Jalan Sena 12, Masai, 81750	
 Pasar Pagi Taman Megah Ria	39441	4175	350	77	0	Taman Megah Ria, Masai, Johor Bahru, 81750	
 Persatuan Penjual Daging Babi Johor Seletan	61434	3655	778	77	0	No. 28 A Jalan Tanjong Taman Dato Penggawa Barat 81200 Johor Bahru Johor Johor Bahru Johor	+6072379329
 Petron Masai Utama	61326	8540	122	77	0	Jalan Masai Utama, Pasir Gudang, 81700	
@@ -591,7 +591,7 @@ Poliklinik Perdana 24 Jam	51450	405	634	77	1	7 Jalan Tembusu 1, Masai, 81750	+60
 Restoran Bara Ikan Bakar	10763	5966	2	77	0	13, Jalan Persiaran Senibong, Permas Jaya, Johor Bahru, 81750	+60164020350
 Restoran Ehsan Jaya	37433	4573	16	77	0	No. 2, Jalan Jelatang 15/1, Masai, 81750	
 Restoran N&Z	51359	2491	16	77	0	Taman Rinting, Masai, 81750	
-SICK SIDERS LABORATORY	47877	9383	239	77	1	57 Jalan Beringin, Taman Rinting, Masai, 81750	+60104393037
+SICK SIDERS LABORATORY	47877	9383	239	77	0	57 Jalan Beringin, Taman Rinting, Masai, 81750	+60104393037
 Samsi Cafe	57713	6756	3	77	0	Taman Rinting, Masai, 81750	
 Sds Bakery & Cafeteria	33024	1212	211	77	0	17 Jalan Kota 3, Masai, 81750	+6072779535
 Season Bakery Megah Ria	33660	528	68	77	0	Jalan Kota 1\u002F4, Taman Megah Ria, Masai, 81750	+6073824211
@@ -608,10 +608,10 @@ Teck Seng Building	65376	8371	71	77	0	Lot 3298-A, No. C-15, Masai, 81750	+607251
 The Tropiical Garden Villa Retreat	35640	7791	39	77	0	43 Jalan Presint 3/26, Masai, 81750	
 Toilet Tesco	49100	1804	589	77	0	Jalan Keruing, Masai, 81750	
 Tok Addy Garage	62174	7463	87	77	1	93, Jalan Masai Utama 2, 81750	+60127567670
-Tomodachi Cafe (ともだちカフェ)	59198	4844	28	77	1	82 Jalan Meranti 13, Masai, 81750	+60127588002
+Tomodachi Cafe (ともだちカフェ)	59198	4844	28	77	0	82 Jalan Meranti 13, Masai, 81750	+60127588002
 UV World Automobile SDN.BHD.	57474	1072	61	77	0	Lot PTD 166868, Masai, 81750	+6072552921
 Udders Ice Cream Malaysia	24354	4685	167	77	0	6 Pinggiran Senibong, Masai, 81750	+60376610088
-Warung Bamboo	51882	7937	74	77	1	19 Jalan Suria 1, Johor Bahru, 81100	+601124011374
+Warung Bamboo	51882	7937	74	77	0	19 Jalan Suria 1, Johor Bahru, 81100	+601124011374
 Warung Kak Yah Bakso	63732	3972	409	77	0	Jalan Sekolah, Masai, 81750	
 Warung Rumbia	61968	4965	28	77	0	Lot 8308, Masai, 81750	
 Xin Edu 心教育	34679	836	50	77	1	16 Jalan Kempas, Masai, 81750	+60123943028
@@ -721,7 +721,7 @@ Klinik OG TPTN	50642	9563	295	72	1	55 Jalan Sierra Perdana 2/7, Masai, 81750	+60
 Luna Harvest Kindergarten	32796	1586	106	72	1	Taman, Jln Kota 1/1, Masai, 81750	+601140601065
 Max Power Point Motor	33336	2604	45	72	1	Johor Mart Kota Puteri, 1 Jalan Jelatang 27, Masai, 81750	+60195499911
 One Mart hardware sdn bhd	37171	2364	71	72	1	39, Jalan Kempas 16, Masai, 81750	+60167718673
-Pasar Malam Mega Ria	38814	1154	252	72	1	Jalan cenderai 17, Masai	
+Pasar Malam Mega Ria	38814	1154	252	72	0	Jalan cenderai 17, Masai	
 Pekan Masai, Johor	61514	3359	64	72	0	Masai	
 School Of Music	33456	724	287	72	1	3 Jalan Kota 1/3, Masai, 81750	+60105663969
 Smart Reader Kids	57161	520	287	72	1	No. 37-01, Jalan Suria 3, Bandar Seri Alam, Masai, 81750	+60107609757
@@ -732,7 +732,7 @@ Yi Da Hardware	50488	13436	71	72	1	102 & 104, Jln Sierra Perdana 4/1, Masai, 817
 Angah kitchens	52935	10518	2	71	1	87 Jalan Sierra Perdana 2/1, Masai, 81750	+60197827277
 Bandar Masai, Johor	63613	4011	64	71	0	Masai	
 Coway Kota Masai | Masai	56393	450	12	71	1	Jalan Suria 3, Masai, 81750	+60176963283
-D'Ketapang Kitchen	45004	8933	28	71	1	18, Jalan Ketapang 16, Masai, 81750	+601139772597
+D'Ketapang Kitchen	45004	8933	28	71	0	18, Jalan Ketapang 16, Masai, 81750	+601139772597
 FOSH Engineering	51501	1820	45	71	1	87 Jalan Sena 1, Masai, 81750	+60127710956
 Green Home Management 一站式民宿管理	31419	1923	8	71	1	16 Jalan Kota 1/3, Masai, 81750	+601170195629
 Homestay DQ Pasir Gudang	55438	4847	70	71	1	47, Jalan Cendana 1, Masai, 81750	+60127657080
@@ -762,7 +762,7 @@ Legasi Selatan Sdn. Bhd.	49800	12734	233	70	0	143 Jalan Sierra Perdana 4, Masai,
 Masai	62515	3933	6	70	0	10, Jalan Terkukur, Masai, 81750	
 Masai Temple	64528	2900	90	70	1	137 Jalan Sekolah, Masai, 81750	
 Oxy Beauty Megah Ria	32659	1820	224	70	1	01 Jalan Kota 1, Masai, 81750	+601111882782
-Persatuan Kebajikan Mesra Megah Ria	41659	5508	98	70	1	1, Jalan Jelatang 36, Masai, 81750	+60127179633
+Persatuan Kebajikan Mesra Megah Ria	41659	5508	98	70	0	1, Jalan Jelatang 36, Masai, 81750	+60127179633
 Pusat Urutan Tradisional & Akupuntur Cahaya	62799	4997	391	70	1	No 11A, Jalan Pasar, Masai, 81750	+60137566667
 Rozel Permas	18011	229	86	70	1	G-66, G-68, G-70, G-72, Jalan Permas 15/1, Lebuhraya Johor Bahru - Pasir Gudang, Masai, 81750	+60162186759
 SSZ Engineering & Construction	62640	7821	301	70	1	69, Jalan Masai Utama 2, 81750	+60177600471

@@ -309,7 +309,7 @@ Selera Mee Celup Cik Sue	4272	36587	2	80	1	Pelagat, 22000	+601136693752
 Stesen Servis Mercutanda Sdn Bhd	46728	19063	41	80	1	Besut, 22200	
 Surau Pusu Tinggi	8288	9866	90	80	1	pusu tinggi jertih tre gganu, Jerteh, 22000	
 Taman An Nur	21662	56951	64	80	0	PT1176, Taman An Nur, Jerteh, 22000	
-Adirasa Theraphy Centre	40829	24299	74	79	1	500 kg pakwong, jertih trengganu\nPoskod 22000 (Pusat Terapi berdekatan Masjid Haji Abas,Kg Pak Wong, Kubang Bemban	+601115477190
+Adirasa Theraphy Centre	40829	24299	74	79	0	500 kg pakwong, jertih trengganu\nPoskod 22000 (Pusat Terapi berdekatan Masjid Haji Abas,Kg Pak Wong, Kubang Bemban	+601115477190
 De'eza Beauty Herbs	9961	40584	96	79	1	190-1 Jalan Tuan Hitam, Lubuk Kawah, 22000	+60199859669
 Jitu Enterprise	55211	7865	71	79	0	6, 84, Kampung Raja, 22200	+6096974425
 Kelas Bimbingan Amin	50932	14134	51	79	1	Jalan Sekolah Nasiruddin, Kampung Raja, 22200	+6096903201
@@ -319,14 +319,14 @@ Masjid Nyior Tujuh, Jerteh, Terengganu	26595	31150	232	79	1	Bukit Kenak
 Masjid Pekan Alor Lintah	38183	24333	36	79	0	Kubang Bemban	
 Nasken Coffee Jerteh	16082	37498	10	79	0	Jalan Jerteh-Kuala Besut, Kampung Gong Kemuntong, 22000 Jerteh, Terengganu, Malaysia	
 Rania Boutique and Gallery	10792	39984	25	79	1	Lot 247, Jalan Haji Jusoh, Lubuk Kawah, 22000	+60169840699
-Satay Cherang Meliling	8339	49054	16	79	1	Lot 476, Jalan Pasir Akar, Lubuk Kawah, 22000	+601116977716
+Satay Cherang Meliling	8339	49054	16	79	0	Lot 476, Jalan Pasir Akar, Lubuk Kawah, 22000	+601116977716
 Terminal Bas Jerteh	11207	40521	388	79	1	Lubuk Kawah	
 Ty Inap Homestay	60433	14771	70	79	1	T155, Kampung Raja, 22200	+60199554206
 Alik Hilir Garden, Seberang Jerteh	5552	36284	101	78	0	Jalan Sekolah, Jerteh, 22000	
-Fizi Barbershop	62099	53890	110	78	1	3030, Jalan Kerandang, Jerteh, 22020	+60179142331
+Fizi Barbershop	62099	53890	110	78	0	3030, Jalan Kerandang, Jerteh, 22020	+60179142331
 Great One Mobile Concept	10137	40511	53	78	1	279 Jalan Pasir Akar, Jerteh, 22000	+60199545755
 Homestay Deezu Kampung Raja	48930	16390	1	78	1	Lot 4799 Taman Desa Huda Jalan Balai Seni Ukir, Kubang Bemban, 22200	+60149527632
-Isma Cafe	32307	27876	28	78	1	lot 574 c jalan gong terap, Bukit Kenak, 22000	+60129290796
+Isma Cafe	32307	27876	28	78	0	lot 574 c jalan gong terap, Bukit Kenak, 22000	+60129290796
 J & T Express Jerteh	9364	40389	244	78	0	Jerteh	
 KG Kuala Kubang Jabi	11240	39876	64	78	0	kg kuala kubang, Jabi	
 Maxis Point Jerteh	10444	42109	6	78	0	LOT 331B JALAN DATO HJ ZAKARIA(SEBARIS BANK BSN JERTEH) JERTEH, 22000	+601152032333
@@ -355,7 +355,7 @@ Gee Spa N Beauty	37876	24960	23	77	0	lot 3650 taman d'kesuma, Jerteh, 22000
 Hospital Besut	44617	20866	275	77	0	Hospital besut, Kampong Raja, 22200	
 IKM BESUT	58583	20665	2	77	1	BT Tumboh, PT 5913,Taman Al Iman, Dalam, Kampung Raja, 22200	+6096957244
 Jey Burger Kukus	44925	48991	74	77	0	LOT 3312(D) Jalan Pak Wong, Jerteh, 22000	
-Kedai Serbaneka Hasanah	65200	25012	31	77	1	PT 6789 BANGUNAN KEDAI KG BATU TUMBUH Jerteh, Kampung Raja, 22200	+60143694664
+Kedai Serbaneka Hasanah	65200	25012	31	77	0	PT 6789 BANGUNAN KEDAI KG BATU TUMBUH Jerteh, Kampung Raja, 22200	+60143694664
 Kg. Gong kemuntong, Jerteh.	16907	37411	64	77	0	kg. Gong Kemuntong, Jerteh, 22000	
 MS MOBILE & INTERNET CAFE	10228	40041	467	77	0	Lot438,ground floor, Jerteh, 22000	+6096978779
 Masjid Al-Mukhalisin	41818	6908	36	77	0	LOT 8321(A) Jalan Pak Wong, Kampung Raja, 22200	
@@ -377,14 +377,14 @@ GiatMARA Besut, Alor Lintang	55705	17816	307	76	0	Al or Lintang, Kampung Raja
 Kampung Dengir Jerteh	6268	19314	64	76	0	Jerteh	
 Kampung Lubuk Kawah,Jerteh	6872	54036	64	76	0	Lubuk Kawah	+60145490512
 Kedai Tepi Petronas Jertih	15149	40131	41	76	0	Jerteh	
-Kilang Beras Bernas Bukit Kenak	30232	48613	243	76	1	Bukit Kenak	
+Kilang Beras Bernas Bukit Kenak	30232	48613	243	76	0	Bukit Kenak	
 MZ Gold Jerteh	8954	41937	206	76	1	275 Jalan Pasir Akar, Jerteh, 22000	+601128400020
 No.18 Taman Desa Tanjung,Jerteh..	7890	46854	27	76	0	Jalan Semarak, 22000	
 Pasar Mini Alor Lintah	38581	24254	31	76	1	Kubang Bemban	
 Taman Teratur Basketball Court	6064	45849	1021	76	0	Taman Teratur	
 Aman Restaurant	25491	45333	2	75	0	Bukit Kenak, 22000	
 Amie Pet Shop	51381	13389	273	75	1	Lot 1905-B, Kampung Raja, 22200	+60196071375
-DERZA CAFE	2451	49340	10	75	1	Lot5121-A KAMPUNG GAUNG,LUBUK KAWAH, 22000	+60199386474
+DERZA CAFE	2451	49340	10	75	0	Lot5121-A KAMPUNG GAUNG,LUBUK KAWAH, 22000	+60199386474
 Homestay Syams	56593	13094	1	75	1	Lot 859, Jalan Gong Kepas Dalam Kampong Raja, Kampung Raja, 22200	+60139001195
 Itmax Future Computer & Printing	9159	40759	222	75	1	No 370, Rumah Kedai Permint, No. 370, Jalan, Jerteh, 22000	+60199988784
 Kampung Alor Lintang	50961	14124	13	75	1	Jalan Batu Tumbuh-Alor Lintang, Kampung Raja, 22200	+60139001184
@@ -396,8 +396,8 @@ Warung Seni Bidadara Pizza	8408	45983	2	75	1	Lot 5038, Kg. Lubuk Kawah, Jerteh, 
 Zuazri Motors	8886	45248	409	75	1	Simpang 3 Tandak, Jerteh, 22000	+60103642725
 Balai Polis Seberang Jerteh	4687	38195	48	74	0	Jerteh	
 Dewan Majlis Daerah Besut	17350	36534	98	74	1	Dewan Majlis Daerah Besut, Majlis Daerah Besut, 22200, Besut, Terengganu, Jerteh, 22000	+6096956388
-Double AMR ENT.	25582	44252	87	74	1	Lot 1534 A kg gong nering, Bukit Kenak	+60145077709
-HH Silver ART 69	54550	8512	274	74	1	Pi1m Kg Gong Kepas, T115 Jalan Kampung Tembila-Kampung Raja, 22200	+60195373331
+Double AMR ENT.	25582	44252	87	74	0	Lot 1534 A kg gong nering, Bukit Kenak	+60145077709
+HH Silver ART 69	54550	8512	274	74	0	Pi1m Kg Gong Kepas, T115 Jalan Kampung Tembila-Kampung Raja, 22200	+60195373331
 Kampung Tandak Surau	10501	45566	145	74	1	Kampung Tanduk, Jerteh, 22000	+6092234046
 Kuarters Klinik Desa Alor Lintah	38030	24811	232	74	0	Kubang Bemban	+6096971401
 Padang Bola Kerandang	62424	51753	458	74	0	22020, Unnamed Road, Jerteh	
@@ -409,16 +409,16 @@ Surau Pak Ngoh Pa Kg Kerandang	58561	53477	36	74	1	Jalan Kerandang, Kampung Kera
 TzaGuppy FARM	35663	48247	135	74	0	Lot 2670 Jln Gerai, Kg Bukit Kenak 22000 Jerteh Terengganu	+601116365291
 Wae Frozen	8994	43081	55	74	1	453, jalan pasir akar, Jerteh, 22000	+6096905454
 Bata	33274	41502	289	73	1	LOT 417 BANGUNAN PMINT , 22000 JERTEH , TERENGGANU.	+6096976252
-J.River Restaurant	17590	44817	3	73	1	Unnamed Road, Jerteh, 22000	+601114149100
-Jerteh GM Shop	11480	44285	896	73	1	Jerteh GM Shop, PT 3564, Jalan pasar, pekan jerteh, Bukit Puteri, 22000	+60139580300
+J.River Restaurant	17590	44817	3	73	0	Unnamed Road, Jerteh, 22000	+601114149100
+Jerteh GM Shop	11480	44285	896	73	0	Jerteh GM Shop, PT 3564, Jalan pasar, pekan jerteh, Bukit Puteri, 22000	+60139580300
 Kamdar	9983	43216	135	73	0	149, T5, Lubuk Kawah, 22000	+6096904099
 Kedai Emas Madinah	9107	40887	206	73	1	No.373 Aras Bawah,Jalan Pasir Akar, Jerteh, 22000	+6096903959
 Maa Tom Yam 2	56461	6082	2	73	1	5, 84, Kampung Raja, 22200	+60169124418
 Masjid Bandar Jerteh	12726	39803	36	73	1	Jerteh	
 Masjid Pakistan Jerteh	8743	40156	36	73	0	Masjid Pakistan Jerteh, 22000	
-Muda Bakery	8356	48630	68	73	1	473, T5, Jerteh, 22000	+60199491933
+Muda Bakery	8356	48630	68	73	0	473, T5, Jerteh, 22000	+60199491933
 Nik Auto Key Jertih	9892	41223	558	73	1	187, Jalan Tuan Hitam, Jerteh, 22000	+60179448868
-Panjang Forklift	19239	35581	45	73	1	Lot pt1109 of. Pusu tinggi, Jalan jerteh - Kuala besut, kampung bukit puteri, 22000	+60146088833
+Panjang Forklift	19239	35581	45	73	0	Lot pt1109 of. Pusu tinggi, Jalan jerteh - Kuala besut, kampung bukit puteri, 22000	+60146088833
 Paw Utopia Cafe	21913	43078	6	73	0	LOT 60174-2 MUKIM BUKIT KENAK, Jerteh, 22000	+601159743624
 Poliklinik Sihat Taman D'kasuma, Pekan Alor Lintah	37802	25667	88	73	1	Taman D'Kasuma, Pekan Alor Lintah, Kubang Bemban	+60104173716
 SK Magic Jerteh By Aijim	10052	45391	12	73	1	Jl. Besar, Kampung Tanduk, 22000 Jerteh, Terengganu	+60137255792
@@ -443,7 +443,7 @@ Kedai Emas Ustaz Li Jerteh	10080	42167	228	71	1	Lot 329, Jalan Tangki Air, Jerte
 Kg Pinang kg raja	51740	3266	64	71	0	Kampung Raja	
 Klinik Desa Kerandang	61519	51168	34	71	1	Jerteh	+6096977294
 Klinik Gigi Berkat(Jerteh)/Dr Tazilli	11212	39991	35	71	0	414-A, Jalan Tuan, Jalan Haji Jusoh, Jerteh, 22000	+60199730401
-MS Bakti Solution	5205	34802	150	71	1	Unnamed Road, Pelagat, 22000	+60199691607
+MS Bakti Solution	5205	34802	150	71	0	Unnamed Road, Pelagat, 22000	+60199691607
 PASTI Madinah Bandar Jerteh	10273	40377	84	71	1	Lorong Selamat, Kampung Belakang Gudang, Jerteh, 22000	+60194171250
 Perabut Chuan Cheong	10179	41991	86	71	0	Jerteh, 22000	+606971133
 Perabutku Enterprise	9921	42900	86	71	1	298, Jalan Tangki Air, Jerteh, 22000	+601130376847

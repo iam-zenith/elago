@@ -694,7 +694,7 @@ Perniagaan Tayar dan Bateri Timor	8828	33197	150	79	1	NO 40, Sena, 01000	+604976
 Pixa Cafe	568	42208	28	79	1	14, Jalan PKENPS 5, Utan Aji, 01000	+601153505166
 Pusat Latihan Tertinggi PSSGM Perlis	47866	26734	49	79	1	78, Jln Alor Ara Barat, Sungai Adam, 02600	+60125210554
 QISA Travel Sdn. Bhd.	7890	32842	8	79	1	No. 13, Tingkat Bawah, Jalan Sena Indah, Kangar, 01000	+6049770096
-RUZE Muslimah Salon	22778	56832	224	79	1	Lorong Tepi Masjid Al-Taqwa, Kampung Alor Redis, 02600	+60174941053
+RUZE Muslimah Salon	22778	56832	224	79	0	Lorong Tepi Masjid Al-Taqwa, Kampung Alor Redis, 02600	+60174941053
 Rizqs Premier Homestay	773	51634	1	79	1	26 Persiaran Putra, Utan Aji, 01000	+60194464641
 Sektor Pendidikan Khas Perlis	5319	32653	287	79	1	JABATAN PENDIDIKAN PERLIS (CAWANGAN ARAS1 BLOK KENARI , SK, Sena, 01000	+6049767410
 Surau Taman Kemajuan	2839	49872	36	79	1	Utan Aji, 01000	
@@ -719,7 +719,7 @@ Medan Seri Lanchang	36050	29718	135	78	1	No 15, medan seri lanchang, Jejawi, 026
 Mr. Absorber Perlis	2361	52874	87	78	1	1-G,1-1 DAN 1, 2, Jalan Satu, Utan Aji, 01000	+60179828236
 NA Barbershop	29912	33849	110	78	1	No 23, Pusat perniagaan utara, Jejawi, 02600	+60134698383
 NalaN Homestay	5740	45826	70	78	1	7, Jalan Hijrah 21, Utan Aji, 01000	+60194433005
-Old Trafford Stadium , England	4653	47252	277	78	1	Utan Aji	
+Old Trafford Stadium , England	4653	47252	277	0	0	Utan Aji	
 Qaseh Homestay	10541	25377	70	78	1	No 29, Jalan Setia Indah, Sena, 01000	+60194440636
 RIzky Optometry	950	27484	327	78	1	5 Sisiran Utama, Kechor, 01000	+601118802176
 Shahirah Homestay	53413	15158	70	78	1	Shahirah homestay batu 1 jalan kg gial 02500 mata ayer, Oran	+60124252432
@@ -732,9 +732,9 @@ Taman Seri Mawar, Arau	56456	41617	64	78	0	Arau
 Tanah Perkuburan Islam Tok Paduka	3607	37399	307	78	0	Kangar, 01000	
 Tiram Travel Arau	60325	54278	8	78	1	No.1-N(A), Rumah Kedai, Taman Utara Fasa II, Arau, 02600	+60179726808
 Universiti Teknologi Mara (UiTM) Perlis	58561	33796	56	78	1	Universiti Teknologi MARA Kampus Perlis, Arau, 02600	+6049882000
-Uzair garage barbershop	37165	6542	110	78	1	Batu 1 jalan ngulang 02400 beseri, Mata Ayer	+601140764600
+Uzair garage barbershop	37165	6542	110	78	0	Batu 1 jalan ngulang 02400 beseri, Mata Ayer	+601140764600
 Wak Soto	1672	50107	44	78	0	Taman Kemajuan, Utan Aji	
-Warung Tanjung	9705	22520	16	78	1	KM3, Kg Baru, Jalan Kaki Bukit, Sena, 01000	+60167463820
+Warung Tanjung	9705	22520	16	78	0	KM3, Kg Baru, Jalan Kaki Bukit, Sena, 01000	+60167463820
 Warung makan ayam penyet 2012 - jejawi	5205	56042	152	78	1	No 307 jalan Arau - Jejawi, Utan Aji, 02600	+60126290767
 You Jia Hardware Trading (SPX Collection Point)	10410	49047	71	78	1	24, Lrg Dua, Sena, 01000	+601137889198
 yasmen Nasi Kandar Arau	57366	46738	16	78	0	Alpro Pharmacy Kompleks Tok Arau, 34 Jalan Tiga, 02600	+60174840321
@@ -750,7 +750,7 @@ Acidict	1188	37604	10	77	0	Jalan Lencongan Dua, Kangar, 01000
 Agent Coway Arau	57731	23141	12	77	1	17 Jalan Dua, Arau, 02600	+601126331138
 Ah Beng Laksa	1365	47815	468	77	0	Jalan Maju, Taman Perlis, Kangar, 01000	
 Amans Vision Enterprise Office HQ	26219	33696	26	77	0	No 56C, Kampung Jejawi, 01000	+6049762405
-Ammara Cafe	52986	36431	28	77	1	Jalan Tuanku Syed Sirajuddin, Arau, 02600	+601112432305
+Ammara Cafe	52986	36431	28	77	0	Jalan Tuanku Syed Sirajuddin, Arau, 02600	+601112432305
 Ar Rahnu Pajak Gadai Islam	20098	32897	328	77	0	Jalan Kangar - Arau, 01000	
 Arau Heritage Inn	55870	46160	80	77	0	No. 22-k Jalan Stesyen, Perlis, 02600	
 Arauberry	57816	49301	113	77	0	Jalan Besar Arau, 02600	
@@ -815,7 +815,7 @@ Keow Teow Kerang TM Corner	7811	35213	44	77	0	Taman Mewah, Kangar, 01000
 Khengsom Der	10883	48711	3	77	0	No 1 Taman Sri Bakong, Kangar, 01000	
 Kieysha Corner kedai makan dan Minuman.	438	37439	28	77	0	Medan selera mpk kangar, taman lencongan dua, 01000	
 Kilang Kh	1012	3932	236	77	0	Jalan abi batas paip, Kangar, 01000	
-Kilang OEM Kopi Herba & Jus	1126	3288	10	77	1	Jalan abi batas paip, 01000	+60195715520
+Kilang OEM Kopi Herba & Jus	1126	3288	10	77	0	Jalan abi batas paip, 01000	+60195715520
 Klinik Desa Abi	4545	676	295	77	0	Jalan Sekolah Redah Kebangsaan Abi, Kangar, 01000	
 Klinik Dr Amer	1558	49174	159	77	0	Taman kemajuan, Kangar, 01000	
 Klinik Kamil Ariff	58009	47677	295	77	0	15 Jln Syed Hussain, Arau, 02600	+6049861252
@@ -882,7 +882,7 @@ Restoran D Sinar	3248	33421	16	77	0	No. 56, Kangar, 01000
 Restoran D'inai	14961	46147	44	77	0	Jalan Pdg Behor, Kangar, 01000	
 Restoran E-green	7355	33089	28	77	0	Jalan Sena Indah, Kangar, 01000	
 Restoran Sri De Orkid	59335	47224	16	77	0	A4, Jalan Syed Husin, Arau, 02600	
-Restoran Stadium Tomyam	955	31384	44	77	1	Jalan Kompleks Sukan, Kangar, 01000	
+Restoran Stadium Tomyam	955	31384	44	77	0	Jalan Kompleks Sukan, Kangar, 01000	
 Restoran pasar borong	5182	41283	16	77	0	Kampung Bakau, Kangar, 01000	
 Rico Cafe & Western	301	20562	2	77	0	NO 2, LOT 1632 JLN ABI TOK HASHIM, KAMPUNG BEHOR EMPIANG, Kangar, 01000	
 Rojak Susah Senyum Taman Sena	9062	33149	229	77	0	Taman Sena, Kangar, 01000	
@@ -918,7 +918,7 @@ W Winner Tyre And Auto Services	26714	44113	150	77	0	No. 130B, Jln. Jejawi Semat
 Wahyuni Spa Kangar	43912	54218	23	77	0	Jalan Penjara, Kangar	+60175410679
 Wanie's Laundry	12794	47638	115	77	0	Jalan Padang Behor, Kangar, 01000	
 Warung Anak Abah	28006	33374	139	77	0	20, Persiaran Jubli Emas, Kampung Jejawi, Kangar, 01000	
-Warung Iman	53572	33964	121	77	1	Jalan Padang Nyu Batas Liku, Arau, 02600	+601111967608
+Warung Iman	53572	33964	121	77	0	Jalan Padang Nyu Batas Liku, Arau, 02600	+601111967608
 Warung Kuewtiaw Pak Nan	29702	33481	16	77	0	Jalan Kangar - Kodiang, Arau, 02600	
 ZUS Coffee	57708	46415	10	77	0	Lot 3A, Jalan Satu, Arau, 02600	
 karaoke family	7924	32730	249	77	0	taman sena indah, Kangar, 01000	
@@ -929,8 +929,8 @@ restoran baraqah	511	42116	139	77	0	jalan kampung bakau, Perlis, 01000
 taman Nyu Indah	57719	23496	77	77	0	Taman Nyu Indah, Arau	
 vape kids	728	36944	144	77	0	18, Medan MPK, Kangar, 01000	
 ANS Parcel Services Kangar	8408	32739	45	76	1	No 25 (Bawah, Jalan Sena Indah, 01000	+601163895661
-Anjung D'R.P.A Corner	756	36140	2	76	1	15, Lorong Mawar, Kangar, 01000	+60123572064
-Asha Restoran	58504	43385	2	76	1	Unnamed Road, Arau, 02600	+60174152975
+Anjung D'R.P.A Corner	756	36140	2	76	0	15, Lorong Mawar, Kangar, 01000	+60123572064
+Asha Restoran	58504	43385	2	76	0	Unnamed Road, Arau, 02600	+60174152975
 Capati Taman Kemajuan	1917	50301	10	76	0	Jalan Maju 6, Utan Aji, 01000	
 DIDI Inapan Homestay, Kangar, Perlis	7549	37164	70	76	1	24 Jalan Dahlia Tujuh Belas, Sena, 01000	+60135088489
 Dewan Sivik Arau	55222	41155	232	76	1	179, Jalan Syed Hussain, Arau, 02600	+6049863509
@@ -945,13 +945,13 @@ Masjid Al-Imarah	1837	1427	36	76	1	Lot 140, Jalan Abi Batas Paip, 01000
 Melawati Doonia Kebab Taman Kemajuan	1643	49422	27	76	0	taman kemajuan jalan raja syed alwi, Utan Aji, 01000	
 Perumahan Kastam Kangar	4198	26641	64	76	0	Sena, 01000	
 Restoran De' Sena Ikan Bakar & Western Food	9483	23552	32	76	1	Jalan Kaki Bukit, Sena, 01000	+60136486118
-Richiamo Coffee - Uitm Arau	63971	30477	28	76	1	Lot 19 & 20, Anjung Siswa, Uitm Arau, 02600	+601110142662
+Richiamo Coffee - Uitm Arau	63971	30477	28	76	0	Lot 19 & 20, Anjung Siswa, Uitm Arau, 02600	+601110142662
 Sekolah Menengah Kebangsaan Dato' Sheikh Ahmad	53748	38674	50	76	1	Arau	
 Superbike Perlis Enterprise	60990	55084	134	76	1	NO.2, TAMAN UTARA, Arau, 02600	+601111449962
 Taman Sepadu	3743	38710	64	76	0	14, Jalan Sepadu, Sena, 01000	
 Taman Sri Bahagia	2753	53611	64	76	0	Jalan Raja Syed Alwi, Utan Aji, 01000	
-Tcs Hardware Trading	8811	26626	71	76	1	BATU 1 1/4, Jalan Kaki Bukit, Sena, 01000	+60192301977
-Ziezan's Station	7242	34937	139	76	1	Jalan Behor Pulai, Depan taman pekeliling tepi TNB Roundbout Kangar, 01000	+60125666295
+Tcs Hardware Trading	8811	26626	71	76	0	BATU 1 1/4, Jalan Kaki Bukit, Sena, 01000	+60192301977
+Ziezan's Station	7242	34937	139	76	0	Jalan Behor Pulai, Depan taman pekeliling tepi TNB Roundbout Kangar, 01000	+60125666295
 3Q MRC Signature	2753	44922	106	75	1	18 & 20, Jalan Pertama, Utan Aji, 01000	+601135731711
 Acap Barber	27921	33516	110	75	0	Permai, 34A, Jalan Satu, Jejawi, 02600	
 Ahli kopi	989	38089	10	75	1	Lot A1, Arked Kangar, Persiaran Jubli Emas, Sena, 01000	+60199119049
@@ -965,7 +965,7 @@ DKM 1, Taman Muhibah, UniMAP Building	28148	40403	63	75	0	Taman Muhibah, Jejawi
 Gerai Makan and Minuman Hashimah	28780	36498	2	75	0	Berhadapan JPJ, Jalan Jejawi Sematang, 02600	
 Haven Paw Pet Shop	58333	45567	273	75	1	14, Kompleks Tok Arau, 02600	+60192210463
 Hypertint Tinted Specialist	1769	34044	157	75	1	48, Jalan Sekolah Derma, Kangar, 01000	+60174998208
-Indera Kayangan Engineering And Transport Services	17368	20557	244	75	1	No 126, Lorong Selamat, Km 2, Jalan Santan, Kampung Sempering, Sena, 01000	+60124139897
+Indera Kayangan Engineering And Transport Services	17368	20557	244	75	0	No 126, Lorong Selamat, Km 2, Jalan Santan, Kampung Sempering, Sena, 01000	+60124139897
 Iqra' Books	625	43698	194	75	1	26, Plaza D'MARA Kangar, Utan Aji, 01000	+60125366879
 Jz Hair Salon	1837	48174	111	75	0	No 1, Jalan Maju, Utan Aji, 01000	
 Kak Pah Nasi Lemak	59312	36693	2	75	1	Jalan Rani Estate, Arau, 02600	+60175095931
@@ -979,14 +979,14 @@ Kg. Bakong, Arau	51148	48119	64	75	0	Arau
 Kg. Pdg. Petani Jejawi Arau Perlis	24228	44730	64	75	0	Sena	
 Lorong Perdana, Jejawi	29992	30132	64	75	0	Jejawi	
 Makndak Roomstay	54397	23638	17	75	1	No.11C, Batu 1, Jalan Padang Nyu, Arau, 02600	+60163099379
-Makwa Pizzeria	62771	45567	47	75	1	Km 12 kampung hutan kandis, Arau, 02600	+60189778593
+Makwa Pizzeria	62771	45567	47	75	0	Km 12 kampung hutan kandis, Arau, 02600	+60189778593
 MamiMu Beg Bundle	12891	47849	239	75	1	2 Jalan Satu, Wang Bintong, 01000	+60182150688
 Manchester United,Old Traford Stadium	44754	8504	277	75	1	Oran	
 Masjid Al Munawwarah	48776	10478	36	75	1	Oran	
 Masjid Al-Falah (Kolej Matrikulasi Perlis)	63709	34700	36	75	0	Kolej Matrikulasi, Arau	
-Mee Rebus Tok Kiah	12885	32838	16	75	1	Batu 1 1/4 Jalan Arau, Sena, 01000	+60174545430
+Mee Rebus Tok Kiah	12885	32838	16	75	0	Batu 1 1/4 Jalan Arau, Sena, 01000	+60174545430
 Menara PKENPs	22	41743	72	75	1	340, Jalan Raja Syed Alwi, Utan Aji, 01000	+60175157164
-Mirnaz Jaya Engineering	24115	15173	227	75	1	2, Jalan Santan, Kangar, 01000	+60165625224
+Mirnaz Jaya Engineering	24115	15173	227	75	0	2, Jalan Santan, Kangar, 01000	+60165625224
 Nasi Ayam Arau	60103	36909	44	75	1	9 Lorong 9, Arau, 02600	+60182338474
 No. 101 Kg RNI Estate	58089	33944	80	75	1	Jalan Rani Estate, Arau, 02600	+60194245787
 Pak Chot Roti Canai Sempoi	59033	37195	28	75	0	16, Jalan Seri Arau Dua, 02600	
@@ -1025,7 +1025,7 @@ Nusa Murni Electrical and Trading	7406	32332	72	74	1	No 22 Tingkat Bawah, 3, Jal
 Restoran Anamuda , Arau	57474	46579	3	74	0	Alpro Pharmacy Kompleks Tok Arau, 34 Jalan Tiga, 02600	
 SMK Tuanku Lailatul Shahreen	15114	39959	102	74	0	Jalan Padang Behor, 01000, Kangar, Perlis, Sena	+6049782060
 Sepah Penyet Kangar Perlis Taman Ira Jaya	6524	38402	10	74	1	Jaya, no.4 lot 4968, Kangar, 01000	+60142174121
-The Skopi	11161	17381	10	74	1	Pondok Indah, KM4, Jalan Kaki Bukit, Sena, 01000	+60104063767
+The Skopi	11161	17381	10	74	0	Pondok Indah, KM4, Jalan Kaki Bukit, Sena, 01000	+60104063767
 Wanna Kek Lapis	3134	27295	68	74	1	2 Jalan Utama Indah, Kechor, 01000	+60145838383
 Yes Centre Perlis	13784	45943	72	74	1	3 Jalan Sena 4, 01000	+601110969769
 来小丽煮炒	10256	22568	95	74	1	5 Lorong 1, Sena, 01000	+60174222199
@@ -1037,7 +1037,7 @@ Buddhist temple,jejawi	26493	34748	264	73	1	Jejawi
 CT Cat Houze	10558	37894	315	73	1	Medan Niaga 25 Tingkat Atas Jalan Medan Satu, Jalan Padang Behor, Sena, 01000	+60103095137
 CT Tomyam	3743	3031	3	73	1	92, Jalan Padang Melangit, Abi, 01000	+601121640289
 Chienta Ungu Resources	28103	33966	475	73	1	No 19B, Tingkat 1, Bazar MPK Jejawi, 02600	+60124663449
-Chyuan Exhaust & Auto Service	65029	59563	150	73	1	21, Jalan Satu Taman Jelempok Jaya, Kampung Hutan Kandis, 02600	+60124226998
+Chyuan Exhaust & Auto Service	65029	59563	150	73	0	21, Jalan Satu Taman Jelempok Jaya, Kampung Hutan Kandis, 02600	+60124226998
 D'Greens Postal Centre, Kangar - Authorised agent for Line Clear Express	870	45545	82	73	1	16 Jalan Seri Satu, Utan Aji, 01000	+601111080787
 Gigamaz Enterprise	61792	37847	380	73	1	No 49, Lorong 13A Taman Sri Wang, Arau, 02600	+60125450384
 Ice Fruit Yogurt	409	37936	229	73	1	42, Jalan Capital, Kangar, 01000	+60169568675
@@ -1068,7 +1068,7 @@ Unit Kesihatan, Universiti Teknologi MARA Cawangan Perlis	62816	33100	6	73	0	Uni
 Warisan Asli Nasi Lemak T.M.I	6348	38482	211	73	0	Tmn Ira Jaya, Sena, 01000	
 83 Pasar Enterprise	61576	36834	116	72	1	13a Lorong 1, Arau, 02600	+60183635258
 Anr Maju Auto	1718	42695	61	72	1	380 Jalan Raja, Alor Setar, 05000	+60194438008
-Chot Koey Teow	3578	60270	44	72	1	48C, Jalan Raja Syed Alwi, Utan Aji, 01000	+601113078792
+Chot Koey Teow	3578	60270	44	72	0	48C, Jalan Raja Syed Alwi, Utan Aji, 01000	+601113078792
 Dar Al-Islah Islamic School - DAIS	34906	31595	50	72	1	KM1.2 Jalan Mata Ayer, Jejawi, 02500	+60182666541
 Dewan Sekolah Rendah Arau	58590	49672	40	72	1	Arau	
 E-Mpire Spa	4869	55812	23	72	0	Guar Syed Alwi, Jalan Padang Behor, Kangar, Utan Aji, 01000	
@@ -1089,9 +1089,9 @@ Masjid Jejawi	29047	33158	36	72	1	Jejawi
 Pak Ndak Kuetiau SPECIAL	10655	32697	16	72	1	No.10 , Medan Selera Repoh , Kg. Repoh , 01000, Sena	+60194757667
 Pdk Seri Kayangan Arau	59881	45672	102	72	1	Taman Intan,arau Perlis.	+6049860337
 Pejabat Mara Negeri Perlis	784	38025	307	72	1	Persiaran Jubli Emas, Kangar, 01000	+6049761726
-Salang Food Station	15155	19679	2	72	1	Salang Food Station, Jalan kampung salang, Sena, 01000	+601126465003
+Salang Food Station	15155	19679	2	72	0	Salang Food Station, Jalan kampung salang, Sena, 01000	+601126465003
 Sawaddi Mart Arau	61701	37345	13	72	1	13a Lorong 29, Arau, 02600	+60194130809
-Seri Maneh Nursery	13977	7645	73	72	1	Batu 5, Jalan Kaki Bukit, Padang Pauh, 02400	+60167469338
+Seri Maneh Nursery	13977	7645	73	72	0	Batu 5, Jalan Kaki Bukit, Padang Pauh, 02400	+60167469338
 Simpang Empat Abi	5495	5865	64	72	0	Abi	
 Simpang Empat Abi	10268	4836	64	72	0	Abi	
 Surau Al-Muhajirin	4966	45022	36	72	1	Taman Sri Melor, Utan Aji, 01000	
@@ -1116,7 +1116,7 @@ Kampung Petal, Kangar Perlis	17817	5050	64	71	0	Perlis
 Kg Balik Bukit , Chuping , Kangar , Perlis	57753	649	64	71	0	kampung balik bukit chuping, 02500	+60139929021
 Klinik Desa Mata Air	47371	10966	188	71	1	KM 10, Jalan Mata Air Mata Air, Oran, 02500	+6049864768
 Klinik Kesihatan Arau	42416	32717	34	71	1	Sungai Adam	
-Ladang HarumManis Paksu	48952	18434	116	71	1	No22a Kampung Hutan Lembah, Ngolang, 02500	+60183724360
+Ladang HarumManis Paksu	48952	18434	116	71	0	No22a Kampung Hutan Lembah, Ngolang, 02500	+60183724360
 MAMU Tanjong’s Nasi Dalca	6360	35840	138	71	0	3 Jalan Dahlia 13, Sena, 01000	
 MKM Ticketing Travel & Tours Perlis	10621	38068	8	71	1	CAWANGAN MKM PERLIS, NO.29 (Tingkat Bawah) Jalan Medan Satu, Medan Niaga Padang Behor, 01000 Kangar, Perlis, Malaysia, Sena	+6049770578
 Mahkamah Syariah	3408	35400	6	71	0	Jalan Panglima, Kangar, 01000	
@@ -1135,11 +1135,11 @@ BKKM JKN Perlis	6383	35921	133	70	1	Tingkat 8 Bangunan Persekutuan Kangar, Sena,
 Burger Bakar & Western	16395	44457	203	70	0	Taman Desa Pulai, Sena, 01000	
 Gs Smart Auto Sdn Bhd - Ford Jejawi	30054	33870	61	70	1	NO 9,11,13, PERSIARAN UTARA JEJAWI, KOMPLEKS PERNIAGAAN UTARA JEJAWI, 02600	
 I Care Medical Resources	28029	33491	477	70	1	Permai, 18, Jalan Satu, Jejawi, 02600	+60194802171
-JUST Warung	54278	33753	28	70	1	81 Jalan TBA 2, Arau, 02600	+60175351052
+JUST Warung	54278	33753	28	70	0	81 Jalan TBA 2, Arau, 02600	+60175351052
 Jejawi Pool Cottage	29144	34702	180	70	1	LOT 637 KAMPUNG UTAN BULUH, JEJAWI, 02600	+60134000504
 Juang	1473	49985	28	70	1	58 Persiaran Putra, Utan Aji, 01000	+60197075007
 Kampung Bakau-Gial Bridge	3925	42312	45	70	0	Jalan Kampung Bakau-Padang Behor, Utan Aji, 01000	
-Kampung Behor Gandil	1382	55061	77	70	1	Jalan Raja Syed Alwi, Utan Aji, 01000	+60138317080
+Kampung Behor Gandil	1382	55061	77	70	0	Jalan Raja Syed Alwi, Utan Aji, 01000	+60138317080
 Kg Behor Inai,Perlis	12657	3126	64	70	0	Jalan Kaki Bukit, Kangar	
 Kopi Saigon Kangar	329	37619	10	70	1	Tingkat Bawah, Bangunan, Jalan Raja Syed Alwi, Kangar, 01000	+60148159970
 LUV Less UV Window Tinted Center	61451	36593	157	70	1	Lot 504, Lorong 12,Jalan Rani Estate, Taman Seri Wang, Arau, 02600	+60174913033
@@ -1158,7 +1158,7 @@ Taman Desa Sentua	4670	57128	27	70	0	2, Jalan Sentua 1, Utan Aji, 01000
 Taman Seri Guar	4118	50900	27	70	0	Lorong Limau Manis, Utan Aji, 01000	
 Tolly Tyre	27904	39336	135	70	1	Jalan Jejawi Sematang, 02600	+60124705497
 Unit Bimbingan & Kaunseling SMK Dato' Sheikh Ahmad Perlis - UBK Smkdsa	53526	38697	102	70	1	SMK DATO SHEIKH AHMAD, Arau, 02600	
-Warung Harumanis HUTAN TEMIN	61303	11544	13	70	1	114A JALAN STESEN KERETAPI MATA AYER 02500 KANGAR PERLIS	+601125638936
+Warung Harumanis HUTAN TEMIN	61303	11544	13	70	0	114A JALAN STESEN KERETAPI MATA AYER 02500 KANGAR PERLIS	+601125638936
 Warung Makan Ayam Penyet	30435	33921	2	70	1	No 307, Jalan Arau, Jejawi, 02600	+60126290767
 AF Homestay	62720	36928	70	69	0	1-7, Lorong 17 Taman Sri Wang, Arau, 02600	+60125550033
 BERNAMA (Kangar)	273	37321	478	69	0	30B Jalan Raja Syed Alwi, Kangar, 01000	+6049761026

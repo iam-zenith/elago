@@ -178,7 +178,7 @@ Red Zone, Emergency Department, Hospital Raja Perempuan Zainab Ii	50670	50519	27
 Ruby Trading	31209	22233	144	80	1	Jalan Hulu Pasar, Tumpat, 16200	+6097256501
 SK Sungai Tapang	3800	13233	50	80	1	Kampung Sungai Tapang, Tumpat, 16200	+6097211636
 Salwati Maju Jaya Enterprise	19996	55753	135	80	1	Lot 1139, Kampung Lubok Durian, Kampung TalakChabang Empat, Terbak, 16210	+60139721873
-Barn Nai Kopitiam	50130	38851	2	79	1	Lot 953, Terbak, 16200	+601117926871
+Barn Nai Kopitiam	50130	38851	2	79	0	Lot 953, Terbak, 16200	+601117926871
 Kampung Berlian, Tumpat	64119	43300	64	79	0	Sungai Pinang	
 Kedai Emas Kwong Cheong	31516	22209	228	79	1	Jalan Hulu Pasar, Tumpat, 16200	+6097257058
 Kg Kepala Batas	29718	24475	64	79	0	Kg KEPALA Batas, Tumpat, 16200	
@@ -200,16 +200,16 @@ Kg Wakaf King,Tumpat,Kelantan	55677	54776	64	78	0	Jalan Tumpat, Terbak
 Klinik Primer Berangan 24jam	33382	25170	188	78	1	Lot 2033, Kampung Berangan Hujung, Tumpat, 16200	+6097252116
 Madrasah Al-Hamidah	9847	17567	52	78	1	Pt 1851, jalan damai taman sri bayu, Tumpat, 16200	+60108094228
 NASKEN COFFEE Tumpat	29650	26797	10	78	1	No. 7, (34 & 35, PT4009 & PT4238, Jalan Setia 3, Tumpat, 16200	+60134557613
-Salwati Maju Jaya Enterprise	19478	58265	124	78	1	Lot 106, Terbak, 16210	+60179392140
+Salwati Maju Jaya Enterprise	19478	58265	124	78	0	Lot 106, Terbak, 16210	+60179392140
 7-Eleven	30629	21726	31	77	0	No 248-D, Jalan Besar, Tumpat, 16200	+6097252012
 Balai Polis Tumpat	29928	21746	48	77	1	Jln Besar, Tumpat, 16200	
-Barn Rao Restaurant	38075	37822	3	77	1	24, D21, Terbak, 16200	+60126751204
+Barn Rao Restaurant	38075	37822	3	77	0	24, D21, Terbak, 16200	+60126751204
 Bazaar Ramadhan Pasar Chabang Empat	19529	55040	74	77	0	Jalan Berangan, Tumpat, 16200	
 Camelllia Restoran	54209	65440	16	77	0	Jalan Cabang Tiga Morak, Wakaf Baharu, 16210	
 Cuckoo Tumpat	25088	25858	430	77	1	27-4 . Cuckoo Tumpat Agent ., 16200	+60123455285
 Dewan Haji Ismail SKB 1	44100	42278	56	77	0	SK Berangan 1, Tumpat, 16200	
 Dewan Sri Bitara SKB 1	43480	42113	63	77	0	SK Berangan 1, Tumpat, 16200	
-De’Aura Spa & Beauty	20565	23953	23	77	1	504 Jalan Baru Kelaboran, Tumpat, 16200	+601164467884
+De’Aura Spa & Beauty	20565	23953	23	77	0	504 Jalan Baru Kelaboran, Tumpat, 16200	+601164467884
 HBA garage	49362	31142	134	77	0	lot 668 kampung kelong, tumpat, 16200	+60145212151
 Hilal Autocare	25082	60097	455	77	0	Jalan Kota Bharu - Pengkalan Kubor, Tumpat, 16210	
 KTM Tumpat Railway Station (Stesen Keretapi)	28779	21822	446	77	0	Tumpat, 16200	+601300885862
@@ -232,16 +232,16 @@ Dewan Badminton Kg. Chabang Empat, Tumpat, , Kelantan	15217	50625	277	76	0	Jalan
 Kampung Bechah Resak	28734	63352	64	76	0	Terbak	
 Kedai Emas Hanapi	20383	56306	228	76	1	No 169, Jalan Pengkalan Kubor, Terbak, 16210	+60139887569
 Kg Berangan Stesen	44953	46721	98	76	1	Kg Berangan Stesen, Terbak	
-Kg Berangan Stesen	48463	46251	98	76	1	Kg Berangan Stesen, Terbak	
+Kg Berangan Stesen	48463	46251	98	76	0	Kg Berangan Stesen, Terbak	
 Kg Cherang Melintang, Tumpat	11042	61288	64	76	0	kg cherang melintang, Jal Besar	
-Masjid Mukim Kg Periuk.	32483	56577	232	76	1	Terbak	
+Masjid Mukim Kg Periuk.	32483	56577	232	76	0	Terbak	
 Pejabat Pertanian Jajahan Tumpat	32566	34649	133	76	1	Pejabat Pertanian Jajahan, Terbak, 16200	+6097257343
 Sungai Pengkalan Nangka	21014	23709	64	76	0	Tumpat	
 Tapak Pasar Malam Berangan.	45943	43690	196	76	1	Pasar Malam (lama Berangan, Jalan Berangan, Terbak, 16200	
 Forensik Hospital Tumpat	28154	20952	275	75	0	Terbak	
-Kg Berangan Stesen	47610	44291	98	75	1	Kg Berangan Stesen, Terbak	
-Kilang Beras Bernas Tumpat	42085	46856	32	75	1	Kg. Bendang Kerian, Terbak, 16200	
-Pok Ya Gulai Darat Perut Ayam Kampung	22806	58180	2	75	1	No 82, Jalan Kota Bharu - Pengkalan Kubor, Terbak, 16210	+601139112205
+Kg Berangan Stesen	47610	44291	98	75	0	Kg Berangan Stesen, Terbak	
+Kilang Beras Bernas Tumpat	42085	46856	32	75	0	Kg. Bendang Kerian, Terbak, 16200	
+Pok Ya Gulai Darat Perut Ayam Kampung	22806	58180	2	75	0	No 82, Jalan Kota Bharu - Pengkalan Kubor, Terbak, 16210	+601139112205
 Pro Evolution Design Printing	60222	57385	222	75	1	LOT 533 b2 bangunan, wisma haji mat, Tumpat, 16250	+60179793499
 Stesen Keretapi Tanah Melayu Tumpat	29047	22383	388	75	0	Dalam Jambang Rumah, Tumpat	
 Taman Sri Dalam Rhu,Tumpat,Kelantan.	21117	22219	64	75	0	Tumpat	
@@ -258,9 +258,9 @@ Caltex Malaysia	29422	28869	124	73	0	PT 901 & 902, Jalan Besar Tumpat, 16200	+60
 Kampung Cherang Melintang	12532	63120	64	73	0	Cabang Empat, 16210	
 Kampung Talak, Chabang Empat Tok Mek Ngoh.	20007	57545	64	73	0	Terbak	
 Kelaboran Jaya Enterprise	28034	26915	124	73	1	Pt 4425, Jln Setia Utama, Tumpat, 16200	+60182098222
-Momo Cafe	23279	44672	2	73	1	Jalan Berangan-Terbok, Tumpat, 16200	+60137766601
+Momo Cafe	23279	44672	2	73	0	Jalan Berangan-Terbok, Tumpat, 16200	+60137766601
 Tadikar Pintar Al Bayyinah	26481	61992	106	73	1	Lot 1391A, Jalan Kota Bharu - Pengkalan Kubor, Terbak, 16200	+60139305992
-Awie Ikan Bakar	471	11057	2	72	1	Jln Kg Tujuh, Tumpat, 16200	+60179249551
+Awie Ikan Bakar	471	11057	2	72	0	Jln Kg Tujuh, Tumpat, 16200	+60179249551
 BSB Guest House	39941	60727	17	72	1	PT 125, Wakaf Baharu, 16200	+60167131431
 Cik Suu Nasi Sup Urat Keting dan masakan panas	45977	49577	3	72	0	depan SMK Long Gafar 2 pasir tumbuh, Limbat, 16200	+60174520089
 Forensik Hospital Tumpat	32676	35027	275	72	1	Terbak	
@@ -268,10 +268,10 @@ Husna Nasi Berlauk	42831	41972	2	72	1	Lot 1009, Terbak, 16200	+60146604247
 Kedai Makan Terapung	15866	18062	2	72	0	Jln Kg Tujuh, Tumpat, 16200	
 Kg Dalam Lanas, Tumpat	32079	26128	36	72	0	D21, Tumpat	
 Kg. Mak Neralang, Palekbang, Pasir Pekan	61542	30005	64	72	0	Kota Bharu	
-MTouch Printing	9876	18627	222	72	1	Jalan Permai, Kampung Jubakar Pantai, Tumpat, 16200	+60193964563
+MTouch Printing	9876	18627	222	72	0	Jalan Permai, Kampung Jubakar Pantai, Tumpat, 16200	+60193964563
 SMK Chabang Empat	18187	52006	50	72	1	Kampung Chabang Empat, Kelantan, Terbak, 16210	+6097963667
 สถานีเมายํา	26442	21009	494	72	1	191 ถนนเทศปฐม อ.สุไหงโก-ลก, Tumpat, 96120	+66614517295
-A&F Cemerlang Furniture	52121	51752	86	71	1	LOT 763 , TINGKAT BAWAH , WISMA PUTERI SAADONG 16250 ,WAKAF BHARU KELANTAN, Wakaf Baharu	+60127096098
+A&F Cemerlang Furniture	52121	51752	86	71	0	LOT 763 , TINGKAT BAWAH , WISMA PUTERI SAADONG 16250 ,WAKAF BHARU KELANTAN, Wakaf Baharu	+60127096098
 Annas Dagang Management	21816	29373	270	71	1	Damai 2, Taman Sri Bayu, Tumpat, 16200	+60139803238
 Coway Tumpat	41972	29376	12	71	1	Coway Tumpat @Shida Rahman, Jalan Hulu Pasar, Pekan Tumpat, 16200 Tumpat, Kelantan	+60122261599
 IPD Balai Polis ,Bandar Tumpat	29679	22594	133	71	1	Tumpat, 16040	+6097257222
@@ -290,7 +290,7 @@ Kemudi Timur Elektronik	30401	22094	144	70	1	PT 885, 886 & 887 TAMAN INDAH, Tump
 Sk Tumpat	25560	21548	63	70	1	Tumpat, 16200	
 Wad Melur (perempuan) Hospital Tumpat	24525	32693	275	70	1	Tumpat	
 Yie Cafe	53469	64868	28	70	0	Kebakat, 16210	+60133539510
-iCure Apple	39702	61888	144	70	1	Unnamed Road, 16210, Wakaf Baharu	+60149278149
+iCure Apple	39702	61888	144	70	0	Unnamed Road, 16210, Wakaf Baharu	+60149278149
 Kampung air dingin	42757	40937	64	69	0	Lot 996, Terbak, 16200	
 Nasi kukus kg kebakat	53987	64638	2	69	0	Unnamed Road, Kebakat, 16210	+60199043470
 Pasar Malam Hari Ahad	32147	22384	196	69	0	Unnamed Road, Tumpat, 16200	

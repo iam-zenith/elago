@@ -848,14 +848,14 @@ Pinggir Tanjung Damai	64051	43721	77	79	1	Jalan Chemor - Tanjung Rambutan, Hulu 
 R Heritage Recipes	2201	52852	32	79	1	Meru B2, Ipoh, 30200	+60172394905
 Restoran Norhayati	21020	61138	2	79	1	Jalan Tawas Mewah 1, Ipoh, 31200	+60103681294
 Restoran Pak Own	6314	48500	2	79	1	Lengkok Meru Permai 4, Ipoh, 30020	+60167865277
-Scientex Ipoh	38161	41514	77	79	1	6 Hala Klebang Restu 3, Chemor, 31200	+60122929586
+Scientex Ipoh	38161	41514	77	79	0	6 Hala Klebang Restu 3, Chemor, 31200	+60122929586
 Taman Chepor Impian	18665	39759	27	79	1	Laluan Chepor Impian 13, Chemor, 31200	+60174133170
 Taman Klebang Utama, Chemor	28944	56219	64	79	0	Ipoh	
 Tanah Perkuburan Islam Tanjung Rambutan	54494	54676	307	79	0	30, Jalan Putra Permai 11 Taman Putra Permai 31400 Ipoh, Jalan Putra Permai 11	
 Taska Ibu Tina	6696	41064	278	79	1	1 Jalan Meru Perdana 17, Chemor, 31200	+60193263138
 wrapflix.perak	3401	51499	6	79	0	78 Jalan Meru Bestari A8, Ipoh, 30020	+60195775171
 乡味茶餐室	26919	60563	2	79	1	NO11, Tawas Idaman 2, Ipoh, 30010	+60165593398
-妙春生 养生食坊 Miao Chun Sang Recipe	29684	42927	360	79	1	12a Jalan NG Seong Teik, Ipoh, 30100	+60108397739
+妙春生 养生食坊 Miao Chun Sang Recipe	29684	42927	360	79	0	12a Jalan NG Seong Teik, Ipoh, 30100	+60108397739
 萬源製藥集團 WanYeen Group of Companies	40243	64151	188	79	1	11 Persiaran Industri Bercham, Ipoh, 31400	+60125386883
 Agensi Pekerjaan SP Jaya Resources Sdn Bhd	1985	46599	546	78	1	7, 7A & 7B, Jalan Prima Meru 1, Ipoh, 30020	+6052105535
 Akademi Silat Tok Teja	3743	48277	49	78	1	37A, Jalan Meru Impian A3, Ipoh, 30200	+60135909407
@@ -868,7 +868,7 @@ Enhomebasegarage	13949	24223	150	78	1	24 Jalan Chepor Indah 38, Chemor, 31200	+6
 Fairuzizuan Sports	2821	50860	246	78	1	8, Jln Meru Bestari A10, Ipoh, 31200	+60192233214
 Gulai Panas Opah Esah	1564	53568	2	78	1	MERU RAYA, 66, Jln Meru Bestari B8, Ipoh, 30020	+60143160949
 Ixora Home	2491	45634	17	78	1	A-16-1, Residensi PR1MA Meru Jalan Jelapang, Ipoh, 30020	+60135416996
-KS Battery and Auto Service Centre	43793	11239	343	78	1	37, Jln Chemor Muhibbah 2, 31200	+60165296599
+KS Battery and Auto Service Centre	43793	11239	343	78	0	37, Jln Chemor Muhibbah 2, 31200	+60165296599
 Kosmetik Fafauzila shop	35714	42463	6	78	0	9 Laluan Klebang Restu 3, Chemor, 31200	
 Manjoy Gadget Klebang	35277	44883	53	78	1	39,41 , Laluan Klebang 21 Taman Klebang Perdana Chemor, 31200	+60125782421
 Masjid Jamek Nur Ain	23278	27840	36	78	1	Chemor Impian 1, 31200	+60149128275
@@ -883,10 +883,10 @@ Restu Burger	40158	42468	203	78	1	47, Laluan Klebang Restu 1, Chemor, 31200	+601
 Roti Canai Belanga Kak Wan	8396	53340	2	78	1	Jalan Meru Impian 5, Ipoh, 30020	+60177370354
 Sekolah Agama Rakyat Al Iman	50016	7021	52	78	1	Jalan Seri Desa 7, Chemor, 31200	
 Surau Ahmad Khalif	30305	40141	36	78	1	Jalan Putra 1c, Chemor, 31200	
-Surau KG Asli Tonggang, Perak	61127	50761	232	78	1	Hulu Kinta	
+Surau KG Asli Tonggang, Perak	61127	50761	232	78	0	Hulu Kinta	
 Surau Raja Hairani Taman Meru Perdana 2	6769	42111	36	78	1	2 Jalan Meru Perdana 18, Chemor, 31200	
 Tadika Firdaus & Taska Al Firdaus	9443	46920	50	78	1	2 Jalan Putra Indah 1, Ipoh, 31400	+60127647466
-Taman Klebang Kayangan	45221	43525	243	78	1	1 Klebang Damai 1, Chemor, 31200	+60178269058
+Taman Klebang Kayangan	45221	43525	243	78	0	1 Klebang Damai 1, Chemor, 31200	+60178269058
 Taman Klebang Prima	35629	55092	77	78	0	Taman Klebang Prima, Chemor	
 Taman Meru Damai Ipoh	10450	54880	64	78	0	Ipoh	
 Tomyam Sri Meru	8300	42530	3	78	1	no.81, 1, Jln Meru Perdana 1, Chemor, 31200	+601121748408
@@ -931,7 +931,7 @@ Foon Kee Restaurant	25918	22866	11	77	0	28 & 30, Jln Chemor Saujana 1, Desa Chem
 GAF Studios	34537	12096	791	77	0	17A, Chemor, 31200	
 Galeri Furemo	8220	40927	98	77	1	9, Jln Meru Perdana 1, Chemor, 31200	+60164172957
 Gerai Apis @ Apis Booth	796	61535	16	77	0	Jalan Taman Jati 1, Ipoh, 30020	
-Gerai Kak Bedah Masjid Jamek	29724	14606	16	77	1	JLN BESAR CHEMOR, 31200	+60125281048
+Gerai Kak Bedah Masjid Jamek	29724	14606	16	77	0	JLN BESAR CHEMOR, 31200	+60125281048
 Gerai Kak Bedah Masjid Jamek	34526	17643	16	77	1	JLN BESAR CHEMOR, 31200	+60125281048
 Gondola31	830	53515	25	77	1	Jalan Meru Bestari B9, Ipoh, 30020	+60193131730
 HOME Ipoh Klebang (Terapi Matematik)	35299	45723	586	77	0	1, Tingkat 2, Chemor, 31200	+60175314147
@@ -951,16 +951,16 @@ Kediaman Subha Jumaal Saaba & Najwa ‘Amirah	23756	23982	300	77	0	8, Jalan Chem
 Kg Tersusun Kelebang Selatan, Ipoh	26504	51404	64	77	0	Ipoh	
 KinderLabz Bandar Baru Sri Klebang	30446	31280	106	77	1	Lot 375375, Bandar Baru Sri Klebang, Chemor, 31200	+60127677165
 Kinding Flora Residence	54306	31310	300	77	0	36, Jalan Kekwa 77, Tanjung Rambutan, 31250	
-Klebang Harmoni	42905	40417	77	77	1	Jalan Klebang Harmoni, Chemor, 31200	+601113295433
+Klebang Harmoni	42905	40417	77	77	0	Jalan Klebang Harmoni, Chemor, 31200	+601113295433
 Klebang bayu	27904	54017	300	77	0	Taman klebang bayu, Ipoh, 31200	
 Klinik Jannah	62	50678	295	77	0	1–11, Jalan Meru Bistari B3, Ipoh, 30020	
 Klinik Pergigian Pusrawi	9812	40957	35	77	1	23, Laluan Meru Perdana 11 Taman Meru Perdana, 2, Chemor, 31200	+60175407401
 Klinik Usrati	329	51075	159	77	0	No. 10, Ipoh, 31200	
 Kopitiam Jalan Lama	1922	46063	139	77	0	Jalan Meru Mutiara 2, Ipoh, 30020	
-Laksa Sambal Sotong Klebang Restu	38257	42296	44	77	1	Laluan Klebang Restu 1, Chemor, 31200	+60175773073
+Laksa Sambal Sotong Klebang Restu	38257	42296	44	77	0	Laluan Klebang Restu 1, Chemor, 31200	+60175773073
 Leypark De Gapeh	39572	14248	117	77	0	A160, Chemor, 31200	
 Magic Cut Saloon	29496	17355	111	77	0	No. 5, Ipoh, 31200	
-Masjid Saidina Abu Bakar As-Siddiq Briged Utara PGA Ulu Kinta Perak	52275	60072	127	77	1	Masjid Saidina Abu Bakar As-Siddiq Briged Utara PGA, Hulu Kinta, 31150	
+Masjid Saidina Abu Bakar As-Siddiq Briged Utara PGA Ulu Kinta Perak	52275	60072	127	77	0	Masjid Saidina Abu Bakar As-Siddiq Briged Utara PGA, Hulu Kinta, 31150	
 Mat Keong Tomyam	8061	40884	2	77	0	Jalan Meru Perdana 1, Ipoh, 31200	
 Maybank	244	52390	237	77	0	Mydin, Jalan Meru Raya Bistari B2, Ipoh, 30020	+601300886688
 Meru Hills Grocer	1848	46534	350	77	1	No 9 & 11 Jalan Prima Meru 1, Ipoh, 30020	+60165125294
@@ -1029,11 +1029,11 @@ Xin Shi Cheng Restaurant	25127	65201	117	77	0	Tingkat Tasek Jaya 1, イポー, 3
 YY Vegetarian Restaurant	25167	65217	184	77	1	3, Pusat Perdagangan, Jalan, Tasek Mutiara 2, Ipoh, 31400	+601120606302
 Young Hearts	36112	47397	239	77	0	S51 Second Floor Aeon Mall Ipoh Klebang, Lot 12080 Klebang Perdana, Chemor, 31200	
 Zus Coffee	35305	43660	28	77	0	58, Laluan Klebang Restu 2, Chemor, 31200	
-Absha Technology	6462	37089	380	76	1	Chepor, 43, Jln Meru Mentari 6, Chemor, 30020	+60125330559
+Absha Technology	6462	37089	380	76	0	Chepor, 43, Jln Meru Mentari 6, Chemor, 30020	+60125330559
 Agensi Sinar Fizlan	63767	60815	270	76	1	125 Lorong Sungai Choh 10, Hulu Kinta, 31250	+6055491913
 Al Ridzuwan Maju	32523	43938	44	76	1	2, Jln Klebang Ria 1, Chemor, 31200	+6052917866
 Aura Burger	6599	48710	203	76	1	9, Lengkok Meru Permai 4, Ipoh, 30020	+60194602010
-Bateri Chor Ipoh	32375	62371	150	76	1	163 kawasan perindustrian igb, Ipoh, 31200	+60105118810
+Bateri Chor Ipoh	32375	62371	150	76	0	163 kawasan perindustrian igb, Ipoh, 31200	+60105118810
 Desa Chemor Setia	20684	26906	64	76	0	Desa Chemor Setia, 31200	
 Excellent Music & Arts Academy	35362	34268	266	76	1	22, Jalan Sri Klebang A/16, Chemor, 31200	+60168279266
 Galanggal Cafe	1257	53462	28	76	1	49 Jalan Meru Bestari B8, Ipoh, 30020	+60192415034
@@ -1095,7 +1095,7 @@ Taman Tanjung Intan, Tanjung Rambutan	63846	51837	64	75	0	Hulu Kinta
 Tmn Kelebang Jaya, Ipoh	32255	47451	74	75	0	Taman Kelebang Jaya, Chemor	
 Tmn Kelebang Jaya, Ipoh	30515	49264	74	75	0	Taman Kelebang Jaya, Chemor	
 鸳鸯板面茶室	30748	17173	242	75	0	1 Chemor Cemerlang 4, 31200	
-364a, Kanthan Baru,31200chemor, Perak.	34178	536	121	74	1	364a, Chemor, 31200	+60165081428
+364a, Kanthan Baru,31200chemor, Perak.	34178	536	121	74	0	364a, Chemor, 31200	+60165081428
 @Kampung seri klebang chemor	16247	63466	64	74	0	Ipoh	
 Adelea Homestay	2992	46166	70	74	1	Residensi PR1MA, Ipoh, 30020	+60125299663
 Ain Barada Enterprise	7947	41992	2	74	1	66, Jln Meru Perdana 2, Chemor, 31200	+60195533402
@@ -1117,7 +1117,7 @@ Maydin Plaza Jelapang	745	52227	92	74	0	Persiaran Meru Raya 1, Ipoh
 Meng Sam Auto Air Cond Accessories	41545	64215	301	74	0	40, Psrn. Industri Bercham 1, Kawasan Perindustrian Ringan Bercham, Ipoh, 31400, Ipoh, Perak	+6055476537
 Meru Homestay	5415	47965	70	74	1	8, Laluan Meru Permai 3, Ipoh, 30020	+60124565358
 Pasar Mini Chuan Fong	51017	60718	13	74	1	Ipoh, 31150	+60174875861
-Persatuan Ekuestrian Negeri Perak	56399	30145	827	74	1	SAR Training Centre, 13A Bougainvillea A/2, Ipoh, 31350	+60189566653
+Persatuan Ekuestrian Negeri Perak	56399	30145	827	74	0	SAR Training Centre, 13A Bougainvillea A/2, Ipoh, 31350	+60189566653
 Politeknik Sultan Azlan Shah	54789	59399	56	74	1	Ipoh	
 Rasa Village	125	52258	2	74	1	Ground Floor, Mydin Mall, Jalan Meru Jaya Bestari B2, Ipoh, 30020	+6055267786
 Restoran Nasi Kandar Nasmir	35344	42402	16	74	0	Laluan Klebang Restu 2, Chemor, 31200	
@@ -1145,7 +1145,7 @@ Food & Wood Craft Cafe	35231	16726	2	73	1	22 Jalan Jelapang, Chemor, 31200
 Galaxy of Art Klebang Restu Chemor	39890	44176	46	73	0	13 Laluan Klebang Restu 21, Chemor, 31200	
 Halim House	34031	12214	129	73	1	5 Jalan Chemor Aman 5, 30450	+60175271992
 Homestay Meru Raya Ipoh	7122	47239	1	73	1	53, Lengkok Meru Permai 1, Ipoh, 30020	+60195669603
-Hup Soon Crane Sdn Bhd	30162	60730	45	73	1	Lot 149475, IGB International Industrial Park, Jln. Kuala Kangsar, Ipoh, 31200	+60179222243
+Hup Soon Crane Sdn Bhd	30162	60730	45	73	0	Lot 149475, IGB International Industrial Park, Jln. Kuala Kangsar, Ipoh, 31200	+60179222243
 Iyanis Green Beauty	1706	50604	23	73	1	1A, Jalan Meru Bestari A6, Ipoh, 30020	+60175746177
 Kampung Hijrah Chepor Ipoh	9170	27196	64	73	0	Chemor	
 Kedai Makan Aman	35157	14098	16	73	1	Lot 35449 jalan sungai siput Chemor, 31200	+60175434293
@@ -1159,7 +1159,7 @@ PostHub Meru Raya Ipoh	1160	50573	244	73	1	1 Jalan Meru Bistari A4, Ipoh, 30020	
 Pusat Pengajian Al Quran Al Baghdadi Chemor	13204	25614	50	73	1	3 Jalan Chepor Indah 25, Chemor, 31200	+60135217637
 Restoran Selera Keluarga	14922	25957	2	73	1	3, Jalan Chepor Indah 34, Chemor, 31200	+60135078879
 Roadtax Mampu Milik	63954	60611	270	73	1	113, Lorong Sungai Choh 10, Hulu Kinta, 31250	+60163853734
-SAZI Laundry	38422	39590	100	73	1	2 Jalan Klebang Elit 2, Chemor, 31200	+60146018151
+SAZI Laundry	38422	39590	100	73	0	2 Jalan Klebang Elit 2, Chemor, 31200	+60146018151
 Taman Klebang Damai	49026	46652	64	73	0	Chemor	
 The Yeop Ipoh Homestay @ Casa Kayangan Bandar Meru Raya Ipoh	5933	50499	39	73	1	BlOCK A 20, Casa Kayangan @ Meru, 7, Jalan Meru Impian B1, Ipoh, 30020	+60166606349
 Total Environmental Control	40806	64193	26	73	1	10, Persiaran Industri Bercham 11, Ipoh, 31400	+6055487955
@@ -1181,7 +1181,7 @@ Kompleks Pendidikan Al-Ummah	7224	43780	50	72	1	29 Jalan Meru Perdana 11, Chemor
 Lion Hill Steel Gate Enterprise	29081	59802	71	72	1	156, Persiaran Klebang 1, Ipoh, 30010	+60125951151
 Lynz Laundrette Dobi Express	35544	32162	100	72	1	6, Jalan Sri Klebang A/12, Chemor, 31200	+60195744569
 Maps Republic	4301	52208	74	72	0	25, Jln Meru Bestari A14, Ipoh, 30020	
-Meo's Da Pizza	29451	12597	47	72	1	17 Laluan Chemor Maju 16, 31200	+60194548701
+Meo's Da Pizza	29451	12597	47	72	0	17 Laluan Chemor Maju 16, 31200	+60194548701
 NK Spare Parts Sdn Bhd	64483	59140	150	72	1	35, Lorong Sungai Choh 10, Hulu Kinta, 31250	+60126805117
 PUTRA CARWASH & Spa Tanjung Rambutan	61223	51575	274	72	1	259 Jalan Chemor-Tanjong Rambutan, Hulu Kinta, 31250	+601116556244
 Persatuan Kontraktor Melayu Malaysia Negeri Perak	370	53705	98	72	1	D1, KOMPLEKS PERNIAGAAN DWJ@MERU, 16B1, Jln Meru Bestari B5, Ipoh, 30020	+6055250252
@@ -1199,7 +1199,7 @@ Wad Kebun Hospital Bahagia Ulu Kinta	57315	44362	275	72	1	Ipoh
 bandar baru putera ipoh Persiaran Putera 9	50762	58551	64	72	0	Ipoh	
 zms rr enterprise	8089	40730	45	72	1	10, Jln Meru Perdana 2, Chemor, 31200	+60175266007
 怡保富贵山庄Nirvana Ipoh	38115	14115	483	72	1	13 Jalan Anjung 1, Chemor, 31200	+60103701648
-A.M Luxury Furniture	33723	45711	86	71	1	28 Laluan Klebang Jaya 5, Chemor, 31200	+60175770499
+A.M Luxury Furniture	33723	45711	86	71	0	28 Laluan Klebang Jaya 5, Chemor, 31200	+60175770499
 Alizam Urus Enterprise	3624	47820	194	71	1	NO.48, PUSAT PERNIAGAAN, Jln Meru Impian A1, Ipoh, 30020	+60125888400
 An 23 & Mak Su Char Kueh Teow	20639	61365	139	71	0	2 Jalan Tawas Mewah 2, Ipoh, 30010	
 Arora Beauty Spa - Ipoh	2184	51741	23	71	0	20 Jalan Meru Bestari A10, Ipoh, 30020	+601153802769
@@ -1218,11 +1218,11 @@ KRT PEKAN Chemor	31436	12692	98	71	0	lorong ciku 6,taman mas baru, Chemor
 Kejiranan Taman Kinding Perdana	57361	22360	146	71	0	Taman Kinding Perdana, Hulu Kinta, 31250	
 MK Gadget Legacy	2770	51011	53	71	1	3A-G, Jln Meru Bestari A10, Ipoh, 30020	+601119968505
 Madrasah Al Hikmah Chemor	8191	40111	102	71	1	Lot 62592, Kg. Ulu Chepor, Chemor, 31200	
-Magic Cut Saloon	53276	5541	224	71	1	5 Jalan Chemor Mesra 2, 31200	+60149197735
+Magic Cut Saloon	53276	5541	224	71	0	5 Jalan Chemor Mesra 2, 31200	+60149197735
 Meng Tat Tyre Service Centre	35350	18854	150	71	1	38, Laluan Chemor Sinaran, 31200	+6052013969
 NADI Taman Klebang Utama	28836	56177	596	71	1	No 29, Jalan Klebang Utama 2, Ipoh, 30010	+601110307619
-Nor Zai Sup	37631	14617	121	71	1	Jalan Chemor	+60125578462
-Nor Zai Sup	37228	21176	121	71	1	Jalan Chemor	+60125578462
+Nor Zai Sup	37631	14617	121	71	0	Jalan Chemor	+60125578462
+Nor Zai Sup	37228	21176	121	71	0	Jalan Chemor	+60125578462
 Ole Cake House	34537	16022	68	71	1	LOT 246，NO 52，JALAN AMAN, Chemor, 31200	+60165581516
 Pasar Tanjung	60723	53685	252	71	0	Kebonsari, Hulu Kinta	
 Perpustakaan Komuniti Aeon Klebang	31379	9434	137	71	1	2 Jalan Klebang Perdana 4, Chemor, 31200	+60164430843
@@ -1237,7 +1237,7 @@ Taman Putra Pertama	48258	56187	64	71	0	Ipoh
 Taman Sungai Choh	61303	54776	27	71	0	Pasaraya Ekonomi Tanjung Rambutan Sdn. Bhd, 2 Lorong Sungai Choh 10, Hulu Kinta, 31250	
 Taman Tanjung Damai, Tanjung Rambutan	61662	58369	64	71	0	Ipoh	
 Taman Tawas Indah	24166	56649	27	71	0	Persiaran Klebang Selatan 7, Ipoh, 31200	
-The Kimoose Barbershop	43752	6903	110	71	1	2 Jalan Aman, Chemor, 31200	+601111118247
+The Kimoose Barbershop	43752	6903	110	71	0	2 Jalan Aman, Chemor, 31200	+601111118247
 Tong Mun Kopitiam	34998	34489	121	71	1	11, Jalan Sri Klebang A/18, Chemor, 31200	+60124993363
 iDance Academy	35157	34495	443	71	1	3A, Jalan Sri Klebang A/18, Chemor, 31200	+60146594959
 99 Speedmart 1898	35288	45681	31	70	0	Ground Floor, No : 5 & 7, Laluan Klebang 21, Chemor, 31200	+60333626863
@@ -1287,8 +1287,8 @@ Taman Tanjung Perdana Tanjung Rambutan	64153	60162	110	70	0	Taman Tanjung Perdan
 Tambun Acupuncture Academy	28194	60180	391	70	1	138A, Jalan Klebang Indah 1, Ipoh, 30010	+60104615406
 US Pizza Malaysia	818	51366	47	70	1	30 Jalan Meru Bestari B2, Ipoh, 30020	+601300223838
 Wad Forensik, Hospital Bahagia Tanjung Rambutan	64916	57881	275	70	1	Ipoh	
-desa chemor megah komuniti	48406	8092	13	70	1	2 Laluan Seri Desa 7, Chemor, 31200	+60185716400
-鼎德 Dd Food Court	44299	63972	2	70	1	113945,Jalan Bercham Desa Kencana 31400 Ipoh ,Perak	+60143370816
+desa chemor megah komuniti	48406	8092	13	70	0	2 Laluan Seri Desa 7, Chemor, 31200	+60185716400
+鼎德 Dd Food Court	44299	63972	2	70	0	113945,Jalan Bercham Desa Kencana 31400 Ipoh ,Perak	+60143370816
 Bake King Yew Hup Company	39759	63164	68	69	0	15 Persiaran Industri Bercham 9, Ipoh, 31400	+601161587911
 Barakah Homestay Ipoh	34963	55526	70	69	0	72 Klebang Prima 4, Chemor, 31200	+60164011377
 DIANZ Homestay	52292	59102	1	69	0	16 Persiaran Putera 6/2, Ipoh, 31400	+60194502269

@@ -274,7 +274,7 @@ Badang Fitness Gym	51433	23881	49	79	1	14, Persiaran SIBC 2, Bota, 32600	+601975
 Cik Yang	52058	24113	16	79	1	23, Persiaran SIBC 2, Bota, 32610	+601111401655
 Department of Electrical and Electronic Engineering	52167	5769	56	79	0	22, Jln Blok 23 - Pocket D, Bota, 31750	
 IKBN Seri Iskandar	31710	16876	287	79	1	121, Jalan Parit, Bota, 32600	+6053711300
-KopiLala	62952	22934	10	79	1	49, Jln LakeVille 2, Bota, 31750	+60165644257
+KopiLala	62952	22934	10	79	0	49, Jln LakeVille 2, Bota, 31750	+60165644257
 Pasar Tani Seri Iskandar	50511	23895	235	79	1	72, Persiaran SIBC 4, Bota, 32600	
 Pejabat Daerah Dan Tanah Perak Tengah	42979	19954	133	79	0	Kompleks Pentadbiran Daerah Perak Tengah, Bota, 32610	
 Pejabat Daerah Dan Tanah Perak Tengah	53560	26672	133	79	0	Kompleks Pentadbiran Daerah Perak Tengah, Bota, 32610	
@@ -314,7 +314,7 @@ Marrybrown @ Seri Iskandar	51649	23991	32	77	0	Persiaran SIBC 2, Bota, 32600
 Masjid Al-Muhajirin Felcra Nasaruddin	37774	50280	36	77	0	Felcra Nasaruddin, Bota, 32600	
 Mokti's Ice Cream Gula Apong	53344	26015	167	77	0	486, Seri Iskandar, 32610	
 Mrs Dobi	48150	23251	100	77	1	No 56, Persiaran 4 Dataran, Bota, 32610	+60194196172
-Nadi @ Utp	50474	641	586	77	1	Universiti Teknologi PETRONAS, Teronoh, 31750	
+Nadi @ Utp	50474	641	586	77	0	Universiti Teknologi PETRONAS, Teronoh, 31750	
 Nak Print	46148	21556	222	77	0	2, Seri Iskandar, 32610	+60104041075
 Ngelewor Lamb Shank	43480	13253	121	77	0	56, Persiaran Puncak Iskandar 2A/11, Seri Iskandar, 32600	
 Nki Bistro (Bandar U)	60905	18953	60	77	0	Bandar Universiti, Seri Iskandar, 31750	
@@ -376,7 +376,7 @@ Darul Hannan Homestay	47411	22191	243	74	1	Jalan IB2, Taman Iskandar Bistari, Bo
 Homestay Riana Seri Iskandar	37774	19893	70	74	1	No. 7, Jalan Gemilang 3/1, Taman Gemilang 32610 Seri iskandar, Bota, 32600	+60135346868
 J&T Express Seri Iskandar	52337	24193	244	74	0	NO 29  GF PERSIARAN SIBC 2 SERI ISKANDAR, Bota	
 Kuarters Balai Polis Perak Tengah	44031	16548	133	74	1	IPD Perak tengah, Bota, 32610	+601136415526
-Lakeville Bandar Universiti	62703	21887	8	74	1	Bota, 32600	
+Lakeville Bandar Universiti	62703	21887	8	74	0	Bota, 32600	
 Yusof Homestay Seri Iskandar	49897	25694	1	74	1	14 Persiaran Iskandar 12/1, Bota, 32610	+60195125030
 Bandar SIDEC, Sri Iskandar, Perak	52866	25736	64	73	0	Bota	
 Kedai Buku Syabab	60109	19061	194	73	1	5, Jalan PP 2, Bota, 32610	+6053712370
@@ -392,7 +392,7 @@ Citarasa Fartisha Restaurant and Catering	60012	19577	16	72	0	Jalan PP 4, Bota, 
 Desa Sri Iskandar. PERAK	27716	15788	64	72	0	Bota	
 GardenCafe - Tesco Seri Iskandar	63328	20468	28	72	1	1 Jalan Bandar U 1, Bota, 32610	
 Iskandar Perdana Seksyen 8, Bandar Seri Iskandar	50830	31469	80	72	0	Taman Iskandar Perdana, Bota, 32610	
-Laman Bonda	20542	27068	129	72	1	No 10 Kampung Nasaruddin 32600, Bota Kanan	+60142570276
+Laman Bonda	20542	27068	129	72	0	No 10 Kampung Nasaruddin 32600, Bota Kanan	+60142570276
 Mee Rebus Cik Mah Kg Teluk Kepayang	46136	20916	13	72	1	22 Lorong Sena 2, Teluk Intan, 36000	+60102108006
 Mesra Hati Services - Cybercafe & Photocopy Centre	52190	27307	467	72	0	No.399 Persiaran SIBC 14 , Bandar Seri Iskandar Bussiness Centre . Perak, Bota	
 Mujamada Grocer	51825	27239	13	72	1	386, Persiaran SIBC 13, Bota, 32600	+60197501545
@@ -408,7 +408,7 @@ IceLy Seri Iskandar	63334	20825	55	71	1	18, susur bandar u1, Bota, 32610	+601337
 My Family Optic	53190	26897	258	71	1	BUSINESS CENTRE, 495, Persiaran SIBC 20, Bota, 32610	+60172219621
 NH Ivory Home	51137	24209	227	71	0	70A, Persiaran SIBC 4, Bota, 32600	+60198131185
 Nasi campur medan selera seri iskandar	56814	21680	147	71	0	Bota	
-Pasaraya Puncak Iskandar	43627	14146	13	71	1	18, PSRN PUNCAK ISKANDAR 2A/13, Bota, 32610	+60122449893
+Pasaraya Puncak Iskandar	43627	14146	13	71	0	18, PSRN PUNCAK ISKANDAR 2A/13, Bota, 32610	+60122449893
 Pusat Hemodialisis Bestari Seri Iskandar	48622	22968	181	71	1	Persiaran Dataran 2, Bota, 32600	+60133113761
 Bandar Seri Iskandar, Lakeville.	63454	21612	64	70	0	Bota	
 Block 22 UTP	51853	5569	56	70	0	Bota, 31750	
