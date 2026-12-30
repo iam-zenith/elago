@@ -916,5 +916,10 @@ ElagoI18n.add("ta", {
   "Clear glass that bends the map at its edges": "ஓரங்களில் வரைபடத்தை வளைத்துக் காட்டும் தெளிவான கண்ணாடி",
   "Needs Android 15 or newer": "Android 15 அல்லது புதியது தேவை",
   "Liquid Glass": "Liquid Glass",
-  "Liquid Glass is off now: it was too slow on this device": "Liquid Glass அணைக்கப்பட்டது: இந்தச் சாதனத்தில் மிக மெதுவாக இருந்தது"
+  "Liquid Glass is off now: it was too slow on this device": "Liquid Glass அணைக்கப்பட்டது: இந்தச் சாதனத்தில் மிக மெதுவாக இருந்தது",
+  "Mini window": "சிறிய சாளரம்",
+  "Directions stay on top while you use other programs. Keep this tab open.": "மற்ற நிரல்களைப் பயன்படுத்தும்போதும் வழிகள் மேலே இருக்கும். இந்தத் தாவலைத் திறந்தே வைக்கவும்.",
+  "Phones pause websites in the background. Directions are running again.": "பின்னணியில் உள்ள இணையதளங்களை ஃபோன்கள் இடைநிறுத்தும். வழிகள் மீண்டும் இயங்குகின்றன.",
+  "Continue your trip?": "பயணத்தைத் தொடரவா?",
+  "You were on the way to {place}.": "நீங்கள் {place} நோக்கிச் சென்றுகொண்டிருந்தீர்கள்."
 });

@@ -737,5 +737,10 @@ ElagoI18n.add("ar", {
   "Clear glass that bends the map at its edges": "زجاج شفاف يثني الخريطة عند حوافه",
   "Needs Android 15 or newer": "يتطلب Android 15 أو أحدث",
   "Liquid Glass": "Liquid Glass",
-  "Liquid Glass is off now: it was too slow on this device": "تم إيقاف Liquid Glass: كان بطيئًا جدًا على هذا الجهاز"
+  "Liquid Glass is off now: it was too slow on this device": "تم إيقاف Liquid Glass: كان بطيئًا جدًا على هذا الجهاز",
+  "Mini window": "نافذة صغيرة",
+  "Directions stay on top while you use other programs. Keep this tab open.": "تبقى الاتجاهات في الأعلى أثناء استخدام برامج أخرى. أبقِ علامة التبويب هذه مفتوحة.",
+  "Phones pause websites in the background. Directions are running again.": "توقف الهواتف مواقع الويب مؤقتًا في الخلفية. عادت الاتجاهات للعمل الآن.",
+  "Continue your trip?": "هل تريد متابعة رحلتك؟",
+  "You were on the way to {place}.": "كنت في الطريق إلى {place}."
 });

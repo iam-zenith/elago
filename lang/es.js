@@ -916,5 +916,10 @@ ElagoI18n.add("es", {
   "Clear glass that bends the map at its edges": "Cristal transparente que curva el mapa en los bordes",
   "Needs Android 15 or newer": "Requiere Android 15 o posterior",
   "Liquid Glass": "Liquid Glass",
-  "Liquid Glass is off now: it was too slow on this device": "Liquid Glass se ha desactivado: iba demasiado lento en este dispositivo"
+  "Liquid Glass is off now: it was too slow on this device": "Liquid Glass se ha desactivado: iba demasiado lento en este dispositivo",
+  "Mini window": "Ventana pequeña",
+  "Directions stay on top while you use other programs. Keep this tab open.": "Las indicaciones se quedan encima mientras usas otros programas. Deja esta pestaña abierta.",
+  "Phones pause websites in the background. Directions are running again.": "Los teléfonos pausan los sitios web en segundo plano. Las indicaciones ya funcionan de nuevo.",
+  "Continue your trip?": "¿Continuar el viaje?",
+  "You were on the way to {place}.": "Ibas de camino a {place}."
 });

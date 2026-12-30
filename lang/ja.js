@@ -916,5 +916,10 @@ ElagoI18n.add("ja", {
   "Clear glass that bends the map at its edges": "縁で地図が屈折して見える透明なガラス",
   "Needs Android 15 or newer": "Android 15 以降が必要です",
   "Liquid Glass": "Liquid Glass",
-  "Liquid Glass is off now: it was too slow on this device": "Liquid Glass をオフにしました：この端末では動作が遅すぎました"
+  "Liquid Glass is off now: it was too slow on this device": "Liquid Glass をオフにしました：この端末では動作が遅すぎました",
+  "Mini window": "小さいウィンドウ",
+  "Directions stay on top while you use other programs. Keep this tab open.": "他のプログラムを使っている間も案内が手前に表示されます。このタブは開いたままにしてください。",
+  "Phones pause websites in the background. Directions are running again.": "スマホはバックグラウンドのウェブサイトを一時停止します。案内を再開しました。",
+  "Continue your trip?": "移動を続けますか？",
+  "You were on the way to {place}.": "{place}へ向かっていました。"
 });

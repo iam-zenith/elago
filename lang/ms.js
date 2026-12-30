@@ -916,5 +916,10 @@ ElagoI18n.add("ms", {
   "Clear glass that bends the map at its edges": "Kaca jernih yang membengkokkan peta di tepinya",
   "Needs Android 15 or newer": "Memerlukan Android 15 atau lebih baharu",
   "Liquid Glass": "Liquid Glass",
-  "Liquid Glass is off now: it was too slow on this device": "Liquid Glass dimatikan: terlalu perlahan pada peranti ini"
+  "Liquid Glass is off now: it was too slow on this device": "Liquid Glass dimatikan: terlalu perlahan pada peranti ini",
+  "Mini window": "Tetingkap kecil",
+  "Directions stay on top while you use other programs. Keep this tab open.": "Arah kekal di atas semasa anda menggunakan program lain. Biarkan tab ini terbuka.",
+  "Phones pause websites in the background. Directions are running again.": "Telefon menjeda laman web di latar belakang. Arah berjalan semula sekarang.",
+  "Continue your trip?": "Teruskan perjalanan anda?",
+  "You were on the way to {place}.": "Anda sedang menuju ke {place}."
 });

@@ -104,7 +104,7 @@
 
   /* ---------- Problem messages (one at a time, most important first) ---------- */
 
-  const NOTICE_ORDER = ["nomap", "insecure", "nogeo", "offline", "blocked", "mapdown", "nosignal", "weak"];
+  const NOTICE_ORDER = ["nomap", "insecure", "nogeo", "offline", "blocked", "mapdown", "nosignal", "trip", "weak"];
   const notices = {};
   const dismissed = new Set();
 
@@ -5987,6 +5987,8 @@
     setNavMore(false);
     renderCompass();
     renderMute();
+    renderMini();
+    hideNotice("trip");
     meEl.classList.add("nav");
     if (meMarker && meMarker.setPitchAlignment) meMarker.setPitchAlignment("map"); // arrow lies on the road and moves with the map
     nav.signal = null;
@@ -6023,11 +6025,96 @@
     if (isMobile) map.setPixelRatio(on ? Math.min(1.5, FULL_SHARP) : FULL_SHARP);
   }
 
+  /* ---------- Navigating while you use something else ----------
+     Computers (Chrome, Edge, Firefox): a mini window with the next turn stays on top of other programs. Browsers
+     give a hidden page no GPS, but the mini window counts as visible, so it asks for the position instead.
+     Phones: browsers pause websites in the background and nothing can change that. Directions pick up again
+     the moment you come back, also when the phone has closed the page meanwhile.
+     The Android app keeps navigating by itself (CarNavService). */
+  const mini = {
+    win: null, watch: null, hiddenAt: 0,
+    can: () => "documentPictureInPicture" in window && !window.ElagoAndroid,
+    async open() {
+      if (!mini.can() || !nav.on) return;
+      if (mini.win) { mini.close(); return; }
+      let w;
+      try { w = await window.documentPictureInPicture.requestWindow({ width: 360, height: 190 }); } catch (e) { return; }
+      mini.win = w;
+      const d = w.document, page = document.documentElement;
+      d.documentElement.className = page.className; d.documentElement.lang = page.lang; d.documentElement.dir = page.dir;
+      d.title = "ElaGo!";
+      const css = d.createElement("link");
+      css.rel = "stylesheet"; css.href = new URL("app.css", location.href).href;
+      d.head.append(css);
+      d.body.className = "mini-page";
+      d.body.innerHTML = '<div class="mini"><div class="mini-top"><svg class="mini-arrow" aria-hidden="true"></svg><div><span class="mini-dist"></span><span class="mini-instr"></span></div></div>' +
+        '<div class="mini-low"><span class="mini-eta"><strong></strong><span></span></span><button type="button" class="mini-sound"><svg viewBox="0 0 24 24" aria-hidden="true"></svg></button></div></div>';
+      d.querySelector(".mini-sound").addEventListener("click", () => { $("navMute").click(); mini.update(); });
+      try {
+        mini.watch = w.navigator.geolocation.watchPosition((p) => { if (document.hidden) onPosition(p); }, () => {}, { enableHighAccuracy: true, maximumAge: 0 });
+      } catch (e) { /* the page's own readings still work while you can see it */ }
+      // A hidden page's own timers slow down: the mini window's don't
+      w.setInterval(() => { if (document.hidden && talk.queued) runTalkQueue(); }, 200);
+      w.setInterval(() => { if (document.hidden) updateNavUi(); }, 2000);
+      w.addEventListener("pagehide", () => { if (mini.win === w) { mini.win = null; renderMini(); } });
+      mini.update();
+      renderMini();
+      toast(tr("Directions stay on top while you use other programs. Keep this tab open."), 4500);
+    },
+    close() { const w = mini.win; mini.win = null; if (w) w.close(); renderMini(); },
+    // The same words and arrow as the green banner
+    update() {
+      if (!mini.win) return;
+      const q = (s) => mini.win.document.querySelector(s), put = (s, t) => { const el = q(s); if (el && el.textContent !== t) el.textContent = t; };
+      const draw = (el, href) => { if (el.dataset.now !== href) { el.dataset.now = href; const sym = document.querySelector(href); el.innerHTML = sym ? sym.innerHTML : ""; } };
+      draw(q(".mini-arrow"), nav.arrived ? "#i-pin-drop" : $("navArrowUse").getAttribute("href"));
+      q(".mini-arrow").setAttribute("viewBox", nav.arrived ? "0 0 24 24" : $("navArrow").getAttribute("viewBox") || "0 0 24 24");
+      q(".mini-arrow").classList.toggle("flip", !nav.arrived && $("navArrow").classList.contains("flip"));
+      put(".mini-dist", nav.arrived ? tr("You're here!") : $("navDist").textContent);
+      put(".mini-instr", nav.arrived ? nav.dest.name : $("navInstr").textContent);
+      put(".mini-eta strong", nav.arrived ? "" : $("navLeft").textContent);
+      put(".mini-eta span", nav.arrived ? "" : $("navMeta").textContent);
+      draw(q(".mini-sound svg"), $("navMuteIcon").getAttribute("href"));
+      q(".mini-sound").setAttribute("aria-label", $("navMute").getAttribute("aria-label"));
+    }
+  };
+  function renderMini() {
+    $("navMini").hidden = !mini.can();
+    $("navMini").setAttribute("aria-pressed", String(!!mini.win));
+  }
+  // Left the page and came back while navigating
+  function navAway() {
+    if (document.hidden) {
+      mini.hiddenAt = Date.now();
+      if (nav.on && !nav.arrived) keepTrip();
+      return;
+    }
+    const away = mini.hiddenAt ? Date.now() - mini.hiddenAt : 0;
+    mini.hiddenAt = 0;
+    if (!nav.on || nav.arrived || window.ElagoAndroid) return;
+    if (Date.now() - loc.lastFixAt > 4000) watchLocation();         // some phones don't start the GPS again by themselves
+    if (isMobile && away > 8000) toast(tr("Phones pause websites in the background. Directions are running again."), 4500);
+  }
+  // The trip you're on, in case the phone closes the page while you're in another app
+  function keepTrip() {
+    const d = nav.dest;
+    if (d) store.set("onTrip", { t: Date.now(), mode: nav.mode, to: { id: d.id, name: d.name, cls: d.cls, kind: d.kind, addr: d.addr, lon: d.lon, lat: d.lat, dropped: d.dropped } });
+  }
+  function offerTrip() {
+    const o = store.get("onTrip", null);
+    store.set("onTrip", null);
+    if (!o || !o.to || !(Date.now() - o.t < 45 * 60000) || !isFinite(o.to.lon) || !isFinite(o.to.lat)) return;
+    showNotice("trip", { icon: "i-directions", tone: "warn", title: tr("Continue your trip?"), text: tr("You were on the way to {place}.", { place: o.to.name }),
+      action: { label: tr("Continue"), run: () => { hideNotice("trip"); openRoute(o.to, { mode: o.mode }); } } });
+  }
+
   // Exit: back to the directions for the same place, from where you are now (like Google Maps).
   // toExplore (after arriving, or going somewhere else): back to the Explore screen.
   function endNav(toExplore) {
     if (!nav.on) return;
     nav.on = false;
+    mini.close();
+    store.set("onTrip", null);
     roadPill.set("");
     const backToRoute = !toExplore && route.open && !!route.dest;
     clearInterval(nav.lostTimer);
@@ -6290,6 +6377,7 @@
     $("navLeft").title = [tr("Moving normally"), tr("A bit slower than usual"), tr("Moving much slower than usual")][level];
     renderSpeed(lost);
     roadPill.update();
+    mini.update();
     if (!$("navSteps").hidden) renderNavSteps();
     if (nav.on) {
       const top = $("navBanner").getBoundingClientRect().bottom;
@@ -6816,6 +6904,8 @@
 
   function arrive() {
     nav.arrived = true;
+    store.set("onTrip", null);
+    mini.update();
     nav.target = [nav.dest.lon, nav.dest.lat];
     speak(tr("You're here!"), false, { alert: true });
     checkRoadAlerts();                  // clears the alert card and pins
@@ -8432,7 +8522,9 @@
     });
     document.addEventListener("visibilitychange", () => {
       if (nav.on && document.visibilityState === "visible" && !nav.wake) keepAwake();
+      navAway();
     });
+    $("navMini").addEventListener("click", mini.open);
     // Home
     $("homeChip").addEventListener("click", onHomeChip);
     $("placeHome").addEventListener("click", () => {
@@ -8592,6 +8684,7 @@
   initLocation();
   registerServiceWorker();
   openLinkedPlace();
+  offerTrip();
   setTimeout(ownWarmUp, 2500);
 
   // For testing in the browser console only

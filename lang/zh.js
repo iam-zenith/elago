@@ -916,5 +916,10 @@ ElagoI18n.add("zh", {
   "Clear glass that bends the map at its edges": "透明玻璃，边缘会折射地图",
   "Needs Android 15 or newer": "需要 Android 15 或更高版本",
   "Liquid Glass": "Liquid Glass",
-  "Liquid Glass is off now: it was too slow on this device": "已关闭 Liquid Glass：在此设备上运行太慢"
+  "Liquid Glass is off now: it was too slow on this device": "已关闭 Liquid Glass：在此设备上运行太慢",
+  "Mini window": "小窗口",
+  "Directions stay on top while you use other programs. Keep this tab open.": "使用其他程序时，导航会保持在最上层。请不要关闭此标签页。",
+  "Phones pause websites in the background. Directions are running again.": "手机会暂停后台网页。导航现已恢复。",
+  "Continue your trip?": "继续行程？",
+  "You were on the way to {place}.": "您正在前往{place}。"
 });
