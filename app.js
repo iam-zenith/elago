@@ -288,7 +288,10 @@
 
     // Stop following when you drag the map yourself
     map.on("dragstart", (e) => { if (e.originalEvent) { stopFollowing(); navStopFollow(); } });
-    map.on("zoomend", (e) => { if (nav.on && e.originalEvent) navOwnZoom(map.getZoom()); });
+    // Navigating: any move by hand pauses the camera until Re-centre. The wheel and double tap are caught
+    // before the map starts moving, or the camera's next frame would cancel them.
+    ["zoomstart", "rotatestart", "pitchstart"].forEach((n) => map.on(n, (e) => { if (e.originalEvent) navStopFollow(); }));
+    ["wheel", "dblclick"].forEach((n) => map.on(n, navStopFollow));
     map.on("rotatestart", (e) => { if (e.originalEvent && loc.headingMode) { loc.headingMode = false; setLocateState(); } });
     map.on("rotate", updateCompassButton);
     map.on("pitch", updateCompassButton);
@@ -5153,10 +5156,10 @@
   const NAV_MODES = {
     // off: metres from the route before you count as off it; arrive: metres from the end;
     // say: when to speak (far, near, now); then: show the turn after next within this distance
-    foot: { off: 30, arrive: 18, say: [150, 40, 12], then: 80,  zoom: 17.8, pitch: 50 },
-    bike: { off: 35, arrive: 25, say: [300, 80, 18], then: 120, zoom: 17.2, pitch: 55 },
-    moto: { off: 40, arrive: 30, say: [700, 220, 40], then: 280, zoom: 16.8, pitch: 55 },
-    car:  { off: 45, arrive: 35, say: [800, 250, 45], then: 300, zoom: 16.6, pitch: 55 }
+    foot: { off: 30, arrive: 18, say: [150, 40, 12], then: 80 },
+    bike: { off: 35, arrive: 25, say: [300, 80, 18], then: 120 },
+    moto: { off: 40, arrive: 30, say: [700, 220, 40], then: 280 },
+    car:  { off: 45, arrive: 35, say: [800, 250, 45], then: 300 }
   };
   const nav = {
     on: false, mode: null, dest: null, r: null, full: true,
@@ -5164,7 +5167,7 @@
     along: 0, idx: 0, snap: null, onRoute: true,
     offCount: 0, lastReroute: 0, rerouting: false,
     spoken: new Set(), muted: false, arrived: false,
-    follow: true, disp: null, target: null, bearing: 0, targetBearing: 0, zoom: 17, pitch: 55, userZoom: false,
+    follow: true, disp: null, target: null, bearing: 0, targetBearing: 0, zoom: 17, pitch: 55, cam: null, move: null,
     last: null, ema: null, wake: null, lostTimer: 0
   };
 
@@ -5889,12 +5892,11 @@
     nav.target = null;
     nav.ema = null;
     nav.via = null; nav.noTolls = false;
-    nav.speedMs = 0; nav.fixT = 0; nav.alongMode = false; nav.dispAlong = null; nav.glideVersion = -1;
-    nav.userZoom = false; nav.nearTurn = false; nav.turnOwn = false; nav.quickOut = 0;
+    nav.speedMs = (loc.fix && loc.fix.speed) || 0; nav.fixT = 0; nav.alongMode = false; nav.dispAlong = null; nav.glideVersion = -1;
+    nav.nearTurn = false; nav.cam = null; nav.move = null;      // the camera glides in from where the map is now
     clearTimeout(turnOutTimer); turnOutTimer = 0;
     nav.sound = store.get("sound", store.get("muted", false) ? "off" : "on");
-    nav.zoom = NAV_MODES[nav.mode].zoom;
-    nav.pitch = NAV_MODES[nav.mode].pitch;
+    setNavZoom();
     nav.bearing = map ? map.getBearing() : 0;
     loadNavRoute(sel.r, sel.full);
     resetRoadAlerts();
@@ -6036,17 +6038,16 @@
     $("navMuteIcon").setAttribute("href", s === "off" ? "#i-sound-off" : s === "alerts" ? "#i-sound-alert" : "#i-sound");
   }
 
-  // Close-up at turns: from 300 m before a turn the map zooms in until the scale is 50 m, and 0.3 seconds
-  // after the turn it zooms out again (unless the next turn is already within 300 m).
-  // The rest of the way it follows your speed, or the zoom you chose yourself.
-  const TURN_BEFORE = 300, TURN_OUT_MS = 300;
+  // The camera while navigating. nav-camera.js decides how close and how tilted (all its numbers are there):
+  // by your speed, and closer near a turn. navCamTick moves the map; moving it by hand pauses that until Re-centre.
+  const CAM = window.ElagoNavCam;
   let turnOutTimer = 0;
   function atTurn() {
     if (!nav.onRoute) return !!nav.nearTurn;
     // Where the arrow is drawn, so it fits what you see and doesn't wait for the next GPS reading
     const at = nav.alongMode && nav.dispAlong != null ? nav.dispAlong : nav.along;
     if (at < nav.turnDone - 60) nav.turnDone = -1;                 // really back before it
-    const reach = TURN_BEFORE + (nav.nearTurn ? 20 : 0);           // GPS wobble at the edge doesn't zoom in and out
+    const reach = CAM.TUNE.turn.from + (nav.nearTurn ? CAM.TUNE.turn.slack : 0);           // GPS wobble at the edge doesn't zoom in and out
     let near = false;
     for (const s of nav.steps) {
       if (!isTurn(s.st.maneuver) || s.along <= nav.turnDone) continue;
@@ -6060,30 +6061,22 @@
     const near = atTurn();
     if (near) {
       clearTimeout(turnOutTimer); turnOutTimer = 0;
-      if (!nav.nearTurn) { nav.nearTurn = true; nav.turnOwn = false; setNavZoom(); }
+      if (!nav.nearTurn) { nav.nearTurn = true; setNavZoom(); }
     } else if (nav.nearTurn && !turnOutTimer) {
       turnOutTimer = setTimeout(() => {
         turnOutTimer = 0;
         if (!nav.on || atTurn()) return;
-        nav.nearTurn = false; nav.turnOwn = false;
-        nav.quickOut = performance.now() + 1500;                   // this zoom-out is a quick one
+        nav.nearTurn = false;
         setNavZoom();
         scheduleNavCam();
-      }, TURN_OUT_MS);
+      }, CAM.TUNE.turn.afterMs);
     }
   }
-  // The zoom where the longest scale bar (96 px) is just over 50 m
-  const turnZoom = (lat) => Math.log2(40075017 / 512 * Math.cos(toRad(lat)) * 96 / 52);
   function setNavZoom() {
-    if (nav.nearTurn && nav.turnOwn) return;    // you zoomed by hand at this turn: leave it
-    const fix = loc.fix, v = (fix && fix.speed) || 0, usual = NAV_MODES[nav.mode].zoom;
-    const base = nav.userZoom ? nav.ownZoom : byRoadMode(nav.mode) && v > 12 ? (v > 22 ? 15.6 : 16.1) : usual;
-    nav.zoom = nav.nearTurn && fix ? Math.max(base, turnZoom(fix.lat)) : base;
-  }
-  function navOwnZoom(z) {
-    nav.zoom = z;
-    if (nav.nearTurn) nav.turnOwn = true;
-    else { nav.userZoom = true; nav.ownZoom = z; }
+    const v = nav.onRoute || !loc.fix || loc.fix.speed == null ? nav.speedMs : loc.fix.speed;
+    nav.cam = CAM.aim(nav.cam, { kmh: (v || 0) * 3.6, turn: nav.nearTurn, t: performance.now() });
+    nav.zoom = nav.cam.zoom;
+    nav.pitch = nav.cam.pitch;
   }
 
   // Every GPS reading while navigating
@@ -6886,12 +6879,7 @@
     updateSignal();
     watchTurn();
     if (nav.follow && pointersDown === 0 && !camBusy) {
-      const z = map.getZoom(), pt = map.getPitch();
-      const dz = nav.zoom - z, dp = nav.pitch - pt;
-      map.jumpTo({ center: nav.disp, bearing: nav.northUp ? 0 : nav.bearing,
-        zoom: Math.abs(dz) > 0.01 ? z + dz * ease(dt, performance.now() < nav.quickOut ? 0.25 : 0.6) : nav.zoom,
-        pitch: Math.abs(dp) > 0.2 ? pt + dp * ease(dt, 0.45) : nav.pitch });
-      more = more || Math.abs(dz) > 0.01 || Math.abs(dp) > 0.2;
+      more = moveNavCam(dt) || more;
       updateBuildings3D();
       renderCompass();
     }
@@ -6910,16 +6898,50 @@
     }
     if (more) scheduleNavCam(); else navLastT = 0;
   }
+  // Start (or start again) from wherever the map is now
+  function startNavMove() {
+    const pad = mapPadding(), el = map.getContainer();
+    // The point of the map that's now where you will be on the screen
+    const from = map.unproject([(pad.left + el.clientWidth - pad.right) / 2, (pad.top + el.clientHeight - pad.bottom) / 2]);
+    const z = map.getZoom(), size = 512 * Math.pow(2, z);
+    const a = maplibregl.MercatorCoordinate.fromLngLat(from), b = maplibregl.MercatorCoordinate.fromLngLat(nav.disp);
+    let dx = (a.x - b.x) * size, dy = (a.y - b.y) * size;             // how far off you are, in screen pixels
+    if (Math.hypot(dx, dy) > CAM.TUNE.farScreens * Math.max(el.clientWidth, el.clientHeight)) dx = dy = 0;
+    const turned = angleDiff(nav.northUp ? 0 : nav.bearing, map.getBearing());
+    map.setPadding(pad);
+    nav.move = { zoom: { x: z, v: 0 }, pitch: { x: map.getPitch(), v: 0 }, off: { x: 1, v: 0 }, dx, dy, turned };
+  }
+  // One frame of the camera. True while it's still on its way.
+  function moveNavCam(dt) {
+    if (!nav.move) startNavMove();
+    const m = nav.move;
+    const go = (k, target, tiny) => {
+      m[k] = CAM.glide(m[k], target, dt);
+      if (Math.abs(m[k].x - target) < tiny && Math.abs(m[k].v) < tiny * 5) { m[k] = { x: target, v: 0 }; return false; }
+      return true;
+    };
+    const a = go("zoom", nav.zoom, 0.003), b = go("pitch", nav.pitch, 0.05), c = go("off", 0, 0.0005);
+    let center = nav.disp;
+    if (m.off.x) {
+      const size = 512 * Math.pow(2, m.zoom.x), at = maplibregl.MercatorCoordinate.fromLngLat(nav.disp);
+      center = new maplibregl.MercatorCoordinate(at.x + m.dx * m.off.x / size, at.y + m.dy * m.off.x / size).toLngLat();
+    }
+    map.jumpTo({ center, bearing: (nav.northUp ? 0 : nav.bearing) + m.turned * m.off.x, zoom: m.zoom.x, pitch: m.pitch.x });
+    return a || b || c;
+  }
   function navStopFollow() {
     if (!nav.on || !nav.follow) return;
     nav.follow = false;
+    nav.move = null;
     roadPill.set("");                       // the Re-centre button takes its place
     $("navRecenter").hidden = false;
   }
   function navRecenter() {
     nav.follow = true;
+    nav.move = null;                        // glides back from where you left the map
+    if (map && camBusy) map.stop();         // still flying to the overview: turn round now
     $("navRecenter").hidden = true;
-    if (map) map.setPadding(mapPadding());
+    setNavZoom();
     roadPill.update();
     scheduleNavCam();
   }
@@ -8250,8 +8272,8 @@
     $("gpsCentre").addEventListener("click", () => { toggleGpsCard(false); onLocateTap(); });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("gpsCard").hidden) toggleGpsCard(false); });
     $("locateBtn").addEventListener("click", onLocateTap);
-    $("zoomIn").addEventListener("click", () => map && map.zoomIn({ duration: reduceMotion.matches ? 0 : 250 }));
-    $("zoomOut").addEventListener("click", () => map && map.zoomOut({ duration: reduceMotion.matches ? 0 : 250 }));
+    $("zoomIn").addEventListener("click", () => map && (navStopFollow(), map).zoomIn({ duration: reduceMotion.matches ? 0 : 250 }));
+    $("zoomOut").addEventListener("click", () => map && (navStopFollow(), map).zoomOut({ duration: reduceMotion.matches ? 0 : 250 }));
     $("compassBtn").addEventListener("click", () => map && map.easeTo({ bearing: 0, pitch: 0, duration: reduceMotion.matches ? 0 : 400 }));
 
 

@@ -4,7 +4,7 @@
    search or directions answers.
 
    When you upload a new version, raise the number below by one. */
-const VERSION = "elago-v142";
+const VERSION = "elago-v143";
 const VOICE_ENGINE = "voice-engine-1";   // Elara's voice: see the fetch handler below
 
 const APP_FILES = [
@@ -17,6 +17,7 @@ const APP_FILES = [
   "countries-list.js",
   "outlines.json",
   "theme.js",
+  "nav-camera.js",
   "map-style.js",
   "places-worker.js",
   "test-mode.js",
