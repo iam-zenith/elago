@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ElaGo!</title>
+<meta name="description" content="ElaGo! is a free map and navigation app with turn-by-turn directions.">
+<link rel="icon" href="icons/favicon-32.png">
+<style>
+:root { color-scheme: light dark; --ink: #0E1B2C; --soft: #4A5A6E; --bg: #FFFFFF; --card: #F2F5F9; --line: #DCE3EC; --link: #0A55D6; }
+@media (prefers-color-scheme: dark) { :root { --ink: #EAF0F7; --soft: #A9B7C8; --bg: #0F151D; --card: #19222D; --line: #2C3846; --link: #7FB0FF; } }
+@font-face { font-family: Inter; src: url(fonts/inter.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: Nunito; src: url(fonts/nunito.woff2) format("woff2"); font-weight: 200 1000; font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.65 Inter, system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 72px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+header img { width: 60px; height: 60px; }
+h1, h2 { font-family: Nunito, system-ui, sans-serif; line-height: 1.2; }
+h1 { margin: 0; font-size: 30px; font-weight: 800; }
+h2 { margin: 40px 0 8px; font-size: 22px; font-weight: 800; }
+p { margin: 10px 0; }
+ul { padding-inline-start: 22px; } li { margin: 6px 0; }
+a { color: var(--link); }
+.date { margin: 2px 0 0; color: var(--soft); font-size: 15px; }
+.short { background: var(--card); border-radius: 18px; padding: 8px 20px; }
+dl { margin: 12px 0; } dt { font-weight: 700; padding-top: 14px; border-top: 1px solid var(--line); } dd { margin: 2px 0 14px; color: var(--soft); }
+.go { display: inline-block; padding: 12px 24px; border-radius: 24px; background: #0A66FF; color: #FFFFFF; font-weight: 700; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header><img src="icons/icon-192.png" alt="ElaGo! logo"><div><h1>ElaGo!</h1><p class="date">Maps and turn-by-turn directions</p></div></header>
+
+<p>ElaGo! is a free map and navigation app. Find a place, see the ways to get there, and follow spoken directions on foot, by bicycle, by motorbike or by car. It works in your web browser and as an Android app.</p>
+<p><a class="go" href="./">Open ElaGo!</a></p>
+
+<h2>What ElaGo! does</h2>
+<ul>
+<li>Searches for places and addresses around the world</li>
+<li>Compares routes for walking, cycling, riding and driving</li>
+<li>Guides you turn by turn, with voice, in 11 languages</li>
+<li>Warns you about speed cameras on the road ahead, and about traffic where live traffic is available</li>
+<li>Lets you save your Home and favourite places</li>
+<li>Has Elara, a helper you can ask for places and directions</li>
+</ul>
+
+<h2>Signing in with Google</h2>
+<p>ElaGo! works without an account. Optional sign-in is being prepared and is not switched on yet. When it is, ElaGo! will ask Google only for your name, email address and profile picture. They are used to sign you in, show your profile, and keep your Home, saved places and main settings the same on all your devices. They are not used for advertising.</p>
+
+<h2>Your privacy</h2>
+<p>ElaGo! has no ads and no tracking. Read the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Service</a>.</p>
+
+<h2>Contact</h2>
+<p><a href="https://github.com/iam-zenith/elago/issues">Ask a question or report a problem on GitHub</a>. Messages there are public.</p>
+</main>
+</body>
+</html>
