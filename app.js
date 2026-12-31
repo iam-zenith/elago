@@ -8,6 +8,7 @@
   "use strict";
 
   const CFG = window.ELAGO_CONFIG;
+  const TRAFFIC = window.ElagoTheme.traffic;                  // fixed colours, never changed by a look
   const $ = (id) => document.getElementById(id);
 
   // Words in your language (i18n.js and the lang folder). tr("Turn on") → "Hidupkan"
@@ -2968,6 +2969,14 @@
   try { if (window.ElagoAndroid && ElagoAndroid.systemDark) phoneDark = !!ElagoAndroid.systemDark(); } catch (e) { /* older app */ }
   window.__elagoSystemDark = (on) => { phoneDark = !!on; followSystemTheme(); };
 
+  // The chosen colours (Premium): only what this person may use. Without Premium the choice is kept, not shown
+  function lookNow() {
+    const want = store.get("look", {}) || {}, out = {};
+    for (const kind in ElagoLooks.FEATURE) if (want[kind] && ElagoPremium.can(ElagoLooks.FEATURE[kind])) out[kind] = want[kind];
+    return out;
+  }
+  function wearLook() { ElagoLooks.apply(lookNow()); setTheme(theme); }
+
   // Light or dark: the glass, the page colours and the map all switch together
   function setTheme(t) {
     theme = t;
@@ -3355,7 +3364,7 @@
 
   // Only one panel open at a time; tapping the map closes it
   let openPanelId = null;
-  const PANEL_BUTTONS = { layersPanel: "layersBtn", settingsPanel: "profileBtn", profileMenu: "profileBtn", creditsPanel: "profileBtn", accountPanel: "profileBtn" };
+  const PANEL_BUTTONS = { layersPanel: "layersBtn", settingsPanel: "profileBtn", profileMenu: "profileBtn", creditsPanel: "profileBtn", accountPanel: "profileBtn", premiumPanel: "profileBtn" };
   function togglePanel(id) {
     if (openPanelId === id) { closePanels(); return; }
     closePanels();
@@ -3364,7 +3373,7 @@
     $(id).hidden = false;
     $(PANEL_BUTTONS[id]).setAttribute("aria-expanded", "true");
     if (id === "profileMenu") renderProfile();
-    if (id === "settingsPanel") renderVoices();
+    if (id === "settingsPanel") { renderVoices(); if (typeof premium !== "undefined") premium.refresh(); }
   }
   // Open Settings at one of its sections (Language, Voice)
   function openSettingsAt(sectionId) {
@@ -3386,6 +3395,7 @@
   function wirePanels() {
     $("layersBtn").addEventListener("click", () => togglePanel("layersPanel"));
     $("profileBtn").addEventListener("click", () => togglePanel(openPanelId && PANEL_BUTTONS[openPanelId] === "profileBtn" ? openPanelId : "profileMenu"));
+    ["menuPremium", "premiumBack"].forEach((id, i) => $(id).addEventListener("click", () => togglePanel(i ? "profileMenu" : "premiumPanel")));
     ["menuAccount", "accountBack"].forEach((id, i) => $(id).addEventListener("click", () => togglePanel(i ? "profileMenu" : "accountPanel")));
     $("settingsBack").addEventListener("click", () => togglePanel("profileMenu"));
     $("menuSettings").addEventListener("click", () => togglePanel("settingsPanel"));
@@ -4153,7 +4163,7 @@
     if (!map.getSource("route-traffic")) map.addSource("route-traffic", { type: "geojson", maxzoom: LINE_ZOOM, data: routeTrafficFC() });
     map.addLayer({ id: "route-traffic", type: "line", source: "route-traffic",
       layout: { "line-join": "round", "line-cap": "round" },
-      paint: { "line-color": ["match", ["get", "cls"], 1, "#F5921E", 2, "#E5383B", "#8E1020"],
+      paint: { "line-color": ["match", ["get", "cls"], 1, TRAFFIC.busyRoute, 2, TRAFFIC.slow, TRAFFIC.jam],
                "line-width": W(4.2, 7.3, 13.5) } }, before);
     map.addLayer({ id: "route-ends", type: "circle", source: "route", filter: ["==", ["get", "end"], true],
       paint: { "circle-color": "#FFFFFF", "circle-stroke-color": "#1F1F1F", "circle-pitch-alignment": "map",
@@ -4668,8 +4678,8 @@
         filter: ["any", ["<", ["get", "traffic_level"], 0.75], ["has", "road_closure"],
           ["!", ["in", ["get", "road_type"], ["literal", ["Local road", "Minor local road"]]]]],
         layout: { "line-join": "round", "line-cap": "round", visibility: prefs.traffic && liveOn() ? "visible" : "none" },
-        paint: { "line-color": ["case", ["has", "road_closure"], "#7A1020",
-                   ["step", ["get", "traffic_level"], "#E5383B", 0.45, "#F2C200", 0.75, "#1FB35B"]],
+        paint: { "line-color": ["case", ["has", "road_closure"], TRAFFIC.closed,
+                   ["step", ["get", "traffic_level"], TRAFFIC.slow, 0.45, TRAFFIC.busy, 0.75, TRAFFIC.clear]],
                  "line-width": w, "line-offset": o, "line-opacity": 0.95 } },
         map.getLayer("road-shield") ? "road-shield" : undefined);
     }
@@ -4684,7 +4694,7 @@
       }
       map.addLayer({ id: "live-traffic-road", type: "line", source: "livesnap", minzoom: SNAP_Z,
         layout: { "line-join": "round", "line-cap": "round", visibility: prefs.traffic && liveOn() ? "visible" : "none" },
-        paint: { "line-color": ["match", ["get", "cls"], 0, "#1FB35B", 1, "#F2C200", 2, "#E5383B", "#7A1020"],
+        paint: { "line-color": ["match", ["get", "cls"], 0, TRAFFIC.clear, 1, TRAFFIC.busy, 2, TRAFFIC.slow, TRAFFIC.closed],
                  "line-width": w, "line-offset": o, "line-opacity": 0.95 } },
         map.getLayer("road-shield") ? "road-shield" : undefined);
       queueSnap();
@@ -4701,7 +4711,7 @@
       layout: { "line-join": "round", "line-cap": "round", visibility: prefs.traffic && !liveOn() ? "visible" : "none" },
       // Green: moving normally · Yellow: busy but still moving · Red: slow.
       // A little thinner than the road itself, so the road shows on both sides.
-      paint: { "line-color": ["step", ["get", "r"], "#E5383B", 0.45, "#F2C200", 0.75, "#1FB35B"],
+      paint: { "line-color": ["step", ["get", "r"], TRAFFIC.slow, 0.45, TRAFFIC.busy, 0.75, TRAFFIC.clear],
                "line-width": window.ElagoStyle.trafficWidth ? window.ElagoStyle.trafficWidth({ _: 1.25 }) : 3,
                "line-opacity": 0.95 } }, before);
   }
@@ -8675,6 +8685,7 @@
     document.querySelectorAll(".ask-note").forEach((n) => { n.textContent = "Elara works inside ElaGo!. Your phone turns speech into words."; });
   }
   I18N.translateDom();
+  ElagoLooks.apply(lookNow());
   setTheme(wantedTheme());
   applyGlass();
   initLiquid();
@@ -8699,7 +8710,7 @@
 
   // For testing in the browser console only
   // Sign-in and the same places on every device: only when config.js has the account service (account.js)
-  if (window.ElagoAccount) ElagoAccount.create({ cfg: CFG, store, tr, toast, app: {
+  const account = window.ElagoAccount && ElagoAccount.create({ cfg: CFG, store, tr, toast, app: {
     native: !!(window.ElagoAndroid || window.ElagoIOS),
     busy: () => nav.on || route.open,
     setPhoto: (blob) => setProfilePhoto(blob, true),
@@ -8710,11 +8721,19 @@
       if (openPanelId === "profileMenu") renderProfile();
     }
   } });
+  // Premium Pack: what is free and what isn't is in premium.js. AI goes only through our own backend (ai-service.js)
+  const ai = ElagoAI.create({ cfg: CFG, tr, lang: I18N.code, account: () => account });
+  const premium = ElagoPremiumUI.create({ store, tr, toast, ai, wearLook, isDark: () => theme === "dark",
+    openPanel(id, evenOpen) {
+      if (id === "looksSection") { premium.refresh(); openSettingsAt(id); }
+      else if (openPanelId !== id || !evenOpen) togglePanel(id);
+      $(openPanelId || id).scrollTop = id === "looksSection" ? $("settingsPanel").scrollTop : 0;
+    } });
   window.ElaGo = { get map() { return map; }, loc, route, nav, ask, own, alerts: al, av3 };
   // The phone apps show navigation on the car's screen (Android Auto, Apple CarPlay) with these same functions,
   // so there is only one navigation engine. Used by nav-state.js and car/car-link.js.
   if (window.ElagoAndroid || window.ElagoIOS) window.ElaGo.car = { nextSteps, instruction, roadOf, arrowFor, remainingSeconds, routeTrafficFC, searchPlaces,
-    openRoute, closeRoute, startNav, endNav, startLocation, getHome, renderMute, stopSpeech, useMiles, currentHeading, pointAt, store, tr, NO_ADDR,
+    lookNow, openRoute, closeRoute, startNav, endNav, startLocation, getHome, renderMute, stopSpeech, useMiles, currentHeading, pointAt, store, tr, NO_ADDR,
     shownAlert: () => ({ title: $("raTitle").textContent, sub: $("raSub").textContent }) };
   if (window.ElaGo.car && window.ElagoNavState) window.ElaGo.state = ElagoNavState.create({ nav, loc, alerts: al, fn: window.ElaGo.car });
 })();

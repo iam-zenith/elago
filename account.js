@@ -87,7 +87,7 @@
       store.set("acct", s);
       return s;
     }
-    function forget() { store.set("acct", null); store.set("acctBase", null); clearTimeout(timer); state = ""; lastSync = 0; }
+    function forget() { if (window.ElagoPremium) ElagoPremium.setServer(null); store.set("acct", null); store.set("acctBase", null); clearTimeout(timer); state = ""; lastSync = 0; }
 
     // A fresh pass when the old one runs out. One tab at a time, because each refresh code works once
     async function token(force) {
@@ -121,6 +121,7 @@
         if (!session() || session().id !== who) return [];
         const R = row && row.data && typeof row.data === "object" ? row.data : {};
         const L = local(), M = merge(L, R, store.get("acctBase", null));
+        if (go === 0) premium();
         const changed = KEYS.filter((k) => !same(L[k], M[k]));
         quiet = true;
         try { changed.forEach((k) => store.set(k, M[k])); } finally { quiet = false; }
@@ -139,6 +140,10 @@
         return changed;
       }
       throw new Problem(409);
+    }
+    // Until when this person has Premium (premium.js). Asked with each sync; no answer changes nothing
+    function premium() {
+      if (window.ElagoPremium && ElagoPremium.shown) data("premium?select=until").then((r) => { if (session()) ElagoPremium.setServer(r && r[0] ? r[0].until : null); }).catch(() => {});
     }
     function sync() {
       if (!session()) return Promise.resolve([]);
@@ -293,7 +298,7 @@
     window.addEventListener("storage", (e) => { if (e.key === "elago.acct") draw(); });
     draw();
     returned().then((done) => { if (!done && session()) later(1500); });
-    return { get signedIn() { return !!session(); }, sync, signOut };
+    return { get signedIn() { return !!session(); }, sync, signOut, token: () => token() };
   }
 
   window.ElagoAccount = { create, merge, KEYS };

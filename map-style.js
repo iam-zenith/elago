@@ -13,6 +13,8 @@
   // The colours themselves are in theme.js, one set for light and one for dark
   const PAL = window.ElagoTheme, C = {};
   for (const k in PAL.light.map) C[k] = T(PAL.light.map[k], PAL.dark.map[k]);
+  // The same colours again after a look changed them. applyTheme() then puts them on the map
+  function refreshColors() { for (const k in C) { C[k].light = PAL.light.map[k]; C[k].dark = PAL.dark.map[k]; } }
 
   const REG = ["Noto Sans Regular"];
   const BOLD = ["Noto Sans Bold"];
@@ -868,6 +870,6 @@
     return null;
   }
 
-  window.ElagoStyle = { setNavigating, showDetails, tileUrl: () => tileNow, build, applyTheme, applyLayers, resetLayerState, setBuildings3D, makeImage, familyOf, pinFor, pinPicture, PIN_TIP_LIFT,
+  window.ElagoStyle = { refreshColors, setNavigating, showDetails, tileUrl: () => tileNow, build, applyTheme, applyLayers, resetLayerState, setBuildings3D, makeImage, familyOf, pinFor, pinPicture, PIN_TIP_LIFT,
                         setLabelLanguage, trafficWidth, wideRoads };
 })();

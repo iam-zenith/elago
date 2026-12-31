@@ -178,6 +178,7 @@
     </div>
     <div class="menu-list">
       <button type="button" class="menu-row" id="menuAccount" hidden><svg aria-hidden="true"><use href="#i-user"/></svg><span></span><small></small><svg class="menu-chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+      <button type="button" class="menu-row" id="menuPremium" hidden><svg aria-hidden="true"><use href="#i-spark"/></svg><span>Premium Pack</span><small id="menuPremiumState"></small><svg class="menu-chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
       <button type="button" class="menu-row" id="menuSettings"><svg aria-hidden="true"><use href="#i-settings"/></svg><span>Settings</span><svg class="menu-chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
       <button type="button" class="menu-row" id="menuLanguage"><svg aria-hidden="true"><use href="#i-globe"/></svg><span>Language</span><small id="menuLangValue" data-no-translate></small></button>
       <button type="button" class="menu-row" id="menuVoice"><svg aria-hidden="true"><use href="#i-sound"/></svg><span>Voice</span><small id="menuVoiceValue"></small></button>
@@ -190,6 +191,16 @@
       <button type="button" class="menu-row" id="menuCredits"><svg aria-hidden="true"><use href="#i-info"/></svg><span>Map credits</span></button>
     </div>
     <p class="panel-note" data-acct-text="No ads or tracking.">No accounts, ads or tracking.</p>
+  </section>
+
+  <!-- PREMIUM PACK: filled in by premium-ui.js; hidden unless premiumPack is on in config.js -->
+  <section class="glass panel" id="premiumPanel" role="dialog" aria-labelledby="premiumTitle" hidden>
+    <div class="panel-head">
+      <button type="button" class="round panel-back" id="premiumBack" aria-label="Back to profile"><svg aria-hidden="true"><use href="#i-back"/></svg></button>
+      <h2 id="premiumTitle">Premium Pack</h2>
+      <button type="button" class="round panel-close" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div id="premiumBody" data-no-translate></div>
   </section>
 
   <!-- ACCOUNT: filled in by account.js; hidden until the account service is set in config.js -->
@@ -223,6 +234,7 @@
       <button type="button" role="radio" data-appearance="auto" aria-checked="true"><svg aria-hidden="true"><use href="#i-auto"/></svg>Auto</button>
     </div>
     <p class="panel-note">Auto follows your phone's light or dark setting.</p>
+    <div id="looksSection" data-no-translate hidden></div>
     <h3 class="panel-sub">Navigation map</h3>
     <div class="seg" role="radiogroup" aria-label="Navigation map">
       <button type="button" role="radio" data-navlook="day" aria-checked="false"><svg aria-hidden="true"><use href="#i-sun"/></svg>Day</button>
@@ -589,6 +601,7 @@
       <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.6" r="3.9"/><path d="M4.6 20.2c.9-3.9 3.9-6 7.4-6s6.5 2.1 7.4 6"/></symbol>
       <symbol id="i-moto" viewBox="0 0 24 24"><circle cx="5.2" cy="16.4" r="3.1"/><circle cx="18.8" cy="16.4" r="3.1"/><path d="M5.2 16.4 9 10.6h4.6l2.2 2.6M18.8 16.4l-3-7.2h-2.6M9.6 13.6h4.6l1.6-1.6M6.8 10.6H11"/></symbol>
       <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m10 7 5 5-5 5"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5.5" y="10.5" width="13" height="9.5" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></symbol>
       <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.2M12 7.7v.1"/></symbol>
       <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.8 12 15.3l4.5-4.5M5 19.5h14"/></symbol>
       <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 15.3V4.3M7.5 8.8 12 4.3l4.5 4.5M5 19.5h14"/></symbol>
@@ -653,6 +666,8 @@
 
   <script src="config.js" defer></script>
   <script src="theme.js" defer></script>
+  <script src="premium.js" defer></script>
+  <script src="premium-looks.js" defer></script>
   <script src="map-style.js" defer></script>
   <!-- Does nothing unless the address ends in ?test -->
   <script src="test-mode.js" defer></script>
@@ -661,6 +676,8 @@
   <script src="nav-camera.js" defer></script>
   <script src="nav-state.js" defer></script>
   <script src="account.js" defer></script>
+  <script src="ai-service.js" defer></script>
+  <script src="premium-ui.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>

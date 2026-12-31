@@ -12,12 +12,15 @@
   var sleep = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
 
   function create(out) {
-    var timer = 0, on = false, lastState = "", lastRoute = "?", lastTraffic = "", lastPins = 0, search = null, going = 0;
+    var timer = 0, on = false, lastState = "", lastRoute = "?", lastTraffic = "", lastLook = "?", lastPins = 0, search = null, going = 0;
 
     // Only what changed: the route, traffic colours and pins are big and rarely change
     function mapState() {
       var st = E().state, m = st.place(), key = st.routeKey();
       if (key !== lastRoute) { lastRoute = key; m.route = st.routeLine(); }
+      // The same colours as on the phone (premium-looks.js). Already only what this person may use
+      var look = JSON.stringify(E().car.lookNow());
+      if (look !== lastLook) { lastLook = look; m.look = JSON.parse(look); }
       var tr = JSON.stringify(st.traffic());
       if (tr !== lastTraffic) { lastTraffic = tr; m.traffic = JSON.parse(tr); }
       var pins = st.pins();
@@ -55,7 +58,7 @@
         go();
       },
       stop: function () { on = false; clearInterval(timer); timer = 0; },
-      resend: function () { lastState = lastTraffic = ""; lastRoute = "?"; lastPins = 0; },
+      resend: function () { lastState = lastTraffic = ""; lastRoute = lastLook = "?"; lastPins = 0; },
       // Nothing typed: Home and recent places. Otherwise the app's own search, near you
       search: async function (id, q) {
         try {

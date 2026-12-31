@@ -143,6 +143,12 @@ window.ELAGO_CONFIG = {
   accountGoogle: true,    // Sign in with Google (websites only: Google doesn't allow it inside apps)
   accountEmail: true,     // sign in with a code sent by email (needs the email sender to be set up)
 
+  // Premium Pack: "test" = seen only on localhost, with a test switch · true = seen by everyone · false = nowhere.
+  // What is free and what is Premium is listed in premium.js.
+  premiumPack: "test",
+  // Premium AI goes through our own backend (ElaGo-Backend). NEVER put an AI key in this file: everyone can read it.
+  aiUrl: "",                                  // the real one: https://<project>.supabase.co/functions/v1/ai
+
   // Where the map opens before your location is known
   // (after the first fix, ElaGo! remembers your last position on this device)
   startCenter: [10, 30],   // [longitude, latitude]

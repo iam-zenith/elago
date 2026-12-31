@@ -8,6 +8,9 @@
 
    Which one shows is decided in one place: setTheme() in app.js. */
 window.ElagoTheme = {
+  // Live traffic: clear, busy, slow, jam, closed, and the busy orange on the route. The same in Light and Dark, and no
+  // look or theme may change them or come close to them (premium-looks.js checks)
+  traffic: Object.freeze({ clear: "#1FB35B", busy: "#F2C200", slow: "#E5383B", busyRoute: "#F5921E", jam: "#8E1020", closed: "#7A1020" }),
   light: {
     ui: {
       "nav-banner": "#00796B",                                  // turn card
@@ -95,6 +98,8 @@ window.ElagoTheme = {
   const css = (sel, ui) => sel + "{" + Object.keys(ui).map((k) => "--" + k + ":" + ui[k]).join(";") + "}";
   const style = document.createElement("style");
   style.id = "elago-theme";
-  style.textContent = css(":root", ElagoTheme.light.ui) + css(":root.theme-dark", ElagoTheme.dark.ui);
+  // Again after a look changed the colours (premium-looks.js)
+  ElagoTheme.write = () => { style.textContent = css(":root", ElagoTheme.light.ui) + css(":root.theme-dark", ElagoTheme.dark.ui); };
+  ElagoTheme.write();
   document.head.appendChild(style);
 })();

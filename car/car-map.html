@@ -17,6 +17,7 @@
 <script src="../maplibre/maplibre-gl.js"></script>
 <script src="../config.js"></script>
 <script src="../theme.js"></script>
+<script src="../premium-looks.js"></script>
 <script src="../map-style.js"></script>
 <script src="../nav-camera.js"></script>
 </head>
@@ -26,7 +27,7 @@
 <script>
 (function () {
   "use strict";
-  var dark = /[?&]dark=1/.test(location.search), follow = true, zoomBy = 0, last = null, ready = false;
+  var dark = /[?&]dark=1/.test(location.search), follow = true, zoomBy = 0, last = null, ready = false, looked = false;
   var at = null, from = null, cut = -1, drawn = null, t0 = 0, span = 1000, raf = 0, frameAt = 0;       // the arrow: where it's drawn, and its way to the newest position
   var g = {}, off = null;                                                     // the camera's gliding values; off: on its way back to the arrow
   var route = [], traffic = null, pins = null, pad = { top: 0, right: 0, bottom: 0, left: 0 };
@@ -61,7 +62,7 @@
     ["route", "near"].forEach(function (s) { map.addLayer({ id: s + "-case", type: "line", source: s, layout: round, paint: { "line-color": ElagoTheme[dark ? "dark" : "light"].route.casing, "line-width": C } }, under); });
     ["route", "near"].forEach(function (s) { map.addLayer({ id: s + "-line", type: "line", source: s, layout: round, paint: { "line-color": ElagoTheme[dark ? "dark" : "light"].route.line, "line-width": W } }, under); });
     map.addLayer({ id: "route-traffic", type: "line", source: "traffic", layout: round,
-      paint: { "line-color": ["match", ["get", "cls"], 1, "#F5921E", 2, "#E5383B", "#8E1020"], "line-width": W } }, under);
+      paint: { "line-color": ["match", ["get", "cls"], 1, ElagoTheme.traffic.busyRoute, 2, ElagoTheme.traffic.slow, ElagoTheme.traffic.jam], "line-width": W } }, under);
     // The white circle where the route ends, as on the phone
     map.addLayer({ id: "end", type: "circle", source: "end", paint: { "circle-color": "#FFFFFF", "circle-stroke-color": "#1F1F1F", "circle-pitch-alignment": "map",
       "circle-radius": ["interpolate", ["linear"], ["zoom"], 5, 4.4, 13, 7.6, 18, 13.5], "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 5, 1.5, 13, 2, 18, 3] } }, under);
@@ -72,9 +73,17 @@
     map.addLayer({ id: "me", type: "symbol", source: "me", layout: { "icon-image": "me", "icon-rotate": ["get", "b"], "icon-size": 1.17,
       "icon-rotation-alignment": "map", "icon-pitch-alignment": "map", "icon-allow-overlap": true, "icon-ignore-placement": true } });
     ready = true;
+    recolor();
     if (last && last.nav) ElagoStyle.wideRoads(map, true);
     draw();
   });
+  // The colours chosen on the phone, for this screen's own light or dark
+  function recolor() {
+    if (!ready || !looked) return;
+    var mode = dark ? "dark" : "light", r = ElagoTheme[mode].route;
+    ElagoStyle.applyTheme(map, mode);
+    ["route", "near"].forEach(function (s) { map.setPaintProperty(s + "-case", "line-color", r.casing); map.setPaintProperty(s + "-line", "line-color", r.line); });
+  }
   function set(id, data) { var s = map.getSource(id); if (s) s.setData(data); }
   function draw() {
     if (!ready) return;
@@ -158,6 +167,7 @@
   window.car = {
     update: function (m) {
       var was = last, now = performance.now();
+      if (m.look && (looked || Object.keys(m.look).length)) { looked = true; ElagoLooks.apply(m.look); recolor(); }
       if (m.route) route = m.route;
       if (m.traffic) traffic = m.traffic;
       if (m.pins) pins = m.pins;
