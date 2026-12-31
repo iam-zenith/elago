@@ -4628,7 +4628,8 @@
   const LIVE_URL = CFG.trafficKey && CFG.trafficTiles
     ? CFG.trafficTiles + (CFG.trafficTiles.includes("?") ? "&" : "?") + "key=" + encodeURIComponent(CFG.trafficKey) : "";
   let liveBad = false;          // the key was refused: fall back to your own drives
-  let liveWarnAt = 0;
+  let liveWarnAt = 0, liveFull = 0;
+  const PUBLIC_SITE = !window.ElagoAndroid && !window.ElagoIOS && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
   const liveOn = () => !!LIVE_URL && !liveBad;
   // TomTom tells browsers to keep a traffic picture for a whole day, which is far too long for
   // live traffic. Each picture is asked for with a number that changes every 3 minutes: inside
@@ -5221,15 +5222,19 @@
     const err = (e && e.error) || {};
     const status = err.status || +((String(err.message || "").match(/\((\d{3})\)/) || [])[1]);
     if (!prefs.traffic || !navigator.onLine || /abort/i.test(String(e && e.error && e.error.message))) return;
-    if (status === 401 || status === 403) {
+    // 429: the month's free allowance is used up (one or two can also mean "too fast")
+    if (status === 401 || status === 403 || (status === 429 && ++liveFull >= 8)) {
       if (liveBad) return;
       liveBad = true;
       renderTrafficText();
       showTraffic();
-      toast(tr("The TomTom traffic key wasn't accepted, so ElaGo! shows only your own drives. Check the key in config.js."), 6000);
+      if (status === 429) toast(tr("Live traffic has reached its free limit for now, so ElaGo! shows only your own drives."), 6000);
+      else if (PUBLIC_SITE) toast(tr("Live traffic isn't available right now, so ElaGo! shows only your own drives."), 6000);   // a visitor can't fix a key
+      else toast(tr("The TomTom traffic key wasn't accepted, so ElaGo! shows only your own drives. Check the key in config.js."), 6000);
       return;
     }
-    // Busy, over the free limit (429) or down: say so now and then, keep trying
+    if (status === 429) return;
+    // Busy or down: say so now and then, keep trying
     if (Date.now() - liveWarnAt < 60000) return;
     liveWarnAt = Date.now();
     toast(tr("Live traffic isn't answering. Check your connection; ElaGo! keeps trying."), 4500);
@@ -7379,7 +7384,8 @@
      no account, no key and no AI service. Your browser turns your speech into words
      (Chrome does this with Google's speech service). Elara reads those words here, on
      your device, and does what you asked with the same services as the rest of ElaGo!.
-     She understands everyday requests in every language ElaGo! speaks; she is not a chatbot. */
+     She understands everyday requests in every language ElaGo! speaks. With Premium she answers
+     any other question too, with an open AI model on this device (elara-brain.js). */
   const ask = { rec: null, seq: 0, abort: null, items: [], focus: null, offerAt: 0, hideTimer: 0, voice: false };
 
   // Words → plain form: lower case, no accents or punctuation, a space at each end
@@ -7390,6 +7396,13 @@
   // a word ending in a space must match whole. Other scripts match anywhere.
   const prepWords = (list) => list.map((k) => plainText(k).trim() + (/\s$/.test(k) ? " " : ""));
   const hasAny = (t, list) => list.some((k) => (LATIN.test(k) ? t.includes(" " + k) : t.includes(k)));
+  // Sounds like a general question, not something to do on the map. ASKS: surely; ASKS_MAYBE: when nothing else fits
+  const ASKS = prepWords(["why", "explain", "tell me about", "tell me a ", "tell me more", "who is", "who was", "who were", "who s ", "who invented", "who made", "who wrote", "write ", "translate", "how do i ", "how do you",
+    "how does", "how to", "how did", "what does", "what happens", "what happened", "what is a ", "what is an ", "what are", "give me", "teach me", "kenapa", "mengapa", "terangkan", "jelaskan", "ceritakan", "tulis", "terjemah", "siapa", "macam mana",
+    "bagaimana", "cara ", "为什么", "解释", "谁", "翻译", "ஏன்", "விளக்கு", "யார்", "क्यों", "समझाओ", "कौन है", "कैसे", "なぜ", "どうして", "説明", "誰", "لماذا", "اشرح", "من هو", "من هي", "كيف",
+    "por que", "explica", "quien ", "como se", "pourquoi", "explique", "qui est", "qui a ", "comment ", "quem ", "traduz", "traduce", "traduis"]);
+  const ASKS_MAYBE = prepWords(["what", "which", "how", "when", "who", "whose", "is ", "are ", "do ", "does", "did ", "can ", "could", "should", "will ", "was ", "apa", "berapa", "bila", "adakah", "kapan", "什么", "几", "多少", "吗", "என்ன", "क्या",
+    "कितन", "何", "ですか", "いつ", "ما ", "ماذا", "كم", "هل", "que ", "cual", "cuando", "cuant", "quel", "quoi", "est ce", "o que", "qual", "quant"]);
   const W = (o) => { const out = {}; Object.keys(o).forEach((k) => { out[k] = prepWords(o[k]); }); return out; };
 
   // What Elara listens for, in English, Malay, Indonesian, Chinese, Tamil, Hindi,
@@ -7535,7 +7548,7 @@
     const card = $("askCard");
     if (card.hidden || card.dataset.state === "listening" || card.dataset.state === "thinking") return;
     if (document.activeElement === $("askInput") || $("askInput").value) return;
-    ask.hideTimer = setTimeout(hideAsk, $("askList").children.length ? 30000 : 15000);
+    ask.hideTimer = setTimeout(hideAsk, ($("askList").children.length ? 30000 : 15000) + $("askReply").textContent.length * 70);
   }
   function hideAsk() {
     clearTimeout(ask.hideTimer);
@@ -7548,6 +7561,7 @@
     setListening(false);
   }
   // Elara answers on screen, and out loud when you spoke to her
+  const brain = ElagoBrain.create({ cfg: CFG, store, lang: { wiki: I18N.code.split("-")[0] } });
   function askSay(state, text) {
     showAsk(state, text);
     if (ask.voice) speak(text, false, { alert: true, always: true });
@@ -7649,13 +7663,13 @@
   function elara(text, alts) {
     const tries = [text].concat((alts || []).filter((a) => a && a !== text));
     // A second guess from the speech service wins only if the first meant nothing
-    let t = plainText(tries[0]);
-    for (const a of tries) { const p = plainText(a); if (understood(p)) { t = p; break; } }
+    let t = plainText(tries[0]), said = text;
+    if (!hasAny(t, ASKS)) for (const a of tries) { const p = plainText(a); if (understood(p)) { t = p; said = a; break; } }
     const seq = ++ask.seq;
     if (ask.abort) ask.abort.abort();
     ask.abort = new AbortController();
     showAsk("thinking", "", text);
-    run(t, seq, ask.abort.signal).catch((err) => {
+    run(t, seq, ask.abort.signal, said).catch((err) => {
       if (seq !== ask.seq) return;
       askSay("answer", !navigator.onLine ? tr("You're offline, so I can't do that right now.")
         : tr("That service isn't answering right now. Try again in a moment."));
@@ -7663,7 +7677,30 @@
   }
   const understood = (t) => !!kindOf(t) || Object.keys(WORDS).some((k) => k !== "it" && k !== "find" && hasAny(t, WORDS[k]));
 
-  async function run(t, seq, signal) {
+  // Any question at all (Premium). true: dealt with here
+  async function askAnything(q, seq, signal, say) {
+    if (!ElagoPremium.shown) return false;
+    const more = (...kids) => { if (seq !== ask.seq) return; const li = document.createElement("li"); li.className = "ask-more"; li.append(...kids); $("askList").append(li); armAskHide(); };
+    const button = (text, run) => { const b = document.createElement("button"); b.type = "button"; b.className = "row-btn"; b.textContent = text; b.addEventListener("click", () => run(b)); return b; };
+    if (!ElagoPremium.can("askAnything")) {
+      say(tr("I can answer any question with the Premium Pack."));
+      if (!nav.on) more(button(tr("See the Premium Pack"), () => { hideAsk(); premium.gate("askAnything"); }));
+      return true;
+    }
+    if (brain.state === "asleep" && !brain.calc(q)) showAsk("thinking", tr("One moment, I'm waking up…"));
+    const a = await brain.answer(q, { short: nav.on || ask.voice, signal, onWords: (w) => { if (seq === ask.seq) { $("askReply").textContent = w; $("askReply").hidden = !w; } } });
+    if (seq !== ask.seq) return true;
+    say(a ? a.text : navigator.onLine ? tr("I couldn't find an answer to that.") : tr("You're offline, so I can't look that up."));
+    if (a && a.from[0]) {
+      const l = document.createElement("a");
+      l.href = a.from[0].url; l.target = "_blank"; l.rel = "noopener"; l.className = "link-btn"; l.textContent = "Wikipedia: " + a.from[0].title;
+      more(l);
+    }
+    if (!nav.on && (brain.state === "absent" || brain.state === "loading") && !(a && a.how === "sum")) more(button(tr("Get better answers"), () => { hideAsk(); premium.open("askAnything"); }));
+    return true;
+  }
+
+  async function run(t, seq, signal, raw) {
     const has = (k) => hasAny(t, WORDS[k]);
     const kind = kindOf(t);
     const say = (s) => { if (seq === ask.seq) askSay("answer", s); };
@@ -7672,6 +7709,8 @@
 
     if (has("never") && words <= 3) { hideAsk(); return; }
     if (has("who")) return say(tr("I'm Elara, the guide inside ElaGo!. I work right here on your device, with no account."));
+    const mapWords = ["home", "next", "whereAmI", "navWord", "toll", "mute", "unmute", "alerts"].some(has) || (nav.on && (has("traffic") || has("time") || has("distance"))) || / (get|go) to /.test(t);
+    if (((hasAny(t, ASKS) && !mapWords) || ElagoBrain.calc(raw)) && await askAnything(raw, seq, signal, say)) return;
     if (has("help")) return say(tr("I can find petrol, food, coffee, toilets, parking or a place to pray, add or remove a stop, tell you the time left, the next turn or the traffic, avoid tolls, change the sound, take you Home, or stop navigation."));
 
     // Sound
@@ -7766,12 +7805,15 @@
     if (has("thanks")) return say(tr("You're welcome."));
     if (has("hello") && words <= 4) return say(tr("Hi, I'm Elara. How can I help?"));
 
+    if (hasAny(t, ASKS_MAYBE) && !has("find") && await askAnything(raw, seq, signal, say)) return;
+
     // Anything else that sounds like a place: "find Pavilion", "McDonald's"
     const q = searchWords(t);
     if (q && (has("find") || words <= 4)) {
       const where = has("atDest") && nav.on ? "destination" : "me";
       return find(null, where, q, false, seq, signal, say);
     }
+    if (await askAnything(raw, seq, signal, say)) return;
     return say(tr("Sorry, I didn't catch that. Try “find petrol ahead” or “how long left”."));
   }
 
@@ -8721,9 +8763,8 @@
       if (openPanelId === "profileMenu") renderProfile();
     }
   } });
-  // Premium Pack: what is free and what isn't is in premium.js. AI goes only through our own backend (ai-service.js)
-  const ai = ElagoAI.create({ cfg: CFG, tr, lang: I18N.code, account: () => account });
-  const premium = ElagoPremiumUI.create({ store, tr, toast, ai, wearLook, isDark: () => theme === "dark",
+  // Premium Pack: what is free and what isn't is in premium.js. Elara's brain runs on this device (elara-brain.js)
+  const premium = ElagoPremiumUI.create({ store, tr, toast, brain, wearLook, isDark: () => theme === "dark",
     openPanel(id, evenOpen) {
       if (id === "looksSection") { premium.refresh(); openSettingsAt(id); }
       else if (openPanelId !== id || !evenOpen) togglePanel(id);

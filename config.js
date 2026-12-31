@@ -45,11 +45,11 @@ window.ELAGO_CONFIG = {
   // allowance runs out, the search box asks Photon instead, by itself.
   // TomTom is sent what you type and the map centre rounded to about 1 km, never your GPS position.
   // Set searchFast to "" to search with Photon only.
-  searchFast:    "https://api.tomtom.com/search/2/search/",
+  searchFast:    "",
 
   // The outline of a town, district or postcode you searched for (TomTom, the same free key).
   // Only the number of that area is sent. Set to "" to ask OpenStreetMap (Nominatim) instead.
-  areaShapes:    "https://api.tomtom.com/search/2/additionalData.json",
+  areaShapes:    "",
 
   // Place search (Photon): the backup for the search box, and used for the category buttons.
   // "reverse" is used for the category buttons.
@@ -90,14 +90,16 @@ window.ELAGO_CONFIG = {
   // TomTom only sees which part of the map is on screen, never your GPS position.
   // Leave the key empty ("") and Traffic shows only the roads you have driven yourself.
   trafficTiles: "https://api.tomtom.com/traffic/map/4/tile/flow/relative/{z}/{x}/{y}.pbf?roadTypes=[0,1,2,3,4,5,6,7]",
-  trafficKey: "",
+  // THE WEBSITE'S OWN KEY. Everyone can read it, so it must be locked to iam-zenith.github.io at TomTom and allowed only
+  // for Traffic. Never the app's key. Put in by ElaGo-Android/tools/website-key.mjs, which checks the lock first.
+  trafficKey: "zQAajtziO2GYzimAdl8zTdTDbdPZ4ty6",
 
   // Road alerts while driving: accidents, closed roads and lanes, roadworks, floods and big
   // traffic jams on the road ahead (TomTom Traffic Incidents, the same free key as above).
   // ElaGo! asks about once every 4 minutes while you drive, well inside TomTom's free daily allowance.
   // TomTom is sent only a box around the next 40 km of your route, never your GPS position.
   // Set to "" to switch these alerts off (heavy traffic from the live traffic lines still works).
-  incidents: "https://api.tomtom.com/traffic/services/5/incidentDetails",
+  incidents: "",
 
   // Speed cameras ahead: fixed cameras that volunteers have put on OpenStreetMap, found through
   // Overpass (below), which is sent the line of the road ahead. Set to false to leave them out.
@@ -146,8 +148,15 @@ window.ELAGO_CONFIG = {
   // Premium Pack: "test" = seen only on localhost, with a test switch · true = seen by everyone · false = nowhere.
   // What is free and what is Premium is listed in premium.js.
   premiumPack: "test",
-  // Premium AI goes through our own backend (ElaGo-Backend). NEVER put an AI key in this file: everyone can read it.
-  aiUrl: "",                                  // the real one: https://<project>.supabase.co/functions/v1/ai
+  // (When this becomes true: also add Elara's brain and her Wikipedia questions to privacy.html.)
+  // Elara's brain (Premium): an open AI model (Qwen3.5, Apache-2.0) that runs on the person's own device. No key, no AI
+  // company. Downloaded once from Hugging Face, always this exact version. The first one that fits the device is used.
+  brainModels: [
+    { id: "qwen3.5-2b", mb: 1082, phone: false, lib: "qwen3.5-2B.wasm", stop: [248046, 248044],
+      url: "https://huggingface.co/mlc-ai/Qwen3.5-2B-q4f16_1-MLC/resolve/dd74e9c8a20c4546df85c844103bff87b6dcacad/" },
+    { id: "qwen3.5-0.8b", mb: 447, phone: true, lib: "qwen3.5-0.8B.wasm", stop: [248046, 248044],
+      url: "https://huggingface.co/mlc-ai/Qwen3.5-0.8B-q4f16_1-MLC/resolve/0ec138972555613c1d7812a821778ad0398c8790/" }
+  ],
 
   // Where the map opens before your location is known
   // (after the first fix, ElaGo! remembers your last position on this device)

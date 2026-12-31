@@ -11,9 +11,9 @@
   const icon = (id, cls) => { const s = document.createElementNS("http://www.w3.org/2000/svg", "svg"), u = document.createElementNS("http://www.w3.org/2000/svg", "use"); s.setAttribute("aria-hidden", "true"); if (cls) s.setAttribute("class", cls); u.setAttribute("href", "#" + id); s.append(u); return s; };
   const button = (cls, text, run) => { const b = el("button", { type: "button", className: cls, textContent: text }); b.addEventListener("click", run); return b; };
 
-  function create({ store, tr, toast, ai, openPanel, isDark, wearLook }) {
+  function create({ store, tr, toast, brain, openPanel, isDark, wearLook }) {
     const P = window.ElagoPremium, L = window.ElagoLooks;
-    if (!P.shown) return { gate: (id, run) => { if (P.can(id)) run(); }, refresh() {} };
+    if (!P.shown) return { gate: (id, run) => { if (P.can(id)) run(); }, open() {}, refresh() {} };
 
     /* ---------- PremiumGate: the one locked window ---------- */
     const box = el("dialog", { className: "premium-gate" });
@@ -21,7 +21,7 @@
     box.addEventListener("click", (e) => { if (e.target === box) box.close(); });      // a tap beside it closes it
     document.body.append(box);
     function show(...kids) { box.replaceChildren(el("div", { className: "pg-in" }, ...kids)); if (!box.open) box.showModal(); }
-    const head = (ic, title, text) => [icon(ic, "pg-icon"), el("h2", { id: "premiumGateTitle", textContent: title }), el("p", { textContent: text })];
+    const head = (ic, title, text) => [icon(ic, "pg-icon" + (ic === "i-star" ? " star" : "")), el("h2", { id: "premiumGateTitle", textContent: title }), el("p", { textContent: text })];
     function gate(id, run) {
       const f = P.FEATURES[id];
       if (!f) return;
@@ -33,23 +33,40 @@
         P.canTest && button("link-btn pg-test", "Toggle Premium (Test)", () => { box.close(); P.setTest(true); if (run) run(); }));
     }
 
-    // An AI feature with Premium on. The features come later: for now it says so, and the connection can be tried on localhost
-    const SAMPLE = { coPilot: { question: "How long until I arrive?", minutesLeft: 12 }, landmarks: { turn: "Turn left onto Jalan Ampang", nearby: "a mosque, a petrol station" }, roadAdvisor: { route: "Home to work", weather: "Heavy rain at 17:00" },
-      bestTime: { route: "Home to work", times: "8:00 40 min; 9:30 25 min" }, tripPlanner: { wish: "A quiet Saturday", area: "Kuala Lumpur" }, placeSummary: { place: "City park", facts: "Open air, car park beside it" },
-      parkingGuide: { place: "City park", parking: "Car park A, 200 m" }, localFlavor: { mood: "Quiet", area: "Kuala Lumpur" }, tripRecap: { trips: "3 trips, 42 km" } };
-    function openAi(id) {
-      const f = P.FEATURES[id], out = el("p", { className: "pg-answer", hidden: true });
-      out.setAttribute("role", "status");
-      const b = P.canTest && button("btn-blue pg-main", "Try the connection (Test)", async () => {
-        b.disabled = true; out.hidden = false; out.textContent = "…";
-        try { out.textContent = (await ai.ask(id, SAMPLE[id])).text; } catch (e) { out.textContent = e.message; }
-        b.disabled = false;
-      });
-      show(...head("i-spark", tr(f.title), tr(f.text)), el("p", { className: "pg-small", textContent: tr("Coming soon. This feature is still being built.") }), b, out, button("row-btn pg-later", tr("Close"), () => box.close()));
+    // Ask Elara Anything: her brain is one big download, so it is only fetched when the person says so
+    function openElara() {
+      const f = P.FEATURES.askAnything, note = el("p", { className: "pg-small" }), bar = el("progress", { max: 1 }), acts = el("div", { className: "pg-acts" });
+      note.setAttribute("role", "status");
+      let was = "";
+      function draw() {
+        const s = brain.state, size = brain.size >= 1000 ? (brain.size / 1000).toFixed(1) + " GB" : brain.size + " MB";
+        bar.hidden = s !== "loading"; bar.value = brain.part || 0;
+        if (s === "loading") note.textContent = tr("Downloading: {percent}%. You can keep using the map, but leave ElaGo! open.", { percent: Math.floor(100 * (brain.part || 0)) });
+        if (s === was) return;
+        was = s;
+        const get = () => { brain.load().then(() => toast(tr("Elara is ready. Ask her anything."), 4000), () => { was = ""; draw(); note.textContent = tr("That didn't work. Check your connection and free space, then try again."); }); };
+        if (s === "absent") { note.textContent = tr("Elara already answers from Wikipedia. To think for herself she needs one download of {size}. Use Wi-Fi.", { size }); acts.replaceChildren(button("btn-blue pg-main", tr("Download ({size})", { size }), get)); }
+        else if (s === "ready" || s === "asleep") {
+          note.textContent = tr("Elara is ready. Tap the star and ask her anything. She can make mistakes, so check important things.");
+          acts.replaceChildren(button("link-btn pg-test", tr("Remove the download ({size})", { size }), () => { acts.replaceChildren(); brain.remove(); }));
+        } else {
+          acts.replaceChildren();
+          if (s === "no") note.textContent = tr("This device can't run Elara's full brain. She answers from Wikipedia instead. Tap the star and ask.");
+        }
+      }
+      show(...head("i-star", tr(f.title), tr(f.text)), note, bar, acts, button("row-btn pg-later", tr("Close"), () => box.close()));
+      brainView = draw; draw();
+    }
+    let brainView = null;
+    brain.onChange(() => { if (brainView && box.open) brainView(); });
+    box.addEventListener("close", () => { brainView = null; });
+    function openSoon(id) {
+      const f = P.FEATURES[id];
+      show(...head("i-spark", tr(f.title), tr(f.text)), el("p", { className: "pg-small", textContent: tr("Coming soon. This feature is still being built.") }), button("row-btn pg-later", tr("Close"), () => box.close()));
     }
 
     /* ---------- The Premium Pack page ---------- */
-    function openFeature(id) { gate(id, () => P.FEATURES[id].kind === "look" ? openPanel("looksSection") : openAi(id)); }
+    function openFeature(id) { const f = P.FEATURES[id]; gate(id, () => f.kind === "look" ? openPanel("looksSection") : f.kind === "elara" ? openElara() : openSoon(id)); }
     function drawPage() {
       const on = P.isPremium, kids = [
         el("p", { className: "pp-state" + (on ? " on" : "") }, icon(on ? "i-check" : "i-lock"), el("span", { textContent: on ? P.source === "test" ? tr("Premium is on") + " (Test)" : tr("Premium is on") : tr("You have ElaGo! Free") })),
@@ -114,7 +131,7 @@
     }
     P.onChange((on) => { wearLook(); refresh(); if (P.canTest) toast(on ? "Premium is on (Test)" : "Back to Free (Test)"); });
     refresh();
-    return { gate, refresh };
+    return { gate, open: openFeature, refresh };
   }
   window.ElagoPremiumUI = { create };
 })();

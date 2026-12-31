@@ -7,13 +7,13 @@
    Where isPremium comes from:
      1. the account service (setServer, below): the date until which someone has Premium. Nothing sells it yet.
      2. the test switch: only on localhost (canTest), so nobody can use it on the public website or in the apps.
-   A person can always change code in their own browser, so this hides things but does not protect them. What costs
-   money (AI) is checked again by the backend, which never believes the app (ElaGo-Backend). */
+   A person can always change code in their own browser, so this hides things but does not protect them. Nothing in the
+   pack costs money to run: Elara's brain works on the person's own device. */
 (function () {
   "use strict";
   const FREE = "free", PREMIUM = "premium";
 
-  // kind: "look" works on the device · "ai" goes through ai-service.js · ready: false = the feature itself isn't built yet
+  // kind: "look" = colours · "elara" = her brain on this device (elara-brain.js) · "ai" = will use that brain too · ready: false = the feature itself isn't built yet
   const FEATURES = {
     navigation:       { tier: FREE, title: "Turn-by-turn navigation" },
     autoZoom:         { tier: FREE, title: "Automatic zoom" },
@@ -21,7 +21,7 @@
     carScreens:       { tier: FREE, title: "Android Auto and Apple CarPlay" },
     lightDark:        { tier: FREE, title: "Light, Dark and Auto" },
 
-    coPilot:          { tier: PREMIUM, group: "daily", kind: "ai", ready: false, title: "Hands-Free AI Co-Pilot", text: "Ask about your trip out loud and keep your hands on the wheel." },
+    askAnything:      { tier: PREMIUM, group: "daily", kind: "elara", ready: true, title: "Ask Elara Anything", text: "Any question, out loud or typed. She answers on your device." },
     landmarks:        { tier: PREMIUM, group: "daily", kind: "ai", ready: false, title: "Landmark Directions", text: "“Turn left after the mosque”, not only “in 200 metres”." },
     roadAdvisor:      { tier: PREMIUM, group: "daily", kind: "ai", ready: false, title: "Weather & Hazard Advisor", text: "Rain, floods and trouble on your route, explained before you go." },
     bestTime:         { tier: PREMIUM, group: "daily", kind: "ai", ready: false, title: "Best Time to Leave", text: "When to set off to miss the worst traffic." },

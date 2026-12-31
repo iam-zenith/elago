@@ -4,8 +4,9 @@
    search or directions answers.
 
    When you upload a new version, raise the number below by one. */
-const VERSION = "elago-v166";
+const VERSION = "elago-v167";
 const PLACES = "places-5";                // the extra places: raise the number when the files in places/ change
+const BRAIN_ENGINE = "brain-engine-1";   // the program that runs Elara's brain (brain/web-llm.js and .wasm): same rule
 const VOICE_ENGINE = "voice-engine-1";   // Elara's voice: see the fetch handler below
 
 const APP_FILES = [
@@ -24,7 +25,8 @@ const APP_FILES = [
   "premium.js",
   "premium-looks.js",
   "premium-ui.js",
-  "ai-service.js",
+  "elara-brain.js",
+  "brain/brain-worker.js",
   "map-style.js",
   "places-worker.js",
   "places-world.js",
@@ -131,8 +133,9 @@ self.addEventListener("fetch", (event) => {
 
   // Elara's voice engine (about 30 MB): kept in its own store, so a new app version
   // doesn't download it again. Raise the number if the files in voice/ ever change.
-  if (isVoiceEngine) {
-    event.respondWith(caches.open(VOICE_ENGINE).then((cache) => cache.match(req).then((hit) => hit ||
+  const isBrainEngine = isOwnFile && /\/brain\/(web-llm\.js|.*\.wasm)$/.test(url.pathname);
+  if (isVoiceEngine || isBrainEngine) {
+    event.respondWith(caches.open(isBrainEngine ? BRAIN_ENGINE : VOICE_ENGINE).then((cache) => cache.match(req).then((hit) => hit ||
       fetch(req).then((res) => { if (res.ok) cache.put(req, res.clone()); return res; }))));
     return;
   }
