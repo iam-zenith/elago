@@ -15,7 +15,7 @@
 
 /* The navigation puck: change its size and colours here */
 :root {
-  --puck-size: 84px;
+  --puck-size: 98px;
   --puck-base: #FFFFFF;
   --puck-arrow: #1A73E8;
   --puck-halo: rgba(26,115,232,0.20);
