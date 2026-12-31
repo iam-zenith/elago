@@ -53,7 +53,7 @@
     return { width: S, height: S, data: new Uint8Array(g.getImageData(0, 0, S, S).data.buffer) };
   }
   map.on("style.load", function () {
-    var W = ["interpolate", ["linear"], ["zoom"], 5, 4, 13, 7, 18, 14], C = ["interpolate", ["linear"], ["zoom"], 5, 7, 13, 11, 18, 20];
+    var W = ["interpolate", ["linear"], ["zoom"], 5, 4.8, 13, 8.4, 18, 17], C = ["interpolate", ["linear"], ["zoom"], 5, 7.8, 13, 12.6, 18, 23.5];
     var round = { "line-join": "round", "line-cap": "round" }, under = map.getLayer("road-shield") ? "road-shield" : undefined;
     map.addImage("me", arrowImage(), { pixelRatio: 2 });
     ["route", "near", "traffic", "end", "pins", "me"].forEach(function (id) { map.addSource(id, { type: "geojson", data: fc() }); });
@@ -64,7 +64,7 @@
       paint: { "line-color": ["match", ["get", "cls"], 1, "#F5921E", 2, "#E5383B", "#8E1020"], "line-width": W } }, under);
     // The white circle where the route ends, as on the phone
     map.addLayer({ id: "end", type: "circle", source: "end", paint: { "circle-color": "#FFFFFF", "circle-stroke-color": "#1F1F1F", "circle-pitch-alignment": "map",
-      "circle-radius": ["interpolate", ["linear"], ["zoom"], 5, 4, 13, 7, 18, 12], "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 5, 1.5, 13, 2, 18, 3] } }, under);
+      "circle-radius": ["interpolate", ["linear"], ["zoom"], 5, 4.4, 13, 7.6, 18, 13.5], "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 5, 1.5, 13, 2, 18, 3] } }, under);
     map.addLayer({ id: "pins", type: "circle", source: "pins", paint: { "circle-radius": 9, "circle-stroke-width": 3, "circle-stroke-color": "#fff",
       "circle-color": ["match", ["get", "kind"], "camera", "#2563EB", "works", "#EE7B00", "lanes", "#EE7B00", "hazard", "#D99400", "flood", "#1A7ED4", "object", "#8A4FE0", "#D0103A"] } });
     map.addLayer({ id: "pin-text", type: "symbol", source: "pins", layout: { "text-field": ["get", "label"], "text-font": ["Noto Sans Bold"],

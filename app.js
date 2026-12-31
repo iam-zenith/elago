@@ -4137,25 +4137,25 @@
     map.addLayer({ id: "route-case", type: "line", source: "route",
       filter: ["all", ["get", "sel"], ["!=", ["get", "mode"], "foot"]],
       layout: { "line-join": "round", "line-cap": "round" },
-      paint: { "line-color": ElagoTheme[theme].route.casing, "line-width": W(6, 10, 17) } }, before);
+      paint: { "line-color": ElagoTheme[theme].route.casing, "line-width": W(6.8, 11.5, 20) } }, before);
     map.addLayer({ id: "route-line", type: "line", source: "route",
       filter: ["all", ["get", "sel"], ["!=", ["get", "mode"], "foot"]],
       layout: { "line-join": "round", "line-cap": "round" },
-      paint: { "line-color": ElagoTheme[theme].route.line, "line-width": W(3.5, 6, 11) } }, before);
+      paint: { "line-color": ElagoTheme[theme].route.line, "line-width": W(4.2, 7.3, 13.5) } }, before);
     // Walking routes are pink dots
     map.addLayer({ id: "route-dots", type: "line", source: "route",
       filter: ["all", ["get", "sel"], ["==", ["get", "mode"], "foot"]],
       layout: { "line-join": "round", "line-cap": "round" },
-      paint: { "line-color": ElagoTheme[theme].route.line, "line-width": W(4, 7, 12), "line-dasharray": [0, 1.7] } }, before);
+      paint: { "line-color": ElagoTheme[theme].route.line, "line-width": W(4.8, 8.4, 14.4), "line-dasharray": [0, 1.7] } }, before);
     // Live traffic on the route itself: orange where it's busy, red where it's slow
     if (!map.getSource("route-traffic")) map.addSource("route-traffic", { type: "geojson", maxzoom: LINE_ZOOM, data: routeTrafficFC() });
     map.addLayer({ id: "route-traffic", type: "line", source: "route-traffic",
       layout: { "line-join": "round", "line-cap": "round" },
       paint: { "line-color": ["match", ["get", "cls"], 1, "#F5921E", 2, "#E5383B", "#8E1020"],
-               "line-width": W(3.5, 6, 11) } }, before);
+               "line-width": W(4.2, 7.3, 13.5) } }, before);
     map.addLayer({ id: "route-ends", type: "circle", source: "route", filter: ["==", ["get", "end"], true],
       paint: { "circle-color": "#FFFFFF", "circle-stroke-color": "#1F1F1F", "circle-pitch-alignment": "map",
-               "circle-radius": W(3.5, 6, 9.5), "circle-stroke-width": W(1.5, 2, 2.5) } }, before);
+               "circle-radius": W(4, 6.8, 11), "circle-stroke-width": W(1.5, 2, 2.5) } }, before);
     addTurnArrowLayers();
     addAlertLayers();
   }
