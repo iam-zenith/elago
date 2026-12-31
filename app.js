@@ -409,14 +409,18 @@
   let pointersDown = 0;
   function trackGestures() {
     const el = map.getCanvasContainer();
-    el.addEventListener("pointerdown", () => { pointersDown++; }, { passive: true });
-    const up = () => {
-      pointersDown = Math.max(0, pointersDown - 1);
-      if (!pointersDown) { applyZoomAround(); scheduleCam(); }
+    // Each finger by its own number, and let go anywhere on the page: a missed "up" can't hold the camera for good
+    const fingers = new Set();
+    el.addEventListener("pointerdown", (e) => { if (e.isPrimary) fingers.clear(); fingers.add(e.pointerId); pointersDown = fingers.size; }, { passive: true });
+    const up = (e) => {
+      if (!fingers.delete(e.pointerId)) return;
+      pointersDown = fingers.size;
+      if (!pointersDown) { applyZoomAround(); scheduleCam(); if (nav.on) scheduleNavCam(); }
     };
-    el.addEventListener("pointerup", up, { passive: true });
-    el.addEventListener("pointercancel", up, { passive: true });
-    window.addEventListener("blur", () => { pointersDown = 0; });
+    ["pointerup", "pointercancel"].forEach((n) => window.addEventListener(n, up, { passive: true, capture: true }));
+    const none = () => { fingers.clear(); pointersDown = 0; };
+    window.addEventListener("blur", none);
+    document.addEventListener("visibilitychange", none);
   }
 
   /* ---------- Your location ---------- */
@@ -931,7 +935,24 @@
   /* ---------- Camera that follows you ---------- */
 
   let camRaf = 0;
-  let camBusy = false;
+  let camBusy = false, flightN = 0;
+  // One flight of the map: the cameras that follow you wait until it has landed. Listening starts before the flight,
+  // because one without animation lands at once; and if no landing is ever reported, the wait ends by itself.
+  function fly(options, landed) {
+    const n = ++flightN;
+    const done = () => {
+      if (n !== flightN || !camBusy) return;                    // a newer flight took over
+      clearTimeout(late);
+      camBusy = false;
+      if (landed) landed();
+      if (nav.on) scheduleNavCam();
+    };
+    const late = setTimeout(done, (options.duration || 0) + 1500);
+    map.stop();                                                 // lands whatever was still flying
+    camBusy = true;
+    map.once("moveend", done);
+    map.easeTo(options);
+  }
   function scheduleCam() { if (!camRaf) camRaf = requestAnimationFrame(camTick); }
   function camTick() {
     camRaf = 0;
@@ -996,10 +1017,7 @@
 
     if (!loc.following) {
       loc.following = true;
-      camBusy = true;
-      map.easeTo({ center: [loc.fix.lon, loc.fix.lat], zoom: Math.max(map.getZoom(), 15),
-        duration: reduceMotion.matches ? 0 : 700 });
-      map.once("moveend", () => { camBusy = false; });
+      fly({ center: [loc.fix.lon, loc.fix.lat], zoom: Math.max(map.getZoom(), 15), duration: reduceMotion.matches ? 0 : 700 });
     } else if (!loc.headingMode) {
       if (currentHeading() == null) {
         toast(isMobile ? tr("Direction appears once your compass wakes up or you start moving.") : tr("This device has no compass."), 3200);
@@ -1009,9 +1027,7 @@
       }
     } else {
       loc.headingMode = false;
-      camBusy = true;
-      map.easeTo({ bearing: 0, duration: reduceMotion.matches ? 0 : 500 });
-      map.once("moveend", () => { camBusy = false; });
+      fly({ bearing: 0, duration: reduceMotion.matches ? 0 : 500 });
     }
     setLocateState();
   }
@@ -6193,10 +6209,9 @@
     if (map) {
       updateLayout();
       const pad = mapPadding();
-      camBusy = true;
-      map.easeTo({ center: loc.fix ? [loc.fix.lon, loc.fix.lat] : map.getCenter(), zoom: Math.min(map.getZoom(), 16.5),
-        pitch: 0, bearing: 0, padding: pad, duration: reduceMotion.matches ? 0 : 800 });
-      map.once("moveend", () => { camBusy = false; loc.following = !!loc.fix; setLocateState(); });
+      fly({ center: loc.fix ? [loc.fix.lon, loc.fix.lat] : map.getCenter(), zoom: Math.min(map.getZoom(), 16.5),
+        pitch: 0, bearing: 0, padding: pad, duration: reduceMotion.matches ? 0 : 800 },
+        () => { loc.following = !!loc.fix; setLocateState(); });
     }
   }
 
@@ -6228,7 +6243,7 @@
   const CAM = window.ElagoNavCam;
   let turnOutTimer = 0;
   function atTurn() {
-    if (!nav.onRoute) return !!nav.nearTurn;
+    if (!nav.onRoute) return !!nav.nearTurn && nav.offCount < 3;   // a wobble keeps it; really off the route, your speed decides
     // Where the arrow is drawn, so it fits what you see and doesn't wait for the next GPS reading
     const at = nav.alongMode && nav.dispAlong != null ? nav.dispAlong : nav.along;
     if (at < nav.turnDone - 60) nav.turnDone = -1;                 // really back before it
@@ -7114,7 +7129,7 @@
   function navRecenter() {
     nav.follow = true;
     nav.move = null;                        // glides back from where you left the map
-    if (map && camBusy) map.stop();         // still flying to the overview: turn round now
+    if (map && camBusy) { map.stop(); camBusy = false; }   // still flying to the overview: turn round now
     $("navRecenter").hidden = true;
     setNavZoom();
     roadPill.update();
@@ -7385,7 +7400,7 @@
      (Chrome does this with Google's speech service). Elara reads those words here, on
      your device, and does what you asked with the same services as the rest of ElaGo!.
      She understands everyday requests in every language ElaGo! speaks. With Premium she answers
-     any other question too, with an open AI model on this device (elara-brain.js). */
+     general questions too: she works them out or looks them up on Wikipedia (elara-answers.js). */
   const ask = { rec: null, seq: 0, abort: null, items: [], focus: null, offerAt: 0, hideTimer: 0, voice: false };
 
   // Words → plain form: lower case, no accents or punctuation, a space at each end
@@ -7561,7 +7576,7 @@
     setListening(false);
   }
   // Elara answers on screen, and out loud when you spoke to her
-  const brain = ElagoBrain.create({ cfg: CFG, store, lang: { wiki: I18N.code.split("-")[0] } });
+  const answers = ElagoAnswers.create({ lang: { wiki: I18N.code.split("-")[0], code: I18N.code } });
   function askSay(state, text) {
     showAsk(state, text);
     if (ask.voice) speak(text, false, { alert: true, always: true });
@@ -7683,20 +7698,19 @@
     const more = (...kids) => { if (seq !== ask.seq) return; const li = document.createElement("li"); li.className = "ask-more"; li.append(...kids); $("askList").append(li); armAskHide(); };
     const button = (text, run) => { const b = document.createElement("button"); b.type = "button"; b.className = "row-btn"; b.textContent = text; b.addEventListener("click", () => run(b)); return b; };
     if (!ElagoPremium.can("askAnything")) {
-      say(tr("I can answer any question with the Premium Pack."));
+      say(tr("I can answer general questions with the Premium Pack."));
       if (!nav.on) more(button(tr("See the Premium Pack"), () => { hideAsk(); premium.gate("askAnything"); }));
       return true;
     }
-    if (brain.state === "asleep" && !brain.calc(q)) showAsk("thinking", tr("One moment, I'm waking up…"));
-    const a = await brain.answer(q, { short: nav.on || ask.voice, signal, onWords: (w) => { if (seq === ask.seq) { $("askReply").textContent = w; $("askReply").hidden = !w; } } });
+    const a = await answers.answer(q, { short: nav.on || ask.voice, signal });
     if (seq !== ask.seq) return true;
-    say(a ? a.text : navigator.onLine ? tr("I couldn't find an answer to that.") : tr("You're offline, so I can't look that up."));
-    if (a && a.from[0]) {
+    say(!a ? (navigator.onLine ? tr("I couldn't find an answer to that.") : tr("You're offline, so I can't look that up."))
+      : a.cant ? tr("I can't do that one. I can look up facts, do sums, and help with your trip.") : a.text);
+    if (a && a.from && a.from[0]) {
       const l = document.createElement("a");
       l.href = a.from[0].url; l.target = "_blank"; l.rel = "noopener"; l.className = "link-btn"; l.textContent = "Wikipedia: " + a.from[0].title;
       more(l);
     }
-    if (!nav.on && (brain.state === "absent" || brain.state === "loading") && !(a && a.how === "sum")) more(button(tr("Get better answers"), () => { hideAsk(); premium.open("askAnything"); }));
     return true;
   }
 
@@ -7710,7 +7724,7 @@
     if (has("never") && words <= 3) { hideAsk(); return; }
     if (has("who")) return say(tr("I'm Elara, the guide inside ElaGo!. I work right here on your device, with no account."));
     const mapWords = ["home", "next", "whereAmI", "navWord", "toll", "mute", "unmute", "alerts"].some(has) || (nav.on && (has("traffic") || has("time") || has("distance"))) || / (get|go) to /.test(t);
-    if (((hasAny(t, ASKS) && !mapWords) || ElagoBrain.calc(raw)) && await askAnything(raw, seq, signal, say)) return;
+    if (((hasAny(t, ASKS) && !mapWords) || ElagoAnswers.calc(raw) || ElagoAnswers.units(raw)) && await askAnything(raw, seq, signal, say)) return;
     if (has("help")) return say(tr("I can find petrol, food, coffee, toilets, parking or a place to pray, add or remove a stop, tell you the time left, the next turn or the traffic, avoid tolls, change the sound, take you Home, or stop navigation."));
 
     // Sound
@@ -8020,9 +8034,7 @@
     map.setPadding({ top: 0, bottom: 0, left: 0, right: 0 });
     const cam = map.cameraForBounds(b, { padding: { top, bottom, left: wide ? 480 : 24, right: 80 }, bearing: 0 });
     if (!cam) return;
-    camBusy = true;
-    map.easeTo({ center: cam.center, zoom: Math.min(cam.zoom, 17), bearing: 0, pitch: 0, duration: reduceMotion.matches ? 0 : 900 });
-    map.once("moveend", () => { camBusy = false; renderCompass(); });
+    fly({ center: cam.center, zoom: Math.min(cam.zoom, 17), bearing: 0, pitch: 0, duration: reduceMotion.matches ? 0 : 900 }, renderCompass);
   }
 
   async function shareArrival() {
@@ -8763,8 +8775,8 @@
       if (openPanelId === "profileMenu") renderProfile();
     }
   } });
-  // Premium Pack: what is free and what isn't is in premium.js. Elara's brain runs on this device (elara-brain.js)
-  const premium = ElagoPremiumUI.create({ store, tr, toast, brain, wearLook, isDark: () => theme === "dark",
+  // Premium Pack: what is free and what isn't is in premium.js. Elara's general answers: elara-answers.js
+  const premium = ElagoPremiumUI.create({ store, tr, toast, wearLook, isDark: () => theme === "dark",
     openPanel(id, evenOpen) {
       if (id === "looksSection") { premium.refresh(); openSettingsAt(id); }
       else if (openPanelId !== id || !evenOpen) togglePanel(id);

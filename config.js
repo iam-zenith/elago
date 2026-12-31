@@ -148,15 +148,7 @@ window.ELAGO_CONFIG = {
   // Premium Pack: "test" = seen only on localhost, with a test switch · true = seen by everyone · false = nowhere.
   // What is free and what is Premium is listed in premium.js.
   premiumPack: "test",
-  // (When this becomes true: also add Elara's brain and her Wikipedia questions to privacy.html.)
-  // Elara's brain (Premium): an open AI model (Qwen3.5, Apache-2.0) that runs on the person's own device. No key, no AI
-  // company. Downloaded once from Hugging Face, always this exact version. The first one that fits the device is used.
-  brainModels: [
-    { id: "qwen3.5-2b", mb: 1082, phone: false, lib: "qwen3.5-2B.wasm", stop: [248046, 248044],
-      url: "https://huggingface.co/mlc-ai/Qwen3.5-2B-q4f16_1-MLC/resolve/dd74e9c8a20c4546df85c844103bff87b6dcacad/" },
-    { id: "qwen3.5-0.8b", mb: 447, phone: true, lib: "qwen3.5-0.8B.wasm", stop: [248046, 248044],
-      url: "https://huggingface.co/mlc-ai/Qwen3.5-0.8B-q4f16_1-MLC/resolve/0ec138972555613c1d7812a821778ad0398c8790/" }
-  ],
+  // (When this becomes true: also add Elara's Wikipedia questions to privacy.html.)
 
   // Where the map opens before your location is known
   // (after the first fix, ElaGo! remembers your last position on this device)

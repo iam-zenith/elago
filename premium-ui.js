@@ -11,7 +11,7 @@
   const icon = (id, cls) => { const s = document.createElementNS("http://www.w3.org/2000/svg", "svg"), u = document.createElementNS("http://www.w3.org/2000/svg", "use"); s.setAttribute("aria-hidden", "true"); if (cls) s.setAttribute("class", cls); u.setAttribute("href", "#" + id); s.append(u); return s; };
   const button = (cls, text, run) => { const b = el("button", { type: "button", className: cls, textContent: text }); b.addEventListener("click", run); return b; };
 
-  function create({ store, tr, toast, brain, openPanel, isDark, wearLook }) {
+  function create({ store, tr, toast, openPanel, isDark, wearLook }) {
     const P = window.ElagoPremium, L = window.ElagoLooks;
     if (!P.shown) return { gate: (id, run) => { if (P.can(id)) run(); }, open() {}, refresh() {} };
 
@@ -33,33 +33,10 @@
         P.canTest && button("link-btn pg-test", "Toggle Premium (Test)", () => { box.close(); P.setTest(true); if (run) run(); }));
     }
 
-    // Ask Elara Anything: her brain is one big download, so it is only fetched when the person says so
     function openElara() {
-      const f = P.FEATURES.askAnything, note = el("p", { className: "pg-small" }), bar = el("progress", { max: 1 }), acts = el("div", { className: "pg-acts" });
-      note.setAttribute("role", "status");
-      let was = "";
-      function draw() {
-        const s = brain.state, size = brain.size >= 1000 ? (brain.size / 1000).toFixed(1) + " GB" : brain.size + " MB";
-        bar.hidden = s !== "loading"; bar.value = brain.part || 0;
-        if (s === "loading") note.textContent = tr("Downloading: {percent}%. You can keep using the map, but leave ElaGo! open.", { percent: Math.floor(100 * (brain.part || 0)) });
-        if (s === was) return;
-        was = s;
-        const get = () => { brain.load().then(() => toast(tr("Elara is ready. Ask her anything."), 4000), () => { was = ""; draw(); note.textContent = tr("That didn't work. Check your connection and free space, then try again."); }); };
-        if (s === "absent") { note.textContent = tr("Elara already answers from Wikipedia. To think for herself she needs one download of {size}. Use Wi-Fi.", { size }); acts.replaceChildren(button("btn-blue pg-main", tr("Download ({size})", { size }), get)); }
-        else if (s === "ready" || s === "asleep") {
-          note.textContent = tr("Elara is ready. Tap the star and ask her anything. She can make mistakes, so check important things.");
-          acts.replaceChildren(button("link-btn pg-test", tr("Remove the download ({size})", { size }), () => { acts.replaceChildren(); brain.remove(); }));
-        } else {
-          acts.replaceChildren();
-          if (s === "no") note.textContent = tr("This device can't run Elara's full brain. She answers from Wikipedia instead. Tap the star and ask.");
-        }
-      }
-      show(...head("i-star", tr(f.title), tr(f.text)), note, bar, acts, button("row-btn pg-later", tr("Close"), () => box.close()));
-      brainView = draw; draw();
+      const f = P.FEATURES.askAnything;
+      show(...head("i-star", tr(f.title), tr(f.text)), el("p", { className: "pg-small", textContent: tr("Tap the star and ask, like “how tall is Mount Kinabalu?”. She looks facts up on Wikipedia and can be wrong, so check important things.") }), button("row-btn pg-later", tr("Close"), () => box.close()));
     }
-    let brainView = null;
-    brain.onChange(() => { if (brainView && box.open) brainView(); });
-    box.addEventListener("close", () => { brainView = null; });
     function openSoon(id) {
       const f = P.FEATURES[id];
       show(...head("i-spark", tr(f.title), tr(f.text)), el("p", { className: "pg-small", textContent: tr("Coming soon. This feature is still being built.") }), button("row-btn pg-later", tr("Close"), () => box.close()));
