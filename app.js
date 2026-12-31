@@ -1505,6 +1505,8 @@
 
   /* ---------- Opening hours, phone and website ----------
      From OpenStreetMap, through Nominatim. Only the place's OpenStreetMap number is sent.
+     What it doesn't know is looked up live as well: phone and website in Overture Maps, and the hours of
+     chain shops in Malaysia from the chains' own websites (hours-my.json).
      What isn't on record is never guessed: the card says so instead. */
 
   const details = { cache: new Map(), abort: null, lastAt: 0 };
@@ -1533,10 +1535,60 @@
     const box = $("placeInfo");
     box.innerHTML = "";
     box.hidden = true;
+    forgetFailed();
     if (details.abort) details.abort.abort();
     if (!wantsDetails(pl)) return;
     if (osmRefOf(pl)) loadPlaceDetails(pl);
     else renderPlaceDetails(pl, null, "loading");   // the address lookup will find it
+  }
+
+  /* The other sources: phone, website, page (Overture Maps) and chain hours */
+  const extra = { found: new Map(), chains: null };
+  // Didn't answer last time: ask again
+  const forgetFailed = () => extra.found.forEach((x, k) => { if (x.again && !x.left) extra.found.delete(k); });
+  function otherDetails(pl) {
+    const key = pl.name + "@" + pl.lat.toFixed(4) + "," + pl.lon.toFixed(4);
+    let x = extra.found.get(key);
+    if (x) return x;
+    x = { left: 2 };
+    extra.found.set(key, x);
+    const done = () => {
+      x.left--;
+      if (place === pl && details.last && details.last.pl === pl) renderPlaceDetails(pl, details.last.info, details.last.state);
+    };
+    chainHours(pl).then((h) => { if (h) Object.assign(x, h); }).catch(() => { x.again = true; }).then(done);
+    const slow = new Promise((ok, no) => setTimeout(() => no(new Error("slow")), 20000));
+    Promise.race([more.ask({ op: "contact", names: [pl.name, pl.localName].filter(Boolean), lon: pl.lon, lat: pl.lat, cls: pl.cls || "" }), slow])
+      .then((c) => { if (c) Object.assign(x, { phone: c.phone, web: c.web, social: c.social }); }).catch(() => { x.again = true; }).then(done);
+    return x;
+  }
+  // A branch of a chain: its brand's name first, and the chain's own list has a branch right here
+  async function chainHours(pl) {
+    if (pl.lon < 99 || pl.lon > 120 || pl.lat < 0.8 || pl.lat > 7.6) return null;
+    if (!extra.chains) {
+      extra.chains = fetch("hours-my.json").then((r) => { if (!r.ok) throw new Error("hours"); return r.json(); });
+      extra.chains.catch(() => { extra.chains = null; });
+    }
+    return chainMatch(await extra.chains, pl);
+  }
+  function chainMatch(d, pl) {
+    const words = (t) => t.normalize("NFKD").replace(/[\u0300-\u036f'’`]/g, "").toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+    const starts = [];
+    words(pl.name || "").reduce((t, w) => { starts.push(t + w); return t + w; }, "");
+    for (const [brand, b] of Object.entries(d.brands)) {
+      const names = [brand].concat(b.also || []).map((n) => words(n).join(""));
+      // Small chains share their names with other things ("Next", "Apple"): only the exact name
+      if (!names.some((n) => (b.more ? starts.includes(n) : starts[starts.length - 1] === n))) continue;
+      const near = [];
+      for (let i = 0; i < b.at.length; i += 3) {
+        const far = distanceM([pl.lon, pl.lat], [b.at[i] / 1e5, b.at[i + 1] / 1e5]);
+        if (far < 250) near.push({ far, h: b.at[i + 2] });
+      }
+      near.sort((p, q) => p.far - q.far);
+      // Two branches side by side with different hours: no telling which one this is
+      if (near.length && near[0].far <= 120 && near.every((n) => n.h === near[0].h)) return { hours: d.hours[near[0].h], checked: d.made };
+    }
+    return null;
   }
 
   async function loadPlaceDetails(pl) {
@@ -1588,7 +1640,19 @@
   function renderPlaceDetails(pl, info, state) {
     if (place !== pl) return;
     // The phone number that came with a place kept inside the app, when nothing else is known
-    if (pl.phone && state !== "loading" && !(info && info.phone)) { info = Object.assign({ tags: {} }, info, { phone: pl.phone }); state = undefined; }
+    details.last = { pl, info, state };
+    const x = otherDetails(pl), ready = state !== "loading";
+    const all = { hours: (info && info.hours) || x.hours || "", phone: (info && info.phone) || x.phone || (ready && pl.phone) || "",
+                  web: (info && info.web) || x.web || "", social: x.social || "" };
+    if (all.hours || all.phone || all.web || all.social) {
+      // Malaysia's 1-300, 1-700 and 1-800 numbers don't work with +60 in front
+      all.phone = all.phone.replace(/^\+?60[\s-]?(1[378]00)[\s-]?(\d\d)[\s-]?(\d{4})$/, "$1-$2-$3");
+      all.checked = !(info && info.hours) && x.checked;
+      info = Object.assign({ tags: {} }, info, all);
+      state = undefined;
+    } else if (!navigator.onLine) state = "offline";
+    else if (x.left) state = "loading";
+    else if (x.again && state !== "loading") state = "fail";       // not the same as nothing on record
     const box = $("placeInfo");
     box.innerHTML = "";
     const muted = (text, retry) => {
@@ -1600,7 +1664,7 @@
         b.type = "button";
         b.className = "btn-small";
         b.textContent = tr("Try again");
-        b.addEventListener("click", () => (osmRefOf(pl) ? loadPlaceDetails(pl) : lookUpAddress(pl)));
+        b.addEventListener("click", () => (forgetFailed(), osmRefOf(pl) ? loadPlaceDetails(pl) : lookUpAddress(pl)));
         p.append(b);
       }
       box.append(p);
@@ -1608,10 +1672,11 @@
     if (state === "loading") muted(tr("Looking up opening hours…"));
     else if (state === "offline") muted(tr("Opening hours and contact details need the internet."));
     else if (state === "fail") muted(tr("Opening hours unavailable — the details service isn't answering."), true);
-    else if (state === "none" || !info || (!info.hours && !info.phone && !info.web)) {
+    else if (state === "none" || !info || (!info.hours && !info.phone && !info.web && !info.social)) {
       muted(tr("No opening hours, phone or website on record."));
     } else {
       if (info.hours) box.append(hoursRows(pl, info.hours));
+      if (info.checked) muted(tr("Hours from the shop's own website, checked {date}", { date: new Date(info.checked + "T12:00").toLocaleDateString(LOC, { day: "numeric", month: "short", year: "numeric" }) }));
       const menu = safeUrl(info.menu);
       if (menu) {
         const a = infoRow("a", "i-menu-book", tr("Menu") + " · " + menu.hostname.replace(/^www\./, ""));
@@ -1635,7 +1700,17 @@
         a.setAttribute("aria-label", tr("Website: {site} (opens in a new tab)", { site: url.hostname }));
         box.append(a);
       }
+      const page = url ? null : safeUrl(info.social);
+      if (page) {
+        const fb = /(^|\.)facebook\.com$/.test(page.hostname);
+        const a = infoRow("a", "i-globe", fb ? tr("Facebook page") : page.hostname.replace(/^www\./, ""));
+        a.href = page.href;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        box.append(a);
+      }
     }
+    details.hours = info && !state ? info.hours : "";
     // "Open · closes 3 am" also sits under the name
     const now = box.querySelector(".hours-now .info-text");
     const status = $("placeStatus");
@@ -1647,10 +1722,22 @@
       call.setAttribute("aria-label", tr("Call {phone}", { phone: info.phone }));
       call.hidden = false;
     } else call.hidden = true;
-    if (info && !state) renderPlaceExtras(pl, info);
+    if (info && !state && ready) renderPlaceExtras(pl, info);
     box.hidden = false;
     requestAnimationFrame(updateLayout);
   }
+
+  // Open or closed stays right while the card is open
+  function refreshOpenNow() {
+    const pl = place, old = $("placeInfo").querySelector(".hours-now .info-text");
+    if (!pl || !old || !details.hours || document.hidden) return;
+    const now = hoursRows(pl, details.hours).querySelector(".hours-now .info-text");
+    if (!now || now.textContent === old.textContent) return;
+    $("placeStatus").replaceChildren(...Array.from(now.cloneNode(true).childNodes));
+    old.replaceChildren(...Array.from(now.childNodes));
+  }
+  setInterval(refreshOpenNow, 20000);
+  document.addEventListener("visibilitychange", refreshOpenNow);
 
   // Only real web addresses become links
   function safeUrl(s) {

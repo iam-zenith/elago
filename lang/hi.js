@@ -62,6 +62,8 @@ ElagoI18n.add("hi", {
   "from you": "आपसे",
   "Address needs the internet.": "पते के लिए इंटरनेट चाहिए।",
   "Address unavailable — the search service isn't answering.": "पता उपलब्ध नहीं — खोज सेवा जवाब नहीं दे रही।",
+  "Hours from the shop's own website, checked {date}": "समय दुकान की अपनी वेबसाइट से, {date} को जाँचा गया",
+  "Facebook page": "Facebook पेज",
   "Looking up opening hours…": "खुलने का समय ढूँढ रहे हैं…",
   "Opening hours and contact details need the internet.": "खुलने का समय और संपर्क विवरण के लिए इंटरनेट चाहिए।",
   "Opening hours unavailable — the details service isn't answering.": "खुलने का समय उपलब्ध नहीं — विवरण सेवा जवाब नहीं दे रही।",

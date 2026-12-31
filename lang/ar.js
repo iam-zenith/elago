@@ -62,6 +62,8 @@ ElagoI18n.add("ar", {
   "from you": "منك",
   "Address needs the internet.": "العنوان يحتاج إلى الإنترنت.",
   "Address unavailable — the search service isn't answering.": "العنوان غير متاح — خدمة البحث لا تستجيب.",
+  "Hours from the shop's own website, checked {date}": "ساعات العمل من موقع المتجر نفسه، تم التحقق في {date}",
+  "Facebook page": "صفحة فيسبوك",
   "Looking up opening hours…": "جارٍ البحث عن ساعات العمل…",
   "Opening hours and contact details need the internet.": "ساعات العمل وبيانات الاتصال تحتاج إلى الإنترنت.",
   "Opening hours unavailable — the details service isn't answering.": "ساعات العمل غير متاحة — خدمة التفاصيل لا تستجيب.",

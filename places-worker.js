@@ -255,7 +255,7 @@ async function near(classes, lon, lat, radius, limit) {
   return details(ix, best(hits, limit));
 }
 
-const JOBS = { tile: (m) => tile(m.z, m.x, m.y, m.id), search: (m) => search(m.q, m.bias, m.limit), near: (m) => near(m.classes, m.lon, m.lat, m.radius, m.limit), ready: () => searchData().then(() => true) };
+const JOBS = { tile: (m) => tile(m.z, m.x, m.y, m.id), search: (m) => search(m.q, m.bias, m.limit), near: (m) => near(m.classes, m.lon, m.lat, m.radius, m.limit), contact: (m) => ElagoWorld.contact(m.names, m.lon, m.lat, m.cls), ready: () => searchData().then(() => true) };
 if (typeof self !== "undefined" && typeof window === "undefined") self.onmessage = (e) => {
   const m = e.data;
   if (m.op === "setup") { ElagoWorld.setup(m); return; }

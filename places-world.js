@@ -278,8 +278,63 @@ const ElagoWorld = (() => {
     next();
     return w.job;
   }
+  /* Phone, website and social page of one named place, read live from its square when its card is opened.
+     Only the place itself counts, never a neighbour or another branch: the same name close by, or a longer
+     form of it nearly on the same spot and of the same kind. */
+  const books = new Map();
+  async function book(x, y) {
+    const at = "elago-world/contacts-" + x + "-" + y;
+    let store = null, old = null;
+    try { store = await caches.open(KEEP); old = await store.match(at); } catch (e) { /* storage off or full */ }
+    if (old && Date.now() - +old.headers.get("X-At") < 14 * 86400000) return old.json();
+    let b;
+    try { b = await raw(x, y); } catch (e) { if (old) return old.json(); throw e; }
+    const l = [];
+    if (b) read(b, "place", (get, g, size) => {
+      const name = fold(get("@name") || ""), first = (k) => String((json(get(k)) || [])[0] || "");
+      if (name.length < 2 || (+get("confidence") || 0) < 0.5 || /closed/.test(get("operating_status"))) return;
+      const phone = first("phones"), web = first("websites"), social = first("socials");
+      if (!phone && !web && !social) return;
+      const [[p]] = shape(g, size);
+      l.push([name, +p[0].toFixed(5), +p[1].toFixed(5), kindOf(String(get("basic_category") || "")), phone, web, social]);
+    });
+    if (store) store.put(at, new Response(JSON.stringify(l), { headers: { "Content-Type": "application/json", "X-At": String(Date.now()) } }))
+      .then(() => store.keys()).then((k) => Promise.all(k.slice(0, Math.max(0, k.length - KEEP_MAX)).map((q) => store.delete(q)))).catch(() => {});
+    return l;
+  }
+  function pickContact(l, names, fx, fy, wide, cls) {
+    const want = [...new Set(names.map(fold).filter((n) => n.length > 1))], hits = [];
+    for (const p of l) {
+      const far = Math.hypot(p[1] - fx, p[2] - fy) * wide;
+      if (far > 400) continue;
+      if (want.includes(p[0])) hits.push({ p, far, same: 1 });
+      else if (far <= 60 && (!cls || !p[3] || p[3] === cls || (cls[0] === "@")) && want.some((n) => {
+        const [s, b] = n.length < p[0].length ? [n, p[0]] : [p[0], n];
+        return s.length >= 5 && s.includes(" ") && b.startsWith(s + " ") && b.slice(s.length + 1).split(" ").length <= 2;
+      })) hits.push({ p, far, same: 0 });
+    }
+    hits.sort((a, b) => b.same - a.same || a.far - b.far);
+    const h = hits[0];
+    if (!h || h.far > 150) return null;
+    // Two of the same name with different numbers, about as near: no telling which one this is
+    const other = hits.find((o) => o.same === h.same && o.p[4] !== h.p[4] && o.p[4] && h.p[4]);
+    if (other && other.far < Math.max(40, h.far * 2)) return { phone: "", web: other.p[5] === h.p[5] ? h.p[5] : "", social: "" };
+    return { phone: h.p[4], web: h.p[5], social: h.p[6] };
+  }
+  async function contact(names, lon, lat, cls) {
+    if (!on()) return null;
+    const s = Math.sin(lat * Math.PI / 180), X = (lon + 180) / 360 * 16384, Y = (0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)) * 16384;
+    const x = Math.floor(X), y = Math.floor(Y), key = x + "-" + y;
+    if (!books.has(key)) {
+      const job = book(x, y);
+      job.catch(() => books.delete(key));
+      books.set(key, job);
+      if (books.size > 4) books.delete(books.keys().next().value);
+    }
+    return pickContact(await books.get(key), names, X - x, Y - y, 40075017 * Math.cos(lat * Math.PI / 180) / 16384, cls);
+  }
   const drop = (who) => { for (const w of open.values()) w.wanted.delete(who); };
   const loaded = () => [...open.values()].filter((w) => w.list);
-  return { check, read, shape, fold, alike, setup, on, square, drop, loaded, numberOf, find, list };
+  return { check, read, shape, fold, alike, setup, on, contact, pickContact, square, drop, loaded, numberOf, find, list };
 })();
 if (typeof module !== "undefined") module.exports = ElagoWorld;

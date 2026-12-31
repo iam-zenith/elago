@@ -62,6 +62,8 @@ ElagoI18n.add("ta", {
   "from you": "உங்களிடமிருந்து",
   "Address needs the internet.": "முகவரிக்கு இணையம் தேவை.",
   "Address unavailable — the search service isn't answering.": "முகவரி கிடைக்கவில்லை — தேடல் சேவை பதிலளிக்கவில்லை.",
+  "Hours from the shop's own website, checked {date}": "கடையின் சொந்த இணையதளத்திலிருந்து நேரம், சரிபார்த்தது {date}",
+  "Facebook page": "Facebook பக்கம்",
   "Looking up opening hours…": "திறந்திருக்கும் நேரத்தைத் தேடுகிறது…",
   "Opening hours and contact details need the internet.": "திறந்திருக்கும் நேரம், தொடர்பு விவரங்களுக்கு இணையம் தேவை.",
   "Opening hours unavailable — the details service isn't answering.": "திறந்திருக்கும் நேரம் கிடைக்கவில்லை — விவரச் சேவை பதிலளிக்கவில்லை.",

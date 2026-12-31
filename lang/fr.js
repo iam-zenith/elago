@@ -62,6 +62,8 @@ ElagoI18n.add("fr", {
   "from you": "de vous",
   "Address needs the internet.": "L’adresse nécessite internet.",
   "Address unavailable — the search service isn't answering.": "Adresse indisponible : le service de recherche ne répond pas.",
+  "Hours from the shop's own website, checked {date}": "Horaires du site du magasin, vérifiés le {date}",
+  "Facebook page": "Page Facebook",
   "Looking up opening hours…": "Recherche des horaires…",
   "Opening hours and contact details need the internet.": "Les horaires et coordonnées nécessitent internet.",
   "Opening hours unavailable — the details service isn't answering.": "Horaires indisponibles : le service de détails ne répond pas.",

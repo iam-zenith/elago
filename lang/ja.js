@@ -62,6 +62,8 @@ ElagoI18n.add("ja", {
   "from you": "現在地から",
   "Address needs the internet.": "住所の表示にはインターネットが必要です。",
   "Address unavailable — the search service isn't answering.": "住所を取得できません。検索サービスが応答しません。",
+  "Hours from the shop's own website, checked {date}": "営業時間は店舗の公式サイトより（{date} 確認）",
+  "Facebook page": "Facebookページ",
   "Looking up opening hours…": "営業時間を検索中…",
   "Opening hours and contact details need the internet.": "営業時間と連絡先の表示にはインターネットが必要です。",
   "Opening hours unavailable — the details service isn't answering.": "営業時間を取得できません。詳細サービスが応答しません。",

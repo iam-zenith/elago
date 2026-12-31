@@ -62,6 +62,8 @@ ElagoI18n.add("ms", {
   "from you": "dari anda",
   "Address needs the internet.": "Alamat memerlukan internet.",
   "Address unavailable — the search service isn't answering.": "Alamat tidak tersedia — perkhidmatan carian tidak menjawab.",
+  "Hours from the shop's own website, checked {date}": "Waktu operasi dari laman web kedai itu sendiri, disemak {date}",
+  "Facebook page": "Halaman Facebook",
   "Looking up opening hours…": "Mencari waktu operasi…",
   "Opening hours and contact details need the internet.": "Waktu operasi dan butiran hubungan memerlukan internet.",
   "Opening hours unavailable — the details service isn't answering.": "Waktu operasi tidak tersedia — perkhidmatan butiran tidak menjawab.",

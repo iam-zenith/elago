@@ -62,6 +62,8 @@ ElagoI18n.add("zh", {
   "from you": "距您",
   "Address needs the internet.": "查看地址需要联网。",
   "Address unavailable — the search service isn't answering.": "地址不可用——搜索服务无响应。",
+  "Hours from the shop's own website, checked {date}": "营业时间来自商店官网，核对于 {date}",
+  "Facebook page": "Facebook 主页",
   "Looking up opening hours…": "正在查询营业时间…",
   "Opening hours and contact details need the internet.": "营业时间和联系方式需要联网。",
   "Opening hours unavailable — the details service isn't answering.": "营业时间不可用——详情服务无响应。",
