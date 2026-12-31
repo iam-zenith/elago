@@ -4025,6 +4025,8 @@
   }
 
   // The route lines on the map: the chosen one in pink, the others in grey (tap to switch)
+  // A white circle marks where the line starts and where it ends
+  const routeEnd = (mode, p) => ({ type: "Feature", properties: { mode, sel: true, end: true }, geometry: { type: "Point", coordinates: p } });
   function routeFC() {
     const features = [];
     if (nav.on && nav.coords.length) {
@@ -4038,6 +4040,7 @@
       } else todo = (nav.snap ? [nav.snap] : []).concat(nav.coords.slice(nav.idx + 1));
       if (nav.arrived) return { type: "FeatureCollection", features: [] };
       if (todo.length > 1) features.push({ type: "Feature", properties: { mode: nav.mode, sel: true }, geometry: { type: "LineString", coordinates: todo } });
+      features.push(routeEnd(nav.mode, nav.coords[nav.coords.length - 1]));
       return { type: "FeatureCollection", features };
     }
     if (route.open && !route.status) {
@@ -4048,6 +4051,8 @@
           features.push({ type: "Feature", properties: { mode: route.mode, alt: i, sel: i === res.alt },
                           geometry: r.geometry });
         });
+        const line = res.routes[res.alt] && res.routes[res.alt].geometry.coordinates;
+        if (line && line.length > 1) features.push(routeEnd(route.mode, line[0]), routeEnd(route.mode, line[line.length - 1]));
       }
     }
     // The chosen route last, so it's drawn on top
@@ -4148,6 +4153,9 @@
       layout: { "line-join": "round", "line-cap": "round" },
       paint: { "line-color": ["match", ["get", "cls"], 1, "#F5921E", 2, "#E5383B", "#8E1020"],
                "line-width": W(3.5, 6, 11) } }, before);
+    map.addLayer({ id: "route-ends", type: "circle", source: "route", filter: ["==", ["get", "end"], true],
+      paint: { "circle-color": "#FFFFFF", "circle-stroke-color": "#1F1F1F", "circle-pitch-alignment": "map",
+               "circle-radius": W(3.5, 6, 9.5), "circle-stroke-width": W(1.5, 2, 2.5) } }, before);
     addTurnArrowLayers();
     addAlertLayers();
   }

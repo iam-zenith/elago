@@ -56,12 +56,15 @@
     var W = ["interpolate", ["linear"], ["zoom"], 5, 4, 13, 7, 18, 14], C = ["interpolate", ["linear"], ["zoom"], 5, 7, 13, 11, 18, 20];
     var round = { "line-join": "round", "line-cap": "round" }, under = map.getLayer("road-shield") ? "road-shield" : undefined;
     map.addImage("me", arrowImage(), { pixelRatio: 2 });
-    ["route", "near", "traffic", "pins", "me"].forEach(function (id) { map.addSource(id, { type: "geojson", data: fc() }); });
+    ["route", "near", "traffic", "end", "pins", "me"].forEach(function (id) { map.addSource(id, { type: "geojson", data: fc() }); });
     // Both borders first, then both blue lines, so the two parts of the route look like one
     ["route", "near"].forEach(function (s) { map.addLayer({ id: s + "-case", type: "line", source: s, layout: round, paint: { "line-color": ElagoTheme[dark ? "dark" : "light"].route.casing, "line-width": C } }, under); });
     ["route", "near"].forEach(function (s) { map.addLayer({ id: s + "-line", type: "line", source: s, layout: round, paint: { "line-color": ElagoTheme[dark ? "dark" : "light"].route.line, "line-width": W } }, under); });
     map.addLayer({ id: "route-traffic", type: "line", source: "traffic", layout: round,
       paint: { "line-color": ["match", ["get", "cls"], 1, "#F5921E", 2, "#E5383B", "#8E1020"], "line-width": W } }, under);
+    // The white circle where the route ends, as on the phone
+    map.addLayer({ id: "end", type: "circle", source: "end", paint: { "circle-color": "#FFFFFF", "circle-stroke-color": "#1F1F1F", "circle-pitch-alignment": "map",
+      "circle-radius": ["interpolate", ["linear"], ["zoom"], 5, 4, 13, 7, 18, 12], "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 5, 1.5, 13, 2, 18, 3] } }, under);
     map.addLayer({ id: "pins", type: "circle", source: "pins", paint: { "circle-radius": 9, "circle-stroke-width": 3, "circle-stroke-color": "#fff",
       "circle-color": ["match", ["get", "kind"], "camera", "#2563EB", "works", "#EE7B00", "lanes", "#EE7B00", "hazard", "#D99400", "flood", "#1A7ED4", "object", "#8A4FE0", "#D0103A"] } });
     map.addLayer({ id: "pin-text", type: "symbol", source: "pins", layout: { "text-field": ["get", "label"], "text-font": ["Noto Sans Bold"],
@@ -78,6 +81,7 @@
     // Only the way still ahead of you. The part near you shrinks with the arrow; the long rest is
     // handed to the map again only now and then
     var c = Math.min(route.length - 1, (Math.floor((at && at.i || 0) / 40) + 2) * 40);
+    if (route !== drawn) set("end", fc(route.length > 1 ? [{ type: "Feature", properties: {}, geometry: { type: "Point", coordinates: route[route.length - 1] } }] : []));
     if (c !== cut || route !== drawn) { cut = c; drawn = route; set("route", line(route.slice(cut))); }
     drawMe();
     if (traffic) { set("traffic", traffic); traffic = null; }
