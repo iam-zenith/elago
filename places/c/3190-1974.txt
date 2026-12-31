@@ -5,7 +5,7 @@ Daud Grill	48719	42395	2	99	1	Sebelah caltex taman resak,Lot kembar kedai hujung
 GM Hotel	43366	35072	1	99	0	No. 22, 23, 24 Taman Teja. Lebuhraya Changlun, Bukit Kayu Hitam, Temin, 06010	+6049246383
 KFC	43360	43925	32	99	0	Lot No 41 & 42, Temin, 06010	+6049246366
 Klinik Haiwan Changlun	51917	40739	282	99	1	199, Susuran Seraya 2, Temin, 06010	+60103523794
-PADU Carwash Automatik	42490	52510	274	99	1	LOT 446 LEBUH RAYA BUKIT KAYU HITAM, KAMPUNG PADANG HALBAN, Temin, 06010	+60194748764
+PADU Carwash Automatik	42490	52510	274	99	0	LOT 446 LEBUH RAYA BUKIT KAYU HITAM, KAMPUNG PADANG HALBAN, Temin, 06010	+60194748764
 Pizza Hut Delivery Changlun	43548	41220	47	99	0	No. 13, Jalan Pekan Changloon 2, Changlun, Temin, 06050	+601300882525
 Poliklinik Perubatan Azani	42852	43161	188	99	0	No 3 Pekan Baru, Temin, 06010	+60174622060
 Serambi Pelangi Chalet	59864	36573	1	99	1	Bt 13,jalan sintok, Temin, 06010	+60149272055
@@ -43,7 +43,7 @@ Little Caliphs Islamic Kindergarten	50750	41755	106	95	1	30, Jalan Seraya 1, Tem
 Petronas Pekan Changlun	42512	49956	41	95	0	E1, Temin, 06010	+6049241488
 SMK Changlun	43019	50823	254	95	1	Sekolah Menengah Kebangsaan, Temin, 06010	+6049241293
 Sekolah Agama At-Toyyibah	43189	52915	52	95	1	Temin, 06010	+6049243097
-Taman semarak api	65171	27459	77	95	1	Taman Semarak Api, Temin, 06010	
+Taman semarak api	65171	27459	77	95	0	Taman Semarak Api, Temin, 06010	
 Vaper Hauze	49169	42070	339	95	1	No 7, Lot 184, Batu 10 1/2, Jalan, Temin, 06010	+60104579030
 CTC	42615	24637	2	94	1	7KM, Changlun - Kuala Perlis Hwy, Bukit Kayu Hitam, 06010	+60164434356
 HB Pharmacy	43901	41617	181	94	1	No. 17, Jalan Pekan Changlun 3, Pekan Changlun 2, Temin, 06010	+6049246553
@@ -52,7 +52,7 @@ Klinik Kesihatan Changloon	43104	48479	34	94	1	Temin, 06010	+6049241277
 Kolej Matrikulasi,Changloon	35453	49248	2	94	1	bkh, Changlun, 06010	+60175205254
 Mizu Aquatic and Pets	44447	42387	273	94	1	143, Jalan Kempas 10, Temin, 06010	+60103107150
 Northern Dialysis Centre	43366	35014	188	94	1	26, Jalan Teja 1, Temin, 06010	+6049249200
-PADU Carwash Automatik	42086	11296	274	94	1	LOT 446 LEBUH RAYA BUKIT KAYU HITAM, KAMPUNG PADANG HALBAN, Temin, 06010	+60194748764
+PADU Carwash Automatik	42086	11296	274	0	0	LOT 446 LEBUH RAYA BUKIT KAYU HITAM, KAMPUNG PADANG HALBAN, Temin, 06010	+60194748764
 Pakar Aircond Pokok Sena	37921	43267	150	94	0	10 Jalan Bunga Sena 1, Jabi, 06400	+60134350414
 Pasar Tani Kekal Changlun	43782	44369	235	94	1	E1, Temin, 06010	
 Sk Keb Dato' Wan Kemara	43508	47245	63	94	1	Temin	
@@ -73,8 +73,8 @@ Kedah Matriculation College	34321	48179	56	92	1	Kolej Matrikulasi Kedah, Temin, 
 Kin Kin	33098	32102	2	92	1	Changlun - Kuala Perlis Hwy, 06050	+601111439815
 NJY Auto SDN BHD	43218	42991	45	92	1	No11 Pekan Baru Jalan koding, Changlun, 06010	+601164401363
 Public Bank Berhad	43923	43571	178	92	0	78 Jalan Seri Changlun 2/1, Sungai Laka, 06010	+6049241457
-Resak Motel Changlun	43576	41628	1	92	1	Taman Resak NO 3, Temin, 06010	
-Resak Motel Changlun	49379	41547	1	92	1	Taman Resak NO 3, Temin, 06010	
+Resak Motel Changlun	43576	41628	1	92	0	Taman Resak NO 3, Temin, 06010	
+Resak Motel Changlun	49379	41547	1	0	0	Taman Resak NO 3, Temin, 06010	
 Taman Resak Changlun	49362	39528	27	92	1	taman resak, Temin, 06010	
 Taman angsana	42700	57765	64	92	0	No 33, lorong 3, Jalan Taman Angsana, Temin, 06010	
 Wan Yen Hardware House Sdn Bhd	44362	43427	71	92	1	Temin, 06010	+60129075999
@@ -279,7 +279,7 @@ KURMA BITES_Tijarah Tunjikum Enterprise	44197	40789	304	71	1	Sunnah bites, 2304 
 Kg Tradisi Lembah Keriang Changlun	51137	32570	64	71	0	Kampung Tradisi Lembah Keriang, Temin	
 Masjid Saiyidina Abu Bakar As-Siddiq Changlun	28245	47704	90	71	1	Kampung Lembah Palas, Changlun, Kedah, 06010	+60194017898
 Restoran Nasi Lemak Selera Pantai Timur	43969	41629	28	71	1	Jalan Pekan Changloon 3, Temin, 06010	+60175184388
-Singgah Santap Pak Chot	59733	33118	6	71	0	No 7, Dataran Penjaja Changlun, Temin, 06010	+60104540278
+Singgah Santap Pak Chot	59733	33118	6	0	0	No 7, Dataran Penjaja Changlun, Temin, 06010	+60104540278
 Taman Khaya, Changlun, Kedah	41864	39952	64	71	0	Temin	
 Taman Merbau	48361	37835	64	71	0	82, Jalan Merbau, Temin, 06010	+60195995098
 Tealive C-Mart	44453	41055	147	71	0	1, Pekan Changlun, Temin, 06010	
@@ -304,7 +304,7 @@ Along Grooming Pj Pet Shop	42495	36843	273	0	0	No.29A, Kompleks Perniagaan Aman,
 Azieta maju utara	43752	40715	74	67	0	Klinik Raudhah Changlun, 141 Jalan Kempas 10, Temin, 06010	+60125580205
 Enjoy Laundry	43122	40352	100	67	0	2A TAMAN SRI CHANGLUN CHANGLUN, Temin, 06010	+60165558633
 J&T Cargo Malaysia - Changlun	44288	40522	244	67	0	No 33B Pekan Baru Changlun, Temin, 06010	+6049243352
-J&T Cargo Malaysia - Changlun	43360	44044	244	67	0	No 33B Pekan Baru Changlun, Temin, 06010	+6049243352
+J&T Cargo Malaysia - Changlun	43360	44044	244	0	0	No 33B Pekan Baru Changlun, Temin, 06010	+6049243352
 MHZ Auto Garage	62008	38171	150	67	0	Jalan Kampong Rawa, Temin, 06010	+60175387547
 My Little Bb House Changlun	44566	41061	386	67	0	No.68, Ground Floor Lebuhraya Bukit Kayu Hitam, Temin, 06010	+60103710220
 Sin Wang Auto Trading	44100	27602	87	67	0	LOT 53 Kampung Telaga Dalam, Bukit Kayu Hitam, 06010	+60166060889

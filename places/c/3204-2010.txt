@@ -21,7 +21,7 @@ Perodua Selayang Utara Baim	58493	54668	61	99	1	3A, 5, 6 & 7, Jln BCU 2, Batu Ca
 Poliklinik Mediprima	41614	60950	188	99	1	11, Jalan 2/10 Bandar Baru Selayang, Batu Caves, 68100	+60102688254
 Primecare Dental Clinic	41608	60553	35	99	1	28A, Jalan 2/16, Bandar Baru Selayang, Batu Caves, 68100	+60183704354
 RHR Hotel	39247	61725	1	99	1	Lot 17, Selayang 18, Persiaran 3 Selayang, Batu Caves, 68100	+60361277755
-Restoran Barakath Bistro	27602	36741	2	99	1	No.1-G, The Grove Templer Park,Jalan 3/1 Setia Eco Templer, Selangor, Malaysia., Rawang, 48000	+60134793786
+Restoran Barakath Bistro	27602	36741	2	99	0	No.1-G, The Grove Templer Park,Jalan 3/1 Setia Eco Templer, Selangor, Malaysia., Rawang, 48000	+60134793786
 Restoran Barakath Corner	57315	55844	60	99	0	21, Jalan 2a/1, Batu Caves, 68100	+60361890786
 Restoran Chief ikan bakar	53976	63139	95	99	1	Sg. Tua, Batu Caves, Selangor., 68100	+60134444211
 Restoran Tuuu Dia Pak Tam	41443	61011	16	99	1	3, 5 & 7, Jalan 2/10, Batu Caves, 68100	+60361388388
@@ -72,7 +72,7 @@ MH Pitstop Garage	36647	47474	150	97	1	12-2, Jalan Amansiara BP2, Batu Caves, 48
 Mercure Selangor Selayang	41232	61451	0	97	1	No B G 12 Dataran Emerald, Jalan Ps 11 Prima Selayang, Batu Caves, 68100	+60361289999
 Nadi Quranic Learning Centre	38945	61573	28	97	1	Suite 13-2, Wisma Al Baghdadi, Persiaran 3, Bandar Baru Selayang, Batu Caves, 68100	+60192175747
 PASTI Al Hijrah Taman Selayang Mutiara	50295	56161	106	97	1	1, Jln Mutiara 3/8A, Batu Caves, 68100	+601154228965
-Restoran Barakath Bistro	21424	31402	2	97	0	No.1-G, The Grove Templer Park,Jalan 3/1 Setia Eco Templer, Selangor, Malaysia., Rawang, 48000	+60134793786
+Restoran Barakath Bistro	21424	31402	2	0	0	No.1-G, The Grove Templer Park,Jalan 3/1 Setia Eco Templer, Selangor, Malaysia., Rawang, 48000	+60134793786
 Roboz Hyperstore	41045	60731	53	97	1	51, Jalan 2/16, Bandar Baru Selayang, Batu Caves, 68100	+60122991914
 SB Tayar	58441	62574	189	97	1	8990, Jalan Nakhoda Kiri, Batu Caves, 68100	+60139447403
 Seahorse Swimming Academic - Selayang	43815	64578	217	97	1	6997, Jalan 16, Batu Caves, 68100	+60123920234
@@ -181,7 +181,7 @@ Siva Mariamman Temple	54949	57195	264	92	1	13477, Jln Sungai Tua, Batu Caves, 68
 Sutra Nurani Enterprise	41249	61123	457	92	1	6a, Jalan 2/10, Batu Caves, 68100	+60124961427
 Swimming Pool @ Andari Townvilla	38144	50756	217	92	1	Jalan Sh 2/1, Batu Caves, 68100	
 Templer Park International School Official	20440	32098	50	92	0	Taman Rimba Templer, Rawang, Selangor, 48200	+601116322247
-Templer Park International School Official	27790	28252	50	92	1	Taman Rimba Templer, Rawang, Selangor, 48200	+601116322247
+Templer Park International School Official	27790	28252	50	0	0	Taman Rimba Templer, Rawang, Selangor, 48200	+601116322247
 Unitech Home Furniture	42649	64875	86	92	1	2, Jalan Besar, Batu Caves, 68100	+60128518078
 Aliff Nasi Kukus	42177	61135	74	91	1	Batu Caves, 68100	+60133339076
 Bank Simpanan Nasional	40596	60998	178	91	0	75, Jalan 2/16, Batu Caves, 68100	+60326131900
@@ -208,7 +208,7 @@ Fully Stationery Enterprise	40937	60890	402	90	1	32, Jalan 2/16, Batu Caves, 681
 Futsal Lawang Sportzone	55927	59264	458	90	1	46059 Jalan Besar, Batu Caves, 68100	
 Gombak Permai	63146	64423	20	90	1	Batu Caves	+60361856164
 HM Vgzone Cafe	27175	37581	184	90	1	16, Jln Set 3/1, Rawang, 48000	+60122465763
-Kedai Dobi Speedywash Bandar Baru Selayang	40294	61469	100	90	1	28 Jalan 2/3A, Batu, 68100	+60361279448
+Kedai Dobi Speedywash Bandar Baru Selayang	40294	61469	100	90	0	28 Jalan 2/3A, Batu, 68100	+60361279448
 Keng Guan Skylift Sdn Bhd	60131	59243	262	90	1	46074 Jalan Durian, Batu Caves, 68100	+60361861188
 Kunyah2 Corner	38576	60548	2	90	1	22, Seri Selera MPS, Persiaran 3, Batu Caves, 68100	+60122337036
 Laman Pengantin Ummi Farsha	52952	61901	302	90	1	4, Jln Sungai Tua, Batu Caves, 68100	+60122652057
@@ -228,7 +228,7 @@ Jabatan Kerja Raya Gombak	39634	62240	133	89	1	Batu Caves	+60361311317
 Kampung Bendahara	54687	55097	64	89	0	Batu Caves	
 Kampung Sungai Tua Bharu	55102	62693	64	89	0	40, Jalan Kenanga, Batu Caves, 68100	
 Kanching Waterfall	13232	29159	7	89	1	Rawang Hwy, 48000	+60355132000
-Klinik Pergigian Medi Rakyat	53891	62823	35	89	1	4 Jalan Sungai Tua, Batu Caves, 68100	+60361780290
+Klinik Pergigian Medi Rakyat	53891	62823	35	89	0	4 Jalan Sungai Tua, Batu Caves, 68100	+60361780290
 Moltec Precision Sdn Bhd	39042	64176	124	89	1	No. 7, Kawasan Perindustrian Batu Caves, 68100, Jalan 4	+60361387110
 Perumahan Polis Ipd Gombak	29496	63573	48	89	1	Taman Bukit Idaman Selayang, Batu Caves, 68100	
 Poliklinik Beng & Singh Rawang	26982	34599	188	89	1	2 Persiaran Bestari 1, Rawang, 48000	+601157715410
@@ -297,11 +297,11 @@ Shawarma Royal Arab kebab & nasi Arab & kunafa	41079	61330	2	85	1	10, Jalan 2/8,
 Surau al hidayah kampung nakhoda	59585	63466	36	85	1	8608, Jalan Nakhoda Kanan, Batu Caves, 68100	+601169276235
 Taman EKO Rimba Kanching	13442	26649	27	85	0	Rawang	
 Taman Jasa,Kg. Sg. Tua,Batu Caves	54875	60717	27	85	1	Taman Jasa, Batu Caves, 68100	
-Taman Prima Selayang Batu Caves	31903	63825	211	85	1	Taman Prima Selayang, Batu Caves, 68100	
+Taman Prima Selayang Batu Caves	31903	63825	211	85	0	Taman Prima Selayang, Batu Caves, 68100	
 Templer Impian Resort	31988	26006	6	85	0	Jalan Bukit Anak Tukun, Rawang, 48200	+60360901721
 Tong Lee Lumber Preservation	60176	53796	822	85	1	Lot 1771, Jln Sungai Tua, Batu Caves, 68100	+60122015954
-尚武体育学院 Shang Wu Physical Development Sdn Bhd	34298	53896	1107	85	0	36 Jalan Kepong, Batu, 52100	+601151354606
-Aliff Nasi Kukus Sri Gombak	35970	58105	41	84	1	Nasi Kak Wook Selayang, 1 Jalan 2, Batu Caves, 68100	+60136150015
+尚武体育学院 Shang Wu Physical Development Sdn Bhd	34298	53896	1107	0	0	36 Jalan Kepong, Batu, 52100	+601151354606
+Aliff Nasi Kukus Sri Gombak	35970	58105	41	84	0	Nasi Kak Wook Selayang, 1 Jalan 2, Batu Caves, 68100	+60136150015
 Dewan S.R.J.K(C) Selayang Baru	49715	62802	127	84	1	Jalan 45, Batu Caves	
 Indah Water Konsortium Gombak Unit	42000	63837	715	84	1	Loji Pengolahan Kumbahan GBK 254 Landmark : Stadium MPS, Jln Mutiara 1, Batu Caves, 68100	+60361351491
 Kelembai School of 3D Art	37677	53330	535	84	1	B-2-2 P8 Avenue, Jalan SH 1/1, Persiaran Selayang Heights, Batu Caves, 68100	+60361275435
@@ -682,7 +682,7 @@ Ninjaz Bandar Baru Selayang	41591	60518	135	64	0	21 Jalan 2/16, Batu Caves, 6810
 Sabun Magic Laundry Kuala Lumpur	43650	64897	283	64	0	44 Jalan Selayang Segar 1, Batu Caves, 68100	+60106663028
 Sekolah Menengah Sg Kertas	63687	62919	243	64	0	Batu Caves	
 Tasjaya Beauty Parlour	41113	60788	224	64	0	2 Jalan 2/3A, Batu, 68100	+60122922527
-AS Brothers SDN BHD	52946	62447	419	63	0	Lot 4703, Kampungg Mahkota, Jalan Sungai Tua, Batu Caves, 68100	+60162187861
+AS Brothers SDN BHD	52946	62447	419	0	0	Lot 4703, Kampungg Mahkota, Jalan Sungai Tua, Batu Caves, 68100	+60162187861
 Alfajr Mart Selayang Height (Black Flag Fruit Supplier)	37671	53321	13	63	0	A-G-02, JALAN SH 1/1A, SELAYANG HEIGHTS BANDAR BARU SELAYANG, Batu Caves, 68100	+60163324451
 Amazing Umrah Travel	38690	61852	59	63	0	SH-11, 3 Selayang, 18, Persiaran 3, Batu Caves, 68100	+60163553354
 Anggun Kitchens Cafe	50505	58701	203	63	0	138 Jalan 11, Batu Caves, 68100	+601111212443
@@ -719,7 +719,7 @@ SAMAA Fruits & Vegetables	44430	60807	13	61	0	89 Jalan 2/3A, Batu Caves, 68100	+
 Surau Al-Ehsan Dahlia 'A' Apartment	34633	63566	36	61	0	Jalan 3/10, Batu Caves, 68100	+601126204529
 Tadika Islam Batu Caves-KICDC	34787	63563	40	61	0	KICDC BATU CAVES B-01-11, Dataran Emerald, Jalan Ps 11, Prima Selayang, 68100 Batu Caves, Selangor	+601161667546
 Taska Al Baghdadi HQ	37279	63615	84	61	0	Suite 13-A2, Wisma Al Baghdadi, Selayang 18 Persiaran 3, Bandar Baru Selayang, Batu Caves, 68100	+60196920123
-Annachi Meals	24678	39440	60	60	0	12 Jalan Os 1/3, Batu Caves, 68100	+60348200007
+Annachi Meals	24678	39440	60	0	0	12 Jalan Os 1/3, Batu Caves, 68100	+60348200007
 Best farm Corp	60683	58639	836	60	0	Lot 46141 Best Form Global, Jalan Durian,Sungai Tua,Tanah Gantian, Batu Caves, 68100	+60122228030
 Blissful Confinement House	34508	53637	511	60	0	17, Jalan OS 6 Taman One Sierra Selayang Selayang, Batu Caves, 68100	+60129190402
 Blooming Cake	35737	57757	68	60	0	No. 11, Jalan 3/16B, Taman Pinggiran Templer, Bandar Baru Selayang, Batu Caves, 68100	+60192191140
@@ -861,7 +861,7 @@ Pasti Ilmi Bandar Baru Selayang	55239	51821	106	52	0	Jalan 4/1e, Batu Caves, 681
 Poliklinik Kumpulan City	41853	60723	188	52	0	16, Jalan 2/12, Batu Caves, 68100	+60361369287
 Rainbow Coffee888	22573	31970	2	0	0	Cafe 1986, 87 Jalan Mahogani 5, Klang, 41200	+60122783184
 Safee 3 Tomyam & Seafood	54806	63953	3	52	0	LOT 4711, Jln Sungai Tua, Batu Caves, 68100	+60172195120
-Simpang Tiga BubbleTea Ingredients Shope	49772	59827	138	52	0	66 Jalan 11, Batu Caves, 68100	+60173022174
+Simpang Tiga BubbleTea Ingredients Shope	49772	59827	138	0	0	66 Jalan 11, Batu Caves, 68100	+60173022174
 Terminal Feri Kuala Kedah	40760	60872	221	0	0	Batu Caves	+6047626295
 The Garage Scooter Service	43013	64499	134	52	0	44 Jalan Selayang Segar 1, Batu Caves, 68100	+60166753677
 Three Brothers Resources	50505	65358	222	52	0	No. 62c, Jalan 27, Batu Caves, 68100	+60108751772

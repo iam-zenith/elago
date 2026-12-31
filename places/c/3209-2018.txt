@@ -19,8 +19,8 @@ Mee Kari Udang Galah Route N9	2218	55066	95	97	1	N9, Pedas, 71400	+60176555509
 Polis Balai Pedas	13351	12221	48	97	0	Jalan Seremban - Tampin, Pedas, 71400	+6066851223
 Salai Gunung Pasir Resources	59801	50944	2	97	1	Jalan Seremban Tampin, Jalan Madrasah, Bongek, 71300	+60132930029
 Sekolah Menengah Vokasional Dato Undang Haji Muhamad Sharip	37540	29978	50	97	1	Jalan Dato Raja Mohd Dom, Rembau, 71300	+6066851241
-Sungai Rembau Ikan Bakar	29895	34797	95	97	1	Lot 1684 Terentang Mukim Batu Hampar, Rembau, 71300	+60196639081
-Sungai Rembau Ikan Bakar	34042	32573	95	97	1	Lot 1684 Terentang Mukim Batu Hampar, Rembau, 71300	+60196639081
+Sungai Rembau Ikan Bakar	29895	34797	95	97	0	Lot 1684 Terentang Mukim Batu Hampar, Rembau, 71300	+60196639081
+Sungai Rembau Ikan Bakar	34042	32573	95	0	0	Lot 1684 Terentang Mukim Batu Hampar, Rembau, 71300	+60196639081
 Taman Rembau Perdana	40152	36907	64	97	0	jalan perdana 2, Rembau, 71300	
 Temuan Hills	49709	25104	2	97	1	Lot 2204, Jalan jeram peti kampung senama hulu, Rembau, 71300	+60102422201
 1st Tent Campsite Sungai Talan	61252	24470	375	96	1	Lot 1236, Sungai Talan, Rembau, 71300	
@@ -181,7 +181,7 @@ FamilyMart	43144	35441	31	80	0	No. 9-G (Ground Floor), Jalan RS 1, Rembau Sentra
 Gerai Taman Al-Quran	38871	35729	2	80	1	8, Medan selera bunga raya, Rembau, 71300	+60176498916
 Ilp Pedas	5495	33968	56	80	1	Pedas	+60129279484
 Kampung Sebarang Batu Hampar	30572	36572	64	80	0	Kampung Seberang Batu Hampar, Rembau, 71300	
-Kampung Sebarang Batu Hampar	38508	32272	64	80	0	Kampung Seberang Batu Hampar, Rembau, 71300	
+Kampung Sebarang Batu Hampar	38508	32272	64	0	0	Kampung Seberang Batu Hampar, Rembau, 71300	
 Kedai Gunting Rambut P. Ramlee	38798	33596	110	80	1	1016, off, Jalan Dato Undang, Rembau, 71300	+60169989028
 KedaiMakan D'Beringin Pedas, Selera Bukit	24371	29008	2	80	1	LOT 1943, JALAN SUNGAI BERINGIN, PEDAS, Rembau, 71400	+601110945149
 Kg. Pulau Besar, 71300 Rembau	51154	58913	64	80	0	Tanjung Kling	
@@ -302,7 +302,7 @@ Angkatan Pertahanan Awam Malaysia Daerah Rembau	38587	30975	132	72	1	2 Jalan Per
 Kampung Seberang Batu Hampar, Rembau, Negeri Sembilan.	37535	46036	64	72	0	Pedas	
 Kg Ampang Batu, Chembong, Rembau, Ns.	28040	5244	64	72	0		
 Kg Bintongan, Rembau	57975	30834	64	72	0		
-Kg. Bongek, Rembau, N. Sembilan	59812	51570	64	72	0	Kg Bongek Tengah, Jalan Masjid Lama Bongek, Rembau, 71300	+60104294810
+Kg. Bongek, Rembau, N. Sembilan	59812	51570	64	0	0	Kg Bongek Tengah, Jalan Masjid Lama Bongek, Rembau, 71300	+60104294810
 Masjid Titian Bitangor	56370	36761	90	72	1	masjid titialn bitangor, Rembau	
 Rz ytf & masakan panas chembong	24501	29211	2	72	1	no113jalan cu1a taman chembong utama, 71300	+60176493368
 SRA Dato' Abdullah	41096	35355	287	72	0	Jalan Dato Abdullah, Rembau, 71300	
@@ -339,7 +339,7 @@ Sungai Layang, Rembau	56433	44135	64	70	0	Selemak
 Surau Kg. Miku Pindah	53839	47426	36	70	1	Jalan Kg Miku Pindah, Rembau, 71300	
 Cendol rtc rembau	38769	35178	45	69	0	no 4 gerai mdr (r,t,c) sebelah pasar awam,jln dato sedia raja, Rembau, 71300	+601111809833
 Hani Designer & Door Gift	6121	36903	310	69	0	Poliklinik Raudhah Rembau, 3 Jalan Seremban-Tampin, Pedas, 71300	+601110843601
-Hani Designer & Door Gift	18932	19660	310	69	0	Poliklinik Raudhah Rembau, 3 Jalan Seremban-Tampin, Pedas, 71300	+601110843601
+Hani Designer & Door Gift	18932	19660	310	0	0	Poliklinik Raudhah Rembau, 3 Jalan Seremban-Tampin, Pedas, 71300	+601110843601
 Pejabat RELA Daerah Rembau	38297	32429	133	69	0	63, Jalan Le Poon, Rembau, 71300	+6066851858
 Pusat Pengajian Taman Al-Quran	44356	28447	56	69	0	628 Jalan Sri Melenggang, Rembau, 71300	+601118876145
 SK Magic Rembau	40561	35537	12	69	0	37, Jalan Trp 1, 71400 Rembau, Negeri Sembilan	+601112471267
@@ -381,7 +381,7 @@ Surau Taman Pedas Perdana	2252	59018	36	64	0	273, Jalan Miel 9/S1, Pedas, 71400
 Yume Foam Sdn Bhd	21640	19684	124	64	0	Jalan Perusahaan 2/1, Chembong, 71300	+60136209399
 Arnab Rembau Permata	17408	54272	574	63	0	Lot 556, Jalan Taman Rembau Permata, 71300	+60129421399
 Azwan Carwash	3276	45246	404	63	0	Kg Batu 3 Pedas Hilir, 71400	+60103640078
-Azwan Carwash	6894	33563	404	63	0	Kg Batu 3 Pedas Hilir, 71400	+60103640078
+Azwan Carwash	6894	33563	404	0	0	Kg Batu 3 Pedas Hilir, 71400	+60103640078
 Coway Rembau Authorized Agent - Min	44055	31095	12	0	0	Lot Banglo, No.523, Japan Mungkal, Tasman Seri, Rembau, 71300	+601135133611
 LEONG Tukang Jam - Watches Repair Rembau	39452	34460	135	63	0	Weng Loong Gold Smith, 18 Jalan Mahkamah, Rembau, 71300	+60126597751
 Pitstop 1 Rembau	41688	33762	139	63	0	8B, Medan Selera Chembong, 71300	+60173672389
@@ -427,7 +427,7 @@ JPKK Kampung BATU	56308	38039	133	55	0	Lot. 75, Jalan Kg. Bintongan, Rembau, 713
 Lynn LG Subscribe Rembau	40362	35616	12	55	0	Lot 597, Jalan Terentang, 71300 Rembau, Negeri Sembilan, Malaysia	+601155537782
 Pasar Mini Seri Layang Jaya	50920	15285	31	0	0	71300, Negeri Sembilan, Malaysia, Rembau	+6066852058
 Qaira Kitchen	40146	32352	44	55	0	Lot 2017,Jalan Seremban-Tampin, Rembau, 71300	+60136884861
-Washer Dryer Ansuran	33791	39253	12	55	0	Jalan Terentang Kampung Batu, Rembau, 71300	+60167714734
+Washer Dryer Ansuran	33791	39253	12	0	0	Jalan Terentang Kampung Batu, Rembau, 71300	+60167714734
 Biduanda Studio	43480	35202	424	54	0	No 26-G, Jalan Rembau Sentral, 71300	+60195751525
 Homestay Darul Husna Rembau	52257	37780	70	54	0	Lot 1721, Jalan Anak Air Keruh, Rembau, 71300	+60133115122
 Izzi Londri	2229	57450	100	54	0	515 Jalan Miel 27/S1, Pedas, 71400	+60193036498

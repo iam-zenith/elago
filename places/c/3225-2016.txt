@@ -41,14 +41,14 @@ MZ Layaran Homestay	3999	2592	70	92	1	Jln Sungai Puteri 11, Rompin, 26800	+60139
 Pejabat Pos Kuala Rompin	27755	9281	82	92	1	No. B-5, Bangunan Arked Mara, 26800 Kuala Rompin	+601300300300
 Kompleks Majlis Sukan Negara Kuala Rompin	33479	7320	42	91	1	Jalan Dato Ibrahim, Rompin, 26800	+6094141196
 Masjid Tengku Mahkota Abdullah Rompin	28262	10211	36	91	1	Masjid Tengku Mahkota Abdullah, Rompin, 26800	+60192295527
-Roti canai lejen H yusuf	26703	9184	16	91	1	kampung sepakat, Rompin, 26000	+60104323985
+Roti canai lejen H yusuf	26703	9184	16	91	0	kampung sepakat, Rompin, 26000	+60104323985
 Alsyifaa Farmasi	28973	11112	181	90	1	Bandar Baru Rompin, 26800	+6094141393
 Andalusia Travel & Tours	26145	8739	8	90	1	Andalusia Cawangan Kuala Rompin. 772-1 (Tingkat 1), Jalan Cemara Utama Taman Cemara Rompin Jaya, 26800	+6094142054
 Burgerloka Burgers & Bistro	34667	7094	203	90	1	No 1, Jalan Tasik, 26800, Kuala Rompin, Pahang	+60179490802
 Ipd Rompin Pahang	29832	12314	48	90	1	ipd kuala rompin	+6094145222
 Mahkamah Rendah Syariah Rompin	30446	10934	345	90	1	Rompin	+6094145323
 Pasar Besar Rompin	32238	8536	243	90	1	Jalan Kuala Rompin	
-Roti canai lejen H yusuf	29297	9892	16	90	0	kampung sepakat, Rompin, 26000	+60104323985
+Roti canai lejen H yusuf	29297	9892	16	0	0	kampung sepakat, Rompin, 26000	+60104323985
 SK Pontian	44287	48638	277	0	0	Sepayang, 26800	+6094140457
 Tunas Manja	29860	10203	13	90	1	Jalan Pasar, Bandar Baru Rompin, 26800	+60125399470
 temusamakopi	28200	9390	10	90	1	Jalan Utama, Rompin, 26800	+601111987060
@@ -83,8 +83,8 @@ Pantai Hiburan Rompin	36016	2872	22	86	1	9 Jalan Hiburan 2, Rompin, 26800
 Pejabat Agama Islam Daerah Rompin	30595	10922	133	86	1	Pejabat Agama Islam, Rompin, 26800	+6094145242
 Pejabat Pertanian Daerah Rompin	28575	7535	133	86	1	Pejabat Pertanian Daerah Rompin, 26800	+6094147864
 Perpustakaan Awam Daerah Rompin	28860	7753	137	86	1	Rompin, 26800	+6093160156
-云冰华校 SJKC Rompin	34412	6366	50	86	1	Jalan Sabak, Kampung Sepakat Barat, Rompin, 26800	+6094147750
-云冰华校 SJKC Rompin	23125	8718	50	86	1	Jalan Sabak, Kampung Sepakat Barat, Rompin, 26800	+6094147750
+云冰华校 SJKC Rompin	34412	6366	50	86	0	Jalan Sabak, Kampung Sepakat Barat, Rompin, 26800	+6094147750
+云冰华校 SJKC Rompin	23125	8718	50	0	0	Jalan Sabak, Kampung Sepakat Barat, Rompin, 26800	+6094147750
 Anuar Nasi Dagang	37359	45353	16	85	1	F10, Sepayang, 26800	+60109251060
 Bateriku Rompin	30947	14747	396	85	1	K1, LOT 1 KM2, Jalan Rompin Endau, 26800	+60128408508
 Homestay Pulau Lang Mutiara	25810	4633	70	85	1	LORONG PULAU LANG MUTIARA 1/1, Rompin, 26800	+601159773400
@@ -95,7 +95,7 @@ Classic Kopitiam Kuala Rompin	33769	19207	10	84	0	No 3 Gf Taman Sepakat Barat, T
 D' Warung Mama	35697	18413	2	84	1	F4/908, Rompin, 26800	+601128933216
 Kg Pulau Lang Kanan	25480	6286	64	84	0	Rompin	
 Kg Simpang Sepayang, Rompin	51524	52437	64	84	0	jln rompin/selendang, Kuala Rompin	
-Sini Port Ngeteh	43889	46572	32	84	0	Simpang 3 Jalan Sek.Keb.Pontian, Kuala Rompin	+60132150107
+Sini Port Ngeteh	43889	46572	32	0	0	Simpang 3 Jalan Sek.Keb.Pontian, Kuala Rompin	+60132150107
 Sungai Puteri , Rompin	9147	4719	64	84	0	Rompin	
 Sungai Puteri , Rompin	4784	2157	64	84	0	Rompin	
 Agro Bank	29349	9008	237	83	1	No. 20, Bandar Baru, Rompin, 26800	+6094145343
@@ -132,7 +132,7 @@ Homestay Al-Hana di Kuala Rompin Pahang	29200	14536	89	78	1	No 5 Taman Dahlia, R
 Triple F Tayar and Services	36676	22441	104	78	0	Unnamed Road, Rompin, 26800	+60179289602
 99 Speedmart	33860	18034	31	77	0	Taman Sepakat Indah, Kuala Rompin, 26800	
 Balai Bomba & Penyelamat Kuala Rompin	30651	10239	133	77	1	BALAI BOMBA DAN PENYELAMAT KUALA ROMPIN, 26800	+6094146444
-Coway Rompin	31590	4564	12	77	1	Jalan Utama, Bandar Baru Rompin, 26800	+60179513385
+Coway Rompin	31590	4564	12	77	0	Jalan Utama, Bandar Baru Rompin, 26800	+60179513385
 De' Suria Dobi	30258	10140	115	77	0	No.11, Lorong Kilat 2, Bandar Baru Rompin, Kuala Rompin, 26800	+60129649994
 Eco Save	22891	8386	294	77	0	No 1A, Jalan Impian Bahagia 2/1, Taman Impian Bahagia, Kuala Rompin, 26800	
 Homestay Sepakat Indah	29689	23092	83	77	0	Unnamed Road, Kampung Sepakat Barat, Kuala Rompin, 26800	
@@ -171,8 +171,8 @@ SK Penyabong, Endau, Johor	25104	7841	50	73	0	Rompin	+6077943380
 Tadika Tahfiz Negeri Pahang Rompin	36158	11540	106	73	0	NO 53 TAMAN KG KOLAM JAYA, LORONG JALAN JAYA 1, 26800 KUALA ROMPIN, PAHANG.	+60179765830
 新新云冰河海鲜(餐馆)	21281	8627	2	73	1	352-I,jalan sabak, Rompin, 26800	+60182862777
 Coway Kuala Rompin	31476	748	12	72	1	No. 20, Bandar Baru, Rompin, 26800	+60104593639
-Coway Rompin	28239	2195	12	72	1	Jalan Utama, Bandar Baru Rompin, 26800	+60179513385
-Coway Rompin	21350	13886	12	72	1	Jalan Utama, Bandar Baru Rompin, 26800	+60179513385
+Coway Rompin	28239	2195	12	0	0	Jalan Utama, Bandar Baru Rompin, 26800	+60179513385
+Coway Rompin	21350	13886	12	0	0	Jalan Utama, Bandar Baru Rompin, 26800	+60179513385
 Dr. T Dental Care	33399	2740	35	0	0	No. 4, Tingkat Bawah, Taman Pantai Indah 2, Rompin, 34900	+601137176811
 Pasar Minggu Rompin	31772	8689	27	72	1	Rompin	
 Pasar Minggu Rompin	28598	10233	27	72	1	Rompin	
@@ -199,7 +199,7 @@ De Colours Homestay	37637	19799	1	67	0	No 1 jalan melur, taman melur, Kampung Se
 Sk Magic Rompin	33791	10752	12	67	0	2;;3, Jalan Cemara Utama, Kampung Sepakat Barat, 26800 Kuala Rompin, Pahang	+60165965870
 Celoteh Small Cafe	28951	8666	28	66	0	5, Jalan Pasar, Rompin, 26800	+60169256127
 De'Xandra Rompin	29127	9623	96	66	0	No 82, Jalan Pasar, Bandar Baru Kuala Rompin, 26800	+60179660005
-De'Xandra Rompin	25963	11305	96	66	0	No 82, Jalan Pasar, Bandar Baru Kuala Rompin, 26800	+60179660005
+De'Xandra Rompin	25963	11305	96	0	0	No 82, Jalan Pasar, Bandar Baru Kuala Rompin, 26800	+60179660005
 TNB Rompin	28382	8188	6	66	0	49-51, Jalan Tuan Syed Othman, Rompin, 26800	+6094145020
 Agrobank Kuala Rompin	28666	10652	178	65	0	20, Jalan Utama, Rompin, 26800	
 MS Street Kitchen	33803	17820	2	65	0	No.15, Tingkat Bawah, Jalan Utama Sri Sepakat, Rompin, 26800	+60148087310
@@ -219,7 +219,7 @@ Al Aisya Homestay, Kuala Rompin	33791	2144	1	61	0	No 21&23, Jln Kampung Kolam Im
 Jpp Kolej Komuniti Rompin	35561	30723	56	61	0	KM5 JALAN ROMPIN-PEKAN, Kuala Rompin	
 Pejabat Kesihatan Pergigian Daerah Rompin	35822	10648	133	61	0	Jln Kampung Kolam, Rompin, 26800	+6094146132
 YKN Dialisis Rompin	35441	2199	381	61	0	Jalan RHU, Rompin, 26800	+6094140230
-Al Aisya Homestay, Kuala Rompin	37450	12313	1	60	0	No 21&23, Jln Kampung Kolam Impian 3, Taman Kampung Kolam Impian, Rompin, 26800	+601118566087
+Al Aisya Homestay, Kuala Rompin	37450	12313	1	0	0	No 21&23, Jln Kampung Kolam Impian 3, Taman Kampung Kolam Impian, Rompin, 26800	+601118566087
 LG Puricare Rompin By Farhan Najmie	27016	8966	12	60	0	2;;3, Jalan Cemara Utama, Kampung Sepakat Barat, 26800 Kuala Rompin, Pahang	
 Masjid Al-Huda	50397	44368	36	60	0	Sepayang, 26800	
 Pejabat Kebajikan Masyarakat Daerah Rompin	26333	8860	133	60	0	No. 8 & 9, Taman Cemara, Jalan Cemara Utama, Rompin, 26800	+6094145278

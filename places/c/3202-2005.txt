@@ -15,12 +15,12 @@ V Shine Auto Spa	60655	55102	274	98	1	38, Jalan Setia Utama, Tanjung Malim, 3590
 Balai Polis Behrang	22146	21926	48	97	0	Jalan Besar, Hulu Bernam Timur, 35950	+65054541229
 Garden Seafood Cuisine	65308	58457	95	97	1	No. 7, 8 & 9A, Jalan Wangsa Utama, Tanjung Malim, 35900	+6054583398
 U.n.i Klinik Behrang	23125	21852	188	97	1	No 7-A, Hulu Bernam Timur	+60196971317
-Uncle Sam Cafe Event And Catering	61877	56535	28	97	1	1 Jalan Wangsa 3, Tanjung Malim, 35900	+60138899878
+Uncle Sam Cafe Event And Catering	61877	56535	28	97	0	1 Jalan Wangsa 3, Tanjung Malim, 35900	+60138899878
 亚仔特制美食店 Restoran AH ZAI	61792	56924	6	97	0	19 Jalan Wangsa Jaya, Tanjung Malim, 35900	+60126705618
 7-Eleven	35196	39893	31	96	0	No 102, Ground Floor, Jalan Wawasan Dagangan 1, Tanjung Malim, 35900	
 Majlis Daerah Tanjong Malim	38646	41105	133	96	0	Majlis Daerah Tanjong Malim, Peti Surat 59, Bandar Behrang 2020,Perak, Hulu Bernam, Tanjung Malim, 35900	+6054563410
 Sekolah Agama Menengah Sungai Selisek	14227	28125	52	96	1	No. 44020,, 1, Kuala Kubu Baru, 35950	+6054541632
-Uncle Sam Cafe Event And Catering	65308	57985	28	96	0	1 Jalan Wangsa 3, Tanjung Malim, 35900	+60138899878
+Uncle Sam Cafe Event And Catering	65308	57985	28	0	0	1 Jalan Wangsa 3, Tanjung Malim, 35900	+60138899878
 Yat Fong Herbs 'N' Foods	65530	59131	13	96	1	Jalan Intan Setia 1, Tanjung Malim, 35900	+60124843088
 FamilyMart	23171	24458	31	95	0	No. 27-C (Ground Floor), Jalan Sentral 1, Sentral Behrang, 35950 Behrang Stesen, Perak	
 Farmasi Azam Behrang	23039	22674	181	95	1	No. 19-A & No.19-B Jalan Residen 1 Behrang Residen, Hulu Bernam Timur, 35950	+60192357294
@@ -55,7 +55,7 @@ Petronas	36932	41490	41	89	0	2020, Lot 4553, Tanjung Malim, 35900	+6054562112
 Politeknik Sultan Azlan Shah	32995	39624	50	89	1	Behrang Stesyen, Tanjung Malim	
 Pusat Dialisis Pertama Tanjung Malim	60216	54870	381	89	1	18G, Jalan Setia Utama, Tanjung Malim, 35900	+6054581020
 Restoran Satay Ali	28279	15161	385	89	1	Tanjung Malim	+601124293478
-Felda Sg. Behrang	24268	1769	64	88	0	simpang felda sg behrang, Hulu Bernam Timur, 35820	+60172589024
+Felda Sg. Behrang	24268	1769	64	0	0	simpang felda sg behrang, Hulu Bernam Timur, 35820	+60172589024
 Golok SB	24803	1136	129	88	1	No 3 jalan S felda sungai behrang, Slim River	+601110721015
 Masjid Al-Abidin	16497	34953	36	88	1	Kampung Sekolah Sungai Selisek, Selangor, Hulu Bernam, 44020	+60388864000
 Sin Hup Seng Tyre & Auto Services	59954	54678	104	88	1	16, Jalan Setia Utama, Tanjung Malim, 35900	+60122369165
@@ -102,13 +102,13 @@ Mirage Garage (Mg)	60757	54787	150	81	0	9, Jalan Setia 1, Tanjung Malim, 35900
 Capati Telur Goyang	16782	432	2	80	1	No.12, Kampung Klan Halt 3, Hulu Bernam Timur, 35950	+60186684053
 JY Nail Beauty	25588	33182	224	80	1	No.5 Persiaran Wangsa Behrang\n, Hulu Bernam Timur, 35950	+60126500564
 Surau Kampung Lubuk Salak	60291	58046	36	80	1	Jalan Wangsa Jaya, Tanjung Malim	
-AKMA Bistro restaurant	65404	58022	2	79	1	4030 tmn wangsa setia, Tanjung Malim, 35900	+60126151859
-AKMA Bistro restaurant	60410	55647	2	79	1	4030 tmn wangsa setia, Tanjung Malim, 35900	+60126151859
+AKMA Bistro restaurant	65404	58022	2	79	0	4030 tmn wangsa setia, Tanjung Malim, 35900	+60126151859
+AKMA Bistro restaurant	60410	55647	2	0	0	4030 tmn wangsa setia, Tanjung Malim, 35900	+60126151859
 Agape Community Centre	61468	57204	679	79	0	29H, Jalan Wangsa Jaya, Tanjung Malim, 35900	
 Bandar Sri Behrang	20519	24027	64	79	0	2197, Jalan Sri Behrang 6, Hulu Bernam Timur, 35950	
-Coway Tanjung Malim	14455	33488	12	79	0	1 Jalan Haji Mustaffa Raja Kamal, Tanjung Malim, 35900	+60126220667
+Coway Tanjung Malim	14455	33488	12	0	0	1 Jalan Haji Mustaffa Raja Kamal, Tanjung Malim, 35900	+60126220667
 IKIYO Cheruk Kampung	3669	40916	167	79	0	Lot 2796, Kg Gesir Tengah, Kuala Kubu Baru, 44020	
-IKIYO Cheruk Kampung	60478	27789	167	79	0	Lot 2796, Kg Gesir Tengah, Kuala Kubu Baru, 44020	
+IKIYO Cheruk Kampung	60478	27789	167	0	0	Lot 2796, Kg Gesir Tengah, Kuala Kubu Baru, 44020	
 Masjid Bandar Baru Behrang	34423	38820	36	79	1	Behrang, Tanjung Malim	
 Taman Intan Setia2	64506	59414	64	79	0	Tanjung Malim	
 Kedai Kopi Soon Lee	17834	25180	2	78	0	Jalan Besar, Hulu Bernam Timur, 35950	+60172709881
@@ -202,7 +202,7 @@ MoonKee	61866	57132	11	61	0	NO.28 Jalan Wangsa Jaya,Taman Wangsa Jaya,35900 Tanj
 PASTI Pra Tahfiz Al Mawaddah	36375	34867	52	61	0	no 3 Jalan, Jalan W/M 3/9, Tanjung Malim	+60135024722
 Restoran Faizal	35014	38745	16	61	0	No.8, Jalan Wawasan Dagangan 2, Tanjung Malim	+601156615461
 IQON Dobi	35624	38554	100	60	0	Jalan Wawasan Dagangan 5, Tanjung Malim, 35900	+6054584118
-Kg serigala	17851	25723	64	60	0	ud 67 desa mesra p.p.r.t kg serigala sg selisek, Kuala Kubu Bharu, 44020	+601123090758
+Kg serigala	17851	25723	64	0	0	ud 67 desa mesra p.p.r.t kg serigala sg selisek, Kuala Kubu Bharu, 44020	+601123090758
 Mashyi	23534	24177	44	60	0	No 51A, Hulu Bernam Timur, 35950	+60133146119
 Ring U Hardware Trading	61946	56932	241	60	0	11, Jalan Wangsa Jaya, Tanjung Malim, 35900	+60125715076
 Tadika ABS Anugerah Bakat, Tanjung Malim, Perak 012-5429848	61212	57464	50	60	0	56 Jalan Wangsa Jaya, Tanjung Malim, 35900	+60125429848
@@ -222,13 +222,13 @@ Umi Abi Homestay Tanjung Malim	36875	35785	1	57	0	20 Jalan WM 3/2, Tanjung Malim
 YH Tyre & Auto Services	62282	56911	150	57	0	06, Jalan Wangsa Jaya, Tanjung Malim, 35900	+60129068611
 motor wash behrang 2020	39412	34111	306	57	0	18 Jalan WM 3A/8, Tanjung Malim, 35950	+601160752638
 D'Sizzle Haus	64802	60219	74	56	0	17 Jalan Ketoyong, Tanjung Malim, 35900	+601116823191
-D'Sizzle Haus	62287	56902	74	56	0	17 Jalan Ketoyong, Tanjung Malim, 35900	+601116823191
+D'Sizzle Haus	62287	56902	74	0	0	17 Jalan Ketoyong, Tanjung Malim, 35900	+601116823191
 HC snooker accessories	64415	59569	277	56	0	1 Jalan Ketoyong, Tanjung Malim, 35900	+60175361487
 Hooi Khee Motor	64130	59674	135	56	0	17 Jalan Indah 1, Tanjung Malim, 35900	+60129128790
 Laman Anas Tomyam	1245	40280	2	56	0	Jalan Besar, Kuala Kubu Baru, 44020	+60182103014
 Mohd Subali Motor Sdn Bhd	16298	26516	150	56	0	Lot 3063, Jalan, Kuala Kubu Baru, 35950	+60123012689
 Selera D'Mansue	34724	38311	2	56	0	No. 1, Bazaar Wakaf Masjid Al-Hidayah, Jalan Bandar Behrang 2020, Bandar Behrang 2020, Tanjung Malim, 35900	+601139296030
-Sup Chentaqu - Official	54818	15648	2	56	0	1 Jalan Wangsa Utama, Tanjung Malim, 35900	+60124452619
+Sup Chentaqu - Official	54818	15648	2	0	0	1 Jalan Wangsa Utama, Tanjung Malim, 35900	+60124452619
 Cafe Muallim	60951	55286	28	55	0	56 Jalan Setia Utama, Tanjung Malim, 35900	+601140031131
 Gigih Niaga enterprise	60791	54597	262	55	0	No 8 & 10, Jalan Setia 1, Tanjung Malim, 35900	+6054481129
 CBE Resources	36562	35169	68	54	0	No 12 Jln WM 3/8, Tanjung Malim, 35900	+60164410865

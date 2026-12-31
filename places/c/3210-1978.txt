@@ -35,7 +35,7 @@ Poliklinik Optima	60766	15121	188	97	0	No 5065 & 5066, Wakaf Baharu, 16250	+6097
 Pondok Musafir Kampung Kutan	62475	25247	17	97	1	Lot 841, Wakaf Baharu, 16250	+60139766184
 SK Kubang Batang	32187	2877	50	97	0	Jalan Kota Bharu - Pengkalan Kubor, Wakaf Baharu, 16210	+6097190360
 SK Kutan	60302	30320	50	97	1	SK Kutan, Wakaf Baharu, 16250	+6097196722
-SMK Kangkong	57992	53205	102	97	1	Jalan Pasir Mas -  Tanah Merah, Kubang Sepat, 17040	+6097942330
+SMK Kangkong	57992	53205	102	0	0	Jalan Pasir Mas -  Tanah Merah, Kubang Sepat, 17040	+6097942330
 SMK Wakaf Bharu	51063	17671	102	97	1	Jalan Lama Wakaf Bharu, Wakaf Baharu, 16210	+601110915526
 Sekolah Kebangsaan bunut susu	39452	30264	40	97	0	Sekolah Kebangsaan Bunut Susu, 17020	
 Tukang Mart	62395	15243	71	97	0	Lot 3189 Kota Kubang Labu, Wakaf Baharu, 16250	+6097199331
@@ -81,7 +81,7 @@ Lohas Inn	53629	9127	1	94	1	1255, Jalan Baru Kebakat, Wakaf Baharu, 16210	+60142
 Masjid Haji Wan Ali Mukim Kutan	60455	30007	36	94	1	DEPAN MASJID KUTAN, Wakaf Baharu, 16250	+60139256561
 Masjid Kampung Kubang Bemban	7270	63372	36	94	1	Pasir Mas	
 MrCrab Kelantan	60461	32692	95	94	0	LOT 2486,JALAN BESAR PASIR PEKAN KE KOTA BHARU 16250 WAKAF BHARU KELANTAN, Wakaf Baharu	+60139880001
-MrCrab Kelantan	62247	24441	95	94	1	LOT 2486,JALAN BESAR PASIR PEKAN KE KOTA BHARU 16250 WAKAF BHARU KELANTAN, Wakaf Baharu	+60139880001
+MrCrab Kelantan	62247	24441	95	0	0	LOT 2486,JALAN BESAR PASIR PEKAN KE KOTA BHARU 16250 WAKAF BHARU KELANTAN, Wakaf Baharu	+60139880001
 Pusat Tuisyen Pasti Gemilang	54406	14607	63	94	0	Wisma Mdt 1, Lot 22-27, Tingkat 2, Jalan Puteri Saadong Wakaf Bharu, Kelantan, Wakaf Baharu, 16200	+6097193304
 SK Rendah Islam Aman Wakaf Bharu	56979	14503	40	94	1	Lot 1897, Jalan Lama Wakaf Bharu, Kelantan, Wakaf Baharu, 16250	+6097185260
 Sekolah Kebangsaan Bechah Durian	46165	36690	50	94	1	Bunut Susu, 17030	+6097960068
@@ -89,7 +89,7 @@ Sekolah Menengah Sains Machang	31567	26440	102	94	1	Jalan Kampung Joh, Machang, 
 Smk Sungai Pinang	65081	1846	102	94	1	Kebakat	
 Wat Phothivihan (RECLINING)	6308	7728	257	94	0	Kampung Jambu, 16200, Tumpat, Kelantan, Jal Besar, 16210	+6097252224
 bekam jannah kelantan	54027	15364	295	94	1	Wisma Majlis Daerah Tumpat, Jalan Baru, Wakaf Baharu, 16210	+60148303399
-7-Eleven	61423	20435	31	93	1	PT2030, Taman Desa SBJ Putra, Wakaf Baharu, 16000	+6097192711
+7-Eleven	61423	20435	31	0	0	PT2030, Taman Desa SBJ Putra, Wakaf Baharu, 16000	+6097192711
 Casa kirana,kg sakar sungai,tendong,pasir mas,kelantan	54954	65312	80	93	1	Kg Sakar Sungai, Salor	+60129573153
 Farmasi Ehsan Wakaf Bharu	53684	13884	181	93	0	No B 18, Lot PT 171, Kedai, Wakaf Baharu, 16250	+6097195292
 KOPELADAR Hardware	50585	16142	71	93	1	Wakaf Baharu	+6097185140
@@ -164,7 +164,7 @@ Wat Chinpradittaram	57435	60724	257	89	1	Kampung Tendong, 17030	+60139058009
 AB Gadget	47536	16617	53	88	1	3207-A Kampung Padang Lati, Wakaf Baharu, 16250	+60149090366
 Awfar Mega Enterprise	7850	24967	241	88	1	43, Jln Bunut Susu, 17000	+601110546326
 DIN Engineering Workshop machinery	28518	9875	129	88	1	LOT 881 KAMPUNG BANGGOL PETANI WAKAF BHARU 16250 TUMPAT KELANTAN	+60179762799
-Kampung Kubang Pak Amin	35020	62491	129	88	1	Kubang Sepat, 17000	+10199069027
+Kampung Kubang Pak Amin	35020	62491	129	88	0	Kubang Sepat, 17000	+10199069027
 Kampung Kutan Tengah	60506	29839	64	88	0	Wakaf Baharu	
 Kedai Akok Sohor	61195	8542	13	88	1	Jalan Wakaf Bharu - Palekbang, Wakaf Baharu, 16210	
 Kg Mulong,Wakaf Bharu Kelantan	51723	22162	64	88	0	Wakaf Baharu	
@@ -180,7 +180,7 @@ UMK International Centre	22232	3200	56	88	0	City Campus, Pengkalan Chepa, Kota B
 Wan Car Wash - Detailing	59670	14162	274	88	1	No 94E Kampung Padang Tok Ku, Wakaf Baharu	+60145185214
 Ai One Cyber Corner	52764	13598	467	87	1	Lot 1563-D, Belakang Farmasi Delima, Jalan Hulu Pasar, Wakaf Baharu, 16250	+6097190277
 Air Nyo Wokah Bekko	60461	32692	32	87	0	kampung kutan hilir, Wakaf Baharu, 16250	+60179300553
-Azfa Boutique & Beauty saloon	53009	13427	224	87	1	A3,Hadapan Pasar Besar Wakaf Bharu, Wakaf Baharu, 16250	+60129522623
+Azfa Boutique & Beauty saloon	53009	13427	224	87	0	A3,Hadapan Pasar Besar Wakaf Bharu, Wakaf Baharu, 16250	+60129522623
 Dental Clinic Zukri	63868	18179	35	87	1	Putra, Taman SBJ, Wakaf Baharu, 16250	+6097195254
 Hana Trading Enterprise	51012	24183	310	87	1	Wakaf Baharu, 17030	+60173828165
 Kedai Baru Banggu	64881	15282	36	87	1	lot 207 kg kedai baru banggu, Wakaf Baharu	
@@ -198,8 +198,8 @@ Tok Garage Performance HQ SDN BHD	11923	25803	343	87	1	Tok Garage Performance HQ
 WB Bangkok Restaurant	47052	18906	3	87	1	2251, Jln Kg Kulim, Wakaf Baharu, 16250	+601125037731
 Warisan Daily Mart	38194	9962	31	87	0	PT 2334 D&E, Jalan Kg Belukar Kubang Batang, Wakaf Bharu, Wakaf Baharu, 16250	+60169600222
 Warong MEE Pak San Tendong	57725	54357	2	87	1	2011, 3, Kubang Sepat, 17030	
-Azfa Boutique & Beauty saloon	46842	21900	224	86	1	A3,Hadapan Pasar Besar Wakaf Bharu, Wakaf Baharu, 16250	+60129522623
-Ezya Nasi Kukus	55347	1244	16	86	1	1775,Kg. Dalam Kota,Kota Kubang Labu, Wakaf Baharu, 16250	+60139536161
+Azfa Boutique & Beauty saloon	46842	21900	224	0	0	A3,Hadapan Pasar Besar Wakaf Bharu, Wakaf Baharu, 16250	+60129522623
+Ezya Nasi Kukus	55347	1244	16	0	0	1775,Kg. Dalam Kota,Kota Kubang Labu, Wakaf Baharu, 16250	+60139536161
 Ezya Nasi Kukus	62139	15505	16	86	0	1775,Kg. Dalam Kota,Kota Kubang Labu, Wakaf Baharu, 16250	+60139536161
 Husin Fried Chicken HFC	58095	53361	152	86	1	Jalan pasir pekan pasir mas, Kubang Sepat, 17030	+60166982993
 Kg Gaung Tendong	55506	59529	64	86	0	Kubang Sepat	
@@ -216,7 +216,7 @@ YC Chiropractic	58265	42646	550	86	1	NO 42, Depan Masjid Padang Embun, Kedai A, 
 水晶餐室	52417	13710	11	86	1	Lot 582, Jalan Baru, Wakaf Baharu, 16250	+601110580528
 Boyjeng Barbershop	54413	52851	110	85	1	PT 224, Jalan Kg. Resak, Kubang Sepat, 17030	+601129436456
 Ezya Nasi Kukus dan katering	63550	20140	2	85	1	Lot 2242,kg baru luar,depan sbj, Jalan Kampung Baru, Wakaf Baharu, 16250	+60139536161
-GiDobi	62896	22248	100	85	1	kg kutan, Wakaf Baharu, 16250	+60102882371
+GiDobi	62896	22248	100	85	0	kg kutan, Wakaf Baharu, 16250	+60102882371
 Jual Nombor Plate Cantik	54010	61019	2	85	0	Kota bharu, Kubang Sepat, 15150	+601155555611
 KG Ana Tumpat Kelantan	8607	6136	98	85	1	Jalan Meranti, Jal Besar	
 Kada Pasir Mas	58550	53573	133	85	1	Kubang Sepat	+6097185410
@@ -249,14 +249,14 @@ Tokugawa Energy	53293	13624	816	83	1	BLOK A, 11, DEPAN PASAR BESAR, Wakaf Baharu
 Wakaf Bharu railway station	53526	16602	446	83	0	Wakaf Baharu	
 AJ Motor Parts	53082	61680	150	82	1	LOT 2717, KG ATAS PINGGIR, Kubang Sepat, 17030	+60169801145
 Dewan Badminton Apisgo Kutan	61195	32550	265	82	1	Jalan Kutan Sungai, Wakaf Baharu, 16210	+60145286465
-GiDobi	61810	27622	100	82	1	kg kutan, Wakaf Baharu, 16250	+60102882371
+GiDobi	61810	27622	100	0	0	kg kutan, Wakaf Baharu, 16250	+60102882371
 Haslina Tomyam	50596	15890	2	82	1	593, Jalan Baru, Wakaf Baharu, 16210	+601121930300
 Klinik Desa Bunut Susu	35270	34229	34	82	1	Kampung Bunut Susu Pasir Mas, 17030	+6097967379
 Klinik Pergigian Tendong	58510	52744	35	82	1	17030 Pasir Mas, Kelantan, Kubang Sepat, 17000	+6097198333
 Masjid Kg Delima Wakaf Bharu	35856	16268	36	82	1	Wakaf Baharu	
 Masjid Mukim Bechah Durian	44487	38940	36	82	1	Kampung Bechah, Kelantan, Bunut Susu, 17020	+60126323776
-Multivita HQ	65445	16089	72	82	1	LOT 4917, TINGKAT 1, TAMAN SBJ PUTRA, PASIR PEKAN, Wakaf Baharu, 16250	+60139574698
-Multivita HQ	63504	19630	72	82	1	LOT 4917, TINGKAT 1, TAMAN SBJ PUTRA, PASIR PEKAN, Wakaf Baharu, 16250	+60139574698
+Multivita HQ	65445	16089	72	82	0	LOT 4917, TINGKAT 1, TAMAN SBJ PUTRA, PASIR PEKAN, Wakaf Baharu, 16250	+60139574698
+Multivita HQ	63504	19630	72	0	0	LOT 4917, TINGKAT 1, TAMAN SBJ PUTRA, PASIR PEKAN, Wakaf Baharu, 16250	+60139574698
 Restoran Jak Tom Yam	58521	44229	3	82	1	Kubang Sepat, 17030	+60107958958
 Anip Char Kuey Teow and Steamboat	44521	15296	2	81	1	Jalan Kota Bharu - Pengkalan Kubor, Wakaf Baharu, 16210	+60179041532
 Bee Yah Toys	58339	11198	73	81	1	Wakaf Baharu, 16210	+601111234772
@@ -404,7 +404,7 @@ Guest house d'Qaseh	64164	23680	1	74	1	NO. 3240, JLN PARIT KUBU, Wakaf Baharu, 1
 Homestay Seroja	61548	15750	70	74	1	Taman Sri Pekan, Kota Kubang Labu, Wakaf Baharu, 16250	+60199313361
 KV Auto Service	54294	20381	150	74	0	Taman indah kota ville, Wakaf Baharu, 16250	+60149857270
 Kampung Bunut Susu	38184	36651	64	74	0	Pasir Mas, Kubang Sepat	+60105737505
-Kampung Kutan Hulu	59443	33199	64	74	0	Jalan Pasir Mas, Wakaf Baharu, 16250	
+Kampung Kutan Hulu	59443	33199	64	0	0	Jalan Pasir Mas, Wakaf Baharu, 16250	
 Kampung Paloh	64227	5113	64	74	0	Kebakat	+60179730435
 Kampung Perangkap	40948	42614	320	74	0	Wisma DR Mohamad Kampung Perangkap Bunut Susu, 17020	
 Kg Bechah Temalang, Wakaf Bharu, Kelantan	41438	18635	64	74	0	Wakaf Baharu	
@@ -568,7 +568,7 @@ Kedai Makan Jali Golok	11514	3641	2	64	0	1870 Hadapan Toko Hindu, Jal Besar, 162
 Kopi Konti	45926	15702	28	64	0	Jalan Balai Polis, Wakaf Baharu, 16250	+60143417719
 Pejabat Belia Dan Sukan Daerah Tumpat	51285	15384	133	64	1	PT 300, Jalan Baru, Wakaf Baharu, 16250	+6097190291
 Riz Communication	64517	16615	53	64	0	Lot 2210-A Jalan Pekeliling Pasir Pekan Wakaf Bharu, Wakaf Baharu, 16250	+60129666141
-Boon Spare Part	63391	15937	87	63	0	Boon Spare Part, Lot 1548, Wakaf Bharu, Kelantan, Malaysia, Wakaf Baharu, 16250	+60189551717
+Boon Spare Part	63391	15937	87	0	0	Boon Spare Part, Lot 1548, Wakaf Bharu, Kelantan, Malaysia, Wakaf Baharu, 16250	+60189551717
 Hada Printing	16583	50219	149	63	0	Lot 2264-C, Kg. Chenok Slow Machang, Bunut Susu, 17000	+601135599108
 Madrasah Putih	62196	25241	36	63	0	Wakaf Baharu, 16250	
 Masjid At-Tarbiah Kutan Sungai	60609	31838	36	63	0	No. 33, Kg. Kutan Sungai, Wakaf Baharu, 16250	+60139378375
@@ -577,7 +577,7 @@ Najib Agency	59294	49140	270	63	0	Lot 1275/1 Kg. Gertak Serong, Kubang Sepat, 17
 hazli bundle	58846	38522	239	63	0	PT 818 kampung, Jalan Kutan Hulu, Wakaf Baharu, 16250	+60109056998
 Dobi Smart Clean Pasir Mas	7372	63489	100	62	0	109, Jalan Meranti, Pasir Mas, 17000	+60139698484
 Ikea Kelantan By Areyou	64881	4613	86	62	0	Lot 3003 kg paloh Palekbang, Kebakat, 16040	+60129495942
-J&T Express Ktn428 - Pasir pekan - Kutan	62373	19964	32	62	0	(DEPAN PRODUA SALES)LOT 3819, JALAN KAMPUNG BARU KAMPUNG PASIR PEKAN 16250 WAKAF BHARU KELANTAN, Wakaf Baharu	+60189889111
+J&T Express Ktn428 - Pasir pekan - Kutan	62373	19964	32	0	0	(DEPAN PRODUA SALES)LOT 3819, JALAN KAMPUNG BARU KAMPUNG PASIR PEKAN 16250 WAKAF BHARU KELANTAN, Wakaf Baharu	+60189889111
 Kedai Roti Dan Kek Hajjah Noriah	53236	13703	28	62	0	C31, Block C, Pasar Baru Wakaf Bharu, 16250, Wakaf Bharu, Kelantan, Malaysia, Wakaf Baharu	+60129396197
 Klinik Desa Kutan	59517	32728	34	62	0	Wakaf Baharu, 16210	
 Lot1320 Kampung bechah palas hilir,bunut susu 17020 pasir mas. Kelantan	30373	30180	36	62	0	Bunut susu menghala ke kampung binjal @ tepi jalan besar di kampung bechah palas hilir bunut susu 17020 pasir mas	+601129390493
@@ -587,7 +587,7 @@ Restoran Haslina	50756	15985	2	62	0	Wakaf Baharu
 Temanjaya MOTOR	59921	57828	268	62	0	1348-1 Jalan Bahagia, Machang, 18500	+60148051894
 Zeeyaa Berkat Trading	58481	14919	239	62	0	Lot 3029, Jalan Kota Bharu - Pengkalan Kubor, Wakaf Baharu, 16250	+60133703514
 Arisya Homestay	61200	20665	70	61	0	PT 2007, DESA SBJ PUTRA PASIR PEKAN WAKAF BHARU, Wakaf Baharu, 16250	+60129398928
-Boon Spare Part	63175	21076	87	61	0	Boon Spare Part, Lot 1548, Wakaf Bharu, Kelantan, Malaysia, Wakaf Baharu, 16250	+60189551717
+Boon Spare Part	63175	21076	87	0	0	Boon Spare Part, Lot 1548, Wakaf Bharu, Kelantan, Malaysia, Wakaf Baharu, 16250	+60189551717
 City Sound Air-Cond&accessorie	58987	15094	61	61	0	Lot 582-B, kg. Dalam Kota 16250 wakaf bahru kelantan, Wakaf Baharu	+60139291161
 Nanf Auto Service	50338	17171	150	61	0	LOT 269 JALAN SEKOLAH MENENGAH WAKAF BHARU 16250 TUMPAT, Wakaf Baharu	+60139036232
 Nasi Dagang Wakaf Bharu	54863	13981	16	61	0	197, Jalan Puteri Saadong, Wakaf Baharu, 16210	+601111199946
@@ -673,8 +673,8 @@ B-Herba Gali	52570	15714	181	53	0	Jalan Kota Bharu-Pangkalan Kubor, 16250 Wakaf 
 Geo Consultant	63431	19525	227	53	0	PT 2042, Tingkat Atas, Taman Desa SBJ Putra, Wakaf Baharu, 16250	+60129436339
 Kedai Roti Canai Ahamed Salim	54954	65305	68	53	0	Jalan Sakar Sungai, Kubang Sepat, 17000	+60177946294
 Kg To'oh	9005	6012	64	0	0	Jal Besar	
-Madrasah Mahmudiah Kg Teliar	35441	26146	50	53	0	LOT 331, MUKIM TELIAR,BUNUT SUSU, 17020	+60149807689
-Madrasah Mahmudiah Kg Teliar	39452	30264	50	53	0	LOT 331, MUKIM TELIAR,BUNUT SUSU, 17020	+60149807689
+Madrasah Mahmudiah Kg Teliar	35441	26146	50	0	0	LOT 331, MUKIM TELIAR,BUNUT SUSU, 17020	+60149807689
+Madrasah Mahmudiah Kg Teliar	39452	30264	50	0	0	LOT 331, MUKIM TELIAR,BUNUT SUSU, 17020	+60149807689
 Makey Sini	58379	11150	74	53	0	PT 199 Jalan Baru Wakaf Bharu, Wakaf Baharu, 16250	+60169636265
 Masjid Tok Kadi Hj Yahya	6126	46297	36	53	0	Kg Kerasak	
 Milione Printing	62935	22379	222	53	0	2119-A Kedai Cabang 3, Pasir Pekan, Wakaf Bharu, Wakaf Baharu, 16250	
@@ -700,7 +700,7 @@ Mee celup smp	4579	65522	74	52	0	Jalan Masjid Bandar Pasir Mas, 17000	+601620339
 Perodua Servis Kota Bharu 2	64489	23352	340	52	0	Lot 3096 Kg Kutan Hilir, Wakaf Baharu, 16250	+6097196470
 Taman Aspek	44754	21063	64	0	0	Wakaf Baharu, 16250	
 Tinted Murah Cabang 4 Tendong	57310	54905	157	52	0	cabang 4 tendong pasir mas, kelantan, Malaysia, Kubang Sepat, 17030	+60182421516
-Tinted Murah Cabang 4 Tendong	59294	42372	157	52	0	cabang 4 tendong pasir mas, kelantan, Malaysia, Kubang Sepat, 17030	+60182421516
+Tinted Murah Cabang 4 Tendong	59294	42372	157	0	0	cabang 4 tendong pasir mas, kelantan, Malaysia, Kubang Sepat, 17030	+60182421516
 Kedai Makan Kway Chap	20611	26273	44	51	0	Jln Bunut Susu, 17020	+60142933482
 MR DIY	57565	54050	38	51	0	PT 666, PT 667 & PT 668, Kampung Kubang Sepat, Tendong, 17030	+60389611338
 Nasi Berlauk Kubur 5	34654	13290	2	51	0	Jalan Lambor, Wakaf Baharu, 16210	+60179538932

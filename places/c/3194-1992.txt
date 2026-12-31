@@ -123,7 +123,7 @@ Yinn's Patisserie	13932	46105	28	99	1	57, Jalan Barrack, Taiping, 34000	+6058010
 iCare Pharmacy	15519	50563	181	99	1	11, 13 & 15, Lorong Tupai, Taiping, 34000	+60125475298
 分享愛の生活居 SHARE Love Living House	14910	51471	188	99	1	3450, Tingkat 2, Jalan Chung Thye Phin, Taiping, 34000	+60164128660
 太平小贩中心 Pusat Penjaja Padang Sarkas Taiping	15644	48851	2	99	1	Pusat penjaja, Taiping, 34000	+60177250831
-宗華阁	14802	50068	229	99	1	159 Jalan KWA SU, Tupai, 34000	+60166861573
+宗華阁	14802	50068	229	99	0	159 Jalan KWA SU, Tupai, 34000	+60166861573
 潮粥人	14011	48406	11	99	1	4 Jalan Boo Bee, Taiping, 34000	+601110650065
 老头手咖啡馆	15263	46835	28	99	0	3741, Lorong Kilang 10, Tapak Perusahaan Ringan Tupai, 34000	+601173591709
 荔園茶楼 Lai Yun Dim Sum	13607	51224	329	0	0	22 Jalan Tembikai, Bukit Mertajam, 14000	+60124063330
@@ -209,7 +209,7 @@ The Pahet Cafe	15360	50654	10	98	1	5A, Lorong Tupai, 34000	+601155881714
 The Warehouse	21953	56361	28	98	0	183, Jalan Merdeka, Tupai, 34000	+60102791957
 Thomas Western Food	12316	47333	2	98	1	Jalan Chung Thye Phin, Taiping, 34000	+60164911238
 Tik Toast Cafe	12896	46476	121	98	1	1, Jalan Lim Teong Chye, Taiping, 34000	+601156730180
-Treewiz Toddler Aulong	3567	46251	106	98	1	309 Jalan Taman Pertama 7, Asam Kumbang, 34000	+60166264196
+Treewiz Toddler Aulong	3567	46251	106	0	0	309 Jalan Taman Pertama 7, Asam Kumbang, 34000	+60166264196
 U.N.I Farmasi kamunting	8681	17334	181	98	1	No.7 (Ground Floor, Laluan Kamunting 1, 34600	+6058957412
 Wasabi Sushi	15065	46818	164	98	0	Jalan Manecksha, Taiping, 34000	+60175599505
 Yu Xiang Seafood Restaurant 御香海鲜餐馆	18278	53401	11	98	1	101, Jalan Tupai, 34000	
@@ -217,7 +217,7 @@ Yu Xiang Seafood Restaurant 御香海鲜餐馆	18278	53401	11	98	1	101, Jalan Tu
 奇園肉骨茶	14677	50280	16	98	1	29, Jalan Kwa Su, Taiping, 34000	+6058055845
 安东咖啡厂	7753	45605	10	98	1	Taiping	
 安乐居咖哩鱼头	17430	59259	44	98	1	Tupai, 34000	+60165362657
-宗華阁	12197	48878	229	98	1	159 Jalan KWA SU, Tupai, 34000	+60166861573
+宗華阁	12197	48878	229	0	0	159 Jalan KWA SU, Tupai, 34000	+60166861573
 湘子楼早市茶室	15763	47067	11	98	1	Jalan Tokong, Taiping, 34000	
 爱 饮食中心	10632	63308	10	98	1	40, Jalan Elizabeth, Tupai, 34000	
 177 Kopitiam	11098	63729	11	97	1	177, Jalan Sultan, Tupai, 34000	+60192255773
@@ -421,8 +421,8 @@ Public Bank Berhad	14796	47267	328	95	1	29 - 35, Jalan Kota, Taiping, 34000	+605
 Public Bank Berhad	4921	25965	178	95	0	27, Regat Kamunting, Asam Kumbang, 34600	+6058081110
 Restaurant Aun Loke	16634	59847	11	95	1	No.160,Jalan Pokok Assam,Perak, Tupai, 34000	+60165362657
 Restoran Hadramawt Towers Kamunting Branch	4278	34032	75	95	1	24 Jalan Kamunting, 34600	+60162812124
-Restoran shazam	1148	15874	16	95	1	2 Jalan Medan Kamunting Jaya, Asam Kumbang, 34600	+60124567467
-Restoran shazam	8163	17691	16	95	1	2 Jalan Medan Kamunting Jaya, Asam Kumbang, 34600	+60124567467
+Restoran shazam	1148	15874	16	95	0	2 Jalan Medan Kamunting Jaya, Asam Kumbang, 34600	+60124567467
+Restoran shazam	8163	17691	16	0	0	2 Jalan Medan Kamunting Jaya, Asam Kumbang, 34600	+60124567467
 S Sepakat Driving Centre	30106	45500	296	95	0	Lot 3680, 3682, Jalan Taman Sentosa, Tupai, 34000	+6058054663
 SK Kampung Jambu	11006	54123	50	95	0	No 30, Stesen Bas, Jalan Rambutan, Tupai, 34000	+6058052720
 SUPER JIMAT TAIPING	13647	49620	13	95	1	97, JALAN PANGGUNG WAYANG, 34000 TAIPING, NEGERI PERAK	
@@ -462,7 +462,7 @@ Farmasi Harmoni Shifa	8186	18420	181	94	1	No. 19, Jalan Medan 1, Kamunting, 3460
 Focus Hair and Makeup Studio	15672	49636	111	94	1	No 53, Jalan Tupai, Taiping, 34000	+60165287199
 Hotel Vistana Micassa	15001	45872	1	94	0	No.18 & 20, Jalan Taming Sari, Taiping, 34000	+6058091188
 House Salon	14625	46605	111	94	1	42, Jalan Pasar, Taiping, 34000	+60149443029
-Infinity Line Fitness	44458	65079	49	94	1	NO 1&3, 2nd & 3rd Floor, Jalan TBC Taiping Business Centre, 34000 Taiping, Perak	+60174127904
+Infinity Line Fitness	44458	65079	49	0	0	NO 1&3, 2nd & 3rd Floor, Jalan TBC Taiping Business Centre, 34000 Taiping, Perak	+60174127904
 Infinity Line Fitness	19512	56212	49	94	1	NO 1&3, 2nd & 3rd Floor, Jalan TBC Taiping Business Centre, 34000 Taiping, Perak	+60174127904
 Kedai Ais Kacang Merah Raex	12452	49396	2	94	1	Jalan Toh Kay Beng, Taiping, 34000	+60125168805
 Kedai Makanan Tai Chien	14079	47176	11	94	0	79, Jalan Pasar, Taiping, 34000	+60165400300
@@ -503,8 +503,8 @@ Teratak Pinang	278	23839	17	94	1	191, Jalan Raya Kampung Pinang Kampung Pinang, 
 The J&K Coffee Life	19370	54998	10	94	1	No. 11, Ground Floor, Laluan Tupai 2, Jalan Tupai, Taiping, 34000	+60125039525
 Tupai Motor Enterprise	7190	53570	134	94	1	108, Jalan Simpang, Taiping, 34000	+601131777374
 Wesley Methodist Church	13391	41401	145	94	1	Jalan Muzium, Taiping, 34000	
-太平安宁儿童之家	5996	59181	98	94	1	207, Jalan simpang, 34000 \n\n\n, Tupai	+60176054176
-太平安宁儿童之家	7008	54760	98	94	1	207, Jalan simpang, 34000 \n\n\n, Tupai	+60176054176
+太平安宁儿童之家	5996	59181	98	94	0	207, Jalan simpang, 34000 \n\n\n, Tupai	+60176054176
+太平安宁儿童之家	7008	54760	98	0	0	207, Jalan simpang, 34000 \n\n\n, Tupai	+60176054176
 火车站laksa	6513	47915	446	94	1	jalan keretapi, Taiping	
 鼎明茶餐室 Restoran Teng Beng	14757	48267	2	94	1	77 , JALAN TUPAI ,34000 TAIPING ,PERAK	
 龍華亭	14182	50365	145	94	1	197, Jalan Chung Thye Phin, Taiping, 34000	
@@ -588,14 +588,14 @@ FTWL little gerai officials	7662	18272	28	92	1	Sarapan Pagi Bawah Pokok, 4 Jalan
 Guardian	14540	47343	96	92	0	NO 62, 64 & 66, Jalan Kota, Taiping, 34000	+6058058557
 Haka Cafe	16156	49737	2	92	1	17, Jalan Wayang Gambar, Tupai, 34000	+60165212693
 Honda Impian X - CT Yong Motors	5188	24857	134	92	1	1 & 2, Regat Kamunting, Asam Kumbang, 34600	+6058088919
-Index Car Audio & RhinePro Window FILM -Taiping	5478	45456	61	92	1	27 Jalan Izzudin Shah, Asam Kumbang, 34000	+60125612647
-Index Car Audio & RhinePro Window FILM -Taiping	1359	44665	61	92	1	27 Jalan Izzudin Shah, Asam Kumbang, 34000	+60125612647
+Index Car Audio & RhinePro Window FILM -Taiping	5478	45456	61	92	0	27 Jalan Izzudin Shah, Asam Kumbang, 34000	+60125612647
+Index Car Audio & RhinePro Window FILM -Taiping	1359	44665	61	0	0	27 Jalan Izzudin Shah, Asam Kumbang, 34000	+60125612647
 Institut Ooi	8976	51766	290	92	1	4 Regat Convent, Taiping, 34000	+6058062693
 J Homestay	6888	50247	1	92	1	1 Jalan Medan Taiping 5, 34000	+6058472611
 Jabatan Penilaian dan Perkhidmatan Harta Taiping	12600	43812	133	92	1	Wisma Persekutuan, Taiping, 34000	+6058072344
 Kedai Makanan OK 茶餐室 Taiping	12117	46754	10	92	1	25 Jalan Stesen, Taiping, 34000	+60124638866
-Kobis Bunga Bakery Cawangan Taiping	5353	37746	135	92	1	25 Jalan Istana Larut, Taiping, 34000	+60195727145
-Kobis Bunga Bakery Cawangan Taiping	10262	40745	135	92	1	25 Jalan Istana Larut, Taiping, 34000	+60195727145
+Kobis Bunga Bakery Cawangan Taiping	5353	37746	135	92	0	25 Jalan Istana Larut, Taiping, 34000	+60195727145
+Kobis Bunga Bakery Cawangan Taiping	10262	40745	135	0	0	25 Jalan Istana Larut, Taiping, 34000	+60195727145
 Locs and Thyme Florist Cafe	12828	46504	28	92	1	12, Jalan Lim Teong Chye, Taiping, 34000	+60175071958
 Mokti's Ice Cream Gula Apong	12583	50110	167	92	1	46, Jalan Panggung Wayang, Taiping, 34000	+601120795808
 No 115 Taman long ja'afar fasa 3 taiping perak	466	51461	6	92	0	fasa 3, 115, Lorong Aulong 3, Taiping, 34000	
@@ -783,14 +783,14 @@ Hit Stylista (muslimah) & Hit Barber Clasik Kamunting Taiping	3589	32353	111	89	
 Hong Lun Tyre Service Centre	6673	51108	104	89	1	16 Jalan Medan Taiping 4, Asam Kumbang, 34000	+60164507441
 Ipoh Eye Specialist Centre	14432	48018	685	89	1	No 14 & 16 (Ground Floor & First Floor, Jalan Tupai, Taiping, 34000	+6058310260
 JMC Taiping	6598	37308	383	89	0	LOT 18884, Jalan Perusahaan 8, Kawasan Perusahaan Kamunting, 34600 Kamunting, Perak, Taiping	+60196650811
-JMC Taiping	3595	43467	383	89	0	LOT 18884, Jalan Perusahaan 8, Kawasan Perusahaan Kamunting, 34600 Kamunting, Perak, Taiping	+60196650811
+JMC Taiping	3595	43467	383	0	0	LOT 18884, Jalan Perusahaan 8, Kawasan Perusahaan Kamunting, 34600 Kamunting, Perak, Taiping	+60196650811
 KW ONE Hair Salon	19859	55161	111	89	1	Business Center, 25, Jalan TBC 5, Tupai, 34000	+60183788821
 Kcl Char Kuey Teow	12168	63900	74	89	1	S-28, Jalan Aun Chuan, Tupai, 34000	+60143088807
 Kimmo Motors Service Sdn Bhd	6144	57682	150	89	1	33, Jln Dua, Tupai, 34000	+60124051798
 Klinik Ibu & Anak Kg Expo Kamunting	364	9457	34	89	1	jalan poliklinik, kg. expo, Asam Kumbang, 34600	
 Klinik Mediviron Simpang	2212	62284	188	89	1	27-G JALAN SUSUR SIMPANG JALAN BESAR SIMPANG SIMPANG, Tupai, 34700	+60126441328
 Klinik Pakar Kanak-Kanak & Radiologi X-Raintown	3618	27410	937	89	1	97, Jln Kamunting Maju, 34600	+60199292312
-Klinik Pergigian Kamunting	278	9506	35	89	1	Klinik Pergigian Kamunting, 34000	+6058915344
+Klinik Pergigian Kamunting	278	9506	35	89	0	Klinik Pergigian Kamunting, 34000	+6058915344
 Komta	3805	30676	87	89	1	Jalan Medan Saujana Kamunting, 34600	+6058061473
 Kopi Taiping	6167	21304	10	89	1	32, JALAN BARRACK, Taiping, 34000	+60182070090
 Malaysia Taiping Baptist Church 马来西亚太平浸信会	6029	44441	145	89	1	40 Jalan Asam Kumbang, Taiping, 34000	+60124513129
@@ -858,8 +858,8 @@ Smart Care Vision	15530	47504	327	88	1	No. 17, Jalan Tokong, Taiping, 34000	+605
 Stesen KTMB Taiping	6827	47475	446	88	0	Jalan Stesen, Taiping, 34000	
 TS Car Beauty Centre	18682	54296	404	88	1	5 LORONG KILANG 3-A, OFF, Jalan Tupai, 34000	+60165404870
 Taiping Specialists Centre	11599	48135	188	88	1	221 Jalan Taming Sari, Taiping, 34000	+6058081588
-Taman Tasik Taiping	20485	50989	27	88	1	Taman Tasik, Taiping, Perak, Malaysia, 34000	+60177456127
-Taman Tasik Taiping	17402	48771	27	88	1	Taman Tasik, Taiping, Perak, Malaysia, 34000	+60177456127
+Taman Tasik Taiping	20485	50989	27	88	0	Taman Tasik, Taiping, Perak, Malaysia, 34000	+60177456127
+Taman Tasik Taiping	17402	48771	27	0	0	Taman Tasik, Taiping, Perak, Malaysia, 34000	+60177456127
 Taska Suci Murni	9494	54223	106	88	1	456, Jalan Kelubi, Tupai, 34000	+60194550603
 The Habson Wedding Place & Event	7418	52814	72	88	1	no 211,jalan simpang kota west, Taiping, 34000	+601124007094
 US Pizza Malaysia	14273	47481	47	88	1	82 Jalan Tupai, Taiping, 34000	
@@ -897,7 +897,7 @@ Restaurant Yee Seng(宜成海鲜店)	14006	48017	20	87	1	15 Jalan Kelab Cina, Ta
 Restoran Kamiria Seafood	7617	18280	2	87	1	4 Jalan Medan Kamunting, Asam Kumbang, 34600	
 Restoran Makanan Sri Tanusha Curry House	11741	48549	60	87	1	174, Jalan Pasar, Taiping, 34000	
 SJK Phui Choi	8749	19782	40	87	0	Sekolah Jenis Kebangsaan (Cina) Phui Choi, No. 1, Jalan Kamunting Lama, Lorong Kamunting, 34600, Kamunting, Perak	+6048914591
-SeriN by SugarBliss Cakery Cafe	20713	56196	28	87	1	31 Lorong 7, Tupai, 34000	
+SeriN by SugarBliss Cakery Cafe	20713	56196	28	87	0	31 Lorong 7, Tupai, 34000	
 Some More Dessert House	19490	51189	229	87	1	Jalan Kampung Birch, Tupai, 34000	+60142846578
 TPC Recon Cars	6701	45160	61	87	1	Plot 3, 7807, Jln Susur Simpang, Kampung Pengkalan Aor, Jebong, 34000	+60195739146
 Taiping Animal Clinic	12316	47006	282	87	1	84, Jalan Barrack, Taiping, 34000	+6058071318
@@ -936,7 +936,7 @@ Lin Ling Restaurant	17095	47789	11	86	1	Jalan Pekeliling, Taiping, 34000
 MEE RAIS	12282	46637	32	86	1	Jalan Stesen, Taiping, 34000	+601111111721
 MRSM Taiping	27170	38155	102	86	0	Jln. Bukit Larut, Tupai, 34000	+6058073022
 Makmal Jantung Hospital Taiping	10752	48474	275	86	1	Hospital Taiping	
-Mawaddah Resort, Chalet and Training Village	14722	16127	1	86	1	Mawaddah Resort, Chalet and Training Village, Kampung Perak, 34500 Batu Kurau, Taiping, Perak.	+60104076762
+Mawaddah Resort, Chalet and Training Village	14722	16127	1	0	0	Mawaddah Resort, Chalet and Training Village, Kampung Perak, 34500 Batu Kurau, Taiping, Perak.	+60104076762
 Medan Selera Wakaf Taiping	11708	50153	16	86	1	Jln Masjid, Taiping, 34000	
 MyKori Dessert Cafe	16105	50484	28	86	1	No.82, Jalan Tupai, Taiping, 34000	+60134335406
 Pasar Rumah Hijau	7299	57986	62	86	1	Tupai	
@@ -993,7 +993,7 @@ Kedai Kopi Double Eight	19820	56350	11	85	1	2, Jalan TBC 2, Tupai, 34000	+601025
 Kedai Tomyam Baannis	2622	17354	2	85	1	118, Jln Kamunting Lama, Asam Kumbang, 34600	+60135151036
 Klinik Kesihatan Ibu dan Anak	13197	49809	295	85	1	Jalan Panggung Wayang, Taiping, 34000	+6058083355
 Klinik Pergigian Dr. Norshima	9335	20635	35	85	1	13, Jalan Kamunting, Lama, Timor, 34600	+6058080433
-Klinik Pergigian Kamunting	5802	22191	35	85	1	Klinik Pergigian Kamunting, 34000	+6058915344
+Klinik Pergigian Kamunting	5802	22191	35	0	0	Klinik Pergigian Kamunting, 34000	+6058915344
 Leong Car Service Tuning Centre	5302	24389	150	85	1	245, Jalan Kamunting, 34600	+60165210523
 Machines AEON Taiping Apple Reseller Store	5267	32207	144	85	1	G27, Ground Floor, AEON Mall Taiping, Lot 8576 & 8577, Jalan Kamunting, 34000	+60166999887
 Masjid An Najihin Taman Paduka Setia Taiping Perak	11485	50143	36	85	1	Masjid An Najihin Taman Paduka Setia Kpg Boyan 34000 Taiping Perak	
@@ -1055,8 +1055,8 @@ Perunding Kewangan CBP Taiping	12993	46538	355	84	1	159-161, Jalan Barrack, Taip
 Quah Ban Hoe	6559	49763	159	84	1	No. 37, Jalan Medan Taiping 2, Taman Medan Taiping, 34000, Taiping, Perak	+6058072318
 Sekolah Agama Rakyat Nurul Nizomiyyah	13066	15651	52	84	0	34600 Kamunting, Perak	
 Sin Kuan Kee Restaurant	14654	47415	11	84	1	41, Jalan Kota, Taiping, 34000	+6058084360
-Taiping Lake Garden Equine Park	20559	51031	27	84	1	Jalan Bukit Larut, Taiping, 34000	+60192650497
-Taiping Lake Garden Equine Park	10296	39845	27	84	1	Jalan Bukit Larut, Taiping, 34000	+60192650497
+Taiping Lake Garden Equine Park	20559	51031	27	84	0	Jalan Bukit Larut, Taiping, 34000	+60192650497
+Taiping Lake Garden Equine Park	10296	39845	27	0	0	Jalan Bukit Larut, Taiping, 34000	+60192650497
 Vinayagar Temple, Jalan Stesen, Taiping	7833	51052	264	84	1	Sri Sithi Vinayagar Temple, Jalan Stesen, Taiping, 34000	
 太湖素食 TaiHu Vegetarian	17214	48742	184	84	1	\n\n22, Jalan Maharajalela, Taman Tasik Taiping\n\n, 34000	+601154101452
 萬聚安神料店 BJA Supply Sdn Bhd	19251	56866	360	84	1	1 Lorong Tupai, 34000	+60165573059
@@ -1075,7 +1075,7 @@ IMANTECH.my	6496	50539	259	83	1	25 Jalan Medan Taiping 5, 34000	+60189774193
 Kedai Elektrik SK Series Electrical	6735	51322	449	83	1	16-18, Jalan Raja Sulong, Asam Kumbang, 34000	+60123058188
 Kedai Emas Warisan	11576	23068	228	83	1	No 4, Jalan Perwira 2 Medan Perwira Kamunting Kamunting, 34600	+6058068827
 Kiran's Bridal Beauty Centre and Boutique	11628	48162	412	83	1	180, Jalan Taming Sari, Taiping, 34000	+60165689624
-Klinik Dr Rueban	16497	20417	159	83	0	No 3 (Ground Floor), Persiaran TBC, Taiping Business Centre, Tupai, 34000	
+Klinik Dr Rueban	16497	20417	159	0	0	No 3 (Ground Floor), Persiaran TBC, Taiping Business Centre, Tupai, 34000	
 Klinik Dr. Low hen hock	10262	49553	34	83	1	263, Jalan Taming Sari, Taiping, 34000	+6058081588
 Kor Boo Beow	19564	53877	145	83	0	19, Jalan Merdeka, Tupai, 34000	+6058075646
 Laey Lie Beauty Salon	13363	51561	224	83	1	251, Jalan Tembikai, Tupai, 34000	+6058067313
@@ -1093,7 +1093,7 @@ QA Supplies Sdn Bhd	14393	50147	45	83	1	No 175 Persiaran Taiping, 34000	+6014373
 Regent International School Taiping	13733	53960	50	83	1	Lot 1963, Jalan Convent, Taiping, 34000	+6058055700
 Restaurant Kwong Wai Sang 新广卫生饭店	14660	48878	11	83	0	5a Jalan Panggung Wayang, Taiping, 34000	+60143428787
 Restoran Gujapa	12282	47847	60	83	1	149, Jalan Taming Sari, Taiping, 34000	+601119347777
-SeriN by SugarBliss Cakery Cafe	15638	61030	28	83	1	31 Lorong 7, Tupai, 34000	
+SeriN by SugarBliss Cakery Cafe	15638	61030	28	0	0	31 Lorong 7, Tupai, 34000	
 Taiping Eye Specialist And Surgery	6957	51515	685	83	1	Taiping Eye Specialist & Surgery, 9, Jalan Raja Sulong, Asam Kumbang, 34000	+6058062188
 Taiping zoo	7958	46357	15	83	0	Taiping	
 Taman Suria Damai,Taiping	22238	33528	64	83	0	Taiping	
@@ -1130,8 +1130,8 @@ Poslaju Taiping	9056	47342	82	82	1	No. 49 & 51 Ground Floor, Jalan Stesen, Taipi
 Qamey Homestay	11570	20971	70	82	1	17, Jalan Taman Jana Setia, Kamunting, 34600	+60196575856
 Raintree Walk	20594	50662	27	82	0	Jalan Pekeliling, Tupai, 34000	
 Restoran D'Restu Tomyam Seafood	1405	17182	95	82	0	KFC, 1 Jalan Medan Kamunting Jaya, Asam Kumbang, 34600	
-Restoran Selera Malam Taiping	13118	48567	16	82	1	25 Persiaran Taiping, Tupai, 34000	+6058051142
-Restoran Selera Malam Taiping	6246	60088	16	82	1	25 Persiaran Taiping, Tupai, 34000	+6058051142
+Restoran Selera Malam Taiping	13118	48567	16	82	0	25 Persiaran Taiping, Tupai, 34000	+6058051142
+Restoran Selera Malam Taiping	6246	60088	16	0	0	25 Persiaran Taiping, Tupai, 34000	+6058051142
 Restoran Taman Tasik Corner	17277	48692	2	82	1	Jalan Samanea Saman, Taiping, 34000	+60199946964
 Sekolah Menengah Kebangsaan Treacher Methodist	15166	41410	50	82	1	No. 5, Jalan Muzium, Taiping, 34000	+6058074888
 Shida Fitness Studio	12834	21016	49	82	1	Simpang Taiping Perak	
@@ -1211,7 +1211,7 @@ Collection O Axlite Hotel	13920	49512	1	80	1	Plaza Perbandaran, Jalan Chung Thye
 Dancenter AXLITE HOTEL	13920	49344	1	80	1	37 JALAN PANGGUNG WAYANG, Taiping	
 Ding Car Air Cond & Service	7583	16938	150	80	1	8 Jalan Medan Kamunting 9, 34600	+60165065617
 Dr Ana Wellness & Skin Sanctuary HQ	4153	31211	45	0	0	No 26-2 Eco Majestic, Jalan 10/1D, Kamunting, 43500	+60194395200
-FAME Futsal	3652	42898	109	80	0	Jalan Perusahaan 1, 34600 Kamunting, Perak, Asam Kumbang	
+FAME Futsal	3652	42898	109	0	0	Jalan Perusahaan 1, 34600 Kamunting, Perak, Asam Kumbang	
 FamilyMart	5996	31719	31	80	0	Lot G21 at AEON Mall Taiping	
 Fandi Motor Sports	6780	18661	150	80	1	Lot 143 Pekan, Jalan Stesen Kamunting, 34600	+6058493821
 HSBC - HSBC Taiping	16128	49024	328	80	1	No. 37 & 39, Jalan Maharajalela, Taiping, 34000	
@@ -1229,7 +1229,7 @@ Nattukottai Chettiar TNC Hall	7708	52768	145	80	0	21, Jalan Taiping - Kuala Sepe
 Ocean Cafe	16116	49679	2	80	1	15, Jalan Wayang Gambar, Tupai, 34000	+60143008169
 Old Town White Coffee	6115	37692	10	80	1	No. G01 & G02, Taiping, 34000	+60165267128
 PIZZA HUT DELIVERY KAMUNTING	3851	30500	47	80	0	No.35, Medan Saujana, Jalan Kamunting Maju, Bandar Kamunting, 34600 Taiping, Perak	
-Pasar Mini Medan Kamunting Jaya -MKJ	1928	17234	135	80	1	18 Jalan Medan Kamunting 5, 34600	+6058916688
+Pasar Mini Medan Kamunting Jaya -MKJ	1928	17234	135	80	0	18 Jalan Medan Kamunting 5, 34600	+6058916688
 Pss Petronas Tupai , Taiping	19097	56423	80	80	1	298, Jalan Tupai, Taiping	
 Qiss Homestay Taman Tasik Indah	14824	32610	70	80	1	45, Jalan 1, Kamunting, 34000	+60192620755
 RacingMotor 荣信摩哆	5637	24472	134	80	1	No.224 Jalan Kamunting,34600 Kamunting,Taiping Perak.	+60162875986
@@ -1249,8 +1249,8 @@ Taman Tasik Taiping	22578	47456	27	80	1	Jalan. Taman Tasik, Taiping, 34000	+6017
 Tenaga Nasional Berhad	9489	40382	437	80	1	TNB, 20, Jalan Istana Larut, Taiping, 34000	+601300885454
 Weng Hwa Company	15211	48263	135	80	1	No. 54, Jalan Sultan Abdullah, Taiping, 34000	+6058089681
 Yap Heng Hock Casket Enterprise	7474	60465	135	80	1	Tupai	+6058050729
-南记茶室 Kedai Kopi Lam Ee	19194	56758	2	80	1	1 Lorong Tupai, 34000	+60124009483
-南记茶室 Kedai Kopi Lam Ee	15217	50741	2	80	1	1 Lorong Tupai, 34000	+60124009483
+南记茶室 Kedai Kopi Lam Ee	19194	56758	2	80	0	1 Lorong Tupai, 34000	+60124009483
+南记茶室 Kedai Kopi Lam Ee	15217	50741	2	0	0	1 Lorong Tupai, 34000	+60124009483
 新大陸茶餐室	847	55716	242	80	1	Taiping, 34000	+60143468787
 紫平阁幼儿园	12816	50493	278	80	0	79-95, Jalan Panggung Wayang, Taiping, 34000	
 899 Food Court	17009	48602	147	79	1	4561, Jalan Maharajalela, Taiping, 34000	+60165058838
@@ -1284,7 +1284,7 @@ Major's House Taiping	29195	43350	1	79	1	116, Jalan 5, Tupai, 34000	+60122670266
 Masjid Pokok Assam	14051	62556	36	79	1	Tupai	
 Medan Selera Belakang Bomba	15501	49063	147	79	0	E75, Jalan Maharajalela, Taiping, 34000	
 Nasi Goreng Ikan Rebus	12697	51768	2	79	1	322, Jln Masjid, Taiping, 34000	+60164262773
-Pasar Mini Medan Kamunting Jaya -MKJ	8266	17349	135	79	1	18 Jalan Medan Kamunting 5, 34600	+6058916688
+Pasar Mini Medan Kamunting Jaya -MKJ	8266	17349	135	0	0	18 Jalan Medan Kamunting 5, 34600	+6058916688
 Pejabat Sekretariat Muafakat Komuniti KPKT PPR Simpang Perdana	358	65059	133	79	0	Persiaran Taiping, Tupai, 34000	
 Permata Anis Autism Centre	10512	40577	287	79	1	25 Jalan Istana Larut, Taiping, 34000	+601111400953
 Pokok Assam Basketball Court	12782	62984	513	79	1	229C, Jalan Ong Hup, Tupai, 34000	+60123562563
@@ -1616,7 +1616,7 @@ T3 Pilates Studio - Taiping | Pilates & Yoga	10968	40846	584	77	1	No. 26, Ground
 THE COFFEE BEAN & TEA LEAF	15297	49381	28	77	0	TAIPING MALL, 34000	
 TMPoint	14461	45564	113	77	0	Bangunan TM, Jln Berek, Taiping, 34672	
 Taiping Cake Home Bakery	14802	51002	68	77	0	No 39, Taiping, 34000	
-Taiping View Motel, Taiping	14733	48818	1	77	0	1 Jalan Panggung Wayang, Taiping, 34000	+6058080939
+Taiping View Motel, Taiping	14733	48818	1	0	0	1 Jalan Panggung Wayang, Taiping, 34000	+6058080939
 Taman Jana Mulia Homestay	12338	21966	69	77	1	45 Jalan Jana Mulia 2, Kamunting, 34600	+60132784334
 Taman Kerohanian (Pondan)	15320	46657	401	77	0	Taman Eliathamby, Taiping, 34000	
 Taman Lembah Tupai	23284	54311	27	77	0	Jalan Lembah Tupai, 34000	
@@ -1735,13 +1735,13 @@ Restoran Tasik Biru Embun Pagi	16514	30938	2	76	0	33600, Jalan Kamunting Jaya, 3
 SK Magic Taiping	6712	38280	12	76	1	36 Jalan Istana Larut, Taiping, 34000	+60192877223
 Sekolah Kebangsaan Taman Jana	11781	19181	40	76	1	Jalan Jana Mulia 5, Kamunting, 34600	+6058057017
 Sk Car Accessories	6621	50601	87	76	1	19, Jalan Medan Taiping 5, 34000	+60125797711
-Soka Refill Concept Store	15001	46615	6	76	0	30 Jalan Pasar, Taiping, 34000	+60129185890
+Soka Refill Concept Store	15001	46615	6	0	0	30 Jalan Pasar, Taiping, 34000	+60129185890
 Sri Durga Devi Amman Hindu Temple , Old Kamunting Road	16429	30572	264	76	1	Kamunting, 34000	
 St Louis Church	11139	50325	145	76	1	Jalan Convent, Kampung Jambu, Taiping	
 Taiping Smoke Grill	19120	55174	186	76	1	229, Taman Tupai Mas, Taiping, 34000	+60143216612
 Taman Aun Say	23865	53441	64	76	0	Jalan Saw Ah Choy, Taiping, 34000	
-Thannimalai Murugan Temple Taiping	29252	37932	264	76	1	Thanneermalai Sri Thandayuthapani Alayam, 382 Waterfall Road, 34000 Taiping, Perak Darul Ridzuan, Malaysia, Kamunting	
-Thannimalai Murugan Temple Taiping	24894	43719	264	76	1	Thanneermalai Sri Thandayuthapani Alayam, 382 Waterfall Road, 34000 Taiping, Perak Darul Ridzuan, Malaysia, Kamunting	
+Thannimalai Murugan Temple Taiping	29252	37932	264	76	0	Thanneermalai Sri Thandayuthapani Alayam, 382 Waterfall Road, 34000 Taiping, Perak Darul Ridzuan, Malaysia, Kamunting	
+Thannimalai Murugan Temple Taiping	24894	43719	264	0	0	Thanneermalai Sri Thandayuthapani Alayam, 382 Waterfall Road, 34000 Taiping, Perak Darul Ridzuan, Malaysia, Kamunting	
 YY Sticker Design	3772	33757	274	76	1	3, Jalan Taiping Utara, Asam Kumbang, 34000	+60174938876
 Yong Shen Chinese Phamacy 永生药店	916	55729	135	76	1	96 Jalan Kampung Boyan, Asam Kumbang, 34000	+60125267693
 Akademi Persolekan and Rawatan KC Madam Hsu	14318	48596	224	75	1	25, Jalan Kelab Cina, Taiping, 34000	+6058086963
@@ -1749,7 +1749,7 @@ Arked MARA Taiping	12316	50413	360	75	1	Jalan Panggung Wayang, Taiping, 34000	+6
 Atlantis Aquarium & Pet Centre	9079	46408	273	75	1	No. 1, Jalan Muzium Hulu, Taiping, 34000	+6058078178
 BIJéHKOPI	13733	46385	10	75	1	NO 69,Jalan Barrack, Taiping, 34000	+601124176682
 Bandar Taiping	12219	49383	64	75	0	62 Jalan Kota, Taiping, 34000	+60193994971
-Bomba Taiping	12276	50355	326	75	1	Balai Bomba dan Penyelamat Taiping, Jalan Panggung Wayang, 34000	+6058084444
+Bomba Taiping	12276	50355	326	0	0	Balai Bomba dan Penyelamat Taiping, Jalan Panggung Wayang, 34000	+6058084444
 CRC Hospital Taiping	7412	47539	275	75	0	Asam Kumbang, 34000	
 Cempaka Nursery	6263	40934	298	75	0	No. 9 & 11, Jalan Timor, Assam Kumbang, Taiping, 34000	+60195113344
 Cikcetak Wedding	11975	49741	222	75	1	Sticker Taiping, Ground Floor, Wisma Palaniappa, No.3,5,7, 9, Jalan Idris, 34600	+60134004056
@@ -1768,7 +1768,7 @@ Kelem Gula Apong Taiping	10678	22060	28	75	1	SSL TRADERS HOTEL LOT R2.43, JALAN 
 Kimal Hotel Jalan Tupai	15325	49359	1	75	0	3A Jalan Tupai, Taiping, 34000	
 LOVE Life Wellness & Nutrition	10695	40828	121	75	1	Jalan Istana Larut, No. 9 (First Floor), Susur Istana Larut, Taiping, 34000	+60125304225
 Maktab Rendah Sains MARA (MRSM), Taiping	21959	46458	56	75	0	Jalan Bukit Larut, 34000 Taiping, Perak, Malaysia	
-Nice biz auto	7111	16953	150	75	1	1 Lorong 2, Kamunting, 34600	+60195749954
+Nice biz auto	7111	16953	150	0	0	1 Lorong 2, Kamunting, 34600	+60195749954
 Pejabat Hutan Daerah Larut Matang	13960	41079	331	75	0	Jalan Muzium, Taiping, 34000	
 Popular Bookstore	11918	49714	194	75	1	GROUND FLOOR, Wisma Palaniappa, No.3,5,7,9, Jalan Idris, Taiping, 34000	+6058055630
 Pusat Akademi AlHasanah TCAH	830	42133	554	75	1	273 jalan muzaffar shah kampung asam kumbang taiping perak, 34000	+60177828713
@@ -1876,8 +1876,8 @@ Tabika kemas kg pinang baru	2611	24364	106	73	0	Jalan Madrasah, Kamunting, 34600
 Tabung Haji Taiping	12959	54546	178	73	0	2, Lorong Koperasi 1, Tupai, 34000	+6058085444
 Taiping Tyre Sdn Bhd	15320	49575	104	73	1	1 Lorong Tupai, 34000	+6058073340
 Toh Theam Hock & Co	15393	46901	342	73	1	16, Jalan Kota, Taiping, 34000	+6058071770
-Tops Taiping	14227	47426	2	73	1	No 90, Jalan Tupai, 34000 Taiping	+601137868522
-Tops Taiping	6894	51330	2	73	1	No 90, Jalan Tupai, 34000 Taiping	+601137868522
+Tops Taiping	14227	47426	2	73	0	No 90, Jalan Tupai, 34000 Taiping	+601137868522
+Tops Taiping	6894	51330	2	0	0	No 90, Jalan Tupai, 34000 Taiping	+601137868522
 Vivo Concept Store Taiping Sentral	6496	37219	53	73	1	G-37, Ground Floor, Taiping Sentral Mall, 36, Jalan Istana Larut, 34000	+60165277855
 Wad Pemulihan Hospital Gila	4420	33782	275	73	1	Taiping	
 Wanda Thrift Store	5309	43857	239	73	0	No 7C (tingkat bawah), Jalan Creagh, 7C, Jalan Muzaffar Shah, Taiping, 34000	+60148939382
@@ -1896,7 +1896,7 @@ Amal Holidays HQ	11155	49813	8	72	1	3 Jalan Masjid, Taiping, 34000	+60165149424
 Aun Tong Sdn. Bhd	6548	44066	45	72	1	No.8a, Jalan Kota, Asam Kumbang, 34000	+6058075189
 BEST Express Taiping Kamunting	4761	17993	241	72	1	6651, Jalan Stesen Kamunting, 34600	+60125238167
 Bazar Ramadhan Kamunting	2713	16910	74	72	0	5, Jalan Stesen Kamunting, 34600	
-D' Kota Food Court	14534	18938	6	72	0	Jalan Unta, Taman Sri Hijau, Tupai, 34000	+60134622795
+D' Kota Food Court	14534	18938	6	0	0	Jalan Unta, Taman Sri Hijau, Tupai, 34000	+60134622795
 Dewan MPT Sri Kota	7509	61844	72	72	0	Lorong 4, Tupai, 34000	
 GLR Cash and Carry	12020	48051	13	72	0	165 & 167, Jalan Taming Sari, Taiping, 34000	
 I-Ketupat Inul Vizta Family KTV - Taiping	4181	28077	249	72	1	6 Jalan Medan Saujana 2, Asam Kumbang, 34600	+6058836311
@@ -1995,8 +1995,8 @@ Electrik Bunga Raya	6559	49708	53	70	1	2, Ground Floor, Jalan Medan Taiping 4, T
 Fresenius Kidney Care Pusat Dialisis Taiping	16384	51890	381	70	1	No 17, 18 & 19, 2, Jln Kampung Jambu, Taiping, 34000	+6058057124
 Gene Martino	5444	37226	239	70	1	Tesco, Lot S-18, Second Floor, Jalan Istana Larut, Taiping, 34000	+6058057659
 Iilaya Motor	14484	62240	134	70	1	F5, Taman Raja Idris, Tupai, 34000	+60174151844
-Kelip-kelip Kuala Sepetang Taiping Perak Fireflies Eco Tourism	13249	49323	59	70	1	20, Kuala Sepetang Police Station, Taiping, 34000	+60125145023
-Kelip-kelip Kuala Sepetang Taiping Perak Fireflies Eco Tourism	16418	49089	59	70	1	20, Kuala Sepetang Police Station, Taiping, 34000	+60125145023
+Kelip-kelip Kuala Sepetang Taiping Perak Fireflies Eco Tourism	13249	49323	59	0	0	20, Kuala Sepetang Police Station, Taiping, 34000	+60125145023
+Kelip-kelip Kuala Sepetang Taiping Perak Fireflies Eco Tourism	16418	49089	59	0	0	20, Kuala Sepetang Police Station, Taiping, 34000	+60125145023
 Kg Jana Kemunting, Taiping	3452	18614	64	70	0	Kamunting	
 Klinik Kesihatan Tupai	10245	49365	34	70	1	Taiping	
 Masjid Lama Alhidayah.	853	41472	36	70	1	Asam Kumbang	
@@ -2021,7 +2021,7 @@ Taska Sri Mesra	9113	43865	278	70	1	9 Lorong Ihsan 1, Taiping, 34000	+6016291602
 Tesco Taiping	5347	37287	13	70	1	36 Jalan Istana Larut, Taiping, 34000	+6058078696
 Zulalim Design	3538	30164	420	70	1	34000 27, Jalan Medan Saujana 8, Kamunting	+60192970776
 kpg sg.baru,selinsing	24627	37512	64	70	0	Tupai	
-小xiao 宝bao 333 kopitiam	14848	50464	6	70	0	21 Persiaran Taiping, Tupai, 34000	+60146821314
+小xiao 宝bao 333 kopitiam	14848	50464	6	0	0	21 Persiaran Taiping, Tupai, 34000	+60146821314
 ABIM Taiping	16264	63186	146	69	0	JKR 31, Jalan Assam Kumbang, Taiping, 34000	
 AZ Project Service Centre	8573	52215	150	69	0	No 387, lorong kilang 3, Taiping, 34000	+60142420823
 Abirami Printing	11377	48447	222	69	0	189, Jalan Taming Sari, Taiping, 34000	+60165189558
@@ -2072,7 +2072,7 @@ Piqazo Printmart	7048	54273	222	68	0	130 Jalan Simpang-Taiping, 34000	+601650845
 Pokok Assam Fried Jawa Mee	11599	63976	11	68	0	Jalan Pokok Assam, Tupai, 34000	+601115216288
 Shocking Wave Hair Studio	14176	47170	111	68	0	73, Jalan Pasar, Taiping, 34000	+60125207931
 Taiping Elite Table Tennis Academy	13482	62828	6	68	0	Lot 13099, Tingkat 1, Jalan Menteri Besar, Tupai, 34000	+60175225981
-Taiping Elite Table Tennis Academy	10968	61617	6	68	0	Lot 13099, Tingkat 1, Jalan Menteri Besar, Tupai, 34000	+60175225981
+Taiping Elite Table Tennis Academy	10968	61617	6	0	0	Lot 13099, Tingkat 1, Jalan Menteri Besar, Tupai, 34000	+60175225981
 Thaneermalai Murugan Temple	26800	39389	264	68	0	Tupai	
 Waxxx Me Studio	20001	55294	382	68	0	33 , Tingkat, 1, Jalan TBC 5, Tupai, 34000	+60163114633
 54号咖啡档 larut matang taiping	13300	49529	28	67	0	jalan panggung wayang, Taiping, 34000	+60164511661
@@ -2140,7 +2140,7 @@ Chiang Heng Jewellery	10518	40970	228	65	0	Lot 29 (Ground Floor), Susur Istana L
 Coway Taiping by Agent Shafiqah	7026	28957	80	0	0	1 Lorong 1, Kamunting, 34600	+601164339247
 Embun Ritz Travel Network	20406	55491	8	65	0	Business Center, 53-1, Jalan TBC 5, Tupai, 34000	+601158771297
 Farra Spa Taiping	20235	55794	23	65	0	Ifast Global Markets Taiping, 35 Persiaran TBC, Tupai, 34000	+60147099327
-Farra Spa Taiping	11810	38755	23	65	0	Ifast Global Markets Taiping, 35 Persiaran TBC, Tupai, 34000	+60147099327
+Farra Spa Taiping	11810	38755	23	0	0	Ifast Global Markets Taiping, 35 Persiaran TBC, Tupai, 34000	+60147099327
 Garfu Place	5410	44330	28	65	0	4, Jalan Muzaffar Shah, Asam Kumbang, 34000	+60176605828
 Guardian	4369	32278	96	65	0	AEON MALL, LOT F41 & F41A, 1ST FLOOR, Jalan Kamunting, 34000	+6058048094
 I Saw u	15075	46853	229	65	0	40，jalan kota 34000 taiping Taiping	+601125221287
@@ -2209,7 +2209,7 @@ SMK Kampung Jambu	8955	53526	102	64	0	Jalan Convent, Taiping, 34000	+6058075350
 SRI Pinang CAFE	11104	44163	28	64	0	2, Jalan Long Jaafar, Kampung Jambu, Taiping, 34000	+60147594088
 Sasbaby Toys	3168	54626	13	64	0	206-C, Jalan Kuarantin Lama, Taiping, 34000	+60195506222
 TSR apparel	14944	46356	239	64	0	32 Jalan Pasar, Taiping, 34000	+60146004769
-Taiping Homestay Ar-Ridzuan	20934	38033	1	64	0	Taman Desa Jana, Kamunting, 34600	+60176627969
+Taiping Homestay Ar-Ridzuan	20934	38033	1	0	0	Taman Desa Jana, Kamunting, 34600	+60176627969
 The Hidden 7	1485	35135	72	64	0	7, Jalan Panglima, Asam Kumbang, 34000	+601151069333
 Tian Car Air-Cond & Auto Accessories	4659	27217	87	64	0	343 & 345, Jalan Kamunting, Kamunting, Taiping, 34600	+6058077192
 Tuk_Tuk THAI FOOD	10916	41322	74	64	0	1421, Jalan Istana Larut, Taiping, 34000	+60189565068
@@ -2276,7 +2276,7 @@ Silent Autoworks	3714	6882	87	62	0	14, 12, Jalan Perusahaan 7, Kamunting, 34600	
 Sup Utara Seperiukkk	20315	13925	6	62	0	Lorong Pak Bidi, Kamunting	+601169225103
 Surau Al Islahiah	5399	39490	36	62	0	Jalan Madrasah, Taiping, 34000	+6043418725
 Surau Stesen Bas Kamunting	1758	17251	36	62	0	Kamunting	
-TPG Percaya Used Car	13124	48885	61	62	0	lot 5234,jalan perusahaan batu 2 1/2, Pengkalan Aor, 34700	+60189511967
+TPG Percaya Used Car	13124	48885	61	0	0	lot 5234,jalan perusahaan batu 2 1/2, Pengkalan Aor, 34700	+60189511967
 Telegraph Museum	14108	45435	112	62	0	2664, Jalan Stesen, Taiping, 34000	+601159228008
 Transit-Pusat Jagaan Suci Murni Satu ,Taiping	10051	54349	439	62	0	450 Jalan Kelubi, Tupai, 34000	+60194550603
 TrendMalayaa - Mobile Shop Taiping	3657	31241	53	62	0	89, Jalan Taiping Utara, Asam Kumbang, 34600	+601137600106
@@ -2285,7 +2285,7 @@ Vivo Taiping Sentral Mall	15519	46327	6	62	0	Lot G-37, Ground Floor, TS Mall, Ta
 ming shian workshop	2895	51517	150	62	0	111A, Jalan Raja Sulong, Asam Kumbang, 34000	+60143095678
 太平福州会馆	15775	49396	6	62	0	196-198, Jalan Chung Thye Ping\n, Taiping	+6058073358
 金河園關帝壇	6525	64723	98	62	0	146 Lorong 2 LTS, Pengkalan Aor, 34000	+60165066217
-118日日發飲食中心	16497	20417	2	61	0	JALAN TBC 3\nTAIPING BUSINESS CENTRE\n34000, Tupai	+601137541843
+118日日發飲食中心	16497	20417	2	0	0	JALAN TBC 3\nTAIPING BUSINESS CENTRE\n34000, Tupai	+601137541843
 AJ Rassephia Bridal Couture	3948	30261	412	61	0	No 31, tingkat 1, Jalan Medan Saujana Kamunting, Taman Medan Saujana Kamunting., 34600	+60142506387
 Alqvimia Taiping	13277	47672	662	61	0	115 Jalan Pasar, Taiping, 34000	+60102560185
 Bakso Medan Ayura	5194	41042	108	61	0	63, Jalan Asam Kumbang, 34000	+60193716352
@@ -2337,19 +2337,19 @@ Nine Emperor Gods Temple, Jalan Merdeka, Taiping	21515	54747	90	60	0	Jalan Merde
 Nissan	7565	56369	87	60	0	Lot 10288 & 23834, Batu 2 1/2, Jalan Simpang, Taiping, 34000	+6058476225
 Pusat Latihan Pegawai Penjara Malaysia, Taiping Perak	7241	45645	6	60	0	Jalan Mudzaffar Shah, Taiping, 34000	+6058050020
 Restoran Nasi Kandar Din Mohamad	5347	25325	2	60	0	10, Regat Kamunting, Asam Kumbang, 34600	+6058010058
-Rimbunan Makmur Tenaga M Sdn Bhd	3060	23484	354	60	0	No. 159 Jalan Kampung Jana, Kamunting, 34600	+6058053824
+Rimbunan Makmur Tenaga M Sdn Bhd	3060	23484	354	0	0	No. 159 Jalan Kampung Jana, Kamunting, 34600	+6058053824
 Royale Laichikang	17419	46646	31	60	0	No 3, Mykiosk@kpkt Station Fms, Taiping, 34000	+60162357467
 Sekolah Agama Rakyat Ar-Rahmaniah	3180	15337	50	60	0	Lorong 7, Asam Kumbang, 34600	
 Soon Lee Seafood House	15132	50606	95	60	0	2, Jalan Taiping 1, Off, Lorong Tupai, 34000	+60125388362
 Sri Maha Kaliamman	7327	53058	90	60	0	49, Jalan Simpang, Taiping, 34000	+6058088237
 Surau As Syakirin	13846	21428	36	60	0	1 Jalan 2, Kamunting, 34600	
-TSR apparel	11497	47802	239	60	0	32 Jalan Pasar, Taiping, 34000	+60146004769
+TSR apparel	11497	47802	239	0	0	32 Jalan Pasar, Taiping, 34000	+60146004769
 Taiping Adventist Church	3595	32526	90	60	0	37 Jalan Taiping Utara, Asam Kumbang, 34000	
 Taman Bakti Kamunting	24979	34697	64	60	0	62 Lorong 5, Kamunting, 34000	+60166720616
 Taman Bukit Emas	12401	30569	64	60	0	52, Lorong 17, Kamunting, 34000	+60184077990
 Yeow Brothers	3618	32585	61	60	0	No. 29-31, Jalan Taiping Utara, Taman Taiping Utara, Kamunting, Taiping, 34600, Kamunting, Perak	+60165437771
 太平福建会馆	9471	50651	146	60	0	272 Jalan Kota, Taiping, 34000	+6058073636
-春記海南咖啡 Choon Kee Hainanese Coffee	13197	48508	10	60	0	No. 50, Paras 2 Plaza Perbandaran, Taiping, 34000	+60125700468
+春記海南咖啡 Choon Kee Hainanese Coffee	13197	48508	10	0	0	No. 50, Paras 2 Plaza Perbandaran, Taiping, 34000	+60125700468
 西华精舍	22578	56006	145	60	0	181, Jalan Merdeka, Tupai, 34000	
 Akademi Memanah Thalhah Perak Utara	14495	40418	606	59	0	2 Sri Klebang D/2, Chemor, 31200	+60162571981
 Backhoe Rental Kheng Foong Machineries / Kheng Foong Auto Parts Trading	7338	52982	45	59	0	41 Jalan Medan Taiping 2, 34000	+60125386521
@@ -2372,7 +2372,7 @@ RAMEN SPICY NOODLEs	15109	46476	32	59	0	9 Jalan Pasar, Taiping, 34000	+601754391
 Resepi Bonda	3379	4897	2	59	0	A7, Kamunting, 34600	+6058830651
 Restoran Nasi Kandar A Rahman	4477	27844	2	59	0	1, Jalan Medan Saujana 1, Asam Kumbang, 34600	+6058051178
 Speed Power Taekwondo WTF Perak	3737	15979	317	59	0	jalan bukit jana, Kamunting, 34600	+60164830308
-Speed Power Taekwondo WTF Perak	9034	13542	317	59	0	jalan bukit jana, Kamunting, 34600	+60164830308
+Speed Power Taekwondo WTF Perak	9034	13542	317	0	0	jalan bukit jana, Kamunting, 34600	+60164830308
 Sunflower Academy	21594	52949	50	59	0	68 Lorong Merdeka 1, Tupai, 34000	+60162916020
 Super Best Sdn Bhd	12327	46962	355	59	0	82 Jalan Berek, Taiping, 34000	+60178821703
 Taiping Homestay Private Pool	12151	15981	70	59	0	234, Jalan Bukit 8, Kamunting, 34600	+60194758101
@@ -2436,11 +2436,11 @@ D'Impian Homestay	4147	19018	70	57	0	16, Lorong Impian 3, Kamunting, 34600	+6019
 Edward Ong Isuzu GBMotor	7680	52343	61	57	0	148 Jalan Simpang-Taiping, 34000	+60165900303
 French Cap Pickleball Centre	6382	50247	109	57	0	19 Jalan Medan Taiping 5, 34000	+601155826213
 Homestay Centrepoint Taiping	12441	55927	1	57	0	116 Jalan Cermai, Tupai, 34000	+60195164770
-Kedai mangatepus	6007	61095	239	57	0	7 Lorong 1, Asam Kumbang, 34700	+601113373730
+Kedai mangatepus	6007	61095	239	0	0	7 Lorong 1, Asam Kumbang, 34700	+601113373730
 Kopitiam Lorong Dua	8550	18301	2	57	0	53, Lorong 2, Kamunting, 34600	+60188744421
 LG Puricare Taiping	19575	56795	12	57	0	No: 11 & 13 (Ground Floor), Persiaran TBC Taiping Business Centre, 34000 Taiping, Perak, Tupai	+60143159395
 LG Subscribe Taiping	18653	54288	12	57	0	3A Jalan Tupai, Taiping, 34000	+60125718094
-LG Subscribe Taiping	14995	49484	12	57	0	3A Jalan Tupai, Taiping, 34000	+60125718094
+LG Subscribe Taiping	14995	49484	12	0	0	3A Jalan Tupai, Taiping, 34000	+60125718094
 MH SNOOKER	4311	17763	308	57	0	6672, Jalan Stesen Kamunting, 34600	+601157959932
 Mozuibsa Station 90sen	13801	14235	28	57	0	163, Jalan Kg Jana, Kamunting, 34600	+601121593165
 Muhammad Iskandar Catering And Event	18716	63306	13	57	0	3 Jalan Kampung Aman, Tupai, 34000	+601116551332
@@ -2462,7 +2462,7 @@ Team Asia Ceramic Sdn Bhd	15622	50405	338	57	0	4 Jalan Taiping 2, Tupai, 34000	+
 Telefon awam	4516	29576	307	57	0	434 Jalan Kamunting, 34600	+601110631800
 Yin Ke Flowers and Fashion Accessories	7446	18479	73	57	0	9, Jalan Medan Kamunting 2, 34600	+601163321624
 kpnorazleenkamunting	4335	30207	35	57	0	34 Jalan Kamunting, 34600	+60103062093
-AAM Carwash	7606	51834	6	56	0	Jalan Raja Sulong, Taiping, 34000	+60124376725
+AAM Carwash	7606	51834	6	0	0	Jalan Raja Sulong, Taiping, 34000	+60124376725
 AMERY Residences Taiping	3982	41402	77	56	0	Jalan Lembu Larang, Kampung Asam Kumbang, 34000 Taiping, Perak	+6052532876
 Aida Homestay Selama Perak	27989	43885	1	56	0	No , 129 Taman Sentosa, Tupai, 34100	+60195458393
 BJGadget Enterprise	19439	56434	53	56	0	Second Floor, 11, Business Centre, Jalan Persiaran TBC, Tupai, 34000	+601110305838
@@ -2484,7 +2484,7 @@ MF Air Cond and Electric	5256	50655	143	56	0	No 5, Kedai Bawah, Regat Marisa 1, 
 Majlis Agama Islam Dan A'dat Melayu Perak Taiping	25434	35118	133	0	0	Tupai	
 Manjoy Gadget Taiping	14904	48692	53	56	0	No 1 & 1B, Ground Floor, Jalan Panggung Wayang, Taiping, 34000	+60125372421
 Masjid Al-Rahmaniah	12106	46083	36	56	0	Kampung Matang Gelugor Taiping MY, 34750	+60388864000
-Mozuibsa Station 90sen	1922	16918	28	56	0	163, Jalan Kg Jana, Kamunting, 34600	+601121593165
+Mozuibsa Station 90sen	1922	16918	28	0	0	163, Jalan Kg Jana, Kamunting, 34600	+601121593165
 Mr Musashi Bundle	5399	18487	239	56	0	Taman pinang seberang Kamunting, 34600	+6058911012
 My Balloon Sales and Services	15843	47373	205	56	0	9 Jalan Tokong, Taiping, 34000	+60165626410
 Nurul Fitness Studio	4397	27678	49	56	0	No 67,Tingkat 1 Jalan Medan Saujana1, Jalan Medan Saujana Kamunting, Asam Kumbang, 34600	+60174672031
@@ -2495,13 +2495,13 @@ Perak Jubilee Lodge	1843	34209	243	56	0	15, Lorong Panglima 1, Taiping, 34000	+6
 Pinjaman Wang Berlesen Taiping	12435	47139	279	56	0	NO.127 TINGKAT BAWAH, JALAN BEREK, Taiping, 34000	+60198545248
 Posstore TBC Perak North Hub	20508	55940	82	56	0	42A, Jalan TBC 3, Taiping Business Centre 34000 Taiping, Perak	+60102859328
 Realme	1700	16723	53	56	0	1 Jalan Medan Kamunting, 34600	+6055415042
-Realme	7150	17005	53	56	0	1 Jalan Medan Kamunting, 34600	+6055415042
+Realme	7150	17005	53	0	0	1 Jalan Medan Kamunting, 34600	+6055415042
 Saerasi	13795	49088	475	56	0	71 Halaman Pasar, Taiping, 34000	+60107917050
 Sense YOGA Studio	13414	51616	411	56	0	251 Jalan Tembikai, Tupai, 34000	+60125037227
-Sin Mei Way 新美味	21936	59698	2	56	0	Jalan Matang Batu 5 1/2, Kpg Matang Jambu, 34750	+6058477330
+Sin Mei Way 新美味	21936	59698	2	0	0	Jalan Matang Batu 5 1/2, Kpg Matang Jambu, 34750	+6058477330
 TIC Taiping Home Stay	10388	17492	1	56	0	80 Lorong 6, Kamunting, 34600	+60125323306
 Taiping Lake Garden	20986	51353	416	56	0	Jalan Taman Tasik, Taiping, 34000	+61435060478
-Taiping Lake Garden	19017	43950	416	56	0	Jalan Taman Tasik, Taiping, 34000	+61435060478
+Taiping Lake Garden	19017	43950	416	0	0	Jalan Taman Tasik, Taiping, 34000	+61435060478
 Teratak SaYang Homestay	3311	2083	1	56	0	15 Jalan Larah Maju, Kamunting, 34600	
 Upstay Homestay Taiping	13368	46983	70	56	0	no 98, first floor, Jalan Taming Sari, Taiping, 34000	+60168979925
 Vape Station - Robin Electronics	5518	37740	339	56	0	36 Jalan Istana Larut, Taiping, 34000	+60163456884
@@ -2643,7 +2643,7 @@ You Jian Bing Fen 有间冰粉	15724	50431	229	53	0	7 Jalan Medan Taiping 2, 340
 智多少爺安亲班 " Cdsy "	12026	50758	287	53	0	320 Jalan Kampung Jambu, Tupai, 34000	+6058048471
 Bekam batu kurau	7583	18577	188	52	0	3 Jalan Medan Kamunting 2, 34600	+60164411527
 Coolblog AEON Mall Taiping	5079	31936	28	52	0	Lot C15, 1st Floor,Food Avenue,AEON Mall, Kamunting, 34000	+601159711800
-Coway Bukit Larut	63732	36794	151	52	0	LGK 68, Level LG Taiping Mall, Jalan Tupai, 34000 Taiping, Perak	+60199100491
+Coway Bukit Larut	63732	36794	151	0	0	LGK 68, Level LG Taiping Mall, Jalan Tupai, 34000 Taiping, Perak	+60199100491
 Coway Bukit Larut	19723	56282	151	52	0	LGK 68, Level LG Taiping Mall, Jalan Tupai, 34000 Taiping, Perak	+60199100491
 Dandan Salon	14000	46266	224	52	0	49 Jalan Barrack, Taiping, 34000	+6058060943
 Ee Lok Pets and Fish Center	12663	46975	273	52	0	119, Jalan Barrack, Taiping, 34000	+60197528231

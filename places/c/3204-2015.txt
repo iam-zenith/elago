@@ -115,7 +115,7 @@ Restoran Sri Pelanga	55671	26267	2	95	0	2a, Jalan Deluxe 2, Dengkil, 43800
 TSY Mart	58828	31503	13	95	1	Jalan Besar, Dengkil, 43800	+60199389522
 Teraju Precast Services	32785	40764	227	95	1	Lot 3232, Jalan Banting/Dengkil, Batu 35, Kg, 42700	+60331491570
 Ayam Penyet Kak T	49715	14651	2	94	1	Jalan Anggerik, Putrajaya, 43800	+601133098891
-Dengkil, Selangor Darul Ehsan	55694	25788	80	94	1	Jalan Dengkil, 43800	
+Dengkil, Selangor Darul Ehsan	55694	25788	80	94	0	Jalan Dengkil, 43800	
 Gwheel Mesia	34087	39250	189	94	1	2 Jalan Banting, Dengkil, 43800	+60162287002
 Heveaplast (M) Sdn Bhd	6058	51420	848	94	1	Kawasan Perusahaan, 11, Jalan 1/1, Banting, 42700	+60331492713
 Hock Hin Sports Dengkil	57867	31634	246	94	1	No 17, Jalan Dengkil Taman, 43800	+60182333650
@@ -132,7 +132,7 @@ Raudhah Regency EDC Entrepreneur Development Centre - Sepang	58123	30151	387	94	
 Restoran Sri Manis	48577	15605	2	94	0	LOT 11 JALAN ANGGERIK,KAMPUNG DATO' AHMAD RAZALI,DENGKIL DENGKIL, 43800	+60123515269
 SRA Bukit Changgang	19728	50194	52	94	0	Jalan Dengkil-Banting	+60331491559
 Surau Al-Jama'iyah	29957	43491	36	94	0	Boundry Kampung Bukit Changgang, Banting, 42700	
-Taman Jenderam Harmoni, Dengkil	54448	33075	27	94	1	Dengkil, 43800	
+Taman Jenderam Harmoni, Dengkil	54448	33075	27	94	0	Dengkil, 43800	
 龍溪福伯壇	55568	30102	90	94	1	No 94 kampung baru dengkil selangor 43800	+60199154398
 AJ FIX	44760	9896	383	93	1	Aj Fix Offroad Garage Plot 20209-A, Ampar Tenang Estate 43800 Dengkil Selangor	+60126568301
 Cybersouth	39702	17875	80	93	1	Avaland Show Village @ Cybersouth, Dengkil, 43800	+601117225596
@@ -195,8 +195,8 @@ Surau Al-Jamaiyah Boundry Bukit Changgang	7759	49052	36	91	0	Jalan Banting-Dengk
 Surau Al-Munawwarah	45943	2453	36	91	0	Exit Lebuh Gemilang, Putrajaya, 54200	+60340266650
 Taman Langat Utama Bukit Changgang Banting	31510	45345	64	91	0	Banting	
 Taman d menara	28552	63875	64	91	0	Banting, 43900	
-Wisdec	6201	50410	63	91	1	167 Jalan 3, Banting, 42700	+60331492924
-Dengkil, Selangor Darul Ehsan	56888	30249	80	90	1	Jalan Dengkil, 43800	
+Wisdec	6201	50410	63	91	0	167 Jalan 3, Banting, 42700	+60331492924
+Dengkil, Selangor Darul Ehsan	56888	30249	80	0	0	Jalan Dengkil, 43800	
 Gomarr - Gedung Masakan Warisan #Gomabonasalai	59431	27491	135	90	1	2 Jalan 6, Dengkil, 43800	+60125167740
 Hi Speed Tyre and Car Services	15291	53680	150	90	0	Banting, 42700	+60146547213
 Hong Thai Lee Hardware	58849	31685	71	90	0	184, Jalan Besar, Taman Dengkil, 43800	+60387686512
@@ -213,7 +213,7 @@ Skyview HOTEL Dengkil	47331	14090	1	90	0	32 Jalan Cyber Valley 1B/1, Dengkil, 43
 Tadika and SRI Terang Hati	64250	59704	106	90	1	62-1 & 62A-1, Jalan Saujana 1/B, Dengkil, 43900	+60192284282
 Taman Baiduri, Dengkil	59329	27438	27	90	1	Jalan 2, Dengkil, 43800	
 Taska Bintang Kecil Awatif	57099	22903	106	90	1	no 2, Jalan Emas 6, Dengkil, 43800	+60176517404
-Wisdec	2701	51680	63	90	1	167 Jalan 3, Banting, 42700	+60331492924
+Wisdec	2701	51680	63	0	0	167 Jalan 3, Banting, 42700	+60331492924
 龙溪家乡海南包	55751	26064	11	90	1	16 Jalan Deluxe 2, Dengkil, 43800	
 Bahagian Pengantarabangsaan Pendidikan Tinggi JPT	49322	1887	133	89	1	Internationalization of Higher Education Division (IHED), Department of Higher Education, Ministry of Higher Education Malaysia, Aras 4, No. 2, Menara 2, Jalan P5/6, Presint 5, Putrajaya, 62200	+60388706600
 Dobi Bubblelite Dengkil (Self-service laundry)	47508	14327	100	89	1	Jln Cyber Valley 1, Dengkil, 43800	+60129199304
@@ -337,10 +337,10 @@ ZS Corner Carwash	46478	7719	274	82	1	Jalan P5, Putrajaya, 62200	+60192222400
 友兴虾面	58265	30213	11	82	1	Dengkil, 43800	+60122754428
 Carbay Garage Auto and Accessories	47309	14695	87	81	1	1, Jalan Cyber Valley 1a/3, Dengkil, 43800	+601111853137
 Chok 师傅	38132	8703	11	81	0	48 Jalan Loke Yew, Bandar Kuala Lumpur, 55100	+601119393555
-HillTree Homestay Putrajaya	44481	152	1	81	1	APARTMENT LARAI, JALAN KAJANGAN P6, Putrajaya, 62200	+60196953843
+HillTree Homestay Putrajaya	44481	152	1	0	0	APARTMENT LARAI, JALAN KAJANGAN P6, Putrajaya, 62200	+60196953843
 KEDAi DOBi LAYAN DIRI	22442	54069	100	81	0	Jalan Pasar Isnin Bukit Changgang, Banting, 47800	
 Khalsa land KKB	58300	57100	90	81	0	lot 537 jalan kampung orang asli, Buloh telor, Ampang pecah, Dengkil, 44000	+60124778841
-Kolam Mandi Kanak2 Dataran Gemilang	56382	3509	217	81	0	Dataran Gemilang, Presint 4, Putrajaya	
+Kolam Mandi Kanak2 Dataran Gemilang	56382	3509	217	0	0	Dataran Gemilang, Presint 4, Putrajaya	
 Mirthana Beauty Parlour	56291	25459	224	81	1	22B, Jalan Deluxe 4, Dengkil, 43800	+60163378002
 OK Agro Farm	37785	8075	836	81	1	Jln Bukit Damar 1/3B, Sepang, 63000	+60182410367
 Pasar Malam Taman Dengkil Jaya	50739	19850	196	81	1	Jalan Kenanga 1, Dengkil, 43800	
@@ -373,7 +373,7 @@ Perpustakaan Tun Abdul Razak	49100	22489	137	80	0	Kampus Dengkil, 43800	+6038924
 Petronas	18910	13281	41	80	1	Jenjarom	
 Raiqa Veterinary	47342	37055	273	80	1	No 25, Jalan PP 1/1, Persiaran Park Place 1, Cybersouth, Dengkil, 43800	+60108206136
 Roti Canai MalayLeh	55455	16393	16	80	0	UNIT 4811-0-43 ,CBD PERDANA 2 , PERSIARAN MULTIMEDIA, Cyberjaya, 63000	+60108441961
-Roti Canai MalayLeh	58242	30114	16	80	1	2 Jalan Sunsuria 1B/2, Dengkil, 43900	+601168121169
+Roti Canai MalayLeh	58242	30114	16	80	0	2 Jalan Sunsuria 1B/2, Dengkil, 43900	+601168121169
 Sekolah Rendah Agama Dato Ahmad Razali	50932	13873	50	80	1	Jalan Anggerik, Putrajaya, 43800	
 Smart Dobi Bukit Changgang	10808	51322	100	80	1	15 Jalan SD1 1/23, Banting, 42700	+60129428911
 Smart Dobi Bukit Changgang	16156	63984	100	80	0	No 15 Jalan SDI 1/1 Taman Seri Dagang Bukit Changgang, Banting, 42709	+60129428911
@@ -683,7 +683,7 @@ Redza's Homestay	62998	58587	1	74	1	3, 7, 4, Jln Saujana KLIA 2/4, Dengkil, 4390
 Restoran Regal Star	58976	32007	2	74	0	196, 196, B18, Dengkil, 43800	+60387601080
 TIE Print and Services	56075	25921	222	74	1	32 JALAN DELUXE 2,PUSAT PERDAGANGAN DELUXE Dengkil, 43800	+60123215241
 Wad Kecemasan Hospital Putrajaya	54659	7471	275	74	1	Putrajaya	
-Equestrian Park	58720	2580	147	73	0	Persiaran Selatan, Presint 20, 62200 Putrajaya, Wilayah Persekutuan	
+Equestrian Park	58720	2580	147	0	0	Persiaran Selatan, Presint 20, 62200 Putrajaya, Wilayah Persekutuan	
 Gedung Pakaian Shuki	58743	31279	239	73	0	Dengkil, 43800	
 KG Sri Tanjung Dengkil	62145	33932	64	73	0	Dengkil	+60197516103
 Kedai Runcit Eu & Yap	57565	31426	13	73	1	lorong dengkil 2, 43800	+60122362580
@@ -708,8 +708,8 @@ Asrama Desa SK Dengkil	57201	32667	40	71	1	SK Dengkil
 Bandar Mahkota Banting Township	7759	49052	485	71	0	Jalan Banting-Dengkil, 42700	+60122284466
 Bukit Changgang	24633	44940	305	71	0	2 Jalan Maju 1/25, Banting, 42700	+60176214938
 Cafe Santai Bukit Changgang	20338	54360	28	71	1	Lot 1977A Jalan Berlian Kanan, Banting	+60176087224
-Changgang Hill Village	19979	54023	80	71	1	Jalan Intan Kanan, Banting, 42700	+60193415341
-Changgang Hill Village	21310	50404	80	71	1	Jalan Intan Kanan, Banting, 42700	+60193415341
+Changgang Hill Village	19979	54023	80	71	0	Jalan Intan Kanan, Banting, 42700	+60193415341
+Changgang Hill Village	21310	50404	80	0	0	Jalan Intan Kanan, Banting, 42700	+60193415341
 E&R Top Auto Service	47342	14339	87	71	1	29 Ground Floor, Jln Cyber Valley 1B/3, Dengkil, 43800	+60126726611
 Fortitech Asia Pacific Sdn. Bhd	31374	41990	243	71	1	87 Jalan Banting, 42700	+60378450800
 Furqan Guest House	58709	46559	80	71	1	5 Jalan Warisan Bestari 11, Dengkil, 43900	+60192233756
@@ -726,7 +726,7 @@ fortytwoseven cafe	25770	50942	28	71	0	Jalan Berlian Kiri, Kg Bukit Changgang, B
 Beartik Cafe	39890	23519	28	70	1	11-G, Jalan PP 1/1, Park Place 1, Cybersouth, 43800, Dengkil, Selangor	+60129899070
 Bukit changgang Banting	20690	51364	64	70	0	Banting	+60172572756
 Bulan Bintang Sepang	65274	59729	25	70	1	No 26, Ground Floor, Jalan Saujana KLIA 1/B, Dengkil, 43900	+60138961957
-Changgang Hill Village	23779	47437	80	70	1	Jalan Intan Kanan, Banting, 42700	+60193415341
+Changgang Hill Village	23779	47437	80	0	0	Jalan Intan Kanan, Banting, 42700	+60193415341
 Dewan Badminton	54289	7857	129	70	0	Presint 5R6, Putrajaya	
 Helena Trap Saloon and Beauty	55779	26149	224	70	1	12A, Jalan Deluxe 2, Dengkil, 43800	+60166949788
 KWM Industries	29696	28439	86	70	1	lot 13789, Jalan selangor dredging, Dengkil, 43800	+60122075236
@@ -736,10 +736,10 @@ Lesong Mart SKLIA	64899	59691	13	70	1	12 Jalan Saujana KLIA 1/B, Dengkil, 43900	
 RK Car wash	54812	26369	274	70	0	Sekolah Kebangsaan Dengkil, SP 99, Jalan Kajang- Dengkil, 43800	
 Rahimah Seafood	24788	56490	95	70	0	Banting	+60331494397
 SK Cyberjaya	64204	25996	63	70	1	Cyberjaya	
-SaLon Rambut & Spa MusLimah	22977	48585	224	70	1	1 Jalan Banting, 42700	
+SaLon Rambut & Spa MusLimah	22977	48585	224	70	0	1 Jalan Banting, 42700	
 Surau Al-Ehsaniah	21902	60487	98	70	0	Jalan Emas Kanan, Banting, 42700	
 Surau Taman Gemilang, Dengkil	53759	24487	90	70	1	3 Jalan Aman, Dengkil, 43800	
-TNT Engineering & Trading Sdn Bhd-sepang	65291	56660	6	70	0	12 Jalan WB 1, Dengkil, 43900	+60102388415
+TNT Engineering & Trading Sdn Bhd-sepang	65291	56660	6	0	0	12 Jalan WB 1, Dengkil, 43900	+60102388415
 Taman Seri Maju	31329	40967	64	70	0	Banting	
 Tanah Perkuburan Islam Dengkil	50210	32503	307	70	0	KM 1, B18, Dengkil, 43800	
 Ashaari AUTO Garage	36164	36874	150	69	0	23 Jalan Ambar 1, Dengkil, 43800	+60132117143
@@ -809,7 +809,7 @@ Kg Tok Aminuddin	46199	8190	64	64	0	Putrajaya
 Masjid Dengkil	45840	10866	36	64	0	Dengkil, 43800	
 Pangsapuri Idaman Melur	40152	23724	6	64	0	CyberSouth 10 Dengkil, 43800	+60378745888
 Pusat Pemulihan Penagihan Narkotik Puspenn	56353	56254	133	64	0	Pusat Pemulihan Penagihan Narkotik (PUSPEN) (Vokasional) Sepang, Jalan Warisan Indah 8/6, 43900	+60387060195
-SaLon Rambut & Spa MusLimah	20889	51398	224	64	0	1 Jalan Banting, 42700	
+SaLon Rambut & Spa MusLimah	20889	51398	224	0	0	1 Jalan Banting, 42700	
 Tokjed Outlet Shop	44316	364	289	64	0	No 9,KM9,Cybersouth, Cyberjaya, 43800	+60139437300
 Akademi Memandu Gemilang Sdn Bhd	56405	31485	45	63	0	7a Jalan Bintang Mas, Dengkil, 43800	+60162266493
 Bake @ Polymart	55483	26168	68	63	0	1 Jalan Deluxe, Dengkil, 43800	
@@ -846,10 +846,10 @@ Kopi Sebelum Kerja	44174	890	10	61	0	PPAM Larai, Jalan Kajangan P6, Presint 6, P
 MINI Bazaar TSC2	22595	52628	2	61	0	13 Jalan Berlian Kiri, Banting, 42700	+60193509745
 Masjid Raudhatul Jannah	56661	26020	18	61	0	Kampung Sungai Buloh, Selangor, Dengkil, 43800	+60388864275
 Pro Olia Wellness	10820	51308	281	61	0	Tingkat bawah, No. 15, Jalan SD 1 1/1 Taman Seri Dagang, Banting, 42700	+60175678600
-Taman Timah, Dengkil Sepang	54659	29623	64	61	0	Pekan Dengkil, 43800	
+Taman Timah, Dengkil Sepang	54659	29623	64	0	0	Pekan Dengkil, 43800	
 Taska Warisanku	65377	55835	106	61	0	41, Jalan Warisan Indah 8/2, Dengkil, 43900	+60134118629
 Paladok Garage & Cafe	14108	63728	28	60	0	20 Jalan SD1 5/56, Banting, 42700	+60194108735
-Pengarah BPOPA Jabatan Akauntan Negara Malaysia	57104	1189	133	60	0	Persiaran Perdana, Putrajaya, 62594	+60388821000
+Pengarah BPOPA Jabatan Akauntan Negara Malaysia	57104	1189	133	0	0	Persiaran Perdana, Putrajaya, 62594	+60388821000
 Rubber Stamp Segera	56063	25932	45	60	0	NO 32, Jalan Deluxe 2, Dengkil, 43800	+60172559360
 Ikhsham Sdn Bhd	55444	26259	715	59	0	5 Jalan Deluxe 1, Dengkil, 43800	
 MZ Cool Tinted Shop HQ	46972	14060	157	59	0	69 Jalan Cyber Valley 1B/3, Dengkil, 43800	+60123323377
@@ -885,7 +885,7 @@ Wendy Hair and Beauty Studio	55494	26530	111	57	0	No3A, 3, Jalan Deluxe, Dengkil
 Bahulu Panas Ros & Kuih Bakar	56581	25666	68	56	0	No 3B, Gerai Plb, Dengkil	+60197652203
 Coffee Village	62885	6564	10	56	0	Exit  Persiaran Selatan, Putrajaya, 43000	+601138702744
 D'Emas Tailor	55159	23819	337	56	0	7, Jalan Aman 7, Dengkil, 43800	+601115812150
-Ikhsham Sdn Bhd	53879	20720	715	56	0	5 Jalan Deluxe 1, Dengkil, 43800	
+Ikhsham Sdn Bhd	53879	20720	715	0	0	5 Jalan Deluxe 1, Dengkil, 43800	
 Kereta sewa murah	47286	14314	107	56	0	28 Jalan Cyber Valley, Dengkil, 43800	+60173809115
 LIM Sports	58971	32248	6	56	0	80 Jalan Kajang-Dengkil, 43800	+60182385455
 Nilai, BBST, KLIA	54419	23116	243	56	0	4 Jalan Mawar, Dengkil, 43800	+60122601422
@@ -903,7 +903,7 @@ IKEA Personal Shopper Sepang Nilai KLIA	64330	59743	86	55	0	62A Jalan Saujana KL
 Kak Gee Tailor	26100	44470	6	55	0	Batu 35½ Boundry, Lot 6223, Jalan Muis, Banting, 42700	+601110825643
 Kantin SMK dengkil	53572	25104	211	0	0	Dengkil	
 Onexox Teamtitan Putrajaya	45254	2624	156	55	0	BLOK E T08-U09, NO 2 JLN 5/7 APARTMENT PARCEL5R3 PRISENT 5, Putrajaya, 62200	+60149303975
-Pes Nasi Arab Yemeni Mendhi	57486	4799	13	55	0	PRESINT 8, Putrajaya, 62250	+60175984789
+Pes Nasi Arab Yemeni Mendhi	57486	4799	13	0	0	PRESINT 8, Putrajaya, 62250	+60175984789
 Sayang Express Catering	60990	40804	291	55	0	13 Jalan Cipta Serenia 1, Dengkil, 43900	+60182760331
 UPR Bandar Industrial ZONE	19137	58676	77	55	0	Lot 15965, Jalan Pusara, Banting, 42700	+60189691051
 Al Quran Maghfirah	53913	23893	188	54	0	No 7-1, Jalan Putra 2, Taman Putra, Dengkil, 43000	+60192254633

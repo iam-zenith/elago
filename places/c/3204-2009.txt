@@ -49,8 +49,8 @@ Pusat Latihan Asnaf Selangor (Plas)	52110	20953	98	92	0	Jalan Batang Kali, Ulu Y
 Tadika Al Kauthar Eduqids Gapimas Serendah	18540	2343	106	92	1	49-1 & 49-2, jalan gapimas 1, Ulu Yam, 48200	+601164474933
 Taman Serendah Utama	11019	41813	27	92	1	Jalan Matahari, Serendah, 48200	
 Gurdwara Nanaksar Serendah	3800	44161	456	91	1	1, Lrg Kampung Dato Harun, Serendah, 48200	+60183566497
-Hayyan Mart Serendah	3179	44087	135	91	1	2 Lorong Kampung Dato' Harun, Serendah, 48200	+60197580565
-Hayyan Mart Serendah	5455	42204	135	91	1	2 Lorong Kampung Dato Harun, Serendah, 48200	+60197580565
+Hayyan Mart Serendah	3179	44087	135	91	0	2 Lorong Kampung Dato' Harun, Serendah, 48200	+60197580565
+Hayyan Mart Serendah	5455	42204	135	0	0	2 Lorong Kampung Dato Harun, Serendah, 48200	+60197580565
 Rimbunan Chalet Ulu Yam Sg Sendat	46444	3881	1	91	1	Hutan Lipur Sungai Sendat Jalan Kampung Gurney, Ulu Yam, 44300	+60126227829
 S4U Wellness Center	27960	1588	45	91	0	5 Jalan Gapi 5A/11, Ulu Yam, 48200	+60163430739
 西香宫	44356	3187	257	91	1	27, Jalan Kelisa 8a, Ulu Yam, 44300	+60123705588
@@ -74,7 +74,7 @@ EON Bank	7993	40335	178	88	1	5;;7, Jalan Chempaka 1, Taman Cempaka, Serendah, 48
 GG Retreat.BTS	26572	44347	375	88	0	Bukit Tasek Serendah, Kampung Orang Asli Serendah, 48200	+601133117455
 Kolam Memancing Ayen Batu 16	21651	16320	299	88	1	Taman Tun Teja, Serendah, 48000	+60122176101
 Rimba Kalong Eco Resort / Umi Rimba Village	56831	9782	180	88	1	Lot 1217, Jalan Kampung Ulu Kalong, Ulu Yam, 44300	+601126152615
-GG Retreat.BTS	30452	46227	375	87	1	Bukit Tasek Serendah, Kampung Orang Asli Serendah, 48200	+601133117455
+GG Retreat.BTS	30452	46227	375	0	0	Bukit Tasek Serendah, Kampung Orang Asli Serendah, 48200	+601133117455
 Kedai Printing Serendah	1775	45280	222	87	1	NO 3A, Kedai MARA, Jalan Besar, Serendah, 48200	+60143205441
 Kg Dato Harun Serendah Rawang	6138	42319	64	87	0	Serendah, 48200	
 Pasti Al Akmal 2	11269	48757	50	87	1	Jalan Anggerik 1d, Serendah, 48200	+60133910788
@@ -82,12 +82,12 @@ Serendah Tom Yam	3891	43111	2	87	0	Highway 1, Serendah	+60126190887
 Antaragapi vape	20212	2584	385	86	1	3 Jalan Gapi 1A, Ulu Yam, 48200	+60126561608
 CMJ Barber Studio	8720	40424	110	86	1	Kedai PLB, No2B, Jalan Dahlia 3, Serendah, 48200	+60108972447
 HD'Anggerik, Serendah	13374	49819	70	86	1	10 Jalan Anggerik 2I, Serendah, 48200	+601157583617
-Kampung Seri Serendah	10336	39375	64	86	0	Kg Seri Serendah, 48200	
+Kampung Seri Serendah	10336	39375	64	0	0	Kg Seri Serendah, 48200	
 Taman Bakawali 2c	0	13237	64	86	0	Serendah	
 The Cuci Place	11059	47864	100	0	0	27 Jalan Anggerik 1, Puchong, 47100	+60139128561
 Warung Jalan Macau 澳门街食阁	3003	43971	44	86	1	:, Jln Hospital, Serendah, 48200	+60182347627
-Bright Stone Serendah Campground - BSSC	27642	43645	375	85	1	https://maps.app.goo.gl/ovimzXyPz7LDDgLN7, Serendah, 48200	+60133387535
-Bright Stone Serendah Campground - BSSC	8186	40354	375	85	1	https://maps.app.goo.gl/ovimzXyPz7LDDgLN7, Serendah, 48200	+60133387535
+Bright Stone Serendah Campground - BSSC	27642	43645	375	85	0	https://maps.app.goo.gl/ovimzXyPz7LDDgLN7, Serendah, 48200	+60133387535
+Bright Stone Serendah Campground - BSSC	8186	40354	375	0	0	https://maps.app.goo.gl/ovimzXyPz7LDDgLN7, Serendah, 48200	+60133387535
 Pejabat Pos Serendah	1763	45367	82	85	1	No. 18, Rumah Kedai Mara, Lot 1-5, Seksyen 14 Bandar, Serendah, 48200	+601300300300
 Perhiasan Angsana Suria	18642	3069	105	85	1	Jalan Gapimas 1, Ulu Yam, 48200	+60132156281
 Athena Care Centre	21100	24594	314	84	1	3A, Jalan Kempas, Serendah, 48200	+60138794006
@@ -146,7 +146,7 @@ Warung Buluh	13237	48328	121	77	0	Tepi Jalan, Serendab, 48200
 陳記88 Tan Kee Food Station	6405	43356	117	77	0	No.50, Jalan Macau, Serendah, 48200	
 Kampung Pasir , Ulu Yam Baru ...	44697	1005	64	76	0	Ulu Yam	
 Long Men Serendah 龍·門·小·店	4170	44280	2	76	1	No.A4 Jalan Tokong, Serendah, 48200	+60146669831
-TGSK Heritage	44395	375	232	76	1	Lot 16839, Kolam Pancing Heritage, Ulu Yam, 44300	
+TGSK Heritage	44395	375	232	0	0	Lot 16839, Kolam Pancing Heritage, Ulu Yam, 44300	
 Alpro Pharmacy Taman Dahlia	9523	40591	188	75	0	Alpro Pharmacy Taman Dahlia, Serendah, 56000	+60192956923
 D'laman Bullah Garden	20628	18382	101	75	0	NO 3B, Jalan Ipoh, Ladang Sungai Gapi, Serendah, 48200	+60134226511
 Serendah Barfi Shop	1905	43797	68	75	0	No. 425, Jalan 1, Serendah	
@@ -164,7 +164,7 @@ Alfaidh Canopy Store	11212	47920	245	73	0	29 Jalan Anggerik 1C, Serendah, 48200
 Baitul Islah Mais & Aadk	26572	44347	307	73	0	Lot PT 20304, Jalan Air Terjun Serendah, 48200	+60193727449
 Femes Tech	20030	2418	380	73	1	12, Jalan Gapi 1a/2, Ulu Yam, 48200	+60182162517
 Golden Furniture Gallery	18466	4609	86	73	1	No 7, jalan gapimas 1 laman gapimas, Ulu Yam, 48200	+601125535827
-O'Brien One Utama	10268	49320	28	73	0	1 Utama, 1 Lebuh Bandar Utama, Petaling Jaya, 47800	
+O'Brien One Utama	10268	49320	28	0	0	1 Utama, 1 Lebuh Bandar Utama, Petaling Jaya, 47800	
 Restoran Al Bismi Maju	8072	39738	16	73	0	3 1, Serendah, 48200	
 Desa Melor Serendah	20423	48769	64	72	0	Serendah	
 Musolla Al Mustaqim	11559	48051	36	72	1	Jalan Anggerik 1c, Desa Anggerik, 48200 SERENDAH FS, 43300	+60123733886
@@ -239,7 +239,7 @@ keluargacamillabakawali	19159	24733	232	56	0	2c Jalan Kekwa 6, Serendah, 48200	+
 Cendol Cafe2	18528	4345	2	55	0	1 Jalan Ara 2, Batang Kali, 44300	+601153370654
 Kedai Buku SUSB	19854	1453	194	55	0	44, Jalan Gapi 1a/2, Ulu Yam, 48200	+60162970008
 Kek Lapis Anggun	32534	1932	68	55	0	No.3, Jln Gapi 5B/4, Ulu Yam, 48200	+60143888812
-Kyoko unisex salon	4442	50949	224	55	0	wisma low kang, jalan besar serendah, serendah selangor., Rawang, 48200	+60192635245
+Kyoko unisex salon	4442	50949	224	0	0	wisma low kang, jalan besar serendah, serendah selangor., Rawang, 48200	+60192635245
 Little Caliph-Tadika Husna Ilmiah Antara Gapi	31379	1622	287	55	0	35 Jalan Gapi 5B, Ulu Yam, 48200	+60172830221
 Pusat Pemulihan Dalam Komuniti (Pdk) Sg Choh	8658	40372	98	55	0	PT 192, KG DAMAI TAMBAHAN (KG BARU), Serendah, 48200	+60360811108
 Rivage Malaysia	21373	22763	96	55	0	Cuci Express PJ New Town, 1 Jalan Yong Shook Lin, Petaling Jaya, 46200	+60122395118
@@ -255,5 +255,5 @@ Triple F Motorsport	16611	49302	150	52	0	41, Jalan Melor 2, Serendah, 48200	+601
 Penta Industries Sdn Bhd	9869	44012	135	51	0	22a Jalan Angsana 2, Serendah, 48200	+60193308066
 Masjid Serenti Serendah	21197	49413	36	0	0	Serendah	
 Sekolah Islam Integrasi Temanku	31994	2402	102	50	0	Serendah, 2d Jalan Melati, 48200	+60193115980
-Sekolah Islam Integrasi Temanku	8004	39630	102	50	0	Serendah, 2d Jalan Melati, 48200	+60193115980
+Sekolah Islam Integrasi Temanku	8004	39630	102	0	0	Serendah, 2d Jalan Melati, 48200	+60193115980
 Kompleks Sukan dan Komuniti Serendah	1408	45283	42	40	0	Serendah, 48200	

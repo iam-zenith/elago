@@ -103,7 +103,7 @@ Hokkien Mee 福建面	60114	36206	399	97	1	1278 Jalan Paya Terubung, Air Hitam, 
 Jzcuts Hair Salon	64267	38805	111	97	1	59B, Lintang Angsana, Air Hitam, 11500	+60165035086
 Kuan Yin Statue & Octagonal Pavilion	57816	32013	257	97	1	Jalan Balik Pulau, Air Hitam	+6048286863
 L&D Betta Farm	60996	27991	390	97	1	704c, Jln Lintang, Air Hitam, 11500	+60164898229
-Lean Fah Thong Temple (蓮花洞廟) Thai Seong Loh Kwan (太上老君)	52508	27400	257	97	1	Lot 815 Jalan Balik Pulau, Air Hitam	
+Lean Fah Thong Temple (蓮花洞廟) Thai Seong Loh Kwan (太上老君)	52508	27400	257	97	0	Lot 815 Jalan Balik Pulau, Air Hitam	
 Marrybrown	61212	24597	32	97	0	Lower Station, Penang Hill, Ayer Itam, Air Hitam, 11500	+6048270299
 Masjid An-nur Titi Teras	20272	63614	36	97	0	Jalan Titi Teras, Balik Pulau, 11000	+60167916524
 Masjid Permatang Pasir Balik Pulau	13909	51898	36	97	1	Jalan Tok Wan Don, Kampung Permatang Pasir, Balik Pulau, 11000	
@@ -148,8 +148,8 @@ Penang Air Itam Laksa	61741	29666	74	96	1	Jalan Pasar, Air Hitam, 11500	+6012500
 SJK Kong Min 2 公民二校	60740	34586	40	96	1	Jalan Paya Terubong, Air Hitam, 11060	+6048283469
 Sekolah Jenis Kebangsaan Kong Min Pusat	65148	26889	40	96	0	39 Jalan Air Hitam, 11500	+6048283253
 TM Bukit Penara Transmission Station	48782	46070	263	96	1	Bukit Penara Forest Reserve	
-The Farm	2093	14865	454	96	1	460 Jalan Pantai Acheh, Balik Pulau, 11010	+60122281827
-垄沙花园停车场	61314	53068	24	96	1	Tingkat Paya Terubong 2, Taman Terubong Indah, 11500 Ayer Itam, 槟城	
+The Farm	2093	14865	454	96	0	460 Jalan Pantai Acheh, Balik Pulau, 11010	+60122281827
+垄沙花园停车场	61314	53068	24	0	0	Tingkat Paya Terubong 2, Taman Terubong Indah, 11500 Ayer Itam, 槟城	
 山頂地母廟 Temple	62873	26806	257	96	1	Jalan Balik Pulau, Air Hitam	
 蓮華洞太上老君 Lean Wah Thong	61496	28636	90	96	1	26 Jalan Balik Pulau, Air Hitam, 11500	
 裕民茶餐室	61786	29548	10	96	1	616 Jalan Paya Terubong, Air Hitam	
@@ -179,7 +179,7 @@ Sky Eye Optic	59613	54131	258	95	1	Terubong Avenue, 1-G, 28, Tingkat Paya Terubo
 Swens Homemade Cake	64301	27619	68	95	1	60T, Jalan Matang Kucing, Air Hitam, 11500	+60124262298
 Tadika Arena Ceria	63425	36791	106	95	1	3A, Jalan Zoo, Pulau Pinang, Bandar Baru Ayer Itam, 11500 Bandar Baru Ayer Itam, Air Hitam	+601154132508
 The Coffee Bean & Tea Leaf	16156	52589	10	95	0	Ground Floor, 142A, Jln Sungai Air Putih, Balik Pulau, 11000	+6048669115
-The Farm	1473	18085	454	95	1	460 Jalan Pantai Acheh, Balik Pulau, 11010	+60122281827
+The Farm	1473	18085	454	0	0	460 Jalan Pantai Acheh, Balik Pulau, 11010	+60122281827
 Yin Oi Tong Co. Sdn. Bhd.	58652	40388	188	95	1	1239-J, Jln Paya Terubung, Air Hitam, 11060	+6048272722
 Yohun Hot Bread and Cake House	64654	39354	68	95	1	29-A, Lintang Angsana, Air Hitam, 11500	+6048261273
 Yu Feng Zhi Fu Cai Bo Xing Jun Miao	59021	33755	257	95	1	Air Hitam, 11060	+6048287092
@@ -232,7 +232,7 @@ Penang Sai Home	16372	51114	90	93	1	1 Jalan Sungai Air Putih 1/1, Balik Pulau, 1
 SJKC Kong Min Cawangan Satu	59789	29907	427	93	0	611-C, Jln Balik Pulau, Air Hitam, 11500	+6048281280
 Saanen Dairy Goat Farm	9204	26643	515	93	1	298 Mukim 1 Sungai Pinang, Balik Pulau, 11010	+60195163017
 Secret Helmiena	63391	35818	13	93	1	2 Lebuh Paya Terubong, Air Hitam, 11500	+60164567902
-Secret Helmiena	59670	55278	13	93	0	2 Lebuh Paya Terubong, Air Hitam, 11500	+60164567902
+Secret Helmiena	59670	55278	13	0	0	2 Lebuh Paya Terubong, Air Hitam, 11500	+60164567902
 Taman Lone Pine Ayer Itam	60370	40892	64	93	0	23/21 Lebuhraya Thean Teik Taman Lone Pine 11500 Ayer Itam Pulau Pinang, Air Hitam	
 Tamjai Thai Food	63811	25655	3	93	0	460, Jalan Bukit Bendera, Air Hitam, 11500	+60174720308
 Union Dental Surgery	15809	52848	35	93	1	No.126, Jln Sungai Air Putih, Balik Pulau, 11000	+60103900191
@@ -254,8 +254,8 @@ Loong Kee	61212	29665	186	92	1	15 Jalan Pasar, Air Hitam, 11500	+6048273910
 Nasi Kandar Kampong Pisang	62861	31185	16	92	1	Jln Kampung Pisang, Air Hitam, 11500	+60164565316
 On The Bridge	61616	30722	10	92	1	Jalan Paya Terubong, Air Hitam	+60125468886
 Perbadanan Bukit Bendera Pulau Pinang	55620	12553	6	92	0	Jalan Stesen, Bukit Bendera	+6048288880
-Pod290AirPutih	11286	62990	286	92	1	290 Mukim E Air Putih Balik Pulau, 11000	+60175056117
-Pod290AirPutih	16469	59849	286	92	1	290 Mukim E Air Putih Balik Pulau, 11000	+60175056117
+Pod290AirPutih	11286	62990	286	92	0	290 Mukim E Air Putih Balik Pulau, 11000	+60175056117
+Pod290AirPutih	16469	59849	286	0	0	290 Mukim E Air Putih Balik Pulau, 11000	+60175056117
 Restoran 1688	60563	36134	2	92	1	Malaysia, Lintang Paya Terubong 1, Air Hitam, 11500	+60164474167
 Restoran Farhah Maju	64927	39219	60	92	1	34 A, Lintang Angsana, Air Hitam, 11500	+6048244072
 Surau Perumahan Polis Lone Pine	61997	40733	36	92	1	Jalan Bukit Kukus, Air Hitam, 11500	
@@ -288,7 +288,7 @@ Sunshine Retail Penang	61889	30178	135	91	1	608 M & N Jalan Paya Terubong, Air H
 TF Value-Mart Sdn.Bhd	20212	52460	13	91	1	145 Jalan Sungai Air Putih, Balik Pulau, 11000	+60356134888
 Tinted Master	13750	33617	6	91	0	No 11, Lorong Desa Pinang 4, Balik Pulau, 11010	+601156581659
 Yee Choon Seafood	17772	58222	44	91	1	80, Jalan Air Puteh, Balik Pulau, 11000	+6048666224
-Zam Garage Motorsport	14870	58362	150	91	1	692 Mukim 6 Kampung Paya, Balik Pulau, 11000	+60175438692
+Zam Garage Motorsport	14870	58362	150	91	0	692 Mukim 6 Kampung Paya, Balik Pulau, 11000	+60175438692
 Zen Garden 55 禅意小院55	14916	29854	101	0	0	55 Persiaran Mahsuri 1, Bayan Lepas, 11950	
 balai polis sg pinang	11531	35725	48	91	1	Balik Pulau	+6048908331
 myNEWS	64790	39054	31	91	1	NO.42A (GF, Lintang Angsana, Air Hitam, 11500	+6048244952
@@ -313,7 +313,7 @@ Medan Selera Titi Teras	20930	60595	2	90	0	Jalan Air Putih, Titi Teras, Air Puti
 Penang Hill Lodge	62589	28063	1	90	1	554-L, Jalan Air Itam, Penang, Air Hitam, 11060	+60174986112
 Pusat Servis Kereta Uni Tone Auto Services	59443	37351	150	90	1	1273-B Jalan Paya Terubong 11060 ,Pulau Pinang, Air Hitam	+60146012694
 Romeo's Studio Barbershop	65291	39131	110	90	1	29A, Medan Angsana, Air Hitam, 11500	+60172595484
-SK Sungai Pinang, Balik Pulau, Pulau Pinang	13158	32131	50	90	1	Sungai Pinang, Balik Pulau, 11010	+6048662307
+SK Sungai Pinang, Balik Pulau, Pulau Pinang	13158	32131	50	0	0	Sungai Pinang, Balik Pulau, 11010	+6048662307
 Senyuman Daun Cafe	65377	31746	517	90	1	187-D, Jalan Zoo, Air Hitam, 11500	+601120777196
 Street Western GRILL	14233	46135	32	90	1	No 352 mk c permatang pasir bandar baru air putih balik pulau, 11010	+601116548006
 Tadika Sarjana Jaya	61383	38260	106	90	1	1, Lintang Paya Terubong 4, Air Hitam, 11060	+60103875757
@@ -328,17 +328,17 @@ Bjl Restaurant	61821	34701	2	89	1	Lorong Paya Terubong, Air Hitam, 11060	+601642
 Boss Reserve Barber Shop	65052	37149	110	89	1	MY Pulau Pinang Bandar Baru Air Itam, 11B, Lbh Thean Teik, Air Hitam, 11500	+60164424524
 Eye To Eye Optometry	64506	31877	258	89	1	6G-1-9(a), All Season Place, Lebuhraya Thean Teik, Bandar Baru, Air Hitam, 11500	+6042933360
 Eyedear Photography	60569	35444	45	89	1	1228G-1, Desa Permata, Jln Paya Terubung, Air Hitam, 11060	+60164148224
-Fu Coffee cafe	65501	37302	2	89	1	16D Thean Tek Highway, Air Hitam, 11500	+60164811048
+Fu Coffee cafe	65501	37302	2	89	0	16D Thean Tek Highway, Air Hitam, 11500	+60164811048
 Greendale Orchard Durian Farm	16338	27946	55	89	1	lot 897, Mukim 2, Jalan Sungai Pinang, Balik Pulau, 11010	+60124306732
 Hey Broger	60609	29338	32	89	1	609K, Jln Balik Pulau, Air Hitam, 11500	+60164358220
 Khun Poh 1818 Durian Hill	16310	27424	116	89	1	Balik Pulau	+60192234326
 Kuta Bali 古方秘制黄金琵琶鸭	60455	37385	135	89	0	19 Lintang Paya Terubung 3, Air Hitam, 11500	
-Master of Architecture - Universiti Sains Malaysia	54778	12571	56	89	0	41 Jalan Penang, George Town, 10200	
+Master of Architecture - Universiti Sains Malaysia	54778	12571	56	0	0	41 Jalan Penang, George Town, 10200	
 Pusat Falak Sheikh Tahir	927	22263	518	89	0	Pusat Falak Sheikh Tahir\n, Balik Pulau, 11000	+6048664836
 Rokkumalai Sri Muniswarar Bathrakaliamman Temple	62093	51523	264	89	1	15 Tingkat Paya Terubong 3, 11500	+60124772166
 SC Body Kit	61422	31907	87	89	1	88- E, Jln Paya Terubung, Air Hitam, 11500	+60125923552
 Sweet Harmony Music Centre	61701	38694	266	89	1	Jln Tun Mohd Salleh Ismail, Air Hitam, 11500	+60124745136
-Timbul Homestay Balik Pulau	13709	53464	519	89	0	Permatang Timbul, Balik Pulau, 11000	+60135000864
+Timbul Homestay Balik Pulau	13709	53464	519	0	0	Permatang Timbul, Balik Pulau, 11000	+60135000864
 升旗山	54869	12314	7	89	0	Jalan Bukit Bendera, 11300	+6048288880
 新东海岸香辣炒饭	60950	34690	74	89	1	1250 Jalan Paya Terubung, Air Hitam, 11500	
 槟城垄尾金泰佛牌行(总行)	60046	50889	90	89	1	2 Lebuh Paya Terubong, Air Hitam, 11500	+601143913328
@@ -366,7 +366,7 @@ Pearl Desa Permata	62361	36438	80	88	1	2B Lebuh Paya Terubong, Air Hitam, 11500
 SHM Hardware	62270	28186	71	88	1	601-L, Jalan Air Itam, Air Hitam, 11500	+60164493217
 SK Beauty and Nail Dress	65268	37643	214	88	0	16J, Lebuahraya Thean Tek(2nd Floor Ayer Itam, Air Hitam, 11500	+60164259878
 Sian Chye Tong Penang	64711	24375	257	88	1	Air Hitam	+6048283296
-Swans Mobile	51780	55127	53	88	0	A2-11,Level 2,Komtar, George Town, 10000	+60164102241
+Swans Mobile	51780	55127	53	0	0	A2-11,Level 2,Komtar, George Town, 10000	+60164102241
 Thai Seong Low Koon Temple	60797	27395	90	88	1	P13, Pekan Ayer Itam, Air Itam, Penang, Air Hitam, 11500	
 Titi Kerawang Stall	17641	24742	135	88	1	Jalan Teluk Bahang, 11000	+60195426522
 天公堂廣清精舍	60672	31520	90	88	1	138 Lorong Rambutan 3, Air Hitam, 11500	+601113192031
@@ -390,7 +390,7 @@ Sekolah Agama Rakyat Darul Iman	61013	38749	52	87	0	Berek Polis Farlim Fasa 2, J
 Sky Walk Bukit Bendera	55421	12865	6	87	0	Bukit Bendera	
 Taycon Motor	59346	46725	268	87	1	1043D, Jln Paya Terubung, Air Hitam, 11500	+6048286181
 Teoh Hin Mini Market潮兴迷你市场	59220	47070	13	87	0	JALAN PAYA TERUBONG, George Town, 11600	+6048289172
-Titi Kerawang Waterfall	11850	33756	141	87	1	Jalan Teluk Bahang, 11000	+6042620202
+Titi Kerawang Waterfall	11850	33756	141	87	0	Jalan Teluk Bahang, 11000	+6042620202
 Tophill Automotive Service Centre	63482	27241	150	87	1	536 MK 16, Air Hitam, 11500	+60194001323
 UNCLE ROY'S Western FOOD	64517	38635	364	87	1	72 Medan Angsana, Air Hitam, 11500	+60108888699
 WK Glass & Aluminium Enterprise	64256	31770	522	87	1	123, Jln Kampung Pisang, Air Hitam, 11500	+6048260785
@@ -401,23 +401,23 @@ WK Glass & Aluminium Enterprise	64256	31770	522	87	1	123, Jln Kampung Pisang, Ai
 Abu misyary burger	62048	31336	147	86	1	122h, Jln Kampung Pisang, Air Hitam, 11500	+60146798489
 Christ Church Penang (Anglican)	64187	26974	145	86	1	531, MK, 16, Jalan Air Itam, Air Hitam, 11500	+6048286497
 Gold Hill Complex Paya Terubong	60131	50843	72	86	1	1 Lebuh Paya Terubong 3, Air Hitam, 11060	
-Lean Fah Thong Temple (蓮花洞廟) Thai Seong Loh Kwan (太上老君)	61121	25052	257	86	1	Lot 815 Jalan Balik Pulau, Air Hitam	
+Lean Fah Thong Temple (蓮花洞廟) Thai Seong Loh Kwan (太上老君)	61121	25052	257	0	0	Lot 815 Jalan Balik Pulau, Air Hitam	
 Mak Ngah Gulai Warisan, Balik Pulau	34639	60736	16	86	0	Jalan S,Nipah, Balik Pulau, 11000	+60125455521
 Middle Station at Penang Hill	58811	19094	446	86	0	Air Hitam	
 Moon Star Healthy Station	60541	35758	523	86	1	2nd Floor, 1228p, Jln Paya Terubung, Air Hitam, 11060	+60164698273
 Nasi Dalca Cik Ann Padu	13363	42184	2	86	1	586 mukim 3 Sungai rusa Balik pulau, 11010	+60175758544
-Nasi Lemak HOT	11417	35803	44	86	1	63 Jalan Sungai Rusa, Balik Pulau, 11010	+60164017234
-Nasi Lemak HOT	12447	39803	44	86	1	63 Jalan Sungai Rusa, Balik Pulau, 11010	+60164017234
+Nasi Lemak HOT	11417	35803	44	86	0	63 Jalan Sungai Rusa, Balik Pulau, 11010	+60164017234
+Nasi Lemak HOT	12447	39803	44	0	0	63 Jalan Sungai Rusa, Balik Pulau, 11010	+60164017234
 Nazrich Furniture	15604	56594	6	86	0	Pusat Inkubator Kraf, Kraftangan Cawangan Balik Pulau. Mk3 Jalan Sungai Rusa, Balik Pulau .Pulau pinang., 11000	+60148887972
 Pak Lang Nasi Ayam	31704	64534	152	86	0	Pak Lang Nasi Ayam, Kompleks Pasar Awam Balik Pulau, 11000	+60174750096
-Pak Lang Nasi Ayam	16474	53074	152	86	0	Pak Lang Nasi Ayam, Kompleks Pasar Awam Balik Pulau, 11000	+60174750096
+Pak Lang Nasi Ayam	16474	53074	152	0	0	Pak Lang Nasi Ayam, Kompleks Pasar Awam Balik Pulau, 11000	+60174750096
 Pasar Raya Borong AA Teguh Balik Pulau	15735	55693	55	86	1	11 Lorong Permatang Pasir 1, Balik Pulau, 11000	+60164402037
 Pod Cartel 88	18477	50985	286	86	0	290 Mukim E Air Putih, Balik Pulau, 11000	+601161173536
-Pod Cartel 88	16355	59832	286	86	1	290 Mukim E Air Putih, Balik Pulau, 11000	+601161173536
+Pod Cartel 88	16355	59832	286	0	0	290 Mukim E Air Putih, Balik Pulau, 11000	+601161173536
 Sītavana Vihāra 悉达林	48417	24252	257	86	1	George Town, 11300	+601159952346
 Tahfiz Mutmainnah	59516	55204	51	86	0	Lot 107 & 108 Kg Baru Permatang Berangan, Paya Terubong, 08000	+6044338050
 Taman Bukit Bender Flat 420	62463	25196	64	86	0	Blok 420, Jalan Bukit Bendera, Air Hitam, 11500	+6048288880
-Titi Kerawang Waterfall	17999	28456	141	86	1	Jalan Teluk Bahang, 11000	+6042620202
+Titi Kerawang Waterfall	17999	28456	141	0	0	Jalan Teluk Bahang, 11000	+6042620202
 Ucan Helmet Penang	32341	64832	135	86	1	No 111C-2 Bawah, Jalan Bukit Penara, Balik Pulau, 11000	+601111293739
 忠应慈济宫	63545	24898	145	86	1	375a, Jalan Taman Cantik, Air Hitam, 11500	
 槟城富贵山庄	33820	61410	483	86	0	Jalan Balik Pulau, Air Hitam, 11500	+60124286732
@@ -476,7 +476,7 @@ Kuta Bali Cafe	60455	37386	10	83	0	19 Lintang Paya Terubung 3, Air Hitam, 11500	
 Metro Lifetime Sdn. Bhd.	64284	31778	150	83	1	123-X, Jln Kampung Pisang, Air Hitam, 11500	+60124923606
 Mon Beauty House	64779	38363	23	83	1	71B, Medan Angsana, Air Hitam, 11500	+60183804861
 Nibbinda Forest Monastery	38980	63075	90	83	1	Mukim 5, Tempat Bukit Balik Pulau, 11000	
-Nissan Showroom And Service Centre Bayan Lepas.Bayan Baru	56968	42185	243	83	1	196.Blok G. Jalan Sultan Azian Shah. Sungai Tiram, Bayan Lepas, 11900	+60124821222
+Nissan Showroom And Service Centre Bayan Lepas.Bayan Baru	56968	42185	243	83	0	196.Blok G. Jalan Sultan Azian Shah. Sungai Tiram, Bayan Lepas, 11900	+60124821222
 SMK Georgetown Pulau Pinang	58731	55167	50	83	1	Bayan Lepas	+6048284884
 Samye Buddhist (Sangpo Buddhist society)-Penang	59938	45061	257	83	0	2A, Lebuh Rambai 11, Air Hitam, 11060	
 Taman Mini Balik Pulau	20508	63875	109	83	1	Jalan Tun Sardon, Balik Pulau, 11000	+60174653262
@@ -486,7 +486,7 @@ Coway Ayer Hitam - Agent Fira	61246	29614	12	0	0	RHB Bank, 15 Jalan Pasar, Air H
 Eco Terraces Management	58561	52250	6	82	0	1088-01-01, Eco Terraces, Jln Paya Terubung, Paya Terubong, 11060	+60124339255
 Hair Season Salon	61109	38500	111	82	1	4 Solok Paya Terubong 8, Air Hitam, 11060	+60146123966
 I-Sports Wear	64688	39364	372	82	1	31A & B, Lintang Angsana, Air Hitam, 11500	+60122189801
-Island Dental Surgery	32415	64662	35	82	1	12 Lilitan Bukit Penara, Balik Pulau, 11000	+6048669006
+Island Dental Surgery	32415	64662	35	0	0	12 Lilitan Bukit Penara, Balik Pulau, 11000	+6048669006
 Kong Long Char Koay Teow	60774	29343	74	82	1	617H Jalan Balik Pulau Ayer Itam, George Town, Malaysia Ayer Itam, Air Hitam, 11500	+601130978140
 Kuarters Polis Fasa 2 Ayer Itam	61126	39009	80	82	0	9, Jln Tun Mohd Salleh Ismail, Air Hitam, 11500	
 Nature Lodge at Penang Hill	51165	18645	375	82	1	33 Jalan Tunku Yahya Petra, 11300	+6048299500
@@ -513,8 +513,8 @@ In Effect Saloon and Beauty	59955	45299	224	81	1	17, Lebuh Rambai 11, Air Hitam,
 International Hair Saloon	62452	28075	111	81	1	MK 16, 601A, Jalan Air Itam, Air Hitam, 11500	+60174047815
 Penang Hill Apom Telur	65257	26647	28	81	1	Jalan Hill Railway, Air Hitam, 11500	+60164324561
 Phia Cafe	11986	59833	2	81	1	487, Jalan Baru, Balik Pulau, 11000	+60142585221
-Po Lin Buddhist Temple 寶蓮佛堂	65342	36144	257	81	1	Desa Baiduri, Air Hitam, 11500	+60164961323
-Po Lin Buddhist Temple 寶蓮佛堂	62389	42693	257	81	1	Desa Baiduri, Air Hitam, 11500	+60164961323
+Po Lin Buddhist Temple 寶蓮佛堂	65342	36144	257	81	0	Desa Baiduri, Air Hitam, 11500	+60164961323
+Po Lin Buddhist Temple 寶蓮佛堂	62389	42693	257	0	0	Desa Baiduri, Air Hitam, 11500	+60164961323
 Pusat Sebaran Maklumat Nasional - NADI Sungai Pinang	11855	31264	98	81	1	Dewan KRT Sungai Pinang, Balik Pulau, 11010	+60192824235
 Restoran Thuan Yuan	60831	35111	2	81	1	1228-D, 1228-D, Jln Paya Terubung, Air Hitam, 11060	+60164742326
 Sri Vallampuri Vinayagar Porrveeran Karumariamman Temple	57799	56324	264	81	1	Green Garden, Jln Paya Terubung, Paya Terubong, 11060	+60193221197
@@ -532,7 +532,7 @@ Kek Lok Si Temple Tortoise Pond	58817	30701	347	80	0	Jalan Balik Pulau, Air Hita
 Klinik Desa Thean Teik	64030	36134	34	80	0	11500 Ayer Itam, Pulau Pinang, Air Hitam	+6045884348
 Majestic Height Block 3	59232	59454	6	80	0	Tingkat Paya Terubong 5, 11800	+6048291557
 McCafé	60808	40101	10	80	0	Caltex Farlim Petrol station, Lot No.9435, Mukim 13, North East District, 11900, Pulau Pinang, Malaysia	
-Modern 88 Furniture House	59813	42244	86	80	1	1252-C, Air Hitam, 11060	+60165674700
+Modern 88 Furniture House	59813	42244	86	80	0	1252-C, Air Hitam, 11060	+60165674700
 Neptune Mobile Teleshop	59374	46255	53	80	1	1043-J, Jln Paya Terubung, Air Hitam, 11060	+60164450558
 PIZZA HUT DELIVERY BALIK PULAU	15752	53154	47	80	0	No. 20, Jalan Sungai Rusa, 11000 Balik Pulau, Pulau Pinang	
 Pasar Malam Sungai Pinang	11588	35617	196	80	1	Balik Pulau, 11000	
@@ -805,13 +805,13 @@ Bukit Bendera Cable Car	61030	24539	129	76	0	Jalan Air Hitam
 Celop Tepung Tok'ti Balik Pulau	11634	35651	74	76	1	warung jalan besar, Padang Besar, 11000	+60175741799
 DD Personal Trainer Studio Gym Fitness Centre	59681	44199	534	76	1	3rd Floor, Pine Valley Business Centre 1075, Jln Paya Terubung, Air Hitam, 11060	+60124995187
 Desa Permata,paya Terubong	60905	35721	64	76	0	Air Hitam	
-Dewan Yayasan Lestari, Jalan Bharu	12356	64836	127	76	0	Jalan Bharu, Balik Pulau, 11000	
+Dewan Yayasan Lestari, Jalan Bharu	12356	64836	127	0	0	Jalan Bharu, Balik Pulau, 11000	
 Econsave @ Ayer Hitam	63197	38088	13	76	1	Blok 28, Leburaya Thean Teik, Air Hitam	+60331658301
 Gerai Roti Canai Abah	14233	47554	2	76	0	Pusat Inkubator Kraf, Jalan Sungai Rusa, Balik Pulau, 11000	+60189475083
 Gina Art Studio	64500	38617	535	76	1	68c, Lintang Angsana, Air Hitam, 11500	+60164771280
 Loh Duck Koay Chap	61690	30572	74	76	0	612-U, Jln Paya Terubung, Air Hitam, 11500	
 Madrasah Miftahul Irfan Balik Pulau - MMI	19540	50789	56	76	1	Madrasah Miftahul Irfan No 247 Lot 267 Mukim 3 Jalan Sungai Pinang, Sungai Rusa, Balik Pulau, 11010	+6048663221
-Modern 88 Furniture House	60615	35130	86	76	1	1252-C, Air Hitam, 11060	+60165674700
+Modern 88 Furniture House	60615	35130	86	0	0	1252-C, Air Hitam, 11060	+60165674700
 Paya Terubong Nasi Lemak	59249	46482	2	76	0	200, Jln Paya Terubung, Air Hitam, 11060	+60124656596
 Sekolah Kebangsaan Ayer Itam	58868	58724	50	76	1	Paya Terubong	
 Sri Malai Raja Raja Madurai Veeran Temple	59039	59425	90	76	1	Paya Terubong	
@@ -824,7 +824,7 @@ Econsave @ Ayer Hitam	63891	36210	13	75	1	Blok 28, Leburaya Thean Teik, Air Hita
 Eliza Nail Therapy	65450	39820	214	75	1	16B, Lintang Angsana, Air Hitam, 11500	+60189494153
 Fitness Rooms	21316	44646	49	75	0	Jalan Kelawei Persiaran Gurney, Gurney Drive, Georgetown, Penang, George Town, 10050	+60123079388
 Hydrangea Beauty Salon	65262	39073	224	75	1	31b, Medan Angsana, Air Hitam, 11500	+60124100868
-JPKKP Kampung Jalan Bharu, Balik Pulau	14563	57724	98	75	1	Jalan Bharu, Balik Pulau, 11000	
+JPKKP Kampung Jalan Bharu, Balik Pulau	14563	57724	98	75	0	Jalan Bharu, Balik Pulau, 11000	
 Kg. Pisang, Ayer Itam	63703	31551	64	75	0	Air Hitam	
 Klinik Union	60563	35603	295	75	1	1228L, Jln Paya Terubung, Air Hitam, 11500	+6048296122
 Little Oppy Preschool	59909	44843	278	0	0	51 Jalan SS 25/2, Petaling Jaya, 47301	+60173341653
@@ -844,11 +844,11 @@ Fresh Beat Entertainment	64187	38712	129	74	1	Xing Fu Tang Karpal Singh Drive, 1
 HFitness Nutrition Lifestyle	64899	38585	96	74	1	59B Medan Angsana, Bandar Baru, Air Hitam, 11500	+60164529832
 Ina Cafe	13556	31134	28	74	1	50, Jalan Sungai Pinang, Balik Pulau, 11000	+60165393349
 JDC Dancehouse	60478	35886	443	74	0	Care of Centrestage Academy of Performing Arts, 3-07,08,09, Island Plaza,118, Jln Tanjong Tokong, Seri Tanjung Pinang, 10470	
-JDC Dancehouse	59864	49605	443	74	0	Care of Centrestage Academy of Performing Arts, 3-07,08,09, Island Plaza,118, Jln Tanjong Tokong, Seri Tanjung Pinang, 10470	
+JDC Dancehouse	59864	49605	443	0	0	Care of Centrestage Academy of Performing Arts, 3-07,08,09, Island Plaza,118, Jln Tanjong Tokong, Seri Tanjung Pinang, 10470	
 Kampung Pisang aka Air Itam	62458	31256	64	74	0	Air Itam, Air Hitam, 11500	
 Kedai Kopi Wayton	61485	50567	2	74	1	5-01-1, Tingkat Paya Terubong 3, 11060	+60176695052
 Laundrybar Self Service Laundry	64597	39229	100	74	1	NO.41-A (GF, Lintang Angsana, Air Hitam, 11500	+601300820018
-Penang Hill Guided Jungle Trekking	3897	35743	8	74	0	Jalan Kebun Bunga, Batu Feringgi, 11400	+60164924303
+Penang Hill Guided Jungle Trekking	3897	35743	8	0	0	Jalan Kebun Bunga, Batu Feringgi, 11400	+60164924303
 Qarma Vape House Balik Pulau	11883	59480	135	74	1	484-A Mukim D, Jalan Bharu, Balik Pulau, 11000	+60125024000
 Seema Dhillon	64500	39097	224	74	1	47-B, Lintang Angsana, Air Hitam, 11500	+60164498744
 Sekolah Agama KAFA Titi Teras, Balik Pulau	18989	58946	50	74	0	TITI TERAS, Balik Pulau, 11000	
@@ -860,13 +860,13 @@ Udang Merah Durian Park	17846	14710	471	74	0
 特长油条王	60484	35848	2	74	1	1228 Q, Jln Paya Terubung, Air Hitam, 11500	+60164337301
 阿叻海南鸡饭	59215	47027	152	74	1	1043 Jalan Paya Terubung, Air Hitam, 11500	+60164366312
 Asrama Akhlak Paya Terubong	59021	38497	63	73	1	Air Hitam	
-BM Bodyworks Gym	55267	12565	49	73	0	464-2 Jalan Hill Railway Air Itam 11500 Penang, Air Hitam	+6048271183
-Bellevue Ginger Garden & Aviary	51894	14688	204	73	0	Jalan Bukit Bendera, 11500	
+BM Bodyworks Gym	55267	12565	49	0	0	464-2 Jalan Hill Railway Air Itam 11500 Penang, Air Hitam	+6048271183
+Bellevue Ginger Garden & Aviary	51894	14688	204	0	0	Jalan Bukit Bendera, 11500	
 Bengkel Kar Auto Enterprise	63692	31432	61	73	0	112F Jalan Kampung Pisang, Air Hitam, 11500	
 Botanica Pharmacy	17726	51407	181	73	1	28, Jln Sungai Air Putih, Balik Pulau, 11000	+6048692327
 Busana Mak Bonda	12850	52653	239	73	0	25 Lorong Permatang Pasir 1, Balik Pulau, 11000	
 Dharma Realm Vihara	59244	40928	257	73	1	Jln Paya Terubung, Air Hitam, 11500	+60196677448
-Durian Anjung Indah Balik Pulau	33592	65522	116	73	1	The Hilltop Thai Restaurant, 6 Jalan Tun Sardon, Balik Pulau, 11000	+60174987465
+Durian Anjung Indah Balik Pulau	33592	65522	116	73	0	The Hilltop Thai Restaurant, 6 Jalan Tun Sardon, Balik Pulau, 11000	+60174987465
 Fastbook 2 Bedroom Studio	61536	50825	70	73	1	Tingkat Paya Terubong 2, 11060	+60194777661
 HFitness Studio	64899	38585	49	73	0	59B, Medan Angsana, Balik Pulau	
 Homestay D Tepi Sawah Permatang Pauh	13709	53464	70	0	0	Heritage Homestay, 61 Lorong Pauh Jaya 3/1, Permatang Pauh, 13500	+60176518049
@@ -878,7 +878,7 @@ Penang Hill Lower Tunnel Station	56359	14727	388	73	0	Bukit Bendera
 Rumah Mudir PMD Puteri	12515	64925	102	73	1	Mk.D, PMD Puteri, di belakang 253, Jalan Baru, Balik Pulau, 11000	+60184069097
 Sea9 鲜上酒	61337	32113	95	73	1	125 Jalan Paya Terubung, Air Hitam, 11500	+601151839534
 Sivam Catering Sdn. Bhd	59693	45134	291	73	1	1045, Jln Paya Terubung, Air Hitam, 11060	+60124083352
-Thean Seng	32557	62587	13	73	0	Gerai No. 35 & 36, Kompleks Pasar Awam, Balik Pulau, 11000	+60174071470
+Thean Seng	32557	62587	13	0	0	Gerai No. 35 & 36, Kompleks Pasar Awam, Balik Pulau, 11000	+60174071470
 食尚港式手工点心 Shang Taste Dim Sum	60466	37453	6	73	0	19, Lintang Paya Terubong 1, Mukim 13 (Kompleks Penjaja) Air Itam Penang, Air Hitam, 11060	+60179899886
 Balik Pulau Gospel Centre	15058	58718	145	72	1	8, Jalan Kampung Air Putih 4, Balik Pulau, 11010	+60124253938
 Coach Envico Luxury Queensbay Mall	64927	35563	135	72	0	Durian Central at Macalister, 63 Jalan Macalister, George Town, 10400	
@@ -895,9 +895,9 @@ YH Boon Auto Service Centre	65473	32430	150	72	1	215D, Jln Kampung Pisang, Air H
 Air itam	61827	28886	129	71	0	88a Jalan Kampung Pisang, Air Hitam, 11500	+60174577405
 Blueyes Studio	61889	29102	258	71	1	Jln Paya Terubung, Air Hitam, 11500	+601110597927
 Choo Family Durian Orchard 朱春红榴莲园	4283	18189	101	71	0	163 MK-1 Pantai Acheh, Balik Pulau, 11010	+601133049349
-JPKKP Kampung Jalan Bharu, Balik Pulau	11684	59533	98	71	1	Jalan Bharu, Balik Pulau, 11000	
+JPKKP Kampung Jalan Bharu, Balik Pulau	11684	59533	98	0	0	Jalan Bharu, Balik Pulau, 11000	
 Kampung Titi Teras,Balik Pulau	25952	65388	64	71	0	Balik Pulau, 11000	
-Kampung Titi Teras,Balik Pulau	20576	63637	64	71	0	Balik Pulau, 11000	
+Kampung Titi Teras,Balik Pulau	20576	63637	64	0	0	Balik Pulau, 11000	
 Kedai Kopi Joo Hong	59238	46684	10	71	1	20 R, Jln Paya Terubung, Paya Terubong, 11060	+60164810486
 Klinik Desa Sungai Pinang	11656	35204	159	71	1	Jalan Sungai Pinang, Balik Pulau, 11000	+6048661726
 Nirvana Memorial Park PG 富贵山庄西湖园 0086	56018	31596	27	71	0	Lot 193 & 1679, Mukim 16, Bandar Air Itam, Daerah Timur Laut, Pulau Pinang., Air Hitam, 11500	
@@ -919,7 +919,7 @@ Gu Chu Kopitiam	61775	30615	147	70	0	610-J, Jln Paya Terubung, Air Hitam, 11500
 Heng Seng Frozen Foodair Itamsdn Bhd	61906	29045	55	70	0	No.616-O Jalan paya Terubong 11060 PAYA TERUBONG PULAU PINANG, Air Hitam	
 Hye Keat Estate	59590	16129	536	70	0	Jalan Hye Keat, Air Hitam	
 Kebun Durian Choong & Chong	59511	45345	116	70	1	1, Lebuh Rambai 11, Air Hitam, 11500	+60124538077
-Malihom Retreat	20502	60464	1	70	1	6 Lilitan Bukit Penara, Balik Pulau, 11000	+60124285191
+Malihom Retreat	20502	60464	1	70	0	6 Lilitan Bukit Penara, Balik Pulau, 11000	+60124285191
 Melody Tanjung Tokong	59522	28708	106	70	1	Air Hitam	+60124317872
 Mie Auto Service	60557	38559	150	70	0	Jln Tun Mohd Salleh Ismail, Air Hitam, 11500	+60125205247
 Paya Terubong	57093	56049	80	70	0	Jalan Paya Terubong, 11060	
@@ -949,13 +949,13 @@ Yu Xuan Kopitiam	3765	35902	95	69	0	Jalan Kuala Sungai Pinang, Balik Pulau, 1101
 Alfred Hair Salon	62668	49855	224	68	0	SHOPLOT A, PERMATA SPORTS COMPLEX 19, LINTANG PAYA TERUBONG SATU, Air Hitam, 11060	+60164056997
 Appamada Vihari Meditation Center	40055	51742	257	68	0	Jalan Balik Pulau, 11000	+60164935410
 Ayer Itam Chee Cheong Fun	61690	30424	2	68	0	612 T, Jalan Air Itam, Air Hitam, 11500	+60164779979
-Bob Char Koew Teow	58675	39631	2	68	0	Kompleks Pasar & Makanan Jalan Permai, Taman Brown, 11700 , Gelugor , Pulau Pinang., Air Hitam	+60139339051
+Bob Char Koew Teow	58675	39631	2	0	0	Kompleks Pasar & Makanan Jalan Permai, Taman Brown, 11700 , Gelugor , Pulau Pinang., Air Hitam	+60139339051
 Dobiman Laundry Services	59306	39392	100	68	0	Wisma Indah Apartment Blk 1236, 1236-G-8, Jln Paya Terubung, Air Hitam, 11060	+60124729001
 SG Milan Electrical and Engineering	64779	43251	233	68	0	Taman Desa Sri Swarna, 33-G-13, Lorong Semarak Api 3, Air Hitam, 11500	+6048289095
 Seamstress at Night	13943	2048	337	68	0	Pasar Awam Telok Bahang (BB2), Pinang, 11050	+601121832535
 Smart Mind TuitionCentre	65285	40965	287	68	0	47 Jalan Angsana, Air Hitam, 11500	+60184734892
 The X Gym	61258	40756	49	68	0	1228-N, 2nd Floor, Desa Permata, Air Hitam, 11060	+6048281228
-The X Gym	61121	34258	49	68	0	1228-N, 2nd Floor, Desa Permata, Air Hitam, 11060	+6048281228
+The X Gym	61121	34258	49	0	0	1228-N, 2nd Floor, Desa Permata, Air Hitam, 11060	+6048281228
 北马槟城富贵山庄 Nirvana Memorial Park Agency Branch - Northern Region	61855	30681	537	68	0	Jalan Balik Pulau, 11500 Bandar Baru Air Itam, Penang, Malaysia, Air Hitam	+601111285677
 升旗山斗母宫九皇大帝	60819	31977	145	68	0	Jln Paya Terubung, Air Hitam, 11500	+60124885930
 Ashley Classic Collection	61217	29666	310	67	0	Jalan Pasar, Air Hitam, 11500	+60145559911
@@ -971,7 +971,7 @@ Pork Weng Trading	64887	35264	538	67	0	1-G-3, Halaman Zoo 1, Air Hitam, 11500	+6
 Tahfiz Darul Furqan	15189	45241	52	67	0	Mk3, Lot 172, Lebuh Sungai Rusa 1, Balik Pulau, 11000	+60194733294
 皇金榴莲农场 Durian Orchard Farm	37301	57664	116	67	0	36 HDPN Titi Serong MK5, Balik Pulau, 11000	+60174194968
 Balik Pulau Inn	13772	47089	93	66	0	264 Jalan Sungai Rusa, Balik Pulau, 11010	+60133708929
-Balik Pulau Inn	14728	50753	93	66	0	264 Jalan Sungai Rusa, Balik Pulau, 11010	+60133708929
+Balik Pulau Inn	14728	50753	93	0	0	264 Jalan Sungai Rusa, Balik Pulau, 11010	+60133708929
 Bodyshaper Gym and Aerobic Centre	60546	35672	49	66	0	1288-M-3, Jln Paya Terubung, Air Hitam, 11060	+6048285166
 ERYNA CAFE	4425	36373	28	66	0	2 Lorong Kuala Sungai Pinang, Balik Pulau, 11010	+60123804445
 Hometown Laundry Service	61189	37901	100	66	0	4, Lintang Paya Terubong 3, Air Hitam, 11060	+6048293363
@@ -1004,7 +1004,7 @@ Coway Ayer Itam - Agent CikNa	64642	38815	12	0	0	59 Lintang Angsana, Air Hitam, 
 Din Car Wash	63186	31590	274	64	0	1774, Jalan Kampung Pisang, Air Hitam, 11500	+60175813421
 Dragon Char Koay Teaw	14040	47221	2	64	0	264 Jalan Sungai Rusa, Balik Pulau, 11010	+60193597661
 Owl Museum @ Penang Hill	54875	12489	29	64	0	Level B2, Astaka Bukit Bendera, Jalan Tunku Yahaya Petra, 10000	+6048265704
-PSCCA	57532	56018	146	64	0	40 Jalan Thomas, Jelutong, 11600	+6046563962
+PSCCA	57532	56018	146	0	0	40 Jalan Thomas, Jelutong, 11600	+6046563962
 Pibk Sjkc Chong Teik	25281	65042	50	64	0	Jalan Relau, Balik Pulau, 11000	+6048668257
 Stesen KTM Bukit Mertajam	37995	54571	446	64	0	Balik Pulau	
 Taman Jelita	5552	35856	64	64	0	Jalan Kuala Sungai Pinang, Balik Pulau, 11010	
@@ -1063,7 +1063,7 @@ R&Z western TALAM-Balik pulau	14739	51213	2	60	0	https://maps.app.goo.gl/sp416Pz
 star zone ent	65217	39975	144	60	0	BANDAR BARU(FALIM)SUPERMARKET  2-14 LINTANG ANGSANA, Air Hitam, 11500	+60164452555
 弘艺醒狮团七星螳螂拳班 Hong Yee Lion Dance Society Seven Stars Mantis Fists Class	32768	61440	317	0	0	Lorong Rambutan 1, Air Hitam, 11500	+60194413310
 杨家炒面	57036	37618	74	60	0	Restoran 1288, Lintang Paya Terubong 1, Air Hitam, 11500	+601120837819
-杨家炒面	60256	37371	74	60	0	Restoran 1288, Lintang Paya Terubong 1, Air Hitam, 11500	+601120837819
+杨家炒面	60256	37371	74	0	0	Restoran 1288, Lintang Paya Terubong 1, Air Hitam, 11500	+601120837819
 Air Itam Wet Market	59761	49959	2	59	0	82D, Jalan Paya Terubong, Air Hitam, 11500	+6048283766
 Alpine Equipment & Services Sdn Bhd	60455	35746	430	59	0	1250 Jalan Paya Terubung, Air Hitam, 11500	+6048289166
 Coway Penang - Agent Fira	56490	15014	12	0	0	lot no 9435, Bukit Bendera, 11900	+601126331138
@@ -1104,7 +1104,7 @@ PG Food & Beverage Resources	59619	47645	13	57	0	Jalan Paya Terubong, Air Hitam	
 Cy Mah Beauty	25600	63509	224	56	0	619, Jalan Chai, Balik Pulau, 11000	+60124503846
 HPL Elevator Sdn Bhd	59744	40065	542	56	0	7 Lengkok Paya Terubung, Air Hitam, 11060	+60124090083
 Hong Guan Car Air Condition & Accessories Centre	61070	38196	150	56	0	20, Lintang Paya Terubong Farlim, Air Hitam, 11060	+60164127377
-Hosanna Music and Art Studio	63823	44540	225	56	0	21 Jalan Tanjung Tokong, George Town, 10470	+60163420653
+Hosanna Music and Art Studio	63823	44540	225	0	0	21 Jalan Tanjung Tokong, George Town, 10470	+60163420653
 Klinik Desa Permatang Pasir	12009	50656	159	0	0	Balik Pulau, 11000	+6048665539
 Lotus Pharmacy	60512	35943	181	56	0	1228 Q, Jln Paya Terubung, Air Hitam, 11600	+60164236480
 Malay Chamber Of Commerce	54157	16757	133	56	0	Jalan Hang Tuah Mk, 11060	+6062833873

@@ -48,7 +48,7 @@ VVK Fitness Centre	58902	12333	49	98	1	35, Jalan Enau 2, Skudai, 81110	+60112658
 XP Auto Garage	38240	13031	150	98	1	28, Jalan Pulai Ria 9, 81300	+601127344862
 天上王公王母法堂	59397	38334	257	98	1	1, Jalan Perubatan 4, Skudai, 81300	+60197792310
 学霸教育补习中心	56052	11289	287	98	1	68, Jalan Enau 15, Skudai, 81300	+60127904900
-小天才补习学院 Pusat Tuisyen Pintar Bakat	63994	26044	40	98	1	40 Jalan Pulai 2, Skudai, 81300	+60167588118
+小天才补习学院 Pusat Tuisyen Pintar Bakat	63994	26044	40	98	0	40 Jalan Pulai 2, Skudai, 81300	+60167588118
 Domino's Pulai Perdana	44293	11209	47	97	1	57, Taman, Jalan Perdana 4, Pulai, 81300	+601300888333
 Eddiez Barbershop	59221	14695	110	97	1	32, Jalan Pulai Perdana 11/1, Skudai, 81300	+60177747314
 Klinik Keluarga	58646	13010	34	97	0	B-05 Blok A, Pekan Francais MARA, Skudai, 81300	+6075202360
@@ -149,8 +149,8 @@ SPC Industries Sdn Bhd	11116	32872	227	94	1	21m/s.,Jalan Pontian, Skudai
 Scientex Pulai	34975	39435	77	94	1	Pejabat Jualan, Persiaran Taman Pulai Mutiara, Skudai, 81300	+6075702033
 Setia Eco Village	47257	59003	17	94	1	2/18, Jalan Laman Setia 5/4, Gelang Patah, 81500	+6075552525
 Shan Cows Milk Store	55518	10051	385	94	1	18, Lorong 3, Skudai, 81110	+60137958271
-Tadika Aster 2020	41966	38326	278	94	1	21 Jalan Pulai Mutiara 11/11, Skudai, 81300	+60147264824
-Tadika Aster 2020	33132	43932	278	94	1	21 Jalan Pulai Mutiara 11/11, Skudai, 81300	+60147264824
+Tadika Aster 2020	41966	38326	278	94	0	21 Jalan Pulai Mutiara 11/11, Skudai, 81300	+60147264824
+Tadika Aster 2020	33132	43932	278	0	0	21 Jalan Pulai Mutiara 11/11, Skudai, 81300	+60147264824
 Tadika Intelek Ria, Pulai Mutiara, Jb	39742	41071	106	94	1	24 Jalan Pulai Mutiara 6/9, Skudai, 81300	+60125860816
 Taman Pulai Indah	33911	31541	27	94	1	Taman Pulai Indah, Skudai, 81110	+60187601928
 ThinkerSpace Malaysia Johor	44988	11230	233	94	1	29-02, Jalan Perdana 4, Pulai, 81300	+60108336225
@@ -309,7 +309,7 @@ Restoran Xpress Plate JB	35748	28248	2	88	1	Skudai, 81300	+60197559959
 Restoran Zaiton Indah	40192	10714	44	88	1	16, Jalan Pulai Ria 2, 81300	+60127824485
 Sk Taman Pulai Emas	46438	4589	50	88	1	Jalan Pulai Emas, Taman Pulai Emas, 81300	+6075861223
 Skyline Motorsport SDN BHD	35731	53077	87	88	1	No11 Jalan Prima Niaga 3 Taman GP Prima 81550 Gelang Patah	
-Straits' Runner	55813	11174	45	88	1	5 Jalan Palas 1, Skudai, 81300	+60186632015
+Straits' Runner	55813	11174	45	88	0	5 Jalan Palas 1, Skudai, 81300	+60186632015
 Taman Teratai Kangkar Pulai Johor Bahru	58072	5210	64	88	0	johor, Skudai	
 Taman Teratai Kangkar Pulai Johor Bahru	58561	9953	64	88	0	johor, Skudai	
 The Vibe	60569	14613	110	88	1	A-1, 01, Jalan Pulai Perdana 11/6, Skudai, 81300	+60137607357
@@ -319,7 +319,7 @@ ulu choh天后圣母	8419	37956	257	88	1	Skudai	+60725266963
 7ujoh Kopi	33177	18700	28	87	1	36 Jalan Pulai Makmur 5/12, Skudai, 81300	+601169397174
 Balai Polis Ulu Choh	7611	38529	48	87	1	JKR No. 4749, Km 36 Jalan Besar, Johor-Pontian, Ulu Choh, Skudai, 81150	+6076991522
 Bee Siang Fish Pot 美香鱼头炉	61810	38138	11	87	1	56, Jalan Penyiaran 2, Skudai, 81300	+60107064316
-Cahayaku Legacy Pulai Mutiara	36255	36588	45	87	1	10 Jalan Pulai Mutiara 9/3, Skudai, 81300	+60106534949
+Cahayaku Legacy Pulai Mutiara	36255	36588	45	0	0	10 Jalan Pulai Mutiara 9/3, Skudai, 81300	+60106534949
 Cathopea Empire Cat Spa	35640	41849	315	87	1	No11A Jalan Pulai Mutiara 4/10,Taman pulai mutiara Skudai, 81300	+60197728061
 Cikgu Kereta	60774	64894	143	87	1	23, Jln Bestari 88, Skudai, 81300	+601113003914
 Dewan Muafakat Taman Pulai Indah	35589	27468	331	87	0	Skudai, 81300	
@@ -355,10 +355,10 @@ Memfil Water Filter Specialist	64813	35184	12	86	0	No 104 Jalan pendidikan 4 Tam
 Mindberryz Preschool	33991	39811	106	86	1	25 & 25A, Jln Pulai Mutiara 4/1, Skudai, 81300	+60197250048
 Oa Service	56360	10878	383	86	1	22 Jalan Enau 11, Skudai, 81300	+60105665958
 Princess House by Diva - Pulai	28148	55153	72	86	1	Lot 946, Jalan Ulu Choh, Pekan Nanas, 81550	+60108209153
-Pusat Aktiviti KRT Meranti	63476	14590	132	86	1	9 Jalan Meranti, Skudai, 81310	
+Pusat Aktiviti KRT Meranti	63476	14590	132	86	0	9 Jalan Meranti, Skudai, 81310	
 Restoran Arzhad Maju	39981	12076	2	86	1	5 Jalan Kangkar Pulai, Skudai, 81300	
 Smk Seri Pulai Perdana	58236	17671	50	86	1	SMK SERI PULAI PERDANA, JALAN PERSISIRAN PULAI PERDANA 1, TAMAN SRI PULAI PERDANA, Skudai, 81300	+6075570270
-Straits' Runner	57833	8996	45	86	1	5 Jalan Palas 1, Skudai, 81300	+60186632015
+Straits' Runner	57833	8996	45	0	0	5 Jalan Palas 1, Skudai, 81300	+60186632015
 Surau Pulai Perdana 2	46603	14229	36	86	1	2, Jalan Pulai Perdana 3/2, 81300	+60127414750
 Syarikat Motor Tong Nam	62590	12371	268	86	0	No. 75, Jalan Pakis 1, Skudai, 81110	+60167354009
 Taman Pulai Mutiara	32637	42561	27	86	1	Taman Pulai Mutiara, Skudai	
@@ -409,7 +409,7 @@ Sekolah Jenis Kebangsaan Pai Tze	42985	64857	50	84	1	Jalan Laman Setia Utama, Ta
 Surau Al Hidayah	63317	34709	36	84	1	Jalan Pertanian 13, Skudai, 81300	
 Taman Pulai Indah-	50773	45777	64	84	0	Pulai	
 Taman University Jalan Kemuliaan	64062	39271	27	84	0	18 Jalan Kemuliaan 13, Skudai, 81300	
-Taman University Jalan Kemuliaan	65246	43396	27	84	0	18 Jalan Kemuliaan 13, Skudai, 81300	
+Taman University Jalan Kemuliaan	65246	43396	27	0	0	18 Jalan Kemuliaan 13, Skudai, 81300	
 源福咖啡店	34577	40398	28	84	0	4/4，NO 5 & 7 JALAN ,TAMAN ,PERSIARAN PULAI MUTIARA ,81300 SKUDAI,JOHOR	
 睿亦平台 易购好 Good Products Platform	41273	17662	28	84	1	Skudai	+60193589668
 豐湧美食阁	64381	57488	11	84	1	1 Jalan 2, Skudai, 81300	+60169803313
@@ -476,7 +476,7 @@ Restoran Monggo Roso	62316	27972	108	81	1	67 Jalan Pulai 77, Skudai, 81300	+6011
 Restoran Tomyam Ainoni	58675	14720	3	81	1	11, Jalan Pulai Perdana 11, Skudai, 81110	+601125544881
 Sekolah Kebangsaan Taman Universiti 1	61613	34712	40	81	0	Jalan Penyiaran, Skudai, 81300	+6075212664
 Taman Laman Indah	26903	36356	27	81	0	Jalan Laman Indah 17, Skudai, 81110	
-Taman Laman Setia	39185	61949	27	81	1	27 Jalan Laman Setia 2/18, Gelang Patah, 81550	
+Taman Laman Setia	39185	61949	27	0	0	27 Jalan Laman Setia 2/18, Gelang Patah, 81550	
 Taman Sri Pulai Perdana 81110 Skudai Johor	55841	15629	64	81	0	Jalan Skudai	
 Teko	41745	13499	2	81	1	35, Jalan Pulai Bestari 1, 81110	+60102277769
 Ambeng Artspace	65222	27255	49	80	1	25A, Jalan Pulai 21/2, Skudai, 81300	+60122713166
@@ -495,7 +495,7 @@ McCafé	45215	10736	10	80	0	Lot 105042, Lebuhraya Skudai-Pontian, Bandar Pulai J
 McDonald's	45215	10736	32	80	0	Lot 105042, Lebuhraya Skudai-Pontian, Bandar Pulai Jaya, 81110 Johor Bahru	
 Mont Callista	58635	29629	243	80	1	Skudai, 81300	+6075545318
 Penjara Reman Ulu Choh Johor	19922	24601	492	80	1		
-RG Early School, Pulai Mutiara	32358	40437	50	80	1	taman pulai mutiara, Iskandar Puteri, 81300	+60127279944
+RG Early School, Pulai Mutiara	32358	40437	50	0	0	taman pulai mutiara, Iskandar Puteri, 81300	+60127279944
 Restoran Amals	57406	8009	16	80	0	10, Jalan Palas 5, Skudai, 81300	
 Sheng Sin Metal Work	64813	30373	135	80	1	39, Jalan Perdagangan 16, Skudai, 81300	+60127006313
 Stesen Minyak Sinar Cemerlang	59437	12621	41	80	1	Johor Bahru, 81300	
@@ -693,8 +693,8 @@ Calvary Community Church Tmn Universiti & Kangkar Pulai	40317	21797	145	75	1	10a
 Durian viral hj razak	39896	21013	45	75	1	3 Jalan Pulai Ria 4, 81300	+60137666166
 Ejohng Pitstop Kangkar Pulai	37165	21154	10	75	0	Kiosk 12,MyKiosk Kangkar Pulai,Jalan Pulai Harmoni 3,Bandar Baru Kangkar Pulai, Skudai, 81110	+60147311410
 Fixclo Printing	41767	13482	222	75	1	33(B, Jalan Pulai Bestari 1, 81110	+601111471710
-Grill & Sizzle	62009	14143	44	75	1	9 Jalan Ara 2, Skudai, 81300	+60106655088
-Grill & Sizzle	35674	40320	44	75	1	9 Jalan Ara 2, Skudai, 81300	+60106655088
+Grill & Sizzle	62009	14143	44	75	0	9 Jalan Ara 2, Skudai, 81300	+60106655088
+Grill & Sizzle	35674	40320	44	0	0	9 Jalan Ara 2, Skudai, 81300	+60106655088
 Hibiscus Pulai Indah	39543	27909	27	75	0	31 Jalan Pulai Indah 3/14, Skudai, 81300	
 Jinggo Sticker	58857	12280	124	75	1	31, Jalan Enau 2, Skudai, 81110	+601126662923
 Kaki Bina Jaya Trading	39014	29856	187	75	0	No.31, Jalan P.I 5/13, Skudai, 81110	+60182764825
@@ -876,11 +876,11 @@ Farm Fresh Homedealer Skudai, JB	35897	42823	28	68	0	47 Jalan Pulai Mutiara 4/10
 Forest City Korea 포레스트시티 - 한국	60564	59868	243	68	0	Forest City Country Garden 碧桂园森林城市, Forest City 1, Pulau Satu, Gelang Patah, 81550	+6075058888
 Grandma ONG 王奶奶面粉粿	32415	43912	2	68	0	39 Jalan Pulai Mutiara 1/11, Skudai, 81300	+60106667199
 Imperial Spa	33376	27249	23	68	0	38a Jalan Pi 2/4, Skudai, 81300	+60137063069
-Imperial Spa	36977	31948	23	68	0	38a Jalan Pi 2/4, Skudai, 81300	+60137063069
+Imperial Spa	36977	31948	23	0	0	38a Jalan Pi 2/4, Skudai, 81300	+60137063069
 JHI Resources	59181	13071	45	68	0	A01, Blok B, Pekan Francais Mara, Skudai, 81110	+6075715651
 Kereta Sewa Cartilla	65382	23715	107	68	0	Jalan Flora 1, Skudai, 81300	+60143830400
 Multi Exuberance Sdn Bhd	65006	30066	45	68	0	9 & 11, Jalan Perdagangan 16, Taman Universiti Industrial Park, Skudai, 81300	+1075201306
-Quan Feng Aquatics Malaysia Sdn. Bhd.	54551	17089	413	68	0	1 Jalan Pulai Perdana 4/2, Skudai, 81300	+6596319549
+Quan Feng Aquatics Malaysia Sdn. Bhd.	54551	17089	413	0	0	1 Jalan Pulai Perdana 4/2, Skudai, 81300	+6596319549
 RnR Auto Detailer - Bukit Indah HQ	31385	28032	274	68	0	1 Jalan Pulai Indah 1/5, Skudai, 81300	+60102828080
 Stokis Int3tree tampoi Johor	64603	38266	135	68	0	43 Jalan Kemajuan 14, Skudai, 81300	+60187849243
 Sun Luan Commercials Sdn Bhd	9528	37041	124	68	0	14 & 16, 1, Jalan Senduduk, Skudai, 81150	+60122314288
@@ -926,7 +926,7 @@ Eid Gadget	57588	11166	53	65	0	PTD 43282, Jalan Enau 14, Skudai, 81300	+60112050
 Eira Tailor & Collections	61827	28759	310	65	0	2 Jalan Nusa Ria 5/6, Gelang Patah, 81550	+60138145386
 Emma Omar Bridal	40168	11808	302	65	0	52 Jalan Pulai Ria 2, 81300	+60124440030
 J9 Brake Kit Auto Service Center	36448	36588	136	65	0	2 Jalan Pulai Mutiara 9/3, Skudai, 81300	+60127255881
-JH Dad Bakery	39811	10488	68	65	0	1 Jalan Pulai Ria 3, 81300	+60187861244
+JH Dad Bakery	39811	10488	68	0	0	1 Jalan Pulai Ria 3, 81300	+60187861244
 Ma'idah Tomyam Seafood	59357	14637	2	65	0	Jalan Pulai Perdana 11/5, Skudai, 81300	+6075607678
 Madrasah Tahfiz Al-Fateh	63885	33860	287	65	0	12 Jalan Pertanian 1, Skudai, 81300	+60197527007
 Markas 150 jb	64250	23602	45	65	0	Jalan Flora 2, Taman Pulai Flora, 81300 Skudai, Johor, Malaysia	+60127573818
@@ -949,7 +949,7 @@ Homestay Skudai	60717	15179	70	64	0	Cinta Ayu Resort Apartment KM20, Jalan Ponti
 JA GRC & Building Materials	49635	11393	441	64	0	Lot 5982, Jalan Pontian Batu 15, Kangkar Pulai 81110 Skudai, Johor	+60127999338
 Kedai jahit siti pulai mutiara	43144	37408	475	64	0	29 Jalan Pulai Mutiara 11/8, Skudai, 81300	+60108415539
 Koleksi Annur JB	65404	26342	239	64	0	G86-G63, U Mall, Jalan Pulai 20, Skudai, 81110	+60197638148
-Kuda Motorbike - JB KULAI	62481	11753	383	64	0	8027, Jalan Susur Kulai 5, Taman Nam Tak, 81000	+60105507878
+Kuda Motorbike - JB KULAI	62481	11753	383	0	0	8027, Jalan Susur Kulai 5, Taman Nam Tak, 81000	+60105507878
 La Provence Restaurant	54715	17820	220	64	0	23 Jalan Horizon Perdana 4, Skudai, 79110	
 MAKOYAMA Engineering Works	58896	11800	233	64	0	6 & 8, Jalan Enau 4, Skudai, 81110	+60197539594
 Mnbz Engineering	25548	18432	143	64	0	5 Jalan Palma 5, Skudai, 81110	+60173137591
@@ -972,7 +972,7 @@ Dobiku	64472	26080	100	63	0	53, Jalan Pulai 21, Skudai, 81300	+60177605060
 Hwee Hong Car Services Centre	46284	15957	150	63	0	No.66, Jalan Perdana 3/2, Pulai, 81110	+60127117802
 Jom Mengaji Pulai Mutiara	35220	41282	52	63	0	18 Jalan Pulai Mutiara 4/12, Skudai, 81300	+60197125549
 Nasi Goreng kampung Basmathi Pulai Mutiara	37313	37914	74	63	0	4/5 jalan persiaran pulai mutiara, Skudai	+60149316126
-Nasi arab al azhar	38240	13115	128	63	0	32 Jalan Pulai Ria 9, 81300	+601111914722
+Nasi arab al azhar	38240	13115	128	0	0	32 Jalan Pulai Ria 9, 81300	+601111914722
 PUSAT Servis Kereta ZH	64096	25361	150	63	0	59 Jalan Pulai 4, Skudai, 81300	+60197905079
 Pleasant Tuition Centre	36113	29031	287	63	0	14a Jalan Pi 11/1, Skudai, 81300	+60197223371
 Pro D Training Academy	56245	33422	56	63	0	19 Jalan Perubatan 19, Skudai, 81300	+60167110927
@@ -1056,7 +1056,7 @@ Petronas	40334	7932	41	0	0	Kangkar, Pulai
 Restoran Tepian Pandan	46057	9301	2	59	0	No 1, Jalan PE 1/4, Taman Pulai Emas Skudai, 81110	+60197788734
 Sekolah Agama Kangkar Pulai	38599	17339	52	59	0	81300, Jalan Taqwa 5, Skudai, 81110	+6075272668
 ZS REHAN Enterprise	36647	29546	104	59	0	3 Jalan Pi 2/1, Skudai, 81300	+60167510484
-ZS REHAN Enterprise	32682	28793	104	59	0	3 Jalan Pi 2/1, Skudai, 81300	+60167510484
+ZS REHAN Enterprise	32682	28793	104	0	0	3 Jalan Pi 2/1, Skudai, 81300	+60167510484
 魔の鼎 铁板烧鱼 Mou De Ding Ikan Bakar	40077	10562	2	59	0	10 Jalan Pulai Ria 2, 81300	+601133208764
 77 Car Kangkar Pulai Window Film And Accessories	30907	40384	157	58	0	19 Jalan Pulai Mutiara 2/6, Skudai, 81300	+60193266860
 Akshaya Beauty	62230	38409	224	58	0	37, Jalan Kemuliaan 1, Skudai, 81300	+60167723073
@@ -1097,7 +1097,7 @@ Cremig	34815	35387	10	57	0	Persiaran Pulai Indah, Skudai, 81110	+60145149149
 Europe Board Trading	64466	30770	135	57	0	49, Jalan Perdagangan 16, Skudai, 81300	+601162300247
 Famous Char Kueteow & Nasi Lemak Ayam Ungkep	36278	29367	28	57	0	3, Jalan PI 10/1, Skudai, 81110	+601127727488
 Fond Beauty心研美学	24143	19249	6	57	0	18a Jalan Pakis 5, Skudai, 81300	+60167321236
-Grandma ONG 王奶奶面粉粿	34560	39541	2	57	0	39 Jalan Pulai Mutiara 1/11, Skudai, 81300	+60106667199
+Grandma ONG 王奶奶面粉粿	34560	39541	2	0	0	39 Jalan Pulai Mutiara 1/11, Skudai, 81300	+60106667199
 Innfad MPV Rental	46051	6351	153	57	0	1, Jalan Pulai Emas 1/13, 81110	+60192331478
 Jamiah Perdana Homestay Skudai	58885	16597	0	57	0	25 Jalan Pulai Perdana 9, Skudai, 81300	+60137014341
 Kaarai Nagar Fraternity Centre	43906	19420	232	57	0	NO JKR 179, Jalan Pisang, Skudai, 81110	+601128622421
@@ -1115,7 +1115,7 @@ SRI PULAI Barber SHOP	62578	11037	110	57	0	2 Jalan Pulai Mesra 3, 81300	+6018770
 Selera Utara Kak Mahyah	61838	10394	16	57	0	MBIP, 1, Medan Selera, Jln Ara 9, Skudai, 81300	+60137512129
 Soon Lee Motor And Enterprise	62156	38520	268	57	0	43 & 45, Jalan Kemuliaan 1, Taman Universiti, Skudai, 81300	+6075213219
 Sui Dang Dang Fruits	49584	595	116	57	0	3 Jalan Pisang, Skudai, 81300	+60197281111
-Sui Dang Dang Fruits	43912	20423	116	57	0	3 Jalan Pisang, Skudai, 81300	+60197281111
+Sui Dang Dang Fruits	43912	20423	116	0	0	3 Jalan Pisang, Skudai, 81300	+60197281111
 Surau Pekan Parit Sikom	11491	42839	36	57	0	Jalan pontian, Pekan Nanas	
 V&B Khyber Enterprise	46717	14132	321	57	0	NO. 3,JALAN PERDANA 3/1 ,TAMAN SRI PULAI PERDANA 2,81300 SKUDAI, JOHOR skudai	+60178386460
 Warung SoroK	9893	45535	2	57	0	No 30, kampung masjid pekan nanas 81500 pontian johor	+60149159353
@@ -1254,7 +1254,7 @@ Heng Wah Hardware & Trading	40248	11269	441	52	0	38, Jalan Pulai Ria 2, 81300	+6
 JB Lento Homestay 慢时光民宿	61827	28760	1	52	0	Taman Sutera Utama, Skudai, 81300	+60167443209
 JY Style	34748	41228	239	52	0	33, JALAN PULAI MUTIARA 4/4 SKUDAI, 81300	+60127528202
 KRT Zon Hibiscus, Taman Pulai Indah.	36665	29136	98	52	0	3 Jalan Pi 3/1, Skudai, 81300	
-KRT Zon Hibiscus, Taman Pulai Indah.	31027	36684	98	52	0	3 Jalan Pi 3/1, Skudai, 81300	
+KRT Zon Hibiscus, Taman Pulai Indah.	31027	36684	98	0	0	3 Jalan Pi 3/1, Skudai, 81300	
 Lens Brothers Studio	61707	28155	424	52	0	43a Jalan Pulai 77, Skudai, 81300	+601111421214
 Mega Fiesta Johor	43815	19752	127	0	0	10 Jalan Setia 4/8, Tebrau, 81100	+60162149500
 Mega Tent	58709	13636	246	52	0	22, Jln Pulai Perdana 11/2, Skudai, 81110	+60197885245

@@ -34,8 +34,8 @@ TC INN Maya Abaya	8328	38425	1	98	0	TC Resort Maya Abaya Teluk Cempedak, Kuantan
 Zoo Teruntum	5331	41263	15	98	0	Jalan Padang Golf, Kuantan, 25050	+6095601112
 Coals on the Beach	9642	39736	21	97	1	Teluk Cempedak, Hyatt Regency Kuantan Resort, 25050	+6095181234
 De Chempedak Guest House	7765	38455	1	97	1	No 6, 7, 8, Kuantan, 25050	+601110797847
-Heap Yee Trading	6405	3303	62	97	1	9 Jalan Kampung Alor Ladang, Beserah, 26100	+6095447290
-Irsyad Tomyam	4283	690	139	97	1	1 Lorong Kampung Bugis 6, Beserah, 26100	
+Heap Yee Trading	6405	3303	62	97	0	9 Jalan Kampung Alor Ladang, Beserah, 26100	+6095447290
+Irsyad Tomyam	4283	690	139	97	0	1 Lorong Kampung Bugis 6, Beserah, 26100	
 Subway	8818	38966	170	97	1	No. 69, Shoplex TreeUnder, Kuantan, 25050	+6095600150
 Baitul-Naim Homestay	932	14117	70	96	1	25, Lorong Pelindung Perdana 7, Beserah, 26100	+60192886263
 Majuqie Autowork	2304	12079	150	96	1	Lot 2647, Jln Kuantan - Kemaman, Beserah, 26100	+60132262180
@@ -82,7 +82,7 @@ Taman Pelindong Beserah	7191	14637	27	89	1	Jalan beserah, Kuantan, 26100
 Mee Tarik Warisan Asli Teluk Cempedak	9193	38189	139	88	0	Kuantan, 25050	+60390554553
 Warung Kuyoe	3737	6452	2	88	1	Jalan Susur Beserah, 26100	+60139929330
 Dewan JKKK Kampung Pantai Beserah	6809	4367	232	87	1	Jalan Kampung Pelindung, Beserah, 26100	
-Irsyad Tomyam	5534	8949	139	87	1	1 Lorong Kampung Bugis 6, Beserah, 26100	
+Irsyad Tomyam	5534	8949	139	0	0	1 Lorong Kampung Bugis 6, Beserah, 26100	
 Jibril's Special School	8055	19770	287	87	1	6 Lorong Pelindung Jaya 2, Beserah, 26100	+60126617559
 SK Pelindung	7429	17783	254	87	1	Lorong Pelindung 12, Beserah, 26100	+6095608231
 Surau Al Hidayah Kampung Pelindung	7373	12061	36	87	0	Lot 8/847, Jalan Pelindung Damai 4, Beserah, 26100	
@@ -114,7 +114,7 @@ Kampung Rumbia Beserah, Kuantan.	5455	4146	64	81	0	Beserah
 Kedai Basikal Dalam Talian	5592	8991	91	81	1	9 Jalan Kampung Pelindung, Beserah, 26100	+60189772022
 Kg Beserah, Kuantan	4232	3232	64	81	0	Beserah	
 Madrasah darul sakinah	5990	9293	52	81	1	Beserah, 26100	+60148162679
-Sutravilla Pelindung Homestay	10149	21059	70	81	1	Lorong Pelindung Damai 5, Kg Pelindung, Beserah, 26100	+60129800290
+Sutravilla Pelindung Homestay	10149	21059	70	81	0	Lorong Pelindung Damai 5, Kg Pelindung, Beserah, 26100	+60129800290
 Syamiena Homestay	779	13951	70	81	1	49, Lorong Pelindung Perdana 4, Beserah, 26100	+60122887310
 Teratak Salju Homestay Nora Kuantan	4995	12314	70	81	1	19, Lorong Pelindung Maju 9, Beserah, 26100	+60199757000
 11 Lodge Teluk Cempedak	7912	38203	17	80	0	PANTAI, 11, Jalan Sim Lin, Kuantan, 25050	+60192164256
@@ -125,7 +125,7 @@ Naree Thai Café & Restaurant	562	38570	28	80	0	NO 13B, JALAN TELUK CEMPEDAK, Ku
 Pine Beach Hotel	8357	38664	1	0	0	15 Lorong Im 15/17, Kuantan, 25200	+60199712809
 Pusat Latihan Memandu Cermat Pahang Timur	1183	7956	243	80	1	Beserah, 25050	+6095449208
 Sate Pagi by Sate Zul Beserah	4010	5408	121	80	1	Lot 1040, Mukim, Beserah, 26100	+60179700161
-Sutravilla Pelindung Homestay	6974	13702	70	80	1	Lorong Pelindung Damai 5, Kg Pelindung, Beserah, 26100	+60129800290
+Sutravilla Pelindung Homestay	6974	13702	70	0	0	Lorong Pelindung Damai 5, Kg Pelindung, Beserah, 26100	+60129800290
 Taska Duralis	4181	11101	106	80	1	No. 2, Lorong 21, Taman Pelindung Maju, Pahang, Beserah, 26100	+6095364033
 The Bronx Cafe	8589	38100	28	80	0	NO 1, OFF, Jalan Sim Lin, Kuantan, 25050	+60172425594
 Dataran Teluk Cempedak	9318	38350	6	79	0	Jalan T.A. Bakar, Kuantan, 25050	
@@ -181,7 +181,7 @@ Surau Pelindung Tasik	9147	17458	36	72	1	Beserah, 26100
 Waterfall Sungai Pandan	8288	38205	141	72	0	Jalan Tengku Abu Bakar, Kuantan	
 AWANI GUEST HOUSE Kuantan	6929	13537	80	71	1	Blok A, Sutravilla Apartment, Lorong Pelindung Damai, Kuantan, Beserah, 26100	+60172972542
 Calong Tulang Ayam Dapo Arang	8976	10580	2	71	1	no 2, pantai beserah, 64, Jalan Kampung Pelindung, 26100	+60172514741
-Taman sri pelindung	5700	8560	77	71	0	5 Jalan Kampung Pelindung, Beserah, 26100	
+Taman sri pelindung	5700	8560	77	0	0	5 Jalan Kampung Pelindung, Beserah, 26100	
 Hospital Besar Kuantan HTAA	3743	5456	275	70	1	Beserah	
 Kg Darat Sekolah Beserah	2679	4612	64	70	0	Beserah	
 Tabika Kemas Beserah Tengah	4551	3743	106	70	0	TABIKA KEMAS.BESERAH TENGAH, 26100	
@@ -209,9 +209,9 @@ Kedai Roti Canai Dekat SK Beserah	4567	5980	16	62	0	Dekat SK Beserah
 PASTI al Hidayah Beserah	7651	12028	40	62	0	Jalan Kampung Pelindung, Beserah, 26100	+60199895252
 Studiosix	9324	15726	287	62	0	6 Lorong Pelindung Damai 4, Beserah, 26100	+60126617559
 Homestay Beserah Ria	96	10419	70	61	0	no28, Lorong Beserah Ria 43, 25300	+60129899095
-PASTI al Hidayah Beserah	5080	12946	40	61	0	Jalan Kampung Pelindung, Beserah, 26100	+60199895252
+PASTI al Hidayah Beserah	5080	12946	40	0	0	Jalan Kampung Pelindung, Beserah, 26100	+60199895252
 Perghhh Cafe	5967	8890	16	61	0	A13, Lorong Kampung Bugis 6, Beserah, 26100	+60127889949
-Radeem Repair Phone Kuantan	10246	20876	53	61	0	Tunas Manja Supermarke, 389 Jalan Beserah, Kuantan, 25300	+601120044666
+Radeem Repair Phone Kuantan	10246	20876	53	0	0	Tunas Manja Supermarke, 389 Jalan Beserah, Kuantan, 25300	+601120044666
 Stesen Mikrowave TM Bukit Pelindung	4124	24816	263	61	0	Kuantan	
 Kampung Pelindung Maju	5296	13455	64	60	0	Beserah	
 Satay Mat Dam	8635	38606	74	60	0	Rasa Bay, Teluk Cempedak, No 36, Jalan Teluk Cempedak, Kuantan, 26060	+60199707357

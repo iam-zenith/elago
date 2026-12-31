@@ -28,16 +28,16 @@ Kg Gunung Bongsu	54044	56986	64	90	0	Kampong Sungai Pasir
 Nadi Felda Gunung Bongsu	47411	58870	287	90	1	Felda gunung bongsu Karangan, 09700	+601165387173
 Klinik Kesihatan Karangan	17413	10160	34	89	1	Karangan	+6044056261
 Restoran Ismayatie Nasi Campur dan Nasi Ayam	18778	9239	16	89	0	RESTORAN ISMAYATIE, SIMPANG 3, Karangan, 09790	+601133663545
-Pesto Pizza Sungai Kob	597	3267	47	88	1	Jalan Mutiara Biru, Taman Mutiara Sungai Kob, Padang China, 09700	+60134300051
-Pesto Pizza Sungai Kob	3754	10191	47	88	1	Jalan Mutiara Biru, Taman Mutiara Sungai Kob, Padang China, 09700	+60134300051
+Pesto Pizza Sungai Kob	597	3267	47	88	0	Jalan Mutiara Biru, Taman Mutiara Sungai Kob, Padang China, 09700	+60134300051
+Pesto Pizza Sungai Kob	3754	10191	47	0	0	Jalan Mutiara Biru, Taman Mutiara Sungai Kob, Padang China, 09700	+60134300051
 Restoran roti canai janggut	3839	8547	2	88	1	244 Jalan Mutiara 1/2, Padang China, 09700	+60163215276
 D Sara Fried Chicken	3885	10165	152	87	1	Jalan Mutiara Biru, 1, Taman Mutiara, Padang China, 09700	+60134300051
 Masjid Felda Gunung Bongsu	47519	57413	36	87	1	Kulim, Karangan, 09700	
 Surau Kampung Jangkang	15803	2752	36	87	1	Karangan, 09700	+60164519109
-Taman Mutiara,Sg Kob	4545	3468	27	87	1	901 Jalan Mutiara 12/3, Padang China, 09700	+60195499803
+Taman Mutiara,Sg Kob	4545	3468	27	87	0	901 Jalan Mutiara 12/3, Padang China, 09700	+60195499803
 kiang huat motor	4038	9552	268	87	0	266, Jalan Mutiara Biru, Padang China, 09600	+60124747245
 Kuil Sri Maha Mariamman	19797	4191	264	86	1	Jalan Kampung Maryland, Karangan, 09700	+60182005295
-Taman Mutiara,Sg Kob	24035	30726	27	86	0	901 Jalan Mutiara 12/3, Padang China, 09700	+60195499803
+Taman Mutiara,Sg Kob	24035	30726	27	0	0	901 Jalan Mutiara 12/3, Padang China, 09700	+60195499803
 Asrama SMK Sungai Kob	3345	10856	287	85	0	Asrama Smk Sungai Kob Karangan, Padang China, 09700	+6044023552
 Combat Campsite Lubuk Petai Sedim.	23028	14712	375	85	1	Kampung Bukit Rawa, Sedim.\n, Karangan	+60135382829
 Kedai Gunting Salihin	3936	5020	110	85	1	2396 Jalan Mutiara 3/4, Padang China, 09700	+60142512018
@@ -63,7 +63,7 @@ Era Tom Yam	4175	7381	3	77	0	Taman Mutiara, Kulim, 09700
 Fully Cyber Cafe	2895	9160	312	77	0	93, Tmn Mutiara, 09700	+60174666943
 HWH Bazaar Sungai Kob	6701	9914	116	77	0	Jln Kulim-Mahang, Padang China, 09600	+60177809964
 Kampung Banggol Penyengat Karangan	22277	12305	64	77	0	Kampung Banggol Penyengat, Karangan, 09700	
-Kampung Banggol Penyengat Karangan	20809	9496	64	77	0	Kampung Banggol Penyengat, Karangan, 09700	
+Kampung Banggol Penyengat Karangan	20809	9496	64	0	0	Kampung Banggol Penyengat, Karangan, 09700	
 Last Katchup Char Koew Teow (Yusrisam)	11775	8960	16	77	0	Taman Mutiara, Kulim, 09000	
 Pakar 24 Dobi (Laundry Expert)	3743	10094	115	77	0	Taman Mutiara, Padang Cina, 09700	
 Pusat Kecantikan & Butik Pergantin Mutiara Indah Beauty Center	8629	9328	400	77	0	No.36, Sungai Kob, Karangan,	+60194800646
@@ -90,7 +90,7 @@ Inapan Desa Homestay SS	7986	12085	70	70	1	LOT 902 KAMPUNG BARU SUNGAI KOB, Pada
 Sungai Kob	32711	16390	64	70	0	Jalan Mahang - Kelang Lama, Karangan, 09700	
 Sungai Kob,Karangan,Kulim	7025	9883	64	70	0	Karangan	
 Kak Ta Nasi Ayam	24769	25336	17	69	0	F1,kampung sedim, Karangan, 09700	+60194367998
-Kak Ta Nasi Ayam	24035	30726	17	69	0	F1,kampung sedim, Karangan, 09700	+60194367998
+Kak Ta Nasi Ayam	24035	30726	17	0	0	F1,kampung sedim, Karangan, 09700	+60194367998
 PBE One Stop Centre	3191	8747	135	69	0	No. 107, Jalan Mutiara Biru, Padang China, 09700	+60194005294
 Surau Al-Husna, Kampung Seberang Jaya	25565	14370	36	69	0	Surau Al-Husna, Karangan, 09700	
 Tadika Nur Impiana	2565	3420	40	69	0	2539 Jalan Mutiara 4, Padang China, 09700	+60134885373
@@ -113,7 +113,7 @@ Warung Roti Canai Pak Talib	5848	3829	28	64	0	Jalan Mutiara, Padang China, 09700
 Ciklang kitchen	5751	5266	147	63	0	https://maps.app.goo.gl/ZhRAFeQh6X9RjEkU7, Padang China, 09700	+60138821662
 Pusat Rawatan Nur Zikir Kulim	5040	9935	188	63	0	10 Lorong Desa Kob 1, Karangan, 09700	+60162065450
 Shengli Hardware	5159	9864	71	63	0	18, Lorong Desa Kob 1, Karangan, 09700	+601159904324
-Ciklang kitchen	3561	8485	147	62	0	https://maps.app.goo.gl/ZhRAFeQh6X9RjEkU7, Padang China, 09700	+60138821662
+Ciklang kitchen	3561	8485	147	0	0	https://maps.app.goo.gl/ZhRAFeQh6X9RjEkU7, Padang China, 09700	+60138821662
 UMMI Steamboat & GRILL	3316	9586	45	62	0	26 Jalan Mutiara 1/1, Padang China, 09700	+60193362878
 Chicken Chop Murah	2002	1702	152	60	0	3023, Jalan Mutiara 8/5, Padang China, 09700	+601116851298
 Dienda Nadia Boutique	3544	10050	475	60	0	NO 7 JALAN MUTIARA 1A/1, TAMAN MUTIARA, Padang China, 09700	+60135305422

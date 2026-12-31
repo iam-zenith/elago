@@ -126,7 +126,7 @@ Amir gym	56007	34430	49	94	1	No. 13815-A tingkat 1 batu 12, jalan, Kuala Nerus, 
 Iyazi Bakehouse	57156	50895	68	94	1	Jalan Gong Badak, Taman Sejati, Kuala Nerus, 21300	+60199890701
 Klinik Perubatan Ku Tepoh	38917	63628	88	94	1	MBKT-PT41085-1B, Perkedaian Pekan, Kuala Nerus, 21060	+60163339565
 Kofi Ben	29030	18502	10	94	0	Kampung Tanjung Gelam, Mengabang Telipot, Kuala Nerus., 21300	+60189029672
-Kofi Ben	59198	25277	10	94	1	Kampung Tanjung Gelam, Mengabang Telipot, Kuala Nerus., 21300	+60189029672
+Kofi Ben	59198	25277	10	0	0	Kampung Tanjung Gelam, Mengabang Telipot, Kuala Nerus., 21300	+60189029672
 Mak Teh Nasi Kerabu	64375	62591	2	94	1	7332 Kampung Wakaf Tembesu, Jalan Tengku Ampuan Intan, Kuala Nerus, 21300	+60145125867
 NorraRich Kerabu	48749	22805	2	94	0	PT 13905, Batu Rakit, 21300	+60138798497
 Pantai Pengkalan Maras	44162	5801	22	94	1	Batu Rakit	+60145123996
@@ -137,7 +137,7 @@ TAMARkofi	42023	17506	10	94	1	Lot 7097 B (Kedai), Telipot, Kg Wakaf Tengah, Jala
 Telekung Siti Khadijah	65410	62980	239	94	1	PT 35380 Dataran Austin, Wakaf Tembusu, Jln Austin 3, Kuala Nerus, 21300	+60133658186
 Warong D'Maras	22954	15880	16	94	1	Batu Rakit, 21030	+60129003910
 Al Fateh Training	62395	57134	45	93	1	LOT PT 30712, TINGKAT 1, TAMAN DESA WAKAF BARU, 21300 KUALA TERENGGANU, TERENGGANU.	+60139858873
-Bidong View Resort Terengganu	48417	22399	179	93	1	Lot 2135, Mukim Batu Rakit, Mengabang Lekar, 21020, Terengganu	+601168288888
+Bidong View Resort Terengganu	48417	22399	179	93	0	Lot 2135, Mukim Batu Rakit, Mengabang Lekar, 21020, Terengganu	+601168288888
 Ekiy Nasi Kerabu Pok Din 3	65166	64948	2	93	1	Kg Duyung, Kuala Nerus, 21300	+60136240452
 Gorjeshoppe Vendor Butik (SPX Collection Point)	56183	24014	72	93	1	Batu Rakit, 21300	+60189090120
 Kedai Emas Dan Permata Batu Enam	65268	62523	228	93	1	Jalan Tengku Omar, Kuala Nerus, 21300	+60124751028
@@ -231,7 +231,7 @@ Dapur Halwa	45221	25721	2	89	1	kubur sharif, padang nenas, Batu Rakit, 21030	+60
 Jabatan Kewangan Hospital Sultan Zainal Abidin	57110	28829	355	89	1	Hospital Pengajar UniSZA, Kuala Nerus, 21300	+6096655555
 Kaunter Tiket Bas Gong Badak	57099	30990	59	89	1	HADAPAN MASJID UNISZA, Kuala Nerus, 21300	+60139235223
 LO (GB) Farmasi	65388	63295	181	89	1	LOT PT 35354, 35353, DATARAN AUSTIN, JALAN AUSTIN 3, WAKAF TEMBESU, Kuala Nerus, 21200	+6096627448
-Nasi Dagang Kaktie Che Wer	32926	2567	44	89	1	7151 Kampung Tanjung Batu Rakit, 21030	+60139526833
+Nasi Dagang Kaktie Che Wer	32926	2567	44	89	0	7151 Kampung Tanjung Batu Rakit, 21030	+60139526833
 Pata Cafe	54568	15280	28	89	0	Lot8618, Batu Rakit, 21030	+60172065569
 Perumahan Alor Jambu	37353	21755	64	89	0	Batu Rakit	
 Pizza Hut	65524	63625	47	89	0	Shop Lot 35 - 361 and 362, Ground Floor, Dataran Austin, Jln Austin 3, Kuala Nerus, 21300	+601300882525
@@ -244,12 +244,12 @@ Taman Desa Solehah,Padang Air	50978	65292	27	89	1	Taman Desa Solehah,  Padang Ai
 Terminal Tackle Store	36357	9386	299	89	1	LOT 9241, 1, Batu Rakit, 21030	+60138484927
 Yogulp Cafe Gong Datok	51827	23121	659	89	0	LOT 7003-B, jalan mengabang telipod kg, Batu Rakit, 21030	+60172210244
 A&W Mydin Gong Badak	65245	64072	32	88	0	Lot PT35511, Kuala Nerus, 21300	+6096621259
-APM Negeri Terengganu	63465	60397	133	88	1	APM Negeri Terengganu, Jalan Lapangan Terbang, 21300, Kuala Terengganu	
+APM Negeri Terengganu	63465	60397	133	88	0	APM Negeri Terengganu, Jalan Lapangan Terbang, 21300, Kuala Terengganu	
 Al-Baron Gong Badak	56945	33257	75	88	1	No.4 Taman Anjung Permata Kampung Gong Badak, Jalan Batu Rakit, Kuala Nerus, 21300	+601121005199
 Bistro Anak Jantan	49561	11632	2	88	1	Hadapan Masjid Mengabang Telipot, Jalan Masjid, Batu Rakit, 21030	+60189050790
 Chhemoh Tehhah Delicious	38655	7329	2	88	1	CHHEMOH TEHHAH MINI KITCHEN B-142 TAMAN PERUMAHAN WAKAF TENGAH, Batu Rakit, 21030	+60145096033
 Emporium Hock Kee Seng	54624	44581	92	88	1	Jalan Tengku Ampuan Intan Zaharah, Kuala Nerus, 21300	
-Fakulti Sains Perikanan dan Akuakultur - FSPA UMT	62264	26478	56	88	1	Fakulti Sains Perikanan dan Akuakultur, Universiti Malaysia Terengganu, Batu Rakit, 21030	+6096685001
+Fakulti Sains Perikanan dan Akuakultur - FSPA UMT	62264	26478	56	88	0	Fakulti Sains Perikanan dan Akuakultur, Universiti Malaysia Terengganu, Batu Rakit, 21030	+6096685001
 Farmasi GPharmax Kuala Nerus	51003	23245	181	88	0	10376, Jalan Mengabang Telipot, Batu Rakit, 21030	+60197643685
 Gemilang Guest House	57827	54228	17	88	1	Jalan Tembusu 3, Kuala Nerus, 21300	+60129537745
 HNR Inn	55916	38506	1	88	0	Jalan Gong Badak, Kuala Nerus, 21300	+60139618283
@@ -272,7 +272,7 @@ Petron Gong Badak	54983	43372	41	88	0	Kuala Nerus, 21300	+6096664102
 Petronas	40152	14394	41	88	1	Batu Rakit, 21030	+60199624986
 Restoran GB Food Garden - Gong Badak	54692	49545	2	88	1	Kuala Nerus	+601115054770
 SMK Padang Kemunting	37808	27211	50	88	1		+6096698212
-SalomaCafe ikan bakar portugis petai	61582	56509	28	88	1	Lot 40528 jalan pantai tok jembal, Kuala Nerus, 21300	+601128994115
+SalomaCafe ikan bakar portugis petai	61582	56509	28	88	0	Lot 40528 jalan pantai tok jembal, Kuala Nerus, 21300	+601128994115
 Surau Al Bukhari, Taman Desa Tanjung Damai	49999	52857	36	88	1	Kuala Nerus	
 Tadika Tahfiz Aulad	45994	26969	52	88	1	Taman Akasia, Batu Rakit, 21300	+60139944144
 Warung Rimba Kencana Roti Canai	52303	34547	16	88	1	Unnamed Road, Kuala Nerus, 21300	+60189107002
@@ -285,7 +285,7 @@ KG Darat Batu Rakit	17134	1147	64	87	0	Kuala Terengganu	+6096694177
 KTC7 - KN City	53879	41155	277	87	1	KTC7 Mini Football, LOT PT 12105 K (H, SM 1285, MUKIM, Kawasan Perindustrian Gong Badak, Kuala Nerus, 21200	+60194133660
 Kg Tertak Batu Marang	57810	25533	64	87	0	Kg Tertak Batu, Kuala Nerus, 21600	
 Kg. Balai Maras	34400	14060	64	87	0	Batu Rakit	
-Nasi Dagang Kaktie Che Wer	24177	15807	44	87	1	7151 Kampung Tanjung Batu Rakit, 21030	+60139526833
+Nasi Dagang Kaktie Che Wer	24177	15807	44	0	0	7151 Kampung Tanjung Batu Rakit, 21030	+60139526833
 Pesto Pizza Wakaf Tengah	38189	7527	47	87	1	114 Jalan Selasih 5, Batu Rakit, 21030	
 Restoran Nasi Ayam Yazzid	34685	4992	2	87	1	Restoran Nasi Ayam Golek, Kuala Terengganu, 21030	+60139714080
 Setiu Auto Parts and Supply	41904	64722	87	87	1	5969 tepoh, Kuala Nerus, 21060	+60139108286
@@ -315,7 +315,7 @@ Pusat Asasi Sains dan Perubatan UniSZA - PUSPA	50966	23072	56	86	1	Pusat Asasi S
 Sanadi Hadi Optometri	64836	62804	327	86	1	PT 35327, DATARAN AUSTIN (SEBELAH ARIANI, Jalan Gong Badak, Kuala Nerus, 21300	+601110234252
 Surau Al Ansar Kg Pengkalan Maras سوراو الأنصار	42774	8285	98	86	1	Jalan Sejahtera, Batu Rakit, 21030	+60133505589
 Surau Pak Tuyu	55626	21207	36	86	1	Kampung Pak Tuyu, Batu Rakit	
-Taman Desa Tanjung Damai	48218	61119	64	86	0	TAMAN DESA TANJUNG DAMAI, Kuala Nerus, 21300	
+Taman Desa Tanjung Damai	48218	61119	64	0	0	TAMAN DESA TANJUNG DAMAI, Kuala Nerus, 21300	
 Taman Perumahan Gong Badak 4	49094	28466	27	86	0	J88 Tmn Perumahan Gong Badak 4, Kuala Nerus	
 The Seroja Home	42120	15100	17	86	1	PT 32113 A, Kuala Nerus, Batu Rakit, 21030	+60195338940
 Villa sentosa	57156	47868	1	86	0	Villa Sentosa Roomstay\n, Kuala Nerus	+60169893434
@@ -334,8 +334,8 @@ Kompleks Sukan Tengku Muhammad Ismail	61286	27288	42	85	1	T145, Kuala Nerus, 213
 Kusyen GPJ (GongPakJin)	48685	22514	45	85	1	Lot 8950, Mengabang Telipot, Batu Rakit, 21030	+60199439420
 Madrasah Moden Terengganu Kuala Nerus (SMIDI Kuala Nerus)	37779	9159	52	85	1	Batu Rakit, 21030	+6096694426
 Nuha Homestay Kuala Terengganu	58959	29043	256	85	1	Lot 18553 Taman Jaza Sari Iman, Kuala Terengganu, 21030	+60137702560
-Pejabat Pertanian Daerah Kuala Nerus	21077	24448	133	85	1	PEJABAT PERTANIAN DAERAH KUALA NERUS\nBANGUNAN GUNASAMA \nKOMPLEKS PENTADBIRAN\nBANDAR AL-WATHIQU BILLAH\nKUALA NERUS, Batu Rakit, 21300	+6096653015
-Pejabat Pertanian Daerah Kuala Nerus	40351	34256	133	85	1	PEJABAT PERTANIAN DAERAH KUALA NERUS\nBANGUNAN GUNASAMA \nKOMPLEKS PENTADBIRAN\nBANDAR AL-WATHIQU BILLAH\nKUALA NERUS, Batu Rakit, 21300	+6096653015
+Pejabat Pertanian Daerah Kuala Nerus	21077	24448	133	85	0	PEJABAT PERTANIAN DAERAH KUALA NERUS\nBANGUNAN GUNASAMA \nKOMPLEKS PENTADBIRAN\nBANDAR AL-WATHIQU BILLAH\nKUALA NERUS, Batu Rakit, 21300	+6096653015
+Pejabat Pertanian Daerah Kuala Nerus	40351	34256	133	0	0	PEJABAT PERTANIAN DAERAH KUALA NERUS\nBANGUNAN GUNASAMA \nKOMPLEKS PENTADBIRAN\nBANDAR AL-WATHIQU BILLAH\nKUALA NERUS, Batu Rakit, 21300	+6096653015
 PrintSokmo Printing & Plaque Custom Terengganu	39054	64551	222	85	1	KS2, Ruang Niaga Semarak Felda, Kuala Nerus, 21060	+60166978495
 Universe Komputer UMT Unisza	60768	25953	6	85	0	Lot 5, Kompleks Siswa, Universiti Malaysia Terengganu, Kuala Terengganu, 21030	+60179486472
 Yayasan Amal Malaysia	57435	50846	30	85	1	Taman Hidayah, No. 30431 Tingkat Atas Rumah Kedai, Jalan Gong Badak, Kuala Nerus, 21300	+60199824100
@@ -344,7 +344,7 @@ ABI Aircond & Tayar	59079	54031	104	84	1	10 Jalan Gong Badak, Kuala Nerus, 21300
 Bank Rakyat	57036	33125	178	84	1	No. 1,2 & 3, Taman Tanjung Permata, Kampung Gong Badak, Jalan Batu Rakit, 21300, Kuala Terengganu, Terengganu, Kuala Nerus	+6096673076
 D'Rumoh Pata	55267	16359	2	84	1	Lot 8613, Kampung Tanjung Gelam, Batu Rakit, 21300	+60169206940
 D'ngusik	46262	9317	385	84	1	C3GC+5R D'NGUSIK, 21030 Kuala Terengganu, Terengganu, Batu Rakit	+601125882868
-Fakulti Sains Perikanan dan Akuakultur - FSPA UMT	58458	23249	56	84	1	Fakulti Sains Perikanan dan Akuakultur, Universiti Malaysia Terengganu, Batu Rakit, 21030	+6096685001
+Fakulti Sains Perikanan dan Akuakultur - FSPA UMT	58458	23249	56	0	0	Fakulti Sains Perikanan dan Akuakultur, Universiti Malaysia Terengganu, Batu Rakit, 21030	+6096685001
 Feza Mobile	38860	12253	156	84	1	10096-E, Kampung Wakaf Tengah, Batu Rakit, 21030	+60199431324
 Gong Badak Petshop and Aquarium	57378	46858	273	84	1	Kuala Nerus, 21300	+60183220800
 Hello Dobi - self service	56626	33662	100	84	1	Jalan Tengku Ampuan Intan Zaharah, Kuala Nerus, 21300	+60123549159
@@ -548,7 +548,7 @@ Nuh Arfa Homestay	61559	56475	1	76	0	No. 86, Taman Desa Pusu 3, Kuala Nerus, 213
 Pejabat Pos Gong Badak	52024	47377	82	76	1	Lot 2281, Jalan Gong Badak, Kuala Nerus, 21300	
 Perodua Sales Terengganu Helmi	54999	43296	61	0	0	LOT PT 14309P, Jalan Gong Badak, Kuala Nerus, 21200	+60148020020
 Surau Al Ikhwan Kampung Gong Sekolah	42854	11280	90	76	1	Surau Al Ikhwan Kampung Gong Sekolah, Kuala Terengganu, Terengganu Darul Iman, Batu Rakit	
-TEC MotorWerks	50397	65211	150	76	0	KTCC Mall Parking, tingkat 4, Lot PT4191 Muara Selatan, Kuala Terengganu, 20000	
+TEC MotorWerks	50397	65211	150	0	0	KTCC Mall Parking, tingkat 4, Lot PT4191 Muara Selatan, Kuala Terengganu, 20000	
 Taman Tanjong Permata Gong Badak	57776	34281	64	76	0	Kuala Nerus	
 Al Fateh Worldwide Travel and Tours Sdn.Bhd - #Terengganu	57082	50651	59	75	1	No. 18114, Tingkat atas, Lot Perkedaian Taman Sejati Gong Badak, Jalan Tembesu, 21300 Kuala Nerus, Terengganu	+6096674443
 Asrama Puteri Pra Tahfiz Perkaya Kuala Terengganu	51700	28100	98	75	0	Lot PT 2204 Kampung Kubang Parit, Kuala Nerus, 20050	+6096263290
@@ -655,7 +655,7 @@ Luxury Homestay Kuala Terengganu (Villa Lavenda)	42149	5883	70	71	0	LOT 84012B, 
 MK Ayam Kapong	64375	56195	74	71	1	Lot 11059 Kampung Tanjung Jaafar Jalan Lapangan Terbang, Kuala Nerus, 21300	+60182774841
 Masjid Kg Pulau Rusa	62930	42730	36	71	1	Manir	
 Pasti Nurul Ain Wakaf Tengah, Kg Pengkalan Maras	43332	7411	51	71	0	Jalan Pantai Pengkalan Maras, Mengabang Telipot 21030 Kuala Nerus, Batu Rakit	
-Pasti Nurul Ain Wakaf Tengah, Kg Pengkalan Maras	36864	9083	51	71	0	Jalan Pantai Pengkalan Maras, Mengabang Telipot 21030 Kuala Nerus, Batu Rakit	
+Pasti Nurul Ain Wakaf Tengah, Kg Pengkalan Maras	36864	9083	51	0	0	Jalan Pantai Pengkalan Maras, Mengabang Telipot 21030 Kuala Nerus, Batu Rakit	
 Perpustakaan Desa Wakaf Tengah	36260	8779	137	71	1	Jalan Batu Rakit, 21030	
 Restoran Selera Som Tam	57139	23984	2	71	1	T145, Jalan, Batu Rakit, 21030	+60109145800
 Sri Impian Restaurant and Catering	39008	64582	2	71	1	T147, Kuala Nerus, 21060	+60199995576
@@ -684,7 +684,7 @@ Faez Baung Tempoyak	56991	48747	2	69	0	Lot 13769, Jalan Gong Badak, Kuala Nerus,
 Idzfar Azhar and Associates	50232	33293	342	69	0	Jalan Kubur Sharif, PT 29769, Aras 2, Kuala Nerus, 21300	+60199262227
 Jah Guest House Terengganu	54272	36080	1	69	0	M417, Jalan Inai 3, Perumahan Gong Badak, Kuala Nerus, 21300	+60134668960
 Kedai nasi ayam Yunan matrafi	57133	49467	152	69	0	simpang 3 nak gi ke tok Jembal, Kuala Nerus	+60129665226
-Kedai nasi ayam Yunan matrafi	54772	35690	152	69	0	simpang 3 nak gi ke tok Jembal, Kuala Nerus	+60129665226
+Kedai nasi ayam Yunan matrafi	54772	35690	152	0	0	simpang 3 nak gi ke tok Jembal, Kuala Nerus	+60129665226
 Kembang Corner	39202	12711	2	69	0	A1860G simpang empat kampung wakaf tengah,batu rakit kuala terengganu	+60187835934
 Klinik Syed Salleh	55955	23922	188	69	0	Mengabang telipot, B74, Batu Rakit, 21030	+6096591911
 Kunyek2	54875	45113	147	69	0	Lot 13224, Kawasan Perindustrian Gong Badak, Hock Kee Seng Gong Badak, Kuala Nerus, 21300	+60139200077
@@ -732,7 +732,7 @@ Wonabee Baby Shop	58095	51339	386	65	0	13954, Jalan Gong Badak, Kuala Nerus, 213
 z'sabavilla30	58731	52939	1	65	0	lot WKW 30 anjung damai taman setia damai gong badak Kuala nerus	+60109406630
 Alpro Pharmacy	65023	63201	181	64	0	Lot PT 35321, Jalan Tembesu 1, Kuala Nerus, 21300	+60194762923
 East Coast Forklift Engineering and Services	52872	38244	439	64	0	Lot 8338K, Kuala Nerus, 21300	+60133938988
-IKRAM Terengganu	38900	64384	98	64	0	1 Jalan Pejabat, Kuala Terengganu, 20200	
+IKRAM Terengganu	38900	64384	98	0	0	1 Jalan Pejabat, Kuala Terengganu, 20200	
 ISN Zon Timur	64562	55920	133	64	0	Gerbang Sukan Negeri Terengganu, Jalan Lapangan Terbang, Gong Badak, Kuala Nerus, 21300	+6096674073
 Kedai Makan Selera Timur	65166	64686	16	64	0	87, Jalan Gong Badak, Kuala Nerus, 21300	+6096671050
 Kg Baru Tepoh	30611	56850	64	64	0	Lot, 12445, Kampong Banggol nyor, Gemuroh, Kuala Nerus, 21060	+60195664189
@@ -891,7 +891,7 @@ Seminar Terengganu	61434	57402	45	54	0	jalan tengku ampuan intan zaharah, Kuala 
 Villa Al Zahra Kuala Nerus	40567	7379	70	54	0	Lot 85024 Kg Pengkalan Maras ,21030 Kuala Nerus, Batu Rakit	+60129868919
 seri nelayan seafood	52599	13503	2	54	0	T145, Batu Rakit, 21300	+60194000359
 Arissa MZ Homestay	54021	48540	70	53	0	BATU 11 JALAN GELAM 2/1\nKAWASAN PERINDUSTRIAN GONG BADAK, Kuala Nerus, 21300	+60109850084
-Coway Kuala Nerus	12800	41915	12	53	0	Lot 13766 Tingkat Bawah, Batu Enam Mukim Kuala Nerus Jalan Kelantan, 21200, Kuala Terengganu, Terengganu, 21200	+60176597728
+Coway Kuala Nerus	12800	41915	12	0	0	Lot 13766 Tingkat Bawah, Batu Enam Mukim Kuala Nerus Jalan Kelantan, 21200, Kuala Terengganu, Terengganu, 21200	+60176597728
 FA Salon Muslimah	57071	49626	111	53	0	LOT 15643D, Kuala Nerus, 21300	+60139156111
 Fariz's Barber Shop	65484	65264	110	53	0	12387-A, Jalan Tengku Ampuan Intan Zaharah, Kampung Banggol Air Lilih, Kuala Nerus, 21200	+601129334419
 Hospital Raja Perempuan Zainab II	40470	40521	248	0	0	Hospital Raja Perempuan Zainab II, Batu Rakit	

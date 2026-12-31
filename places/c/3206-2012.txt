@@ -57,8 +57,8 @@ Surau Taman Bukit Ampang	307	15257	36	97	1	1, Lorong Mutiara 1, Ampang, 68000
 Tadika Dagang Jaya	1229	21183	106	97	1	78, Jalan Dagang 6, Ampang, 68000	+60342917360
 Taman Awam dan Taman Mini Botani	204	6617	27	97	1	Taman Bukit Indah, Ampang	
 Tanah Perkuburan Taman Kosas	768	12731	307	97	1	Jalan Dato Mufti, Ampang, 68000	
-Ampang Tuition Centre 学达教育补习学院(安邦太子园)	7878	21031	6	96	0	9c Jalan Putra 4, Ampang, 68000	+60163493700
-CIC Bukit Indah Ampang	1023	6581	287	96	1	Taman Bukit Indah, Ampang, 68000	+60342853525
+Ampang Tuition Centre 学达教育补习学院(安邦太子园)	7878	21031	6	0	0	9c Jalan Putra 4, Ampang, 68000	+60163493700
+CIC Bukit Indah Ampang	1023	6581	287	0	0	Taman Bukit Indah, Ampang, 68000	+60342853525
 Chicken Chop	31243	32814	2	96	1	Exit B52, Hulu Langat, 43100	+60174084086
 D'Bond Autoworks	4289	17220	150	96	1	47, Jalan LJ 2, Ampang, 68000	+60129177236
 Enrich Fitness	2577	16388	49	96	1	No.3, Destar Arena, Jalan Taman Putra, Ampang, 68000	+60162689072
@@ -109,7 +109,7 @@ Pasar tani pekan bt 14 hulu langat	27869	36091	252	94	1	Jalan hulu langat ampang
 Pusat Tuisyen Ekspres Minda	17595	48304	287	94	1	47-1, Jalan Lagenda Suria 1, Hulu Langat, 43100	+60133952817
 Restoran Add Ikan Bakar Bellamy	4937	63086	2	94	0	5615 Kampung Bukit Raya Batu 10, Cheras, 43100	+60198615256
 Sekolah Kebangsaan Lembah Jaya	6371	18581	50	94	1	Jalan 9A, Ampang, 68000	+60342916046
-Signature Loft	8180	40960	127	94	1	No.148-1, Jalan Dataran Cheras 9, Dataran Perniagaan Cheras, Batu 9, 43200	+60173117338
+Signature Loft	8180	40960	127	0	0	No.148-1, Jalan Dataran Cheras 9, Dataran Perniagaan Cheras, Batu 9, 43200	+60173117338
 Surau Al Muqarrabin	17356	43355	36	94	0	Jalan 10/1C, Hulu Langat, 43100	
 Surau Al Muttaqin Kg Dusun Tua	43764	17286	36	94	1	KJ139 SRA, Hulu Langat, 43100	
 Surau Ulul Azmi	1348	9412	36	94	1	Jalan Bukit Indah 3/4, Ampang, 68000	
@@ -141,7 +141,7 @@ Surau Kg Bkt Sg Putih	9033	13879	90	93	1	77 Kg Bkt Sg Putih, Jalan Khalifah Yazi
 Surau Nurul Hidayah	1376	63666	36	93	0	Jalan Kemacahaya, Cheras, 43200	
 Tadika Ukir Bestari	22863	38895	106	93	1	2, Jalan Impian Langat 4, Hulu Langat, 43100	+60109377372
 The Terateh	29246	36658	28	93	1	The terateh, lot 13596, Kampung Rantau Panjang, 43100 Hulu Langat	+601169757685
-Zaharin Agency Etiqa Takaful	1052	14158	270	93	1	3a Jalan AWF 3A, Ampang, 68000	+60193383018
+Zaharin Agency Etiqa Takaful	1052	14158	270	93	0	3a Jalan AWF 3A, Ampang, 68000	+60193383018
 AJ Home Design	16236	48754	86	92	1	Jln Seri Mas 1, Hulu Langat, 43100	+60163857033
 BrezzaHill Bukit Ampang Permai	4858	30374	77	92	1	Kampung Tasek Permai, 68000 Ampang Jaya, Pandan Indah	+60125377916
 Casa Suria	403	62514	6	92	0	Casa Suria, Jalan Kemacahaya, Cheras, 43200	+60143120868
@@ -220,7 +220,7 @@ Tadika Seri Arif Jaya	4431	22332	50	88	1	1195 Lorong Indah 7, Ampang, 68000	+601
 Tiara Intan Condominium	2770	5319	6	88	0	Condo Tiara Intan Condominium, Jalan Bukit Indah 3/19, Ampang, 68000	+60342700125
 Warung D'Manggis	32625	29819	74	88	1	Hulu Langat, 43100	+601123858218
 Warung Pak Tam	15837	45010	28	88	1	Hulu Langat, 43100	+60172086263
-Zaharin Agency Etiqa Takaful	7577	18183	270	88	1	3a Jalan AWF 3A, Ampang, 68000	+60193383018
+Zaharin Agency Etiqa Takaful	7577	18183	270	0	0	3a Jalan AWF 3A, Ampang, 68000	+60193383018
 CS Project and Engineering Services	648	21158	354	87	1	51, Jalan Dagang 8, Ampang, 68000	+60193539099
 Eiman Auto World	1354	14182	150	87	1	No 12 & 13, Jalan Awf 3a, Ampang, 68000	+60192283278
 Genius Aulad Hulu Langat	18432	47358	106	87	1	3-1 & 5-1, Jalan Lagenda Suria 1, Hulu Langat, 43100	+601110400242
@@ -252,8 +252,8 @@ Kolam Pancing Fitri	28404	14246	334	86	1	Majlis Perbandaran Kajang, 43100	+60183
 Laman Nur Kasih	27772	16262	129	86	1	Lot 10750, Jalan Felcra Semungkis, 43100	
 Madrasatul Muizzah	6268	61500	36	86	0	Kg Bukit Raya, Cheras, 43100	
 Mobisso Industries Sdn. Bhd.	31880	37793	419	86	1	Lot 762,763,Jalan Hulu Langat, Pandan Indah, 68000	+60342965341
-New Hup Lee Coach Builders	40703	37575	150	86	1	12 Jalan Sungai Tekali, Hulu Langat, 43100	
-New Hup Lee Coach Builders	30305	38731	150	86	1	12 Jalan Sungai Tekali, Hulu Langat, 43100	
+New Hup Lee Coach Builders	40703	37575	150	86	0	12 Jalan Sungai Tekali, Hulu Langat, 43100	
+New Hup Lee Coach Builders	30305	38731	150	0	0	12 Jalan Sungai Tekali, Hulu Langat, 43100	
 Restoran Almajuna	16941	48853	74	86	1	Taman Lagenda, Hulu Langat, 43100	
 Sate Minang & Bakso D'Pallet	21099	44458	2	86	1	79, Jalan Intan, Hulu Langat, 43100	+60149344692
 Sri Bayu Apartment	1223	62455	6	86	0	SRI BAYU APARTMENT, Jalan Kemacahaya, Cheras, 43200	+60390765371
@@ -284,7 +284,7 @@ Batu 17 Hulu Langat	47098	7444	64	84	0	Batu 17 Dusun Tua, Hulu Langat, 43100
 Klinik Addin Hulu Langat	18944	46960	34	84	1	6 Jalan Delima, Hulu Langat, 43100	+601117709761
 Lifeview Eyewear	17590	48302	258	84	1	Jalan Lagenda Suria 1, Hulu Langat, 43100	+60196383035
 Moza Saloon	16196	44332	110	84	0	19 2, Jalan Perkasa Indah 1, Hulu Langat, 43100	+60173025136
-MozaStudio7417	18159	48178	45	84	1	70g Jalan Lagenda Suria 3, Hulu Langat, 43100	+60173025136
+MozaStudio7417	18159	48178	45	84	0	70g Jalan Lagenda Suria 3, Hulu Langat, 43100	+60173025136
 Pusat Tuisyen Puncak Menara	21452	46548	433	84	1	Tingkat satu,, 16, Jalan Mutiara 4/2, Hulu Langat, 43100	+60134041722
 Sara Auto Spray- Ampang	3873	17400	150	84	1	23g, 1, Jalan LJ 1, Ampang, 68000	+60184714943
 Sbai Thai Mini Market Seremban	1047	14125	3	84	1	Sbai Thai Restaurant  at  Ampang, 68000	+60149454289
@@ -294,7 +294,7 @@ Tmn Bukit Ampang	113	15119	986	84	1	Ampang	+60162962628
 flat ampang saujana	9704	21151	152	84	1	Persiaran Saujana, Ampang, 68000	+60135219528
 云海营sea of clouds hulu langat	37950	46895	246	84	1	sea of clouds Hulu langat\n\n, Cheras, Selangor, 43100	+60123221806
 Batu 14,hulu Langat	30714	34376	232	83	1	Hulu langat, 43100	+60145281628
-Batu 17 Hulu Langat	49675	8376	64	83	0	Batu 17 Dusun Tua, Hulu Langat, 43100	
+Batu 17 Hulu Langat	49675	8376	64	0	0	Batu 17 Dusun Tua, Hulu Langat, 43100	
 Beranda Kasih Wedding Place	33940	21266	72	83	1	Unnamed Road, 656, Jalan Kampung Sungai Semungkis, Hulu Langat, 43100	+60192762219
 Bukit Sungai Puteh	9044	13379	129	83	0	51, Jln. Saidina Ali, Ampang, 68000	
 Cuckoo Hulu Langat	15081	45504	45	83	1	22 Jalan 4, Hulu Langat, 43100	+60123455285
@@ -337,7 +337,7 @@ Gerai nasi ayam alang	49243	4948	2	81	1	KJ88 Balairaya BT 17 (Opp, Majlis Perban
 Kedai Kopi Tian Loy	30237	38757	11	81	0	Jalan Sungai Tekali, Hulu Langat, 43100	+601116872232
 Kem Iman D'Semungkis	37171	1331	129	81	1		+60193824655
 Klinik Utama 24 Jam Hulu Langat	17982	47904	88	81	1	Jalan Lagenda Suria 1, Hulu Langat, 43100	+60134513207
-MozaStudio7417	16196	44332	45	81	0	70g Jalan Lagenda Suria 3, Hulu Langat, 43100	+60173025136
+MozaStudio7417	16196	44332	45	0	0	70g Jalan Lagenda Suria 3, Hulu Langat, 43100	+60173025136
 OYO 425 Hotel Gs Inn	1337	14148	1	81	0	"Jalan 3, 9", Ampang, 68000	
 Perpustakaan Ampang Waterfront	2366	14193	137	81	1	Jalan AF 5, Ampang Waterfront, 68000	+60342919997
 Poliklinik Medikurnia	7236	12685	88	81	1	B3G03 and B3G04 , Block 3,, Jalan Permai 3, Off Jalan Bukit Belacan, Desa Lembah Permai, Ampang, 68000	+60342800008
@@ -358,7 +358,7 @@ Lubuk Manggis Cottage	7151	27352	180	80	1	Kg Lubuk Manggis Jln Pansun, Hulu Lang
 Marisini Tomyam	6809	13359	44	80	1	Unnamed Road, Ampang, 68000	+60189889561
 Prowaste Venture Sdn Bhd	28364	41541	715	80	1	No3315b, kampung sungai sop, batu 14, Hulu Langat, 43100	
 Reach Advertising	3976	17829	509	80	0	25 Jalan Ampang, Bandar Kuala Lumpur, 50450	+60126177559
-Restoran D'laris	1120	8569	2	80	1	3 Medan Bukit Indah, Ampang, 68000	+60122691932
+Restoran D'laris	1120	8569	2	80	0	3 Medan Bukit Indah, Ampang, 68000	+60122691932
 Shailini Beauty Bridal and Saloon	1490	25582	224	80	1	No. 345A lot 385, Pandan Indah, 68000	+60123349753
 Surau Al-Hakimin	1911	12172	36	80	0	Ampang, 68000	
 Taman Lagenda Suria	18397	48189	64	80	0	62 Jalan Lagenda Suria 3, Hulu Langat, 43100	+60193998246
@@ -384,7 +384,7 @@ AP One Motorsport	3447	17200	268	78	1	3 Jalan LJ 2, Ampang, 68000	+60123546275
 BAKMEE (Ayam Gepuk • Bakso • Mee Ayam)	7713	11683	108	78	1	B2-G, 28, Desa Lembah Permai, Ampang, 68000	+601154153653
 Bt 9,hulu langat cheras,selangor darul ehsan	1325	64378	80	78	0	Batu 9, Hulu Langat, Cheras, 43200	
 Carrefour Ampang	1768	15909	178	78	1	Jalan Taman Putera, Taman Dagang Permai, Ampang, 68000	+60342891802
-Choon Hwa School	28285	36192	50	78	0	25 Jalan Hulu Langat, 43100	
+Choon Hwa School	28285	36192	50	0	0	25 Jalan Hulu Langat, 43100	
 Istana Takeishi BB Park Avenue	9978	11668	80	78	0	122, Jalan Saidina Hamzah, Ampang, 68000	
 Kampung Sungai Gahal	27573	26935	64	78	0	Batu 18, Hulu Langat	
 Kampung Sungai Serai , Hulu Langat	7310	57986	64	78	0	Hulu Langat	
@@ -393,7 +393,7 @@ Kg. Bukit Raya, Hulu Langat	5734	63044	64	78	0	Hulu Langat, Kuala Lumpur
 King Kong Furniture	6792	60648	86	78	1	Jln Hulu Langat, Cheras, 43200	+60192397630
 Klinik Pergigian Sofea Hulu Langat	17430	48449	35	78	1	57-1, Jalan Lagenda Suria 1, Taman Lagenda Suria Hulu Langat, 43100	+60199487099
 MHS Body Paint&Car Service	6974	59603	45	78	1	10 Jalan Bukit Raya 2, Hulu Langat, 43100	+60172975568
-Nursery Little Kebun	31999	31833	135	78	1	20 Jalan Hulu Langat, 43100	+60179110049
+Nursery Little Kebun	31999	31833	135	78	0	20 Jalan Hulu Langat, 43100	+60179110049
 Nwans Resources	1501	14227	72	78	1	13-1, Jalan Awf 3a, Ampang, 68000	+60342922622
 Pusat Khidmat Rakyat Penyelaras DUN Lembah Jaya	1797	14080	98	78	0	13 Jalan AWF 3A, Ampang, 68000	
 Pusat Latihan YADIM	39759	37641	375	78	1	2 Jalan 1, Hulu Langat, 43100	
@@ -598,7 +598,7 @@ Taman Indah Jaya, Ulu Langat	29468	33998	64	74	0	Hulu Langat
 Ziela Kitchen	19000	46228	2	74	1	130, Jalan Cempaka 3, Hulu Langat, 43100	+60163212921
 معهد بريتانيا لتعلم اللغة الانجليزية	9591	57746	427	74	0	Menara Genesis HSBC 33 Jalan Sultan Ismail, Bukit Bintang, Bandar Kuala Lumpur, 50250	+60327327278
 @Batu 12, Hulu Langat	22932	42229	64	73	0	28 Pinggiran Nanding, Hulu Langat, 43100	
-Abah Gadget & Repairing - Ampang	7464	21949	45	73	0	507, jalan pandan kemajuan kg.pandan 55100, Ampang	+60122677362
+Abah Gadget & Repairing - Ampang	7464	21949	45	0	0	507, jalan pandan kemajuan kg.pandan 55100, Ampang	+60122677362
 Akok D’Langat	22875	42720	44	73	1	2894, B52, Hulu Langat, 43100	+60193767468
 Batu 14 Hulu Langat, Selangor	28859	36400	307	73	0	kg batu 14,hulu langat selangor	
 Batu 17 Dusun Tua	50483	8047	64	73	0	Batu 17 Dusun Tua, Hulu Langat, 43100	
@@ -639,7 +639,7 @@ Kg. Paya seberang, dusun tua	46091	15081	64	72	0	Hulu Langat
 Pesona Cinta Wedding	16110	48856	302	72	1	33-1, Jln Seri Mas 1, Hulu Langat, 43100	+60133334748
 Petronas	24473	30710	41	72	1	Hulu Langat	
 Petronas, Taman Sri Nanding Hulu Langat	17687	48208	147	72	1	Hulu Langat	
-Photon valley resort camp	36300	34714	375	72	1	19 Jalan 1, Hulu Langat, 43100	+60193655859
+Photon valley resort camp	36300	34714	375	0	0	19 Jalan 1, Hulu Langat, 43100	+60193655859
 Restoran Foodiigram	608	4137	2	72	0	11g Jalan Ampang Hilir, Bandar Kuala Lumpur, 55000	+60133263368
 Restoran Ikan Patin Sungai Pahang	18329	47975	2	72	0	1, Jalan Lagenda Suria 3/2, Hulu Langat, 43100	
 Restoran Permai	2184	25924	16	72	1	403, Jalan Permai, Pandan Indah, 68000	+60178009830
@@ -689,7 +689,7 @@ Sarah Satay & Katering	1229	25656	291	70	1	Lorong 5/23 Taman Tasik Tambahan, Pan
 Sungai Semungkis	25611	30270	64	70	0	Hulu Langat	
 Tadika Kemas Kampung Bukit Sungai Putih	8908	12302	106	70	0	9, Jalan Saidina Abu Bakar, Ampang, 68000	
 Taman Bukit Sekawan	16919	52603	64	70	0	Hulu Langat, 43100	
-Taman Dagang	528	8458	27	70	0	Jalan Dagang 1/1A, Taman Dagang, Ampang, 68000	
+Taman Dagang	528	8458	27	0	0	Jalan Dagang 1/1A, Taman Dagang, Ampang, 68000	
 Aathif Kitchen	6434	61503	2	69	0	Lot 1397 Kampung Bukit Raya, Cheras, 43100	+601110304801
 Kafe Nasi Aroma	7913	11382	44	69	0	B1-G, 01, Jln Permai 2, Ampang, 68000	+60192125733
 Katta Kayu Homestay	20673	47847	70	69	0	11, Jalan Casa Lagenda 2, Hulu Langat, 43100	+60123713424
@@ -732,7 +732,7 @@ Zacknina Residence Ampang	11	9120	72	67	0	1, Jln Bukit Indah 2/4, Ampang, 68000	
 Arina Tomyam Hulu Langat	42871	17499	16	66	0	2, Jalan Sentosa 6, Hulu Langat, 43100	+601110856006
 Dusun Garden Fairies	61456	2639	72	66	0	Lot 3578 Batu, 18, Jalan Sg. Jerang, Majlis Perbandaran Kajang, 43100	+60129711148
 F.Y.E Beauty Spa	18471	48215	224	66	0	Nazir Tukang Emas Hulu Langat, 2a Jalan Lagenda Suria 3/2, 43100	+60136965597
-F.Y.E Beauty Spa	37017	34505	224	66	0	Nazir Tukang Emas Hulu Langat, 2a Jalan Lagenda Suria 3/2, 43100	+60136965597
+F.Y.E Beauty Spa	37017	34505	224	0	0	Nazir Tukang Emas Hulu Langat, 2a Jalan Lagenda Suria 3/2, 43100	+60136965597
 HazAgro Farm	61480	5006	101	66	0	Jalan Sg. Jerang, Majlis Perbandaran Kajang, 43100	+60193139914
 Nanostix	16173	44884	286	66	0	G-12,Tingkat Bawah Jalan Perkasa1/1 ,Taman Perkasa Hulu Langat, 43100	+60122600707
 Passion Herbs Sdn.Bhd.	24479	30878	55	66	0	Jalan Pinggiran Delima 2/5, Hulu Langat, 43100	+60123130177
@@ -777,7 +777,7 @@ Saudagar Muhammad Al Fateh	15974	48896	55	64	0	b52, Kampung rantau panjang batu 
 Sham Sri Kantan Petshop	15320	49729	273	64	0	No 9A Ground floor, Hulu Langat, 43200	+60177065214
 Sri Maha Muthu Mariamman Temple, Taman Seri Nanding	19393	47798	264	64	0	9, Jalan Seri Nanding, Hulu Langat, 43100	
 UBK SK Lembah Jaya	5251	16844	50	64	0	lembah jaya selatan, Ampang, 68000	
-UBK SK Lembah Jaya	1809	14349	50	64	0	lembah jaya selatan, Ampang, 68000	
+UBK SK Lembah Jaya	1809	14349	50	0	0	lembah jaya selatan, Ampang, 68000	
 Art Trainer Football	16139	45609	224	63	0	21 Jalan Perkasa Indah 4, Hulu Langat, 43100	+60173648745
 Blue Diamond Resources	27585	36098	227	63	0	703, Jalan Hulu Langat, 43100	+60193965383
 Cahaya Kilat Express Sdn Bhd	7281	21922	244	63	0	F-11, 1st. Floor, Jalan Cahaya 1,Taman Cahaya Indah, Ampang, 68000	+60342958252
@@ -860,7 +860,7 @@ Knorr Malaysia	1433	16295	135	58	0	AEON BIG, Lot 613 Taman Dagang Permai Mukim A
 Kpk Auto & Tyre Service	7190	12587	150	58	0	5 Jalan Dagang Permai 4, Ampang, 68000	+60163402556
 Lenggong Steamboat & Grill	31880	31809	95	58	0	LOT 3091G, Shahpadu Hwy, Kampung Rantau Panjang, Hulu Langat, 41400	+60182946900
 Rimbunan Dagang SDN BHD Aluminium Kaca Decoration	41164	17203	227	58	0	10 Jalan Sentosa, Hulu Langat, 43100	+60146355128
-Sek Ren Islam Tahfiz Al-Quran Sungai Serai	10610	54442	63	58	0	19 Lorong Serai 1, Hulu Langat, 43100	+60132266639
+Sek Ren Islam Tahfiz Al-Quran Sungai Serai	10610	54442	63	0	0	19 Lorong Serai 1, Hulu Langat, 43100	+60132266639
 Stadium IKBN	45886	21127	458	0	0	Dusun Tua, Hulu Langat	
 Tadika Sri Tulip	5006	28312	106	58	0	Permai Ria, Jalan M, Pandan Indah, 68000	+60166916276
 Taman Permainan Bukit Indah	898	6301	27	0	0	Ampang	
@@ -922,7 +922,7 @@ Solar Window Tinted Shop	30185	38610	157	55	0	23, Jalan Sungai Tekali, Hulu Lang
 Zaidie Workshop	3515	17182	150	55	0	10, Jalan LJ 2, Ampang, 68000	+60136372724
 Aziz Darus	6883	18427	458	54	0	22 Jalan 9A, Ampang, 68000	+60182717626
 Essmart Systems Sdn. Bhd	472	15089	150	54	0	SH-1, Jalan Mutiara, Ampang, 68000	+60342885270
-Fame International Travel Sdn. Bhd.	188	9446	8	54	0	07 Medan Bukit Indah, Ampang, 68000	+60342922103
+Fame International Travel Sdn. Bhd.	188	9446	8	0	0	07 Medan Bukit Indah, Ampang, 68000	+60342922103
 Fatoni Tomyam Clasik	5074	63030	3	54	0	5615, jln hulu langat bt 10 kg bkt raya 43200 hulu langat selangor, Cheras	+60143106063
 Flat Kemboja	1023	10728	64	54	0	5, Jalan Indah 4, Ampang, 68000	
 GTR Burger Hulu Langat	16309	48767	74	54	0	Berhadapan 7-Eleven, 26, Jln Seri Mas 1, Hulu Langat, 43100	+60122812714
@@ -942,13 +942,13 @@ Terapi Hakimi	20866	44862	281	54	0	67 Jalan Intan, Hulu Langat, 43100	+601931398
 Teratak Singgang	13926	51095	16	54	0	5560-D, Batu 11 3/4, Kg. Sungai Serai, Hulu Langat	+60133131313
 Vital Care Enterprise SB	4306	27888	291	54	0	2173 Jalan Permai J, Pandan Indah, 68000	+60172381999
 Wah Nam Cement Products	39941	37881	441	54	0	Lot 7134, Batu 14, Jalan Sungai Tekali, Hulu Langat, 43100	+60390215622
-Warisan ajaib Kerispi rempeyek	23170	53054	74	54	0	jalan sg long, Hulu Langat, 43100	+60192904857
+Warisan ajaib Kerispi rempeyek	23170	53054	74	0	0	jalan sg long, Hulu Langat, 43100	+60192904857
 Weng Jing Trading	3914	17062	316	54	0	23g, Jalan LJ 2, Ampang, 68000	+60342700768
 炬光宫 Goey Gwong Gung	608	27319	145	54	0	460, Lrg Permai 25, Pandan Indah, 68000	+601112005968
 A-Look Eyewear	1416	15916	258	53	0	Lot F2.44, First Floor, Aeon Big @ Ampang, 68000	+60342854317
 BCMS Industries	40909	39308	124	53	0	No. 27 & 29, Jalan Tekali 3, Hulu Langat, 43100	+60122138693
 Baitul Khair Izzatul Huda Hulu Langat	24706	38179	50	53	0	LOT 3902 KAMPUNG BISTARI SG. MICHU, Hulu Langat, 43100	
-Balik Kampung Villa	34377	36192	70	53	0	12 Jalan Pangsoon, Hulu Langat, 43100	
+Balik Kampung Villa	34377	36192	70	0	0	12 Jalan Pangsoon, Hulu Langat, 43100	
 Bateri Kereta Lembah Jaya	3646	15263	6	53	0	5 Jalan Sri Kemuning, Ampang, 68000	+60195426650
 Burger D'Bustop	34133	28365	203	53	0	KM22. 5 kampung sungai semungkis, Hulu Langat, 43100	+60105658966
 Cloudaholic Lifestyle Vape Stall	18488	48315	135	53	0	Taman Lagenda Suria, Hulu Langat, Bandar Kuala Lumpur, 00000	+601121234434

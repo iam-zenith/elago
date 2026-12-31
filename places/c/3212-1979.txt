@@ -103,7 +103,7 @@ Masjid Kg Nangka Bekelam	29923	11548	36	83	1	Beklam
 Masjid Sultan Ibrahim Mukim Mujur	61633	47611	36	83	1	Kampung Mujur, Melawi, 16070	+60139353268
 IMIKA Bandar Baru Jelawat	57679	31120	45	82	1	PT 4346, Bandar Baru Jelawat, Melawi	+60103738477
 Kolam Pancing Ikan 99 Seterpa	10302	20842	334	82	1	Kg. Seterpa, Peringat, Banggu	+60139305244
-Kutip Parcel Centre	37364	0	135	82	1	LOT 2015 NO 2, Bachok, 16300	+6097762932
+Kutip Parcel Centre	37364	0	135	0	0	LOT 2015 NO 2, Bachok, 16300	+6097762932
 Masjid Mukim Kubang Telaga Bachok Kelantan	31874	48068	98	82	1	Masjid At Taqwa Mukim Kubang Telaga Gunong \n	+60199768663
 kampung badak,bachok	64489	17943	64	82	0	Bachok	+60199156253
 Kampung Bekelam	48645	3522	64	81	0	Beklam	
@@ -202,7 +202,7 @@ Sekolah Kebangsaan Pauh Lima, Bachok, Kelantan	21379	32063	254	73	1	Banggu
 bio aril	16037	39576	13	73	0	Unnamed Road, 16450, Ketereh	+60139980818
 Kedai Jahit Mimiey Design & Collection	60626	44166	475	72	0	Kedai Jahit Mimiey Design & Collection\nLOT 2845-A,JLN MUJUR JELAWAT\n16070 BACHOK\nKELANTAN, Melawi	+60138215680
 Masjid Kampung Permatang Pasir	41238	47367	36	72	1	Gunong	
-Noor Guest House Bachok	64210	53213	1	72	1	Pt 3665 kg alor pulai, Melawi, 16300	+60129608817
+Noor Guest House Bachok	64210	53213	1	72	0	Pt 3665 kg alor pulai, Melawi, 16300	+60129608817
 Sekolah Rendah Kebangsaan Tangok	62230	29925	40	72	1	Melawi	
 Desa Sri Kemunting A.K.A Kampung Beoh	53168	31097	64	71	0	Gunong	
 KG Mujor, Jelawat, Kelantan	64148	48962	64	71	0	Kampung Mujor, Pasir Puteh	
@@ -226,7 +226,7 @@ Terminal Bas Gunong	32188	49082	4	70	1	Gunong
 WanPro Services	8516	12153	464	70	1	2453-C, Jln Bukit Marak, Beklam, 16150	+60179604854
 Jabal Maraqy Sdn Bhd	7606	10558	194	69	0	PT 1279, KG RENIK, Jln Bukit Marak, Banggu, 16150	+60199240928
 Kedai Runcit C.A.M	7270	9903	13	69	0	Jln Bukit Marak, Banggu, 16400	+60139405656
-Noor Guest House Bachok	58385	27362	1	69	0	Pt 3665 kg alor pulai, Melawi, 16300	+60129608817
+Noor Guest House Bachok	58385	27362	1	0	0	Pt 3665 kg alor pulai, Melawi, 16300	+60129608817
 Parkskalo Homestay	1365	28447	70	69	0	Padang Mokan, PT2010, Peringat, 15670	+60179022010
 Taman Bator Harmoni	64278	57600	98	69	0	1443 taman bator harmoni, jalan harmoni 6 Kg Seneng, Gunong, 16300	+60148406462
 Empayar Mobile	41625	34777	259	68	0	Jalan Kampung Bukit Bator, Gunong, 16370	+60199300096
@@ -268,8 +268,8 @@ Nasi Kukus Ustaz	40994	32553	2	59	0	Lot 454 Chabang Tiga Bator Jelawat \n, Gunon
 masjid mukim pulau belanga official	3504	6037	36	0	0	masjid mukim pulau belanga sering kota Bharu Kelantan	
 Agropalas Enterprise	8817	12740	45	58	0	Lot 4543 Kg kubang palas, Beklam, 16150	+601115046866
 D&Y Snow Wash	13056	19074	404	58	0	212, Jln Bukit Marak, Banggu, 16400	+60142122112
-Homestay Jelawat Bachok	49464	31958	1	58	0	2KM Jelawat, Gunong, 16070	+60104694968
-Kambing Golek&Akikah Kelantan	7679	59279	72	58	0	Pt 1444, Jalan Belakang Sk Tegayong, Peringat, 16400	+60169861344
+Homestay Jelawat Bachok	49464	31958	1	0	0	2KM Jelawat, Gunong, 16070	+60104694968
+Kambing Golek&Akikah Kelantan	7679	59279	72	0	0	Pt 1444, Jalan Belakang Sk Tegayong, Peringat, 16400	+60169861344
 Kamidor Home Mart	21344	34045	6	58	0	S69, No 2118 A-C, Kubang Keranji, Jalan Pasir Puteh, Pasir Tumboh, Banggu, 16150	+60179156299
 Spa Bekam Addon	57867	30898	332	58	0	PT 4355, No 28 (Tingkat 2 Bandar Baru, Melawi, 16070	+60196588157
 tmz garage autopart	18636	54804	87	58	0	lot 1564 kg permatang pusu melor, Kota Bharu, 16400	+60129669845
@@ -286,7 +286,7 @@ Corndog Anak Ramai HQ	24007	31999	124	53	0	LOT 2263, Banggu, 16090	+60145056197
 D'Syaza KMK Corner	50420	31970	2	53	0	No, 289,Jln Klinik Desa 16030, Gunong, 16090	+601125504911
 NQ Jelawat Homestay	51182	30137	70	53	0	Jalan Perumahan Jelawat, Pekan, Gunong, 16070	+60175963076
 Kedai Kopi	18722	32007	28	52	0	55-s kampung pauh lima bangu 16090 kota bharu Kelantan, Banggu	
-Kedai Kopi	21197	34125	28	52	0	55-s kampung pauh lima bangu 16090 kota bharu Kelantan, Banggu	
+Kedai Kopi	21197	34125	28	0	0	55-s kampung pauh lima bangu 16090 kota bharu Kelantan, Banggu	
 ejusteel enterprise	50636	3150	45	52	0	lot 1007, Bachok, 16300	+60139690245
 Litar Go Kart Gunong	36233	53007	210	50	0	Melor, 16090	+60102048720
 Naura Homestay	16105	29123	70	50	0	LOT 1807, KAMPUNG BADAK MATI, Banggu, 16150	+60199192400

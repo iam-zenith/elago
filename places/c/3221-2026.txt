@@ -67,7 +67,7 @@ Max Inn Suite Hotel	15172	49579	1	96	1	12A, Jalan Susur Intan, Parit Raja, 86400
 Mr DIY	13226	51332	38	96	1	3a, Jalan Kristal 2A, Parit Raja, 86400	+60389611338
 Noh Southern Garage	18164	63620	150	96	1	Jalan Parit Raja Darat, Batu Pahat, 86400	+601110700339
 Putu Bambu Juriah	62640	10468	2	96	1	33 Jalan Kirana, Ayer Hitam, 86100	+60177473550
-RbbFood Supply	48469	28255	13	96	1	RBB FOOD OUTLET KEREPEK\nJALAN BESAR AYER HITAM YONG PENG, 86100	+60197050183
+RbbFood Supply	48469	28255	13	0	0	RBB FOOD OUTLET KEREPEK\nJALAN BESAR AYER HITAM YONG PENG, 86100	+60197050183
 Sotong House Ayer Hitam	62555	11525	13	96	1	no. 764, 86100, Jalan Batu Pahat, Ayer Hitam	+60197625255
 Thoyyib Mart	15422	49095	110	96	1	No. 14, Jalan Susur Intan, Taman, Parit Raja, 86400	+60197423110
 Waktu Lima	65473	12628	10	96	1	No. 10 (Ground Floor, 1, Jalan 1/1, Ayer Hitam, 86100	+60127576589
@@ -217,9 +217,9 @@ pondok sanggar warisan UTAG	15513	1433	13	85	0	parit Saleh ros, Ayer Hitam, 8650
 168 Restaurant & Cafeteria	13625	51649	10	84	1	14 Jalan Kristal 5, Parit Raja, 86400	+60127331121
 Ajak Tauchu	9790	47618	2	84	1	LC102, Jln Bahru, Parit Raja, 86400	+60197367295
 Asam Pedas Mak Ita Parit Raja	14011	51246	2	84	1	5, Jalan Kristal 4, Parit Raja, 86400	+60107098488
-Coway Ayer Hitam	64967	8720	12	84	1	12 Jalan Johor, Ayer Hitam, 86100	+60126725247
-Galeri Warisan Alam Sejagat	12589	51871	49	84	1	B15,Koperasi Parit Raja Bhd,Jalan Pasar, 86400	+60177790987
-Galeri Warisan Alam Sejagat	3828	49475	49	84	1	B15,Koperasi Parit Raja Bhd,Jalan Pasar, 86400	+60177790987
+Coway Ayer Hitam	64967	8720	12	84	0	12 Jalan Johor, Ayer Hitam, 86100	+60126725247
+Galeri Warisan Alam Sejagat	12589	51871	49	84	0	B15,Koperasi Parit Raja Bhd,Jalan Pasar, 86400	+60177790987
+Galeri Warisan Alam Sejagat	3828	49475	49	0	0	B15,Koperasi Parit Raja Bhd,Jalan Pasar, 86400	+60177790987
 Glosswërk Automobile Refinish	12180	50852	150	84	0	Noh Southern Garage, JP74-4, Lot 2529, Lorong Sentosa, Jalan Pasar, Parit Raja, 81300	+60177252926
 Heyee Cafe	6024	54258	10	84	0	2, Jalan Betik, Parit Raja, 86400	+601161441388
 Mak Nab & Family Cafe	12031	49701	28	84	1	A 23 Kompleks Niaga Parit Raja,Jalan Bahru Parit Raja, 86400	+60197362879
@@ -310,8 +310,8 @@ Institut Memandu Komuniti Dinamik	40891	35937	296	78	1	Lot 698, Batu Pahat, 8640
 Kampung Parit Sagil	53065	19452	64	78	0	Ayer Hitam	
 Masjid Parit Kuari	41955	47198	36	78	1	Parit Raja, 86400	
 Port Baru parit raja	12550	50938	10	78	1	7 Jalan Kristal, Parit Raja, 86400	+60176402528
-Pusat Jagaan Kanak-kanak Iman Taman Manis	17630	45462	40	78	1	3 Jalan Manis 5, Parit Raja, 86400	+6074545168
-Pusat Jagaan Kanak-kanak Iman Taman Manis	21401	44638	40	78	1	3 Jalan Manis 5, Parit Raja, 86400	+6074545168
+Pusat Jagaan Kanak-kanak Iman Taman Manis	17630	45462	40	78	0	3 Jalan Manis 5, Parit Raja, 86400	+6074545168
+Pusat Jagaan Kanak-kanak Iman Taman Manis	21401	44638	40	0	0	3 Jalan Manis 5, Parit Raja, 86400	+6074545168
 Pusat Tuisyen Lestariku	13567	51517	56	78	1	12, Jalan Kristal 5, Parit Raja, 86400	+60162222531
 Sekolah Agama Ayer Hitam	62805	11574	50	78	1	KM 1/4 Jalan Yong Peng Ayer Hitam Johor, 86100	
 Top Peak Car Accessories	14643	51088	87	78	1	15, Jalan Cempaka 1, Parit Raja, 86400	+60167469333
@@ -378,8 +378,8 @@ Parit Rasipan	1712	59785	64	76	0	Parit Raja	+60828222420
 Parit Rasipan	1285	62333	64	76	0	Parit Raja	+60828222420
 Parit Semarang, Parit Raja, Batu Pahat, Johor.	40220	36728	64	76	0	Batu Pahat	
 Playschool Little Caliphs Parit Raja	13943	50377	278	76	1	2, NO. 3A (1st Floor, Jalan Kristal, Parit Raja, 86400	+60137332545
-STI, Parit raja	6479	59338	102	76	1	Jalan Sekolah,  Parit Raja, Johor, 86400	+6074541232
-STI, Parit raja	11940	48342	102	76	1	Jalan Sekolah,  Parit Raja, Johor, 86400	+6074541232
+STI, Parit raja	6479	59338	102	76	0	Jalan Sekolah,  Parit Raja, Johor, 86400	+6074541232
+STI, Parit raja	11940	48342	102	0	0	Jalan Sekolah,  Parit Raja, Johor, 86400	+6074541232
 Sekolah Rendah Tahfiz Integrasi Ibnu Kamari	36425	40921	52	76	1	Jln Kluang, Batu Pahat, 86400	+6074543837
 Stesen Petronas Pekan Kulai - MS QAIRA	63868	12315	41	76	0	Lot 7320, Batu 21 1/4, Jalan Johor Bahru - Air Hitam,  Kulai, Johor, Ayer Hitam, 81000	+60137219219
 Tanah Perkuburan Islam Ayer Hitam	57827	17167	307	76	0	Lorong Wakaf Utama, Batu Pahat, 86100	
@@ -494,7 +494,7 @@ PORT Ngekek	13442	52933	20	66	0	1 Jalan Rona, Parit Raja, 86400	+60182411581
 SMK Datuk Menteri Rasmi	60763	5857	261	66	0	SEKOLAH MENENGAH KEBANGSAAN DATUK MENTERI, Ayer Hitam, 86100	+6077581134
 Sekolah Kebangsaan Ayer Hitam	58800	10411	40	66	0	Ayer Hitam	
 Balai Polis lama,Air Hitam	61109	7430	48	65	0	Ayer Hitam	
-Coway Parit Raja	18318	48991	12	65	0	1 Jalan Universiti 1, Parit Raja, 86400	+601137052276
+Coway Parit Raja	18318	48991	12	0	0	1 Jalan Universiti 1, Parit Raja, 86400	+601137052276
 D'Aman Homestay	15735	56386	70	65	0	5 Lorong Aman, Kg, Jalan Parit Raja Darat, 86400	+60136157423
 EZ Call Teleshop	13403	50494	156	65	0	1, Jalan Kristal 1, Parit Raja, 86400	+6074542299
 FAZ Merchandise and Printing Services	8806	54804	222	65	0	No. 8, Jalan Budiman 1, Taman Budiman 2, Parit Raja, 86400	+60143839238
@@ -514,7 +514,7 @@ Jalan Sekolah Arab	9972	58135	314	64	0	Jalan Sekolah Arab, Batu Pahat
 Johannis Textile and Apparel	13351	53805	434	64	0	No. 2A, Taman Gemilang, Batu Pahat,, Jalan Gemilang 1, Parit Raja, 86400	+60127964650
 NHA Engineering Sdn Bhd	16349	49551	301	64	0	LOT 1171, TL AHBP130, PARIT HAJI SALLEH KHAIRON, Parit Raja, 86100	+601129915079
 Paradigma Graphic	12703	50767	149	64	0	20 Jalan Parit Raja 2/2, 86400	+60178400729
-Paradigma Graphic	14722	46395	149	64	0	20 Jalan Parit Raja 2/2, 86400	+60178400729
+Paradigma Graphic	14722	46395	149	0	0	20 Jalan Parit Raja 2/2, 86400	+60178400729
 Pasar Awam Parit Raja	11858	53374	299	64	0	Parit Raja	
 Pasaraya Save N Save	13283	50832	239	64	0	14,15, 16 & 17, Jalan Kristal 2, Parit Raja, 86400	+60196052000
 Restoran Lir Ilir • Ayer Hitam	63624	10061	2	64	0	No 2 bawah Jalan Putra 1 Taman Medan Putra, Ayer Hitam, 86100	+60177325963
@@ -607,7 +607,7 @@ Ashar Foods	9767	1496	2	56	0	POS 89 KG PARIT LAPIS KHALID MK7 PARIT RAJA, Batu P
 Ast Textile Trading Sdn Bhd	7890	51308	319	56	0	No.2, 4 & 4a, Jalan Limau 9, Parit Raja, 86400	+60177040813
 Balqis Food-Azhar Frozen Food	59881	4430	2	56	0	batu 10 1/2 kg bukit batu senggarang, Ayer Hitam, 83200	+60197345631
 Bistari Minimart	6422	48864	135	56	0	B3-G-1, Taman Maju Bistari, Parit Raja, 86400	+601153301280
-Coway Ayer Hitam	47269	8963	12	56	0	No 215, Jalan Air Hitam, Ayer Hitam, Johor, Malaysia, 86100	+60173710038
+Coway Ayer Hitam	47269	8963	12	0	0	No 215, Jalan Air Hitam, Ayer Hitam, Johor, Malaysia, 86100	+60173710038
 Frozen Halal Food	15047	56719	2	56	0	Lorong Aman, Jalan Pasar, Parit Raja, 86400	+60105323659
 Futsal PJL	8351	54879	129	56	0	Unnamed Road, Parit Raja, 86400	+60127306629
 Geosurvey Mapping Sdn Bhd - UKUR TANAH	14461	50820	788	56	0	LC NO. 133, 10, Jalan Cempaka 1, Parit Raja, 86400	+601110566163

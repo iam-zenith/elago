@@ -318,7 +318,7 @@ Menate Steak Hub	8709	2946	76	99	1	Lot F-36, Vista Alam Jalan Ikthisas 14/1, off
 Menya Hanabi	14318	55479	164	99	0	2-37-1, Jalan Anggerik Vanilla, Seksyen 31, Shah Alam, 40460	+60351319308
 Merc Energy Auto Garage Sdn. Bhd	34076	4997	150	99	0	Anfort Corporation Sdn. Bhd., 2 Jalan Nilam 1/8, Subang Jaya, 40000	+60356374844
 Mohd Chan Malaysia	18830	7706	16	99	1	33 Jalan Utas B/15B, Shah Alam, 40000	+60355118228
-MokSube Nasi Kukus	40601	22113	2	99	1	2A Jalan TP 7/1, Subang Jaya, 47600	+60163547606
+MokSube Nasi Kukus	40601	22113	2	99	0	2A Jalan TP 7/1, Subang Jaya, 47600	+60163547606
 Monash University Malaysia	64878	7954	56	99	0	Jalan Lagoon Selatan, Subang Jaya, 47500	+60355146000
 Mountain Tofufa	55836	816	229	99	1	28, Level, 1, Jalan SS 15/4d, Subang Jaya, 47500	+601136674773
 Mr Q Homemade	17505	51705	11	99	1	19, Jalan Anggerik Vanilla U 31/U, Shah Alam, 40460	+601133095960
@@ -600,7 +600,7 @@ YMT Healthy Vegetarian	54693	20911	184	99	0	34, Jln USJ 9/5P, Subang Jaya, 47620
 Yap Auto Service Centre	65519	2398	150	99	1	4 & 6, Jalan PJS 11/8, Subang Jaya, 46150	+60356319478
 Yitcha Kawkaw Kopitiam	18847	52600	28	99	1	13, Jalan Anggerik Vanilla M 31/M, Shah Alam, 40460	+60166013068
 Young Sanna Mee	53885	19275	523	99	1	1 & 3, Jalan USJ 10/1a, Subang Jaya, 47620	+601129001010
-Your Physio Subang Jaya	49146	7140	284	99	1	14 Jalan SS 19/6M, Subang Jaya, 47500	+601135103188
+Your Physio Subang Jaya	49146	7140	284	99	0	14 Jalan SS 19/6M, Subang Jaya, 47500	+601135103188
 Yummy Tummy Thai Noodles Cafe	52183	19655	3	99	1	34-1, Jalan USJ 10/1e, Subang Jaya, 47600	+60126653615
 ZUS Coffee	50022	35976	28	99	1	GF-20, Main Place Mall, Subang Jaya, 47640	+60128161340
 Zaibar Automobile Industries	32177	29692	61	99	0	8, Persiaran Kuala Selangor, Shah Alam, 40400	+60351915866
@@ -610,7 +610,7 @@ iFruits Market	55034	20554	116	99	1	54, Jln USJ 9/5P, Subang Jaya, 47620	+601261
 snacks @ apollos	46620	17178	11	99	1	Jalan USJ 4/6b, Subang Jaya, 47600	+60380247280
 宝华山慈恩寺	42495	60665	145	99	1	19, Jalan Putra Mahkota 7/4a, Subang Jaya, 47650	+60125280413
 7-Eleven	47490	13455	31	98	0	20 Jalan USJ 4/1, Subang Jaya, 47600	+60356372130
-7-Eleven	49663	26034	31	98	1	7 Jalan USJ 13/2, Subang Jaya, 47620	+60380238253
+7-Eleven	49663	26034	31	0	0	7 Jalan USJ 13/2, Subang Jaya, 47620	+60380238253
 7-Eleven	39691	38484	31	98	0	No.11 Jalan Balakong 27/7, Taman Alam Megah, Shah Alam, 40400	+60351913260
 7-Eleven Kemuning Vanilla	17254	52043	31	98	0	12, Jalan Anggerik Vanilla R 31/R, Shah Alam, 40460	+60351210732
 99 Speedmart	47194	31713	31	98	0	5, Jalan USJ 16/2g, Subang Jaya, 47630	+60333626863
@@ -748,7 +748,7 @@ Klinik Mediviron Taipan	52644	20068	181	98	0	23 Jalan USJ 10/1D, Subang Jaya, 47
 Klinik Metro	56473	23398	34	98	1	26 Jalan USJ 8/2a, Usj 8, Subang Jaya, 47640	+60356333869
 Klinik Metro Medics Seksyen 26 Shah Alam	28057	27846	159	98	1	26, Jalan Perbahan Satu 26/2a, Shah Alam, 40400	+60351915193
 Klinik Nik Isahak	18090	17943	295	98	0	7, Jalan Singa H 20/H, Shah Alam, 40300	+60355453345
-Klinik Pergigian Alam Impian	1712	35621	576	98	1	21 Jalan Panglima Hitam M35/M, Shah Alam, 40470	+60126848964
+Klinik Pergigian Alam Impian	1712	35621	576	98	0	21 Jalan Panglima Hitam M35/M, Shah Alam, 40470	+60126848964
 Klinik Pergigian Alya	5045	27871	35	98	0	4A, Jalan Timun 24/E, Shah Alam, 40300	+60132119420
 Klinik Pergigian JK Dental Artistry	19137	53651	35	98	1	Above MAIL BOXES ETC, 25A, Jalan Anggerik Vanilla N 31/N, Shah Alam, 40460	+60182238919
 Klinik Pergigian Kami Dental, Subang Jaya (Family & Kids Dental Care)	50949	38056	35	98	1	No 59, Ground Floor, Jalan USJ 21/11, Subang Jaya, 47640	+60133300277
@@ -997,7 +997,7 @@ Alkhair Integrated Islamic School (AIIS)	22704	1268	287	97	1	PUSAT PERNIAGAAN WO
 Almasa Bistro	49584	40227	2	97	1	B-GF-01, The Place @ one city, USJ 25/1B, Subang Jaya, 47650	+60127077861
 Amazing Grace @Home	46170	3340	657	97	1	99, Jalan SS 19/4, Subang Jaya, 47500	+60122564899
 Ambank	19308	7671	178	97	0	47 & 49, Jalan Utas B/15B, Shah Alam, 40000	+60355122860
-Anjung Merah 2 USJ9	49208	20283	16	97	1	11 Jalan USJ 9/3F, Subang Jaya, 47620	+60133014371
+Anjung Merah 2 USJ9	49208	20283	16	97	0	11 Jalan USJ 9/3F, Subang Jaya, 47620	+60133014371
 Anura Hair Salon	2258	23329	111	97	1	1st Floor, Ole Ole Shopping Centre, 2-8-16/17, Jalan Pinang A 18/A, Shah Alam, 40200	+60355480000
 Aurora School of Dance	51785	19389	50	97	1	23, Jalan USJ 10/1f, Subang Jaya, 47620	+60163110349
 Avant Garde Music	17442	52120	457	97	1	R 31, 22, Jalan Anggerik Vanilla, Shah Alam, 40460	+60133392820
@@ -1013,7 +1013,7 @@ Bazaar Kurma Malik Mohd	15572	17969	360	97	0	Jalan Nelayan 19/D, Shah Alam, 4030
 Bell'za	52172	19579	111	97	1	GF, 32, Jalan USJ 10/1e, Subang Jaya, 47620	+60123366310
 Bin Nurdin Butik Kelengkapan Haji dan Umrah	7873	7195	239	97	1	17-G, Jalan Tukul N15/N, Shah Alam, 40200	+60355233676
 Bintang Kemuning Subang Jaya	52758	1492	11	97	1	39 Jalan SS 18/1B, Subang Jaya, 47500	+60374930128
-Biskut Shah Alam	17015	41744	13	97	1	22 Jalan Kemuning Palma 33/37D, Shah Alam, 40400	
+Biskut Shah Alam	17015	41744	13	97	0	22 Jalan Kemuning Palma 33/37D, Shah Alam, 40400	
 Bizmilla Wedding Centre, One City, Subang	49766	39736	72	97	1	Bizmilla Wedding Centre, Level 2 & 3 The Place @, Jalan USJ 25/1, Subang Jaya, 47650	+60350223915
 Black Canyon	59312	11091	3	97	1	Lot G(M) & G(N), Ground Floor, The Summit Subang USJ, Persiaran Kewajipan USJ 1, Subang Jaya, 47600	+60182255049
 Bright Dental Clinic	53503	1464	35	97	1	9 (First Floor, Jalan SS 18/1b, Subang Jaya, 47500	+601151370062
@@ -1318,7 +1318,7 @@ iCare Dental	44054	63832	35	97	1	Ground Floor, Lot G22 & G23, Giant Hypermarket 
 万撓蘭姐清蒸非洲鱼	16014	52945	44	97	1	17 Jalan Anggerik Vanilla AB 31/AB, Shah Alam, 40460	+60123139391
 中国兰州拉面	7833	3222	11	97	1	Vista Alam, 1 Jalan Ikhtisas, Shah Alam, 40000	+60355236361
 今台灣 Puchong	16315	52942	551	0	0	70 Jalan Puteri 5/1, Bandar Puteri, Puchong, 47100	+601110599766
-吉隆坡臺灣學校	9039	62592	50	97	1	56 Persiaran Sungai Selangor, Shah Alam, 40460	+60351213100
+吉隆坡臺灣學校	9039	62592	50	97	0	56 Persiaran Sungai Selangor, Shah Alam, 40460	+60351213100
 奇香肉骨茶ss14, Subang JAYA	57480	2012	2	97	1	50 Jalan SS 14/2C, Subang Jaya, 47500	+601161907810
 西门町卤肉饭 Xi MenDing Braised Pork Rice @ Kota Kemuning	19120	53598	551	97	1	27-G, Jalan Anggerik Vanilla N 31/N, Shah Alam, 40460	+60169138591
 金洲海鲜食店 Jin Zhou Restaurant	49043	7717	11	97	1	20 Jalan SS 19/6C, Subang Jaya, 47500	+60163388812
@@ -1335,7 +1335,7 @@ AA Pharmacy Kota Kemuning	18654	52547	181	96	0	56, Jalan Anggerik Vanilla M 31/M
 ALFA University College	59505	9729	56	96	1	13, Persiaran Kewajipan, Subang Jaya, 47600	+60356319208
 AR Fitness Centre	64096	48772	49	96	1	19A, Jalan Puchong Permai 2, 47150	+60196556383
 ARA Child Care Centre	38946	47586	106	96	1	10A, Jalan Sungai Garing 27/61, Shah Alam, 40400	+60102649100
-Acacia Montessori Kota Kemuning	16395	62701	50	96	1	1 Jalan Anggerik Eria 31/111A, Shah Alam, 40460	+60187767366
+Acacia Montessori Kota Kemuning	16395	62701	50	96	0	1 Jalan Anggerik Eria 31/111A, Shah Alam, 40460	+60187767366
 Ace of Spade Motorsports	63385	15555	150	96	1	PJ, 38, Jalan Subang 2, Subang Jaya, 47500	+60166206511
 Acts Generation Presbyterian Church	21679	52465	145	96	1	53-1, Jalan Anggerik Aranda BG 31/BG, Shah Alam, 40460	+60351316730
 Adam Lai Restaurant	10331	7805	11	96	1	No. 69-G, Jalan Pahat H 15/H, Section 15, Shah Alam, 40200	+60355242378
@@ -1488,8 +1488,8 @@ Mushroom Cloud	56160	44777	36	96	1	Lorong 3 , Kg Tengah, Puchong, selangor D E, 
 My Business Academy	44396	61564	287	96	1	1-G, Jalan Putra Mahkota 7/8c, Subang Jaya, 47650	+60378906858
 Mypro Auto Accessories	2497	22170	87	96	1	Jalan Pinang Raja 18/2, Shah Alam, 40200	+60182179139
 NOAHS Healthcare	47576	6929	6	96	0	80 Jalan SS 19/6, Subang Jaya, 47500	+60192824324
-Nando's Main Place	55301	32567	152	96	1	26 Jalan USJ 19/4A, Subang Jaya, 47630	+601300886555
-Nando's Main Place	50141	32732	152	96	1	26 Jalan USJ 19/4A, Subang Jaya, 47630	+601300886555
+Nando's Main Place	55301	32567	152	96	0	26 Jalan USJ 19/4A, Subang Jaya, 47630	+601300886555
+Nando's Main Place	50141	32732	152	0	0	26 Jalan USJ 19/4A, Subang Jaya, 47630	+601300886555
 Nasi Kandar Kambing	46586	17701	60	96	1	30, Jalan USJ 4/6b, Subang Jaya, 47600	+60123767867
 Nasi Lemak Kukus Shah Alam	25366	15189	74	96	1	Persiaran Perkilangan, Shah Alam, 40300	+60192788334
 Ngeteh	60301	55762	10	96	1	Jalan Prima Utama 5/6, Puchong, 47100	
@@ -1554,7 +1554,7 @@ Saint International School	16845	51975	287	96	1	2, Jalan Anggerik Vanilla R 31/R
 Saxophone Library	20735	2765	457	96	1	16B, BLOCK 2, 2ND FLOOR, Worldwide Business Centre, Jalan Tinju 13/50, Shah Alam, 40100	+60128764377
 Sb Automobil	16042	30289	61	96	1	Lot 35211 Jalan Harmoni, 25 37, Persiaran Budiman, Shah Alam, 40000	+60196353000
 Scoopsy	56097	1443	167	96	1	6A, Jalan SS 14/1, Subang Jaya, 47500	+60356131290
-Sec 11, Shah Alam Resident's	13340	439	77	96	1	8 Jalan Silat 11/3, Shah Alam, 40100	
+Sec 11, Shah Alam Resident's	13340	439	77	96	0	8 Jalan Silat 11/3, Shah Alam, 40100	
 Sekolah Kebangsaan Alam Megah Dua	42643	47831	50	96	0	27, Persiaran Kuala Langat, Shah Alam, 40400	+60351926879
 Sekolah Kebangsaan Seksyen 27	38308	40031	50	96	1	Jalan Selayang 27/27, Shah Alam, 40000	+60351917614
 Sekolah Menengah Kebangsaan Seksyen 24 (2)	2720	28055	50	96	0	Jalan Cili Bunga 24/25, Shah Alam, 40300	+60355484962
@@ -1567,7 +1567,7 @@ Siti Khadijah Shah Alam	7651	7800	239	96	1	13, Jalan Tukul P15/P, Shah Alam, 402
 Sky Zone Car Audio Accessories	9102	22393	87	96	0	3-G, Jalan Pelabur B 23/B, Shah Alam, 40300	+60176444428
 Slice of Seoul USJ21	50961	35188	47	96	1	59 Jalan USJ 21/10, Subang Jaya, 47630	+60331455333
 Smart Hotel Shah Alam	7543	7558	1	96	1	23-1, Jalan Tukul P15/P, Shah Alam, 40200	+60355133277
-Smart Reader Kids, Seksyen 7, Putra Heights	44259	58887	106	96	1	Eng Sheng Sdn Bhd Putra Heights, 1 Jalan Putra Mahkota 7/6B, Subang Jaya, 47650	+60192289044
+Smart Reader Kids, Seksyen 7, Putra Heights	44259	58887	106	96	0	Eng Sheng Sdn Bhd Putra Heights, 1 Jalan Putra Mahkota 7/6B, Subang Jaya, 47650	+60192289044
 Smith's Diner	14995	51514	2	96	1	47, Jalan Anggerik Vanilla Ab 31/Ab, Shah Alam, 40460	+60132009695
 Sojoy Spa Parlour	51802	18817	214	96	1	1St Floor, 33, 1, Jalan USJ 10/1f, Subang Jaya, 47620	+60122681178
 Southern Pc Steel	9033	11224	6	96	0	"No. 4808, Jalan Utas 15/7", Shah Alam, 40000	+60355105166
@@ -1579,7 +1579,7 @@ Subang Perdana Goodyear Court 1	57577	14331	6	96	0	933, Persiaran Kewajipan, Sub
 Subramania Swami Temple Batu 3	31357	2815	264	96	1	Lot.971, Jalan Puchong, Batu Tiga, Shah Alam, 40300	+60163086919
 Sultan Alam Shah Museum	5426	132	112	96	1	Persiaran Bandaraya, Shah Alam, 40000	+60355190050
 Summit World Resources Flooring	59420	11182	1061	96	1	1-113, 1-113A. First Floor, Summit USJ, Subang usj 1, 47600	+60102111182
-SunMed Speech & Hearing Centre	61178	6933	868	96	1	5, Jalan Lagoon Selatan, Bandar Sunway, Petaling Jaya, 47500	+60374911280
+SunMed Speech & Hearing Centre	61178	6933	868	0	0	5, Jalan Lagoon Selatan, Bandar Sunway, Petaling Jaya, 47500	+60374911280
 Sunway House Student Residences	64108	8608	69	96	1	Persiaran Tasik Barat, Sunway South Quay, Bandar Sunway, Subang Jaya, 47500	+60376525500
 Surau Addin	10462	7405	36	96	0	51, Jalan Pahat J 15/J, Shah Alam, 40200	+60166504661
 Surau Al Huda, Seksyen 19 Shah Alam	10962	15589	36	96	0	Jalan Sulam Satu 19/14E, Shah Alam, 40300	
@@ -1610,8 +1610,8 @@ The Chicken Rice Shop	11121	56589	152	96	1	Lot G.05, G.06, G.07, Ground Floor AE
 The Lighthouse Fellowship Church	54772	20831	145	96	1	NO 38, Jln USJ 9/5P, Subang Jaya, 47620	+60123002576
 Treemendous USJ	46865	31278	106	96	1	2, Jalan USJ 16/2e, Subang Jaya, 47620	+60109666486
 Trinity Star Academy	40943	22114	287	96	1	9 Jalan Tiara, Subang Jaya, 47600	+60182239387
-Tyreworld Kota Kemuning	7168	58209	104	96	1	6 Jalan Sungai Burung 32/72, Shah Alam, 40460	+60125210092
-Tyreworld Kota Kemuning	11070	54998	104	96	1	6 Jalan Sungai Burung 32/72, Shah Alam, 40460	+60125210092
+Tyreworld Kota Kemuning	7168	58209	104	96	0	6 Jalan Sungai Burung 32/72, Shah Alam, 40460	+60125210092
+Tyreworld Kota Kemuning	11070	54998	104	0	0	6 Jalan Sungai Burung 32/72, Shah Alam, 40460	+60125210092
 U.n.i Klinik Alam Impian	1757	35130	188	96	1	13, Jalan Panglima Hitam M35/M, Alam Impian, Seksyen 35, Shah Alam, 40470	+60178855003
 USJ 13, Subang Jaya	52360	26990	80	96	1	Jalan, Subang Jaya	
 USJ 23 Badminton Court	55688	37237	265	96	1	USJ 23 Badminton Court, Jalan Subang 9, Subang Jaya, 47630	+60380230000
@@ -1629,13 +1629,13 @@ Warung d'Salai	55449	43215	16	96	1	13, Jln Kempas, Subang Jaya, 47100	+601231934
 Wendy Montessori Pre School	48799	2366	50	96	1	No: 23, Jalan SS 19/2, Subang Jaya, 47500	+60123675255
 WestPlate Factory | Shah Alam	10638	20409	139	96	1	102 Jalan Pelabur A23-A, Seksyen 23, Shah Alam, 40300	+601110187127
 Westside Bistro	3407	2534	2	96	1	No. 4, 14/9, Jalan Perbadanan, Shah Alam, 40000	+60355118858
-Your Physio Subang Jaya	44794	7844	284	96	1	14 Jalan SS 19/6M, Subang Jaya, 47500	+601135103188
+Your Physio Subang Jaya	44794	7844	284	0	0	14 Jalan SS 19/6M, Subang Jaya, 47500	+601135103188
 Yutee Lavish Saloon	62754	51534	224	96	1	A-16 0, 7, Jalan Permai 1/1, Puchong, 47100	+60166793237
 Yuu Japanese Cuisine USJ10	53453	19717	164	96	1	5a Jalan USJ 10/1C, Subang Jaya, 47620	+60380816161
 e.City Hotel	49208	39336	1	96	0	SkyPark @, 47650, Jalan USJ 25/1B, Subang Jaya, 47630	+60351151111
 kedai makan ADY BURGER	12208	32788	16	96	1	sebelah klinik, 6, Jalan Adil 25/10, Shah Alam, 40400	+601159709344
 佛光2元素食快餐通店	21958	36832	184	96	1	Jalan Sepadu B 25/B, Shah Alam, 40400	
-吉隆坡臺灣學校	7241	60461	50	96	1	56 Persiaran Sungai Selangor, Shah Alam, 40460	+60351213100
+吉隆坡臺灣學校	7241	60461	50	0	0	56 Persiaran Sungai Selangor, Shah Alam, 40460	+60351213100
 7-Eleven	62287	47464	31	95	1	26 Jalan Puchong Permai 2, 47150	+60380616539
 8 Days Hair Studio	17060	52030	224	95	0	8 Jalan Anggerik Vanilla R 31/R, Shah Alam, 40460	
 99 Speedmart	48105	6751	31	95	0	55, Jln SS19/6, Subang Jaya, 46500	+60333626863
@@ -1769,7 +1769,7 @@ McDonald's	43525	32397	32	95	0	Lot 2866, Persiaran Klang, USJ Tanamera, 47630 Su
 Medan Selera Seksyen 19	9437	18653	16	95	1	19 Jalan Kepuk Dua 19/2B, Shah Alam, 40300	
 Media Masjid Al-Mukminun USJ2	53287	11809	36	95	1	Jalan USJ 2/4S, Subang Jaya, 47610	+60388864282
 Mios Kitchen Seksyen 15 Shah Alam	7816	7101	162	95	1	13 Jalan Tukul N15/N, Shah Alam, 40000	+60162108996
-MokSube Nasi Kukus	27801	22928	2	95	1	2A Jalan TP 7/1, Subang Jaya, 47600	+60163547606
+MokSube Nasi Kukus	27801	22928	2	0	0	2A Jalan TP 7/1, Subang Jaya, 47600	+60163547606
 Monash Malaysia Library	64159	7568	137	95	1	Building 7, Monash University Malaysia, Subang Jaya, 47500	+60355146199
 Mr DIY	10876	56098	38	95	1	G23, G.23A, G.24 & G.25, AEON BIG BUKIT RIMAU, BUKIT RIMAU AEON BiG, Shah Alam, 40460	+60389611338
 Muayfit Subang Jaya	58897	12257	317	95	1	level 3 unit 27, Easyhome Mall, 1, Persiaran Kewajipan, Subang Jaya, 47600	+60126137786
@@ -1849,7 +1849,7 @@ Sekolah Kebangsaan Dato' Onn Jaafar	56080	28827	40	95	1	Kompleks Sekolah Wawasan
 Shah Alam Badminton Centre	9329	7326	42	95	1	260, Jalan Pahat J 15/J, Shah Alam, 40200	+60173717772
 Shah Alam Car Accessories	18278	18145	87	95	1	11 & 13, Jalan Singa J 20/J, Shah Alam, 40300	+60179562235
 SmarTrees Early Learning Centre	8425	49314	106	95	1	4G, Lot 3-1, 4-1, 5G, Jalan Kemuning Indah S32/S, Shah Alam, 40460	+60102288086
-Smart Reader Kids, Seksyen 7, Putra Heights	44567	61931	106	95	1	Eng Sheng Sdn Bhd Putra Heights, 1 Jalan Putra Mahkota 7/6B, Subang Jaya, 47650	+60192289044
+Smart Reader Kids, Seksyen 7, Putra Heights	44567	61931	106	0	0	Eng Sheng Sdn Bhd Putra Heights, 1 Jalan Putra Mahkota 7/6B, Subang Jaya, 47650	+60192289044
 Spa Bekam Ar Rayyan Usj (Seksyen 27 Shah Alam)	42325	40075	23	95	1	13, Jalan Bukit Dukung 27/16, Shah Alam, 40400	+60169366250
 Sport Line Pro Fishing Shop	12304	32815	299	95	1	12, Jalan Adil 25/10, Shah Alam, 40400	+60351217633
 Sport Planet Subang Grand	60802	7462	277	95	1	Lot 604, Jalan Lagoon Selatan, Subang Jaya	+60356217891
@@ -1906,7 +1906,7 @@ kek harissa	32181	18238	68	95	1	Jalan Pinggiran USJ 1/11, Subang Jaya, 47600	+60
 tadika islam amali falah	59460	38256	106	95	1	Puchong, 47100	+60122426760
 扬恩浸信教会 Gratia Baptist Church	44976	7274	145	0	0	18 Jalan Putera 14/1, Cheras, 43200	
 泰嬷食堂 -Usj Taipan Thai Grandma Canteen	52570	19508	3	95	1	19 Jalan USJ 10/1D, Subang Jaya, 47620	+60162273939
-牛摩 Wagyu More, Malaysia	59790	41864	429	95	0	LG1.98C, LG 1 Floor, Sunway Pyramid, Subang Jaya, 47500	
+牛摩 Wagyu More, Malaysia	59790	41864	429	0	0	LG1.98C, LG 1 Floor, Sunway Pyramid, Subang Jaya, 47500	
 王奶奶面粉粿 Grandma Ong SS14	55478	1433	399	95	1	19, Jalan SS 14/1, Subang Jaya, 47500	+60164477199
 1981 Thrift Store	52810	1459	796	94	1	39A, Jalan SS 18/1b, Subang Jaya, 47500	+601110678857
 7-Eleven	49254	20205	31	94	1	9, Jalan USJ 11/3, Subang Jaya, 47620	+60356373892
@@ -1931,8 +1931,8 @@ Asraz Autospa	10336	7044	274	94	1	Blok 14, Dataran Otomobil, 76-G, Jalan Pahat J
 Aurora Residence Condominium	63555	59150	6	94	0	Jalan Prima Utama 1, Puchong, 47150	+60350220991
 AutoFilm Tint Shop-AutoTint	8892	7978	479	94	1	Bilik Sewa Dataran Otomobil, 15 Jalan Pahat H15/H, Shah Alam, 40000	+60355121070
 Azmi Goreng Pisang Shah Alam HQ	6382	14927	28	94	1	1 Jalan Ibus 18/40, Shah Alam, 40200	+60192200478
-B&M Auto Service Centre	58857	19069	150	94	1	21 Jalan USJ 5/3, Subang Jaya, 47610	+60122882673
-B&M Auto Service Centre	52997	15460	150	94	1	21 Jalan USJ 5/3, Subang Jaya, 47610	+60122882673
+B&M Auto Service Centre	58857	19069	150	94	0	21 Jalan USJ 5/3, Subang Jaya, 47610	+60122882673
+B&M Auto Service Centre	52997	15460	150	0	0	21 Jalan USJ 5/3, Subang Jaya, 47610	+60122882673
 Bank Rakyat	8726	2532	237	94	0	Jalan Majlis, Shah Alam, 40000	
 Barista Coffee Sdn Bhd	64875	1803	10	94	1	33 Jalan PJS 11/2, Subang Jaya, 47500	+60356352303
 Bazar Ramadhan Seksyen 18 Shah Alam	2434	22112	74	94	1	18 Jalan Pinang 18/G, Shah Alam, 40200	
@@ -1964,7 +1964,7 @@ Eita Elevator Sdn Bhd	60893	6701	45	94	1	Lot 4, Block A, Jalan SS 13/7, Subang J
 Encore Family Karaoke	59625	10873	249	94	1	3.66A, Summit Mall, Persiaran Kewajipan, Subang Jaya, 47600	+60183268899
 Ensemble Academy	54801	20894	475	94	1	31-3, Jalan Usj 9/5P, Subang Jaya, 47620	+60163693825
 Euro Deli USJ Giant Hypermarket	60632	11710	425	94	0	1, Persiaran Subang Permai, Subang Jaya, 47500	+60122618733
-Evangelical Baptist Church 证道浸信教会	51188	27400	577	94	1	25 Jalan USJ 11/3A, Subang Jaya, 47620	
+Evangelical Baptist Church 证道浸信教会	51188	27400	577	94	0	25 Jalan USJ 11/3A, Subang Jaya, 47620	
 Eversafe Extinguisher	56733	36928	440	94	1	Lot 878, Jalan Subang 9, Subang Jaya, 47500	+60380249898
 Faber-Castell	40134	23875	124	94	1	9, Jln TP 2, Subang Jaya, 47600	+60380246363
 Face To Face Noodle House	14262	55557	399	94	1	2-33-1, No 14, Jalan Anggerik Vanilla, Kota Kemuning, Seksyen 31, Shah Alam, 40460	+60122192787
@@ -2048,7 +2048,7 @@ Oak Mind Psychiatry & Mental Health Clinic	59580	12447	605	94	1	C-01-22, Easyhom
 Oiso Korean Traditional Cuisine	58970	12499	177	94	1	Lot No. LG-07, Lower Ground Floor, Easyhome Mall, Persiaran Kewajipan, Subang Jaya, 47600	+60163612283
 Open University Malaysia	22693	1655	56	94	1	Lot G (7-06-01) Blok 7 Presint Alami Pusat Perniagaan Worldwide, 2, Jalan Tinju 13/50, Shah Alam, 40100	+60355205400
 Padang Bolasepak Kompleks Sukan Negara	25212	13550	458	94	1	Kompleks Sukan Negara, Shah Alam, 40300	
-Paisley - Tropicana Metropark Subang	37910	320	243	94	1	Jalan Delima 1/1,Subang Hi-Tech, Subang Jaya, 40000	+60358871570
+Paisley - Tropicana Metropark Subang	37910	320	243	94	0	Jalan Delima 1/1,Subang Hi-Tech, Subang Jaya, 40000	+60358871570
 Pasar Tani Kekal FAMA	62987	40019	235	94	1	Jalan Jurutera, Puchong, 47160	+601111442389
 Pasaraya Borong NSK	21538	36082	13	94	1	No. 1, Jalan Sepadu D 25/D, Shah Alam, 40400	+60351215577
 Pejabat Pilihan Raya Negeri Selangor	2753	2374	133	94	1	Lot G8, IDCC Shah Alam, 40690	+60355194273
@@ -2136,7 +2136,7 @@ UNI Klinik Kota Kemuning	22562	52782	188	0	0	21 Jalan Panglima Hitam M35/M, Shah
 USJ 14 Jogging Track	58873	25508	210	94	1	Jalan Mulia, Usj 14, Subang Jaya, 47630	
 USJ 4 Park	45783	19572	27	94	1	Jalan USJ 4/8, Subang Jaya, 47600	
 USJ Wheel Speeds Auto	54977	21661	150	94	1	2-1, Jalan USJ 9/5q, Subang Jaya, 47620	+60380241161
-USJ 天后庙	51990	43247	90	94	1	Lot 55211, Jalan Persiaran Harmoni, Putra Height, Selangor, Subang Jaya, 47600	
+USJ 天后庙	51990	43247	90	94	0	Lot 55211, Jalan Persiaran Harmoni, Putra Height, Selangor, Subang Jaya, 47600	
 Usj11/2D	50199	25020	80	94	1	Jalan USJ11/2D, Subang Jaya, 47610	
 V-Fresh MART	52997	18915	13	94	1	32 Jalan USJ 10/1, Subang Jaya, 47620	+60380112781
 Vogue Motorsports Sdn Bhd	55461	32231	104	94	1	4 UEP, 19, Jalan USJ 19/4, Subang Jaya, 47630	+60123237713
@@ -2156,7 +2156,7 @@ bröom at Subang Jaya	52685	1460	68	94	1	43, Jalan SS 18/1b, Subang Jaya, 47500	
 元宝神料专卖店	56354	23387	135	94	1	42 Jalan USJ 8/2A, Subang Jaya, 47610	+60380118888
 如家	64028	3703	11	94	1	PJS11/1, Petaling Jaya	
 富贵山庄 Shah Alam	27665	6686	483	94	1	Nirvana Memorial Park Shah Alam, 40300	+60376274408
-风行素食管	22021	53044	184	94	1	37 Jalan Anggerik Aranda 31/6, Shah Alam, 40460	+60355253678
+风行素食管	22021	53044	184	94	0	37 Jalan Anggerik Aranda 31/6, Shah Alam, 40460	+60355253678
 22 Pro Shop	65262	5342	61	93	1	32, Jalan PJS 11/22, Subang Jaya, 46150	+60162719966
 3Q MRC Junior Taman Sri Muda	16952	37275	106	93	1	57, Jalan Bangga 25/108, Section 25, Shah Alam, 40400	+60166594858
 7-Eleven	63618	15263	31	93	0	17 Jalan USJ 1/19, Subang Jaya, 47600	+60342972475
@@ -2235,7 +2235,7 @@ Heavy Tools Cycle Centre	54983	1561	91	93	0	29, Jalan SS14/1A, Subang Jaya, 4750
 HeavyArm Store (Subang Jaya HQ)	54545	411	414	93	1	A8, First Floor, Jalan SS 15/8a, Subang Jaya, 47500	+60356312489
 Hobby Bunker Sdn. Bhd.	53088	19632	559	93	1	17-1, Jalan USJ 10/1c, Subang Jaya, 47620	+60166241470
 Hotel June	54550	869	1	93	0	Tanamera NO 7, Subang Jaya, 43000	
-Hotel June	51962	19182	1	93	0	Tanamera NO 7, Subang Jaya, 43000	
+Hotel June	51962	19182	1	0	0	Tanamera NO 7, Subang Jaya, 43000	
 INTELLIGENT MOBILITY SYSTEM SDN BHD @ IMS Motorsports SDN BHD	62435	4645	150	93	1	04, Jalan SS 13/3e, Subang Jaya, 47500	+60356110571
 Iconic Hair Studio	11008	56717	111	93	1	F1,03 Aeon Big, Shah Alam, 40460	+60173151628
 Institut Kesihatan Umum	5569	4351	133	93	1	National Institutes of Health, Bandar Kuala Lumpur	
@@ -2317,8 +2317,8 @@ Poliklinik dan Pembedahan Krishna Usj 8	56809	23445	295	93	1	20, Jalan USJ 8/2a,
 Precise Rehab	9022	55644	284	93	1	16G, Jln Sungai Burung AA32/AA, Shah Alam, 40460	+60197338166
 Pusat Dialisis Aiman	9636	6717	381	93	1	No. 16, Dataran Otomobil, 51-G, Jalan Pahat K 15/K, Shah Alam, 40200	+60182554059
 R.E.A.L Kids	51859	26078	106	93	1	Jalan USJ 9/3, &, Jalan USJ 9/4, Subang Jaya, 47600	+60358929029
-R.E.A.L Kids	5199	62984	106	93	1	No. 3, Jalan Sungai Kelubi, 32/106, Seksyen 32, Kemuning Greenhill, Shah Alam, 40460	+60351228413
-R.E.A.L Kids	17379	51653	106	93	1	No. 3, Jalan Sungai Kelubi, 32/106, Seksyen 32, Kemuning Greenhill, Shah Alam, 40460	+60351228413
+R.E.A.L Kids	5199	62984	106	93	0	No. 3, Jalan Sungai Kelubi, 32/106, Seksyen 32, Kemuning Greenhill, Shah Alam, 40460	+60351228413
+R.E.A.L Kids	17379	51653	106	0	0	No. 3, Jalan Sungai Kelubi, 32/106, Seksyen 32, Kemuning Greenhill, Shah Alam, 40460	+60351228413
 R2 Lifestyle Gym	17874	51981	49	93	1	37, Jalan Anggerik Vanilla U 31/U KOTA KEMUNING, Shah Alam, 40460	+60127962817
 RC Planet Malaysia	3066	2127	135	93	1	SACC , 3rd , Unit 3F-12B, Persiaran Perbandaran, Shah Alam, 40000	+60122808810
 Ramly Halal Mart	65166	19821	6	93	0	19, Jalan USJ 1/6a, Subang Jaya, 47620	+60173716976
@@ -2459,7 +2459,7 @@ Giant Mini	47900	7091	31	92	1	4, Jln SS19/6, Subang Jaya, 47500	+60377239393
 Global Art & Creative	53719	21225	46	92	1	17-2, Jalan USJ 9/5m, Subang Jaya, 47620	+60133639368
 Globalite Travel and Tours	58083	15504	8	92	1	BLOCK M,00-006, SUBANG PERDANA GOODYEAR COURT 2, JALAN USJ 6/1, OFF, Persiaran Kewajipan, Subang Jaya, 47610	+60356380698
 HIJAU Adventures	50881	38414	81	92	1	73, Jalan USJ 21/11, Subang Jaya, 47630	+60174648657
-Hairitage House Studio	63829	43235	224	92	1	1 Jalan Bandar 1, Puchong, 47160	+60127893931
+Hairitage House Studio	63829	43235	224	92	0	1 Jalan Bandar 1, Puchong, 47160	+60127893931
 Hanamachi Bistro台日式小館	49203	39145	292	92	1	RF04, Roof Top, Sky Park, Jalan USJ 25/1A, Subang Jaya, 47650	+60139319595
 Haniez Academy	21447	1350	482	92	1	2-05-1, Block 2. ALAMi Business Centre 2, Precinct, Persiaran Akuatik, Shah Alam, 40100	+60193525367
 Hargrave Corporation Sdn Bhd	29974	22490	124	92	1	19, Jalan TP 7/7, Subang Jaya, 40400	+60351922008
@@ -2550,7 +2550,7 @@ Nichii	50084	36341	239	92	1	GF16 & 17, Ground Floor, Main Place Mall, Jalan USJ 
 Nippon Express	28836	14567	244	92	1	72, Persiaran Jubli Perak, Shah Alam, 40300	+60350331111
 Oghe Tuo Cafe	7731	27579	28	92	1	PKNS Uptown, Shah Alam, 40300	+60194140689
 Opus Farm Sdn Bhd	35788	47113	101	92	1	Lot 298 Jalan Kota Raja A/27A Seksyen 27, Shah Alam, 40400	+60172980700
-Oriental Zen signature and spa	58646	12162	23	92	1	Damen, 1 Jalan USJ Sentral 1, Subang Jaya, 47600	+60192698439
+Oriental Zen signature and spa	58646	12162	23	92	0	Damen, 1 Jalan USJ Sentral 1, Subang Jaya, 47600	+60192698439
 Oscar Pro Cut Saloon	59471	62136	224	92	1	Jalan Prima 6/7, Puchong, 47150	+60162031209
 Otai Burger USJ 9	51711	24083	203	92	1	Jalan USJ 9/3, Subang Jaya, 47620	+60172818175
 Otter International SDN BHD	64546	2777	274	92	1	Jalan PJS 11/14, Petaling Jaya, 47500	+60356310049
@@ -2577,7 +2577,7 @@ Qbowl Shah Alam Bowling Centre	2588	504	368	92	1	Canggih, 1 Jalan Majlis, Shah A
 Racecraft MSD Sdn Bhd	63994	19266	87	92	1	32, Jalan USJ 1/33, Subang Jaya, 47600	+60126638535
 Rainbow Lighthouse Kindergarten	51069	15551	106	92	1	3, Jalan USJ 5/3, Subang Jaya, 47610	+60356219881
 Red Cawan @ Tropicana Metropark	37535	3128	2	92	1	L1-18, Southplace Shoppes, Tropicana Metropark, Jalan MP2, Subang Jaya, 47500	+60164388955
-Rekka	3464	1977	475	92	1	1F-20 Level 1 SACC Mall, Shah Alam, 40000	+60355246929
+Rekka	3464	1977	475	0	0	1F-20 Level 1 SACC Mall, Shah Alam, 40000	+60355246929
 Restaurant Happy & Merry Kitchen	49277	20488	11	92	1	38 Jalan USJ 11/3F, Subang Jaya, 47620	+60356210618
 Restoran Ameer Ehsan	25719	62133	60	92	0	20, Jalan Anggerik Aranda B 31/B, Shah Alam, 40460	+60355254411
 Restoran Ayam Penyet	3026	22789	2	92	1	Ole-Ole Shopping Centre, Shah Alam, 47000	+60149612350
@@ -2693,8 +2693,8 @@ Haircards Studio	16213	52910	111	91	1	7-G , Jalan Anggerik Vanilla BF 31 / BF, S
 Hajris Food Industries	62646	3296	124	91	1	3, Jalan SS 13/3b, Subang Jaya, 47500	+60356129809
 Hanz Power Tools Repair & Service	64995	20135	541	91	1	18a Jalan USJ 1/6A, Subang Jaya, 47600	+60162241264
 HeroMarket Kota Kemuning	17897	51441	13	91	0	1, Jalan Anggerik Vanilla W 31/W, Shah Alam, 40460	+60380600829
-Hibikii Japanese Cafe	18921	53437	164	91	1	33g Jalan Anggerik Vanilla N 31/N, Shah Alam, 40460	+60351316071
-Hibikii Japanese Cafe	22949	54356	164	91	1	33g Jalan Anggerik Vanilla N 31/N, Shah Alam, 40460	+60351316071
+Hibikii Japanese Cafe	18921	53437	164	91	0	33g Jalan Anggerik Vanilla N 31/N, Shah Alam, 40460	+60351316071
+Hibikii Japanese Cafe	22949	54356	164	0	0	33g Jalan Anggerik Vanilla N 31/N, Shah Alam, 40460	+60351316071
 I-Concept Salon	50898	35910	111	91	1	95 - 2 (1st Floor, Jalan USJ 21/10, Subang Jaya, 47640	+60133053553
 Institute of Physical Science, Culture and Arts	55523	20843	56	91	1	Subang Business Center USJ9, 25-6, Jalan USJ 9/5q, Subang Jaya, 47620	+60380240100
 JPT Consulting Engineers Sdn Bhd	16719	51359	566	91	1	16-2, Jalan Anggerik Vanilla Q 31/Q Seksyen 31, Shah Alam, 40460	+60355251311
@@ -2769,7 +2769,7 @@ Opah Nasi Ayam	7918	7394	385	91	1	25 Jalan Tukul N15/N, Shah Alam, 40000	+601156
 PASTI At-Taqwa	59067	23255	106	91	1	Surau At-Taqwa, Court 6, Subang Jaya, 47610	+60193544103
 PKNS Real Estate Sdn Bhd - PREC	3339	2526	243	91	1	14/9 Jalan Perbadanan, Shah Alam, 40000	+60358702277
 PNE Micron Sdn. Bhd	27807	25787	72	91	1	Lot 19, Jalan Jaya Setia 26/3, Shah Alam, 40000	+60351913236
-Paisley - Tropicana Metropark Subang	37319	4192	243	91	1	Jalan Delima 1/1,Subang Hi-Tech, Subang Jaya, 40000	+60358871570
+Paisley - Tropicana Metropark Subang	37319	4192	243	0	0	Jalan Delima 1/1,Subang Hi-Tech, Subang Jaya, 40000	+60358871570
 Paktam Barbershop	41170	50269	110	91	1	23A JALAN PULAU KEMPAS 28/3 TAMAN ALAM MEGAH 40400 TAMAN ALAM MEGAH, Shah Alam	+60143776125
 Palm Mall	54238	1073	92	91	1	SS15, Subang Jaya, 54300	
 Pangsapuri Randa	12999	63021	6	91	0	3, Jalan Anggerik Tainia 31/113, Shah Alam, 40460	+60177145891
@@ -2834,14 +2834,14 @@ True Meds Pharmacy	52491	20441	181	91	1	7 Jalan USJ 10/1G, Subang Jaya, 47620	+6
 Tuisyen Suria Infiniti	61343	56215	290	91	1	F-03-14, Pusat Perdagangan Puchong Prima, Jalan Prima 5/1, 47100	+60166797123
 U1 Optical	60569	56241	258	91	1	H-01, 08, Jalan Prima 5/4, Puchong, 47100	+60126565055
 USJ 2 Restaurant	57770	13142	11	91	1	Jalan Usj2/2c, Subang Jaya, 47600	
-USJ 天后庙	50534	49089	90	91	1	Lot 55211, Jalan Persiaran Harmoni, Putra Height, Selangor, Subang Jaya, 47600	
+USJ 天后庙	50534	49089	90	0	0	Lot 55211, Jalan Persiaran Harmoni, Putra Height, Selangor, Subang Jaya, 47600	
 VLS Performance Wheels	64153	2416	104	91	1	27 Jalan PJS 11/1, Subang Jaya, 47500	+60124946615
 Village Man	17150	51626	2	91	0	5G, Jalan Anggerik Vanilla U 31/U, Shah Alam, 40460	+60162212698
 Vinco Air-Conditioning	54636	20938	143	91	1	No. 32-1, Jalan USJ 9/5P, UEP Subang Jaya, 47600, Subang Jaya, Selangor, 47620	+60380235007
 Vista Alam Apartment Homestays	8550	2515	6	91	0	Vista Alam Roomstay Homestay, 2 Jalan Ikhtisas, Shah Alam, 40000	+60355238911
 Vivace Music World	35464	52147	266	91	1	4A, Jalan Labu 28/23, Shah Alam, 40400	+60143261202
 Wangsa Vape Putra Heights	44976	59314	339	91	1	26g Jalan Putra Mahkota 7/6A, Subang Jaya, 47650	+60129785158
-Westside Lamanpkns	6439	3957	28	91	1	Ibu Pejabat PKNS @ Laman PKNS, No. 2, Jalan Indah 14/8, Seksyen 14, Shah Alam, 40000	+60165206155
+Westside Lamanpkns	6439	3957	28	91	0	Ibu Pejabat PKNS @ Laman PKNS, No. 2, Jalan Indah 14/8, Seksyen 14, Shah Alam, 40000	+60165206155
 Whisk Ingredients	19518	17440	68	91	1	No.13, Pusat Perdagangan Suri Puteri, Persiaran Jubli Perak, Shah Alam, 40300	+60355458858
 Wisma Conlay, USJ 10	54072	19740	77	91	1	1 Jalan USJ 10/1, Subang Jaya, 47620	
 Xin Exhaust Performance Sdn Bhd	8174	6794	105	91	1	NO 18-1-G,BLOCK 18,JALAN K 15/K ,SEKSYEN 15, Shah Alam, 40200	+60132771170
@@ -2971,7 +2971,7 @@ Mie cendol alam megah	36619	52924	229	90	0	G9 blok 21 taman alam megah seksyen 2
 Mitrajaya Holdings Berhad	61661	55039	227	90	1	No. 9, Block D, Pusat Perdagangan Puchong Prima, Persiaran Prima Utama, 47150	+60380609999
 Mr DIY	17936	41571	38	90	1	NO 3, JALAN KEMUNING PRIMA E33/E KEMUNING UTAMA, Shah Alam, 40400	+60389611338
 Muqmeen Group Subang	58942	13017	270	90	1	B-2-10 / B-3-10 / B-4-10, Da'men Mall, Subang Jaya, 47600	+60127874741
-Mus Tomyam 2	59829	48308	3	90	1	Jalan Jurutera, Subang Jaya, 47100	+601128602780
+Mus Tomyam 2	59829	48308	3	90	0	Jalan Jurutera, Subang Jaya, 47100	+601128602780
 Nasi Kandar Alor Staq Haji Sultan	55022	21242	60	90	1	18, Jalan USJ 9/5q, Subang Jaya, 47620	+60105667861
 Nexus Residences	40175	41444	6	90	0	Persiaran Kuala Langat, Shah Alam, 40400	+60123313312
 Nipah Seafood	33086	16639	16	90	1	G1-Pangsapuri Sri Nipah Taman Pinggiran USJ, Subang Jaya, 47600	+60192926006
@@ -3006,7 +3006,7 @@ Primer Cherang Clinic	9836	8131	295	90	1	BLOCK 3, 46-G, Jalan Pahat G 15/G, Shah
 Public Bank	51757	18896	178	90	0	3,5 &, 7, Jalan USJ 10/1f, Subang Jaya, 47620	+60356310776
 Pump Fitness - Subang SS13	60052	23532	49	90	1	No 1 , SS13/3A , Subang Jaya Industrial Estate , 47500 SubangJaya , Selangor	+601160798668
 Pusat Khidmat Dun Subang Jaya	54226	6398	133	90	1	113a Jalan SS 14/1, Subang Jaya, 47500	+60356312768
-Putra Heights, Seksyen 10	39571	64644	80	90	1	11A Jalan Putra Permai 10/2E, Subang Jaya, 47650	+60163244679
+Putra Heights, Seksyen 10	39571	64644	80	0	0	11A Jalan Putra Permai 10/2E, Subang Jaya, 47650	+60163244679
 RapidKL Wawasan (KJ33) LRT Station	55489	29502	4	90	0	Persiaran Kewajipan, Subang Jaya	+60378852585
 Restoran Hana Ikan Bakar	50978	35480	2	90	1	73 Jalan USJ 21/10, Subang Jaya, 47630	+60123779822
 Restoran Molek	42888	58531	108	90	1	5, Jalan Putra Mahkota 7/5B, Subang Jaya, 42000	+60173118848
@@ -3028,7 +3028,7 @@ Shell Out	50124	36394	95	90	1	Main Place, 21 Jalan USJ 21/10, Subang Jaya, 47630
 Shine Tech Auto Beauty Centre	56496	23836	61	90	1	Usj 14, Subang Jaya, 47610	+60380817229
 Simwa Plastic	56923	1594	632	90	1	No. 64, Jalan SS14/2A, Subang Jaya, 47500, Petaling Jaya, Selangor, Malaysia	+60122263677
 Siong Auto Service	15914	29460	150	90	0	No. 5, Jalan Unggul 25/40, Shah Alam, 42450	+60105217768
-Sovotel Boutique Hotel	54345	20722	1	90	1	41-1, Jalan USJ 9/5s, Subang Jaya, 47620	+60380815941
+Sovotel Boutique Hotel	54345	20722	1	90	0	41-1, Jalan USJ 9/5s, Subang Jaya, 47620	+60380815941
 Sri Dayaa Manufacturing	16873	7711	124	90	1	27, Persiaran Selangor, Shah Alam, 40200	+60355110251
 Sunway Material Handling	62834	12948	439	90	1	Industrial Park, Lot 526, Persiaran Subang Permai Sungai Penaga, Subang Jaya, 47600	+60128270822
 Surau An Najihin Kota Kemuning	26822	55552	36	90	1	Shah Alam	
@@ -3073,7 +3073,7 @@ no.59 Jalan Usj 10/1S,47620 UEP Subang Jane,selangor Darul Ehsan	56536	20414	2	9
 โรงเรียนอุสาหะวิทยา	8118	55603	40	90	1	Shah Alam, Malaysia	+66931649304
 御黑堂 The Yunique Tea	57105	879	58	90	1	74 Jalan SS 15/4D, Subang Jaya, 47500	
 无敌教育机构 WuDi Education Group - HQ	9102	55506	50	90	1	2G Jalan Sungai Burung Aa32/AA, Shah Alam, 40460	+60173194843
-闽茶馆	49812	40303	58	90	0	13A Persiaran Wawasan, Puchong, 47160	+601128161699
+闽茶馆	49812	40303	58	0	0	13A Persiaran Wawasan, Puchong, 47160	+601128161699
 鹿角巷 The Alley Malaysia	15485	52391	58	90	0	39 Jalan Anggerik Vanilla X 31/X, Shah Alam, 40460	+60162116979
 AEON Food Processing Centre	22613	34295	124	89	1	7, Jalan Sejahtera 25/124, Shah Alam, 40400	+60351201296
 ALPRO Pharmacy Putra Heights	44600	58534	181	89	1	23, Jalan Putra Mahkota 7/6c, Subang Jaya, 47650	+60192265923
@@ -3085,7 +3085,7 @@ Al-Mukminin Travel & Tours Sdn Bhd	9323	21972	8	89	1	1 Jalan Pelabur B 23/B, Sha
 Alam Harta Realty	19825	3036	243	89	1	Unit No. 13B, Worldwide Business Park, Block 1, Jalan Tinju 13/50, Shah Alam, 40100	+60355244552
 Alam Impian Veterinary Clinic	2172	36703	282	89	1	53, Jalan Panglima Hitam M35/M, Shah Alam, 40470	+60147205645
 Am Besten Technik Sdn. Bhd.	19820	2884	233	89	1	No. 11B, Tingkat 2, Blok 1, Pusat Perniagaan Worldwide, Jalan Tinju 13/50, Seksyen 13, 40000, Shah Alam, Selangor, 40100	+60355199759
-Anjung Merah 2 USJ9	51945	23256	16	89	1	11 Jalan USJ 9/3F, Subang Jaya, 47620	+60133014371
+Anjung Merah 2 USJ9	51945	23256	16	0	0	11 Jalan USJ 9/3F, Subang Jaya, 47620	+60133014371
 Apextar Academy	60410	12711	266	89	1	1-02, Jalan Usj Sentral 2, Subang Jaya, 47600	+60187663833
 As Sakeenah Learning Centre	53321	30394	63	89	1	65 Jalan USJ 18/1, Subang Jaya, 47630	+60380243580
 Auto Baze Tuning Garage	63875	26308	61	89	1	No. 73, Jalan TS 6/5, Taman Industri Subang, 47510, Subang Jaya, Selangor, 47630	+60356340575
@@ -3108,7 +3108,7 @@ Chiyoda Integre Co Sdn Bhd	31090	32882	259	89	1	Lot PT 506, Persiaran Sabak Bern
 Citra Rasa	21754	732	44	89	1	Persiaran Akuatik, Shah Alam	+60355181233
 Cotton On	50028	36446	239	89	1	Shop GF-15, Main Place Mall, Subang Jaya, 47630	+60380217280
 Creative Lab by Niro Granite	4972	5947	187	89	1	2, Persiaran Sultan, Seksyen 15, Shah Alam, 40200	+60193877821
-Creative Robotics Bandar Kinrara	64506	16576	603	89	1	41-1 Jalan DU1/2, Taman Damai Utama, BK6, Subang Jaya, 47180	+60149304733
+Creative Robotics Bandar Kinrara	64506	16576	603	0	0	41-1 Jalan DU1/2, Taman Damai Utama, BK6, Subang Jaya, 47180	+60149304733
 D15 Raudhah Rich Auto Services	8959	7273	150	89	1	No 25 blok, 10, Jalan Pahat J 15/J, Shah Alam, 40200	+60133300069
 Daliatex (M) Sdn. Bhd.	19768	3048	367	89	1	No.12, Block 1, Ground Floor, Pusat Perniagaan Worldwide, Jalan Tinju 13/50, Shah Alam, 40100	+60199647331
 De' Belai Spa & Beauty Salon	2196	22143	224	89	1	Jalan Pinang E 18/E, Shah Alam, 40200	+60136618073
@@ -3126,7 +3126,7 @@ Elegant Cuisine Restaurant	18323	51458	11	89	1	56g, Jalan Anggerik Vanilla W 31/
 Enliven Hair Care	55171	426	224	89	1	1 Jalan SS 15/8A, Subang Jaya, 47500	+60182250779
 Euroasia Autoworks	60370	15595	150	89	1	552 Jalan Subang 2, Subang Jaya, 47600	+60199911191
 Everyday Mall	63186	14872	223	89	1	Lot 535, Jalan Subang Permai, 47500 Subang Jaya, Selangor, Malaysia.	+60106678278
-FPgarage	63323	41506	45	89	1	lot 94500 lorong 2, batu 13 jalan kelang kampung tengah 47150 puchong, selangor	+60128784036
+FPgarage	63323	41506	45	89	0	lot 94500 lorong 2, batu 13 jalan kelang kampung tengah 47150 puchong, selangor	+60128784036
 Factory 2 Sumiputeh Steel Centre Sdn. Bhd	21032	6397	124	89	1	17, Jalan Ragum 15/17, Shah Alam, 40200	+60355195911
 Fairview International School	40084	21943	50	89	1	2A, Jln TP 2, Subang Jaya, 47600	+60380237777
 Finbond Heavy Machinery Puchong Storeyard	54829	40322	262	89	1	13 1, PT50778 Kampung Batu, No.7 Lot 66231, 2, Jln Klang, Subang Jaya, 47100	+60380611121
@@ -3141,7 +3141,7 @@ Gentle Supreme S/B - USJ	42148	26180	35	89	1	3 Jalan Tiara 3, Subang Jaya, 47600
 Golden Years Senior Residence	25952	58902	314	89	1	4, Jalan Anggerik Aranda 31/170f, Shah Alam, 40460	+601163322833
 Goodyear Court 7	57207	24636	6	89	0	Jalan USJ 14/1, Subang Jaya, 47630	+60386043988
 Gs Perfomance Auto 卓越汽车升级维修服务	64625	2813	150	89	1	No.27, Jalan PJS 11/14, Subang Jaya, 47500	+60165336541
-Hallo Mobile Concept Store Puchong Prima	61058	55590	53	89	1	2 Jalan Prima 5/5, Puchong, 47150	+60380525789
+Hallo Mobile Concept Store Puchong Prima	61058	55590	53	89	0	2 Jalan Prima 5/5, Puchong, 47150	+60380525789
 Home Central Furniture Sdn Bhd	35572	46435	86	89	1	1 Jalan Kota Raja F 27/F, Shah Alam, 40400	+60351926104
 Hosanna Praise Assembly	55108	21362	145	89	1	6 Jalan USJ 9/5Q, Subang Jaya, 47620	+60380245699
 Hot 'n' cool cafe	6650	824	28	89	1	Wisma PKPS, Shah Alam, 40000	
@@ -3179,7 +3179,7 @@ Livingscape	52752	1457	431	89	1	41A, Jalan SS 18/1B, Subang Jaya, 47500, Petalin
 Lorenzo	4948	3438	86	89	1	Precint 3-7, Pt No 20, Jalan Dato Menteri, Sek 14, Shah Alam, 40000	+60355113037
 MASTAVOX Gaming PC Shop	63840	48596	259	89	1	26-A, Jalan Puchong Permai 2, 47100	+60196332289
 MBE Putra Heights	43986	63612	72	89	1	G24 Giant Hypermarket Putra Heights, Subang Jaya, 47650	+60183194024
-MBE at Bukit Jelutong, Shah Alam	46370	10462	98	89	1	Persiaran Arked, Bukit Jelutong, Shah Alam, 40150	+60350359681
+MBE at Bukit Jelutong, Shah Alam	46370	10462	98	0	0	Persiaran Arked, Bukit Jelutong, Shah Alam, 40150	+60350359681
 MBH Medispa - Subang Jaya	52815	20121	224	89	1	39a Jalan USJ 10/1, Subang Jaya, 47620	+60146520136
 MOVEMENT Rehabilitation Centre	48031	23196	284	89	1	5 Jalan USJ 11/1C, Subang Jaya, 47620	+60149729550
 MY Art Studio, USJ 9	55091	20662	535	89	1	43 Jalan USJ 1/19, Subang Jaya, 47600	+60102882923
@@ -3195,7 +3195,7 @@ Nano Tech Car Wash	10398	9167	274	89	1	No. 13, Jalan Pahat H15/H, Dataran Otomob
 Nasi Kukus Sotong Besar	21298	49181	267	89	1	1 Jalan Kemuning Palma 33/37D, Shah Alam, 40400	+60355258062
 Nasi Lemak Joe Montero	51705	23983	32	89	1	Petronas, Subang Jaya, 47620	+60172262416
 Nasi Tomyam Kelapa	19103	12721	44	89	1	55, Jalan Tupai 20/16, Shah Alam, 40300	+60176702763
-Nirvana Memorial Park Shah Alam 富贵山庄 唐城 沙亚南 1502	13732	19319	483	89	1	mn Perkuburan, Jalan Pusaka 21/1, Off, Persiaran Jubli Perak, Section 21, Shah Alam, 40300	+60162513230
+Nirvana Memorial Park Shah Alam 富贵山庄 唐城 沙亚南 1502	13732	19319	483	89	0	mn Perkuburan, Jalan Pusaka 21/1, Off, Persiaran Jubli Perak, Section 21, Shah Alam, 40300	+60162513230
 Nood'N SS15	56006	451	3	89	1	27-1, Jalan SS 15/8a, Subang Jaya, 47500	+60123792997
 Omni Kinetic	9210	55315	49	89	1	30-1, Jln Sungai Burung AA32/AA, Shah Alam, 40460	+60127640818
 Oneness IGCSE Academy	46711	10831	50	89	1	59 Jalan USJ 4/1A, Subang Jaya, 47600	+60126473080
@@ -3247,7 +3247,7 @@ Shandell Collection	58123	15959	239	89	1	N-00-003, 2, Jalan USJ 6/1, Subang Jaya
 Shine Eternal	50978	35435	404	89	1	71 Jalan USJ 21/10, Subang Jaya, 47630	+601116691138
 Silat Cimande_Lincah_Bkt' Rimau	5142	54976	317	89	1	Gelanggang silat taman kemuning, Seksyen 32  40460 shah alam selangor	+601116080783
 Solomon by VTH	55267	1456	184	89	1	23, Jalan SS 14/1, Subang Jaya, 47500	+60177341046
-Sonofax Sdn Bhd	19063	6912	45	89	1	Lot 2C, Jalan Keluli 15/16, Section 15, 40200 Shah Alam	
+Sonofax Sdn Bhd	19063	6912	45	89	0	Lot 2C, Jalan Keluli 15/16, Section 15, 40200 Shah Alam	
 Splash Car Wash at Pasaraya Hero Seksyen 27 Shah Alam	31493	48360	274	89	0	Shah Alam	+60132327676
 Star Kebab Event Hall	59420	12040	2	89	1	1, Persiaran Kewajipan, Subang Jaya, 47600	+601133909982
 Stripe Sticker	10171	6685	274	89	1	No. 71G, 71G, Jalan Pahat K 15/K, Shah Alam, 40200	+60132966538
@@ -3294,7 +3294,7 @@ Adidas	3356	2205	246	88	1	Sacc Mall, GF- 03A, Jalan Perbadanan 14/9, Shah Alam, 
 Agro Bank	47564	6801	178	88	1	77, Jalan SS 19/2, Subang Jaya, 47500	+60356329578
 Akademi Warisan Urut	55364	20873	72	88	1	38-2, Jalan USJ 9/5q, Subang Jaya, 47620	+601121139983
 Ameens Corner Restaurant	42188	16418	2	88	1	Jalan USJ 3a/2, Subang Jaya, 47600	+60358855055
-Aspire Music Academy	41670	61203	50	88	1	25 Jalan Putra Mahkota 7/3B, Subang Jaya, 47650	+60103805381
+Aspire Music Academy	41670	61203	50	88	0	25 Jalan Putra Mahkota 7/3B, Subang Jaya, 47650	+60103805381
 Atlantic Elevator Sdn Bhd	64159	24352	542	88	1	7 Jalan TS 6/8, Subang Jaya, 47600	+60356215118
 Aw Chicken Rice	46603	17469	152	88	1	16, Jalan USJ 4/6b, Subang Jaya, 47600	+601139126833
 Batt Factory Enterprise	54892	1560	87	88	1	31, Jalan SS 14/1a, Subang Jaya, 47500	+60192795164
@@ -3382,7 +3382,7 @@ Mimi Nails Spa	19273	51932	214	88	1	13-1 5, Jln Anggerik Vanilla 31/93, Shah Ala
 Mimi Nails Spa Kota Kemuning	19592	52753	224	88	1	5 Jalan Anggerik Vanilla 31/93, Shah Alam, 40460	+601124136815
 Mitsubishi Shah Alam	13118	19934	61	88	1	Lot 2, Jalan Modal 23/2, Shah Alam, 40300	+60355410677
 Mixue Seksyen 19 Shah Alam	15491	19061	167	88	1	28, Jalan Nelayan 19/B, Shah Alam, 40300	+60164097498
-Miyogy	61360	54995	659	88	1	A-01-07, Block A, Jalan Prima, 5, Persiaran Prima Utama 3, Puchong, 47100	+60194252090
+Miyogy	61360	54995	659	0	0	A-01-07, Block A, Jalan Prima, 5, Persiaran Prima Utama 3, Puchong, 47100	+60194252090
 Moom Mao Restaurant & Bar	63174	5156	2	88	1	10 Jalan SS 13/3F, Subang Jaya, 47500	
 Mr Bond's Barber Shop	25435	60637	110	88	1	34,JALAN ANGGERIK MOKARA 31/G, KOTA KEMUNING, Shah Alam, 40460	
 Mr Mak Fish Head Noodle	58225	15574	10	88	1	Jalan USJ 6/1, Subang Jaya, 47610	
@@ -3390,7 +3390,7 @@ My Tech Mobile	59329	10920	53	88	1	LOT G50,GROUND FLOOR,THE SUMMIT USJ, Persiara
 Nai Kai Silver	2633	457	228	88	1	Plaza Alam Sentral, 2, Jalan Majlis, Shah Alam, 40000	+60355186113
 Nasi Lemak Kapten	16594	51678	16	88	1	4 Jalan Anggerik Vanilla R 31/R, Shah Alam, 40460	+601136849050
 Nippon Electric Glass Sdn Bhd	28120	16733	243	88	1	Lot 1-7 Lion Industrial Park Persiaran Jubli Perak Section 22, Subang Jaya, 40706	+60351910855
-Nirvana Memorial Park Shah Alam 富贵山庄 唐城 沙亚南 1502	26265	12093	483	88	1	mn Perkuburan, Jalan Pusaka 21/1, Off, Persiaran Jubli Perak, Section 21, Shah Alam, 40300	+60162513230
+Nirvana Memorial Park Shah Alam 富贵山庄 唐城 沙亚南 1502	26265	12093	483	0	0	mn Perkuburan, Jalan Pusaka 21/1, Off, Persiaran Jubli Perak, Section 21, Shah Alam, 40300	+60162513230
 One Lucky Phone Shop	64273	46659	156	88	1	F8-0-01, Jalan Permai 2/10, Puchong, 47100	+60172696543
 Opah Ayam Panggang	30043	5158	2	88	1	G-13A, Alam Sanjung Service Apartment, Jln Budiman 22/3, Shah Alam, 40300	+60129989751
 Opcom Holdings Bhd	11753	10120	72	88	1	11, Jalan Utas 15/7, Shah Alam, 40200	+60355195599
@@ -3430,7 +3430,7 @@ Sapura Energy Shah Alam	23227	33222	303	88	1	Jalan Sepadu 25/123, Shah Alam
 Sekolah Kebangsaan USJ 12	45129	23828	40	88	0	Jalan USJ 12/1, Subang Jaya, 47630	+60356370081
 Sekolah Rendah Islam Akademik Cemerlang	13163	60377	72	88	1	2A & 4A, Jalan Anggerik Eria At 31/At, Shah Alam, 40460	+60351223424
 Shaaz Corner Curry House	14574	19015	16	88	1	Seksyen 19, Shah Alam	
-Shah Alam Seksyen 25	16628	35097	27	88	1	Seksyen 25, Shah Alam	
+Shah Alam Seksyen 25	16628	35097	27	88	0	Seksyen 25, Shah Alam	
 Sign Up Ventures Proservice	48031	6515	150	88	1	38 Jalan SS 19/7, Subang Jaya, 47500	+60173756127
 Smart Reader Kids	46341	4406	106	88	1	93, Jalan SS 19/4a, Subang Jaya, 47500	+60356320772
 Soi 28 Thai Mookata	19734	53005	3	88	1	4 Jalan Anggerik Vanilla M 31/M, Shah Alam, 40460	
@@ -3478,8 +3478,8 @@ Western Ayu West Grill	61371	54550	74	88	0	Shah Alam	+60133809883
 You&Me Preschool Kota Kemuning	16878	51914	106	88	1	22 Jalan Anggerik Vanilla Q 31/Q, Shah Alam, 40460	+60163212595
 Zalaz Motors	65320	19470	104	88	1	29, Jalan USJ 1/6b, Subang Jaya, 47620	+60126025195
 urbanparkhall	2338	39241	127	88	1	alam impian, Shah Alam	+601111994020
-富貴山莊 - 莎亞南	29007	5615	45	88	1	Seksyen 21, 40300 Shah Alam, Selangor.	+601112239838
-富貴山莊 - 莎亞南	30350	28537	45	88	0	Seksyen 21, 40300 Shah Alam, Selangor.	+601112239838
+富貴山莊 - 莎亞南	29007	5615	45	88	0	Seksyen 21, 40300 Shah Alam, Selangor.	+601112239838
+富貴山莊 - 莎亞南	30350	28537	45	0	0	Seksyen 21, 40300 Shah Alam, Selangor.	+601112239838
 茶茶酒酒 The Eternal	49760	39265	28	88	0	11 Jalan USJ 11/1B, Subang Jaya, 47620	+601136133799
 雪隆太平華聯校友會	26379	64467	287	88	1	25A, Jln Anggerik Mokara F 31/F, Shah Alam, 40460	+60179497145
 2nd Street USJ Bundle Shop	53737	19924	239	87	1	No 6-1 & 6, 2, Jalan USJ 10/1, Subang Jaya, 47620	+60380114875
@@ -3494,7 +3494,7 @@ Al Awwal Nasi Kandar	35032	52279	2	87	1	1, Jalan Labu 28/23, Shah Alam, 40400
 Ali Baba Carwash Enterprise	16144	51568	274	87	1	4, Jalan Anggerik Vanilla Ad 31/Ad, Shah Alam, 40460	+60162237890
 Ani Sup The Store Shah alam	2821	121	44	87	1	Pasaraya the store, Shah Alam, 40000	+60355118553
 Apex Pharmacy Marketing	60301	5144	181	87	1	2, Jalan SS 13/5, Subang Jaya, 47500	+60356293688
-Aspire Music Academy	44583	61809	50	87	1	25 Jalan Putra Mahkota 7/3B, Subang Jaya, 47650	+60103805381
+Aspire Music Academy	44583	61809	50	0	0	25 Jalan Putra Mahkota 7/3B, Subang Jaya, 47650	+60103805381
 Auditorium Sirim Bhd	694	4655	387	87	1	Blok 5, Shah Alam	
 Autotint Car Tinted	15934	41759	157	87	1	42A, Jalan Kemuning Prima C33/C, Shah Alam, 40400	+60179008778
 Azzainmart	44834	58776	135	87	1	18 Jalan Putra Mahkota 7/6B, Subang Jaya, 47650	+60137195173
@@ -3513,7 +3513,7 @@ CIMB Bank	27295	27475	178	87	1	Wisma Anggerik, 2, Jalan Perbahan 26/2, Shah Alam
 ChantekHouse Wedding Planner and Catering	24701	62632	302	87	1	Jalan Anggerik Aranda C 31/C, Shah Alam, 40460	+60192680878
 Conduent Business Services	49043	39173	72	87	1	Level 7, MCT Tower 1, Skypark One City, Jalan USJ 25/1, Subang Jaya, 47650	+60380225000
 Continental ACT Speed Mart	50796	39705	104	87	1	F-01-GF, Garden Shoppe One City, Jalan USJ 25/1B, Subang Jaya, 47650	+60380118927
-Coop's Bar	53503	2199	5	87	1	12 Jalan SS 18/1, Subang Jaya, 47500	+60122845386
+Coop's Bar	53503	2199	5	0	0	12 Jalan SS 18/1, Subang Jaya, 47500	+60122845386
 Cres Total Women Treatment Spa	52685	18677	23	87	1	46, Jalan USJ 10/1B, Taipan Business Triangle, UEP Subang Jaya, 47620	+60356365313
 Cross Power Tabernacle	52303	19621	145	87	1	29, 1st & 2nd Flr, Taipan Triangle, Jalan USJ 10/1e, Subang Jaya, 47610	+60123375051
 Crystal Dental Clinic Kota Kemuning	23051	53990	35	87	1	16 Jalan Anggerik Aranda 31/16, Shah Alam, 40460	+60123072823
@@ -3570,7 +3570,7 @@ KyoChon Chicken @ Kota Kemuning	16463	51680	177	87	1	No 4-G, Jalan Anggerik Vani
 Lagoon Suite Condominium	19188	50096	6	87	0	Jalan Anggerik Malaxis 31/181, Shah Alam, 40460	+60351314721
 Laundry Cube Tmn Pinggiran USJ	31533	18334	100	87	1	11, Jalan Pinggiran USJ 1/9, Subang Jaya, 47600	+601126143383
 Li Hair Lounge SS15	56763	754	111	87	1	First Floor, 62, Jalan SS 15/4d, Subang Jaya, 47500	+601128033288
-M Ice Cream Puchong Permai	63277	48173	167	87	1	Lot 393, persiaran puchong permai, 47100	+60162613380
+M Ice Cream Puchong Permai	63277	48173	167	87	0	Lot 393, persiaran puchong permai, 47100	+60162613380
 MJ's Corner Nasi Lemak	17436	50802	2	87	1	No. 8G, Jalan Anggerik Vanilla V 31/V, Shah Alam, 40460	+60182013699
 MR. DIY	53435	20050	38	87	1	16, Jalan USJ 10/1, Subang Jaya, 47620	+60389611338
 Mahnaz Food	28831	22548	304	87	1	3 Jalan TP 7/J, Subang Jaya, 47600	+60351918403
@@ -3622,14 +3622,14 @@ Sekolah Agama Menengah Bestari - SAM Bestari - SAMBEST	50448	14529	261	87	0	Jala
 Sekolah Menengah Teknik Shah Alam	30879	19792	102	87	1	JALAN BATU 3, PUCHONG, Subang Jaya, 40400	+60351916326
 Serasi SPA	20041	2883	23	87	1	3 Jalan Tinju 13/50, Shah Alam, 40000	+60355244980
 Serv-U Proclean	30495	5646	100	87	0	G-13, Alam Idaman Serviced Aparment, No 2, Jalan Budiman 22/3, Seksyen 22, Shah Alam, 40400	+60192617998
-Shah Alam Seksyen 25	12902	29005	27	87	1	Seksyen 25, Shah Alam	
+Shah Alam Seksyen 25	12902	29005	27	0	0	Seksyen 25, Shah Alam	
 Sharp-Roxy Sales & Service Company Sdn Bhd	37239	37962	135	87	1	1A Persiaran Kuala Langat, Shah Alam, 40400	+60351954300
 ShowMian	56502	223	11	87	1	15 Jalan SS 15/8A, Subang Jaya, 47500	+60111515483
 Signature Sound Music	55734	713	266	87	1	18 Jalan SS 15/4D, Subang Jaya, 47500	+60129532338
 Simon's	53549	19289	11	87	1	6, Jalan USJ 10/1B, Taipan, Subang Jaya, 47620	+60356367466
 Simwork Solutions Sdn Bhd	16737	41535	262	87	1	11, Jalan Kemuning Prima C33/C, Shah Alam, 40400	+60351221770
 Smart Reader Kids Kemuning Utama Commercial Centre	18625	40642	287	87	1	57-1, Jln Kemuning Prima D33/D, Shah Alam, 40400	+601151395177
-Sonofax Sdn Bhd	21287	34400	45	87	1	Lot 2C, Jalan Keluli 15/16, Section 15, 40200 Shah Alam	
+Sonofax Sdn Bhd	21287	34400	45	0	0	Lot 2C, Jalan Keluli 15/16, Section 15, 40200 Shah Alam	
 Stesen Biskut Shah Alam	14876	19012	68	87	1	52G, Jalan Nelayan 19/B, Shah Alam, 40300	+60173396677
 Subang Jaya Metropark	38792	1766	243	87	1	Jalan Delima 1/1, Subang Jaya, 47500	+60164346788
 Sunnyside Traditional Chinese Medicine	17510	52056	188	87	1	30a Jalan Anggerik Vanilla R 31/R, Shah Alam, 40460	+60122323435
@@ -3650,8 +3650,8 @@ Villa suria puchong	55347	54840	17	87	1	65, Lorong Bistari 2, Subang Jaya, 47100
 Volten International HQ	7742	6795	72	87	1	1, Jalan Tukul N15/N, Shah Alam, 40200	+60355247746
 YS Aesthetic Clinic	52758	33807	616	87	1	6 Jalan USJ 20/1A, Subang Jaya, 47630	+60182845887
 Yay Studio KL	52849	20169	411	87	1	39 Jalan USJ 10/1D, Subang Jaya, 47620	+60380215622
-Yunique Express Malaysia	19143	52541	242	87	1	16 Jalan Anggerik Vanilla AD 31/AD, Shah Alam, 40460	+60123888267
-Yunique Express Malaysia	15860	51731	242	87	1	16 Jalan Anggerik Vanilla AD 31/AD, Shah Alam, 40460	+60123888267
+Yunique Express Malaysia	19143	52541	242	87	0	16 Jalan Anggerik Vanilla AD 31/AD, Shah Alam, 40460	+60123888267
+Yunique Express Malaysia	15860	51731	242	0	0	16 Jalan Anggerik Vanilla AD 31/AD, Shah Alam, 40460	+60123888267
 cakesmilla.my	49834	39845	68	87	1	Bizmilla Wedding Centre, Level 3, The Place, Jalan USJ 25/1A, Subang Jaya, 47650	+60127771232
 天天美食馆	54238	6421	11	87	1	Jalan SS14/1, Subang Jaya, 47500	+60356132613
 安泰兴参茸行	57525	1412	281	87	1	38, Jalan SS 14/2, Subang Jaya, 47500	+60356380568
@@ -3678,9 +3678,9 @@ Alloy Design Iron Works	55779	25130	557	86	1	60 Jalan USJ 14/1E, Subang Jaya, 47
 Alpha Motor Enterprise	10149	9548	61	86	1	Lot 2, PT3,Selangor, Jalan Krisoberil 7/20, Shah Alam, 40000	+60126810270
 Alstonea Subang Mas	32466	14927	77	86	1	Jalan SM 6, Shah Alam, 47500	+60162820967
 AmBank USJ Sentral	60427	12657	178	86	1	No 5 & 7, No 5 & 7, Jalan Usj Sentral 2, Subang Jaya, 47620	+60380259390
-AmanahRaya Cawangan Utama Shah Alam	8260	2109	178	86	1	Pusat Dagangan Umno Shah Alam, Lot 1, Tingkat 1, 2 & 3, Seksyen 11, Persiaran Damai, 40100	+60355115733
+AmanahRaya Cawangan Utama Shah Alam	8260	2109	178	0	0	Pusat Dagangan Umno Shah Alam, Lot 1, Tingkat 1, 2 & 3, Seksyen 11, Persiaran Damai, 40100	+60355115733
 Ansar Hikmah Travel & Tours Sdn Bhd	60398	9213	107	86	1	Subang Jaya	+60149319971
-Asia Medic Centre Sdn Bhd, Shah Alam	16042	19306	188	86	1	No 35, Jalan Panglima Hitam M/35M, Seksyen 35, Alam Impian, 40470, Shah Alam	+60124353554
+Asia Medic Centre Sdn Bhd, Shah Alam	16042	19306	188	86	0	No 35, Jalan Panglima Hitam M/35M, Seksyen 35, Alam Impian, 40470, Shah Alam	+60124353554
 Au Car Care	2014	36075	150	86	1	18, Jalan Panglima Hitam N 35/N, Shah Alam, 40470	+60162446339
 Autobarn PPF Tinting Coating	64955	5180	157	86	1	39, Jalan PJS 11/22, Subang Jaya, 47500	+601126102542
 BHPetrol • Subang Jaya SS14	58561	1485	41	86	0	Lot 4973, Bhpetrol, 2, Jln SS 14, Subang Jaya, 47500	+60356381337
@@ -3691,7 +3691,7 @@ Best Baking Solutions	55971	23138	68	86	0	57 Jalan USJ 8/2B, Subang Jaya, 47610	
 Bezel Salon	52178	19925	111	86	1	42, Jalan USJ 10/1e, Subang Jaya, 47620	+60356323475
 Big way auto car accessories	34588	43631	87	86	1	5 jalan perepat 27/95,seksyen27, Shah Alam, 40400	+60172547979
 Bilik Sewa Seksyen 27 & 28 Shah Alam	37546	46239	69	86	1	28 Jalan Kota Raja M 27/M, Shah Alam, 40400	+60173064833
-Biskut Shah Alam	21941	48942	13	86	1	22 Jalan Kemuning Palma 33/37D, Shah Alam, 40400	
+Biskut Shah Alam	21941	48942	13	0	0	22 Jalan Kemuning Palma 33/37D, Shah Alam, 40400	
 Bizmilla by Mila Jirin	49760	39795	72	86	1	Subang Jaya	+60126785479
 Brite Coat Sdn. Bhd.	57008	37443	45	86	1	880 Jalan Subang 9, Subang Jaya, 47600	+60380249808
 Brothers Factory Outlet	9329	21717	405	86	1	29, Jalan Pelabur B 23/B, Shah Alam, 40300	+60355455666
@@ -3711,8 +3711,8 @@ D Garage	17931	40895	150	86	1	31-G, Jln Kemuning Prima D33/D, Shah Alam, 40400	+
 D'Monte Ss19	45995	6574	106	86	1	141, Jln SS19/6, Subang Jaya, 47500	+60125201653
 DR Muslim Barber Shop	5267	17999	110	86	0	Jalan Lumpit Satu 18/35a, Shah Alam, 40200	+60178856302
 Damai Residences Kemuning Utama	6900	50084	80	86	1	18, Jalan Kemuning Damai 32/147b, Shah Alam, 40400	+60123131832
-Davis Lighting	43975	61875	358	86	1	16 Jalan Putra Mahkota 7/2D, Subang Jaya, 47650	+60164427150
-Davis Lighting	41477	58716	358	86	1	16 Jalan Putra Mahkota 7/2D, Subang Jaya, 47650	+60164427150
+Davis Lighting	43975	61875	358	86	0	16 Jalan Putra Mahkota 7/2D, Subang Jaya, 47650	+60164427150
+Davis Lighting	41477	58716	358	0	0	16 Jalan Putra Mahkota 7/2D, Subang Jaya, 47650	+60164427150
 Deluxe Household Centre	10634	43424	241	86	0	Petronas, Shah Alam, 40470	+60109037388
 Dinda Delights	10177	20763	68	86	1	82, Jalan Pelabur A 23/A, Shah Alam, 40300	+60167312794
 District 8	42211	57827	77	86	1	Jalan Putra Bahagia, 8/4N, Subang Jaya, 47650	
@@ -3720,7 +3720,7 @@ Dobi Bayu Biru	55927	23139	100	86	1	59, Jln USJ 8/2B, Subang Jaya, 47610	+601633
 EZ Sports and Wellness	59847	29790	246	86	1	Ground Floor, AT - 00 - 03, Subang Perdana Goodyear Court, 4, Persiaran Mulia, Subang Jaya, 47630	+60173785335
 Esplanet Music Studio	50494	35094	362	86	1	7-2, 7-2, Jalan USJ 21/3, Subang Jaya, 47630	+60192696621
 F4 Fish Head Restaurant	62384	21157	95	86	1	Persiaran Subang, Subang Jaya, 47500	+60123259111
-Fcc	64102	3328	145	86	1	27 Jalan PJS 11/1, Subang Jaya, 47500	+60356358590
+Fcc	64102	3328	145	86	0	27 Jalan PJS 11/1, Subang Jaya, 47500	+60356358590
 Fit Mom Project (USJ Taipan)	53885	19170	649	86	1	17-2, Jalan USJ 10/1a, Subang Jaya, 47620	+60134141886
 Fitrah Food Sdn Bhd	65012	23921	13	86	1	14 Jalan Ts 6/9, Taman Perindustrian Usj 1, Subang Jaya, 47510	+60356213596
 Fruit & Vegetable Enterprise	50892	34734	13	86	1	Subang Jaya, 47630	+60163021168
@@ -3763,7 +3763,7 @@ LEYAN Plastic Trading	17566	51094	632	86	1	Jalan Anggerik Vanilla, MY Selangor S
 LUN/O Bar	59135	11921	5	86	1	15 Jalan USJ 1/19, Subang Jaya, 47600	+60172526318
 Laundrybar Self Service Laundry	31266	4167	100	86	1	NO. 2D, 1, Jalan Jubli Perak 22/1, Shah Alam, 40400	+60133050809
 MAPIM Shah Alam	18130	1073	98	86	1	28 Persiaran Akuatik, Shah Alam, 40000	+60355238545
-MBO Cinemas	52975	2475	65	86	1	33a Jalan SS 18/1, Subang Jaya, 47500	+60356117809
+MBO Cinemas	52975	2475	65	86	0	33a Jalan SS 18/1, Subang Jaya, 47500	+60356117809
 MR DIY	3293	2493	430	86	1	LG F-08, Lower Ground Floor, SACC, Jalan Perbadanan, Shah Alam, 40000	+60389611338
 Magic Touch Oto Spa	16144	41586	404	86	1	32A JALAN KEMUNING PRIMA C33/C KEMUNING UTAMA, Shah Alam, 40460	+60192871907
 Maju Engineering Services	28199	47556	87	86	1	No. 79, Jalan Pendamar 27/9d, Shah Alam, 40000	+60168337793
@@ -3905,7 +3905,7 @@ Castrol Auto Service Workshop - LCS Tyres & Battery Auto Services	9073	55661	189
 Castrol Auto Service Workshop - Maximum Autocare Sdn Bhd	23699	55088	189	85	1	No 22 Jalan Anggerik, Aranda D 31/D, Kota Kemuning , Shah Alam, 40460	+60166838866
 Castrol Auto Service Workshop - Posh Moments Sdn Bhd	55080	32697	455	85	1	Lot 33 Jalan USJ 19/4A UEP Subang Jaya, Petaling Jaya, 47620	+60380231618
 Chery Shah Alam 3S Showroom	6923	9181	268	85	1	No 1 Jalan Linggis 15/24, Seksyen 15, Shah Alam, 40200	+60196097669
-Chery Shah Alam 3S Showroom	21845	9307	268	85	1	No 1 Jalan Linggis 15/24, Seksyen 15, Shah Alam, 40200	+60126989166
+Chery Shah Alam 3S Showroom	21845	9307	268	0	0	No 1 Jalan Linggis 15/24, Seksyen 15, Shah Alam, 40200	+60126989166
 ClayTime.my	14881	55198	482	85	1	L2-03a, Level 2, Gamuda Walk, 12, Persiaran Anggerik Vanilla, Shah Alam, 40460	+60122338854
 CoGri Malaysia Sdn Bhd	23409	8253	49	85	0	Level 23-1, Premier Suite, 1 Mont Kiara, No 1, Jalan Kiara Mont Kiara, Kuala Lumpur, 50480	+60327856901
 Convo Restaurant & Bar	63209	5254	5	85	1	No.10, Jalan SS 13/3f, Subang Jaya, 47500	+601126127729
@@ -3952,7 +3952,7 @@ Haus Carpentry SDN BHD	63379	16451	1092	85	1	Lot 50, Jalan Subang Dua, Subang Li
 Heat Exchanger Alfa Laval South East Asia	38411	31903	857	85	1	1 Jalan Serendah 26/41, Shah Alam, 40400	+60351038978
 Hisakaworks S.E.A. - Plate Heat Exchanger Manufacturer	40606	21586	989	85	1	No 2, Jalan TP2, Taman Perindustrian SIME UEP, Subang Jaya, 47600	+60380814185
 Hoffmann Quality Tools (Malaysia) Sdn Bhd	59442	11961	6	85	0	Level 9-03, Wisma Conlay, No 1, Jalan USJ 10/1, Subang Jaya, 47620	+601116626355
-Hoffmann Quality Tools (Malaysia) Sdn Bhd	53907	19605	6	85	0	Level 9-03, Wisma Conlay, No 1, Jalan USJ 10/1, Subang Jaya, 47620	+601116626355
+Hoffmann Quality Tools (Malaysia) Sdn Bhd	53907	19605	6	0	0	Level 9-03, Wisma Conlay, No 1, Jalan USJ 10/1, Subang Jaya, 47620	+601116626355
 Husna Nasi Berlauk Air Dingin	35919	98	28	85	1	Persiaran Teknologi Subang, Subang Jaya, 40400	+60132612211
 InPublic studio	8595	3488	45	85	1	No 18-09, Plaza Azalea, Persiaran Bandaraya, Pusat Perdagangan, Seksyen 14, Shah Alam, 40000	+60124674006
 India Wheels Restaurant	25742	35825	2	85	1	No.20-G, Jalan Biola 33/1 off Jalan Bukit Kemuning, Seksyen 33, 40400 Shah Alam	+60129638358
@@ -3983,7 +3983,7 @@ Klinik Pergigian Prosmile Sri Muda	16400	33043	35	85	1	23, Jalan Mewah 25/63, Se
 Klinik Pergigian i-Ria	2981	21907	576	85	1	No. 1A, Tingkat, 1, Jalan Pinang B 18/B, Shah Alam, 40000	+60102688045
 Kobudi One City Recon Car	49726	39232	61	85	1	B-GF-07, Block B, Ground Floor, Level B3, Sky Park@One City, Jalan USJ 25/1, Subang Jaya, 47650	+601115131125
 Komuter Raya Apartment	9859	13991	80	85	1	Jalan Parang Empat 19/8D, Shah Alam, 40300	
-Kota Kemuning	31248	10457	80	85	1	Jalan Anggerik, Shah Alam, 40400	+60126087773
+Kota Kemuning	31248	10457	80	85	0	Jalan Anggerik, Shah Alam, 40400	+60126087773
 Kulim Hi Tech Sdn Bhd	42723	30991	1047	85	1	No 1 Sri Hijauan, Jln Bukit Hijau 26/24, Shah Alam, 40400	+60123088551
 Kulim Hi-Tech SB	42683	32096	1047	85	1	No. A-3-03, Sri Hijauan 1, Jalan Bukit Hijau 26/24, Shah Alam, 40400	+60351925110
 Kwasa Sentral MRT Station	60177	13228	4	85	0	Kwasa Sentral, Subang Jaya, 40160	+601800826868
@@ -4069,7 +4069,7 @@ SS13 Subang Durian Hub	60547	1618	55	85	1	Jalan SS 13/2, Subang Jaya, 47500	+601
 ST Holistic Life Planning	55523	21465	72	85	1	No.16, 6, Jalan USJ 9/5t, Subang Jaya, 47620	+60122198616
 SUTO iTEC (Malaysia) Sdn Bhd	40749	22403	262	85	1	No. 22A, Jalan Tiara 2, Tiara Square, Subang Jaya, 47620	+60351222082
 Sage Centre	50232	2462	605	85	1	121, Jalan SS 18/1, Subang Jaya, 47500	+60123397121
-Sahabat DUN Seri Serdang	60421	55688	6	85	0	A-02-02 (Tingkat 1), Pusat Perdagangan Puchong Prima, Jalan Prima 5/5, Persiaran Puchong Prima, Taman Puchong Prima, 47150	+60132496490
+Sahabat DUN Seri Serdang	60421	55688	6	0	0	A-02-02 (Tingkat 1), Pusat Perdagangan Puchong Prima, Jalan Prima 5/5, Persiaran Puchong Prima, Taman Puchong Prima, 47150	+60132496490
 Saujana Exchange [Taipan Branch]	53680	20481	119	85	1	NO. 47, Ground Floor, Jalan USJ 10/1g, Subang Jaya, 47620	+60356374199
 Sec 18 Shah Alam	4744	16294	72	85	1	Shah Alam	
 Sekolah Menengah Taman Sri Muda	19165	36018	50	85	0	Shah Alam	
@@ -4121,7 +4121,7 @@ Wirtgen Malaysia New Headquarter	31612	38245	72	85	1	Jalan Mandolin 33/5, Shah A
 Xpo Logistics Worldwide (Malaysia) Sdn Bhd	17191	22884	908	85	1	14, Persiaran Perusahaan, Shah Alam, 40300	+60355453466
 YHC Paper Trading Sdn Bhd	26070	36920	1098	85	0	No 3 jalan Gambus Satu 33/4A, Elite Industrial Estate, Shah Alam, 40400	+60351218333
 Yi Dian Dian Kl 一点点	48747	11413	2	85	0	1 Jalan USJ 3/1, Subang Jaya, 47600	+60182339515
-Yi Dian Dian Kl 一点点	52599	19935	2	85	1	1 Jalan USJ 3/1, Subang Jaya, 47600	+60182339515
+Yi Dian Dian Kl 一点点	52599	19935	2	0	0	1 Jalan USJ 3/1, Subang Jaya, 47600	+60182339515
 Zadc Builders SDN BHD	50232	40423	187	85	1	T2-11-02, Tower 2, The Square@One City, Jalan USJ 25/1C, Subang Jaya, 47650	+60358888359
 Zend barbershop	41483	37730	110	85	1	No.106,blok, 7, Jalan Kajang 27/1, Shah Alam, 40400	+60163522347
 Zrinex Design Studio	61246	55681	439	85	1	B-04-07 (3rd Floor), Pusat Perdagangan Puchong Prima, Jalan Prima 5/5, 47150	+60163882399
@@ -4135,7 +4135,7 @@ altHR - Best Human Resource & Payroll Software For Businesses	42399	4419	759	85	
 阿林海鲜 Ah Lim Seafood	13215	60804	95	85	1	Shah Alam	+60134049194
 面子家 The Noodle Room	17083	52945	11	85	1	3 Jalan Anggerik Vanilla Y31/Y, Shah Alam, 40460	
 3S Wood Slab Sdn.Bhd	7196	8376	86	84	1	No. 3, Jalan Linggis 15/24,  Taman Perindustrian Linggis, Seksyen 15, Shah Alam, 40200	+60122022991
-3S Wood Slab Sdn.Bhd	21066	9513	86	84	0	No. 3, Jalan Linggis 15/24,  Taman Perindustrian Linggis, Seksyen 15, Shah Alam, 40200	+60122022991
+3S Wood Slab Sdn.Bhd	21066	9513	86	0	0	No. 3, Jalan Linggis 15/24,  Taman Perindustrian Linggis, Seksyen 15, Shah Alam, 40200	+60122022991
 A & I Beauty Aesthetic	54545	21498	224	84	1	8, Jln USJ 9/5P, Subang Jaya, 47620	+60166538281
 A One Taekwondo and Fitness	9443	22627	317	84	1	NO.4 2ND FLOOR, JALAN PELABUR A, Shah Alam, 40300	+60163600809
 AMN Auto Sdn.bhd	27824	23041	61	84	1	Shah Alam	+60102460017
@@ -4173,7 +4173,7 @@ Cover Hair Studio	45476	60896	111	84	1	6-G, 6-G, Jalan Putra Mahkota 7/7a, Suban
 Creative Robotics One City | Kuala Lumpur	49783	39672	287	84	1	Garden Shoppe One City, Lot B-05-02, Jalan USJ 25/1A, Subang Jaya, 47650	+60123363118
 Ct Deli Cafe	4363	2270	28	84	1	Kompleks Pkns, G25, Persiaran Tasik, Shah Alam, 40000	+60132264626
 D Planet Tomyam	50033	62806	44	84	1	LOT90553, Jalan Kampung Kuala Sungai Baru, Puchong, 47100	+60182672510
-DEANYS CLEAN Puchong Prima	61058	64561	100	84	1	3 Jalan Prima 7/7, Puchong, 47150	+60193861021
+DEANYS CLEAN Puchong Prima	61058	64561	100	0	0	3 Jalan Prima 7/7, Puchong, 47150	+60193861021
 DV Music Academy Branch	60768	5109	266	84	1	6 Persiaran Puteri, Puchong, 47100	+60189898827
 Dakshra Fine Arts	53714	21252	443	84	1	15-3, Jalan USJ 9/5m, Subang Jaya, 47620	+60123893334
 Dapur Yusoff Kopitiam	44743	61621	2	84	1	17g Jalan Putra Mahkota 7/3B, Subang Jaya, 47650	+60139463342
@@ -4189,7 +4189,7 @@ Fisher Scientific Malaysia	22607	35727	889	84	1	No. 3, Jalan Sepadu 25/123, Tama
 Flow Tuned Shah Alam	28068	22910	150	84	1	11, Jalan TP 7/1, Subang Jaya, 40400	+60123643030
 GBT Trading Sdn. Bhd.	24066	39716	55	84	1	9, Jalan Tamborin 33/23, Shah Alam, 40400	+60351213239
 Garage63 Automobile	24900	39389	150	84	1	5, Jalan Tabla 33/21, Shah Alam, 40400	+60162323464
-Genius Khalifah Chilcare Centre	17112	51963	287	84	1	22 5, Telok Panglima Garang, 42500	+60143073410
+Genius Khalifah Chilcare Centre	17112	51963	287	0	0	22 5, Telok Panglima Garang, 42500	+60143073410
 Gerai Hanz Corner	40999	38563	2	84	1	Jalan Dusun Tua 27/9, Shah Alam, 40400	+60105255670
 Giordano	3003	2486	323	84	1	Lot G15, Ground Floor, Jalan Perbandaran 14/9, Shah Alam, 40000	+60124015113
 Gunung Tahan	44271	33006	103	0	0	7 Jalan Tempua 3, Puchong, 47170	+60127723066
@@ -4404,7 +4404,7 @@ MRCA Members	49129	39494	45	83	1	A-5-2, 3, 3A , Level 5 , Block A, Skypark OneCi
 MTUC	55694	21374	98	83	1	10-5, 10-5, Jalan USJ 9/5t, Subang Jaya, 47620	+60380242953
 MW Tyremart	36380	5634	150	83	1	49, Jalan Nilam 1/2, Subang Jaya, 47500	+60356378688
 Madvo	63174	5156	127	83	0	10 Jalan SS 15/8A, Subang Jaya, 47500	+60356133822
-Madvo	54578	504	127	83	1	10 Jalan SS 15/8A, Subang Jaya, 47500	+60356133822
+Madvo	54578	504	127	0	0	10 Jalan SS 15/8A, Subang Jaya, 47500	+60356133822
 Magna Bridge Travel and Tours	20593	2042	8	83	1	28 Persiaran Akuatik, Shah Alam, 40000	+60355133499
 Mazha Cat Kereta	17464	40918	150	83	1	16, Jln Kemuning Prima D33/D, Shah Alam, 40400	+60146176802
 Medina Kitchen - Western & Tomyam	59961	50914	2	83	1	11 Jalan Istiqamah, Puchong, 47150	+60189636182
@@ -4624,7 +4624,7 @@ Terex Malaysia Sdn Bhd	61809	23399	136	82	1	Lot 53674, Sungei Penaga Industrial 
 The Alley 鹿角巷	54397	20095	58	82	0	Jalan USJ 10/1H, Subang Jaya, 47610	
 The Qishee & Co.	35037	61967	235	0	0	8g Jalan SP 5/2, Jenjarom, 42610	+60178708563
 Tiruvannamalai Tea Stall	17367	33157	242	82	1	1, Jalan Mesra 25/66, Shah Alam, 40400	+60125192291
-Tom's Stickers Shah Alam SS15	8868	7635	189	82	1	18 Jalan Pahat H15/H, Shah Alam, 40000	+60162100902
+Tom's Stickers Shah Alam SS15	8868	7635	189	0	0	18 Jalan Pahat H15/H, Shah Alam, 40000	+60162100902
 Toni Sensei Salon (托尼老师)	15985	50607	111	82	1	No.14G (Ground Floor, Jalan Anggerik Vanilla Z 31/Z, Shah Alam, 40460	+60351311199
 Transmatic Automotive	22112	8299	150	82	0	8, Jalan Linggis 15/24 Taman Perindustrian Linggis Seksyen 15 Shah Alam, 40200	+601163824565
 USJ 1 Basketball Court	63749	15724	513	82	0	Jalan Subang Permai, Subang Jaya, 47500	
@@ -4651,7 +4651,7 @@ Ancom Crop Care Sdn. Bhd	7503	7341	72	81	1	31, Jalan Tukul P15/P, Shah Alam, 402
 Aquarium Coffee House	40539	35173	28	81	0	2 Jalan Perimbun 27/11, Shah Alam, 40400	
 Arise Pharmacy	60433	56383	181	81	1	3 Jalan Prima Utama 5/6, Puchong, 47150	+60380606613
 Arul Migu Kaligambal temple	33729	10848	264	81	1	Subang Jaya	
-Asia Medic Centre Sdn Bhd, Shah Alam	6530	10127	188	81	1	No 35, Jalan Panglima Hitam M/35M, Seksyen 35, Alam Impian, 40470, Shah Alam	+60124353554
+Asia Medic Centre Sdn Bhd, Shah Alam	6530	10127	188	0	0	No 35, Jalan Panglima Hitam M/35M, Seksyen 35, Alam Impian, 40470, Shah Alam	+60124353554
 Azman Hamzah Plastik	16691	20745	848	81	1	Lot 7, Jalan Pelabur 23/1, Shah Alam, 40300	+60355425413
 Azman Hamzah Plastik Sdn Bhd	18682	23459	124	81	1	Lot 10, Jalan Bursa 23/4, Shah Alam, 40300	+60355421972
 BSN Taman Sri Muda	12879	32739	178	81	1	20, Jalan Bersatu 25/9, Shah Alam, 40400	+60326131900
@@ -4661,7 +4661,7 @@ Belajar Bahasa Cina BBC Mandarin Class	9853	56928	427	81	1	No. 41-1, Jln Sg. Bur
 Benztune Automobile	31607	13888	107	0	0	NO. 5056 Jalan 18/64 Kawasan Perindustrian Seri Kembangan, Shah Alam, 43300	+60163567356
 Borak Borak Cafe and Lounge	6655	540	2	81	1	Persiaran Perbandaran, Shah Alam, 40000	+60355118811
 Bro Syed Barber & Bistro	60500	55717	2	81	0	1 Jalan Prima 3/6, Puchong, 47150	+60183101988
-Bro Syed Barber & Bistro	63089	59835	2	81	1	1 Jalan Prima 3/6, Puchong, 47150	+60183101988
+Bro Syed Barber & Bistro	63089	59835	2	0	0	1 Jalan Prima 3/6, Puchong, 47150	+60183101988
 Bro's Barber Shop	51774	20037	110	81	1	49, Jalan USJ 10/1f, Subang Jaya, 47620	+60189191565
 Bukit Bintang Residence	65393	50993	77	81	1	Kusuma Bangsa - paviliun Lamongan, Puchong, 62214	+6285645678788
 Bukit Rimau Nursery	4022	61620	298	81	1	Lot 1, Jalan Bukit Rimau, Shah Alam, 40460	+60199311670
@@ -4720,8 +4720,8 @@ NH ENT Specialist	16253	18921	188	81	1	Jalan Nelayan 19/B, Shah Alam, 40300	+601
 Nadzris Services Auto City	10182	8957	61	81	1	4, Jalan Kikir 15/10, Shah Alam, 40200	+60193442676
 Newmech Engineering Sdn Bhd	30367	47674	233	81	1	53 Jalan Pendamar 27/90, Shah Alam, 40400	+60123307338
 Nirvana Memorial Park,Shah Alam	27139	7797	483	81	1	Nirvana Memorial Park Shah Alam, 40300	+60122087338
-Nisa Saloon at Subang Jaya	56575	1773	111	81	1	Jalan SS 16/1, Subang Jaya, 47500	+60172966838
-Nisa Saloon at Subang Jaya	59357	4469	111	81	1	Jalan SS 16/1, Subang Jaya, 47500	+60172966838
+Nisa Saloon at Subang Jaya	56575	1773	111	81	0	Jalan SS 16/1, Subang Jaya, 47500	+60172966838
+Nisa Saloon at Subang Jaya	59357	4469	111	0	0	Jalan SS 16/1, Subang Jaya, 47500	+60172966838
 Nu Phase Beauty	52661	19240	224	81	1	1st Floor, 23, Jalan USJ 10/1d, Subang Jaya, 47620	+60123862628
 Nyonya Goh	53544	33178	11	81	0	3 Jalan USJ 20/9, Subang Jaya, 47630	
 O&G Engineering Sdn Bhd	35567	46051	262	81	1	Hicom Town Centre, 32, Jalan Kota Raja E27/E, Shah Alam, 40400	+60351921868
@@ -4780,7 +4780,7 @@ Team Lobos Events	61240	17182	72	81	1	4 Jalan USJ 1/4E, Subang Jaya, 47600	+6012
 TechHaus Sdn. Bhd.	3111	62597	262	81	1	16, Jln Sungai Jeluh 32/192, Shah Alam, 40460	+60355258322
 The Lobby at EX8	53810	26721	72	81	1	3 Jalan USJ 13/4, Subang Jaya, 47620	+60122313650
 Tokan Tayar Shah Alam	18505	17213	6	81	0	21 Jalan Singa G 20/G, Shah Alam, 40300	+601136060930
-Ts Super Retread Tyre Sdn Bhd	8311	44918	71	81	1	4 Jalan Kemuning 32/4, Shah Alam, 40460	+60192299731
+Ts Super Retread Tyre Sdn Bhd	8311	44918	71	0	0	4 Jalan Kemuning 32/4, Shah Alam, 40460	+60192299731
 UCMAS Sunway Subang	64625	749	287	81	1	1, Jalan PJS 10/5, Petaling Jaya, 46150	+60122631000
 USJ Auto Parts	60461	18275	87	81	1	3, Persiaran Subang, Subang Jaya, 47500	+60126826431
 USJ Taipan	52371	18955	243	81	0	2 Jalan USJ 10/1E, Subang Jaya, 47620	+60193326655
@@ -4792,8 +4792,8 @@ Wisma Gba	61326	3492	1	81	0	Lot 6, Jalan SS 13/4, Subang Jaya, 47500
 Wonderful Bakery Ingredients Shop	56342	23117	68	81	1	47, Jln USJ 8/2B, Subang Jaya, 47610	+60178933266
 Yamaha Lifestyle Zone GT-Max	15638	28954	268	81	0	1, Jalan Unggul 25/40, Shah Alam, 40400	+60351228829
 Yuan De 圓德書院	54602	30507	98	81	0	87 Jalan USJ 18/1, Subang Jaya, 47630	
-ZEVO Fitness	48008	10413	534	81	1	1 Jalan USJ 3/1D, Subang Jaya, 47600	+601163357791
-Zee Academy	58726	26792	50	81	1	USJ 14, Persiaran Mulia, Subang Jaya, 47610	+60125449324
+ZEVO Fitness	48008	10413	534	81	0	1 Jalan USJ 3/1D, Subang Jaya, 47600	+601163357791
+Zee Academy	58726	26792	50	81	0	USJ 14, Persiaran Mulia, Subang Jaya, 47610	+60125449324
 Zhen Zhen Restaurant 真真餐馆	35049	5402	44	81	1	1 Jalan Nilam 1/2, Subang Jaya, 40000	+601123445648
 A&Co Hair Salon	59790	41864	224	0	0	TGV Sunway Pyramid, 3 Jalan PJS 11/5, Subang Jaya, 47500	+60177147058
 AF Consultant Architect	53088	18968	545	80	1	20B, Jalan USJ 10/1B, Subang Jaya, 47620	+60356314360
@@ -4841,11 +4841,11 @@ Dental Implantology	7543	2078	188	80	1	4, Jalan Ikhtisas, Shah Alam, 40000	+6035
 Dewell Bath And Kitchen	54180	21379	441	80	1	11, Jln USJ 9/5N, Subang Jaya, 47620	+60126908598
 Dobi Bubblelab Plus Kemuning Utama (Self-service laundry)	15735	41433	100	80	1	47, Jalan Kemuning Prima A33/A, Shah Alam, 40400	+60102201905
 E View Vision Care	3305	22633	258	80	0	40000, 31, Jalan Pinang B 18/B, Shah Alam, 40200	+60358796798
-Econsave Pandamaran	55398	37667	13	80	0	Lot 218 & 219, Jalan Banting KS/05, Pandamaran, Taman Perindustrian Sobena Jaya Pelabuhan Klang, 42000	
+Econsave Pandamaran	55398	37667	13	0	0	Lot 218 & 219, Jalan Banting KS/05, Pandamaran, Taman Perindustrian Sobena Jaya Pelabuhan Klang, 42000	
 Ekamdeep Beauty Saloon	63602	49973	224	80	1	A-01-12, Pangsapuri Aman, Puchong, 47150	+60163688291
 Esw Engineering Sdn Bhd	35851	33393	262	80	1	ESW Engineering Sdn Bhd, 33, Jln Serendah 26/40, Shah Alam, 40700	+60380110661
 Etiqa Insurance and Takaful	48833	410	270	80	1	121, Jalan SS 17/1a Subang jaya, 47500	+60356359968
-FPgarage	59210	42876	45	80	1	lot 94500 lorong 2, batu 13 jalan kelang kampung tengah 47150 puchong, selangor	+60128784036
+FPgarage	59210	42876	45	0	0	lot 94500 lorong 2, batu 13 jalan kelang kampung tengah 47150 puchong, selangor	+60128784036
 FamilyMart	1416	36013	31	80	0	33, Jalan Panglima Hitam M35/M, Alam Impian, 40470 Shah Alam, Selangor	
 Fine Touch Hair Salon	47360	6870	224	80	1	No. 85, Jalan SS 19/6, Subang Jaya, 47500	+60193248428
 Fruits Like	9722	54843	116	80	1	No. 58-G, Jalan Sungai Burung AA32/AA, Shah Alam, 40460	+60138777307
@@ -4992,7 +4992,7 @@ Wai Kwan Restaurant | 相有海鮮茶餐室	57890	15614	11	80	1	Jalan USJ 6/1, S
 Wanita Berdaya Selangor	10376	6277	133	80	1	Lot G30 Tingkat Bawah IDCC Ideal Convention Centre, Jalan Pahat L 15/L, Shah Alam, 40200	+60355454879
 Xtina Image studio	60740	13433	363	80	1	23, Jalan Usj Sentral 3, Subang Jaya, 47600	+60137060080
 Yayasan MBI	3213	14	133	80	1	Tingkat 14, Bangunan Darul Ehsan, Jalan Indah, Section 14, Shah Alam, 40000	+60355138898
-Zee Academy	55227	23612	50	80	1	USJ 14, Persiaran Mulia, Subang Jaya, 47610	+60125449324
+Zee Academy	55227	23612	50	0	0	USJ 14, Persiaran Mulia, Subang Jaya, 47610	+60125449324
 littleAKIBA	53350	19643	559	80	1	7-2, Jalan USJ 10/1c, Subang Jaya, 47620	+60358922775
 seksyen 24 BLok 84	2042	26333	64	80	0	Shah Alam	
 পাপের চেয়ে ক্ষমা বড়	33148	29321	620	80	1	Persiaran Kuala Selangor, Shah Alam, 40400	+60164518621
@@ -5032,7 +5032,7 @@ EYG	19859	53632	90	79	1	5 Jalan Anggerik Vanilla N 31/N, Shah Alam, 40460	+60123
 Emas Anuar The Legend	2940	22866	228	79	0	38, Jalan Pinang C 18/C, Shah Alam, 40200	+60173093743
 Fitrah Academy - Kelas Al-Quran Anak Istimewa	5148	40087	50	79	1	1 Jalan Tun Teja 35/6, Shah Alam, 40470	+60169108583
 Foo Acupuncture TCM Centre	17356	50595	391	79	1	13-G, Jalan Anggerik Vanilla T 31/T, Shah Alam, 40460	+601157581968
-Gereja Grace (BM) Shah Alam	12407	60745	347	79	1	6, Psn Petaling, Seksyen 28, Shah Alam	
+Gereja Grace (BM) Shah Alam	12407	60745	347	79	0	6, Psn Petaling, Seksyen 28, Shah Alam	
 Good School Kota Kemuning	17135	52008	50	79	1	Quayside Tower Level 10-12 Persiaran Freesia Gamuda Kemuning 25.7 TwentyFive7, Jenjarom, 42500	+601111561449
 Gt-Max Corporation	16810	31485	144	79	1	28a Jalan Murni 25/61, Shah Alam, 40400	+60103369911
 HIA Architects Sdn. Bhd.	20076	2819	545	79	1	No. 5G, Tingkat 7, Blok 1, Jalan Tinju 13/50, Pusat Perniagaan Worldwide, Shah Alam, 40675	+60355125301
@@ -5091,8 +5091,8 @@ Plaza Tol Kemuning	6302	57770	8	79	1	Lebuhraya, Shah Alam, 47500	+60356337188
 PosLaju Headquarters	23136	12866	82	79	0	KFC-Section 20 Shah Alam, 7 Jalan Singa A 20/A, 40300	
 Pro Tech Tool And Die	33315	39556	124	79	1	7, Jalan Mandolin 33/5, Shah Alam, 40400	+60351029505
 Progressive Quality Sdn Bhd	58254	30619	61	79	1	839a Jalan Subang 7, Subang Jaya, 47630	+60380251033
-Protech Sports	130	59747	246	79	1	17 Jalan Sungai Jeluh 32/189, Shah Alam, 40460	+60129235638
-Protech Sports	16936	51836	246	79	1	17 Jalan Sungai Jeluh 32/189, Shah Alam, 40460	+60129235638
+Protech Sports	130	59747	246	79	0	17 Jalan Sungai Jeluh 32/189, Shah Alam, 40460	+60129235638
+Protech Sports	16936	51836	246	0	0	17 Jalan Sungai Jeluh 32/189, Shah Alam, 40460	+60129235638
 Pusat Tuisyen Makmur Cemerlang	13920	50909	287	79	1	4, Jalan Suasana 1, Shah Alam, 40460	+60126523062
 Pyracosmic Sdn Bhd	50926	35651	281	79	1	No.31, Ground Floor, Jalan USJ 21/10, Subang Jaya, 47630	+60380248553
 S. Kian Seng Sdn Bhd	60114	25982	189	79	1	Lot 801 & 802, Jalan Subang 5, Subang Jaya, 47610	+60356361118
@@ -5181,7 +5181,7 @@ El Fateh Emerald Travel & Tours	7350	967	89	78	1	Plaza Azalea, Persiaran Bandara
 Elewsmart	31157	2857	245	78	1	1A Jalan 22/1A, Shah Alam, 40300	
 Empire Pickle Club @ Kemuning Utama	17339	42089	42	78	1	F14&F14A, Giant Hypermarket Kemuning Utama No3, jalan Kemuning Prima E33/E Kemuning Utama, Shah Alam, 40400	+60182014663
 Etiqa Insurance Berhad	55056	1825	270	78	0	121a Jalan SS 14/1A, Subang Jaya, 47500	
-Etiqa Insurance Berhad	48833	410	270	78	0	121a Jalan SS 14/1A, Subang Jaya, 47500	
+Etiqa Insurance Berhad	48833	410	270	0	0	121a Jalan SS 14/1A, Subang Jaya, 47500	
 Faridzah & Co	9176	1533	342	78	1	Lot 8-2, Pusat Dagangan UMNO Shah AlamPersiaran Damai Seksyen 11, 40000	+60355113970
 Farm To Fork - by Jade Pot Healthy & Tasty	54505	19738	304	78	1	1 Jalan USJ 10/1D, Subang Jaya, 47620	+60128593218
 Fo Guang Sri Muda Vegetarian Restaurant	22004	36825	184	78	0	40400, 34-54, Jalan Sepadu B 25/B, Shah Alam	
@@ -5195,7 +5195,7 @@ Hari-Hari	2565	23278	239	78	0	Lot Unit 1-1 & 1-2, Ole Ole Shopping Centre, No. 7
 IDIS Malaysia	60296	13161	45	78	1	11 Jalan USJ Sentral 1, Subang Jaya, 47600	+60380238826
 Ieman Carwash	34929	56272	274	78	0	Jalan Putra Bahagia 8/1D, Shah Alam	
 Ilham Qaseh HQ	6542	1795	25	78	1	Persiaran Bandar Raya, 16-02, Plaza Azalea, Shah Alam, 40000	+60198335079
-Irwan Tomyam Seafood	57298	58666	16	78	0	123 lorong bistari, Puchong, 47100	
+Irwan Tomyam Seafood	57298	58666	16	0	0	123 lorong bistari, Puchong, 47100	
 J One Logistics	26783	35746	244	78	1	39, Jalan Gitar 33/3, Shah Alam, 40400	+60355255595
 Jabatan Kebudayaan Dan Kesenian Negara Selangor	4289	979	133	78	1	Wisma MPSA, Lot No. 22.2, Tingkat 22, Persiaran Perbandaran, Shah Alam, 40000	+60355102664
 Jaks Resources Berhad	63288	12364	72	78	1	Lot 526, Persiaran Subang Permai, USJ 1, Sg. Penaga Industrial Park, Subang Jaya, 47600	+60356331988
@@ -5280,7 +5280,7 @@ Taman Perdana	11257	431	64	78	0	Shah Alam, 40100
 Tanamera Wellness Centre	54727	522	23	78	1	12b Jalan SS 15/4D, Subang Jaya, 47500	+60356332180
 Taska Permata MPSJ	42774	13674	106	78	0	Persiaran Setia, Subang Jaya, 47600	+60356355467
 TeckPrinting Sdn Bhd	49976	34725	222	78	1	15 Jalan Taman Perindustrian 4, Subang Jaya, 47600	
-Terapi Alhaudh	2093	22555	281	78	1	14 Jalan Tanjong Balai 30/24, Shah Alam, 40460	+60197524243
+Terapi Alhaudh	2093	22555	281	0	0	14 Jalan Tanjong Balai 30/24, Shah Alam, 40460	+60197524243
 Tetuan Ismail Shahidan Farah	8749	7275	342	78	1	No. 36-1B Tingkat, DATARAN OTOMOBIL, 1 Blok 12, Jalan Pahat J 15/J, Shah Alam, 40200	+60355245809
 The Agency Group, USJ Da Men Mall	58425	12701	92	78	0	Damen, 1 Jalan USJ Sentral 1, Subang Jaya, 47600	
 The Boys' Brigade in Malaysia 2nd Subang Jaya Company	52570	19000	287	78	1	37 Jalan USJ 10/1D, Subang Jaya, 47620	
@@ -5483,7 +5483,7 @@ Ayam Gepuk Tradisional USJ 9	53702	21287	16	77	0	17 Jalan USJ 9/5M, Subang Jaya,
 Ayam Kampung (Tepi Masjid Al-Munawwarah)	39583	45987	74	77	0	Tepi Masjid Al-Munawwarah, Shah Alam, 40400	
 Az One Cafe	58976	19905	60	77	0	USJ 7, Subang Jaya, 47610	
 Azlinah Enterprise	2674	3013	25	77	0	LOT59, tingkat bawah, 4000	+60355190688
-Azmi Goreng Pisang	6621	21385	74	77	0	Jalan Parang Empat 19/8, Shah Alam, 40200	
+Azmi Goreng Pisang	6621	21385	74	0	0	Jalan Parang Empat 19/8, Shah Alam, 40200	
 Azmy Satay Station (A.S.S)	57730	13214	44	77	0	USJ 2, Subang Jaya, 47600	
 BBC Learning Hub	9369	55245	427	77	1	41-1, Jln Sg. Burung Z 32/Z, Bukit Rimau Seksyen 32, shah alam, 40460	+601121021332
 BBR Construction Systems (M) Sdn Bhd	65359	1781	26	77	1	17, Jalan PJS 11/2, Bandar Sunway, Shah Alam, 46150	+60356115259
@@ -5882,7 +5882,7 @@ Erifarizan & Hilyatu	10342	8268	26	77	0	32A, Jalan Pelabur A 23/A, Shah Alam, 40
 Esso Subang Jaya (Mobil)	62207	5507	122	77	0	Lot 4974, Jalan SS14/2, Petaling Jaya, 47500	
 Estiqa travel&tour sdn bhd	10041	7138	120	77	1	09-45-1b jalan pahat j 15/j, Shah alam, 40200	+60355237199
 Eternyl Vinyl Café @ Ss18	53453	1546	28	77	1	11A, Jalan SS 18/1b, Subang Jaya, 47500	+60356118640
-Euro Detailing	55830	5238	189	77	1	1 Jalan SS 14/5C, Subang Jaya, 47500	+60173256021
+Euro Detailing	55830	5238	189	77	0	1 Jalan SS 14/5C, Subang Jaya, 47500	+60173256021
 Euro-Deli	37182	2986	33	77	0	LG-A01 SouthPlace Shoppes, Shah Alam, 40400	
 Evotec Autopart	29445	22601	150	77	1	Jalan TP 7/6, Shah Alam, 40400	+60351831774
 Excel Agency	63851	811	26	77	1	4-1, Jalan PJS 10/2, Petaling Jaya, 46000	+60356316496
@@ -6029,7 +6029,7 @@ Hakshan 客善	53162	20559	11	77	0	33-G,Jalan USJ 10/1G, Subang Jaya, 47620
 Hakshan 客善	15661	52601	11	77	0	21, Jln Anggerik Vanilla BF 31/BF, Kota Kemuning, Shah Alam, 40460	
 Halim Jaya Motor	18519	17250	91	77	0	Jln Singa 20/G, Shah Alam	+60122140026
 Hall 4 GSC The Summit USJ	59141	11518	65	77	0	The Summit Subang USJ, Subang Jaya, 47600	
-Hallo Mobile Concept Store Puchong Prima	63402	59424	53	77	1	2 Jalan Prima 5/5, Puchong, 47150	+60380525789
+Hallo Mobile Concept Store Puchong Prima	63402	59424	53	0	0	2 Jalan Prima 5/5, Puchong, 47150	+60380525789
 Hallo Mobile Sales & Services	61002	55550	144	77	0	B-01-06, Block B, Jalan Prima 5/5, Taman Puchong Prima, 47100	
 Halton Manufacturing Sdn Bhd	32085	5545	236	77	1	PT 26064 Persiaran Teknologi Subang, Subang Jaya, Selangor, 47500	+60356258800
 Hanakoya	50380	36031	211	77	0	89, Jalan USJ 21/10, Usj 3, Subang Jaya, 47630	
@@ -6111,7 +6111,7 @@ Impian Meridian Condo	63846	24189	123	77	0	Jalan SS 13/1k, Subang Jaya, 47500
 In Case	50136	36184	53	77	0	LG-19A, Main Place, Subang Jaya, 47640	
 Ina Ikan Bakar Kuala Perlis	21196	1204	16	77	0	2, Presint Alami, Pusat Perniagaan Worldwide, Shah Alam, 40100	
 Indah Ria Pool	31841	1155	217	77	0	Level 1, Shah Alam, 40200	
-Innalyakin Centre	9967	6968	188	77	1	Innalyakin Centre, No. 3-2-1, Suria avenue apartment, 16/2, Seksyen 16, Shah Alam, 40000	+60196298361
+Innalyakin Centre	9967	6968	188	77	0	Innalyakin Centre, No. 3-2-1, Suria avenue apartment, 16/2, Seksyen 16, Shah Alam, 40000	+60196298361
 Innov8tif	49987	39179	438	77	0	D-08-08, Sky Park @ One City, Subang Jaya, 47650	
 Innov8tif @ Wisma Conlay	54141	19959	26	77	0	Level 9, Wisma Conlay, Subang Jaya, 47620	
 Inspired Werks	62862	26005	150	77	0	18. Jalan TS6/2.Taman Industri Subang, Subang Jaya, 47510	
@@ -6823,8 +6823,8 @@ Racecraft Motorsport Sdn. Bhd.	65143	2345	150	77	1	15, Jalan PJS 11/8, Bandar Su
 Racing Z Auto Care	60205	18110	455	77	1	3, Persiaran Subang, Subang Jaya, 47500	+60165095796
 Radi Corner	20855	14608	16	77	0	Jln Singa D, 20/D, Shah Alam, 40300	
 Rahga Maju Enterprise	35863	41628	26	77	0	No. 28A, Jalan Tajuh 27/89, Taman Bunga Negara, Sekysen 27, Shah Alam, 40400	+60351912126
-Rain Animal Centre	52365	5700	188	77	1	55a Jalan SS 18/6, Subang Jaya, 47500	+60123052438
-Rain Animal Centre	53782	8148	188	77	1	55a Jalan SS 18/6, Subang Jaya, 47500	+60123052438
+Rain Animal Centre	52365	5700	188	77	0	55a Jalan SS 18/6, Subang Jaya, 47500	+60123052438
+Rain Animal Centre	53782	8148	188	0	0	55a Jalan SS 18/6, Subang Jaya, 47500	+60123052438
 Rainforest Massage Reflexology	22448	36866	172	77	0	52, Jalan Sepadu B/25B, Shah Alam, 40000	
 Raising Sun Florist	16622	31836	499	77	0	Lot No 17 & 18, Jalan Makmur 25/64, Taman Sri Muda, Shah Alam, 40400	
 Ramen Mob	53992	19753	399	77	0	Unit 2-01, Wisma Conlay, Subang Jaya, 47620	
@@ -7106,7 +7106,7 @@ Soon Thye Hang	50733	36045	758	77	0	Lot GF-33, Main Place, Subang Jaya, 47630
 Soramiya	37421	3298	164	77	0	2 Persiaran Teknologi, Subang Jaya, 47500	
 Sothys Paris	19245	53451	23	77	0	23, Jalan Anggerik Vanilla N31/N, Shah Alam, 40460	+60351212991
 Southplace Shoppes, Tropicana Metropark	38092	3207	92	77	0	Jalan MP 2, Tropicana Metropark, Subang Jaya, 47500	
-Sovotel Boutique Hotel	63186	15611	1	77	0	41-1, Jalan USJ 9/5s, Subang Jaya, 47620	
+Sovotel Boutique Hotel	63186	15611	1	0	0	41-1, Jalan USJ 9/5s, Subang Jaya, 47620	
 Spectrum Money Changer	52849	18871	355	77	0	No. 40, USJ10/1B, Subang Jaya, 47620	+60356317071
 Speed Mart 99 Seksyen 28	35504	52161	31	77	0	Jalan Salak Tinggi, Shah Alam, 40400	
 SpeedBeast Autogroomer	42598	58779	404	77	1	16-G, Jalan Putra Mahkota 7/5B, Subang Jaya, 47650	+60102702860
@@ -7574,7 +7574,7 @@ Din Exhaust	15195	19412	150	76	0	7, Jalan Nelayan 19/A, Shah Alam, 40300
 Drs wong and partners dental surgeons kota kemuning	17294	51966	35	76	1	20 Jalan Anggerik Vanilla R 31/R, Shah Alam, 40460	+601154038508
 EITA Electric Sdn. Bhd.	60854	6530	72	76	1	Lot 4, Block A, Jalan SS 13/7, Subang Jaya Industrial Estate, Subang Jaya, 47500, Petaling Jaya, Selangor	+60356378088
 Eng Sheng	31072	32679	55	76	1	11, Persiaran Sabak Bernam, Shah Alam, 40400	+60351926688
-Euro Detailing	60489	5372	189	76	1	1 Jalan SS 14/5C, Subang Jaya, 47500	+60173256021
+Euro Detailing	60489	5372	189	0	0	1 Jalan SS 14/5C, Subang Jaya, 47500	+60173256021
 Excel Structural Works	22647	39523	654	76	1	10, Jalan Titir 33/25, Shah Alam, 40400	+60162082820
 Eye M Hear Holidays Sdn Bhd	29121	4702	8	0	0	Lot No 17C Kedai MARA, Jalan 5 Medan 120, Bandar Baru Salak Tinggi Business Park, Shah Alam, 43900	+60387066768
 FDS airbrush	64927	2930	407	76	1	45 jalan 2b/133 off jalan klang lama, Petaling Jaya, 47500	+60177210104
@@ -7667,7 +7667,7 @@ Section 11, Shah Alam	12111	1558	77	76	0	Jalan Keris 11/4A, Shah Alam
 Segi Fresh Puchong Denai	63494	39811	13	76	1	Jln Denai Utama, Puchong, 47100	+60129986735
 Sekolah Rendah Islam Al - Hidayah	34451	62073	50	76	1	JLN PUTRA INDAH 9/1E, Subang Jaya, 47650	+60193191495
 Seksyen 20 shah alam,selangor	21538	20867	64	76	0	Shah Alam	
-Seksyen 25 Shah Alam Selangor	17510	24302	27	76	0	Seksyen 25, Shah Alam	
+Seksyen 25 Shah Alam Selangor	17510	24302	27	0	0	Seksyen 25, Shah Alam	
 Seksyen 26, Shah Alam	22568	26539	64	76	0	Shah Alam	
 Sense To Sense	52064	19172	224	76	1	17 Jalan USJ 10/1D, Subang Jaya, 47620	+60129616306
 Seoul Garden Hotpot	50357	36494	177	76	0	"Jalan Usj 21 / 10, The Main Place Lot LG - 12", Subang Jaya, 47630	
@@ -7696,7 +7696,7 @@ Volkswagen Puchong	55279	40071	61	76	1	Lot 895, Jalan Subang 10, Subang Jaya, 47
 Warung Bikin Panas	57241	57844	44	76	0	100, Lorong Bistari 3, Puchong, 47100	
 Wilron Products Sdn Bhd	9204	22338	303	76	1	5 Jalan Pelabur B 23/B, Shah Alam, 40300	+60355410612
 YRenew - Your Planet Insurance	61923	57761	270	76	0	31 Jalan Prima Utama 5/6, Puchong, 47150	+60173006854
-YRenew - Your Planet Insurance	60814	55248	270	76	1	31 Jalan Prima Utama 5/6, Puchong, 47150	+60173006854
+YRenew - Your Planet Insurance	60814	55248	270	0	0	31 Jalan Prima Utama 5/6, Puchong, 47150	+60173006854
 Yomie's Rice X Yogurt - KL & SEL 有米酸奶	17140	51922	659	76	1	16 Jalan Anggerik Vanilla R 31/R, Shah Alam, 40460	+60122827733
 Zaiyadal Trading	15872	11122	425	76	0	26,jalan kerawang u8/108 bukit jelutong, Shah Alam	+60193930049
 eatje western	17737	7882	147	76	1	G24 Medan Selera MBSA, Jalan Soket 15/20, Shah Alam, 40000	+60133881410
@@ -7738,7 +7738,7 @@ GEO MAG Engineering	9369	21680	233	75	1	31B, Jalan Pelabur B 23/B, Shah Alam, 40
 GT Shah Alam 20	17754	18483	150	75	1	27, Jalan Singa J 20/J, Shah Alam, 40300	+601117276254
 Gavotte Music School	46153	21784	127	75	1	20a, Jalan USJ 4/9g, Subang Jaya, 47630	+60163434600
 Gerai Bawah Pokok Seksyen 20 Ayam Fillet Rm1	18591	13667	152	75	0	Jalan Singa 20/1, Shah Alam, 40300	
-Gereja Grace (BM) Shah Alam	35652	53941	347	75	0	6, Psn Petaling, Seksyen 28, Shah Alam	
+Gereja Grace (BM) Shah Alam	35652	53941	347	0	0	6, Psn Petaling, Seksyen 28, Shah Alam	
 Global Maths	53737	21024	278	75	1	No.17-2, Jalan USJ 9/5M, Subang Jaya, 47630	+60380235880
 Grace USJ Church	58999	30719	145	75	1	838, Persiaran Subang, Subang Jaya, 47630	+60175970680
 Green Florist & Gift	19188	51808	73	75	1	21-1, Jln Anggerik Vanilla 31/93, Shah Alam, 40460	+60126191033
@@ -7826,8 +7826,8 @@ Seven Eleven	15798	41067	31	75	0	Pets Centro, 3 Jalan Tengku Ampuan Zabedah B 9/
 Shah Alam Event Space	2360	23204	72	75	0	7 Jalan Pinang A 18/A, Shah Alam, 40200	+601155854764
 Sitikar	61770	56090	189	75	1	Persiaran Puchong Permai, 47100	+60380910128
 Snooker 66	9278	7291	308	75	0	Jalan 3c, Shah Alam	
-Sri Bamboo Coconut Shake	3077	2318	289	75	1	2F - 21C second floor SACC MALL Shah Alam, 40000	+60173879646
-Sri Bamboo Coconut Shake	9028	1682	289	75	1	2F - 21C second floor SACC MALL Shah Alam, 40000	+60173879646
+Sri Bamboo Coconut Shake	3077	2318	289	75	0	2F - 21C second floor SACC MALL Shah Alam, 40000	+60173879646
+Sri Bamboo Coconut Shake	9028	1682	289	0	0	2F - 21C second floor SACC MALL Shah Alam, 40000	+60173879646
 Stokis Hai-o Puchong Prima	59420	55174	135	75	0	59 Jalan Prima 4/4, Puchong, 47150	
 Suasa Efektif	21441	36125	24	75	1	18, Jalan Sepadu D 25/D, Shah Alam, 40400	+60351225889
 Sun Moulin Pain De Gourmet	40618	57104	68	75	0	1 Utama Shopping Centre, 1 Lebuh Bandar Utama, Petaling Jaya, 47800	
@@ -7870,7 +7870,7 @@ BC Racing Flagship Store	25423	62860	87	74	1	2 Jalan Anggerik Aranda D31/D, Shah
 BK Clubhouse	16491	3883	828	74	0	3 Jalan Temenggung 12/6, Shah Alam, 40100	
 Baba Centre Taman Sri Muda, Shah Alam	17658	33016	2	74	0	PERSIARAN AMAN, Shah Alam	
 Baba Fruits Hub Marketing Sdn Bhd	55904	23413	116	74	1	56,58, 60, Jalan USJ 8/2a, Subang Jaya, 47630	+60103533719
-Bank Rakyat	2691	1124	237	74	0	Jalan Majlis, Shah Alam, 40000	
+Bank Rakyat	2691	1124	237	0	0	Jalan Majlis, Shah Alam, 40000	
 Batu 3 Shah Alam	33262	12645	64	74	0	Subang Jaya	+60192989717
 Batu Tiga Hindu Temple	31926	3378	90	74	1	Persiaran Teknologi Subang, Taman Bukit Pelangi, Shah Alam, 40150	
 Betapac Sdn. Bhd.	42899	60841	354	74	1	12a, Jalan Putra Mahkota 7/4b, Subang Jaya, 47650	+60351036550
@@ -7889,8 +7889,8 @@ DA MEN Mall	58857	12585	92	74	1	1 Persiaran Kewajipan, Subang Jaya, 47600	+60380
 Daikin Refrigeration Malaysia	13061	9717	72	74	0	11A, Jalan Utas 15/7, Shah Alam, 40200	
 Damai Shah Alam	13738	30790	243	74	0	25 Jalan Tokoh 25/28, Shah Alam, 40400	
 De Maju Shah Alam	15826	19061	60	74	0	Seksyen 19, Shah Alam, 40300	
-Diwani Kraf	18323	40764	46	74	1	47 Jalan Kemuning Permai 33/41, Shah Alam, 40400	+60351313974
-Diwani Kraf	23814	46964	46	74	1	47 Jalan Kemuning Permai 33/41, Shah Alam, 40400	+60351313974
+Diwani Kraf	18323	40764	46	74	0	47 Jalan Kemuning Permai 33/41, Shah Alam, 40400	+60351313974
+Diwani Kraf	23814	46964	46	0	0	47 Jalan Kemuning Permai 33/41, Shah Alam, 40400	+60351313974
 E Toast To You	63721	85	2	74	1	1 Jalan PJS 10/1, Petaling Jaya, 46150	+601135479732
 Emas Lapan	29610	24883	26	74	1	No. 9, Jalan Ijuk 26/5, Shah Alam, Malaysia, 40000	+60351911201
 F&P Bicycle Shop	61268	55142	91	74	1	A-01, 06, Jalan Prima 5/5, Puchong, 47100	+60173326228
@@ -7950,7 +7950,7 @@ New Look Uniex Hair Saloon	42752	59412	111	74	1	No. 8-G, No. 8-G, Jalan Putra Ma
 Nizam Autoglass	18221	37053	150	74	1	24A, JALAN FAEDAH 25/66, Shah Alam, 40400	+60197379392
 Norgren Sdn Bhd	37563	33082	262	74	1	24, Jalan, Jln Serendah 26/39, Shah Alam, 40400	+60351219255
 Nur Healing Channel	63095	48337	6	0	0	439 Jalan Pasir Hor-Wakaf Che Yeh, Kota, 15100	+60172454248
-One922	16423	51288	139	74	1	16 Jalan Anggerik Vanilla Y31/Y, Shah Alam, 40460	+60351311545
+One922	16423	51288	139	74	0	16 Jalan Anggerik Vanilla Y31/Y, Shah Alam, 40460	+60351311545
 Onestep International	37762	33862	306	74	1	NO16 JALAN SERENDAH 26/40, SEKSYEN 26, KAWASAN PERIDUSTRIAN, Shah Alam, 40400	+60134707699
 Pajak Master	41255	50332	361	74	1	No 17 Jalan Pulau Kempas 28/3 Seksyen 28, Shah Alam, 40400	+60358923952
 Panasonic Appliances Air-Conditioning Malaysia Sdn. Bhd.	21111	13335	206	74	0	Persiaran Tengku Ampuan, Shah Alam, 40300	
@@ -8017,7 +8017,7 @@ Works Engineering	64062	4030	87	74	1	29, Jalan PJS 11/1, Subang Jaya, 46150	+601
 Wraplab	8448	6782	274	74	1	Dataran Otomobil, 9, Jalan Pahat K 15/K, Shah Alam, 40200	+60128788539
 Xylem Water Solution Malaysia Sdn Bhd	33587	36748	45	74	1	Lot 59, Jalan Tanjung Medan 26/12, Shah Alam, 40000	+60351912525
 ZA Speed Garage (sifu zul)	29917	6170	150	74	0	30, Lorong Mawar 1, Shah Alam, 40150	+60132668008
-ZEVO Fitness	48065	2444	534	74	1	1 Jalan USJ 3/1D, Subang Jaya, 47600	+601163357791
+ZEVO Fitness	48065	2444	534	0	0	1 Jalan USJ 3/1D, Subang Jaya, 47600	+601163357791
 Zaini Autogarage	18540	36934	150	74	0	No. 21, Jalan Hidayat 25/85, Taman Sri Muda, Seksyen 25, Selangor, Jalan Hidayat 25/85, Shah Alam, 40400	+60134086082
 ZigZag Barbershop	30270	5408	110	74	1	G-07, Alam Idaman Service Apartment, Jln Budiman 22/3, Shah Alam, 40300	+60122398384
 Zreenas Wax	18437	51067	661	74	1	Jalan Anggerik Vanilla T 31/T, Shah Alam, 40460	+60123082073
@@ -8065,7 +8065,7 @@ Flash Express USJ 21, Subang Jaya	51177	34984	244	73	1	29 Jalan USJ 21/10, Suban
 Four Nexus Tours Sdn Bhd	45221	59321	8	73	1	Restoran Anwar Maju, 2 Jalan Putra Mahkota 7/6A, Subang Jaya, 47650	+60358922121
 GB Brothers Bikers	19746	17388	268	73	1	Pusat Perdagangan Suri Puteri, 19, Persiaran Jubli Perak, Shah Alam, 40300	+60355450797
 GTS Battery	51365	14288	87	73	1	6 Jalan USJ 5/3C, Subang Jaya, 47610	+60166443933
-GTS Battery	43525	30964	87	73	0	6 Jalan USJ 5/3C, Subang Jaya, 47610	+60166443933
+GTS Battery	43525	30964	87	0	0	6 Jalan USJ 5/3C, Subang Jaya, 47610	+60166443933
 Gensis Sdn Bhd	3117	62639	835	73	1	16, Jln Sungai Jeluh 32/192, Shah Alam, 40460	+60355258322
 Gerai laksa dan cendol seksyen 18	3527	23411	44	73	0	Seksyen 18, Shah Alam, 40200	
 Globalmation Sdn Bhd	31181	48203	233	73	1	76 Jalan Kapar 27/89, Shah Alam, 40400	+60358860088
@@ -8123,7 +8123,7 @@ NAT Rainbow Academy	16878	51840	50	73	1	8 Jalan Anggerik Vanilla R 31/R, Shah Al
 Nasi Kukus Ayam Berempah Maa Adik	25702	62860	2	73	1	Jalan Anggerik Aranda D 31/D, Shah Alam, 40460	+601164865360
 Ngai Seng Moulding	63994	24629	136	73	1	8, Jalan TS 6/5, Subang Jaya, 47510	+60166666866
 Ocned Water Technology Sdn. Bhd.	25895	34452	243	0	0	No. 23-7, 7th Floor, Jalan USJ 9/5Q, Subang Business Centre, Shah Alam, 47620	+60380812826
-One922	16895	56671	139	73	0	16 Jalan Anggerik Vanilla Y31/Y, Shah Alam, 40460	+60351311545
+One922	16895	56671	139	0	0	16 Jalan Anggerik Vanilla Y31/Y, Shah Alam, 40460	+60351311545
 Ongking Puchong Prima	61826	55159	144	73	1	10 Jalan Prima 5/5, Puchong, 47150	
 Oriental Realty Shah Alam | Shah Alam	7748	7789	243	73	1	No. 11-1, Jalan Tukul P15/P, Sekyen 15, Shah Alam, 40000	+60355239880
 Otk Taman Puchong Prima	60512	55897	2	73	0	OTK Taman Puchong Prima	
@@ -8187,13 +8187,13 @@ Watsons	57167	732	181	73	0	72 Jalan SS 15/4D, Subang Jaya, 47500	+60358798951
 Westminster International College - wic-Malaysia	60228	23304	56	73	1	Westminster International College, First Subang, Level 10th & 15th, Subang Jaya, 47500	+60176260712
 Wrapz63	64159	2960	105	73	1	29 Jalan PJS 11/1, Subang Jaya, 47500	+60196363511
 Zainal Ironworks	28171	53184	522	73	0	51 Jalan Kancung Darat 28/7, Shah Alam, 40400	
-Zainal Ironworks	40948	51705	522	73	0	51 Jalan Kancung Darat 28/7, Shah Alam, 40400	
+Zainal Ironworks	40948	51705	522	0	0	51 Jalan Kancung Darat 28/7, Shah Alam, 40400	
 Zalpro RoadTax & Insurance	14336	9479	270	73	0	1 Jalan Lapangan Terbang Subang, Shah Alam, 47200	+60129617370
 Zordaq Engineering Sdn. Bhd.	27295	23695	150	73	1	no 52, 1, Jalan TP 7/1, Subang Jaya, 47620	+60123556142
 takonomiyaki_bylope	52986	12441	164	73	0	BSP 21, Bandar Saujana Putra, Jenjarom, 42610	+601111945766
 上上签 锅巴土豆 - Shang2 Qian	64660	2744	2	73	1	no.25,jalan pjs 11/1,bandar sunway,46150, Petaling Jaya	+60102857882
 四川江湖菜 Sichuan Cuisine Restaurant	16122	50962	11	73	1	四川江湖菜, 7, Jalan Anggerik Vanilla Ab 31/Ab, Shah Alam, 40460	+60172778520
-风行素食管	24781	61733	184	73	1	37 Jalan Anggerik Aranda 31/6, Shah Alam, 40460	+60355253678
+风行素食管	24781	61733	184	0	0	37 Jalan Anggerik Aranda 31/6, Shah Alam, 40460	+60355253678
 1 More - Section 18	2389	22412	10	72	1	18 Jalan Pinang D 18/D, Shah Alam, 40200	+601164968778
 42 Malaysia	65473	1683	6	72	0	11 Jalan PJS 11/2, Subang Jaya, 47500	
 7eleven Putra Bistari	47866	45244	31	72	1	2 Jalan Putra Bistari 2/1P, Subang Jaya, 47650	+60351910711
@@ -8217,7 +8217,7 @@ Brother's Vapor Puchong	64108	49045	6	72	0	Jalan Puchong Permai 2, 47100	+601985
 Bubblely Booms Laundry	21168	1074	100	72	1	40150, Persiaran Akuatik, Shah Alam, 40100	+60175150259
 CBD Properties	55563	21480	485	72	1	14-2, Jalan USJ 9/5T Subang Business Centre, Subang Jaya, 47620	+60149534986
 Chemweb Chemicals Sdn Bhd	32005	39915	303	72	1	Alam, 3, Jalan Sitar Satu 33/6A, Shah Alam, 40400	+60356144111
-City Harvest Church Kuala Lumpur	61104	3960	145	72	1	3 Jalan SS 13/4, Subang Jaya, 47500	+60356387573
+City Harvest Church Kuala Lumpur	61104	3960	145	0	0	3 Jalan SS 13/4, Subang Jaya, 47500	+60356387573
 D' Aura HQ	22971	33269	224	72	1	24 Jalan Sepadu 25/123, Shah Alam, 40400	+60358796343
 Da Wang Damai Sdn. Bhd.	52451	18275	279	72	1	65 Jalan USJ 10/1A, Subang Jaya, 47620	+60129338733
 Daidai Pylon	59562	10774	239	72	1	Level G.42 &43, Summit USJ, Persiaran Kewajipan, Subang Jaya, 47600	+601154216162
@@ -8236,7 +8236,7 @@ HLK Sdn. Bhd	16850	24623	45	72	1	No. 95 & 97, Jalan Pelabur B23/B, Seksyen 23, S
 Highlight Travel and Tours	40999	1707	89	0	0	3a Jalan Sungai Burung 32/71, Shah Alam, 40460	+60124654329
 Homestay Seksyen 20	17362	13736	70	72	1	10, Jln Landak Empat 20/13D, Shah Alam, 40300	+60123425000
 Hong Wai Time Centre	56894	1568	228	72	1	NO:64, 2A, Jln SS 14, Subang Jaya, 47500	+60125980125
-I-Chem Solution Sdn Bhd	63681	36084	12	72	1	16 Jalan TPP 6/3, Puchong, 47160	+60380621680
+I-Chem Solution Sdn Bhd	63681	36084	12	0	0	16 Jalan TPP 6/3, Puchong, 47160	+60380621680
 ID Cafe	10660	6249	28	72	0	Pegasus, Jalan Pahat L 15/L, Shah Alam, 40200	
 Ifazwan resources	65075	50110	188	72	1	BLOCK C, 1/4, Persiaran Puchong Perdana, 47100	+60196604779
 Ilham Jaya Baru Collection	2486	3057	239	72	1	Kompleks Pkns Shah Alam, Lot 01-183A, Tingkat 1, 40000	+60355195112
@@ -8289,7 +8289,7 @@ Oriental Training Centre	54539	21209	63	72	1	16-3, Jln USJ 9/5P, Subang Jaya, 47
 Osman Laring's Kitchen	37546	46329	2	72	1	32 Jalan Kota Raja M 27/M, Shah Alam, 40400	+601121024456
 Ozz Vampo	54886	1421	372	72	0	1st Floor, 31A, Jalan SS 14/1, Subang Jaya, 47500	+60356131566
 PDB Training Centre	28671	27763	262	72	0	Seksyen 26, Shah Alam	
-Panasonic Appliances Air-Conditioning Malaysia Sdn. Bhd.	23472	10886	206	72	0	Persiaran Tengku Ampuan, Shah Alam, 40300	
+Panasonic Appliances Air-Conditioning Malaysia Sdn. Bhd.	23472	10886	206	0	0	Persiaran Tengku Ampuan, Shah Alam, 40300	
 Pasar Malam Ajp	60597	55665	196	72	1	5 Jalan Prima Utama 5/6, Puchong, 47150	
 Pasar Malam, Seksyen 27	39941	37473	252	72	0	Tmn Alam Megah, Shah Alam	
 Pasar Segar	3572	1621	62	72	1	Taman Bunga Negara, seksyen 27, Shah Alam, 40400	+60193127817
@@ -8298,7 +8298,7 @@ Pastry World Sdn Bhd	17493	51103	68	72	1	16 Jalan Anggerik Vanilla W 31/W, Shah 
 Pejabat Penghulu Mukim Petaling	56616	44898	133	72	1	B, BATU 13, Lrg 3, Subang Jaya, 47150	+601111762302
 Pejabat Urusan Pbb Group	10000	56594	564	72	1	40, Jalan Sungai Burung Y 32/Y, Seksyen 32, Shah Alam, 40460	+60355258228
 Persiaran Prima Utama	60950	64885	127	72	0	Persiaran Prima Utama, Puchong, 47100	
-Persiaran Prima Utama	61485	61102	127	72	0	Persiaran Prima Utama, Puchong, 47100	
+Persiaran Prima Utama	61485	61102	127	0	0	Persiaran Prima Utama, Puchong, 47100	
 Pkt Logistic Section 15	14091	10036	135	72	0	15 Jalan Utas 15/7, Shah Alam, 40000	
 Plus Performance	63425	24797	6	72	0	Jalan TS 6/4, Subang Jaya, 47500	+601137393020
 Premier Diagnostics	33564	34898	389	72	1	4, Jalan Tebuk Pulai 26/10, Shah Alam, 40400	+60351913943
@@ -8382,7 +8382,7 @@ Bosnia Hair Studio	9864	20781	111	71	1	No. 9-A, Jalan Pelabur B 23/B, Shah Alam,
 Britz Garage Sunway	64654	2393	61	71	0	28 Jalan PJS 11/8, Subang Jaya, 47500	
 CLEARCarbon Malaysia	21293	9419	150	71	1	Nam, 52, Jalan 15/22 Taman Perindustrian Tiong, Shah Alam, 40200	+60166473900
 CMS bike	21077	32470	91	71	1	13, Jalan 25/119, Shah Alam, 40400	+60351225484
-CT Brothers Automotive Garage	58806	12384	87	71	1	The Summit USJ Mall, Subang Jaya, 47600	+60197531982
+CT Brothers Automotive Garage	58806	12384	87	71	0	The Summit USJ Mall, Subang Jaya, 47600	+60197531982
 Car Wash Tmn Sri Muda	19786	31984	61	71	0	Sri Muda, 2 Jalan Bersatu 25/9, Shah Alam, 40400	
 Carsome Malaysia	55688	23488	383	71	1	Palazzo 19. Lot No. G16A, Persiaran Kewajipan, USJ19, Selangor Darul Ehsan 47620 Subang Jaya, Selangor.	+601800823388
 Celmonze Signature Aesthetic USJ 21	50943	36199	23	71	1	105, Jalan USJ 21/10, Subang Jaya, 47640	+60176731311
@@ -8404,7 +8404,7 @@ DXN Puchong Prima Training Centre	60455	55910	72	71	1	Jalan Prima Utama 5/6, Puc
 Develon Malaysia	2059	52172	262	0	0	17 Jalan Makyong 2D/KU 5, Kapar, 41050	+60125659961
 Dr Nanolabcel	58845	12447	224	71	1	Summit, Unit 046, Level 1 Persiaran Kewajipan USJ1, Subang Jaya, 47600	+601137346793
 EITA Power System Sdn. Bhd.	60887	6701	124	71	1	Lot Block A, 4, Jalan SS 13/7, Subang Jaya, 47500	+60356357088
-Eats Cafe -Brixklia	7321	4304	68	71	0	NO 31-G JALAN KLIA AVENUE PUSAT PERDAGANGAN KLIA AVENUE, Shah Alam, 43900	+60123181325
+Eats Cafe -Brixklia	7321	4304	68	0	0	NO 31-G JALAN KLIA AVENUE PUSAT PERDAGANGAN KLIA AVENUE, Shah Alam, 43900	+60123181325
 Empico Coating Sdn Bhd	64443	24685	840	71	1	11 & 13, Jalan TS 6/6, Subang Jaya, 47510	+60123952129
 Empressly Beauty Specialist	50892	35519	224	71	0	1st floor, 75-1, Jalan USJ 21/10, Subang Jaya, 47630	
 F5-F8 Taman Puchong Permai	64472	46942	27	71	0	14 Jalan Permai 2, Puchong, 47100	
@@ -8423,7 +8423,7 @@ Ivenue Solutions Sdn Bhd	65507	1721	380	71	1	9, Jalan PJS 11/2, Subang Jaya, 475
 J&E Gadgets	58516	1698	53	71	0	Level 1  Floor, Sunway Geo Avenue, Subang Jaya, 47500	+60102208986
 Jalan Kelapa Bali, Seksyen 18	6837	18883	64	71	0	Shah Alam	
 Jalan Kemuning Prima C33/C	16924	41437	243	71	0	No 7-1, Shah Alam, 42350	
-Jeffrey Cheah Institute on Southeast Asia	65416	3955	56	71	1	Level 11, Sunway University, No. 5, Jalan Universiti, Bandar Sunway, Subang Jaya, 47500	+60374918622
+Jeffrey Cheah Institute on Southeast Asia	65416	3955	56	71	0	Level 11, Sunway University, No. 5, Jalan Universiti, Bandar Sunway, Subang Jaya, 47500	+60374918622
 Jejaka Emas USJ - Pembeli Emas & Surat Pajak	56422	21228	228	71	1	D3-00-01-01, Subang Perdana Goodyear Court 4, Persiaran Kewajipan, Subang Jaya, 47610	+60193208744
 K-Ten Tailor Shop	2321	23197	337	71	1	Jalan Pinang A 18/A, Shah Alam, 40200	+60163132779
 KUHL Refrigeration Technology	65143	24617	233	71	1	4, Jalan TS 6/7, Subang Jaya, 47500	+60193511098
@@ -8523,7 +8523,7 @@ Zailan and Co.	2901	3844	342	71	1	No. Lot 03-25, Level 3, Persiaran Tasik, Shah 
 Zainal Ironworks	27317	30678	522	71	0	51 Jalan Bunga Melur, Shah Alam, 40400	
 van sewa	12105	35070	107	71	1	7, Jalan Sentosa 25/128, Shah Alam, 40400	+60167028384
 全备福音会幕堂青少年团	37438	21644	90	71	1	5 Jalan Taman Perindustrian 4, Subang Jaya, 47600	
-大同皇府酒家	53680	639	11	71	0	3 Jalan SS 17/2, Subang Jaya, 47500	
+大同皇府酒家	53680	639	11	0	0	3 Jalan SS 17/2, Subang Jaya, 47500	
 巴生中华小学华乐团 Chinese Orchestra SJKC Chung Hua, Klang	14984	64655	11	71	1	PERSIARAN ANGGERIK ERIA, Shah Alam, 40460	
 来师父有米鸡(Kota Kemuning店)Chef Loy Kitchen	17823	51858	11	71	1	31G, Jalan Anggerik Vanilla U 31/U, Shah Alam, 40460	+60351319311
 郭俊杰中医诊所	10410	56599	281	71	1	52G, Jln Sungai Burung Y 32/Y, Shah Alam, 40460	+60125540500
@@ -8536,7 +8536,7 @@ AZR Kitchen Cabinet	7156	43147	86	70	1	7, Jalan Raja Lumu 35/132, Jalan Bukit Ke
 Abang CikMak	10723	11066	2	70	0	Lot 1842-i Batu 7 1/2 jalan jambu meru,42200 kapar, selangor, Shah Alam, 40200	+60134150354
 Ace Language Centre	53942	19977	427	70	1	7C, Jalan USJ 10/1j, Subang Jaya, 47610	+60162477738
 Agensi Pekerjaan Warisan Juara	22055	36851	45	70	1	36b Jalan Sepadu B 25/B, Shah Alam, 40400	+60122007751
-Akademi Nurul Huda Putra Heights	33450	55444	287	70	1	33 Jalan Putra Permai 10/1N, Subang Jaya, 47650	+60145150688
+Akademi Nurul Huda Putra Heights	33450	55444	287	70	0	33 Jalan Putra Permai 10/1N, Subang Jaya, 47650	+60145150688
 Ali's Corner Section 20	20775	13568	44	70	0	Shah Alam	
 Amcon Sales and Service	62953	3154	72	70	1	8, Jalan SS 13/3b, Subang Jaya, 47500	+60356343466
 An-NurSyifa	63760	41148	332	70	1	393-B, Jalan Seri Puchong, 47150	+60172033667
@@ -8554,7 +8554,7 @@ Bukit Cerakah	34582	45965	64	70	0	Shah Alam
 Bunheads Studio	50494	37930	443	70	1	Jalan USJ 21/8, Subang Jaya, 47630	+60172206349
 C Plus Logistics Sdn Bhd (Hq)	17607	21600	244	70	1	LOT 10, Jalan Pelabur 23/1, Shah Alam, 40300	+60331341286
 CSS Information Consulting	15866	51032	259	70	1	Jalan Anggerik Vanilla Ab 31/Ab, Shah Alam, 40460	+60351213228
-CT Brothers Automotive Garage	44435	15333	87	70	1	The Summit USJ Mall, Subang Jaya, 47600	+60197531982
+CT Brothers Automotive Garage	44435	15333	87	0	0	The Summit USJ Mall, Subang Jaya, 47600	+60197531982
 Caltex	16446	45621	41	70	0	Shah Alam, 40170	+60333437940
 Captain Niner Coffee	48918	46347	10	70	1	10/2G, Subang Jaya, 47650	+60193858977
 Champion Auto Garage	16344	28676	150	70	1	no 21, Jalan Gigih 25/41, Shah Alam, 40400	+60176648425
@@ -8654,7 +8654,7 @@ Ratusan Paksi Security	25685	62383	45	70	1	12B, Jalan Anggerik Aranda B 31/B, Sh
 Restoran Mahkota Briyani	18164	41131	60	70	1	38G, Jalan Kemuning Prima F33/F, Kemuning Utama, Shah Alam, 40400	+60123169001
 Restoran Warisan Kampung	42587	60267	16	70	1	Global ART Putra Heights Putra Mahkota 7A, 33 Jalan Putra Mahkota 7/4A, Subang Jaya, 47650	+60173479157
 Romeo's Studio Barbershop Kota Kemuning	19097	53019	110	70	0	11g Jalan Anggerik Vanilla X 31/X, Shah Alam, 40460	
-Romeo's Studio Barbershop Kota Kemuning	16196	51986	110	70	0	11g Jalan Anggerik Vanilla X 31/X, Shah Alam, 40460	
+Romeo's Studio Barbershop Kota Kemuning	16196	51986	110	0	0	11g Jalan Anggerik Vanilla X 31/X, Shah Alam, 40460	
 SK Kota Kemuning - Rasmi	25253	62793	50	70	1	8 Jalan Anggerik Aranda D31/D, Shah Alam, 40460	+60351216436
 SPP Packaging & Trading Sdn. Bhd.	24706	38929	45	70	1	Jalan Tambur 33/19, Shah Alam, 40400	+60351248207
 SS15 MBSJ Multi-Storey Car Park	55785	203	27	70	0	Jalan SS 15/8a, Subang Jaya, 47500	
@@ -8688,7 +8688,7 @@ WEM Group	38598	21001	262	70	1	5 Jalan Taman Perindustrian 6, Subang Jaya, 47600
 Walter Barbershop	4534	28303	110	70	0	24/C, 24, Jalan Timun 24/C, Shah Alam, 40300	+60177819084
 Wasuka Hobby Garage	50289	35383	559	70	1	16 Jalan USJ 21/4, Subang Jaya, 47630	+60361489633
 Wildan Susu Kambing Organik	12231	13862	385	70	1	Jalan Pukat 19/23, Shah Alam, 40300	+60192300601
-Yen Art Tattoo Beauty Studio	16185	32411	182	70	0	16a Jalan Dato Yusof Shahbudin 3, Klang, 41200	+60102333147
+Yen Art Tattoo Beauty Studio	16185	32411	182	0	0	16a Jalan Dato Yusof Shahbudin 3, Klang, 41200	+60102333147
 Zlamin Frozen MART	54573	48885	13	70	0	Lot 36 Jalan kampung kuala sungai baru 43100 puchong, Subang Jaya, 47100	+601127068667
 iFix Expert	31146	2513	380	70	1	Ss, 18B, Jalan Jubli Perak, Jalan 22/1, Shah Alam, 40300	+60108317591
 《法炬山》法藏寺 Summit Dharma Vihara	60080	17257	257	70	0	Lot 562 (Sublot 18), Persiaran Subang, Taman Perindustrian Subang, Subang Jaya, 47600	+60196677992
@@ -8722,7 +8722,7 @@ DM Equipment Sdn Bhd	28786	22935	262	69	0	23 Jalan 15/23, Shah Alam, 40000	+6012
 DOCTORAIR Malaysia	39253	21247	23	69	0	8 Jalan TP 6, Subang Jaya, 47600	+60380246688
 Din Exhaust	7816	7138	87	69	0	15g, Jalan Tukul N15/N, Shah Alam, 40200	+60129828333
 DingDong Station 2002	9193	22409	13	69	0	Jalan Bunga Melur 2/18, Seksyen 2, Shah Alam, 40000	+60173298570
-DingDong Station 2002	24473	31042	13	69	0	Jalan Bunga Melur 2/18, Seksyen 2, Shah Alam, 40000	+60173298570
+DingDong Station 2002	24473	31042	13	0	0	Jalan Bunga Melur 2/18, Seksyen 2, Shah Alam, 40000	+60173298570
 Dopin Florals	7748	2196	73	69	0	Avisena Specialist Hospital, 4, Jalan Ikhtisas, Shah Alam, 40000	+60166455868
 Dr Hasseenah - Simple Skin Solutions	17499	53117	525	69	0	2 Jalan Anggerik Vanilla Q 31/Q, Shah Alam, 40460	+60168265696
 Drs Wong & Partners Dental Clinic Seksyen 18 Shah Alam	2747	20135	576	69	0	16 (1ST FLOOR), JALAN 18/D, SEKSYEN 18, Shah Alam, 40200	+60125754478
@@ -8730,7 +8730,7 @@ ESP Properties Sdn Bhd	52656	19591	243	69	0	17 Jalan USJ 10/1D, Subang Jaya, 476
 ET Boost	15417	55597	424	69	0	12 Jalan Anggerik Vanilla R 31/R, Shah Alam, 40460	+60149677354
 Excelsior Capital Network	55591	21010	45	69	0	19 Jalan USJ 9/5Q, Subang Jaya, 47620	+60358876665
 FAA Bio Therapy	36573	45234	525	69	0	H H, 23, Jalan Kota Raja J 27/J, Shah Alam, 40400	+60123391321
-Flea Market Gamuda Walk - Kota Kemuning Shah Alam	15069	55333	252	69	0	Persiaran Anggerik Villa, Shah Alam, 40460	+601132352805
+Flea Market Gamuda Walk - Kota Kemuning Shah Alam	15069	55333	252	0	0	Persiaran Anggerik Villa, Shah Alam, 40460	+601132352805
 Food House Al Raudhah Puchong	61183	48073	44	69	0	Tambahan, lot 35-E1, Jalan Istiqomah, Puchong, 47100	+60182614055
 Geena Tsau Hair Salon	57093	3155	224	69	0	SS14 Subang Jaya, 47500	+60126637669
 Giant	2372	22686	13	69	0	Lot 1, Giant Jalan Pinang D, 18/D, Seksyen 18 Kawasan Perniagaan, 40000, Shah Alam, 40200	+60355410067
@@ -8745,7 +8745,7 @@ Ivan D Salon	19729	52959	111	69	0	No. 6, Jln Anggerik Vanilla 31/93, Shah Alam, 
 Iwon Corporation Sdn. Bhd.	24541	64013	624	69	0	7, Jalan Anggerik Mokara 31/46, Shah Alam, 40460	+60351224870
 JT Sales & Marketing	50926	37685	402	69	0	41G, Jalan USJ 21/11, Subang Jaya, 47630	+60166635003
 Jalan Cangkul 19/3 Section 19	10979	18803	64	69	0	Shah Alam	
-Jeffrey Cheah Institute on Southeast Asia	64716	7063	56	69	0	Level 11, Sunway University, No. 5, Jalan Universiti, Bandar Sunway, Subang Jaya, 47500	+60374918622
+Jeffrey Cheah Institute on Southeast Asia	64716	7063	56	0	0	Level 11, Sunway University, No. 5, Jalan Universiti, Bandar Sunway, Subang Jaya, 47500	+60374918622
 KPJ Selangor Specialist Hospital	18153	17842	275	69	0	1 Jalan Singa H 20/H, Shah Alam, 40300	+60355431111
 KR Motorsport	14887	9307	134	69	0	7 Jalan Utas 15/7, Shah Alam, 40000	+60132225904
 Kai Pastry x Butter & Olive Pastry House	52150	19042	68	69	0	15 Jalan BK 5A/4A, Puchong, 47100	+60380821568
@@ -8854,7 +8854,7 @@ Dayang Sarawak Corner Shah Alam	18068	18447	74	68	0	17 Jalan Singa J 20/J, Shah 
 Dewan Negeri Selangor Darul Ehsan	6166	5596	401	68	0	Persiaran Sultan, Shah Alam, 40200	
 Dis.OrderCoffee	44953	11279	2	68	0	USJ 4, Subang Jaya	+60172106686
 Dkhaylahcolection	27414	30118	224	68	0	LOT B94/LOT A136 KOMPLEKS MUHIBBAH PKNS UPTOWN, Seksyen 24, 40300 Shah Alam, Selangor	+60133081623
-Dkhaylahcolection	22049	28231	224	68	0	LOT B94/LOT A136 KOMPLEKS MUHIBBAH PKNS UPTOWN, Seksyen 24, 40300 Shah Alam, Selangor	+60133081623
+Dkhaylahcolection	22049	28231	224	0	0	LOT B94/LOT A136 KOMPLEKS MUHIBBAH PKNS UPTOWN, Seksyen 24, 40300 Shah Alam, Selangor	+60133081623
 Do Great Sdn Bhd	31192	4726	45	68	0	10-21, 10th Floor, Avenue Crest, Jalan Jubli Perak 22/1, Shah Alam, 40300	+60122488064
 Easmed SDN BHD	58812	10027	525	68	0	13.05, Menara Summit, Subang Jaya, 47600	+60380240036
 East Garden Boulevard	49760	39669	6	68	0	Garden Shoppe, One City, Jalan USJ 25/1A, Subang Jaya, Selangor, Malaysia, 47630	+60351151111
@@ -8865,7 +8865,7 @@ Finn Chemicals Sdn. Bhd.	29429	14083	303	68	1	Shah Alam, Malaysia, 7B, Persiaran
 Fire and Slice KL	15405	52301	47	68	0	39, Jalan Anggerik Vanilla X 31/X, Shah Alam, 40460	+601170070658
 Fizz Auto Enterprise	63687	47001	61	68	0	PT 20241, Persiaran Puchong Permai, 47100	+60186694748
 FotonDaimler Malaysia	25457	36710	419	68	0	1 Jalan Sitar 33/6, Shah Alam, 40400	
-FotonDaimler Malaysia	31106	40064	419	68	0	1 Jalan Sitar 33/6, Shah Alam, 40400	
+FotonDaimler Malaysia	31106	40064	419	0	0	1 Jalan Sitar 33/6, Shah Alam, 40400	
 Full Gospel Assembly USJ	63516	23281	145	68	0	1 Jalan TS 6/10A, Subang Jaya, 47600	+60356389953
 GDEX Subang Jaya	64853	3977	4	68	0	21, Jalan PJS 11/18, Subang Jaya, 47500	+60356310688
 Gagasan Sentral Sdn. Bhd.	48657	40185	72	68	0	No. A08, Wisma Gagasan Sentral, Garden Shoppe One City, Jalan USJ 25/1F, Subang Jaya, 47650	+60380811374
@@ -8958,7 +8958,7 @@ Warung Duhai Bonda	36619	5498	2	68	0	Jalan Nilam 1/2, Subang Jaya, 40150	+601089
 Willee Design Furnishing	47535	13125	431	68	0	4, Jalan USJ 4/1, Subang Jaya, 47600	+60356356763
 ZS Workshop	27847	23033	189	68	0	No. 21, Jalan Tp 7/1, Sime Uep Industrial Park, Seksyen 26, Subang Jaya, 40000	+60193448856
 Zai Tomyam & Catering	62776	51527	291	68	0	Persiaran Puchong Permai, 47100	+60162317794
-海外升学新方向Study Abroad	59135	13072	554	68	0	1 Persiaran Kewajipan, Subang Jaya, 47600	+60182076228
+海外升学新方向Study Abroad	59135	13072	554	0	0	1 Persiaran Kewajipan, Subang Jaya, 47600	+60182076228
 @18's Shah Alam	2531	23296	72	67	0	No. 7, Tingkat, 2, Jalan Pinang A 18/A, Shah Alam, 40200	+601155854764
 ABEX Medical System Sdn Bhd	40777	18709	188	67	0	Wisma Abex Lot 2-6, Jalan SU/6A, Lion Industrial Park, Section 26, Subang Jaya	+60351916633
 AOT Technologies SDN BHD	42603	58884	426	67	0	1st Floor, No 10 - 1, Jalan Putra Mahkota 7/5B, Subang Jaya, 47650	+60356141302
@@ -9015,7 +9015,7 @@ If Home Centre	51410	38776	86	67	0	Lot 2702-F, Jalan Kampung, Kampung Baru, Suba
 Impian Orto Medik	44219	61614	477	67	0	9-G, Jalan Putra Mahkota 7/8c, Subang Jaya, 47650	+60351034167
 Indsys Engineering Sdn Bhd	36329	30695	262	67	0	H-G-05, Sekitar 26 Enterprise, Persiaran Hulu Selangor, Seksyen 26, Shah Alam, 40400	
 Institut Manducekap Hi-Tec Sdn Bhd Subang Jaya Branch	14768	33322	296	67	0	Lot 2400, Jalan Mantap 25/126, Sek 25 Taman Sri Muda, Subang Jaya, 40400	+60126977029
-Jabatan Perumahan Negara (JPN)	46962	61823	133	67	0	Jabatan Perumahan Negara, Aras 30-38, No.51 Persiaran Perdana, Presint 4, Putrajaya, 62100	+60380008000
+Jabatan Perumahan Negara (JPN)	46962	61823	133	0	0	Jabatan Perumahan Negara, Aras 30-38, No.51 Persiaran Perdana, Presint 4, Putrajaya, 62100	+60380008000
 Jpro Training	21173	45216	63	67	0	1 Jalan Kemuning Permai 33/42D, Shah Alam, 40400	+60162630649
 K-Weng Tuning	8260	6925	407	67	0	1 Jalan Pahat K15/K, Shah Alam, 40000	+60125629713
 KKHK Woodslab Works	32802	56236	86	67	0	LOT 3620 A9, 2, Lorong Ikan Toman, Shah Alam, 47650	+60124508170
@@ -9035,7 +9035,7 @@ LepaKaki	41722	16646	2	67	0	Jalan USJ 3A/3, Subang Jaya, 47600	+60127824465
 Life Wellness Scents	54829	25009	23	67	0	32 Jalan USJ 9/5D, Subang Jaya, 47620	+60149092388
 Loong Shen Hardware Sdn Bhd	56956	23405	71	67	0	No. 12, Jalan USJ 8/2a, Subang Jaya, 47610	+60356371192
 Luv Bistecca	55290	20981	2	67	0	18, Jalan USJ 9/5q, Subang Jaya, 47620	+60176517976
-MAD Toastmasters Club	55540	526	98	67	0	1 Jalan SS 20/27, Petaling Jaya, 47400	+60104075820
+MAD Toastmasters Club	55540	526	98	0	0	1 Jalan SS 20/27, Petaling Jaya, 47400	+60104075820
 MCY Realty Sdn. Bhd.	5887	5120	243	0	0	B-G-06, Jalan Tokoh 25/28, Shah Alam, 68000	+60193194766
 MFC	60143	10578	86	67	0	Lot 650-9, Persiaran Subang, Sungai Penaga Industrial Park, Subang Jaya, 47500	+60356319717
 MFS Empire by Eina Md Ali	52685	33539	395	67	0	9, Jalan USJ 20/3, Subang Jaya, 47630	+60192275759
@@ -9043,7 +9043,7 @@ MRPMA-Malaysia Rubber Products Manufacturers Association	48691	25892	98	67	0	1a 
 Majlis Jaksa Pendamai Selangor	19831	2973	98	67	0	Unit 9c 3rd Floor, Block 1, Worldwide Business Park, Section 13, Jalan Tinju 13/50, Shah Alam, 40100	+60355230467
 Malaysian Healthcare	16776	51152	651	67	0	No 10, Jalan Anggerik Vanilla Q 31/Q, Shah Alam, 40460	+60380730888
 Megcom Dynamic Solutions Sdn. Bhd.	38667	21367	6	67	0	6 Jalan TP 6, Subang Jaya, 47600	+60351031848
-Megcom Dynamic Solutions Sdn. Bhd.	27789	22990	6	67	0	6 Jalan TP 6, Subang Jaya, 47600	+60351031848
+Megcom Dynamic Solutions Sdn. Bhd.	27789	22990	6	0	0	6 Jalan TP 6, Subang Jaya, 47600	+60351031848
 Messrs Khairul Naim Rafidi	31374	4812	342	67	0	18-15, Avenue Crest, Jalan Jubli Perak 22/1, Shah Alam, 40300	+60350364299
 Ms Motor Garage	54863	53967	150	67	0	Kg Seri Aman, Bt13, Puchong, 47100	+601121382874
 Musolla At-Taqwa SKPH2	39680	55252	287	67	0	𝗠𝘂𝘀𝗼𝗹𝗹𝗮 𝗔𝘁-𝗧𝗮𝗾𝘄𝗮 𝗦𝗞 𝗣𝘂𝘁𝗿𝗮 𝗛𝗲𝗶𝗴𝗵𝘁𝘀 𝟮, Subang Jaya, 47650	
@@ -9059,7 +9059,7 @@ Nst Logistics Sdn Bhd	59881	26301	72	67	0	Lot 11741, Jalan Subang Indah, Taman P
 Numix Engineering Sdn. Bhd.	59556	12459	156	67	0	C-05-21, Damen USJ Komersil, Persiaran Kewajipan, Subang Jaya, 47600	+60380815644
 OIKOS Special Needs Primary Homeschool 爱家特殊儿在家教育	60558	62166	50	67	0	Tempat Pengecasan Kenderaan Elektrik, 1 Jalan Prima 3, Puchong, 47150	+60108006396
 OTC Training Centre Sdn Bhd	53327	1519	554	67	0	17 Jalan SS 18/1B, Subang Jaya, 47500	+60125882263
-Olive House Central Region	21367	19871	6	67	0	Lot AH1, Aeon Big Shopping Center, Seksyen 23, Shah Alam, 40000	+60102030035
+Olive House Central Region	21367	19871	6	0	0	Lot AH1, Aeon Big Shopping Center, Seksyen 23, Shah Alam, 40000	+60102030035
 PPA Fast Skill Putra Heights	41233	61001	554	67	0	KZ Tomyam Putra Heights, 28g Jalan Putera Mahkota 7/7A, Subang Jaya, 47650	+601135304543
 Pak Hailam Kopitiam Carrefour Bukit Rimau	10945	56064	2	67	0	63 Jalan Sungai Congkak 32/45, Shah Alam, 40460	+60123212031
 Peridot Development	13955	55980	77	67	0	No. 1-19-1, No. 14, Persiaran Anggerik Vanilla, Kota Kemuning, Seksyen 31, Selangor, Shah Alam, 40460	+60351211818
@@ -9102,7 +9102,7 @@ Surau Al-Istiqamah	63010	41623	36	67	0	Kg Sri Puchong
 Syarikat Faiza	61815	29187	55	67	0	8, Jalan Subang 6, Subang Jaya, 47500	+60356325766
 TDET教育中心Subang USJ 5 Branch	48020	15572	50	67	0	2 Jalan USJ 5/1E, Subang Jaya, 47610	+60356319258
 Tadika Odidi Kids Seksyen 20 Shah Alam (Tadika Literasi Junior)	16406	12982	106	67	0	12, Jalan Labah-Labah 20/15, Shah Alam, 40300	+60172087092
-Tahfiz Mutqan Sri Muda	11616	32392	287	67	0	25 Jalan Geliga 25/12, Shah Alam, 40400	+60351201250
+Tahfiz Mutqan Sri Muda	11616	32392	287	0	0	25 Jalan Geliga 25/12, Shah Alam, 40400	+60351201250
 Tasik prima	61371	54550	135	67	0	2 Jalan Prima 5/5, Puchong, 47150	+60177997605
 Taska Umi Mama	7389	25923	50	67	0	Jalan Kesum 24/38, Shah Alam, 40300	+60132219771
 Tbtsb Sdn Bhd	60717	15996	301	0	0	12a Jalan PP 15/3, Puchong, 47130	+60383223176
@@ -9203,10 +9203,10 @@ Nasi Lemak Kukus Dua Belas	46398	18231	16	66	0	47 Jalan USJ 4/6F, Subang Jaya, 4
 Nldlaoci Malaysia	16446	38937	232	66	0	17 Jalan Sayang 25/110, Shah Alam, 40400	+60166883963
 Ocean Reef Sdn. Bhd.	51791	23284	244	66	0	3, Jalan USJ9/3F, Subang Jaya, 47620	+60356374277
 Okite Archinspire Malaysia Sdn. Bhd.	58942	12736	475	66	0	DA MEN Mall-Parking Garage, 1 Persiaran Kewajipan, Subang Jaya, 47600	+60358853909
-One Universal Production Sdn Bhd	49760	39669	127	66	0	18 Jalan Sepadu 25/123, Shah Alam, 40400	+60187832868
+One Universal Production Sdn Bhd	49760	39669	127	0	0	18 Jalan Sepadu 25/123, Shah Alam, 40400	+60187832868
 Optimo Malaysia | Shah Alam	32614	20467	239	66	0	Jln TP7 UEP Industrial Park, Subang Jaya, 40000	+60351921989
-PLANMalaysia Selangor	3254	52	6	66	0	Jabatan Perancangan Bandar Dan Desa Negeri Selangor (PLANMalaysia Selangor), Menara Pertubuhan Peladang Negeri Selangor Tingkat 2-4, 9 Menara PPNS Persiaran Damai, Seksyen 11, Shah Alam, 40000	+60356501800
-PLANMalaysia Selangor	9091	2158	6	66	0	Jabatan Perancangan Bandar Dan Desa Negeri Selangor (PLANMalaysia Selangor), Menara Pertubuhan Peladang Negeri Selangor Tingkat 2-4, 9 Menara PPNS Persiaran Damai, Seksyen 11, Shah Alam, 40000	+60356501800
+PLANMalaysia Selangor	3254	52	6	0	0	Jabatan Perancangan Bandar Dan Desa Negeri Selangor (PLANMalaysia Selangor), Menara Pertubuhan Peladang Negeri Selangor Tingkat 2-4, 9 Menara PPNS Persiaran Damai, Seksyen 11, Shah Alam, 40000	+60356501800
+PLANMalaysia Selangor	9091	2158	6	0	0	Jabatan Perancangan Bandar Dan Desa Negeri Selangor (PLANMalaysia Selangor), Menara Pertubuhan Peladang Negeri Selangor Tingkat 2-4, 9 Menara PPNS Persiaran Damai, Seksyen 11, Shah Alam, 40000	+60356501800
 Padang Masjid Shah Alam	7395	101	36	66	0	Shah Alam	
 Pangsapuri Anggerik	25725	31971	6	66	0	Jalan Sungai Limau 26/36, Shah Alam, 40400	+601156600695
 Pasar tani puchong	63442	46557	135	66	0	Puchong	
@@ -9254,7 +9254,7 @@ Sumur Mutiara Sdn. Bhd.	21293	1460	301	66	0	No. 2-01-02, Presint Alami, Persiara
 Surau Nur Hidayah USJ 9, UEP Subang Jaya, Selangor	52929	22561	232	66	0	2 Jalan USJ 9/3G, Subang Jaya, 47620	+60380810690
 Syntomax Industries Sdn Bhd	24576	64129	303	66	0	7, Jalan Anggerik Mokara 31/46, Shah Alam, 40460	+60351224208
 TTY Transport Logistic	27636	27747	4	66	0	No.10A, Jalan Perbahan 26/2, Shah Alam, 40000	+60126861419
-Tadika Islam Masjid Darul Ehsan	47285	1303	106	66	0	Tadika Islam Darul Ehsan, 12 Jalan SS 19/3A, Subang Jaya, 47500	+60356380486
+Tadika Islam Masjid Darul Ehsan	47285	1303	106	0	0	Tadika Islam Darul Ehsan, 12 Jalan SS 19/3A, Subang Jaya, 47500	+60356380486
 Tadika Manja Ceria - Krista PUSJ	33148	21740	106	66	0	18 Jalan Pinggiran USJ 3/1, Subang Jaya, 47600	+60196119671
 Tadika Nur Budi	61422	52977	106	66	0	Jalan Prima 1/5, Puchong, 47100	+60192405392
 Tadika Sinar Sang Suria	16713	35208	106	66	0	2, Jalan Hemah 25/69, Shah Alam, 40400	+60126778639
@@ -9366,7 +9366,7 @@ Perfetto Beaute Lounge	16253	41785	224	65	0	33-1, 33, Jalan Kemuning Prima C33/C
 Pernu Jati Trading and Transport	38490	32030	4	65	0	43, Jalan Serendah 26/41, Shah Alam, 40400	+60355253098
 Perodua subang jaya	55614	36771	417	65	0	lot 678 tmn perindustrian subang, Subang Jaya, 47620	+60380246888
 Petron Kesas Westbound	36795	18742	41	65	0	Lebuhraya Kesas Arah Barat, Subang Jaya, 40000	+60351914106
-Petron Seksyen 18, Shah Alam	31351	26563	41	65	0	PETRON SECTION 18 SHAH ALAM, 40000	+60355456097
+Petron Seksyen 18, Shah Alam	31351	26563	41	0	0	PETRON SECTION 18 SHAH ALAM, 40000	+60355456097
 Phraja Asia Pacific Foundation	11787	2830	146	65	0	Phraja Asia Pacific Foundation YPMM, SIC, Vista Alam, FG45, Jalan Ikhtisas, Persiaran Damai, Seksyen 14, Shah Alam, 40100	+60176287868
 Pro Venus Event M	58271	27358	72	65	0	U2-00-02, Perdana Goodyear Court, 8, Persiaran Mulia, Subang Jaya, 47630	+60380215136
 Promax Cycler Sdn Bhd	18540	17543	268	65	0	3, Jalan Singa G 20/G, Shah Alam, 40000	+60355456698
@@ -9444,7 +9444,7 @@ Dong Yang Elevator	24957	34749	542	64	0	28, Jalan Sepadu 25/123A, Shah Alam, 404
 Dr. Habiba Kamarul, Haematologist	18153	17842	159	64	0	1 Jalan Singa H 20/H, Shah Alam, 40300	+60355431111
 Dylan Sim - Trusted & Reliable	63494	14779	61	64	0	LOT 535B , JALAN SUBANG 2, Subang Jaya, 47610	+60197710633
 EPI USJ 9 - Lendy	54459	21247	224	64	0	18 Jalan USJ 9/5P, Subang Jaya, 47620	+60123531381
-Erifarizan & Hilyatu	9722	21825	272	64	0	32A, Jalan Pelabur A 23/A, Shah Alam, 40300	+60355459090
+Erifarizan & Hilyatu	9722	21825	272	0	0	32A, Jalan Pelabur A 23/A, Shah Alam, 40300	+60355459090
 Estop Sdn Bhd	9460	10646	262	64	0	No. 18, Jalan Utas 15/7, Shah Alam, 40200	+60355108810
 Fei Yee Steam Fish 肥毅家乡蒸鱼头	46227	23913	95	64	0	2a Jalan USJ 11/1B, Subang Jaya, 47620	+601111399884
 Food truck daihatsu gran max baru - malaysia	18249	7391	561	64	0	jalan keluli, seksyen 15, Shah Alam, 40200	+60133737892
@@ -9464,7 +9464,7 @@ IGC-Industrial Galvanizers Corporation (M) Sdn. Bhd.	56689	34838	522	64	0	Jalan 
 IPACE - Institute of Professional & Continuing Education	55586	1489	56	64	0	17 Jalan SS 14/1, Subang Jaya, 47500	+60133816689
 Iconique Espace	60239	9540	187	64	0	S-02-10 Impian Meridian Commerz,\nJalan Subang 1, USJ 1, \n47600 Subang Jaya, Selangor	+60182543864
 Ideas Cad Technology Sdn Bhd	33194	47650	233	64	0	111, Jalan Pendamar 27/90, Shah Alam, 40400	+60146248209
-Indsys Engineering Sdn Bhd	39651	43813	262	64	0	H-G-05, Sekitar 26 Enterprise, Persiaran Hulu Selangor, Seksyen 26, Shah Alam, 40400	
+Indsys Engineering Sdn Bhd	39651	43813	262	0	0	H-G-05, Sekitar 26 Enterprise, Persiaran Hulu Selangor, Seksyen 26, Shah Alam, 40400	
 Infinity Stylist	17720	52241	224	64	0	5 Jalan Anggerik Vanilla 31/93, Shah Alam, 40460	+60351227466
 Joe janggut tayar enteprise 1	60199	46272	87	64	0	LOT 228 A/B, Jalan Kampung Seri Langkas, Puchong, 47150	+601110234053
 KAFA Integrasi Fastabiqul Khairat	32665	10633	287	64	0	1, Persiaran Jubli Perak, Shah Alam, 40400	+60355245630
@@ -9473,13 +9473,13 @@ Kafe Taste For Thought	8027	49546	16	64	0	11G, Jalan Kemuning Indah S32/S, Shah 
 Kedai Ubat & Runcit Subang	56820	21023	28	64	0	Subang Perdana Goodyear Court 4, D2-00-08, Phase 2, Subang Jaya, 47610	+60173071965
 KfBunga_Raifili	36653	40781	310	64	0	taman bunga negara jalan selayang satu 27/27A, Shah Alam	+60169720656
 Khaalish Jewels	2486	23167	228	64	0	Lot Unit 1-8-6, Ole Ole Shopping Centre, 7, Jalan Pinang A 18/A, Shah Alam, 40200	+60138257029
-Klinik Pakar Ortopedik, Hospital Putrajaya	6815	1111	34	64	0	Precint 7, Shah Alam	
+Klinik Pakar Ortopedik, Hospital Putrajaya	6815	1111	34	0	0	Precint 7, Shah Alam	
 Klinik Pakar Wanita Aymira / Aymira Women Specialist Clinic	42541	59827	710	64	0	KLINIK PAKAR WANITA AYMIRA, 51-G, Jalan Putra Mahkota 7/4a, Subang Jaya, 47650	+60128521944
 Lauk Farmer's Cafe	51484	63234	28	64	0	234 Jalan Jurutera, Puchong, 47150	+60123780978
 Letzhop SHAH ALAM	31055	1604	50	64	0	Jalan Jubli Perak, Shah Alam, 40400	+60124333011
 Lontong & Co	44464	58873	16	64	0	30 Jalan Putra Mahkota 7/6B, Subang Jaya, 47650	+60123791011
 Lynn's Catering	42177	25790	291	64	0	10 Jalan TP 7/H, Subang Jaya, 47600	+60173299077
-Lynn's Catering	29337	23712	291	64	0	10 Jalan TP 7/H, Subang Jaya, 47600	+60173299077
+Lynn's Catering	29337	23712	291	0	0	10 Jalan TP 7/H, Subang Jaya, 47600	+60173299077
 MY Tomyam ( port cun lepak )	60961	1509	2	64	0	3, Jalan SS 13/2, Subang Jaya, 47500	+60196112964
 Majlis TM24 Musixhaüs	1246	25092	684	64	0	Shah Alam	
 MakiTech Corporation Sdn Bhd	33330	36214	72	64	0	9, Jalan Bagan Terap 26/11, Shah Alam, 40400	+60351918320
@@ -9487,7 +9487,7 @@ Master Ng 娘娘	56530	11719	281	0	0	21 Jalan SS 5D/2, Petaling Jaya, 47301	+601
 McCafé Shell Putra Height DT	41210	57735	10	64	0	Jalan Putra Bahagia 8/4G, Subang Jaya, 47650	+60351035347
 Meng Aquarium Centre	61603	17122	360	64	1	Lot 559, Jalan Subang 3, Subang Jaya, 47500	+60193376511
 Minas Homestay | Kampung Baru Puchong	54613	62916	8	64	0	Lorong Berkat 3, Kampung Seri Aman, Puchong, 47100	+60136603992
-Mojomore	14620	55320	86	64	0	Lot 37830, Jalan Bukit Naga, Kampung Bukit Naga, Shah Alam, 40460	+60182911963
+Mojomore	14620	55320	86	0	0	Lot 37830, Jalan Bukit Naga, Kampung Bukit Naga, Shah Alam, 40460	+60182911963
 Momoco Design Solution	9312	55376	222	64	0	32g, Jln Sungai Burung AA32/AA, Shah Alam, 40460	+60176822227
 MyEmpire	31152	2525	72	64	0	18, Jalan Jubli Perak 22/1, Shah Alam, 40300	+60195273648
 Nasi Lemak by Ayam Gincu	53942	18801	653	64	0	Everyday Food Court, Jalan Bandar 1, Bandar Baru Puchong, 47100	+601156314377
@@ -9504,7 +9504,7 @@ Pantai Hospital Malacca	58629	784	22	64	0	Subang Jaya
 Pasaraya Karnival seksyen 28	41022	51265	239	64	0	1, Jalan Batu Laut 28/5, Shah Alam, 40400	+60351035905
 Paulownia Garden Pharmacy	54846	20696	181	64	0	Jalan USJ 9/5p, Subang Business Centre Uep Subang Jaya, 47500	+60380240131
 Permai Spray Workshop	62122	47509	150	64	0	45, Jalan Permai 2, Puchong, 47100	+60122340409
-Persatuan Pegawai Kanan Kastam Malaysia	22055	601	133	64	0	NO. 6A, Tingkat 1, Blok 1, Pusat Perniagaan Worldwide, Jln 13/50, Shah Alam, 40000	+60122630725
+Persatuan Pegawai Kanan Kastam Malaysia	22055	601	133	0	0	NO. 6A, Tingkat 1, Blok 1, Pusat Perniagaan Worldwide, Jln 13/50, Shah Alam, 40000	+60122630725
 Persatuan Penganut Sri Maha Mariamman Seksyen 18	22596	6179	264	64	0	Seksyen 18/26 B, Shah Alam, 40000	+60129226730
 Petronas Kesas Arah Barat	36915	18369	41	64	0	Km 34.5, KESAS, Subang Jaya, 40400	+60351918488
 Physio Fitness	24775	62719	411	64	0	25b Jalan Anggerik Aranda C31/C, Shah Alam, 40460	+60123112751
@@ -9530,7 +9530,7 @@ SIRIM Academy	7901	4036	45	64	0	No. 1, Persiaran Dato’ Menteri Section 2,, P.O
 Sarang Kay Cafe	57446	41411	267	64	0	7496, Jln Klang, Puchong, 47100	+601133940570
 Shays Cake Connection	50210	6380	242	64	0	126 Jalan SS 18/4G, Subang Jaya, 47500	+60356120690
 Smart Reader Kids Taman Sri Muda	18113	35485	106	64	0	No. 18-1, Jalan Setia 25/65, Seksyen 25, Shah Alam, Selangor, 40400	+60123989899
-Smart Reader Kids Taman Sri Muda	3959	996	106	64	0	No. 18-1, Jalan Setia 25/65, Seksyen 25, Shah Alam, Selangor, 40400	+60123989899
+Smart Reader Kids Taman Sri Muda	3959	996	106	0	0	No. 18-1, Jalan Setia 25/65, Seksyen 25, Shah Alam, Selangor, 40400	+60123989899
 Specom Engineering Sdn Bhd	21111	36235	233	64	0	15, Jalan Sepadu A 25/A, Shah Alam, 40400	+60351220545
 Surau Nurul Falah	54175	54093	36	64	0	batu 47150, 13, Jalan Bistari, Subang Jaya, 47100	+60142897225
 Syarikat Lee Onn Engineering Works	63419	26197	522	64	0	78, Jalan TS 6/4, Subang Jaya, 47500	+60162168323
@@ -9579,7 +9579,7 @@ Celmonze The Signature	18124	51346	224	63	0	52, Jalan Anggerik Vanilla W31/W Sek
 Chic Rice Ted and Hash Grilled Jack	59301	40649	2	63	0	25 13, Jln Klang Batu, Puchong, 47150	+60380664780
 Chill La	21105	65459	28	63	0	13 Jalan Anggerik Doritis 31/165, Shah Alam, 40460	+60125569123
 Ching Motor	34872	62258	134	63	0	22-A, 22-A, Jalan Putra Indah 9/D, Subang Jaya, 47650	+60172181710
-Cili Kisar Hizs	12390	41588	13	63	0	17 Jalan Teluk Batu 1, Shah Alam, 40470	+60165566781
+Cili Kisar Hizs	12390	41588	13	0	0	17 Jalan Teluk Batu 1, Shah Alam, 40470	+60165566781
 Clariant Center of Excellence	34286	42407	124	63	0	79, Jalan Teluk Gadung 27/93, Shah Alam, 40400	+60351012888
 Cleanroom Testing and Services	36426	45266	306	63	0	No.33, Jalan Kota Raja H27/H,, Taman Alam Megah, Seksyen 27, Shah Alam, 40400	+60351923500
 ColdWheels	33365	37947	244	63	0	34 Persiaran Sabak Bernam, Shah Alam, 40400	+60162081307
@@ -9662,7 +9662,7 @@ Shell Bukit Kemuning	11411	43750	41	63	0	jalan bukit kemuning, Shah Alam, 40400	
 Shima Jelani	36340	2120	395	63	0	Lorong Berlian 6, Subang Jaya, 40150	+60122043175
 Sime Darby Nursing and Health Sciences [email protected] /* */ Kemuning	18380	52025	56	63	0	10 Jalan Anggerik Vanilla S 31/S, Shah Alam, 40460	+60351912121
 Skin Gurus Wellness	60654	13291	224	63	0	Block D 12A, 1, Jalan Usj Sentral 1, Subang Jaya, 47600	+60143678383
-Spc Vinyl Floor	62389	32306	338	63	0	No 1, Latitude, Jalan Subang 7, Taman Perindustrian Subang USJ 1, Subang Jaya, 47500	+60145386887
+Spc Vinyl Floor	62389	32306	338	0	0	No 1, Latitude, Jalan Subang 7, Taman Perindustrian Subang USJ 1, Subang Jaya, 47500	+60145386887
 Starry Style Beauty Studio	9790	21564	224	63	0	No44A, Jalan Pelabur A23/A, Shah Alam, 40300	+60195594539
 Subang Jaya Reformed Baptist Church	46188	21359	145	63	0	2, Jalan USJ 4/9g, Subang Jaya, 47610	+60127031701
 Sun Refinishing Centre	59329	30513	150	63	0	Lot 839A, Persiaran Subang, Subang Jaya, 47600	+60380236599
@@ -9685,7 +9685,7 @@ Warkah Atok	9813	3744	2	63	0	9 Jalan Badik 11/4, Shah Alam, 40100	+60192039889
 Worldwide Angels	27613	27626	279	63	0	1 Jalan Usaha Satu 25/2A, Shah Alam, 40400	+60351912223
 XJ Tuning HQ (Shah Alam)	19552	17324	150	63	0	Pusat Perdagangan Suri Puteri, 27a, Persiaran Jubli Perak, Shah Alam, 40300	+601172770229
 Yau Poh Trading Sdn Bhd	63994	36316	45	63	0	3 Jalan TPP 6/3, Puchong, 47160	+60138661344
-Yuliaqarira	54488	8643	135	63	0	8-1, Suria Jelutong 1, Jalan Bazar U8/99 Bukit Jelutong, Shah Alam, 40150	+60196136631
+Yuliaqarira	54488	8643	135	0	0	8-1, Suria Jelutong 1, Jalan Bazar U8/99 Bukit Jelutong, Shah Alam, 40150	+60196136631
 Zakat Selangor	20759	1147	98	63	0	28, Block 4, Jalan Karate, Seksyen 16/47, Worldwide Business Park, Shah Alam, 40675, 40100	+601300884343
 kittycat grocery	16554	33393	273	63	0	2, Jalan Mesra 25/66, Shah Alam, 40400	+60123413006
 ss glora sdn bhd	10967	54598	715	63	0	17-A, 17-A, Jalan Sungai Burung X 32/X, Shah Alam, 40460	+60163721676
@@ -9796,7 +9796,7 @@ Persatuan Komuniti Pangsapuri PPR Kg Baru Hicom	24303	27552	6	62	0	Jalan Bukit B
 Petron Rantau Panjang	1404	5611	41	62	0	Shah Alam	
 Petron Seksyen 18, Shah Alam	2412	23286	41	62	0	PETRON SECTION 18 SHAH ALAM, 40000	+60355456097
 Pondok belakang sekolah	2878	26330	458	62	0	Seksyen 24, Shah Alam	
-Posmini Kota Kemuning	8704	23652	82	62	0	31 Jalan Anggerik Vanilla U 31/U, Shah Alam, 40460	+60351210000
+Posmini Kota Kemuning	8704	23652	82	0	0	31 Jalan Anggerik Vanilla U 31/U, Shah Alam, 40460	+60351210000
 Pusat Servis Kereta Euro JDM Auto Care	38223	33138	150	62	0	5, Jln Serendah 26/39, Shah Alam, 40400	+60133283169
 Pyramid Films and Supply	21293	36754	157	62	0	5, Jalan Sepadu C 25/C, Shah Alam, 40400	+60351227088
 RMS Architect	20457	2409	545	62	0	25B, 2 flr, Block 4, Worldwide Business Park, Jalan Wushu 13/49, Seksyen 13, Shah Alam, 40000, Shah Alam, Selangor, 40100	+60355101335
@@ -9807,7 +9807,7 @@ SHELL, Stesen Minyak Shell Lai Edon Enterprise	46131	36421	41	62	0	Lot 32104, Sh
 SOM Car Air Conditioner Service Center	16776	27902	143	62	0	No26 saksama 25/39, Teman, Shah Alam, 40400	+60172818550
 SR AUTO Service CVT	62970	43577	150	62	0	Jalan Pulau Meranti, Puchong, 47120	+60172258236
 Scents and Tropical Blends	54664	20732	225	62	0	18 Jalan USJ 9/5N, Subang Jaya, 47620	+60358860888
-Sehc Rare Expedition Travel and Tour	41216	60314	59	62	0	18 Jalan Putra Mahkota 7/2A, Subang Jaya, 47650	+60147726820
+Sehc Rare Expedition Travel and Tour	41216	60314	59	0	0	18 Jalan Putra Mahkota 7/2A, Subang Jaya, 47650	+60147726820
 Sekolah Menengah Seksyen 24	3811	25254	50	62	0	Sekolah Menengah Seksyen 24, Jalan Timun 24/1, Shah Alam, 40000	+60355421782
 Selcare Clinic (Puchong) 24 JAM	62765	51906	6	62	0	15, Jalan Permai 1/1, Puchong, 47100	+60380900143
 Shell	3754	880	41	62	0	Shah Alam	
@@ -9825,7 +9825,7 @@ Tadika SI ADIK Genius	9608	23286	106	62	0	2 Jalan Dividen Satu 26/16A, Shah Alam
 Tag Auto Services Sdn. Bhd.	33996	48315	150	62	0	Megah Heavy Industrial Park, 132, Jalan Kapar 27/89, Shah Alam, 40400	+60351034712
 Tateyama Kagaku Electronics	14034	21156	72	62	0	Block A, 1, 2, Jalan Pelabur B 23/B, Shah Alam, 40300	+60355420503
 Teratak Nur Barakah	3782	30822	539	62	0	22 Jalan Lobak Putih 24/21, Shah Alam, 40300	+60355421313
-Teratak Nur Barakah	3658	28099	539	62	0	22 Jalan Lobak Putih 24/21, Shah Alam, 40300	+60355421313
+Teratak Nur Barakah	3658	28099	539	0	0	22 Jalan Lobak Putih 24/21, Shah Alam, 40300	+60355421313
 Tetuan Mahadi Redzuan and Co	2832	2941	342	62	0	Kompleks Pkns Shah Alam, Lot 03-13C (2, 3, Persiaran Tasik, 40000	+60355190211
 The Green Salon	65212	1544	404	62	0	No. 21G, Jalan PJS 11/2, Subang Jaya, 46000	+60172678232
 The Rocket Car Body Parts & Body Kits	9386	21544	189	62	0	35A, Tingkat, 1, Jalan Pelabur B 23/B, Shah Alam, 40300	+60173641926
@@ -9878,7 +9878,7 @@ Darul Ulum Al Firdaus	9727	8184	52	61	0	Tingkat 1 Blok 3, 44-1A, Jalan Pahat G 1
 De Mans Tyre Auto Repair Service Sdn Bhd	58982	18851	61	61	0	22a Jalan USJ 5/3C, Subang Jaya, 47610	+60380216200
 Deluxe Speedmart Sdn Bhd	16316	29708	241	61	0	17, Jalan Ikhlas 25/38, Shah Alam, 40400	+60163126797
 Dobi Lavendria Shah Alam	9830	7246	100	61	0	No. 31G, Dataran Otomobil, Blok 9, Jalan Pahat J 15/J, Shah Alam, 40200	+60192683282
-EZAZ Wealth Academy	19575	17426	341	61	0	13A Pusat Perniagaan Suri Puteri Seksyen 20, Shah Alam, 40300	+60358854168
+EZAZ Wealth Academy	19575	17426	341	0	0	13A Pusat Perniagaan Suri Puteri Seksyen 20, Shah Alam, 40300	+60358854168
 Enervive	40721	9655	72	61	0	Jalan USJ Heights 1/1B, Subang Jaya, 40150	+60168542373
 EstOne.my	32597	13576	224	61	0	2a Jalan Perdagangan Subang Mas, Subang Jaya, 47620	+60192003819
 Euro Performance Services Sdn Bhd	64637	3057	150	61	0	28 Jalan PJS 11/14, Subang Jaya, 47500	+60356116978
@@ -9890,7 +9890,7 @@ GeekFix Kota Kemuning - Smartphone Repair Shop	15519	52213	53	61	0	33A, Jalan An
 German Haus	63903	24674	150	61	0	11, Jalan TS 6/5, Subang Jaya, 47500	+60102653909
 Glenmary Baptist Church	15763	19055	577	61	0	Shah Alam	
 Global Art & Creative	42438	61254	535	61	0	No.33-1, Jalan Putra Mahkota 7/4A, Putra Heights, Subang Jaya, 47650	+60122688119
-Global Leader Training Centre	28933	1377	554	61	0	3 Persiaran Pasak Bumi, Shah Alam, 40150	+60194411922
+Global Leader Training Centre	28933	1377	554	0	0	3 Persiaran Pasak Bumi, Shah Alam, 40150	+60194411922
 Gold Coast Morib Resort 2 Rooms Apartment	49015	20546	1	61	0	PT 294 Kawasan Kanchong Laut, Morib, 42700	+601125991897
 Gold Roast	49152	32768	147	61	0	USJ 2, Subang Jaya, 47600	+60356233633
 Gold Silver Resources	20997	2644	135	61	0	6E Tingkat 5, Blok 1, Jalan 13/50 Seksyen 13, Pusat Perniagaan Worldwide, 40675, Shah Alam, Selangor, 40100	+60355230840
@@ -9901,7 +9901,7 @@ Guthrie Golf Academy Pitch & Putt Course	6200	5716	6	61	0	No.2A, Persiaran B, Se
 HeavyArm Store (Kota Kemuning Branch)	18915	53045	559	61	0	36A, Jalan Anggerik Vanilla M 31/M, Shah Alam, 40460	+60172088412
 Histopoint	53816	7686	144	61	0	41 Jalan SS 18/6, Subang Jaya, 47500	+60356317289
 House of Paws	42507	60961	273	61	0	Business Centre, 11, Jalan Putra Mahkota 7/4A Putra Point, Subang Jaya, 47650	+60173881101
-IDEAL Hardware Supplies - Malaysia	15649	19121	71	61	0	4A Jln Katif U/19F, Seksyen 19, Taman Meden Mas, Kg Baru, Sungai Buloh, Shah Alam, 40160	+60361561885
+IDEAL Hardware Supplies - Malaysia	15649	19121	71	0	0	4A Jln Katif U/19F, Seksyen 19, Taman Meden Mas, Kg Baru, Sungai Buloh, Shah Alam, 40160	+60361561885
 Iqi Ag Group	11644	987	485	61	0	26, 27, 28 TH FLOOR, MILLERZ SQUARE, Petaling, 58000	+60122275767
 Italjet Dragster Malaysia	22021	8438	268	61	0	Nam, 33, Jalan 15/23 Taman Perindustrian Tiong, Shah Alam, 40200	+60355246383
 Izz Solution	5552	54052	380	61	0	26 Jalan Sekincan 26/9, Shah Alam, 40400	+60147453705
@@ -9931,7 +9931,7 @@ Moomol Sdn Bhd	22146	937	45	61	0	4-5-3 PRECINT ALAMI, WORLDWIDE BUSINESS CENTRE,
 Moora Kids Jungle	63118	14192	27	61	0	Everyday Mall, Jalan Subang Permai, Subang Jaya, 47500	+60169989657
 Music Forest Academy	18358	52900	266	61	0	61-A, Jalan Anggerik Vanilla N 31/N, Shah Alam, 40460	+60163133263
 My-Sutera Sales & Distribution Sdn Bhd	15627	10949	243	61	0	44 Jalan Pengasah 15/13, Shah Alam, 40000	+60355189219
-Nasi Ganja Usj 25	12674	31195	2	61	0	E-02-G, Garden Shoppe @, Jalan USJ 25/1C, One City, 47650 Subang Jaya, Selangor\n\n	+601137344481
+Nasi Ganja Usj 25	12674	31195	2	0	0	E-02-G, Garden Shoppe @, Jalan USJ 25/1C, One City, 47650 Subang Jaya, Selangor\n\n	+601137344481
 Nasiol Malaysia	64443	2744	274	61	0	27 Jalan PJS 11/14, Subang Jaya, 47500	+60173256021
 North Creative Partners	49322	782	320	61	0	147-1, Jalan SS17, Jalan SS 17/1A, Subang Jaya, 47500	+60374980818
 Octobase Outdoor Malaysia	23113	52491	488	61	0	18-1, Jalan Anggerik Aranda BG 31/BG, Shah Alam, 40460	+60122048336
@@ -10099,7 +10099,7 @@ Pakej Umrah, Haji, Ziarah Saudi & Pelancongan Dlm& Luar Negeri	15348	52302	8	60	
 Pertubuhan Kesenian dan Kebudayaan India Selangor	11468	967	98	60	0	24A, Jalau Wau C11/C Seksyen 11, Selangor, Shah Alam, 40000	+60193317855
 Proforall Security Services & Consultancy	9597	55048	45	60	0	Section 32, No 44-1, Jln Sungai Burung AA32/AA, Shah Alam, 40460	+60355258519
 Proton	15672	51698	150	60	0	No. 44, Jalan Anggerik Vanila Ad 31/Ad, Kota Kemuning, Shah Alam, 40150	+60351222954
-Proton Cars	35015	22715	61	60	0	5493 Jalan SS 14/1, Subang Jaya, 47500	+601800888398
+Proton Cars	35015	22715	61	0	0	5493 Jalan SS 14/1, Subang Jaya, 47500	+601800888398
 Pusat Fesyen Shah Alam	2622	3019	367	60	0	"1st Floor, Kompleks Pkns, Psr Dato Menteri", Shah Alam, 40000	+60355103286
 Queen Medical Beauty Home	5472	180	6	60	0	Jln setia prima E U13/E, Shah Alam, 40170	+601113194154
 RF3 WORLD Malaysia	44379	59067	45	60	0	33 Jalan Putra Mahkota 7/6B, Subang Jaya, 47650	+60351039117
@@ -10124,7 +10124,7 @@ Smart Medic Resources	44913	59409	295	60	0	No 12A-1 Putra Point, 2, Jalan Putra 
 Snack Paradise	53020	18930	301	60	0	Sunway Geo Avenue, Level 1, Subang Jaya, 47500	+60162053000
 Stadium Matshushita	25292	13885	42	60	0	Jalan Soket 15 20, Shah Alam, 40300	
 Stop Smoking Specialist Centre Malaysia	55244	27848	188	60	0	1 Persiaran Kewajipan, Subang Jaya, 47600	+60123891552
-Stop Smoking Specialist Centre Malaysia	45915	18054	188	60	0	1 Persiaran Kewajipan, Subang Jaya, 47600	+60123891552
+Stop Smoking Specialist Centre Malaysia	45915	18054	188	0	0	1 Persiaran Kewajipan, Subang Jaya, 47600	+60123891552
 Subang Jaya Maha Mariamman Temple	59403	8353	90	60	0	Subang Jaya	
 TGSV Department, PMT Industries Sdn Bhd	540	49623	236	60	0	1929 Jalan Bukit Kemuning, Shah Alam, 40460	+60125842201
 TMJ Friendly Travel and Tours	54937	1403	8	60	0	30A, Jalan SS 14/1, Subang Jaya, 47500	+60196886478
@@ -10164,7 +10164,7 @@ Action Quality Tuition Center	17704	52161	433	59	0	50a Jalan Anggerik Vanilla M 
 Al Sakinah Classrooms	7998	7636	56	59	0	33 Jalan Tukul N15/N, Shah Alam, 40000	
 AlFikh Orchard Alam Megah- Tadika Al Fikh Happy Kids	41067	50772	287	59	0	Jalan Bukit Ceding, Seksyen 28, Shah Alam	+60123175872
 Alesha Book Centre	4696	28042	194	59	0	No. 15, Jalan Timun C24/C, Shah Alam, 40300	+60355424030
-Amk Exhaust & Radiator Service	60279	46681	150	59	0	13 Jalan Anggerik 13, Puchong, 47100	+60176531721
+Amk Exhaust & Radiator Service	60279	46681	150	0	0	13 Jalan Anggerik 13, Puchong, 47100	+60176531721
 Apit Ahfiz Motorsport	65012	19865	134	59	0	14, Jalan USJ 1/6a, Subang Jaya, 47600	+60126046867
 Asra Services Sdn. Bhd.	41597	59635	45	59	0	12 Jalan Putra Mahkota 7/2B, Subang Jaya, 47650	+601163211289
 Assure Technology And Services	6331	64182	150	59	0	26 Jalan Sungai Rincing 32/64B, Shah Alam, 40460	+60183721822
@@ -10182,7 +10182,7 @@ Chain Line Logistics Sdn. Bhd.	60028	20792	6	59	0	4 Jalan Taman Perindustrian 2,
 D'laris cafe	284	4060	28	59	0	5th Floor Wisma BSN, Jalan Dato Menteri, Seksyen 14, Shah Alam	+60166678952
 Darulkhat	21173	45216	46	59	0	1 Jalan Kemuning Permai 33/42D, Shah Alam, 40400	+60193932947
 Daulath Curry House	28006	27801	16	59	0	No. 28, Jalan Perbahan Satu 26/2A, Seksyen 26, Shah Alam, 40400	+60351921926
-De Mans Tyre Auto Repair Service Sdn Bhd	52519	14288	61	59	0	22a Jalan USJ 5/3C, Subang Jaya, 47610	+60380216200
+De Mans Tyre Auto Repair Service Sdn Bhd	52519	14288	61	0	0	22a Jalan USJ 5/3C, Subang Jaya, 47610	+60380216200
 Durian Oh Durian	3390	30388	6	59	0	Jalan Kampung Batu 7, Kampung Jln Kebun, 40460 Shah Alam, Selangor, Malaysia, 40300	+601123216092
 E Cut	18795	52544	224	59	0	15g Jalan Anggerik Vanilla M 31/M, Shah Alam, 40460	+601123084541
 Eduseeds	62828	17818	287	59	0	Ground Floor, Jalan Subang 3, Subang Jaya, 47500	+60192205519
@@ -10261,8 +10261,8 @@ Pusat Jagaan Kanak-Kanak Silmi	13579	15439	106	59	0	24, Jalan Tangkul 19/21, Sha
 Pusat Tusyen Puncak Minda	50756	35223	63	59	0	Usj 21, Subang Jaya, 47600	+60122780275
 Putra Point Commercial Centre	44200	60456	72	59	1	Jalan Putra Mahkota 7/4, Subang Jaya, 47650	
 Qiam Academy Learning Centre	7810	7993	554	59	0	NO 5 LEVEL 1A PLAZA PERANGSANG, Shah Alam, 40000	+601116711513
-Qiam Academy Learning Centre	3163	1134	554	59	0	NO 5 LEVEL 1A PLAZA PERANGSANG, Shah Alam, 40000	+601116711513
-Queen Medical Beauty Home	2702	1625	6	59	0	Jln setia prima E U13/E, Shah Alam, 40170	+601113194154
+Qiam Academy Learning Centre	3163	1134	554	0	0	NO 5 LEVEL 1A PLAZA PERANGSANG, Shah Alam, 40000	+601116711513
+Queen Medical Beauty Home	2702	1625	6	0	0	Jln setia prima E U13/E, Shah Alam, 40170	+601113194154
 RAJA SALAI	33894	47180	74	59	0	jalan sungai kandis, Shah Alam	+601117524403
 RF3World Shah Alam Centre	17931	32060	96	59	0	23-2, Jalan Damai 25/60, Shah Alam, 40400	+601112444567
 Red Eyes Barber Shop	57588	23800	110	59	0	12, Persiaran Mulia, Subang Jaya, 47630	+601127535512
@@ -10272,7 +10272,7 @@ S.I Home Shelter	17795	31644	273	59	0	63, Jalan Makmur 25/64, Shah Alam, 40400	+
 SMK Alam Megah 1st Batch	41921	40161	56	59	0	Jalan Sungai Batu 27/27 Seksyen 27 Taman Alam Megah, Shah Alam, 40400	
 Salcon Engineering Berhad	59591	10127	12	59	0	Menara Summit, Persiaran Kewajipan, Subang Jaya, 47600	+60380248822
 Sara pelangi kereta spray paint	16367	28085	189	59	0	4 Jalan Saksama 25/39, Shah Alam, 40400	+601127360970
-Sekolah Juvana Wira Bakti	8868	13411	50	59	0	7 Jalan Sekolah, Dengkil, 43000	
+Sekolah Juvana Wira Bakti	8868	13411	50	0	0	7 Jalan Sekolah, Dengkil, 43000	
 Seng Cars World Sdn. Bhd	15980	30354	61	59	0	1 Jalan Cermat 25/36, Shah Alam, 40400	+60122270069
 Sham Char Kuey Teow	14961	19569	2	0	0	Shah Alam, 40300	+601132651929
 Shamira Sdn Bhd	61610	20814	233	59	0	NO 9, BLOCK A, JALAN SUBANG 4, SUBANG LIGHT INDUSTRIAL PARK, Subang Jaya, 47610	+60356387477
@@ -10327,7 +10327,7 @@ Awespyre	50898	37915	137	58	0	2nd Floor, 53B, Jalan USJ 21/11, Subang Jaya, 4763
 Azman Hamzah Plastik Sdn. Bhd.	9926	21123	632	58	0	23 Jalan Pelabur B 23/B, Shah Alam, 40300	+60355487879
 Bimbingan Al-Muhsinin	57246	16841	52	58	0	6, Jalan USJ 6/6a, Subang Jaya, 47610	+60133340000
 Bright Robin Kota Kemuning	9625	56665	50	58	0	29-1, Jln Sungai Burung Z 32/Z, Shah Alam, 40460	+60102218399
-BryanSc	32239	13182	430	58	0	Samsung Store OLE Ole Shopping Centre, 7 Jalan Pinang A 18/A, Shah Alam, 40200	+601121133277
+BryanSc	32239	13182	430	0	0	Samsung Store OLE Ole Shopping Centre, 7 Jalan Pinang A 18/A, Shah Alam, 40200	+601121133277
 Butik Andaman Laili	49078	6889	302	58	0	No. 15A, Jln SS19/6, Subang Jaya, 47500	+60122833638
 C&S Division - Monash Malaysia	64739	7264	56	58	0	Jalan Lagoon Selatan, Petaling Jaya, 47500	
 CPP Private Investigations	63555	53142	45	58	0	Pusat Perdagangan Puchong Prima, G-04-08, Block G, Jln Prima 5/4, Persiaran Prima Utama, Taman Puchong Prima, 47150	+60126820034
@@ -10348,7 +10348,7 @@ ECS Decorous Curves SDN. BHD.	34275	57785	225	58	0	3630 Jalan Besar \nKg Bukit L
 EPTA Refrigeration M Sdn. Bhd. 035638 1560	63510	22995	835	58	0	13 Jalan TS 6/10A, Subang Jaya, 47600	+60356381560
 EZ Math	40954	50563	287	58	0	21A, Jalan Bukit Ceding 28/4, Shah Alam, 40400	+60108069276
 Eighteen Station	2787	23285	13	58	0	ole ole shopping centre seksyen 18, Shah Alam, 40200	+60173430497
-Eighteen Station	32426	12689	13	58	0	ole ole shopping centre seksyen 18, Shah Alam, 40200	+60173430497
+Eighteen Station	32426	12689	13	0	0	ole ole shopping centre seksyen 18, Shah Alam, 40200	+60173430497
 FUG Kitchen Equipment	34116	43949	6	58	0	FUG kitchen Equipment, 14, Jalan Batu Belah 27/96, Shah Alam, 40400	+60182983070
 Fast repair solution	64033	4140	45	58	0	33 Jalan PJS 11/1, Subang Jaya, 47500	+60124411237
 Focus Instruments M Sdn Bhd	5870	2170	452	58	0	10-3A Plaza Azalea, Persiaran Bandaraya, Seksyen 1, Shah Alam, 40000	+60355245601
@@ -10384,7 +10384,7 @@ Kenz Trans and Travel	15809	31959	8	58	0	NO. 56B, Jalan Ria 25/62, Shah Alam, 40
 Kereta Sewa Puchong	59096	54789	45	58	0	62 Jalan Prima 4/3, Puchong, 47150	+60143627272
 Klinik Pakar Kanak-Kanak	18642	51720	34	58	0	No. 5G, Jalan Anggerik Vanilla X31/X, Kota Kemuning, Shah Alam, 40460	+60351213600
 Komax Solutions Sdn. Bhd.	15411	55609	72	58	0	Blok N-6-07, THE GAMUDA BIZ SUITES, Persiaran Anggerik Vanilla, Shah Alam, 40460	+60351313630
-Lion King Fresh	15632	19138	135	58	0	2 Jalan Nelayan 19/B, Shah Alam, 40300	+601115157210
+Lion King Fresh	15632	19138	135	0	0	2 Jalan Nelayan 19/B, Shah Alam, 40300	+601115157210
 Little Cottage Homestay	42200	28180	1	58	0	Jalan Batu Mandi 26/29 Tmn Bkt Saga, Shah Alam, 40400	+60122194831
 Lumi Autohaus	52951	19829	61	58	0	Lot 535B, Jalan Subang 2, Taman Perindustrian Usj 1, 47610 Subang Jaya, Selangor	+60186662005
 ME Learning Centre	18352	52751	427	58	0	67 Jalan Anggerik Vanilla N 31/N, Shah Alam, 40460	+60129018829
@@ -10661,7 +10661,7 @@ Car Wash Kampung Kenangan	62253	34531	404	56	0	35, Lorong Kenangan 5, Subang Jay
 Cargo Space Agent Sdn Bhd Kuala Lumpur	44857	61254	461	56	0	5-2, SECTION 7, Jalan Putra Mahkota 7/8b, Subang Jaya, 47650	+60356140801
 Cendol SS15 Subang Jaya	49527	3007	32	56	0	Jalan SS19/2, Subang Jaya, 47500	+60149207015
 Centry Electrical Sdn Bhd	60683	55659	869	56	0	5 Jalan TP 6, Puchong, 47150	+60165240667
-Centry Electrical Sdn Bhd	63488	48723	869	56	0	5 Jalan TP 6, Puchong, 47150	+60165240667
+Centry Electrical Sdn Bhd	63488	48723	869	0	0	5 Jalan TP 6, Puchong, 47150	+60165240667
 Citc Compound Sdn. Bhd.	33160	47357	124	56	0	Lot 5010, Seksyen 27, Jalan Pendamar 27/90, Shah Alam, 40400	+60351910388
 Clipsal Manufacturing	24701	4331	262	56	0	1, Jalan Kawat 15/18, Shah Alam, 40200	+60355192994
 Cottage Grocer Alam Sanjung	29303	5469	13	56	0	G-02, Alam Sanjung, Jln Budiman 22/3, Seksyen 22, Selangor, Shah Alam, 40300	+601121910290
@@ -10692,7 +10692,7 @@ H&H Hair Salon	47627	31395	111	56	0	9, Jalan USJ 16/2f, Subang Jaya, 47630	+6012
 Hee Plastic Industries	27147	36376	632	56	0	Lot 10a, Jalan Kecapi 33/2, Kawasan Elite Industrial, Bukit Kemuning, Section 33, Shah Alam, 40350	+60351213537
 Hentian Bas	3060	22256	388	56	0	Seksyen 17, Shah Alam	
 Hicom Town Centre	36413	45841	314	56	1	Shah Alam	
-Honda Malaysia Seller	16878	8656	61	56	0	26 Jalan Pelata 17/7, Shah Alam, 40200	+60133299990
+Honda Malaysia Seller	16878	8656	61	0	0	26 Jalan Pelata 17/7, Shah Alam, 40200	+60133299990
 Hong Kong Trade Development Council	54578	1565	6	56	0	Suite 35-1, Level 35 Menara Dion, Subang Jaya	+60323811061
 Ideaktiv	3782	10849	130	56	0	5 Persiaran Selangor, Shah Alam, 40000	+60351013889
 InfinitiLab Sdn Bhd	49766	39843	426	56	0	B-04, Level 4, The Place @, Jalan USJ 25/1, Subang Jaya, 47650	+60333100122
@@ -10714,7 +10714,7 @@ Kompleks Sukan (Mini Stadium JKR) Seksyen 17	3390	6959	458	56	0	Seksyen 17, Shah
 Kor Kadet Polis SMK Taman Sri Muda	19017	36264	133	56	0	Smk taman sri muda, jalan sabar 25/83, Shah Alam, 40400	+60182296502
 Krista Kemuning Utama	21206	43577	106	56	1	No. 2, Jalan Kemuning 33/42G, 40400, Kemuning Utama, Shah Alam	+60173505894
 Lazy Food Hub | Subang Jaya	57486	12815	147	56	0	31, Jalan USJ 2/2c, Usj 2 Subang Jaya, 47600	+601121321214
-Lena Residence Shah Alam	18289	32989	77	56	0	Seksyen 35 Shah Alam/ Klang, 40470	
+Lena Residence Shah Alam	18289	32989	77	0	0	Seksyen 35 Shah Alam/ Klang, 40470	
 Lepak's Western	34218	60137	2	56	0	No. 3 dan 4 LOT, 3644A, Jalan Besar, Subang Jaya, 40400	+60187790092
 Liminco Sdn Bhd	22670	38781	233	56	0	40, Jalan Titir 33/25, Shah Alam, 40400	+60351222808
 Lindut Kitchen	15075	14871	68	56	0	6 Jalan Jaring 19/37, Shah Alam, 40300	
@@ -10767,7 +10767,7 @@ Reliance Travel Agency Bukit Kemuning	18113	41904	8	56	0	46-G, Jalan Kemuning Pr
 Restaurant Flying Pig 飞天猪	57031	736	2	56	0	72 Jalan SS 15/4D, Subang Jaya, 47500	+60146235867
 Restaurant Hometown Steamboat, Subang	58914	6110	2	56	0	21 Jalan SS 14/2, Subang Jaya, 47500	+60356128138
 Restoran Pantai Permai	61713	47428	2	56	0	48, Jalan Permai 3, Puchong, 47100	+601128242436
-Rumah Ngaji at Shell Sek 18	56314	7100	41	56	0	LOT 305, PERSIARAN JUBLI PERAK, SEKSYEN 18, Subang Jaya, 40200	+60355412180
+Rumah Ngaji at Shell Sek 18	56314	7100	41	0	0	LOT 305, PERSIARAN JUBLI PERAK, SEKSYEN 18, Subang Jaya, 40200	+60355412180
 Rumah Ngaji at Shell Sek 18	3555	23419	41	56	0	LOT 305, PERSIARAN JUBLI PERAK, SEKSYEN 18, Subang Jaya, 40200	+60355412180
 SOG Eyewear	2884	2788	258	56	0	Persiaran Tasik, Shah Alam, 40000	+60128298079
 SP Goodyear Court 10A Residential Page	58481	28654	98	56	0	Goodyear Court 10A, Subang Jaya, 47630	+60380247300
@@ -10782,7 +10782,7 @@ Smz One Auto	10143	7748	150	56	0	59, Jalan Pahat H 15/H, Shah Alam, 40000	+60173
 Soo Moi Acupuncture Naturopathic Centre	15450	55543	391	56	0	THE GAMUDA BIZ SUITES, Jln anggerik, Shah Alam, 40460	+60122096119
 Spinal Muscular Atrophy Malaysia	52423	1198	30	0	0	46 Lorong Kopi 2, Kapar, 42200	+60124824242
 Sumatec Corporation Sdn Bhd	2724	48549	71	56	0	7 Jalan Bukit Kemuning, Shah Alam, 40460	+60351218833
-Sunfuji Truck	11917	43596	61	56	0	29 Jalan Bukit Kemuning, Shah Alam, 40460	+60194291215
+Sunfuji Truck	11917	43596	61	0	0	29 Jalan Bukit Kemuning, Shah Alam, 40460	+60194291215
 Sunshine Consumable Marketing Sunway Pyramid	65115	235	438	56	0	3 Jalan PJS 11/5, Subang Jaya, 47500	+60356118096
 Tabika Kemas Siber	53743	48267	106	56	0	26, Jln Kempas, Subang Jaya, 47100	+60179622802
 Tadika Qalam Kreatif	42342	35599	106	56	0	2 Jalan Pangsun Empat 27/12D, Shah Alam, 40400	+60162367287
@@ -10821,7 +10821,7 @@ A.Z Motor Enterprise	63004	44059	134	55	0	245 Lorong 6, Puchong, 47150	+60182482
 ABC cendol	49152	27206	147	55	0	usj12, Subang Jaya, 41500	+60123214569
 AX1 Smart Home	21936	5993	489	55	0	2, Jalan Ragum 15/17, Shah Alam, 40200	+60355231205
 Academy Aikido Jyuku	18886	52646	317	55	0	9B, Jalan Anggerik Vanilla M 31/M, Shah Alam, 40460	+60124443393
-Accounting Taxation Audit	8123	8428	349	55	0	Lot 7, Ground Floor,  Kompleks KPPMS,  Seksyen 3, Shah Alam, 40000	+60355138000
+Accounting Taxation Audit	8123	8428	349	0	0	Lot 7, Ground Floor,  Kompleks KPPMS,  Seksyen 3, Shah Alam, 40000	+60355138000
 Agro-Tech	5409	54916	45	55	0	45 Jalan Bukit Rimau 2, Shah Alam, 40460	+60102315576
 Ahf Industries Sdn Bhd - i-Tork Malaysia	62356	18628	6	55	0	No. 5, Jalan USJ 1/31, Taman Subang Permai, Subang Jaya, 47500	+60125635108
 Akasia Apartment	15200	32698	6	55	0	99 Speed Mart, 15 Jalan Sungai Damansara B32/B, Shah Alam, 40460	+60163221770
@@ -10830,7 +10830,7 @@ Alif Travel and Tours	44703	58451	8	55	0	No.25-1, 1st Floor, Jalan Putra Mahkota
 Allmax Vision Sdn Bhd	37188	20926	360	55	0	5 Jalan TP 4, Subang Jaya, 47600	+60172685237
 Aluminum & Glass Experts	61684	46314	430	55	0	4 Jalan Permai 4, Puchong, 47100	+601114378837
 AmRare Autos	50216	39679	61	55	0	B-GF-07 & 08 BLOCK B GROUND FLOOR, THE PLACE @ONE CITY, Jalan USJ 25/1C, Subang Jaya, 47650	+60187770660
-Amk Exhaust & Radiator Service	60990	39692	150	55	0	13 Jalan Anggerik 13, Puchong, 47100	+60176531721
+Amk Exhaust & Radiator Service	60990	39692	150	0	0	13 Jalan Anggerik 13, Puchong, 47100	+60176531721
 Anmum Essential	42336	5439	147	55	0	21 Jalan Delima 1/1, Subang Jaya, 40000	+60358851888
 Aquanano MEGA Kota Kemuning	20127	53111	100	55	0	1 Jalan Anggerik Vanilla P 31/P, Shah Alam, 40460	+60196682551
 Astral Taekwondo Academy	50881	35723	317	55	0	85-2, Jalan USJ 21/10, Subang Jaya, 47630	+60123751139
@@ -10846,7 +10846,7 @@ BeXpress Marketing	32949	39376	45	55	0	20, Jalan Anggerik Mokara 31/59, Kota Kem
 Beauty Esthique	54624	21525	23	55	0	5-2 First floor, Jln USJ 9/5P, Subang Jaya, 47620	+60380238978
 BeautyMei	49003	7506	224	55	0	17, Jalan SS 19/6c, Subang Jaya, 47500	+60132929066
 Bilik Seminar : Supermom Club House	31140	3132	72	55	0	23a Jalan Jubli Perak 22/1, Shah Alam, 40300	+60355697886
-Bluetti Malaysia & Singapore	10922	54853	6	55	0	10 Jalan Sungai Burung 32/70, Shah Alam, 40460	+601159934558
+Bluetti Malaysia & Singapore	10922	54853	6	0	0	10 Jalan Sungai Burung 32/70, Shah Alam, 40460	+601159934558
 Borneo Beef Noodles	57838	15428	74	55	0	Restoran NSV, Goodyear Court 2, Jalan USJ 6/1, Subang Jaya, 47610	+60187784328
 Bravos Restaurant	21800	36622	2	55	0	35 Jalan Sepadu C 25/C, Shah Alam, 40400	+60355258046
 BravuraMind	44879	58464	795	55	0	11a, Jalan Putra Mahkota 7/6c, Subang Jaya, 47650	+60194797600
@@ -10881,7 +10881,7 @@ Game Shop Enterprise	2553	23154	684	55	0	13, Ground Floor, Ole Ole Shopping Cent
 Garuda Global Logistics	33154	44954	244	55	0	40, Jalan Teluk Kapas 27/94, Shah Alam, 40400	+60123094035
 Gerai MBSA Seksyen 27	37251	42336	135	55	0	Exit Jalan Selayang 27/27 & Jalan Selayang 27/27, Taman Bunga Negara, 40400 Shah Alam, Selangor	
 Gereja Grace Puchong	64227	57786	145	0	0	Puchong	
-Gervasi Two Auto Services	27278	22997	150	55	0	jalan kebun barat, Shah Alam, 40460	+60193941246
+Gervasi Two Auto Services	27278	22997	150	0	0	jalan kebun barat, Shah Alam, 40460	+60193941246
 Ghans snow wash	8305	45191	404	55	0	Jalan Kaburetor 34/13, Shah Alam, 40470	+60194117701
 Giant Mini Alam Megah	42916	36773	31	55	0	11, Jalan Beranang 27/14a, Shah Alam, 40150	+60377239393
 Gicc family comfort arena	60740	10291	145	55	0	1 Jalan USJ 3A/2, Subang Jaya, 47600	
@@ -10921,7 +10921,7 @@ Meridian Berhad	60654	13250	77	55	0	Jalan Ampang, Subang Jaya, 50450	+6032721028
 Merry Sun SPA Club 普照水療活力會館	53321	19045	23	55	0	26 Jalan USJ 10/1B, Subang Jaya, 47620	+60175050402
 Million Signs	42774	59314	420	55	0	Putra Heights USJ Table Tennis Club, 2 Jalan Putra Mahkota 7/5A, Subang Jaya, 47650	+60196946424
 Mohd Chan Malaysia	51888	18940	44	55	0	5 Jalan USJ 10/1, Subang Jaya, 47620	+60380819495
-Mus Tomyam 2	55978	50672	3	55	0	Jalan Jurutera, Subang Jaya, 47100	+601128602780
+Mus Tomyam 2	55978	50672	3	0	0	Jalan Jurutera, Subang Jaya, 47100	+601128602780
 My Qurban	50403	36604	307	55	0	15 Jalan USJ 21/11, Subang Jaya, 47630	+60194883717
 N_Flair Boutique	3009	787	310	55	0	Canggih, 1 Jalan Majlis, Shah Alam, 40000	+60123035140
 Nano Life Quest	25184	33855	889	55	0	No. 2A, Jalan Sepadu 25/123A, Axis Industrial Park, Shah Alam, 40400	+60355252608
@@ -10935,7 +10935,7 @@ Owl Sport Car Center	63220	2871	61	55	0	9 Jalan SS 13/3A, Subang Jaya, 47500	+60
 Packaging2U MY	63732	39752	692	55	0	43-G, Jln Denai Utama, Puchong, 47100	+60127963886
 Popia.Carbonara.ShahAlam	5523	24254	385	55	0	24/2, Shah Alam, 40200	+60178735997
 Program Wakaf Al-Quran Kasih Ikhlas	10046	21061	30	55	0	1 Jalan Pelabur 23/1, Shah Alam, 40300	+60133102415
-Program Wakaf Al-Quran Kasih Ikhlas	14552	20740	30	55	0	1 Jalan Pelabur 23/1, Shah Alam, 40300	+60133102415
+Program Wakaf Al-Quran Kasih Ikhlas	14552	20740	30	0	0	1 Jalan Pelabur 23/1, Shah Alam, 40300	+60133102415
 Proton Cars	58470	7269	61	55	0	5493 Jalan SS 14/1, Subang Jaya, 47500	+601800888398
 Proton Seksyen 23 Erakars	9204	22113	61	55	0	11, Jalan Pelabur B 23/B, Shah Alam, 40300	+60132893795
 Pusat Tuisyen TCC Karisma Unggul	40891	50475	433	55	0	23, Jalan Bukit Ceding 28/4, Shah Alam, 40400	+60193824243
@@ -11002,7 +11002,7 @@ Arise Automation Sdn Bhd	63265	25329	72	54	0	9, Jalan TS 6/4, Taman Industri Sub
 Aster Bride	18278	18126	412	54	0	5 Jalan Singa J 20/J, Shah Alam, 40300	+60164440544
 AutoShowcase	55614	21397	61	54	0	12 Jalan USJ 9/5T, Subang Jaya, 47620	+60380248009
 Autonics Malaysia	37876	31731	144	54	0	28, Jalan Serendah 26/41, Shah Alam, 40400	+60378057190
-Av Group Event	3305	516	405	54	0	Menara U2, Shah Alam, 40000	+60123732908
+Av Group Event	3305	516	405	0	0	Menara U2, Shah Alam, 40000	+60123732908
 Ayu Seafood	17641	7833	2	54	0	No 8, Medan Selera Seksyen, 15B, Jalan Soket 15/20, Shah Alam, 40200	+60162424214
 Azam Proton	2508	138	61	54	0	Lot G-33 Ground Floor Proton IDCC, Shah Alam, 40200	+60186660903
 BEST Express Petaling Utama - TRTPU Station	64995	4184	244	54	0	7 Jalan SS 13/3C, Subang Jaya, 47500	+60177133760
@@ -11042,7 +11042,7 @@ Gulai Salai De Hilir- RASMI	11184	50736	16	54	0	Lot 3285, Pesiaran Delima, Kg Pa
 HL Printing	60609	55456	222	54	0	Jalan Prima Utama 5/6, Puchong, 47100	+60107827061
 Halo Telco Shah Alam Centre	3356	2020	156	54	0	Lot 01-177B Tingkat Bawah, Kompleks PKNS Shah Alam, 40000	+60169980008
 Hedge Hedge Unisex Hair Salon	47291	31447	224	54	0	9 Jalan USJ 16/2F, Subang Jaya, 47630	+60380248579
-Hil Industries Berhad	3680	47209	135	54	0	Jalan Bukit Kemuning, Shah Alam, 40460	+60351225625
+Hil Industries Berhad	3680	47209	135	0	0	Jalan Bukit Kemuning, Shah Alam, 40460	+60351225625
 Homestay Selesa Seksyen 19 Shah Alam	16378	16827	70	54	0	11 Jalan Relung 19/44, Shah Alam, 40300	+60193861919
 Imes System Sdn Bhd	63555	26116	233	54	0	72 Jalan TS 6/4, Subang Jaya, 47600	+60356314577
 Iz Beauty Centre	3424	23052	224	54	0	No. 43, Tingkat 1, Jalan Pinang B 18/B, Seksyen 18, Selangor, Shah Alam, 40000	+60176793713
@@ -11118,7 +11118,7 @@ SK Magic Cyberjaya	19478	38298	12	54	0	Jalan Tamborin 33/23, Shah Alam, 40400
 SME Malaysia	55341	21296	146	54	0	5 Jalan USJ 9/5Q, Subang Jaya, 47620	
 Sajian Aneka Rasa	17408	53016	2	54	0	22 Jalan Anggerik Vanilla AB 31/AB, Shah Alam, 40460	+60163338989
 Satay Berkat Puchong	56086	59573	147	54	0	Jalan Aman, Kampung Seri Aman,47100, Jalan Berkat, Puchong, 47150	+601111220987
-Sejadah Mecca Series Ade Azhar	3504	614	239	54	0	1 Jalan Pelabur B 23/B, Shah Alam, 40300	+601155571697
+Sejadah Mecca Series Ade Azhar	3504	614	239	0	0	1 Jalan Pelabur B 23/B, Shah Alam, 40300	+601155571697
 Si Bijak (Prima)	63152	55044	106	54	0	2, Jalan Prima 2/7, Puchong, 47100	+60123848088
 Sports Toto Malaysia Sdn. Bhd.	47001	6856	135	54	0	Jalan SS 19/6, Subang Jaya, 47500	+60356280264
 Surau Al Solihin Desa Idaman	63311	58319	36	0	0	Puchong, 47510	+601128271238
@@ -11151,14 +11151,14 @@ drhajar.charlie	15297	19399	35	54	0	39 Jalan Nelayan 19/A, Shah Alam, 40300	+601
 surau al-kauthar SMK Alam Megah 2	36391	51091	36	0	0	Shah Alam	
 九客瓦煲	19899	53389	11	54	0	1 Jalan Anggerik Vanilla N 31/N, Shah Alam, 40460	+60136296926
 民生鸭饭公司	47434	31746	2	54	0	1 Jalan USJ 16/2G, Subang Jaya, 47630	+60167045331
-10 Fingers - Pusat Urut & Refleksologi	42717	57685	172	53	0	Tingkat 1 (F27-28) Giant Putra Heights, Subang Jaya, 47650	+60108449407
+10 Fingers - Pusat Urut & Refleksologi	42717	57685	172	0	0	Tingkat 1 (F27-28) Giant Putra Heights, Subang Jaya, 47650	+60108449407
 4FLEX Performance Sharin	36511	33449	189	53	0	25 Jalan Serendah 26/40, Shah Alam, 40400	+60182563597
 88 Vaporhub	27778	23195	286	53	0	7, Jalan TP 7/1, Subang Jaya, 40400	+60182080907
 AC Parts Supplies	32488	4461	61	53	0	Jalan Tbp 1, Shah Alam, 47500	+60149888381
 AD Hoist Sdn Bhd	22806	47154	419	53	0	No.13, Jalan Karburetor 34/25, Seksyen 34, Mukim Klang, Shah Alam, 40470	+60351313553
 AF Logistic	34383	4437	244	53	0	18, Jalan Nilam 1/8, Subang Jaya, 40400	+60356355417
 ALAM Idaman Homestay	9779	30887	70	53	0	22 Jalan Bakti Tiga 25/15C, Shah Alam, 40400	+60126707657
-ALAM Idaman Homestay	25833	25451	70	53	0	22 Jalan Bakti Tiga 25/15C, Shah Alam, 40400	+60126707657
+ALAM Idaman Homestay	25833	25451	70	0	0	22 Jalan Bakti Tiga 25/15C, Shah Alam, 40400	+60126707657
 AW Formwork Products	63994	25245	441	53	0	36, Jalan TS 6/5, Subang Jaya, 47500	+60192223802
 Abah Printing	17077	41878	222	53	0	No. 8-1 Jalan Kemuning Prima E33/E, Shah Alam, 40400	+60355252769
 Achieve Coatings And Services Sdn Bhd	22283	39086	733	53	0	23 Jalan Salung 33/26, Shah Alam, 40400	+60123822981
@@ -11355,7 +11355,7 @@ Ameen's Skateshop	58373	19881	6	52	0	No. 13, Bazaar USJ 7, Subang Jaya, 47610	+6
 BBTA Shah Alam Fitness Centre	9466	8135	49	52	0	32 Jalan Pahat G15/G, Shah Alam, 40000	+60128949438
 Bekam Station	10046	14723	281	52	0	12, Jalan Gembala Empat 19/9d, Shah Alam, 40300	+60193321405
 Bezza Bodykit Garage Shah Alam	12322	16020	189	52	0	35 Jalan Pelabur B 23/B, Shah Alam, 40300	+60133033213
-Bezza Bodykit Garage Shah Alam	9415	21568	189	52	0	35 Jalan Pelabur B 23/B, Shah Alam, 40300	+60133033213
+Bezza Bodykit Garage Shah Alam	9415	21568	189	0	0	35 Jalan Pelabur B 23/B, Shah Alam, 40300	+60133033213
 Bidara Lab Shah Alam	4101	2122	23	52	0	Lot 01-167A, Tgkt 1, Kompleks Pkns Shah Alam, 40000	+60122653582
 Big AL Auto Garage	62970	26826	150	52	0	35, 31, Jalan TS 6/2, Subang Jaya, 47500	+60176107390
 Blindspot Studios Sdn Bhd	7810	3101	453	52	0	B-1-6, Vista Alam, Jalan Ikhtisas 14/1, Seksyen 14, Shah Alam, 40000	+60355245802
@@ -11375,7 +11375,7 @@ Cosmos Bridal Beauty	17425	33523	412	52	0	No. 5A, Jalan Teraju 25/67, Shah Alam,
 D' Anjung KUALA	49738	63592	409	52	0	52a Jalan Kuala Sungai Baru, Subang Jaya, 47650	+60133334936
 Dapur AriZam Shah Alam	9972	56409	16	52	0	42G Jalan Sungai Burung Y32/Y, Shah Alam, 40460	+60179283191
 De Ocean Seafood	56314	2117	95	52	0	14 Jalan SS 14, Subang Jaya, 47500	+60162572747
-De Ocean Seafood	61588	1603	95	52	0	14 Jalan SS 14, Subang Jaya, 47500	+60162572747
+De Ocean Seafood	61588	1603	95	0	0	14 Jalan SS 14, Subang Jaya, 47500	+60162572747
 Deanz Empire Collection	2600	22428	488	52	0	26A, Jalan Pinang D 18/D, Shah Alam, 40200	+601117854515
 Detik Ideal Sdn Bhd	8476	7674	426	52	0	Jalan Pahat H 15/H, Shah Alam, 40100	+60361514886
 Dewan 3S, Kolej Cemara	944	20323	72	0	0	Shah Alam	
@@ -11500,7 +11500,7 @@ ZMK and Associates	55939	21165	45	52	0	No.6, 5, Jalan USJ 9/5t, Subang Jaya, 476
 myNEWS	14950	55194	31	52	0	LOT G-23, GROUND FLOOR, GAMUDA WALK, 45, JALAN ANGGERIK VANILLA, KOTA KEMUNING, Shah Alam, 40460	+60351319075
 redONE Kiosk Vista Alam	8038	2721	156	52	0	Vista Alam Serviced Apartment, 1, Jalan Ikhtisas, Shah Alam, 40000	+60126960339
 ซ้งเป็ดพะโล้ Zong Ped Palow	64665	2512	3	52	0	26 Jalan PJS 11/8, Subang Jaya, 47500	+60192488414
-民生鸭饭公司	49578	20255	2	52	0	1 Jalan USJ 16/2G, Subang Jaya, 47630	+60167045331
+民生鸭饭公司	49578	20255	2	0	0	1 Jalan USJ 16/2G, Subang Jaya, 47630	+60167045331
 27 North Homestay	13067	63497	70	51	0	27, Jalan Anggerik Tainia 31/114, Shah Alam, 40460	+601155539235
 365 Ventures	26959	32073	380	51	0	C-1-1, Blok C, Jalan Tajung Keramat 26/35, Section 26, Shah Alam, 40400	+60196002553
 3D Innovation	61178	20637	26	51	0	Lot 768, Sublot A-10, Jalan Subang 4, Off Persiaran Subang, Sungai Penaga Industri Park, Selangor, Subang Jaya, 47500	+60356317363
@@ -11611,7 +11611,7 @@ Wrf Printshop	44890	59423	222	51	0	No. 12A-G, Jalan Putra Mahkota 7/6a, Subang J
 Yit Mun Enterprise Sdn Bhd	61593	21404	505	51	0	Lot 774, SL/B4, Jalan Subang 4, Subang Jaya, 47610	+60182071232
 Zip Pest Solutions Sdn Bhd	17203	52002	464	51	0	no.14, 3, Jalan Anggerik Vanilla R 31/R, Shah Alam, 40460	+60162831987
 爱心茶室	53674	41	2	51	0	4 Jalan SS 19/6C, Subang Jaya, 47500	+601119249369
-爱心茶室	49407	7728	2	51	0	4 Jalan SS 19/6C, Subang Jaya, 47500	+601119249369
+爱心茶室	49407	7728	2	0	0	4 Jalan SS 19/6C, Subang Jaya, 47500	+601119249369
 7autospa 中文版	16822	52739	318	50	0	2 Jalan Anggerik Vanilla Q 31/Q, Shah Alam, 40460	+60102403853
 Aivee	29212	42282	143	50	0	21 Jalan Pikolo 33/14, Shah Alam, 40400	+60148015514
 Al Mathani Center	18346	18193	287	50	0	No 5, 2, Jalan Singa J 20/J, Shah Alam, 40300	+60139381296
@@ -11661,7 +11661,7 @@ Kindai Aircond Sales and Services	15769	28499	241	50	0	9A, Jalan Gigih 25/41, Sh
 Klozet Kuala Lumpur	48713	39807	135	50	0	A-01-02, Jalan USJ 25/1F, Garden Shoppe One City, Subang Jaya, 47650	+60380810049
 Kong Chin Auto Services	56035	23455	150	50	0	54, Jalan USJ 8/2a, Subang Jaya, 47610	+60356387723
 Kunyang Dessert	42848	61189	147	50	0	2 Jalan Putra Mahkota 7/2B, Subang Jaya, 47650	+60194204601
-Kunyang Dessert	45221	59321	147	50	0	2 Jalan Putra Mahkota 7/2B, Subang Jaya, 47650	+60194204601
+Kunyang Dessert	45221	59321	147	0	0	2 Jalan Putra Mahkota 7/2B, Subang Jaya, 47650	+60194204601
 Lao Dong Fang Reflexology 老东方老字号正规推拿 (Kota Kemuning)	15171	52149	508	50	0	44, Jalan Anggerik Vanilla Ad 31/Ad, Shah Alam, 40460	+601111666600
 Laundry 15	8801	7814	100	50	0	No. 11G Block, 6, Jalan Pahat J 15/J, Shah Alam, 40100	+60149214636
 Legacy Motorsports	64734	46498	268	50	0	F9-0, 8, Jalan Permai 2/12, Puchong, 47100	+60182535485

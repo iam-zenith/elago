@@ -153,7 +153,7 @@ Rumahku HomeStay	64045	6148	1	80	1	2 Jalan Permai Jaya, Lumut, 32200	+6016535353
 Teluk Gedung	8373	3918	22	80	0	A186, Kampung Teluk Muroh, Lumut, 32200	
 Warung Ibu Jalan Teluk Batik	49697	4892	2	80	1	Lumut, 32200	+60194493470
 兴洋山茶室	15690	1585	10	80	1	12, Tingkat Seri Pangkor 2, Taman Seri Pangkor Pulau Pangkor, Lumut, 32300	+60125080823
-茹意海鲜餐馆	14774	2185	2	80	1	279A,JALAN PASIR BOGAK,32300 PANGKOR,PERAK, Lumut	+60125544701
+茹意海鲜餐馆	14774	2185	2	80	0	279A,JALAN PASIR BOGAK,32300 PANGKOR,PERAK, Lumut	+60125544701
 Pangkor My Homestay	12168	2568	70	79	1	NO 21 JALAN PANGKOR MUTIARA 2 TAMAN PANGKOR MUTIARA, Lumut, 32300	+60125629894
 Perpustakaan Desa Kampung Padang Tembak	59477	5405	137	79	1	Jalan Teluk Muroh, Lumut, 32200	
 Pulau Pangkor	15115	3157	22	79	1	56a Jalan Desa Pangkor 1, Lumut, 32300	+6052559962
@@ -197,7 +197,7 @@ SP Duty Free	15558	2313	185	77	0	No 7, Jalan Pangkor, Taman Mutiara 1, 32300
 Santai Mawar Merah	49692	5302	74	77	0	15b Jalan Teluk Batik, Lumut, 32200	+601161595735
 Sekolah Kebangsaan Tldm 1 , Lumut	48463	979	102	77	1	Lumut	
 Skp Tldm 1	52360	764	40	77	0	Blok A35 RKTLDM LUMUT...PERAK	
-Skp Tldm 1	48383	3239	40	77	0	Blok A35 RKTLDM LUMUT...PERAK	
+Skp Tldm 1	48383	3239	40	0	0	Blok A35 RKTLDM LUMUT...PERAK	
 The Island Shop	21088	1633	25	77	0	Jln Besar, Pangkor, 32300	
 Tri Cafe	47200	18501	28	77	0	A188, Lumut, 32200	+60125596069
 成亿迷你市场 SNA Mini Market	21179	1841	31	77	0	Jalan Besar, Pangkor, 32300	
@@ -227,7 +227,7 @@ Perpustakaan Pekan Pangkor.	14853	2169	137	71	1	Lumut
 Rumah Peranginan Persekutuan Pangkor	4983	901	0	71	1	Lot 225, Persiaran Alam Impian, Lumut, 32300	+6056851005
 kopitopedia.my	56410	5175	6	71	0	Jalan Teluk Batik, Lumut	+601112322314
 琻铜阁 Jin Tong Ge	20781	2010	257	71	1	NO114,JALAN BELAKANG, Lumut, 32300	+60164695952
-茹意海鲜餐馆	19023	2700	95	71	1	279A JALAN PASIR BOGAK,32300,PANGKOR,PERAK, Lumut	+60125544701
+茹意海鲜餐馆	19023	2700	95	0	0	279A JALAN PASIR BOGAK,32300,PANGKOR,PERAK, Lumut	+60125544701
 Ayn Marine Services	44202	2878	309	69	0	No D2, Jalan Marina Avanue, Marina Island, Lumut, 32200	+601162001307
 Siti Sarah Homestay	49032	3187	78	69	0	Teluk Muroh Villa, Lot 8730, Jalan Teluk Muroh, Perak, Lumut, 32100	+60164213565
 Burger Bro Ariel	19928	2299	32	68	0	Jalan Pasir Bogak (Berhadapan Pejabat Pos Pulau Pangkor), Lumut, 32300	+60174274650
@@ -246,7 +246,7 @@ Pulau Pangkor Lot 10 Seri Ilham	15542	2447	1	65	0	10 Jalan RPA Pangkor 1, Lumut,
 Pangkor Seafood 邦咯海鲜	19041	2359	95	64	0	41 Jalan Desa Pangkor 2, Lumut, 32300	+60172128033
 Vale Eco Center ( Teluk Batik, Lumut, Perak )	47758	20098	285	64	0	Jalan Telok Muroh, Lumut, 32200	+60122842881
 Vale in Malaysia	44071	18834	704	64	0	Jalan Semarak Api, Teluk Rubiah, Lumut, 32040	
-Vale in Malaysia	47650	20119	704	64	0	Jalan Semarak Api, Teluk Rubiah, Lumut, 32040	
+Vale in Malaysia	47650	20119	704	0	0	Jalan Semarak Api, Teluk Rubiah, Lumut, 32040	
 大益茶taetea(好茶自有大益)	0	0	242	0	0	10 Persiaran Damansara Endah, Kuala Lumpur, 50490	+60362637542
 CT Homestay/Busu Residence	58857	5132	1	63	0	Jalan Teluk Muroh, 32200 Lumut, Perak, Malaysia	+60195516697
 Pangkor Homestay Lim	10615	3814	70	63	0	183, Jalan Pasir Bogak, Lumut, 32300	+60165556303
@@ -259,10 +259,10 @@ Coway Pulau Pangkor	21310	1418	12	61	0	Azza Amran Pulau Pangkor Service Centre, 
 888 美食中心	15359	1867	28	60	0	no 2 sungai pinang kecil, Lumut, 32300	+601137818807
 Go Boating MY	40982	1949	71	60	0	JETTY COMPLEX, MARINA ISLAND, KM1, TELUK MUROH, Lumut, 32200	+601113358918
 Arena Kg Masjid, Pangkor	19905	3683	232	58	0	Lorong Kampung Masjid 1, Lumut, 32300	
-Coway Lumut	60404	0	12	58	0	Kompleks Mutiara Armada, Ground Floor, Jalan Nakhoda, Pengkalan TLDM, 32100, Lumut, Perak	+601112471267
+Coway Lumut	60404	0	12	0	0	Kompleks Mutiara Armada, Ground Floor, Jalan Nakhoda, Pengkalan TLDM, 32100, Lumut, Perak	+601112471267
 Coway Lumut - Agent CikNa	61036	5787	12	0	0	Coway Lumut @ CikNa, No. 11, 12, 13, 14, 15 (Grd Flr, 2, Jalan Lumut Mewah 2/1, Taman Lumut Mewah, 32200 Lumut, Perak	+60172698414
 Monster Lot 10 Pangkor	7873	1217	17	58	0	Lot 10, Block B, Lorong Alam Impian, Lumut, 32300	+60193466613
-新生发茶室(邦咯岛 吉零丸)	24268	14671	10	58	0	NO.59 SUNGAI PINANG KECIL 32300 PANGKOR PERAK., Lumut	+60174938835
+新生发茶室(邦咯岛 吉零丸)	24268	14671	10	0	0	NO.59 SUNGAI PINANG KECIL 32300 PANGKOR PERAK., Lumut	+60174938835
 Agrobank Pangkor	21037	1863	178	57	0	9, Jalan Besar, Lumut, 32300	+6056851051
 Masjid Pangkor	44737	12201	243	0	0	Pulau Pangkor, Lumut	
 Prime Kitchen	15359	2902	2	56	0	31 Jalan Desa Pangkor 2, Lumut, 32300	+60125147603
@@ -276,7 +276,7 @@ O and G Telecommunication Enterprise	18676	1938	53	55	0	NO：6，LRG ONG SOON KI
 Pakej Snorkeling Pulau Pangkor	6547	2163	59	55	0	Jalan Pasir Bogak Pulau Pangkor, Lumut, 32300	+60174560772
 Warisan SATE OPAH	58857	5132	2	55	0	No 6, Gerai Jalan Teluk Muroh (KAFE) Lumut, 32200	+60182315433
 Coway Pulau Pangkor	12248	2163	135	54	0	No. 122, Taman Pangkor Mutiara, Jalan Pasir Bogak, 32300 Perak, Lumut	+60183889941
-Grand'e De Villa Homestay - Marina Island	42524	8532	243	54	0	No.95, Jalan Marina Villa 1, Marina Island, Lumut, 32200	+60165430511
+Grand'e De Villa Homestay - Marina Island	42524	8532	243	0	0	No.95, Jalan Marina Villa 1, Marina Island, Lumut, 32200	+60165430511
 Pakej Pulau Pangkor Murah	14887	2803	8	54	0	Ground Floor Taman Desa Pangkor, Lumut, 32300	+60189565607
 Apom Lenggang Lumut	50824	4035	135	53	0	30 Jalan Batik Puteri 2, Lumut, 32200	+60132328214
 Coway Pangkor - Nurul Asyiqin Home Consultant	21321	1056	12	0	0	45B Kampung, Sungai Pinang Kecil, 32300 Pangkor Island, Perak, Lumut	+60172797175

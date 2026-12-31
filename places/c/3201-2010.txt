@@ -20,7 +20,7 @@ Suke2 by Ko Cafe	58242	12753	28	97	0	Lorong Haji Wardi, Ijok, 45000	+60179429943
 Ice Mango Bukit Hijau	37421	65160	28	96	1	simpang syz 2, Jalan Rizab Zazuli, Jeram, 45800	+60133292916
 Klinik Aisyah Ijok	54943	17606	88	96	1	Jalan Ijok Ke Batang Berjuntai, 45600	+60332750489
 Klinik Desa Kg Bukit Cherakah	20286	48942	295	96	1	Jln Rizab Masjid, Jeram, 45800	+60332640014
-Nirvana Memorial Park - Ijok 富贵山荘(依约)西湖桃源	53430	18801	307	96	1	Jalan Tungsten, Bestari Jaya, 48020	+60333858880
+Nirvana Memorial Park - Ijok 富贵山荘(依约)西湖桃源	53430	18801	307	0	0	Jalan Tungsten, Bestari Jaya, 48020	+60333858880
 Restoran Aman Ijok	60819	19518	2	96	1	No 23, Jalan IP, Pusat Niaga Ijok Permai, 45600	+60124181812
 Bukit Hijau MedicSpa	24741	54688	281	95	1	Jeram, 45800	+60199390873
 Cheng Sun Urban Farm	58088	17817	450	95	1	4849, Jalan Sg Buloh, Ijok, 45600	+60332791895
@@ -62,8 +62,8 @@ Ke Ke Seafood Restaurant	58549	15948	95	88	1	308, Jln Kuala Selangor, Ijok, 4560
 Klinik Ambrosia Care	61445	20060	88	88	1	No 2G, Jalan Ijok Permai 1 Pusat Niaga Ijok Permai, 45600	+601121205506
 Klinik Mediviron Ijok	58618	10865	34	88	1	No 21-G, Jalan Industri Bukit Badong 1 Taman Industri, Jalan Bukit Badong, Ijok, 45620	+60332792461
 Masjid Darul Ibadah Ijok	64574	17815	36	88	1	Kampung Harmoni, Ijok	
-新家乡美味叫化鸡 - 依约ijok	60319	23083	11	88	1	2A Jalan Harmoni, Ijok, 45600	+60193173687
-新家乡美味叫化鸡 - 依约ijok	59909	19273	11	88	1	2A Jalan Harmoni, Ijok, 45600	+60193173687
+新家乡美味叫化鸡 - 依约ijok	60319	23083	11	88	0	2A Jalan Harmoni, Ijok, 45600	+60193173687
+新家乡美味叫化鸡 - 依约ijok	59909	19273	11	0	0	2A Jalan Harmoni, Ijok, 45600	+60193173687
 Forida Seafood	63880	21307	95	87	1	Jln Kuala Selangor, Ijok, 45600	+60173386133
 Algontory Stable	22266	64671	677	86	1	jalan balai raya, Jeram, 45800	+60176200661
 Bengkel KAYU kecik CREATION	53799	77	422	86	0	Lot 313, Jalan Haji, Jln Abdullah Mukri, Ijok, 45000	+60173193454
@@ -76,14 +76,14 @@ Restoran Bulan Kambing Bakar & Western	47860	19288	2	86	1	Lot 432, Batu 8, Jalan
 CK Scaffolding Hardware Trading Sdn Bhd (Ijok)	64113	23562	6	85	0	Lot 337, Jalan Harmoni 3, Kg. Harmoni Ijok, Bestari Jaya, Ijok Kuala Selangor, 45600	+60163315119
 Masjid Darussalam	3942	49586	36	85	0	Kg Bukit Kuching,Jalan, Jeram, 45800	+60192691989
 Perpustakaan Desa Kampung Bukit Badong	57992	821	137	85	1	Ijok	
-Satey Rock	4284	45571	74	85	1	jalan cenderawasih kg bukit kuching, Jeram, 45800	+60173341969
-Satey Rock	10035	49493	74	85	1	jalan cenderawasih kg bukit kuching, Jeram, 45800	+60173341969
+Satey Rock	4284	45571	74	85	0	jalan cenderawasih kg bukit kuching, Jeram, 45800	+60173341969
+Satey Rock	10035	49493	74	0	0	jalan cenderawasih kg bukit kuching, Jeram, 45800	+60173341969
 Surau Al-Ubudiah	55187	9058	36	85	0	Lot 608 2B, Ijok, 45000	
 Ezo Tyre Sdn. Bhd.	58692	12158	104	84	1	NO 9-G, JALAN INDUSTRI BUKIT BADONG 1, TAMAN INDUSTRI BUKIT BADONG, Ijok, 45620	+60163736565
 KFC	12054	24620	32	84	1		
 Kampung bukit hijau, Jeram	21100	54522	64	84	0	Jeram	+60173146195
-Kuala Selangor Cabin Camp	23932	55168	89	84	1	Lot 4021,Jalan Rizab Zazuli,Kampung Bukit Hijau, Jeram, 45800	+60194814845
-Kuala Selangor Cabin Camp	37517	65014	89	84	1	Lot 4021,Jalan Rizab Zazuli,Kampung Bukit Hijau, Jeram, 45800	+60194814845
+Kuala Selangor Cabin Camp	23932	55168	89	84	0	Lot 4021,Jalan Rizab Zazuli,Kampung Bukit Hijau, Jeram, 45800	+60194814845
+Kuala Selangor Cabin Camp	37517	65014	89	0	0	Lot 4021,Jalan Rizab Zazuli,Kampung Bukit Hijau, Jeram, 45800	+60194814845
 Rumah Rehat Omah Liren Sg Besar	32164	34972	80	84	1		+60122064505
 Wee Kee Restaurant Ijok	56405	17404	11	84	0	Jalan Kuala Selangor, Ijok	
 Amir Bistro	16878	50031	16	83	1	Lot 3744, Jalan Rizab Zazuli, Jeram, 45600	+60173930302
@@ -167,7 +167,7 @@ Nusantara Pizza HQ	21692	49991	2	74	1	Lot 36938A, Jln Rizab Masjid, Jeram, 45800
 Aktif Unggul Sdn Bhd	54141	18480	227	73	0	8 Jalan Ijok Utama 1, 45600	
 Big Pharmacy	57013	14940	181	73	0	25 Jalan Kepong, Batu, 52000	+60129923325
 BondaCoffee	37677	20855	10	73	1	Lot 352, Batu 7, Jln Kuala Selangor, Ijok, 45600	+60172648853
-Kampung Bukit Cherakah.jeram.kuala Selangor	8447	49047	64	73	0	Kampung Bukit Cheraka, Jeram, 45800	
+Kampung Bukit Cherakah.jeram.kuala Selangor	8447	49047	64	0	0	Kampung Bukit Cheraka, Jeram, 45800	
 Kedai Runcit A & N	37353	65140	13	73	0	Kedai Runcit A&N, Jalan Rizab Zazuli, Jeram, 45800	
 Lim & Lim Hardware Sdn Bhd	58532	21752	505	73	1	1 Jalan Harmoni, Ijok, 45600	+60332791919
 Wing Sing Metal Works Sdn Bhd	58862	14519	135	73	0	No.1, Jalan Industri Bukit Badong 3, Taman Industri Bukit Badong, Ijok	+60162279322
@@ -200,7 +200,7 @@ Warung Wak Ipin Bukit Hijau	32967	54839	2	70	0	302 A, Jalan Merbau, Kampung Buki
 Kabinet dapur Dan perabut kayu	17112	46399	86	69	0	No 2, Lot 3646 Jalan Rizab Tomi, Kampung Bukit Cherakah, Jeram, 45800	+601131344726
 Masjid Nurul Iman, Kampung Bukit Cerakah, Mukim Jeram.	15132	49294	90	69	0	Jeram	
 Nippon Paint Malaysia	55887	13841	135	69	0	Lot 438, Batu 8, Ijok, Batang Berjuntai, 45620	+60332791663
-Nippon Paint Malaysia	57099	520	135	69	0	Lot 438, Batu 8, Ijok, Batang Berjuntai, 45620	+60332791663
+Nippon Paint Malaysia	57099	520	135	0	0	Lot 438, Batu 8, Ijok, Batang Berjuntai, 45620	+60332791663
 Angala Paremeswari Amman Temple	43008	63360	264	68	0		
 Laksa Utara Sri Petaling	49203	10415	74	68	0	jalan Radin, bandar baru Sri Petaling \n, Ijok	+60123448064
 MZ Corner	13732	48720	2	68	0	Jalan Rizab Haji Omar, Jeram, 45800	+60192734886
@@ -275,7 +275,7 @@ Qhaleef Homestay Kuala Selangor	22727	55458	70	54	0	Lot 4026, Jalan Rizab Zazuli
 Sri Tomyam	57320	1178	2	54	0	Masjid, KS 67, Jalan Bukit Badong, Ijok, 45000	+60183568728
 CRD Synergy	59135	10748	72	53	0	30, Jalan Industri Bukit Badong 3, Ijok, 45000	+601121022012
 H Z	21492	53656	150	53	0	Lot 4262, Jalan Rizab Zazuli, Kampung Bukit Hijau, Jeram	+601121366414
-H Z	37517	65014	150	53	0	Lot 4262, Jalan Rizab Zazuli, Kampung Bukit Hijau, Jeram	+601121366414
+H Z	37517	65014	150	0	0	Lot 4262, Jalan Rizab Zazuli, Kampung Bukit Hijau, Jeram	+601121366414
 Homestay DTCT	53668	16509	70	53	0	28 Jalan Sejati 9, Taman Sejati, Bestari Jaya, Ijok, 45600	+60172366442
 ISITO Technology Sdn bhd	58897	9320	124	53	0	Pt1693, Ijok	+33332793279
 Miacat spa & hotel	57173	14687	1	53	0	17 Jalan Sejati 2, Ijok, 45600	+60135845824

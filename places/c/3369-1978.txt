@@ -152,7 +152,7 @@ JS Auto Parts	36016	63135	87	89	1	Sulaman Sentral, Lot A7, Block A, DBKK No. A-0
 Kolej Mabul Cluster B UiTM Sabah	19200	57036	80	89	1	UiTM, Kota Kinabalu	
 Ocean Villa & Suites Karambunai	38593	62248	1	89	1	Off Jalan Sepangar Bay Locked Bag,100, Kota Kinabalu, 88993	+60168329302
 Pangkalan Tentera Laut DiRaja Malaysia NAVY, Sepanggar	6644	39143	132	89	1	jalan sepangar, Kota Kinabalu	
-Pasti Al-Khalifah KIDS	63163	42004	106	89	1	TMN PUTERA PERDANA,TELIPOK, Tuaran, 88450	+60143989295
+Pasti Al-Khalifah KIDS	63163	42004	106	0	0	TMN PUTERA PERDANA,TELIPOK, Tuaran, 88450	+60143989295
 Politeknik Kota Kinabalu	43315	32751	56	89	0	Jalan Politeknik, Kota Kinabalu, 88450	+6088499980
 Polytechnic Commercial Centre	40834	34857	72	89	1	8, Jln Politeknik, Kota Kinabalu, 89200	+60178932103
 Restoran Juara Nasi Ayam	35515	62953	16	89	1	Lot 12 & 13 Blok B, Jln Sepangar, Kota Kinabalu, 88450	+6088433653
@@ -168,7 +168,7 @@ Grand Merdeka BattleGrounds Dojo	58936	60611	277	88	1	Bandar Sierra Bvd., Telipo
 Kg sabang baru Numbak	17271	62371	64	88	0	Kg Numbak Kk, Kota Kinabalu	+60143533645
 Kg unggun Lorong5	33553	61779	64	88	0	Jln Kampung Unggun, Kota Kinabalu, 88400	
 Klinik Medik Prima	33899	63978	34	88	1	1 Lorong Kuala Menggatal 10, Kota Kinabalu, 88450	+6088412254
-Kpoc Kebabangan Petroleum Operation Company Sdn Bhd	35031	62590	124	88	1	1 Lorong Sulaman Sentral 1, Kota Kinabalu, 88600	
+Kpoc Kebabangan Petroleum Operation Company Sdn Bhd	35031	62590	124	88	0	1 Lorong Sulaman Sentral 1, Kota Kinabalu, 88600	
 Lun Tau De'Tetel	37705	61538	385	88	0	10 Jalan Penampang, 89500	+60142812274
 Nuluh Lapai Jungle Trails	39907	19283	103	88	1	Jalan Sulaman, Tuaran, 89200	
 Pusat Terapi As-Syahadah	60182	37742	281	88	1	University Utama Square Telipok, Kota Kinabalu, 88450	+60193984345
@@ -246,7 +246,7 @@ Kg Lapasan Telipok	44299	22275	64	83	0	kg.lapasan, Tuaran
 Klinik 1 Malaysia	35532	61722	34	83	0	Exit Lorong Utama Indah Permai B, Taman Indah Permai, Kota Kinabalu, 88400	
 Nippon Paint Sabah	61644	31777	135	83	1	Nippon Paint (Sabah) Sdn. Bhd Lot 9, Commercial Zone 2, Jalan 2 KKIP Timur, KKIP, Kota Kinabalu, 88460	+6088498338
 Pugun Azrone	38547	56381	131	83	0	Taman Bukit Sepanggar, Kota Kinabalu, 88450	
-Pusat Islam Politeknik Kota Kinabalu Sabah	47064	31626	56	83	1	Politeknik Kota Kinabalu, JALAN POLITEKNIK, 89200 Kota Kinabalu, Sabah, 88450	
+Pusat Islam Politeknik Kota Kinabalu Sabah	47064	31626	56	83	0	Politeknik Kota Kinabalu, JALAN POLITEKNIK, 89200 Kota Kinabalu, Sabah, 88450	
 Restoran Afiya Maju	60620	37588	60	83	0	University Utama Square, 1, Lor Utama, Kota Kinabalu, 71900	
 Rose Villa	35629	64427	1	83	0	10 Lorong Kuala Menggatal 7, Kota Kinabalu, 88450	
 SK Malawa, Sepanggar	39378	46461	50	83	1	Kota Kinabalu	
@@ -263,7 +263,7 @@ Len Ong Sdn Bhd	58800	57622	316	82	1	Unit 25, Lot 53, Lorong Bizhub, Bandar Sier
 Nexus Karambunai Golf Club	2565	21355	1	82	0	Off Jalan Sepanggar Bay, Kota Kinabalu	
 Nexus Noble House贵宾楼	2679	20901	329	82	0	Jalan Sepangar, Kota Kinabalu, 88400	
 Perpustakaan Tun Abdul Razak UiTM Cawangan Sabah	25219	58610	137	82	1	Beg Berkunci 71, 88997, Jalan University, Kota Kinabalu, 88400	+6088513604
-Pusat Islam Politeknik Kota Kinabalu Sabah	42905	32382	56	82	1	Politeknik Kota Kinabalu, JALAN POLITEKNIK, 89200 Kota Kinabalu, Sabah, 88450	
+Pusat Islam Politeknik Kota Kinabalu Sabah	42905	32382	56	0	0	Politeknik Kota Kinabalu, JALAN POLITEKNIK, 89200 Kota Kinabalu, Sabah, 88450	
 Restaurant Sofa	61138	37968	16	82	1	Jln Kayu Madang, Kota Kinabalu, 89200	+6088408179
 Sepanggar Bay Power Plant Corp	46848	37114	346	82	0	Lorong 1D KKIP Selatan, Kota Kinabalu, 88460	
 Taman Putera Jaya, Telipok, Tuaran	61662	45497	64	82	0	Taman Putera Jaya, Telipok, Tuaran, Kota Kinabalu, 88450	
@@ -305,7 +305,7 @@ TS Shipping and Forwarding	49317	36584	244	80	1	Lot 20, Jalan 1g Kkip Selatan, K
 Village Vege's Mart	60404	37369	116	80	1	Kota Kinabalu, 89200	+60128989240
 双琳自助火锅	37387	36323	11	80	1	1 Lorong Pusat Komersil Salut, Kota Kinabalu, 88600	+60128415735
 Brikform	52741	40754	72	79	0	Lot 8, 8 Lorong Ridgeview 3, Kota Kinabalu, 88450	
-Brikform	59414	39270	72	79	0	Lot 8, 8 Lorong Ridgeview 3, Kota Kinabalu, 88450	
+Brikform	59414	39270	72	0	0	Lot 8, 8 Lorong Ridgeview 3, Kota Kinabalu, 88450	
 Golden Electrical Supply Enterprise	64887	42496	144	79	1	Jalan Putera Perdana, Kota Kinabalu, 88450	+60167822618
 Koperasi Pelayaran Sabah Berhad	35976	61718	150	79	1	Lor Sulaman Sentral 2, Kota Kinabalu, 88400	+6088402594
 Kuarters Pensyarah Politeknik Kota Kinabalu	46705	31797	6	79	0	Kota Kinabalu, 89200	
@@ -355,7 +355,7 @@ Gerai Sido Mampir	50050	28821	117	77	0	Jalan Sulaman, Tuaran, 88450
 Giant Supermarket	35282	59886	13	77	1	CL015445806, Jalan Sepanggar, Kota Kinabalu, 88450	+6088499561
 HK Seafood Indah Permai	34594	59784	44	77	0	Lot C3-0-4, Kota Kinabalu, 88450	+6088387656
 Highly Marine Product Sdn.Bhd	46660	38108	62	77	0	9 Jalan 1D KKIP Selatan, Kota Kinabalu, 88460	+60168331182
-Hospital Angkatan Tentera Wilayah Kota Kinabalu	59499	37571	470	77	0	Pangkalan TLDM Teluk Sepanggar, Kota Kinabalu, 88846	
+Hospital Angkatan Tentera Wilayah Kota Kinabalu	59499	37571	470	0	0	Pangkalan TLDM Teluk Sepanggar, Kota Kinabalu, 88846	
 Hospital Likas	60529	37566	275	77	1	Kota Kinabalu	
 Hospital Likas	60609	41332	275	77	1	Kota Kinabalu	
 I Beef Noodles Kkip Ngau Chap	43218	33424	399	77	0	Block A, 3, Jln Politeknik, Sepanggar, Kota Kinabalu, 88450	
@@ -451,7 +451,7 @@ Salam Marketing Enterprise Sdn. Bhd.	64597	33120	425	72	1	9 Jalan 2A KKIP Timur,
 Tct Trading S/B Warehouse	48162	43237	31	72	0	Jalan 1 Kkip Selatan, Kota Kinabalu, 89200	
 Terminal Pasir Hayam Cianjur	62190	41246	6	72	0	Jawa Barat, Kota Kinabalu, 88460	
 TopQ Cold Chain Logistics	47030	42778	316	72	0	Lot NO 807B, IZ8, KKIP, 88460, Kota Kinabalu, Sabah	+601160605242
-TopQ Cold Chain Logistics	52166	37543	316	72	0	Lot NO 807B, IZ8, KKIP, 88460, Kota Kinabalu, Sabah	+601160605242
+TopQ Cold Chain Logistics	52166	37543	316	0	0	Lot NO 807B, IZ8, KKIP, 88460, Kota Kinabalu, Sabah	+601160605242
 99 Speedmart Sabah HQ	61861	30243	316	71	1	Lot No, 12, Jalan 1 Kkip Selatan, Kota Kinabalu, 88460	+6088489179
 Alief Proton Sabah	22846	55376	55	71	0	10 Jalan Putatan, 88200	+601126230803
 Anoeta Stadium, Donostia-San Sebastian, Spain	37763	49586	127	0	0	Kota Kinabalu	
@@ -462,7 +462,7 @@ Kg.Lukob	34252	55111	416	71	0	Jalan uitm, Kota Kinabalu
 Kg.Lukob	30458	57862	416	71	0	Jalan uitm, Kota Kinabalu	
 Madrasah Islamiah Al-Munawwarah	34923	57112	52	71	0	Lorong Indah Permai 1, Kota Kinabalu, 88400	
 Massaro Training Centre	60944	60767	482	71	1	Massaro Training Centre Sdn Bhd, Bandar Sierra Biz Hub 1, Kota Kinabalu, 88450	+60168305147
-Pasar Digital Sabahan	35492	62338	385	71	1	56 Lorong Kuala Menggatal 5, Kota Kinabalu, 88450	+601165534255
+Pasar Digital Sabahan	35492	62338	385	71	0	56 Lorong Kuala Menggatal 5, Kota Kinabalu, 88450	+601165534255
 Pasar Tani FAMA Negeri Sabah	61741	35102	235	71	0	Kompleks Pemasaran FAMA Negeri Sabah, Lot 2, CZ2, Jalan KKIP Timur 1, KKIP, Kota Kinabalu, 88460	+60360330012
 SK Kebayau Telipok	50130	60376	50	71	1	Kota Kinabalu	
 Sabagus Beach Resort	12339	11758	1	71	1	Pool Villa 121, Precinct Dillenia Karambunai, Kota Kinabalu	
@@ -473,7 +473,7 @@ D-Top Motor and Parts	60029	37283	268	70	1	No. SK-5, Lot 5, Block SK Lorong Utam
 Diy Sulaman	35834	62168	92	70	0	jalan sulaman sepanggar, Kota Kinabalu	
 FAMA Sabah	57952	31208	133	70	1	Lot 2 KKIP Timur , Commercial Zone 2, Kota Kinabalu Industrial Park (KKIP, 88450	+60360330012
 Idaman Pengantin	36016	61853	302	70	1	L-1-3A & L-1-5, Lot 88 & Lot 89. Fasa 3, Block L, Sulaman Sentral, Jalan Teluk Sepanggar, Kota Kinabalu, 88450	+60142096815
-J&T Express Grand Merdeka Mall	60239	50661	244	70	0	10 Lorong Perdana 10, Kota Kinabalu, 88450	
+J&T Express Grand Merdeka Mall	60239	50661	244	0	0	10 Lorong Perdana 10, Kota Kinabalu, 88450	
 Kg Bunga Tenghilan Tuaran	34509	20266	64	70	0	Tuaran	
 Kg. Tebobon Menggatal,Kota Kinabalu Sabah	50574	64433	64	70	0	Kota Kinabalu	
 Kompleks Makmal Sains and Agroteknologi	23438	56291	56	70	1	Jalan University, Kota Kinabalu, 89200	+6088513892
@@ -588,7 +588,7 @@ TASKA Cerdik	38132	59525	278	60	0	13 Lorong Taman Indah Permai 15, Kota Kinabalu
 Telipok Transit House	59267	42914	1	60	0	UUC PHASE 2, 3Q-08, Kota Kinabalu	+60135425000
 The Basel Christian Church of Malaysia, Sepanggar	38360	62906	145	60	0	Jln Sepangar, Kota Kinabalu, 88400	+6088491535
 ACT Chrome Industries Sdn Bhd	33553	32158	262	59	0	LOT 4, BUILDING 7 LORONG SELATAN 1D, KKIP JALAN SEPANGGAR, MENGGATAL, Kota Kinabalu, 88450	+60168899925
-An-Najiyah Channel	36323	50168	146	59	0	Pusat Pengajian An-Najiyah, Lot No. 65, Blok B10, Aras 1, Pusat Komersial Politeknik, Sepanggar, Kota Kinabalu, 88460	+60103250736
+An-Najiyah Channel	36323	50168	146	0	0	Pusat Pengajian An-Najiyah, Lot No. 65, Blok B10, Aras 1, Pusat Komersial Politeknik, Sepanggar, Kota Kinabalu, 88460	+60103250736
 Berkat Iman Frd	36107	63353	541	59	0	A-0-3A, LOT 3A, GROUND FLOOR BLOCK A, LORONG 1 SULAMAN SENTRAL, PHASE 3 JALAN, Lor Kuala Menggatal, Kota Kinabalu, 88450	+601133716837
 Borneo NMK Accessories	53099	63234	150	59	0	Jalan Cemetery Reserve, Kota Kinabalu, 88450	+60137187025
 Borneo Tyre Service Centre KK	36033	63944	104	59	0	JALAN SULAMAN, Lor Kuala Menggatal, Kota Kinabalu, 88450	+6088473530
@@ -628,7 +628,7 @@ Al-Fill Sports & Printing	36294	59664	246	56	0	Borneo Impact, 1 Jalan Sulaman, K
 D'Neta Food Station	53373	63004	28	56	0	Ground Floor, Lot No 63A, Block I-0-12A, Suria Inanam, 88450, Kota Kinabalu, Sabah.	+60138125727
 Kaseh Homestay UUC Telipok Kota Kinabalu	59267	42914	1	56	0	University Utama Condominium (UUC), Jalan Kayu Madang, Kota Kinabalu, 88450	+60198306179
 Kolej Kediaman Manukan	26020	55690	80	56	0	Beg Berkunci 71 88997 Kota Kinabalu Sabah, 88400	+60109561099
-Little Caliphs Kota Kinabalu	41631	55651	6	56	0	1 Lorong Bukit Sepangar 2/4A, Kota Kinabalu, 88450	
+Little Caliphs Kota Kinabalu	41631	55651	6	0	0	1 Lorong Bukit Sepangar 2/4A, Kota Kinabalu, 88450	
 Padang Politeknik Kota Kinabalu	43764	35431	129	0	0	Kota Kinabalu	
 Perfect Electronic Sdn Bhd HQ	60466	33561	144	56	0	2 Jalan Industrial Area, Kota Kinabalu, 88600	+60128377839
 Sekolah Jenis Kebangsaan Cina St Peter Telipok	8209	65458	63	0	0	Kota Kinabalu	

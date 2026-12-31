@@ -24,7 +24,7 @@ Mannol Lubricants Terengganu	64932	10626	189	91	1	No. 50 Kampung Telaga Mengkudu
 Masjid Tebakang	52885	30689	36	91	1	21400, Lot 1104-A, Lorong Tumang, Alur Limbat	+601156762309
 PSSCM Cawangan Terengganu	63590	4512	146	91	1	Lot 1815 Jalan Tok Hakim, Kg. Padang Midin, Kepong, 21400	
 Warung Pokok Sena	64864	15828	121	91	1	Lot 4829, Jalan Kampung Tasek, Alur Limbat, 21400	+60169440945
-Carroof Motorsport Terengganu	62902	18224	407	90	1	No 4743B, Jalan Kampung Tasek, Bukit Payung, Marang, 21400	+60196353006
+Carroof Motorsport Terengganu	62902	18224	407	90	0	No 4743B, Jalan Kampung Tasek, Bukit Payung, Marang, 21400	+60196353006
 Masjid Kampung Bharu Serada	40476	1795	36	90	1	Kg. Banggol Katong, Serada 20050 Kuala Terengganu, Terengganu Darul Iman.	
 SS Performance	64250	9962	150	90	1	Jln Kuala Berang, Alur Limbat, 21400	+60129543143
 Homestay Barakah	65217	13357	93	89	1	Jln Kuala Berang, Alur Limbat, 21400	+60186614354
@@ -33,7 +33,7 @@ Sekolah menengah imtiaz kuala terengganu	35788	9986	261	89	0		+6096195111
 kg tasek,bukit payong,Terengganu..	62225	20742	64	89	0	Bukit Payung	
 kg tasek,bukit payong,Terengganu..	59141	26734	64	89	0	Bukit Payung	
 Bake 4U Trading	64625	9926	68	88	1	Jalan Kuala Berang Lot 2063 C, Alur Limbat, 21400	+60179202071
-Carroof Motorsport Terengganu	51103	20642	407	87	1	No 4743B, Jalan Kampung Tasek, Bukit Payung, Marang, 21400	+60196353006
+Carroof Motorsport Terengganu	51103	20642	407	0	0	No 4743B, Jalan Kampung Tasek, Bukit Payung, Marang, 21400	+60196353006
 Kampung Cepoh , Kuala Telemong	19575	52143	243	87	1	Lot,kg Chepoh, Kuala Telemong, 21210	
 Kg Tebakang, Bkt Payong	52963	30956	64	87	0	Kg. Tebakang bukit payong, Alur Limbat, 21400	+60139006158
 Kg Tebakang, Bkt Payong	55216	31628	64	87	0	Kg. Tebakang bukit payong, Alur Limbat, 21400	+60139006158
@@ -46,7 +46,7 @@ Kedai Gunting Rambut Haswerb	64773	8212	110	85	1	Alur Limbat, 21400	+60132304669
 Klinik Desa Rawai	52958	44489	34	85	1	Jalan Chendering, Alur Limbat, 21400	+6096184076
 Masjid Kg Pantai Ali	29206	46442	36	85	1	Alur Limbat, 21400	
 NADI Kg. Alur Limbat	57941	22057	357	85	0	Bangunan Komuniti Bestari, Kg Alur Limbat, 21400	+60189060052
-NADI Kg. Alur Limbat	49971	55579	357	85	1	Bangunan Komuniti Bestari, Kg Alur Limbat, 21400	+60189060052
+NADI Kg. Alur Limbat	49971	55579	357	0	0	Bangunan Komuniti Bestari, Kg Alur Limbat, 21400	+60189060052
 Sekolah Kebangsaan Banggol Katong	45107	13499	254	85	1	SK Banggol Katong KG Banggol Katong, Alur Limbat, 21070	+6096192941
 Sk Serada	23580	6403	50	85	1	Kg Serada	
 Caltex Batu Hampar	21589	1458	41	84	0	Serada, 21210	+6096141011
@@ -108,7 +108,7 @@ Kg. Lubuk Batu, Telemong	12822	31549	64	74	0	Kuala Telemong
 Masjid Kampung Kubang Palas	17413	28369	36	74	1	Jalan Bukit Payung - Telemong, Belara, 21210	
 S.M.K Kuala Telemong	8994	29515	40	74	1	Jalan Kampung Matang-Kg Kuala Telemong, 21210	+6096142440
 Sekolah Kebangsaan Pasir Tinggi	25116	44767	50	74	1	Alur Limbat	
-Surau Haji Ali	64216	18741	36	74	1	1323 B Kg Wakaf Che Ali, Losong	
+Surau Haji Ali	64216	18741	36	0	0	1323 B Kg Wakaf Che Ali, Losong	
 Surau Kampung Banggol Tok Ku	32961	4197	145	74	1	Serada, 21070	
 Surau Nur Yakin	62833	1877	36	74	1	Kepong, 21070	
 Taman Putri Payong,bukit payong,terengganu..	60751	27589	64	74	0	Bukit Payung	
@@ -131,7 +131,7 @@ Jajja Chinta Hair Salon - Gong Badak	17840	17026	224	71	0	Lot 928c jalan kuala b
 KG Durian Guling, Marang	63863	59991	64	71	0	Kuala Terengganu	
 Kampung Baharu Serada	43793	7827	64	71	0	Kuala Terengganu	
 Kg Telaga Mengkudu	63806	10661	236	71	1	1800 A Kg Telaga Mengkudu, Alur Limbat, 21400	+6096191100
-Makmur Gold Wakaf Beruas	44981	12003	228	71	1	Lot 2953, Jalan Kuala Berang, Kampung Wakaf Beruas, Cabang Tiga, 20050	+601157519501
+Makmur Gold Wakaf Beruas	44981	12003	228	0	0	Lot 2953, Jalan Kuala Berang, Kampung Wakaf Beruas, Cabang Tiga, 20050	+601157519501
 Masjid Kampung Pasir Tinggi.	24683	41935	36	71	1	Kuala Telemong	
 Masjid Kampung Tanjung Ketom	23255	17432	36	71	1	Serada, Kampung Tanjung Ketom, Terengganu, Kuala Terengganu, 21070	
 Bukit Sawa, Binjai Rendah, Marang Terengganu	62168	63963	64	70	0	Kuala Terengganu	
@@ -186,15 +186,15 @@ FH Kleentech Enterprise	65143	56934	829	56	0	LOT7038 , RUMAH KEDAI 1 TINGKAT KED
 Nurul Nasi Bajet	61308	30847	2	56	0	LOT 14409A JLN SURAU HJ MAT ZAIN, BUKIT PAYONG, Bukit Payung, 21400	+60169446250
 OLIVE HOUSE Padang Midin	62993	2678	304	56	0	LOT 285, KG. TOK HAKIM, PADANG MIDIN, Kepong, 21400	+60139957053
 Surau Kampung Banggol Mempelam	28427	9575	36	56	0	Jalan Kampung Rawai-Kg Penghadang Baharu, Kuala Terengganu, 20050	
-Zulaikha Store	32887	44085	239	56	0	73 kampung nyut nyut, Bukit Payung, 21400	+60148208784
-Qaseh Damia Legacy	24706	27059	310	55	0	LOT 313,TINGKAT BAWAH,JALAN KUALA BERANG,PENGADANG BARU, Tok Jamal, 21400	+60199826190
+Zulaikha Store	32887	44085	239	0	0	73 kampung nyut nyut, Bukit Payung, 21400	+60148208784
+Qaseh Damia Legacy	24706	27059	310	0	0	LOT 313,TINGKAT BAWAH,JALAN KUALA BERANG,PENGADANG BARU, Tok Jamal, 21400	+60199826190
 Black Cabin	52667	31178	2	54	0	Jalan Padang Midin, Alur Limbat, 21400	+601133720793
 Gere Yodeleh 4 Bacuh Daun	3777	38777	5	54	0	1144 kampung pulau manis naga mengulor, Kuala Manir, 21210	
 Zulaikha Store	65001	27723	239	54	0	73 kampung nyut nyut, Bukit Payung, 21400	+60148208784
 Hxfiz Betta	62993	2678	62	53	0	Lorong Tok Hakim 1, Kampung Tok Hakim, 20050 Kepong, Terengganu, Malaysia	+601169555578
 Pemborong Tilam Kekabu & Toto Murah Terengganu	38655	42079	6	53	0	lot 10702, kg. padang limau nipis, Alur Limbat, 21400	+60189009396
 D' Ehsan Homestay & Chalet	27545	20490	243	52	0	771, Kampung Tirok, Serada, 20050	+60139645272
-Harapan Maju Nursery Enterprise	63687	61874	73	52	0	Jln. Padang Midin, Bukit Payung, 21040	+60167707466
+Harapan Maju Nursery Enterprise	63687	61874	73	0	0	Jln. Padang Midin, Bukit Payung, 21040	+60167707466
 Kedai Lembu Kita	62595	26119	135	52	0	Jalan Kampung Banggol, Kampung Tasek, 21400 Alur Limbat, Terengganu, Malaysia, Bukit Payung	+60199857666
 Homestay Teratak Rindu	27887	56972	70	51	0	No. 13, Kampung Getang, 21400	+60139602047
 New Shimoji Auto Parts	64995	11213	87	51	0	Jln Kuala Berang, Alur Limbat, 21400	+60129852651

@@ -31,7 +31,7 @@ Sriti Diniah Islamiah	27466	49748	52	93	1	Jalan Ilmu, Kupang, 09200	+60135088238
 masjid al-makbud, charok bemban, kupang, BALING	33877	39902	36	93	0	Pulai	
 Brighter Brain Academy	46921	35929	51	92	1	No34A, Persisiran Kota 2/5, Kota Baling Jaya, Batu 42, Pulai, 09100	+60106670360
 Kampung Teluk Durian, Kupang Kedah	29502	56197	64	92	0	Kupang	
-Laksa kebok kg landak	13533	51686	20	92	1	laksa kebok kg landak hilir 09200 kupang kedah	+60134079370
+Laksa kebok kg landak	13533	51686	20	0	0	laksa kebok kg landak hilir 09200 kupang kedah	+60134079370
 Masjid Ehsaniah Kupang	23859	48904	36	92	0	Masjid Pekan Kupang, 09200	+60137174231
 Masjid Kampung Rambong, Pulai	47155	56182	36	92	1	Baling	
 Padang Alamanda	41283	34360	398	92	1	120, Lorong 5 Taman Desa Anggerik, Pulai, 09100	
@@ -53,7 +53,7 @@ Kampung Bukit Berangan	65490	34243	64	89	0	Pulai
 Klinik Harmoni	45067	36344	34	89	1	No. 115, Persisiran Kota 4/5, Pulai, 09100	+60132438154
 Kopi Saigon Baling	47149	36703	10	89	1	No 12 (Ground Floor), Batu 42, Pulai, 09100	+60193601207
 Pejabat Pos Kupang	25054	48439	82	89	0	JKR 1474, Jalan Raya, 09200 Kupang	+601300300300
-Perodua Baling-Johan Best Sdn. Bhd	43650	53986	32	89	1	42 Lorong 1, Pulai, 09100	+6044701851
+Perodua Baling-Johan Best Sdn. Bhd	43650	53986	32	89	0	42 Lorong 1, Pulai, 09100	+6044701851
 Pulai Greens Homestay	56217	34655	70	89	1	LOT 8490, Pulai, 09100	+601110106876
 Tata Inn Hotel	43844	54121	1	89	1	1d Jalan Baling-Weng, Siong, 09100	+60102879688
 Balai Polis Kupang	22875	49336	48	88	1	Kupang	+6044766222
@@ -64,13 +64,13 @@ Kedai Kain Peluang Karisma Baling	46467	35046	310	87	1	no.154,kota baling jaya,p
 Kedai Makan Pokok Buluh	46648	34376	16	87	1	K15, Jalan Kampung Sg Limau, Batu 42, 09100, Pulai	+60197875945
 Kg Masjid Sera	56826	58685	36	87	1	Jalan Kampung Pisang-pulai, Baling	
 Mr PLC Cafe	52007	35313	28	87	1	bazar masjid tok bandar kg bkt.tok kaya pulai baling, 09100	+601135648076
-Perodua Baling-Johan Best Sdn. Bhd	51899	35232	32	87	1	42 Lorong 1, Pulai, 09100	+6044701851
+Perodua Baling-Johan Best Sdn. Bhd	51899	35232	32	0	0	42 Lorong 1, Pulai, 09100	+6044701851
 Shamziman Printing	47297	36640	222	87	1	No, 16 Taman Semarak, Batu, 42, Pulai, 09100	+6044701903
 Taman Bemban, Kupang, Kedah	40937	39288	27	87	1	Pulai	+60134411608
 Taman Kota Jaya	53652	35615	227	87	1	Taman Kota Jaya, Mukim, Pulai, 09100	
 Villa Mardhiah	47957	35887	17	87	1	No 7, Jalan Desa Seroja 3 Batu 42 1/2, Pulai, 09100	+60194562869
 kampung pulai,baling	59454	36663	64	87	0	Pulai	
-City Mart - Baling	58879	36224	31	86	1	17, Jalan Kota Bayu Jaya, Baling, 09100	+60184011125
+City Mart - Baling	58879	36224	31	86	0	17, Jalan Kota Bayu Jaya, Baling, 09100	+60184011125
 Kg Raja, Kupang	41432	35242	64	86	0	Pulai	
 Kg.Masjid Iboi,Kupang	43366	56174	127	86	1	Mukim Baling, Pulai, 09200	+60194757548
 Lot 13 Steamboat, Western & Shellout	43394	13229	2	86	1	Jalan wang, Kampung Sungai Limau, 09100	+60174222867
@@ -123,7 +123,7 @@ Taman Semarak	47058	37036	64	78	0	Taman semarak Batu 42, Pulai, 09100	+601949141
 AQIL MASSAGE & REFLEKSOLOGI	35828	14093	172	77	0	LOT7822A, BALING, 09100	+60143871301
 Assalamualaikum Aisyah Pak Karim Tomyam	25224	48760	95	77	0	Jalan Sungai Petani - Baling, Kupang, 09200	
 Batu 42	51888	35355	64	77	0	Batu 42, Baling, Pulai, 09100	+60125910651
-Batu 42	46085	35941	64	77	0	Batu 42, Baling, Pulai, 09100	+60125910651
+Batu 42	46085	35941	64	0	0	Batu 42, Baling, Pulai, 09100	+60125910651
 Crown Wedding Gallery	45960	35093	302	77	1	no 143, persisiran kota 5/5, Pulai, 09100	+60194419518
 Freshmart Minimart	55244	35068	350	77	0	No: 1,2&3, Baling, 09100	+60194003893
 Gibi Coffee Kupang, Kedah	26953	50949	10	77	1	Jalan Kemboja, Kupang, 09200	+60194171137
@@ -163,7 +163,7 @@ Kedai Makan Isatie	43878	23620	16	71	0	K15, Pulai, 09100	+60195698158
 Plaza Baling	45772	35618	245	71	1	Pulai, 09100	
 Sekolah Kebangsaan Pulai	57759	35127	56	71	1	Pekan Lama Pulai	
 Taman Cenderawasih	19006	51989	27	71	0	Jalan Cenderawasih, Kupang	
-Ummi Dobi, Kota bayu jaya, Baling	46557	35344	45	71	1	47 Persiaran Kota 2/5, Pulai, 09100	+60195925172
+Ummi Dobi, Kota bayu jaya, Baling	46557	35344	45	0	0	47 Persiaran Kota 2/5, Pulai, 09100	+60195925172
 Ummi Homestay	55227	35813	70	71	1	No.28, Pulai, 09100	+60195569091
 Kedai Murah Cik Eiya	61047	15265	224	70	0	No 21 B Kampung Padang Che Mas,Dalam Wang,09100, Pulai	
 Kota Baling Jaya	46026	35701	80	70	1	Batu 42, Pulai, 09100	
@@ -208,7 +208,7 @@ Bazismotor	26686	49371	45	57	0	Bazis Motor, Jalan Kemajuan, Pekan Baru Keda, Kup
 Bos Assfan	51717	35096	222	57	0	88 Lorong 6, Pulai, 09100	+60135191455
 Dany Autoparts	42342	36678	87	57	0	No 3 Bangunan Koperasi Batub 42, Pulai, 09100	+60125955666
 MH Car Rental Kupang Page	27238	47858	4	57	0	MH CAR RENTAL KUPANG LOT 111 KAMPUNG BANGGOL LAHAR KUPANG, 09200	+60198566536
-MH Car Rental Kupang Page	13544	51708	4	57	0	MH CAR RENTAL KUPANG LOT 111 KAMPUNG BANGGOL LAHAR KUPANG, 09200	+60198566536
+MH Car Rental Kupang Page	13544	51708	4	0	0	MH CAR RENTAL KUPANG LOT 111 KAMPUNG BANGGOL LAHAR KUPANG, 09200	+60198566536
 The Souls Barbershop	44191	33793	111	57	0	43 Lorong 3, Pulai, 09100	+60174985301
 Pasukan Teknikal ICT Sekolah Baling	44447	36864	133	56	0	PASUKAN TEKNIKAL ICT SEKOLAH (UNIT 1) BALING, Pulai, 09100	+60124282712
 Baling Coffee STALL	46939	35485	10	55	0	no 34a persiaran kota jaya,batu 42 billion, Baling	+60134556551

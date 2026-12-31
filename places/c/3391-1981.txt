@@ -58,7 +58,7 @@ Sandakan Backpackers Hostel	60718	29910	69	99	0	Lot 108, 1st Floor, Block HS-11,
 Sandakan Inn	40886	11797	1	99	1	Lot 3, Block B, Lorong Tong Huat 2, Batu 3, Jalan Utara, Sandakan, 90000	+6089211299
 Sandakan Yacht Club	64620	27557	98	99	1	Jalan Buli Sim Sim, Sandakan, 90000	+6089212518
 Secret Recipe	25474	17151	2	99	0	1, Jalan Utara, Bandar Indah Phase 7, Mile 4, North Road, Sandakan, 90000	+6089238222
-Shell	34002	16204	41	99	0	Jalan Ranau - Sandakan, 90000	+6089212528
+Shell	34002	16204	41	0	0	Jalan Ranau - Sandakan, 90000	+6089212528
 Shell	46438	31047	41	99	0	Jalan Leila, Sandakan, 90000	+6089218986
 Shell	59687	28801	41	99	0	22 Jalan Tiga, Sandakan, 90000	+6089212370
 Sibuga Golf Club	13465	17397	14	99	1	MAIL BAG 8, OFF KM 8.2, BATU 5, Jalan Sibuga, Sandakan, 90000	+60138549668
@@ -167,8 +167,8 @@ Regiustea	14068	11126	58	97	1	Lot 25, tingkat bawah, utama zone 3 commercial, ba
 Restoran Ajmeer Batu 3	39549	11572	60	97	0	Jalan Utara, Sandakan, 90000	+6089210851
 SMJK Tiong Hua	50375	13769	50	97	1	Jalan Utara, Sandakan, 90000	+6089216166
 SMK Muhibbah	26339	21006	254	97	0	Jalan Cecily Utara, Sandakan, 90000	+6089214491
-SRI INDAH Kondominium - Sandakan	20781	30256	77	97	1	Sri Indah Kondominium, Mile 4, Sandakan, 90000	+6089212133
-SRI INDAH Kondominium - Sandakan	21782	9645	77	97	1	Sri Indah Kondominium, Mile 4, Sandakan, 90000	+6089212133
+SRI INDAH Kondominium - Sandakan	20781	30256	77	97	0	Sri Indah Kondominium, Mile 4, Sandakan, 90000	+6089212133
+SRI INDAH Kondominium - Sandakan	21782	9645	77	0	0	Sri Indah Kondominium, Mile 4, Sandakan, 90000	+6089212133
 Sabah Forestry Department	13989	7878	133	97	1	Ibu Pejabat Jabatan Perhutanan, Beg Berkunci 68, 90009, Sandakan, 90000	+6089242500
 Sakura Saloon	14302	9558	111	97	1	Lot 77, Block C5, Jalan BU 7/1, Phase 7, Sandakan, 90000	+60138803362
 Sen Heng	27995	16587	245	97	1	Lot 172-176, Block 17, Prima Square, Mile 4, Sandakan, 90000	+601110888472
@@ -206,7 +206,7 @@ MR DIY	61513	29491	38	96	0	Lot 319 & 320, 3rd Floor, Habour Mall, Habour Square,
 Maxis Bandar Utama	13892	9454	156	96	1	LOT 100, BLOCK D4, GROUND FLOOR, Sandakan, 90000	+6089278609
 Min Satay Corner Nasalim	22824	6847	16	96	1	Sandakan, 90000	+6089211987
 Motion Fitness Centre	4653	9237	49	96	0	Sandakan, 90000	+60136850738
-Nak Hotel	59232	29894	1	96	1	Jalan Pelabuhan Lama, Sandakan, 90000	+6089272988
+Nak Hotel	59232	29894	1	96	0	Jalan Pelabuhan Lama, Sandakan, 90000	+6089272988
 PEZZO Sandakan	28091	16983	47	96	0	Prima Square, Lot 161, Block 18, Ground Floor, Lor Prima 6, Batu 4, Jalan Utara, Sandakan, 90000	+6089675666
 Penang Food Centre	48224	30903	2	96	1	Block B, Lot 4, Ground Floor, Bandar Ramai-ramai, Jalan Leila, Sandakan, 90000	+60143593010
 Permai Polyclinics	27801	17582	188	96	1	Sandakan	+6089208777
@@ -434,8 +434,8 @@ Sapporo Snacks House	48930	30789	11	91	1	Ground Floor, Blok C, Jalan Leila, Sand
 Seoul Garden	46494	30419	177	91	1	Sandakan, 90000	+6089221741
 Sinora Sdn Bhd	424	61734	236	91	1	11 km, Jalan Sinora, Batu Sapi, Sandakan, 90000	+6089612623
 Super Ceramic Tiles Sabah	29092	15035	441	91	1	Lot 6 & 7, Light Industrial, Lorong Bandar Kim Fung 5b, Sandakan, 90000	+6089219988
-TM Kiosk Bataras Sandakan	15348	8777	452	91	1	K7, Bataras Hypermarket Bandar Utama, Sandakan	+6089463335
-TM Kiosk Bataras Sandakan	11042	11200	452	91	0	K7, Bataras Hypermarket Bandar Utama, Sandakan	+6089463335
+TM Kiosk Bataras Sandakan	15348	8777	452	91	0	K7, Bataras Hypermarket Bandar Utama, Sandakan	+6089463335
+TM Kiosk Bataras Sandakan	11042	11200	452	0	0	K7, Bataras Hypermarket Bandar Utama, Sandakan	+6089463335
 Taman GrandView Phase 2	61332	11848	77	91	1	Taman GrandView, Jalan GrandView, Sandakan, 90000	
 Taman Harbour View	62003	16137	64	91	0	Lor Harbour View 1, Sandakan, 90000	+60128179933
 Taman Seletar	6126	29995	77	91	1	Jalan Lintas Sibuga, Sandakan, 90000	
@@ -517,8 +517,8 @@ Kinah Kitchen	14529	10409	2	89	1	Ground Floor Block A, IJM Batu 6, Lot 8, Jalan 
 Klinik Kesihatan Ibu dan Anak Sandakan	56832	29759	34	89	0	51, Jalan Puncak, Sandakan, 90000	
 Little Caliphs Islamic Kindergarten	56615	11633	106	89	1	Lease no. 077534466 off mil 1.5 Jalan Utara, Jalan Chi Hwa, Sandakan, 90000	+60193317500
 Love Mom and Bebe Food	11451	10300	386	89	1	Lot 49, Lorong Avenue 3, Sandakan, 90000	+60106526636
-Maxis Kiosk Sandakan	15257	9148	53	89	1	Lot 3, Jalan bandar Utama, Batu 6, Off Jalan Utara, Sandakan, 90000	+60128019909
-Maxis Kiosk Sandakan	11929	10167	53	89	1	Lot 3, Jalan bandar Utama, Batu 6, Off Jalan Utara, Sandakan, 90000	+60128019909
+Maxis Kiosk Sandakan	15257	9148	53	89	0	Lot 3, Jalan bandar Utama, Batu 6, Off Jalan Utara, Sandakan, 90000	+60128019909
+Maxis Kiosk Sandakan	11929	10167	53	0	0	Lot 3, Jalan bandar Utama, Batu 6, Off Jalan Utara, Sandakan, 90000	+60128019909
 Metro Arena	47001	30288	265	89	1	Lorong Hsiang Garden 3, Sandakan, 90000	+60138028732
 NIOSH Sandakan	8579	25523	869	89	1	Sabah Regional Office (Sandakan)	+6089663761
 OUM Sandakan	35237	10656	56	89	1	Jalan Lintas Utara, Sandakan, 90000	+60192664709
@@ -566,8 +566,8 @@ NADI PPR Taman Mesra	29696	13368	232	88	1	PPR Taman Mesra, Sandakan, 90000
 NADI Pekan Batu Sapi	29576	48083	98	88	1	Lot 7B,Blok 1, Bandar Karamunting, KM 7, Jalan Bokara., Sandakan, 90000	+60193649895
 Norsechem (Sabah) Sdn. Bhd.	24006	51712	611	88	1	WDT No. 408, Mile 3 ½ , Jalan Batu Sapi, Jalan Karamunting, Sandakan, 90000	+6089612285
 PSR Partner Solution - Sandakan	27147	16633	341	88	1	75 Lorong Prima 3, Sandakan, 90000	+60146077800
-Pesuruhjaya Sumpah Sandakan	58567	30198	133	88	1	Lot 30, Tingkat Bawah, Bangunan Menara MPS, Sandakan, 90000	+60168371767
-Pesuruhjaya Sumpah Sandakan	12572	632	133	88	1	Lot 30, Tingkat Bawah, Bangunan Menara MPS, Sandakan, 90000	+60168371767
+Pesuruhjaya Sumpah Sandakan	58567	30198	133	88	0	Lot 30, Tingkat Bawah, Bangunan Menara MPS, Sandakan, 90000	+60168371767
+Pesuruhjaya Sumpah Sandakan	12572	632	133	0	0	Lot 30, Tingkat Bawah, Bangunan Menara MPS, Sandakan, 90000	+60168371767
 Pusat Jagaan Anak-Anak Yatim, Rumah Al Yakin	55335	13512	98	88	1	Sandakan, 90000	+6089218151
 SK Bandar Sandakan	46341	31319	50	88	1	SK Bandar Sandakan, WDT 297 Jalan Leila, 90009 Sandakan, Sabah	
 SMK Sandakan	52633	16369	261	88	1	Sandakan, 90000	+6089212325
@@ -591,15 +591,15 @@ Bukit Trig, Sandakan	46096	27479	27	87	1	Jalan Bukit Bendera, Sandakan
 Central Cushion	45226	32299	793	87	1	lot 2B, Blok E, 911, Lorong Leila 3, Sandakan, 90000	+60147836957
 Depot Shell Karamunting	27539	52234	124	87	1	Sandakan, 90000	
 GoTCha	26874	17636	58	87	1	Sandakan, 90000	+60190000000
-Hainan Village Signature 海南乡	27477	18441	184	87	1	7 Jalan Bandar Indah 1, Sandakan, 90000	+6089232121
-Hainan Village Signature 海南乡	15609	16797	184	87	1	7 Jalan Bandar Indah 1, Sandakan, 90000	+6089232121
+Hainan Village Signature 海南乡	27477	18441	184	87	0	7 Jalan Bandar Indah 1, Sandakan, 90000	+6089232121
+Hainan Village Signature 海南乡	15609	16797	184	0	0	7 Jalan Bandar Indah 1, Sandakan, 90000	+6089232121
 Happy Potato Bandar Kim Fung Sandakan	30253	16688	74	87	1	Bandar Kim Fung Batu 4 Jaln Utara, Sandakan, 90000	+601114103379
 Immigration Department of Malaysia	11423	172	711	87	1	Sandakan, 90000	+6089668328
 Jabatan Imigresen Sandakan Bhg Buruh Asing	11297	231	133	87	1	Tingkat 1, Sandakan	
 Kedai Kopi Khiaw Lok	11827	10220	11	87	1	Sandakan, 90000	+601141010000
 Labuk Road Bus Co Sdn Bhd	40112	11571	388	87	1	KM 5, Mile 3, Labuk Road, Sandakan, 90000	+6089206200
 MC.COM	27682	14673	144	87	1	Block 22, Lot 228, Prima Square, Lor Prima 8, Sandakan, 90000	+60128273471
-MJ Fashion	60603	28950	135	87	1	7 Lorong Airport 2, Sandakan, 90000	+60198608819
+MJ Fashion	60603	28950	135	87	0	7 Lorong Airport 2, Sandakan, 90000	+60198608819
 MW Pilates Studio	11548	12524	584	87	1	Lot 28 Ground Floor, Utama Zone 3 Commercial, Mile 6, North Road, Sandakan, 90000	+60146163699
 Masjid Jamek Bandar Sandakan	32483	49384	36	87	1	Sandakan	
 Masjid Jamek Bandar Sandakan	60444	27964	36	87	1	Sandakan	
@@ -708,12 +708,12 @@ UOB Branch	26669	15429	178	85	1	Lot 91& 92, Block 10, Bandar Prima Square, Jalan
 Vivian Chung Dental Clinic	14938	10218	188	85	1	Ground Floor,Lot no 25,Block B2, Utama place, Sandakan, 90000	+6089218201
 WeWash Automobile Detailing	29343	15271	404	85	1	Block E, Lot 7W, Lorong Bandar Kim Fung 4b, Sandakan, 90000	+60168119193
 soon lee	60080	28655	91	85	1	Lebuh Tiga, Sandakan, 90000	
-新家樂茶餐室	16133	10593	242	85	1	39 Jalan Taman Utama, Sandakan, 90000	+60168458729
-新家樂茶餐室	10911	10207	242	85	1	39 Jalan Taman Utama, Sandakan, 90000	+60168458729
+新家樂茶餐室	16133	10593	242	85	0	39 Jalan Taman Utama, Sandakan, 90000	+60168458729
+新家樂茶餐室	10911	10207	242	0	0	39 Jalan Taman Utama, Sandakan, 90000	+60168458729
 Aci Printing	29986	47592	222	84	1	Lot 5, PPH, Block 4, Jalan Karamunting, Sandakan, 90000	+601116059796
 BCCM Sandakan English	54334	25020	145	84	1	Gereja Basel, Jalan Trig Hill, Bukit Bendera, Sandakan, 90000	+6089215615
 Bandar indah btu 4,sndakan..	26539	19157	64	84	0	Sandakan	
-Bataras Mall Sandakan	46825	1948	439	84	1	11 Jalan BU 3/2, Sandakan, 90000	+6089210773
+Bataras Mall Sandakan	46825	1948	439	84	0	11 Jalan BU 3/2, Sandakan, 90000	+6089210773
 C&H Motor	5404	1500	268	84	1	C&H MOTOR BANDAR MEGAH JAYA, SEBELAH COSWAY, BELAKANG BSN, Sandakan, 90000	+601129495328
 Chung Fatt Bakery Sdn Bhd	34869	8010	68	84	0	Lot S35 To Lot S40, Lorong 8, Batu 4, Jln Lintas Utara, Sandakan, 90000	+6089215463
 Cool City	30975	16605	28	84	1	Lorong Bandar Kim Fung 3, Sandakan, 90000	+6089216993
@@ -788,8 +788,8 @@ KIG Chickin	14393	9513	32	82	1	60 Jalan BU 6/1, Sandakan, 90000	+60178141113
 Kedai Kopi Fung Min	30577	16905	11	82	1	4, Jalan Utara, Sandakan, 90000	+6089211720
 Kedai Makan Kim Boo	21481	14730	2	82	1	Sandakan, 90000	+60168304314
 McDonald's	60962	29667	32	82	0	Mirza Restaurant Sdn Bhd, Lot 65, Jalan BU 1/1, Bandar Utama,Batu 6, Jalan Utara, Sandakan, 90000	+6089235265
-Mcs Event Sdn Bhd	21771	25421	45	82	1	Lot 9, Ground Floor And First Floor, Block J, Letat Light Industrial Estate, Sandakan, 90000	+60142050757
-Mcs Event Sdn Bhd	28467	16855	45	82	1	Lot 9, Ground Floor And First Floor, Block J, Letat Light Industrial Estate, Sandakan, 90000	+60142050757
+Mcs Event Sdn Bhd	21771	25421	45	82	0	Lot 9, Ground Floor And First Floor, Block J, Letat Light Industrial Estate, Sandakan, 90000	+60142050757
+Mcs Event Sdn Bhd	28467	16855	45	0	0	Lot 9, Ground Floor And First Floor, Block J, Letat Light Industrial Estate, Sandakan, 90000	+60142050757
 Mile 1.5 Pasar	54636	14881	74	82	1	Sandakan	
 Miuz Danz Academy	12390	10243	443	82	1	Block G, Lot 150, 1st Floor, One Avenue 8, Sandakan, 90000	+60168811444
 PaperBox Lounge	11963	8979	28	82	1	Prima Square, Sandakan, 90000	+6581198702
@@ -813,7 +813,7 @@ Anytime Coffee House	3493	26301	28	81	1	Lot 1, Lor Sibuga 9, Sandakan, 90000	+60
 Bangunan Urusetia Negeri	12344	587	133	81	0	Jalan Persekutuan A, Sandakan, 90000	
 Cepat Foto	60023	28830	45	81	1	Blok 20, Lebuh Tiga, Sandakan, 90000	+6089271748
 Continental Tyre Malaysia	30458	16629	87	81	1	Continental TIP TOP TYRES & SERVICE CARE (NORTH ROAD, SANDAKAN), BLOCK G, LOT 10G, BANDAR KIM FUNG, MILE 4, NORTH ROAD, 90000	+6089225351
-D'rimba Homestay Sandakan	2958	11871	70	81	1	01, Tingkat 1, Blok 2 Apartment Taman Sri Rimba Batu7 Sandakan, Sabah.	+601133525619
+D'rimba Homestay Sandakan	2958	11871	70	0	0	01, Tingkat 1, Blok 2 Apartment Taman Sri Rimba Batu7 Sandakan, Sabah.	+601133525619
 Din's Coffee	33234	14208	6	81	0	Warung TJ, Jalan Bandar Indah 1, Bandar Indah, Sandakan, 90000	+601131438892
 Gimsa Bistro & Grill	33581	40903	2	81	1	Jalan Bokara, Sandakan, 90000	+6089611300
 Jeans Club	62953	16724	25	81	1	2 Lorong Harbour View 3, Sandakan, 90000	+60178946366
@@ -855,7 +855,7 @@ Kelly Cake House	27238	18686	68	80	0	Batu 4, Jalan Cecily North, Sandakan, 90000
 Keranamu Seafood	28080	18527	95	80	0	Jalan Cecily North, Bandar Indah, Sandakan, 90000	
 Klinik Kesihatan Sandakan	56814	28836	34	80	1	Jabatan Pesakit Luar, Jalan Puncak, Sandakan, 90500	+6089212517
 Konny Computer Enterprise	30697	16282	380	80	1	Lot-F12 1st Floor, Block A, Jln Kim Fung Link, Sandakan, 90000	+6089227876
-ML bundle	48810	30771	135	80	1	G Floor,Lot 8,blok D,bandar ramai-ramai jln leila, Sandakan, 90000	+60172282812
+ML bundle	48810	30771	135	80	0	G Floor,Lot 8,blok D,bandar ramai-ramai jln leila, Sandakan, 90000	+60172282812
 Mahkamah Tinggi Syariah Sandakan	12657	811	307	80	0	Jalan Labuk, Sandakan, 90000	+6089670150
 Masjid Ali Bin Abi Talib, Taman Mesra	30458	12789	36	80	1	Sandakan	
 PL Book Store	11326	9736	194	80	1	Lot 94, Block Y, Tingkat Bawah, One Avenue Fasa 10, Bandar Utama, Batu 5, Jalan Utara,, Lorong Avenue 3, Sandakan, 90000	+6089667673
@@ -895,7 +895,7 @@ Klinik Dr. Agnes Lim	27386	15176	159	79	0	Lot 185, Ground Floor, Block 19, Phase
 Klinik Pergigian Unique	59727	28955	35	79	1	Ground Floor, Lot 2B, Block 23, Leboh Tiga 90000, Sandakan	+60129109928
 Krumbs Sandakan	26049	17510	229	79	1	Lot 2, tkt B Blok 16, batu 4, Jalan Utara, Sandakan, 90000	+601119526307
 Lanun Cafe	15371	9664	28	79	1	Lanun Cafe, 1 Jalan BU 3/2, Sandakan, 90000	+601115703731
-ML bundle	24205	23051	135	79	0	G Floor,Lot 8,blok D,bandar ramai-ramai jln leila, Sandakan, 90000	+60172282812
+ML bundle	24205	23051	135	0	0	G Floor,Lot 8,blok D,bandar ramai-ramai jln leila, Sandakan, 90000	+60172282812
 Masta Fishing Tackle	21623	24792	299	79	1	LOT 4, BLOK C4, TINGKAT BAWAH, BANDAR LABUK JAYA BATU 7, JALAN LINTAS LABUK SANDAKAN, SABAH, 90000	+60128108995
 Maylana	27608	18300	25	79	1	1013, Jalan Bandar Indah 1, Sandakan, 90000	+6089214839
 Mee Tonggek Aramoq	11258	10781	10	79	1	Pezzo Bandar Utama, 137 Lorong Avenue 5, Sandakan, 90000	
@@ -920,7 +920,7 @@ Wisma IJM Plantations	16014	9707	72	79	1	1, Bandar Utama, Sandakan	+6089667721
 翠华小食馆	46210	31839	16	79	0	Lorong Leila 3, Sandakan, 90000	
 老友记 The 70's	26697	17289	10	79	1	1015, Lorong Bandar Indah 3, Sandakan, 90000	+60165241228
 Art of Hair Concept Salon	34804	11509	111	78	1	midtown plaza, Sandakan, 90000	+60148688996
-Bataras Mall Sandakan	13135	4605	520	78	0	11 Jalan BU 3/2, Sandakan, 90000	+6089210773
+Bataras Mall Sandakan	13135	4605	520	0	0	11 Jalan BU 3/2, Sandakan, 90000	+6089210773
 Bukit Trig, Sandakan	43309	26211	27	78	0	Jalan Bukit Bendera, Sandakan	
 Elopura Recreation Park, Sandakan Sabah	63231	18531	27	78	0	Astana height, Sandakan, 90000	
 Hainan Cafe Sandakan Sabah	12481	10112	44	78	1	155 & 156, GROUND FLOOR, ONE AVENUE PHASE 8, MILE 6, Jalan Utara, Sandakan, 90000	+60143238606
@@ -934,7 +934,7 @@ Sweety House Ijm	11940	9469	229	78	1	166 Lorong Avenue 5, Sandakan, 90000
 Tadika Al-Hakim Terbaik Sandakan	22454	25724	106	78	1	Blok 45.Lot 523, Taman, Jalan Indah Jaya, Sandakan, 90000	+60146992499
 Taman Evergreen, Jalan Utara, Sandakan	21771	9600	27	78	0	Taman Evergreen, Sandakan	
 Taman Evergreen, Jalan Utara, Sandakan	16093	3454	27	78	0	Taman Evergreen, Sandakan	
-Tsang & Co	26777	15820	342	78	1	Mile 4, Jalan Utara, Prima Square, Sandakan, 90000	+6089224186
+Tsang & Co	26777	15820	342	78	0	Mile 4, Jalan Utara, Prima Square, Sandakan, 90000	+6089224186
 Win Hin Machinery	62236	29003	136	78	1	No. 28a/35b, Blok G, Peti Surat 1185, Old Slipway, Sabah, Sandakan, 90008	+6089211306
 Xtreme Automotive	45847	14400	61	78	1	CL075122717 batu 2.5 jalan utara, taman sentosa, Sandakan, 90000	+60138887733
 3Ten Network	31152	15314	53	77	1	Lot 97 Ground Floor Block M Mile 4, Sandakan, 90000	+60128441411
@@ -968,7 +968,7 @@ Desa	32091	15273	252	77	0	Jalan Pasaraya, Sandakan, 90000
 Dewan Serbaguna Sibuga	2162	26050	72	77	0	Sibuga, Sandakan	
 Digital World	32068	15076	144	77	0	Bandar Kimfung Mile 4, Sandakan, 90000	
 Edo Ichi 江户一日本料理	16002	8170	175	77	1	Lot 9 & 10, Ground Floor, Taman Tyng Shopping Arcade, Off Jalan Utara, Sandakan, 90000	+6089667688
-Fung Ming Restaurant 凤鸣楼	30577	16860	44	77	0	Lorong Bandar Kim Fung 1, Sandakan, 90000	
+Fung Ming Restaurant 凤鸣楼	30577	16860	44	0	0	Lorong Bandar Kim Fung 1, Sandakan, 90000	
 Fung Shing Dining Delight	25975	18895	2	77	1	Lot 1, Block 27, Lorong Bandar Indah 7, Sandakan, 90000	+6089232663
 Gereja PCS Indah Dandakan	25696	19455	145	77	1	Tkt 1, Block 34, Lot 6, Lorong Indah 10, Sandakan, 90000	
 Harbourside Backpackers	61445	29464	69	77	0	Lot 43, 1st Floor, Block HS-4, Sandakan	+6089217072
@@ -1084,7 +1084,7 @@ Batu 4 Indah Jaya	22067	25733	64	76	0	Sandakan
 Bee Fun Land Sandakan	30896	15535	398	76	1	Lot 103-113, Phase 111, Mile 4, Jalan Labuk, Sandakan, 90000	+60165093872
 DOSM PPSandakan	11463	331	133	76	1	Jabatan Perangkaan Daerah Sandakan,Beg berkunci No.1, Tingkat 2,Wisma Persekutuan Sandakan, 90500	+6089674330
 Evo Borneo SDN BHD	27152	14688	6	76	0	22 Lorong Prima 4, Sandakan, 90000	+60109517919
-Jabatan Air Sandakan	60086	28822	243	76	0	Jalan Lintas Sibuga, Sandakan, 90715	
+Jabatan Air Sandakan	60086	28822	243	0	0	Jalan Lintas Sibuga, Sandakan, 90715	
 Jabatan Air Sandakan	7498	29982	243	76	0	Jalan Lintas Sibuga, Sandakan, 90715	
 Kampung Bakau Sandakan	10239	55743	64	76	0	Sandakan	
 Kampung Bakau Sandakan	13926	50626	64	76	0	Sandakan	
@@ -1113,7 +1113,7 @@ Bukit Bendera Sandakan	46210	27508	64	75	0	Sandakan
 Chartered Company Monument	58918	28304	6	75	0	Sandakan, 90000	
 Clinic Heong	27152	18274	188	75	1	Lot 5 Block 18, Sandakan, 90000	+6089202800
 Combotint Sandakan	34445	10593	157	75	1	LOT 6,TINGKAT BAWAH BLOK A, Sandakan, 90000	+60127384001
-Dewan Masyarakat Sandakan	59869	28964	331	75	1	Jalan Dewan Masyarakat 2, Sandakan, 90000	+60168067179
+Dewan Masyarakat Sandakan	59869	28964	331	0	0	Jalan Dewan Masyarakat 2, Sandakan, 90000	+60168067179
 Emadira Sandakan	60751	29443	319	75	1	Emadira, Lot 4A, Block 15 , Tingkat Bawah & Tingkat 1, Jalan Pryer, Sandakan, 90000	+6089272555
 Fizah's Collection	27409	15168	239	75	1	Prima Square, Lot 185, Block 19, First Floor, Lor Prima 7, Batu 4, Jalan Utara, Sandakan, 90000	+60198330090
 Flat Sri Taman	35128	14054	64	75	0	Sandakan	
@@ -1126,7 +1126,7 @@ Kedai Runcit Kak Amoi	32420	48379	13	75	0	Jln Bokara Lama, Sandakan, 90000	+6012
 Lot 66 pasar malam kim Fung	30344	15830	196	75	1	Sandakan	
 Masjid Kampung Bokara	31743	49054	36	75	1	Sandakan, 90000	
 Miss Ballet Dancing Centre	12493	10272	777	75	0	150 Lorong Avenue 5, Sandakan, 90000	
-Nak Hotel	30503	50648	1	75	1	Jalan Pelabuhan Lama, Sandakan, 90000	+6089272988
+Nak Hotel	30503	50648	1	0	0	Jalan Pelabuhan Lama, Sandakan, 90000	+6089272988
 Pasar batu 2	43252	11300	252	75	1	Sandakan	
 Petronas Batu 2/1	43343	13345	41	75	0	Sandakan	
 Pph	29599	48067	80	75	0	Jalan Bokara, Sandakan	
@@ -1184,7 +1184,7 @@ Chapu 小茶铺	27056	17836	28	73	1	Block 9, Ground Floor, Lot 1, 1, Jalan Utara
 Dewan Datu Paduka Mat Salleh, PDRM Sandakan	28484	6077	331	73	0	Sandakan	
 Dewan Serbaguna Masjid Daerah Sandakan	62167	25819	36	73	1	Sandakan	
 Edukidz Enrichment Centre	59983	28118	427	73	0	125 Lorong Avenue 5, Sandakan, 90000	
-Edukidz Enrichment Centre	60473	17960	427	73	0	125 Lorong Avenue 5, Sandakan, 90000	
+Edukidz Enrichment Centre	60473	17960	427	0	0	125 Lorong Avenue 5, Sandakan, 90000	
 Ever Success Hardware	48839	31311	71	73	1	MY Sabah Sandakan Pusat Bandar Sandakan Block F, No. 1, Ground Floor, 90000	+6089215377
 Golden Pagoda Pinjam Wang Sdn Bhd	27380	15541	237	73	0	22 Lorong Prima 4, Sandakan, 90000	
 Jabatan Kebajikan Sandakan	12293	568	133	73	1	Batu 7, Sandakan	+6089667821
@@ -1203,10 +1203,10 @@ TC Tour and Travel	61690	28314	8	73	1	No B2, 2nd Floor, Lot 3B, Block B, Old Sli
 Try Mee IJM	15126	10122	2	73	1	Lot 14, Ground Floor\nUtama Zone 3 Commercial \nJalan Dataran BU3, Sandakan, 90000	+601158730128
 Unit Kecemasan & Trauma Hospital Sandakan	32506	15982	275	73	1	Sandakan	
 Warung Kek Happi	30025	16829	68	73	1	Lot 3, Ground Floor, Block F, Sandakan, 90000	+6089213381
-88 Chicken Rice	16253	7861	147	72	1	7 Lorong Tyng 3, Sandakan, 90000	+60146690722
+88 Chicken Rice	16253	7861	147	0	0	7 Lorong Tyng 3, Sandakan, 90000	+60146690722
 AEON Credit Sandakan	27078	14655	355	72	1	Block 23, Prima Square, Ground & 1st Floor, Lot 206, Batu 4, Jalan Utara, Sandakan, 90000	+6082268383
-Ayu Kirana Spa Muslimah Sandakan	34645	11395	23	72	1	33A Jalan Taman Utama, Sandakan, 90000	+60102639063
-Ayu Kirana Spa Muslimah Sandakan	58253	29887	23	72	1	33A Jalan Taman Utama, Sandakan, 90000	+60102639063
+Ayu Kirana Spa Muslimah Sandakan	34645	11395	23	72	0	33A Jalan Taman Utama, Sandakan, 90000	+60102639063
+Ayu Kirana Spa Muslimah Sandakan	58253	29887	23	0	0	33A Jalan Taman Utama, Sandakan, 90000	+60102639063
 Bakso Goyang Lidah	61537	27982	2	72	0	Blok 7, Sandakan	
 Bandar Sandakan	21122	52763	64	72	0	Sandakan	
 Bandar Utama One Avenue 10	11280	10104	64	72	0	Sandakan	
@@ -1216,10 +1216,10 @@ Bzai Fresh Market - B仔新鲜市场	27597	15660	135	72	1	lot 96, block 11, prim
 Cafe Le 85	11156	9858	11	72	1	Lot 85,GF, Lorong Avenue 10 One avenue, 90000, Sandakan	+60123935663
 Chan Furniture	28837	18160	86	72	0	CL075408810, Batu 4 Jalan Utara (Simpang Cecily), 90000 Sandakan, Sabah	+60168262866
 Chinese Temple, Bandar Leila, Sandakan	23705	22652	257	72	1	Sandakan	
-DayDay Fish / 天天有魚	41995	9664	62	72	1	Lot 49, Ground Floor , Bandar Tyng, Mile 5, Sandakan, 90000	+60174750017
-DayDay Fish / 天天有魚	16589	7746	62	72	1	Lot 49, Ground Floor , Bandar Tyng, Mile 5, Sandakan, 90000	+60174750017
+DayDay Fish / 天天有魚	41995	9664	62	72	0	Lot 49, Ground Floor , Bandar Tyng, Mile 5, Sandakan, 90000	+60174750017
+DayDay Fish / 天天有魚	16589	7746	62	0	0	Lot 49, Ground Floor , Bandar Tyng, Mile 5, Sandakan, 90000	+60174750017
 Edaran Tan Chong Motor Nissan - Bernard Lee	22874	7510	61	72	1	16 Lorong Nasalim 1A, Sandakan, 90000	+60128178688
-Edukidz Enrichment Centre	11617	9743	427	72	0	125 Lorong Avenue 5, Sandakan, 90000	
+Edukidz Enrichment Centre	11617	9743	427	0	0	125 Lorong Avenue 5, Sandakan, 90000	
 Emy's Dance Studio	12350	9980	49	72	1	Tkt 1, Lot 159, Block E, Lrg Avenue 5 One Avenue, Sandakan, 90000	+60128409176
 Eternal LKB Global Biotech Sdn Bhd	55472	15802	131	72	1	TL 475, 476 &, T617, Jalan Bunga Raya, Sandakan, 90000	+60163871618
 Flat Kondominium LPPB	34832	12813	64	72	0	Sandakan, 90000	
@@ -1284,7 +1284,7 @@ LJ's Family Karaoke	33638	9940	249	71	1	106, Lor Letat Jaya 2, Sandakan, 90000	+
 Little PlayschooL..	32574	12700	40	71	0	13b Lorong Sri Taman 5, Sandakan, 90000	
 Melody Karaoke	28125	17680	5	71	1	1012, Lorong Bandar Indah 3, Sandakan, 90000	+6089273851
 Mile 4 indah jaya	25440	22699	6	71	0	indah jaya, mile 4, sandakan sabah	+60195393871
-Mile 4 indah jaya	26578	19369	6	71	0	indah jaya, mile 4, sandakan sabah	+60195393871
+Mile 4 indah jaya	26578	19369	6	0	0	indah jaya, mile 4, sandakan sabah	+60195393871
 Millivest Sdn. Bhd.	61513	11003	346	71	0	ear Lorong Grandview 3A, 90000 Sandakan, Sabah, Malaysian	
 Omarco Transportation & Forwarding Agency	48127	32144	244	71	1	1st Floor, Blok O, Jalan Leila, Sandakan, 90000	+6089273700
 Pantas Laris sdn bhd	58100	30134	355	71	1	PANTAS LARIS SDN BHD, b2, Lebuh Dua, Sandakan, 90000	+60107659963
@@ -1292,18 +1292,18 @@ Pejabat Pos Mini Elopura	28370	16977	82	71	1	Mile 4 opposite yu yuan secondary s
 Ppki Smk Muhibbah Sandakan	25247	10304	50	71	1	Sandakan	
 Public Mutual	53134	14787	72	71	0	No.2,Lrg Rentap 3, Sandakan, 96100	+60135756151
 Quartet Music Centre	25202	19142	266	71	1	29, Jalan Lintas Selatan, Sandakan, 90000	+6089215707
-SK Kg.Bahagia	3601	56688	63	71	1	Wdt 288, Sandakan, 90009	+60128151686
+SK Kg.Bahagia	3601	56688	63	71	0	Wdt 288, Sandakan, 90009	+60128151686
 Sepilok Orang Utan Rehabilitation Centre	61024	29803	188	71	1	Jalan Sepilok, Sandakan	
 Sunny Homestay Sandakan	27113	12261	70	71	1	Lot 2, Block 4, Lor Tinosan 5, Sandakan, 90000	+60128062079
 Taman Indah Phs 1	25594	20222	64	71	0	Sandakan	
 Taman Megah	5154	1521	64	71	0	Sandakan	
 Tmn. Pertama, Bt 5 Sandakan.	23238	14159	64	71	0	Sandakan	
-Tsang & Co	37125	13842	342	71	1	Mile 4, Jalan Utara, Prima Square, Sandakan, 90000	+6089224186
+Tsang & Co	37125	13842	342	0	0	Mile 4, Jalan Utara, Prima Square, Sandakan, 90000	+6089224186
 Twin Nine Convenience Store	27511	16595	31	71	1	Prima Square, Lot 135, Block 14, Ground Floor, Lor Prima 3, Batu 4, Jalan Utara, Sandakan, 90000	+60163407738
 Ulu Sibuga Sandakan.	306	30362	109	71	0	Jalan Kim, Sandakan	
 WCL Restaurant 雙宇金	26920	16097	121	71	1	Lot 121, 122 & 123, Block 13 , Prima Square, Mile 4, North Road, Sandakan, 90000	+60163323312
 Wad Pembedahan Lelaki Aras 3	48770	14364	188	71	0	Jalan Rumah Sakit, Sandakan	
-aroithai.sandakan	12054	14006	2	71	1	Bandar Indah Batu 4, 2139B Lorong Ramin 8, Sandakan, 90000	+601159633286
+aroithai.sandakan	12054	14006	2	71	0	Bandar Indah Batu 4, 2139B Lorong Ramin 8, Sandakan, 90000	+601159633286
 bandar indah	25577	18950	110	71	0	lot 5, Blok, 25, Jalan Utara, Sandakan, 90000	
 傅贵林门	11821	9221	95	71	1	166 Lorong Avenue 5, Sandakan, 90000	+60128122366
 Agro Bank	25406	17123	178	70	0	Jalan Leila, Sandakan, 90000	+6089275958
@@ -1339,7 +1339,7 @@ Yuan Soon Auto Electrical Services	30083	15762	150	70	1	1, Lorong Bandar Kim Fun
 Asrama Jururawat, Kolej Kejururawatan Sandakan	48696	15470	6	69	0	Wdt 381, Sandakan, 90009	
 Astral Profit Sdn Bhd	39725	11645	71	69	0	Lot 18, megah Light industrial estate, Jalan Labuk,mile 7., Sandakan, 90000	+60128739505
 Chrisna Hair and Beauty	27318	15653	224	69	0	Lot 18 block 2 1st floor prima square, Sandakan, 90000	+601112681914
-Coway Sandakan	56741	27333	12	69	0	1 Lorong Megah Jaya 1, Sandakan, 90000	+60102691914
+Coway Sandakan	56741	27333	12	0	0	1 Lorong Megah Jaya 1, Sandakan, 90000	+60102691914
 Eyra Keyrana	61844	28309	564	69	0	1ST FLOOR, BLOK 5, LOT 12A, Jln Dua, Sandakan, 90000	+6089463002
 Friendly Watch	60769	28737	228	69	0	No. 46,Jalan Dua,Sandakan Peti Surat 61 - 160, 90000	+6089211398
 Harmonic AV Sdn. Bhd.	26464	19196	144	69	0	Lot 11,Block 28,Bandar Indah,Mile 4, Sandakan, 90000	+6089226100
@@ -1351,13 +1351,13 @@ Klinik Teh Sdn Bhd	26669	19875	34	69	0	1st Floor, Blok 28, Jalan Cecily Utara, B
 Klinik Untukmu Sandakan	34781	11306	188	69	0	Lot 30, Ground Floor, Block E, Midtown Plaza, Jln Lintas Utara, Sandakan, 90000	+60136008113
 Maxi Care Pharmacy	15109	9873	181	69	0	LOT 31, GROUND FLOOR, BLOCK B4, UTAMA PLACE, 2&5, Jalan Utara, Sandakan, 90000	+60162324535
 Mr. Clean CarWash	34428	9480	61	69	0	6 Lorong Letat Jaya 5, Sandakan, 90000	+60128387649
-Mr. Clean CarWash	39361	22627	61	69	0	6 Lorong Letat Jaya 5, Sandakan, 90000	+60128387649
+Mr. Clean CarWash	39361	22627	61	0	0	6 Lorong Letat Jaya 5, Sandakan, 90000	+60128387649
 Peace	59744	29015	239	69	0	Jalan Pryer, Sandakan, 90000	+6089276880
 Pustaka Diversey	26504	17937	194	69	0	90701, Pustaka Diversey Lot 3, Block 15, Km 4, PO 100, Sandakan, 90000	+60138540050
 Restaurant Puteri Jaya	26680	48719	2	69	0	Jalan Batu Sapi, Sandakan, 90009	+601129234591
 Robotic Studio	27972	15834	1215	69	0	95 Jalan Mutiara 4, Sandakan, 90000	
 Rumah Warga Tua Sri Harapan	17061	15845	133	69	0	Jalan Sibuga, Sandakan, 90000	
-SK Kg.Bahagia	6149	55223	63	69	0	Wdt 288, Sandakan, 90009	+60128151686
+SK Kg.Bahagia	6149	55223	63	0	0	Wdt 288, Sandakan, 90009	+60128151686
 Sekolah Agama Al- Azhar	2958	27414	50	69	0	1 Jalan BU 2/1, Sandakan, 90000	
 Sun Moon Star Stall	31561	15765	121	69	0	Lot 6, Lorong Bandar Kim Fung 1, Sandakan, 90000	+60138830656
 The Grind	10854	14179	28	69	0	Bandar Utama, Mile 6, Sandakan, 90000	+60149498695
@@ -1421,7 +1421,7 @@ Syt Soon Soon Tyres And Batteries Services	45010	14113	104	66	0	LOT C & D TINGKA
 Taska Al Furqan - LHDN Sandakan	12264	264	84	66	0	Lembaga Hasil Dalam Negeri Sandakan, Batu 7, 90000	+60168722367
 WC Barbershop	60592	29860	110	66	0	LOT 64 BLOK HS-6 TINGKAT BAWAH, SANDAKAN HARBOUR SQUARE, FASA 2, 90000	+60168468084
 YL Motor	38547	10291	189	66	0	Lorong megah 2, Sandakan, 90300	+60149522654
-aroithai.sandakan	27972	18397	2	66	0	Bandar Indah Batu 4, 2139B Lorong Ramin 8, Sandakan, 90000	+601159633286
+aroithai.sandakan	27972	18397	2	0	0	Bandar Indah Batu 4, 2139B Lorong Ramin 8, Sandakan, 90000	+601159633286
 7 Heaven	26504	18301	2	65	0	Bandar Indah, Sandakan, 90000	+6089220326
 Don's Legacy Vape	22818	6789	362	65	0	LOT 26, FIRST FLOOR, TAMAN, Jln Nasalim, Sandakan, 90000	+60194075403
 Elken	29929	16496	26	65	0	Lot G15 & F15, Block A, Liberty Parade, Mile 4, North Road, Sandakan, 90000	+6089238239
@@ -1458,7 +1458,7 @@ Muzium Warisan Sandakan	58896	28940	112	64	0	Sandakan
 Option Richwell Credit	59971	28695	355	64	0	Lebuh Tiga, Sandakan, 90000	+60122899897
 Pak Kopi Since 1969 Bandar Sandakan	59750	29349	10	64	0	Ground Floor, Lot 5A, Block No.24, Second Avenue, Sandakan, 90000	+601116168729
 Pejabat Perkhidmatan Am Bahagian Sandakan	28257	17706	133	64	0	Pejabat Perkhidmatan Kebajikan Am Bahagian Sandakan Peti Surat 1197, 90713	+6089667821
-Pejabat Perkhidmatan Am Bahagian Sandakan	61138	29314	133	64	0	Pejabat Perkhidmatan Kebajikan Am Bahagian Sandakan Peti Surat 1197, 90713	+6089667821
+Pejabat Perkhidmatan Am Bahagian Sandakan	61138	29314	133	0	0	Pejabat Perkhidmatan Kebajikan Am Bahagian Sandakan Peti Surat 1197, 90713	+6089667821
 Puri Ayu Beauty Centre Sandakan	29906	16188	224	64	0	Lot 5, Block A, Liberty Parade, Bandar Kim Fung, Mile 4., Sandakan, 90725	+6089225477
 Restoran Garudamas	17208	7962	16	64	0	6 Lorong Tyng 3, Sandakan, 90000	+60178345494
 Rising Sports	32074	14991	246	64	0	Lot 69, Ground Floor, Block J, Bandar Pasaraya, Mile 4, North Road, 90000, Sandakan	+6089210583
@@ -1476,8 +1476,8 @@ kedai kopi tongkang seafood	46984	31848	95	64	0	1 Jalan Leila, Sandakan, 90000	+
 A Plus Rasa Asli Tempatan	28051	16679	74	63	0	141 Lorong Prima 3, Sandakan, 90000	+60146832234
 Coway Sandakan - Authorized Agent Ahmad Teddy	60291	29647	12	0	0	Coway Sandakan by Teddy, Block 22 Prima Square Phase 3, Mile, 4, Jalan Utara, 90000 Sandakan, Sabah	+60142255866
 Extra Bright Auto Service Centre	42581	11084	150	63	0	3, Lor Sedco 1, Sandakan, 90000	+60178947272
-Fortune Cafe 發發茶室	50198	13183	6	63	0	2 Jalan BU 2/1, Sandakan, 90000	+60146180911
-Good Shepherd Kindergarten Sandakan	18705	12385	52	63	0	Wisma Good Shepherd Sandakan, Batu 5, 90000	+601162510673
+Fortune Cafe 發發茶室	50198	13183	6	0	0	2 Jalan BU 2/1, Sandakan, 90000	+60146180911
+Good Shepherd Kindergarten Sandakan	18705	12385	52	0	0	Wisma Good Shepherd Sandakan, Batu 5, 90000	+601162510673
 Happy Laundry	14261	9887	100	63	0	IJM, 61 JALAN BU 7/1, UTAMA PLACE 6&7, BATU 6, Jalan Utara, Sandakan, 90000	+601163401628
 Ivy Unisex Saloon	58277	29910	224	63	0	35, Lebuh Lima, Sandakan, 90000	+60109449929
 KANG XING restaurant 康星茶室	22777	25953	2	63	0	Lot 18 Block b, Jalan utara, Sandakan, 90000	+60166950839
@@ -1496,7 +1496,7 @@ Sandacera Deco Sdn Bhd	28979	15140	86	63	0	Mile 9, Sandakan, 90000	+60162383369
 St. Michael's Secondary School	56035	28189	50	63	0	75, Jln Singapura, Sandakan, 90000	+6089213301
 Sun Enterprise	30659	16338	194	63	0	Jln Kim Fung Link, Sandakan, 90000	+60168333531
 Tadika Sung Siew Sandakan	57838	30382	106	63	0	PPM 250 ELOPURA 90000, Sandakan	+60138040329
-Terminal Bus Sandakan	35049	10256	4	63	0	Jalan Labuk, 90000 Sandakan, Sabah	
+Terminal Bus Sandakan	35049	10256	4	0	0	Jalan Labuk, 90000 Sandakan, Sabah	
 The Seed Florist	16395	10526	73	63	0	31 Jalan Taman Utama, Sandakan, 90000	+60128245122
 Vape96 IJM SYOK BAR	12339	9295	135	63	0	IJM, Lrg Ave 6, Sandakan, 90000	+60109322334
 Wisma Wah Mie Group	22761	25717	77	63	0	Lot 1 & 2, Jalan Indah Jaya, Sandakan, 90000	+6089212133
@@ -1594,11 +1594,11 @@ Ho Yick Tools Enterprise	34536	10509	135	58	0	Lot A-3-G, Bandar Letat Jaya, Sand
 Homestay Maisarah	23751	6104	70	58	0	33, Lor Nasalim 1A, Sandakan, 90000	+60146512498
 M Saloon	27078	16535	111	58	0	Lot 77, Block 6, Ground Floor, Lor Prima 3, Batu 4, Jalan Utara, Sandakan, 90000	+6089203818
 Pos Malaysia Mini	54408	14535	82	58	0	JKR 11151, Batu 1 1/2, Jalan Utara Sandakan, Sabah, 90300	+6089210095
-Rumah Amal Cheshire Sabah	17652	16164	314	58	0	Rumah Wargatua Sri Harapan, W.D.T 780, Jalan Sibuga, Batu 5, Sandakan, 90000	+6089631716
+Rumah Amal Cheshire Sabah	17652	16164	314	0	0	Rumah Wargatua Sri Harapan, W.D.T 780, Jalan Sibuga, Batu 5, Sandakan, 90000	+6089631716
 Sandakan Foto Sdn Bhd	36118	14273	45	58	0	Blok C, ground floor, Jalan utara, taman kim fung, Sandakan, 90000	+6089238728
 Syarikat Tenaga Maju	30367	16004	404	58	0	Lorong Bandar Kim Fung 7, Sandakan, 90000	+60198038846
 Yun Tong Seng	55034	15604	624	58	0	Wdt 59, Ppju, Sandakan	+6089210568
-zoom technologies	34536	10361	380	58	0	LOT 1-D302 Sejati Walk Jalan Merpati \nMile 7,off jalan Airport\n90000 SANDAKAN SABAH \n019-3612390	+60193612390
+zoom technologies	34536	10361	380	0	0	LOT 1-D302 Sejati Walk Jalan Merpati \nMile 7,off jalan Airport\n90000 SANDAKAN SABAH \n019-3612390	+60193612390
 早点来	26885	16777	2	58	0	PRIMA SS2, Sandakan, 90000	+60146513852
 A5 Chicken Rice	11269	299	6	57	0	Stall A5, Gentingmas Mall Sandakan	+60102326422
 ARISE Print Studio	61167	13231	380	57	0	4 Lorong Permata 3, Sandakan, 90000	+60125024332
@@ -1677,10 +1677,10 @@ Yap & Chin	26646	17576	272	55	0	Lot 1, Block 28, Ground Floor, Bandar Indah, Off
 ZNS Bundle Shop Official	16395	7700	228	55	0	Lot 1-53CG, Ground Floor, Hotel Tyng Garden, 90000 Sandakan Sabah	+601151199550
 山打根客家公会	18915	9784	146	55	0	Taman Tyng, Batu 6, Dewan Hakka, Sandakan, 90000	+6089672883
 烩客楼 HUI KE	60017	11357	6	55	0	Block A Lot 8,Taman Grandview Shop house Jalan  Buli Sim Sim Highway Off Mile 1.5, Sandakan, 90000	+60143588883
-A5 Chicken Rice	59341	29227	6	54	0	Stall A5, Gentingmas Mall Sandakan	+60102326422
+A5 Chicken Rice	59341	29227	6	0	0	Stall A5, Gentingmas Mall Sandakan	+60102326422
 ADX Automation & Security System	52508	11668	489	54	0	18D, Phase ll, BDC Light Industrial, Jalan Bdc, Sandakan, 90000	+60168268835
 Anakku Sandakan	27517	16728	6	54	0	BLOCK 20, LOT 192-194 BANDAR PRIMA SQUARE, MILE 4 JALAN UTARA, SANDAKAN SABAH., 90000	+6089465261
-Cafe De Park	56103	30344	28	54	0	Ground Floor Blok 49, Lebuh Tiga, Sandakan, 90000	+6089212681
+Cafe De Park	56103	30344	28	0	0	Ground Floor Blok 49, Lebuh Tiga, Sandakan, 90000	+6089212681
 Chatime	26771	16816	28	54	0	lot 67, Ground Floor Block 7 Prima Square Phase 1, Sandakan, 90000	+60376228542
 Coway Tuaran HQ	19046	11207	135	54	0	Lot 103-113, Phase 111, Mile 4,, Jalan Labuk, Bandar Pasaraya, Sandakan, 90000	+601164895276
 D'angel Beaute Sanctuary	12310	14334	224	54	0	Block B, Lot 15, 1st Floor, Utama Place 1,  Mile 6, North Road, Sandakan, 90000	+60178997336
@@ -1701,8 +1701,8 @@ Sandakan Homestay Mutiara 山打根。民宿。短租 Stay	16685	10841	1	54	0	15
 Spartan sdk	61622	29176	6	54	0	G-1, SEJATI WALK, JALAN MERPATI MILE 7, OFF, Jalan Airport, Sandakan, 90000	+60133547643
 Syarikat Kian Keong Elektronik	61200	29476	144	54	0	Lot 6B, Block 25, Jalan Dua, Sandakan, 90000	+601135516818
 Yayasan Ikhlas Sandakan	8629	25804	98	54	0	T1-Blok G-Lot 5, Taman Mawar Commercial Centre, Jalan Sibuga, Sandakan, 90000	
-Yayasan Ikhlas Sandakan	1877	26266	98	54	0	T1-Blok G-Lot 5, Taman Mawar Commercial Centre, Jalan Sibuga, Sandakan, 90000	
-烩客楼 HUI KE	3179	26317	6	54	0	Block A Lot 8,Taman Grandview Shop house Jalan  Buli Sim Sim Highway Off Mile 1.5, Sandakan, 90000	+60143588883
+Yayasan Ikhlas Sandakan	1877	26266	98	0	0	T1-Blok G-Lot 5, Taman Mawar Commercial Centre, Jalan Sibuga, Sandakan, 90000	
+烩客楼 HUI KE	3179	26317	6	0	0	Block A Lot 8,Taman Grandview Shop house Jalan  Buli Sim Sim Highway Off Mile 1.5, Sandakan, 90000	+60143588883
 阿弟牛屎挞	28456	16867	2	54	0	Tac De Cafe \nBlack 18A , Lot 168,ground floor,prima square mile 4 ,north road 90000 Sandakan Sabah	+6089278450
 Ban Shing Hing Enterprise	48611	30566	104	53	0	LOT C GROUND FLOOR LEILA ROAD, Sandakan, 90000	+60128157772
 Calvin Chong	33979	10713	6	53	0	Bandar Letat, Block B, First Floor, Lot 5, Sandakan, 90000	+6089278767

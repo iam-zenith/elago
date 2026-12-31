@@ -701,7 +701,6 @@ Masjid Jamek Kampung Tanjung Resang	103.804224	2.576395	place_of_worship	place_o
 Masjid Jamek Kampung Pasir	101.495395	3.877952	place_of_worship	place_of_worship			9	50
 Hospital Baru Kuala Krai	102.275496	5.501791	hospital	hospital	Kampung Pahi, Kuala Krai, 18000		9	52
 Hospital Sultan Ismail	103.712944	1.769626	hospital	hospital	Johor, Ulu Sungai Johor		9	53
-Hospital BAU	110.080627	1.482101	hospital	hospital	Hospital Bau, Batu 1 1/2 Jaln Bau-Lundu, 94000	+6082763711	9	53
 Hospital Sultan Abdul Halim	100.844727	5.622157	hospital	hospital			9	54
 Pusat Sivik Kuala Telemong	103.030591	5.221321	town_hall	town_hall			9	56
 Majlis Daerah Maran	102.779497	3.583160	town_hall	town_hall			9	56
@@ -965,14 +964,11 @@ Masjid Kg Langkap	102.822831	5.369134	muslim_place_of_worship	place_of_worship	H
 Rumah Rakit Maraie Kg Padang Rumbia	103.200409	3.530385	lodge	lodging	Lot 283 Chalet Rumah Rakit Maraie, Jalan Haji Jaafar, Pulau Manis, 26640	+60139724284	9	64
 Millbrook House Terengganu	103.333900	4.970669	lodge	lodging	Millbrook House Lot 277, Mercang, 23600	+60172136514	9	64
 Villea Rompin Resort & Golf	103.462929	2.845986	resort	lodging	Kg Lanjut, Kuala Rompin, 26800	+6094158888	9	64
-Endau Beach Resort	103.751839	2.647124	hotel	lodging	Lot 321, Pantai Pasir Lanun, Kg Penyabong, 86900	+601170192913	9	64
 Masjid Jamek Ar-Ridwan	104.113770	1.362294	muslim_place_of_worship	place_of_worship	Pengerang, 81600		9	64
 Anantara Desaru Coast Resort & Villas	104.267708	1.538263	resort	lodging	Persiaran Pantai, Pantai Timur, 81930	+6078280888	9	64
 St. Martin	110.155334	1.511577	roman_catholic_place_of_worship	place_of_worship	1827, Q422, Kampung Barieng, 94000		9	64
-荷萬天雲宫廣澤尊王廟	111.300888	1.888864	buddhist_place_of_worship	place_of_worship	ROBAN CHINESE TEMPLE CHARITABLE TRUST BOARD\nTIAN YUN GONG TEMPLE,ROBAN(GUAN ZE 	+60198487791	9	64
 Kiulu Farmstay	116.302299	5.975100	lodge	lodging	Jalan Kiulu Pukak Mantob, 89250	+6088438300	9	64
 Hotel Northern Inn	116.709885	6.535069	inn	lodging	Block F, Lot 38, 39 & 40, Langkon Commercial Centre, Kota Marudu, 89100	+6088663366	9	64
-Gereja SDA Sungoi Darat	116.669579	6.509725	christian_place_of_worship	place_of_worship	Kg Sungoi Darat, Jalan Langkon Baru, Bandau Kota Marudu, 89100	+60102868992	9	64
 Kinabatangan Wetlands Resort	118.436858	5.712805	hotel	lodging	Kinabatangan	+6089211441	9	64
 The Buwan Dive Resort	118.635071	4.452278	hotel	lodging	Kampung, Jln Tampi-Tampi, Semporna, 91308	+60198966996	9	64
 MSM Ceria Chalet	100.812819	5.716094	lodge	lodging	Kg. Asam Jawa, Kampung Asam Jawa, 09100	+60104082991	9	64
@@ -1171,9 +1167,7 @@ J Guest House	115.616203	5.622290	lodge	lodging	Sawangan Beach Road Sawangan, Ka
 Gereja St Markus Sogo-Sogo	116.964905	5.372365	anglican_or_episcopal_place_of_worship	place_of_worship	Entilibon		9	65
 Masjid Daerah Pulau Banggi	117.085647	7.110228	muslim_place_of_worship	place_of_worship	Pulau Banggi, Kudat (Sabah) - Pulau Banggi (Sabah)		9	65
 PETRONAS Paitan	117.373802	6.394839	gas_station	fuel	Kampung Kobambangan, 89100	+60197381892	9	65
-Sg Koyan 2 Raub Pahang	101.798600	4.210970	lodging	lodging	Felda Sungai Koyan 2, Hulu Jelai, 27650	+6009341421	9	65
 Tanjung Kembang Lodge Kabong	111.103554	1.820265	lodge	lodging	Pantai Tanjung Kembang Seratok, Saratok, 95300	+60128505985	9	65
-Inap Desa BogeyVilla	102.506760	5.514165	hotel	lodging	JALAN KOLAM AIR PANAS KAMPUNG LA 22010 Jerteh, Malaysia, 22000	+60134777018	9	65
 Bayoh Lodge	113.921341	2.596690	lodge	lodging		+60198583351	9	65
 The Estate At Pangkor Laut	100.543548	4.201292	hotel	lodging	YTL Resort, Lumut	+6056991100	9	66
 EnChant Telok Melano Retreat & Glamping	109.673737	1.879180	beach_resort	lodging	KM 0, Pan Borneo Highway Sematan Telok Melano, 94507	+60198885081	9	66
@@ -1184,7 +1178,6 @@ Long Laput Eda Beran, BARAM	114.427635	3.732067	lodging	lodging	Long Lama		9	66
 Pulau Buta Eco Tourism	119.020523	5.064816	hotel	lodging	Jalan OFF Pantai Telisai, KM 62, Kampung Telisai, Tungku, Lahad Datu Town	+60143597500	9	66
 Pahang Rest House Bera	102.593665	4.693489	hotel	lodging		+60199509577	9	66
 Busang DENAK Resort	113.786200	2.477116	hotel	lodging	Belaga	+601136529822	9	66
-Batu Patong Eco Village	115.581078	3.501698	lodging	lodging	1st Lane Pelamau, Kelapang Dayeh\n	+60198640162	9	66
 Caltex	103.542575	2.217753	gas_station	fuel			9	66
 smar5	102.242026	3.241678	gas_station	fuel			9	66
 Petronas	103.114900	3.366423	gas_station	fuel			9	66
@@ -1210,7 +1203,6 @@ JN Cafe	109.964195	1.483320	restaurant	restaurant	Stungkor, 94500	+60198194991	9
 Hentian RR Risda Keratong	102.911567	2.762662	food_and_drink	restaurant	Bandar Tun Abdul Razak, 26700	+60127621424	9	69
 Warung Fitriani	116.347168	6.109733	restaurant	restaurant	Kiulu, 89257	+60143781536	9	69
 Mopuk Sopuk View Cafe	116.513100	6.012431	restaurant	restaurant	Kinesopian Village, KM24, Jalan Tamparuli - Ranau, Pekan Nabalu, 89300	+601118686980	9	69
-D'Tebing Bedara Tok Langit	102.470886	3.321111	restaurant	restaurant	Kampung Tok Langit, Triang, 28200	+60147769254	9	69
 双武隆天运海鲜饭店	100.942177	3.700954	seafood_restaurant	restaurant	Sungai Besar	+60332245891	9	70
 Warung D’Dusun	102.698554	2.832316	restaurant	restaurant	Jalan Puyuh, Kampung Jeram Panjang, Gemas, 73470		9	70
 Restaurant and Motel Kanibongan	117.217422	6.650484	restaurant	restaurant	Jalan Kanibongan, Pitas, 89100	+6088682022	9	70
@@ -1345,7 +1337,6 @@ Sekolah Kebangsaan Pos Musuh LZ	101.403600	4.264922	school	school			9	71
 Anggun Beach Villa Cafe & Guest House	112.124107	2.918355	cafe	cafe	60 Lorong 8, Mukah, 96400	+601164893603	9	71
 SK Munggu Lallang Gedong	110.908531	1.237399	school	school	Unnamed Road, 94800, Simunjan		9	72
 Min's Cafe	113.683548	3.687451	cafe	cafe	Min's Cafe, Niah-Suai, 98200	+60198249820	9	72
-Simpang Rompon Cafe	116.283035	5.572762	cafe	cafe	simpang rompon, Tambunan, 89657	+60138777276	9	72
 SK KG Tekajong	111.304626	2.737167	school	school	D/A Pejabat Pelajaran Daerah Daro Daro	+6084849104	9	72
 SK Magandai, Kota Marudu	117.047592	6.433085	elementary_school	school			9	72
 SMK Banggi	117.072669	7.132049	school	school	Pulau Banggi, Kudat, 89058	+6088677431	9	72
@@ -1375,7 +1366,6 @@ Sk Tegulang, Belaga	114.317924	2.605843	elementary_school	school	Belaga		9	73
 Sk Morek, Long Lama	114.448593	3.845439	school	school	Long Banyok	+60132860058	9	73
 SMK Gadong	115.610191	5.363150	school	school	P.S. 178, Kampong Lukut, Beaufort, 89818	+6088815314	9	73
 SK Lanai Official	101.759467	4.328289	elementary_school	school	SK Lanai, Kuala Lipis, 27657		9	73
-Sctelemong 地里望华文小学	102.014908	3.281400	school	school	地里望华小 SJKC Telemong, Jalan Besar Telemong, Pelangai, 28620	+6092399155	9	73
 Sekolah Kebangsaan Ladang Kota Bahagia	102.928719	2.978809	school	school	Bandar Tun Abdul Razak, 26900	+6094525920	9	73
 SK PUNAN	103.544128	2.429734	elementary_school	school	Sekolah Kebangsaan Punan, Kluang, 86900	+6077800818	9	73
 SK Salah Kechil	111.298340	2.665313	elementary_school	school	Kg. Salah Kechil, 96200		9	73
@@ -1402,7 +1392,6 @@ Smk Terusan Sugut Beluran Sabah	117.696526	6.422135	school	school	Peti surat, Be
 Cafe & Bus Stop	115.975885	5.575209	cafe	cafe			9	73
 Genting Kanteen	118.339720	5.306653	cafe	cafe			9	73
 Highway Cafe	113.989026	2.926019	cafe	cafe			9	73
-Sk Chalil	102.285599	5.094268	school	school	RKT KESEDAR CHALIL, Gua Musang, 18300		9	73
 Sk Nanga Jagau	112.315422	1.881386	school	school	Kanowit		9	73
 Sk Kuala Muput, Tatau	112.970124	2.621165	elementary_school	school			9	73
 Sk Sg Silas Bintulu	113.135293	3.087617	elementary_school	school	Bintulu		9	73
@@ -1451,9 +1440,7 @@ Sekolah Kebangsaan Sungai Pakoh	112.451539	2.512430	school	school	D/A PPD Selang
 SK Nanga Nansang	112.625777	1.903840	school	school	Song		9	74
 SK Long Urun	114.199486	3.015212	elementary_school	school	Belaga, 96900	+6085793102	9	74
 SK Gumisi	115.928467	4.949559	elementary_school	school	Tenom	+6087746007	9	74
-Kampung Matupang	116.817781	5.832712	elementary_school	school	22, Ranau, 89300		9	74
 Sekolah Kebangsaan Koromoko	117.004395	6.510450	school	school	Sekolah Kebangsaan Koromoko, Kota Marudu		9	74
-SK Kota Perdana	103.162278	3.118942	school	school	Sk Kota Perdana, Bebar, 26700	+6094525703	9	74
 SK Gawang Empili	110.920357	1.144042	public_school	school	Simunjan, 94800	+6082896599	9	74
 SK Beliau Ahad	113.850647	4.012748	school	school	d/a, Pejabat Pendidikan Daerah Subis, SK Beliau Ahad, Subis, Bekenu, 98150		9	74
 SK Long Jegan	114.115303	3.582384	school	school	Unnamed Road, Long Jegan		9	74
@@ -2489,9 +2476,7 @@ Masjid Jamek Kariah Dong	101.894273	3.946360	muslim_place_of_worship	place_of_wo
 Masjid Kampung Kubang Batang	102.111245	6.069367	muslim_place_of_worship	place_of_worship	Pasir Mas		10	63
 Masjid AlHasani	102.319542	6.078023	muslim_place_of_worship	place_of_worship	Mukim Lubok Pukol, Banggu, 16150	+60132355234	10	63
 Masjid Kampung Padang Luas	102.472627	5.740870	muslim_place_of_worship	place_of_worship	Pelagat, Kampung Padang Luas, Jerteh, 22000		10	63
-Masjid Kg Perian	102.419792	3.957670	muslim_place_of_worship	place_of_worship	Masjid Kampung Perian, Pulau Tawar, 27050 Jerantut, Pahang Darul Makmur		10	63
 Masjid Bukit Rang	102.446991	3.908857	muslim_place_of_worship	place_of_worship	Pulau Tawar, Pahang, Kg Pulau Tawar Baru, 27050		10	63
-Masjid Kg Perian	102.430039	3.900795	muslim_place_of_worship	place_of_worship	Masjid Kampung Perian, Pulau Tawar, 27050 Jerantut, Pahang Darul Makmur		10	63
 Masjid Kampung Gedok	102.437842	2.561349	muslim_place_of_worship	place_of_worship	Kg Gedok, Gemencheh, 73200		10	63
 Masjid Ar Ridhuan Parit Penghulu	102.504532	2.160115	muslim_place_of_worship	place_of_worship	Kilometer 32, Parit Penghulu, Melaka, Sungai Rambai, 77400		10	63
 Surau RnR Pagoh	102.699257	2.147614	muslim_place_of_worship	place_of_worship	North-South Expy, Muar, 84300		10	63
@@ -2521,7 +2506,6 @@ Masjid Fadzlullah	100.881248	4.318109	muslim_place_of_worship	place_of_worship	K
 Masjid At Taqwa	101.112968	5.398022	muslim_place_of_worship	place_of_worship	Jalan Kampung Air Panas, 33300		10	63
 Masjid Kg Kuala Pangsun	101.875763	3.209108	muslim_place_of_worship	place_of_worship	M) TNB Pangsun, Hulu Langat, 43100		10	63
 Masjid Penjom	102.009979	4.125128	muslim_place_of_worship	place_of_worship	Bt 6 Jln Lipis-Raub,27200 Kuala Lipis, Penjum		10	63
-Masjid Mukim Alor Buloh	102.084488	6.077259	muslim_place_of_worship	place_of_worship	Masjid Mukim Alor Buloh 17000 Pasir Mas Kelantan		10	63
 Masjid Haji Muhammad	102.212723	5.687175	muslim_place_of_worship	place_of_worship	Kampung Pek, Panyit, 18500		10	63
 Masjid Kg Simpang Pelangai	102.203148	3.176011	muslim_place_of_worship	place_of_worship	Karak, Manchis		10	63
 Masjid Kampung Tengah	102.184991	2.715312	christian_place_of_worship	place_of_worship	51, N24, Seri Menanti, 71550		10	63
@@ -2650,7 +2634,6 @@ The Hill Kinabalu	116.597778	5.971068	hotel	lodging	The Hill Kinabalu, KM 0.8, J
 Celyn Resort Kinabalu	116.591988	5.962895	hotel	lodging	Jalan Semuruh Kinoundusan, Ranau, 89300	+6088527800	10	64
 D'Masanog Gardenstay	116.543205	5.963580	hotel	lodging	Jalan Tenompok Bundu Tuhan, PULUTAN, 89300	+601162274711	10	64
 Eagle Bay Retreat	116.642380	6.854118	resort	lodging	Jln. Terongkongan, Laut 1.7 km after Church at village Terongkongan Sikuati, Kud	+4916097239127	10	64
-St Mark's Catholic Church	117.956078	5.888552	roman_catholic_place_of_worship	place_of_worship	Miles 14, Sandakan, 90000		10	64
 AK CVIA HOTEL Perlis	100.282005	6.616323	hotel	lodging	IBC CVIA Chuping valley, Jalan ulu pauh, Padang Besar, 02100	+60174739647	10	64
 Homestay Bukit Wang	100.473283	6.308908	holiday_rental_home	lodging	Lot 1347, Jalan Bukit Wang, Bukit Wang, Kampung Padang Panjang, 06000	+601158509585	10	64
 Masjid At-Thohiriah	100.711021	3.960851	muslim_place_of_worship	place_of_worship	Bagan Datuk, 36100	+60164034115	10	64
@@ -2662,7 +2645,6 @@ D'Bukit Forest	102.020066	2.561993	cottage	lodging	Lot 1997, Jalan Tok Nara, Ped
 Surau Kampung Padang Lalang	102.093787	5.840659	muslim_place_of_worship	place_of_worship	Tanah Merah		10	64
 Masjid Kariah Semerbok	102.122757	2.483234	muslim_place_of_worship	place_of_worship	Linggi, 71350		10	64
 The Hooton Retreat	102.204970	2.972820	hotel	lodging	Lot 2773, Jalan Kuala Klawang - Simpang Pertang, Kampung Petaseh, 72300	+60192080633	10	64
-Rumah Dusun	102.303375	5.866189	hotel	lodging	202 Kampung Banggol Stol, Pasir Puteh, 16800	+60145015111	10	64
 Masjid Mukim Paloh 3	102.270507	5.008879	muslim_place_of_worship	place_of_worship	Masjid Mukim Paloh 3, Chiku, 18300	+601139988192	10	64
 Masjid Kampung Jerang	102.246605	3.126428	muslim_place_of_worship	place_of_worship	Durian Tipus, Simpang Durian, 72400		10	64
 Masjid Kariah Rembang Panas	102.310707	2.756768	muslim_place_of_worship	place_of_worship	Jalan Rembang Panas, Juasseh, 72000	+60167117874	10	64
@@ -3035,7 +3017,6 @@ Masjid Al Muhammadi Pekajang	103.558013	1.369401	muslim_place_of_worship	place_o
 Hi5 Holiday Village	103.956063	1.847717	cottage	lodging	Lot2692, KM16, Jalan Messing, Mawai, 81900	+60167232673	10	64
 Masjid Jamek Felda Pasak	103.955544	1.711474	muslim_place_of_worship	place_of_worship	Kota Tinggi, 81900		10	64
 Masjid Tuan Seh, Tg. Sedili	104.105698	1.875936	muslim_place_of_worship	place_of_worship	Kampung Sungai Tuan Seh, Tanjung Sedili, Sedili Besar, 81910		10	64
-Koloyan River Cottage	110.111893	1.357346	cottage	lodging	No.602, Koloyan River Cottage, Jalan Kg Pisa- Blimbin, Krokong, Bau, 94000	+60168668360	10	64
 AKAL Homestay & Kampungstay Pusa	111.291389	1.626704	holiday_rental_home	lodging	Lot 61, Kpg dato godam, Pusa, 94950	+60198844986	10	64
 Masjid Sabandar	116.180855	6.192992	muslim_place_of_worship	place_of_worship	kg shah bandar tuaran, 89208		10	64
 Borneo Beach Villas	116.122176	6.125950	hotel	lodging	Pool Villa & Locked Bag, 100, Jalan Sepanggar Bay, Kota Kinabalu, 88993	+60168329340	10	64
@@ -3074,7 +3055,6 @@ kg.kuala kajang tanah merah kelantan	101.938508	5.899988	lodging	lodging	kg kaja
 Masjid Al Falah Kg Lebu	101.926109	3.606736	muslim_place_of_worship	place_of_worship	\nKampung Lebu, Bentong, 28800		10	64
 Masjid Kampung Relong	101.961990	4.201588	muslim_place_of_worship	place_of_worship	Bukit Betong		10	64
 Masjid Mukim Alor Pasir	102.104941	5.891534	muslim_place_of_worship	place_of_worship	Tanah Merah, 17500		10	64
-Glamping at Kongkoi	102.114632	3.063418	lodge	lodging	Lot 608 Kampung Puom, Kenaboi, 71650	+60126856790	10	64
 Masjid Mukim Sungai Pas	102.315842	5.478785	muslim_place_of_worship	place_of_worship	Sungai Pas, Kuala Krai, 18000		10	64
 Masjid Felda Palong 1	102.571746	2.685015	muslim_place_of_worship	place_of_worship	Kariah Felda Palong 1, 73440		10	64
 Time Capsule Retreat	102.900337	3.941545	hotel	lodging	Sungai Lembing, 26090	+60139638888	10	64
@@ -3103,7 +3083,6 @@ Masjid Nurul Iman Kampung Punang	115.349166	4.893550	muslim_place_of_worship	pla
 Ocean Wing Rasa Ria	116.147446	6.151128	resort	lodging	Tuaran, 89200	+6088797888	10	65
 Kg.Tungou Ranau	116.548531	5.868349	lodging	lodging	Tungou, 89300	+60168259423	10	65
 Tajau Laut Guest House	116.815299	6.971060	hotel	lodging	Tajau Laut Guest House, Kudat, 89050	+601119070219	10	65
-โรงแรม เอ็มเค เกรสเฮ้าส์ ปาดังเบซาร์	100.319528	6.664871	hotel	lodging	2 ถนนชายแดน ตำบลปาดังเบซาร์, Padang Besar, 90240		10	65
 Masjid Felda Gunung Bongsu	100.698494	5.364367	muslim_place_of_worship	place_of_worship	Kulim, Karangan, 09700		10	65
 Sedim Ceria Resort	100.756508	5.403751	resort	lodging	Karangan, 09700	+60135223787	10	65
 Masjid Bagan Baharu Selama Perak	100.747437	5.136623	muslim_place_of_worship	place_of_worship			10	65
@@ -3140,7 +3119,6 @@ Masjid Al-Muttaqim	102.175591	4.919727	muslim_place_of_worship	place_of_worship	
 Aufahomestay Kuala Krai	102.221778	5.536475	holiday_rental_home	lodging	Aufahomestay, Kuala Krai, 18000	+60195780856	10	65
 Masjid Ar-Rahman Mukim Temalir	102.265616	5.481150	muslim_place_of_worship	place_of_worship	D225, Kuala Krai, 18000		10	65
 Masjid Laloh	102.272385	5.306332	muslim_place_of_worship	place_of_worship	Olak Jeram		10	65
-Masjid Al-Rahman, Mukim Telipot	102.353943	5.782155	muslim_place_of_worship	place_of_worship	Kampung Banggol Telipot, Jeram, 16800		10	65
 Surau Al-Yahman Kampung Pondok Kempas	102.369653	2.347781	muslim_place_of_worship	place_of_worship	Surau Al-Yahman,Kg Pondok Kempas, Melaka, 77500		10	65
 Tekam Plantation Resort	102.532158	3.883875	hotel	lodging	Pulau Tawar	+6094718300	10	65
 Seaside Lodge	103.057053	5.441476	lodge	lodging	Jalan Pantai, Kampung Pengkalan Maras, 21020	+60122051952	10	65
@@ -3190,13 +3168,8 @@ Masjid Darul Islam Wal Muslimin	110.521378	1.422739	muslim_place_of_worship	plac
 Sri Aman Palm Oil Mill	111.398798	1.194881	lodge	lodging	Lot 1, Blok 2, Klauh Land District, Sabu, 95000	+60135307393	10	65
 Rose Homestay -Ponohuan Rainforest	116.025270	5.684273	holiday_rental_home	lodging	Ponohuan, Papar, 89600	+60192947790	10	65
 Ellamat Cottage	116.288795	6.050633	cottage	lodging	Jalan Pukak Kiulu Poturidong, 89250	+60164122610	10	65
-Ria Heights Homestay Tawau	117.880090	4.303831	holiday_rental_home	lodging	Ria Heights, 4 Lorong Wawasan 1, Tawau, 91000	+60138506777	10	65
-Pulau Tiga Kampong Gajah	100.924576	4.215175	lodging	lodging	109, Pulau Tiga		10	65
 Chelet,Villa,Hotel at Hotspring Sg Klah	101.391167	3.996617	hotel	lodging	Jalan Hotspring Sg Klah, Sungkai, 35600	+60195115707	10	65
 Durian Hill Villa	102.310165	4.951405	hotel	lodging	PT 5606, JALAN AKASIA UTAMA 2/4, BANDAR UTAMA, Gua Musang, 18300	+60169000338	10	65
-Madrasah Nur Al Amin	102.503845	2.419199	lodging	lodging	Lot 4801 Kg Baru Tanah Pinggir Meriang Nyalas, 77100	+601157620093	10	65
-Balai Hill Resort "بالاي حيلل ريسورة"	102.594612	5.648665	hotel	lodging	Bukit Balai, Kampung Renek, Jabi, 22020	+60142342021	10	65
-Hard Rock Hotel Desaru Coast	104.205307	1.482988	hotel	lodging	Jalan Pantai 3, Desaru Coast, Pantai Timur, 81930	+6078388888	10	65
 Doyon, Kuala Baram	113.983307	4.560234	lodging	lodging	Miri	+81236961526	10	65
 D'Coconut Hill Resort	99.817818	6.367773	hotel	lodging	LOT 1430, Gunung Raya, Mukim Ulu, Ulu Melaka, 07000	+60342526686	10	65
 Dyan Chalet Pantai Merdeka	100.374084	5.666937	hotel	lodging	1966, Kampung Bakar Arang, Sungai Petani, 08500	+60192154482	10	65
@@ -3213,14 +3186,11 @@ Desaru夜殿	104.236183	1.592552	hotel	lodging	Taman Sri Penawar, Pantai Timur, 
 R&R Haven Guesthouse	110.233437	1.149270	hotel	lodging	Jalan Borneo Highlands, Padawan	+60109603797	10	66
 Badungun Seaside View	115.569199	5.578047	lodging	lodging	Jalan Menumpang - Kiambor, Kuala Penyu, 89740	+60195617501	10	66
 Sinurambi Cottage Rental	116.131270	5.862158	bed_and_breakfast	lodging	Jalan Inobong-Terian, Donggongon, 89500	+60194841075	10	66
-Baey D’Villa Homestay, Kinabatangan	117.832787	5.540931	holiday_rental_home	lodging	BAEY D'VILLA HOMESTAY, 125676 , JALAN BUKIT GARAM, KG USAHA JAYA, Kinabatangan, 	+601136550620	10	66
 D' Puncak Kemangi Resthouse	100.910896	5.568942	holiday_rental_home	lodging	Baling, 09200	+60133563799	10	66
-Kem PLKN Pelangi Hill Resort, Kerling	101.617555	3.604176	hotel	lodging	Lot 1675, Jalan Kolam Air Panas, Kerling, 44100	+60360481023	10	66
 Cheneras Jaya, Kuala Lipis, Pahang MY	102.039833	4.172018	lodging	lodging	Taman Cheneras Jaya, Kuala Lipis, 27200		10	66
 Tokma Inn	102.483696	5.563823	inn	lodging	22A, Jln Kampung Batu 13, Jerteh, 22010	+60129216717	10	66
 Teratak Damai	102.811592	2.150153	lodge	lodging	TL/KGSD A.25, Kg. Sebasu Dalam, Paya Redan, Muar, 84600	+60127272041	10	66
 Pantai Pasir Lanun, Mersing Johor	103.678931	2.626860	hotel	lodging	Pantai Pasir Lanun Penyabong Mersing, 86900		10	66
-B&W Homestay Sematan	109.776588	1.803593	holiday_rental_home	lodging	No.72, Kampung Tanah Hitam, Sematan., 94100	+60145989221	10	66
 Orkid Lodge Pitas	117.030701	6.705986	lodge	lodging	Pekan Baru, Pitas, 89100	+60198421145	10	66
 Panglima Resort Semporna	118.672287	4.475850	hotel	lodging	Bum Bum Island, KG Gelam Gelam, Semporna, 91308	+60168518080	10	66
 Ico Cabin Industries Sdn Bhd	102.216187	2.790040	cabin	lodging	Lot 1485, Kampung Parit Tinggi, Kuala Pilah, 72000	+60167317277	10	66
@@ -3278,7 +3248,6 @@ Petron	103.268122	3.731912	gas_station	fuel			10	66
 Homestay Cahaya Seri Iskandar	100.989167	4.353661	holiday_rental_home	lodging	No 75, Jalan Lakeville 25, Bota, 32610	+60132969765	10	66
 Chalet Keluarga Sakri	101.591911	3.646260	cottage	lodging	Kalumpang, 44100	+60173408345	10	66
 榴恋谷 Durian Farmstay	103.334541	1.771793	hotel	lodging			10	66
-Batu Patong Eco Village	115.549263	3.548770	lodging	lodging	1st Lane Pelamau, Kelapang Dayeh\n	+60198640162	10	66
 Last Stop Strawberry Centre	101.376099	4.580479	farmers_market	grocery	UT/KR/F323, JALAN SIMPANG PULAI, Hulu Telom, 39010	+60178880203	10	66
 My Family Store Sdn Bhd	103.464226	1.585772	grocery_store	grocery	Pontian, 81500	+60143085819	10	67
 Marrybrown	103.621263	1.603221	fast_food_restaurant	fast_food	Food Courts, Johor Premium Outlets, Jalan Premium Outlets, Indahpura, Senai, 810	+60107151234	10	67
@@ -3295,7 +3264,6 @@ Mee Udang Kola Kuaq	100.263641	6.174946	restaurant	restaurant	Kg tepi laut Kuala
 新邦海鲜 Simpang Seafood	100.776329	3.930065	seafood_restaurant	restaurant	88, Simpang Tiga, Jalan Rungkup, Bagan Datuk, 36200	+6056468143	10	68
 Kia Shing Importers & Exporters Sdn Bhd	102.881897	2.026600	produce_store	grocery	KS82,JALAN KAMPUNG KANGKAR SENANGAR, Seri Medan, 83500	+6074188682	10	68
 Ramai Ramai Palm Heights	118.339766	5.048342	grocery_store	grocery	MDLD 9545 - 9548, Lot 22-25, Palm Heights, Phase 5, Jln Dam, Lahad Datu, 91100	+601163342525	10	68
-直能甲海鲜饭店 (Restoran Tringkap)	101.426888	4.526693	chinese_restaurant	restaurant	No 14, Taman Puncak Tringkap, Hulu Telom, 39100	+6054962324	10	68
 Medan Ikan Bakar Pasir Panjang	101.942092	2.415237	seafood_restaurant	restaurant	Kampung Telok, Pasir Panjang	+60196045864	10	68
 KFC	100.745643	5.608939	fast_food_restaurant	fast_food	No 22A & 22B Lot No 3838, Tingkat Bangunan PKNK, Jalan Baling, Kuala Ketil, 0930	+6044163854	10	68
 D'dangao Cafe & Restaurant	109.734923	1.799727	restaurant	restaurant	No.27, Kpg. Sebat Melayu, Kampung Sebat Baru, 94500	+60192859033	10	68
@@ -3325,7 +3293,6 @@ Keropok Lekor Ganu (stall)	113.936633	4.267808	fast_food	fast_food			10	69
 Keladan Cafe & Smoke House	112.343359	2.583670	fast_food	fast_food			10	69
 Village Burger	100.751749	5.521351	fast_food	fast_food			10	69
 Gerai Kak Mah	101.059013	5.599912	restaurant	restaurant	14-B Kampung Pahit Luar, Gerik	+60134020959	10	69
-Corner Home Stay Kluang-居銮角头間民宿茶餐厅	103.306076	2.066386	restaurant	restaurant	2 Jalan Kiaramas 8, Kluang, 86000	+60107065558	10	69
 Amsyar Tom Yam	111.331192	2.158799	restaurant	restaurant	K6, Belawai, 96150	+601118761608	10	69
 R&R Sup Kambing	100.401505	6.448958	restaurant	restaurant	Km5 Jalan Pauh, Mukim, 06010 Changlun, Kedah, 06050	+601110165336	10	69
 Kak Tiey Mee Udang Galah	101.882034	5.577062	restaurant	restaurant	Kg Renyuk\njln Jeli - Dabong,17610\nKuala Balah.Jeli.Kelantan\n\nhttps://goo.gl/	+601125769661	10	69
@@ -3340,10 +3307,8 @@ Bakso Viral Rampayan	116.498604	6.496690	restaurant	restaurant	Kota Belud, 89150
 Port Leypark D'Hana	100.869087	4.023509	restaurant	restaurant	Arena square, 36110	+601169533526	10	70
 Restoran Adni	100.899216	5.658221	restaurant	restaurant	Pulai, 09100	+60135423367	10	70
 Tapai kaklongtawai	101.074325	5.387220	asian_restaurant	restaurant	No 121 Jalan Mohd Said, Kg Kaki Bukit Tawai, Gerik, 33300		10	70
-Ahmad Ikan Bakar	101.963378	5.379457	seafood_restaurant	restaurant	Mempelam Jelawang, Dabong, 18200	+60193109116	10	70
 Kedai Makan Iwan	102.523598	3.788447	restaurant	restaurant	A-322 Lorong Merpati 2, Felda Melati Jengka 11, Maran, 26400	+60192790603	10	70
 D'gunung Mee Bandung	103.794930	2.507746	malaysian_restaurant	restaurant	Mersing - Endau, Tenglu, 86800	+60137387699	10	70
-茗茗小吃	111.785187	2.237559	restaurant	restaurant	Jalan Tanjung Kunyit, Sibu, 96000		10	70
 Simpang TungHup	117.296211	5.658533	diner	restaurant	jln teluped, Telupid		10	70
 Jaha Mee Celup	102.116219	5.936941	restaurant	restaurant	Lot 3929,Kg Chasi D,Danau To Uban, Pasir Mas, 17050	+60167609935	10	70
 Kak Zah Pokok Kelat Maggi Telur Sotong	102.351165	6.152749	restaurant	restaurant	Kampung Cherang Laut, Tawang, 16020	+60199970123	10	70
@@ -3385,7 +3350,6 @@ De' Dataran Manggis	100.595410	5.065639	restaurant	restaurant			10	70
 Sinalau Bakas Himbaan Bongol	116.402337	6.111838	restaurant	restaurant			10	70
 Kedai Makan Rashid	100.865585	3.950196	restaurant	restaurant	Sungai Dulang, Bagan Datuk, 36100	+60134557273	10	70
 Pitstop Route 109 Labu Kubong	101.038116	4.112909	diner	restaurant	Parit 9 6/R, Labu Kubong, 36600		10	70
-Jalong	101.144698	4.832400	food_and_drink	restaurant	Kampong Jalong Sungai Siput U Perak, 31100	+60194193737	10	70
 Pak Awang Gearbox	101.294228	3.840796	restaurant	restaurant	365, felda gunung besout 1, Sungkai, 35600	+60192613962	10	70
 寶記點心	102.359932	3.956460	breakfast_and_brunch_restaurant	restaurant	Lot 2163 Jalan Sungai Jan, Jerantut, 27000	+60162668637	10	70
 Warung DBayu	117.554459	5.826202	restaurant	restaurant	KG BAYU PERMAI, Kg.Kuala Sapi, 90107	+601135371654	10	70
@@ -3667,7 +3631,6 @@ SMKC 开中中学	111.670806	2.137180	school	school	KM 1 Jalan Kelupu, Kampung B
 Sekolah Kebangsaan Nanga Nyimoh, Song	112.542259	1.957486	public_school	school	Sekolah Kebangsaan Nanga Nyimoh,D/A Pejabat Pendidikan Daerah Song, Jalan Missio		10	72
 SK Long Banga	115.388915	3.203642	school	school	D/A Pejabat Pelajaran Daerah Baram. Marudi, Bario	+60132860075	10	72
 Sekolah Menengah Kebangsaan Sri Nangka	116.236122	6.211140	public_school	school	Surusop, 89150	+6088793779	10	72
-Simpang Rompon Cafe	116.284317	5.565230	cafe	cafe	simpang rompon, Tambunan, 89657	+60138777276	10	72
 Sekolah Kebangsaan Ladang Dublin	100.681022	5.350474	school	school	Sekolah Kebangsaan Ladang Dublin, Karangan, 09700	+601165736099	10	72
 SMK Pasoh 2	102.300499	2.943767	high_school	school	Serting Ulu, 72300	+6064961185	10	72
 Safe Motoring Academy Sdn Bhd (安全驾驶学院中心)	102.388527	2.556514	driving_school	school	Gemencheh, 73200	+6064317000	10	72
@@ -3679,7 +3642,6 @@ Sekolah Kebangsaan Bukit Paloh	103.164780	2.157867	elementary_school	school	Palo
 Sk Selangan Sarikei	111.559029	2.089411	elementary_school	school	Sarikei		10	72
 SMK Menumbok	115.354134	5.301331	high_school	school	Kuala Penyu	+6087831282	10	72
 SK Guar Napai	100.385171	6.384150	elementary_school	school	Unnamed Road, Guar Napai, 06100	+6049243770	10	73
-Madrasah Muhammadiah - Sik Kedah	100.654175	5.876699	education	school	Kampung Charok Tala, Jeniang, 08210	+60134884814	10	73
 D'Kolam Cafe Halida	100.916839	4.125011	cafe	cafe	Taman Halida Felcra Changkat Lada, 36800	+60199291592	10	73
 SK Ladang Taku Kuala Krai	102.160515	5.562176	school	school	Ladang Taku, Kuala Krai, 18000	+601165734511	10	73
 Sekolah Kebangsaan Jelor	102.384407	5.896717	school	school	Jalan Kampung Jelor-Gunong, Pasir Puteh, 16800	+6097529155	10	73
@@ -3712,7 +3674,6 @@ SK Kibubuk / Sahabat 1, Pitas	116.977112	6.641260	elementary_school	school	SK Ki
 SK Dandun	117.016838	6.659573	elementary_school	school	Sekolah Kebangsaan Dandun Peti Surat 235, Pitas, 89100		10	73
 Sekolah Kebangsaan Nami	100.760261	6.052877	school	school	Naka	+6047510016	10	73
 SMK SG BAYOR - Sebayu	100.767967	5.250515	school	school	Sungai Bayor, Selama, 34140	+6058394580	10	73
-Bigbike Cafe	101.879097	5.700898	cafe	cafe	LOT 2008 BANDAR BARU, Jeli, 17600	+60197795990	10	73
 Sekolah Kebangsaan Lui Timur	102.408852	3.067599	middle_school	school	Serting Ilir		10	73
 Sekolah Rendah Air Kuning Selatan	102.470398	2.487258	school	school	Ayer Kuning		10	73
 Sk Felda Bukit Sagu 2	103.188025	3.964158	elementary_school	school	SK (FELDA) BUKIT SAGU 2, Kuantan, 25730		10	73
@@ -3807,7 +3768,6 @@ SK Engkabang	111.210266	1.984126	school	school	Kabong		10	74
 PPKI SK Bawang Tian	111.501617	2.642054	education	school	JALAN BAWANG TIAN, Matu, 96250		10	74
 Smk Sedaya Kanowit	112.197403	2.116915	school	school	Km. 72, Jln. Nibong Tada, Kanowit, 96700		10	74
 SK Long Teran	114.147797	3.613405	school	school	Long Teran Kiri		10	74
-SJK (C) Hua Nam	114.348351	4.129391	elementary_school	school	KM 25, Jalan Poyut, Marudi, 98050		10	74
 Pusat Pendidikan Muhammad Al-Fateh	116.526352	6.415061	religious_school	school	Kampung Kawang-Kawang, 89150	+60192738581	10	74
 SK Narawang	116.779381	6.006855	elementary_school	school	Ranau		10	74
 Pejabat Pendidikan Daerah Pitas	117.141853	6.909265	education	school	Pitas, Sabah, 89100	+6088616126	10	74
@@ -3815,7 +3775,6 @@ Sk Balaban Jaya	117.608856	5.819669	public_school	school	Unnamed Road, Beluran, 
 Paumira HQ	102.842255	2.074543	bakery	bakery	KM13,KAMPUNG TANAH MERAH MERAH ,PAGOH., Muar, 84600	+60127434086	10	74
 MS Maju Utara Nursery	100.285173	6.517987	nursery_and_gardening_store	shop	Chuping, 02500	+60125970658	10	75
 MARDI Jelebu	102.227685	3.050033	medical_research_institute	doctors	Simpang Durian, 72400	+6064914672	10	75
-Klinik Kesihatan Jerangau	103.190041	4.905133	medical_clinic	doctors	felda jerangau, Dungun, 21820	+6098384333	10	75
 Klinik Kesihatan Pengkalan Berangan	103.139153	5.109722	doctors_office	doctors	T2, Kampung Pengkalan Berangan, 21040		10	75
 Klinik Desa Keratong 2	102.875924	2.909894	medical_clinic	doctors	Felda Keratong 2, Bandar Tun Razak Rompin, 26900	+6094531642	10	75
 Hidden Gem Garden	110.160819	1.640171	nursery_and_gardening_store	shop	Jln Taman Negara Kubah, Kuching, 93050	+60124305185	10	75
@@ -3828,8 +3787,6 @@ Klinik Kesihatan Belawai	111.232391	2.197698	health_care	doctors		+6084815219	10
 Klinik Kesihatan Tian Matu	111.516030	2.635683	medical_clinic	doctors	Matu		10	76
 Klinik Desa Chuchoh Putri	102.320084	5.382293	outpatient_care_facility	doctors	Chuchoh Putri, Olak Jeram, 18000	+6099480034	10	76
 Klinik Kesihatan Durin	111.971923	2.138110	medical_clinic	doctors	Sibu		10	76
-Klinik Kesihatan Suai Tegageng	113.625481	3.712775	medical_clinic	doctors	Jalan Suai-Niah, 98200		10	76
-Klinik Kesihatan Suai Tegageng	113.664391	3.759989	medical_clinic	doctors	Jalan Suai-Niah, 98200		10	76
 Rogayah Frozen Food	102.559279	3.254809	specialty_foods_store	shop	188-A, Felda Triang 3, Bera, 28200	+601112333646	10	76
 Klinik Kesihatan Ulu Kimanis	115.956696	5.569040	medical_clinic	doctors	Jalan Bukit Manggis, Papar, 89600		10	76
 โรงพยาบาลตรัง	102.654991	4.916069	health_care	doctors	69 ถ.โคกขัน, 92000		10	76
@@ -4523,7 +4480,6 @@ Handphone World IT Mall	101.109613	4.660272	shopping_mall	shop	A5 @ Perak IT Mal
 SPA City Mall	102.233581	2.261033	shopping_mall	shop	Lot 19396, Jalan Ttc 26, Batu Berendam, 75250		11	47
 Nilai 3 Street Mall	101.812944	2.853703	shopping_mall	shop	6 Jalan Nilai 3/1, 71800		11	47
 Horizon Mall	103.640596	1.446527	shopping_mall	shop	1 Jalan EKA, Iskandar Puteri, 79100	+6072445872	11	47
-MYDIN Sarawak	110.363663	1.573479	shopping_mall	shop	20 Jalan Demak Laut, Kuching, 93050	+601596095086	11	47
 Nafas Mall Tg Agas	102.556175	2.062784	shopping_mall	shop	NAFAS MALL, LOT 3153, JALAN KESANG, TG AGAS, Muar, 84000		11	47
 SK Mall	100.365798	6.099290	shopping_mall	shop	Alor Setar, 05300		11	47
 MYDIN Whosale Hypermarket Semenyih	101.819139	2.968020	shopping_mall	shop	1 Jalan Anggerik Emas 1, Semenyih, 43500	+60163825520	11	47
@@ -5778,7 +5734,6 @@ Kean Tao Baptist Church	103.329352	3.832632	baptist_place_of_worship	place_of_wo
 Masjid Tareq Bin Ziyad Kempadang Perdana	103.314500	3.736005	muslim_place_of_worship	place_of_worship	Jalan Kempadang Perdana 2, Kuantan, 26060		11	63
 Surau Kilang Padi	103.425987	4.728667	muslim_place_of_worship	place_of_worship	10, Jalan Kubur, Sura, 23000	+60137282426	11	63
 Masjid Haji Wan Muda (Tok De)	103.403297	4.215292	muslim_place_of_worship	place_of_worship	Cukai		11	63
-笨珍靈隠寺 Pontian Ling Yin Si Temple	103.424928	1.501480	religious_organization	place_of_worship	Jalan Pt. Mesjid 82000 Pontian,Johor		11	63
 Calvary City Church Gelang Patah	103.584160	1.470842	christian_place_of_worship	place_of_worship	1, J/4, Persiaran Nusaria, Iskandar Puteri, 81550	+60167748093	11	63
 Masjid Jamek Gelang Patah	103.587241	1.451895	muslim_place_of_worship	place_of_worship	Masjid Jamek Gelang Patah, Jalan Mentimun, Iskandar Puteri, 81505	+60137013381	11	63
 大善寺 (大善玄术风水阁)	103.852592	1.674324	buddhist_place_of_worship	place_of_worship	15 Jalan SS 1/1, Kota Tinggi, 81900	+60197792117	11	63
@@ -5793,8 +5748,6 @@ Usj Page	111.873565	2.278316	religious_organization	place_of_worship	1339 Lorong
 Tudan Methodist Church	114.027710	4.494054	christian_place_of_worship	place_of_worship	3, Jln Perdana, Miri, 98000	+6085647533	11	63
 Menggatal Anglican Church	116.157586	6.026784	anglican_or_episcopal_place_of_worship	place_of_worship	Menggatal Batu ,Menggatal Peti Surat 192, Menggatal,, 9, Jalan Tuaran, Kota Kina	+60164226167	11	63
 St. Catherine's Church	116.141708	5.987710	christian_place_of_worship	place_of_worship	WDT 10, Kota Kinabalu, 89359	+60173290725	11	63
-巴色会新耕堂 BCCM Singkang	118.010254	5.883646	religious_organization	place_of_worship	Jalan Gereja Off Mile 10 Jalan Labuk, Sandakan, 90000	+6089666136	11	63
-巴色会新耕堂 BCCM Singkang	118.008194	5.875311	religious_organization	place_of_worship	Jalan Gereja Off Mile 10 Jalan Labuk, Sandakan, 90000	+6089666136	11	63
 Pa Lungan Old Airport	115.529056	3.789056	airport	airport			11	63
 Singapore Changi Airport (SIN)	103.993503	1.347741	airport	airport			11	63
 Anduki Airport	114.379823	4.635676	airport	airport			11	63
@@ -5905,7 +5858,6 @@ St. Edmund Church Limbang - SECL	115.001802	4.740552	christian_place_of_worship	
 Masjid Kg Beringis Papar	115.997017	5.795264	muslim_place_of_worship	place_of_worship	Papar		11	63
 St. Anthony Catholic Church	115.947524	5.128424	roman_catholic_place_of_worship	place_of_worship	89908, Jalan Tenom - Keningau, 89900		11	63
 Gereja UPC Kg. Muhibbah	116.175682	6.050184	christian_place_of_worship	place_of_worship	Kota Kinabalu, 89200		11	63
-Gereja Pcs Angkob	116.709915	6.789026	christian_place_of_worship	place_of_worship	Kg Angkob, Kudat, 89050		11	63
 Masjid Nurul Hidayah Kg Sibugal	118.022774	5.921816	muslim_place_of_worship	place_of_worship	Batu 10, Sandakan, 90009	+601125703347	11	63
 Masjid Nurul Islam Sungai Itau	99.827218	6.417754	muslim_place_of_worship	place_of_worship	Jalan Sungai Itau, Ayer Hangat, 07000	+601124205867	11	63
 Masjid Jamek Beseri	100.228638	6.555594	muslim_place_of_worship	place_of_worship	Jalan Kaki Bukit, Beseri, 02400		11	63
@@ -5921,7 +5873,6 @@ Masjid Al-Ma'arufiah	100.844345	3.816606	muslim_place_of_worship	place_of_worshi
 Masjid Al Ansar Buntong	101.053908	4.586749	muslim_place_of_worship	place_of_worship	Masjid Al-Ansor, Laluan Sungai Pari, Ipoh, 30100		11	63
 Masjid Sultan Muhammad Shah	101.034285	3.734802	muslim_place_of_worship	place_of_worship	Jalan Parit 1 Bagan Terap, Sungai Besar, 45400	+60133586224	11	63
 Vihara Buddha Gotama	101.198479	4.257112	buddhist_place_of_worship	place_of_worship	Lot 5252, Kampar, 35350	+60124697483	11	63
-峇东新村南天宫盤古帝皇	101.231628	3.427619	religious_organization	place_of_worship	1a Jalan Seri Tiram 9, Tanjung Karang, 45500		11	63
 Masjid Al Ehsan	101.337517	3.138163	muslim_place_of_worship	place_of_worship	Jalan Masjid, Kapar, 42200		11	63
 Masjid Nurul Iman Kg Ijok	101.402252	3.313533	muslim_place_of_worship	place_of_worship	Batu 8 Ijok, 45600		11	63
 Masjid Kampung Perepat	101.353858	3.100849	muslim_place_of_worship	place_of_worship	Jln Kebun Baru, Kapar, 42200	+60388864282	11	63
@@ -5932,11 +5883,9 @@ Surau Alhayy Putra Heights	101.563660	2.984699	muslim_place_of_worship	place_of_
 Masjid Al Ehsan Sg Lang Tengah Banting	101.521515	2.789648	muslim_place_of_worship	place_of_worship	Banting		11	63
 Maahad Tahfiz Al-Kholidi	101.678345	3.428048	religious_organization	place_of_worship	Batang Kali, 48200	+601159615315	11	63
 Sau Seng Lum 修成林展览中心(五百罗汉)	101.601936	2.930614	buddhist_place_of_worship	place_of_worship	Pusat Pameran, Jalan Putra Perdana 10, Taman Putra Perdana, 47100 Puchong, Selan	+60166879119	11	63
-黄老仙师慈德堂Lukut	101.838510	2.559630	buddhist_place_of_worship	place_of_worship	Jalan Kampung Sri Parit, Port Dickson, 71010		11	63
 Surau An Nashr	101.876671	2.954281	muslim_place_of_worship	place_of_worship	No. 16, Jalan TTS 4/10, Semenyih, 43500		11	63
 Surau Kampung Selendang	101.966019	4.229001	muslim_place_of_worship	place_of_worship	Padang Tengku, 27100	+60139225143	11	63
 Masjid As-Syuhada Kem Terendak Melaka	102.122901	2.288172	religious_organization	place_of_worship	Kem Terendak, Sungai Baru Tengah		11	63
-Masjid Mukim Kamil Hassan	102.209442	6.044427	muslim_place_of_worship	place_of_worship	Masjid Mukim Kamil Hassan,Kampung Chabang Tiga Pendek, 15100	+60199877469	11	63
 Keng Choo Temple	102.162247	5.832207	buddhist_place_of_worship	place_of_worship	Jln Pasir Mas - Tanah Merah, 17500		11	63
 Masjid Kusial Baru	102.137077	5.756981	muslim_place_of_worship	place_of_worship	Kampung Kusial Baru, Ulu Kusial, 17500		11	63
 馬六甲文廟(龍山宮)張公聖君	102.194474	2.321150	buddhist_place_of_worship	place_of_worship	NO. 383 JALAN LENDU RUMBIA 78000 ALOR GAJAH, Rembia		11	63
@@ -5960,7 +5909,6 @@ Surau Asy-Syafie	103.336578	3.849027	muslim_place_of_worship	place_of_worship	41
 Masjid Kampung Baru Kuala Abang	103.404275	4.821976	muslim_place_of_worship	place_of_worship	Dungun, 23050		11	63
 Surau Al Ikhlas	103.685165	1.636943	muslim_place_of_worship	place_of_worship	Jalan Idaman 2/15, Senai, 81000	+6078146690	11	63
 士乃立德堂	103.638663	1.604358	buddhist_place_of_worship	place_of_worship	47, Jalan Selesa 4, Senai, 81400	+6075991343	11	63
-瑪麗哈堂 Malihah Methodist Church	110.251115	1.516357	christian_place_of_worship	place_of_worship	Lot 241, Taman Malihah, Jalan Belatok, 93050 Kuching, Sarawak		11	63
 St. David's Anglican Church	110.301094	1.455145	christian_place_of_worship	place_of_worship	Kampung Bumbok, Kuching, 93250		11	63
 Kota Samarahan Baptist Church	110.462182	1.450350	christian_place_of_worship	place_of_worship	S/L 17, Phase 16, Jln Datuk Mohammad Musa, Kota Samarahan, 94300	+60138239030	11	63
 Darul Taqwa Mosque	110.495133	1.457456	muslim_place_of_worship	place_of_worship	Jln Datuk Mohammad Musa, Kota Samarahan, 94300		11	63
@@ -6024,7 +5972,6 @@ Masjid Papar	115.973755	5.694091	muslim_place_of_worship	place_of_worship	Pekan,
 masjid nurul hidayah	116.047775	5.867087	muslim_place_of_worship	place_of_worship	KG.MERUNTUM, Putatan		11	64
 Masjid Tun Juhar Pekan Sukau	118.258766	5.520041	muslim_place_of_worship	place_of_worship	Jalan Sukau Kinabatangan, Sandakan, 90200		11	64
 Ranis Lodge	99.752603	6.371701	bed_and_breakfast	lodging	Lot 1261 Kampung Nyior Chabang, Langkawi, 07000	+601133588900	11	64
-The Lagoon Water Resort	99.718819	6.318050	hotel	lodging	Langkawi Lagoon,Jalan Kuala Muda,Mukim Padang Mat Sirat, Padang Matsirat, 07000	+60126502203	11	64
 Langkawi Primrose Seaview	99.802017	6.438670	hotel	lodging	Jalan Tanjung Rhu, Ayer Hangat, 07000	+601118501366	11	64
 Sunset Valley Holiday Houses	99.795189	6.342658	hotel	lodging	Sunset Valley, Lot 2220, Jalan Makam Mahsuri, Ulu Melaka, 07000	+6049551055	11	64
 Noor Boutique Hotel	100.143661	6.395991	hotel	lodging	Noor Boutique Hotel, Kuala Perlis, 02000	+601135792025	11	64
@@ -6053,9 +6000,7 @@ Hotel O Pavilion Inn Hotel	100.642555	4.224686	hotel	lodging	No. 28 & 29, Taman,
 Tanjung Uda River Resort	100.688958	4.246298	hotel	lodging	Kampung, Sitiawan, 32200	+60195060353	11	64
 Seri Ternas Resort	100.770493	5.929803	resort	lodging	Tasik Beris, 08200	+60173021730	11	64
 Hibiscus Sedim	100.773163	5.406033	hotel	lodging	Lubuk Buluh, Sungai, Sedim, 09700	+60107754928	11	64
-真佛宗爱大华明法堂	100.746643	4.284972	buddhist_place_of_worship	place_of_worship	No.96, Tingkat Bawah, Kedai Pejabat Teres Tiga Tingkat, Taman Dindings, Sitiawan	+6056724635	11	64
 Amigo Hotel	100.967407	4.354553	hotel	lodging	No 382 & 382A, Persiaran SIBC 14, Seri Iskandar Business Centre, Perak Darul Rid	+6053712912	11	64
-D'village Hotel & Villas	100.999207	4.869950	hotel	lodging	Lot 1380 Karai, Kota Lama Kanan	+6057576101	11	64
 Tingkat Valley	101.061043	4.671142	hotel	lodging	lot 320064, Ipoh, 30020	+60125360277	11	64
 Masjid As-Sobirin Bandar Lahat Baru	101.050766	4.522920	religious_organization	place_of_worship	Ipoh		11	64
 Surau Kampung Tersusun Seri Rahmat	101.073442	4.489059	muslim_place_of_worship	place_of_worship			11	64
@@ -6159,10 +6104,8 @@ Blue Mountain Lodge	116.578818	5.984803	lodge	lodging	kg giman, Ranau, 89308	+60
 Gathering Village	116.598350	6.023116	lodge	lodging	Lot C22, Mesilau, Ranau, 89308	+60138153268	11	64
 Kinabalu Pine Resort	116.579590	5.982038	hotel	lodging	Locked Bag 15, Ranau, 89308	+6088889388	11	64
 Wind Valley Farmstay	116.600640	6.012459	holiday_rental_home	lodging	Jalan kampung mendaki, mesilau, Ranau, 89307	+60128212543	11	64
-Tambiau Forest Ranau	116.612770	5.924320	hotel	lodging	Jalan Kibbas Mohimboyon Kundasang, Ranau, 89308	+60128949578	11	64
 GL Hotel	116.774010	6.495381	hotel	lodging	Jalan Tandek, Kota Marudu, 89100	+60195517788	11	64
 Masjid Babussalam	117.875815	4.284064	muslim_place_of_worship	place_of_worship	Kampung Tanjung Batu Darat, Tawau		11	64
-St Mark's Catholic Church	117.975449	5.887136	roman_catholic_place_of_worship	place_of_worship	Miles 14, Sandakan, 90000		11	64
 Tanini Sepilok - Sabah, Borneo	117.950738	5.876799	hotel	lodging	Nature Lodge Sepilok, Off, Jalan Sepilok, Mile 4, Jalan Labuk, Sepilok, 90000 Sa	+60168302038	11	64
 Masjid Ummu Bariah	117.997543	4.292397	muslim_place_of_worship	place_of_worship	Tawau		11	64
 Masjid Asma Ul Husna Kg. Tinusa 2	118.091881	5.887123	muslim_place_of_worship	place_of_worship	Sandakan		11	64
@@ -6189,7 +6132,6 @@ Homestay Sri Semilang, Juru, Penang	100.416008	5.325749	hotel	lodging	Bagan Nyiu
 Kurau Inn Boutique Farmstay	100.422676	5.018008	hotel	lodging	No. 30, Parit Mat Ali, Kuala Kurau, 34350	+60192407332	11	64
 Kg Masjid Lama	100.472420	6.125696	muslim_place_of_worship	place_of_worship	kg masjid lama, Alor Setar		11	64
 Surau As-sobirin	100.529854	5.201044	muslim_place_of_worship	place_of_worship	Sungai Jawi, 14200		11	64
-Semeliang Village Resort	100.598701	6.265112	hotel	lodging	Kampung Semeliang, Kuala Nerang, 06300	+60197149689	11	64
 Masjid Tok Mo Reh, Kubur Panjang	100.570297	6.094237	muslim_place_of_worship	place_of_worship	Kg Perupok, Kubur Panjang, 06760		11	64
 Masjid Al-Ridzuan	100.583710	4.984261	muslim_place_of_worship	place_of_worship	Mukim Bagan Serai, 34300	+60388864000	11	64
 Hotel O D Mama Chalet	100.645950	5.813523	hotel	lodging	Klinik Kesihatan Jeniang, Jalan Gurun - Kepala Batas, Kampung Begia, Sik, Kedah,		11	64
@@ -6216,7 +6158,6 @@ Chalet Desa Bagan	101.699593	2.613954	cottage	lodging	Chalet Desa Bagan, Sepang,
 C’Sjarni Resort	101.860207	3.208507	resort	lodging	1501, B52, C’Sjarni Resort, Kampung Kuala Pansoon, Hulu Langat, 43100	+60176141849	11	64
 Surau Sayyidus Syuhada	101.798447	3.062906	muslim_place_of_worship	place_of_worship	2, Jalan Seri Budiman 2/1, Cheras, 43100		11	64
 Surau Tengah Jln Enam Kaki	101.856598	2.870564	muslim_place_of_worship	place_of_worship	Jalan Enam Kaki, Beranang, 43700		11	64
-PD Seaview Paradise Lagoon Apartment	101.822632	2.517851	hotel	lodging	Badan Pengurusan Bersama Paradise Lagoon Apartment, 2 Jalan Pantai, Port Dickson	+60183917680	11	64
 Masjid Kampung Jeram Besu	101.934944	4.010871	muslim_place_of_worship	place_of_worship	Kampung Jeram Besu, Pahang, Sega, 27660	+6097431616	11	64
 Sailor's Rest	101.884521	3.313893	hotel	lodging	Lorong Dato' Panglima, Kuala Lurah, Bentong, 28750	+60123609227	11	64
 Eco Venture Village	101.867202	3.028862	hotel	lodging	Lot PT 1351, Jalan Sungai Lalang, Hulu Semenyih, 43500	+60122662088	11	64
@@ -6273,10 +6214,7 @@ Masjid Al-Amin	116.054382	5.876048	muslim_place_of_worship	place_of_worship	Loro
 Gayang friendly water house homestay	116.149971	6.112078	hotel	lodging	off taman D Sri gayang ,kg Gayang , jalan sulaman , 89208 Tuaran ,Sabah, malaysi	+601171111618	11	64
 Kionsom Baptist Retreat Centre	116.190971	5.977573	resort	lodging	Km7. 2 jalan waterfall Kionsom inanam, Kota Kinabalu, 88450	+6088383088	11	64
 Kasih Sayang Hill Resort	116.206429	5.997101	hotel	lodging	Kampung Sinagang Bukit Kokol Manggatal, 118, Jalan Kokol Poring-Poring, Menggata	+60168333856	11	64
-St. Stephen Liau Church	116.234161	5.429370	christian_place_of_worship	place_of_worship	Kg. Liau Laut, Keningau, 89007		11	64
-St. Stephen Liau Church	116.233789	5.419070	christian_place_of_worship	place_of_worship	Kg. Liau Laut, Keningau, 89007		11	64
 Masjid Kg. Kaguraan	116.500886	6.456354	muslim_place_of_worship	place_of_worship	Jalan Kampung Kaguraan, Kota Belud, 89150		11	64
-Kg. Paris 1, Sg. Takala , Kinabatangan	117.955818	5.404135	muslim_place_of_worship	place_of_worship	Jalan Lasim kg.paris 1, Kinabatangan		11	64
 Masjid Kampung Paya Redan	102.780742	2.159245	place_of_worship	place_of_worship			11	64
 Masjid Al-Falah	102.755109	2.112358	place_of_worship	place_of_worship			11	64
 Masjid Nurul Iman	101.491243	2.913806	place_of_worship	place_of_worship			11	64
@@ -7110,7 +7048,6 @@ Anis Homestay Gua Musang	101.962013	4.840271	holiday_rental_home	lodging	PT12237
 Masjid Kariah Sawah Raja	102.084785	2.517836	muslim_place_of_worship	place_of_worship	Kampung Sawah Raja, Rembau, 71350		11	64
 Kg Londang, Masjid Tanah, Melaka	102.093712	2.346272	muslim_place_of_worship	place_of_worship	Masjid Tanah	+60183880821	11	64
 Masjid As Solihin	102.159119	6.105963	muslim_place_of_worship	place_of_worship	LOT 942, Bunut Susu, 17020	+60129641384	11	64
-CT-ONE Islamic Center CIC	102.196145	5.508420	muslim_place_of_worship	place_of_worship	Kompleks CIC Lot 309 Kampong Tualang, Kuala Krai, 18000		11	64
 大願山琉璃光王寺	102.161995	3.196462	buddhist_place_of_worship	place_of_worship	168 ，batu1/2 jalan ，kampung baru, Bentong, 28730	+60175226400	11	64
 Surau Ar-Rayyan	102.189613	2.296140	muslim_place_of_worship	place_of_worship	69, Jalan BS 11, Tanjung Minyak, 76450	+60136846941	11	64
 Mabohai Resort Klebang	102.179725	2.220733	resort	lodging	3854C, Off, Jln Klebang Kecil, Bukit Rambai, 76400	+6063155933	11	64
@@ -7151,7 +7088,6 @@ Masjid Al Hidayah Haji Yusuf	117.940453	4.247562	muslim_place_of_worship	place_o
 Masjid Al-Hidayah	117.937614	4.250737	muslim_place_of_worship	place_of_worship	Batu 4.5, Kampung Hidayat Apas, Tawau, 91007		11	64
 Abai Jungle Lodge	118.381233	5.685457	hotel	lodging	47 km from the river mouth of Kinabatangan River Abai		11	64
 Eagles Nest Retreat	99.711090	6.369360	hotel	lodging	319-1A batu ara, Jambatan Kuala Triang, Padang Matsirat, 07000	+60122039710	11	64
-Hujung Kampung	99.745049	6.313606	bed_and_breakfast	lodging	1163 Kampung Padang Linchai, Mukim Kedawang, 07000	+60164475647	11	64
 Senari Bay Resort	99.720116	6.303468	hotel	lodging	Kuala Cenang, MK, Jalan Pantai Chenang, Langkawi, 07000	+60132440314	11	64
 DRYM Valley	99.756050	6.287814	cottage	lodging	120 Kampung Kuala Temonyong, Langkawi, 07000	+6049523496	11	64
 Masjid Ar-Raudhah	100.180267	6.507374	muslim_place_of_worship	place_of_worship	Jalan Abi Batas Paip, Kurong Batang, 01000	+60125637785	11	64
@@ -7167,7 +7103,6 @@ Surau An-Nur, Kampung Petai Kudung	100.581368	6.106399	muslim_place_of_worship	p
 Masjid Jannah Al-Makwa	100.552979	5.476161	muslim_place_of_worship	place_of_worship	Pekan Padang Serai, 09400 Kedah, Naga Lilit, 09010		11	64
 Masjid Saidina Umar Al Khatab	100.624062	5.501175	muslim_place_of_worship	place_of_worship	Padang Meha		11	64
 Surau Darul Taqwa	100.615944	4.953380	muslim_place_of_worship	place_of_worship	345, Lrg Taqwa, Selinsing, 34400		11	64
-DoubleTree by Hilton Damai Laut Resort	100.611038	4.273860	hotel	lodging	Jalan Damai Laut, Lumut, 32200	+6056843333	11	64
 Sri Sithi Vinayagar Temple Pokok Assam	100.743042	4.825274	hindu_place_of_worship	place_of_worship	Sri sithi vinayagar Temple, Taiping		11	64
 KEDA Resort and Holidays	100.825530	5.860424	hotel	lodging	Kampung Bendang Man, 08200, Kampung Chepir	+60139360369	11	64
 Kg Batu Masjid Temoh Perak	101.202126	4.226695	muslim_place_of_worship	place_of_worship	Chenderiang		11	64
@@ -7197,7 +7132,6 @@ Masjid Al-Faizin Kampung Bukit Tembakau	102.343995	2.171441	muslim_place_of_wors
 Surau Kampung Desa Murni	102.394662	3.533630	muslim_place_of_worship	place_of_worship	Songsang, 28020		11	64
 GM Homestay Kuala Besut	102.512077	5.808795	holiday_rental_home	lodging	26, 21, Jln Gong Manok, Pengkalan Nangka, 22300	+60199132877	11	64
 Hotel Bajet Mughoh Sengoti	102.550117	5.774944	hotel	lodging	Sekolah Kebangsaan Tengku Mahmud 1, Depan, Kampung Raja, 22200	+6096904889	11	64
-Masjid Beting Lintang, Besut, Terengganu	102.627670	5.764839	religious_organization	place_of_worship	Masjid Kampung Beting Lintang, Tembila, 22200	+601174871744	11	64
 Surau Khusyu'iyyah	102.583557	2.017162	muslim_place_of_worship	place_of_worship	No. 4, 1, Jln Abdul Rahman, Muar, 84000		11	64
 Masjid Paya Pulai Segamat	102.827126	2.492208	muslim_place_of_worship	place_of_worship	Segamat	+60127700706	11	64
 Redang Mutiara Beach Resort	103.019875	5.755534	resort	lodging	Kampung Pantai Merang, Setiu, Pulau Redang, 21010	+6096531158	11	64
@@ -7270,7 +7204,6 @@ Gereja St. Marcellinus	116.122421	5.948483	christian_place_of_worship	place_of_w
 Masjid Apin-Apin, Keningau, Sabah.	116.200211	5.471010	muslim_place_of_worship	place_of_worship	MASJID PEKAN APIN-APIN KENINGAU		11	64
 The Beachaven Chalets	116.318733	6.353359	hotel	lodging	Pantai Lagau, Kg. Pengkalan Peturu, 89150	+60189691260	11	64
 Muan's Homestay	116.434776	6.377758	hotel	lodging	Kota Belud, 89150	+60198021279	11	64
-Tambiau Forest Ranau	116.620027	5.922313	hotel	lodging	Jalan Kibbas Mohimboyon Kundasang, Ranau, 89308	+60128949578	11	64
 Kinomulok Garden	116.711076	5.993273	hotel	lodging	Kg Lohan Ulu, Ranau, 89307	+601112088537	11	64
 Hibiscus Beach Retreat	116.731079	7.002602	hotel	lodging	Hibiscus Villa, Jalan Marang Parang, Kudat, 89058	+60198950704	11	64
 Masjid Nurul Muttaqin Kg Che Ok	100.224937	6.365274	muslim_place_of_worship	place_of_worship	142, Jalan Tengku Budriah, Simpang Empat, 02600		11	65
@@ -7345,7 +7278,6 @@ Shell	100.257072	6.643765	gas_station	fuel	7 Jalan Padang Besar, 02100	+60139057
 Shell	100.258904	6.483019	gas_station	fuel	R9, Kangar, 02500	+601136208230	11	65
 Ecah Village	100.261772	6.420453	lodge	lodging	No 1, Pt5049, Lorong Ria, Arau, 02600	+60175523664	11	65
 Masjid Nurul Hamim Kechor	100.203674	6.464567	muslim_place_of_worship	place_of_worship	Kangar, 01000		11	65
-โรงแรม เอ็มเค เกรสเฮ้าส์ ปาดังเบซาร์	100.311928	6.668690	hotel	lodging	2 ถนนชายแดน ตำบลปาดังเบซาร์, Padang Besar, 90240		11	65
 Inapan Desa Felda Homestay	100.283363	6.663972	hotel	lodging	No24 ,Blok 1, Padang Besar, 02100	+60125561252	11	65
 Shell	100.457161	5.981257	gas_station	fuel	7653 GM, Pendang, 06700	+60194000361	11	65
 Madrasah Addiniyah Al-Yusufiyyah	100.440475	5.835896	religious_organization	place_of_worship	Madrasah Addiniyah Al-Yusufiyyah, Jalan Lubuk Kawah, Teroi, Yan, 06900		11	65
@@ -7436,7 +7368,6 @@ BHPetrol Desa Baiduri	101.155763	5.450355	gas_station	fuel	PT12777, Jalan Gerik 
 Surau Hj Ibrahim	101.322670	3.224556	hotel	lodging	Kuala Selangor		11	65
 D' Merbau Homestay & Laman Kahwin	101.509903	3.216145	hotel	lodging	Lot 1131, Lorong 3, Kampong Merbau Sempak, Sungai Buloh, 47000	+60192725052	11	65
 Masjid Al-Islah	101.457238	2.865320	muslim_place_of_worship	place_of_worship	Bandar, 42700	+60193065962	11	65
-Morib Bay Resort CIty	101.462143	2.757415	hotel	lodging	MORIB BAY RESORT CITY SALES OFFICE, Jalan Ketingting, Bandar Peranginan Seri Mor	+60126187569	11	65
 Surau Al-Hijrah @ Taman Matang Jaya	101.570023	3.248750	muslim_place_of_worship	place_of_worship	Jalan Matang Jaya 5, Sungai Buloh, 47000	+60135336440	11	65
 Surau Muhammadiah	101.633484	3.450485	muslim_place_of_worship	place_of_worship	Taman, Perumahan Batu 30, Ulu Yam, 48200		11	65
 La Quinta Haven Villa	101.856964	2.849844	hotel	lodging	Lot. 103, Persiaran Akademik 2, Setul, 71700	+601123516316	11	65
@@ -7463,7 +7394,6 @@ The Fern, Meridin East	103.957084	1.511731	lodging	lodging	Jalan Anggerik, Besta
 Surau Al-Ghufran, Bandar Bestari Perdana	103.951523	1.506626	muslim_place_of_worship	place_of_worship	Jalan Ixora 6, Pasir Gudang, 81700		11	65
 D'Pantai Stay	109.647644	2.005013	lodge	lodging	Kpg Telok Melano, Sematan	+601136645440	11	65
 古晋摩拉端民安路法主庙	110.363228	1.440463	religious_organization	place_of_worship	Lorong kembara, Kota Samarahan	+60128887566	11	65
-BEM On The ROCK	114.012437	4.375970	christian_place_of_worship	place_of_worship	Lot 10167 Blok 1, Jalan Miri By Pass Miri, 98000	+60178201403	11	65
 Masjid Ar-Rauhdah, Kg Lumadan	115.684090	5.273961	muslim_place_of_worship	place_of_worship	Kampung Lumadan, Beaufort, 89800		11	65
 Cinta Villa Homestay Mesilau - CVH	116.558395	6.074669	holiday_rental_home	lodging	Mesilau, Kundasang, Ranau	+601110356180	11	65
 Slagon Homestay	116.676024	5.926867	hotel	lodging	jalan matan, Ranau, 89300	+60198628781	11	65
@@ -7598,7 +7528,6 @@ Bonheur at Karambunai	116.118668	6.123188	hotel	lodging	Precinct Dillenia Nexus 
 Masjid Nurul Ikhwan Kg. Gayang	116.150200	6.136378	muslim_place_of_worship	place_of_worship	Kg gayang, Tuaran, 89200	+60109300595	11	65
 Masjid Ar-Rasyid Kota Ayangan	116.187309	5.349809	muslim_place_of_worship	place_of_worship	Kampung Kota Ayangan, Keningau, 89000		11	65
 Gereja SDA Kelawat, Minangkob	116.353088	6.314429	christian_place_of_worship	place_of_worship	Gereja SDA Kelawat, Minangkob, Kota Belud, 89150		11	65
-Cabana Retreat	116.500168	6.516455	hotel	lodging	Jalan Rampayan Laut, Kota Belud, 89150	+60138850903	11	65
 Gereja SIB KIBBAS	116.634246	5.945179	christian_place_of_worship	place_of_worship	Ranau, 89308	+60195331320	11	65
 Masjid datuk hj basra	117.977623	5.922148	muslim_place_of_worship	place_of_worship	Sandakan		11	65
 SGI Vacation Club	100.600914	4.259210	hotel	lodging	1, Hala Damai 2, Lumut, 32200	+60122173194	11	65
@@ -7623,13 +7552,11 @@ Riverbug Base Camp	116.273476	6.098975	lodging	lodging	Kiulu, 89250	+60198204921
 Kokol Heights	116.223268	5.994485	holiday_rental_home	lodging	KM14 Jalan Kokol Poring-Poring, Kota Kinabalu	+60102168798	11	65
 Teratak Kiulu Lodge	116.286278	6.056343	lodge	lodging	Unnamed Road, 89250, Kiulu	+60198502434	11	65
 Flextronics A1	100.414818	5.351561	lodging	lodging	13 Tingkat Perusahaan 1, Bukit Mertajam, 14000		11	65
-Tanjong Piandang	100.412248	5.058847	lodging	lodging	Jalan Tali Air 178, Tanjong Piandang, 35250		11	65
 Villa Sweet 18	101.793878	2.553539	lodge	lodging	18, Lorong Tj 5, Port Dickson, 71000	+60126369694	11	65
 Marina Crescent Condominium	101.847329	2.474922	hotel	lodging	5 1/2 Mile, Jalan Pantai, Si Rusa, 71050	+60173515657	11	65
 Quest Hotel Midport Port Dickson	101.903015	2.431642	hotel	lodging	Batu 13 Km 21, Jalan Pantai, Pasir Panjang, 71250	+6066472888	11	65
 Jiejam Trading	102.240067	5.381316	lodging	lodging	156 Jalan Nilam, Olak Jeram, 18000	+60199158171	11	65
 121 taman Kepayang	102.365501	2.811476	lodging	lodging	9, Jalan Kepayang, Serting Ulu, 72100	+60196153943	11	65
-Warisan Homestay Kampung Chinchin	102.477821	2.292596	holiday_rental_home	lodging	Warisan Homestay Kampung Chinchin, Melaka, 77000	+60122718390	11	65
 Panchor Pagoh Muar	102.705803	2.191834	lodging	lodging	Panchor, Pagoh	+601117686119	11	65
 Ombak Biru Chalet Pasir Putih Marang	103.339539	4.960534	hotel	lodging	Ombak Biru Chalet Marang, Mercang	+60162383752	11	65
 居銮清新民宿sweet homestay kluang	103.322746	1.997150	bed_and_breakfast	lodging	2 Jalan Mengkibol 2, Kluang, 86000	+60177380520	11	65
@@ -7639,7 +7566,6 @@ Pak Amat Homestay	111.218437	2.233650	holiday_rental_home	lodging	Unnamed Road, 
 Sik Hill View Inn	100.684456	5.790709	cottage	lodging	Lot 4207, Jalan Bandar Baru, Sik, 08200	+60162627167	11	66
 Hotel Seri Baling	100.907036	5.709729	hotel	lodging	Kampung Banggol Lada, Baling, 09100	+6044702336	11	66
 KUAK HILL Resort	101.036491	5.178941	hotel	lodging	Kampung Latar Papan, Kuak, Lenggong	+60138705101	11	66
-Homestay KangMas Village sawah sempadan	101.236046	3.411077	hotel	lodging	jalan setanjung, blok t sawah sempadan, Tanjung Karang, 45500	+60173443822	11	66
 D'valley Homestay - Lembah Beringin	101.537697	3.573930	hotel	lodging	3 Jalan Kenari 25C/9, Kuala Kubu Baru, 44100	+60123961311	11	66
 Rizqullah Homestay KLIA Sepang	101.706352	2.785795	hotel	lodging	No 5  semi -D Jalan DA 3/1 Taman Dataran Abadi,labu langjut BBST ,sepang	+60122205315	11	66
 TNB Pergau Jeli	101.845933	5.705542	lodging	lodging	Jeli		11	66
@@ -7672,11 +7598,9 @@ Resident Camelia	101.886032	2.917314	lodging	lodging	96, Jln Kesuma 8/3E, Berana
 Dyhar Hotel	102.143784	5.755572	hotel	lodging	depan masjid bukit bunga, Jedok, 17500	+60199248755	11	66
 Tehel Farmhouse	102.350427	2.249463	cottage	lodging	Lot 1062D, Jalan Tehel Hulu, Majlis Perbandaran Hang Tuah Jaya, 77200	+60197501691	11	66
 Homestay Tok Abah	102.531807	5.819263	hotel	lodging	Kampung Dalam Rhu, Kuala Besut, 16700	+60139448395	11	66
-Inap Desa BogeyVilla	102.521049	5.511086	hotel	lodging	JALAN KOLAM AIR PANAS KAMPUNG LA 22010 Jerteh, Malaysia, 22000	+60134777018	11	66
 Kangs Homestay	103.312531	1.662453	holiday_rental_home	lodging	TNB 91, Kampung Parit Puteri Menangis, Pontian, 82200	+60195516050	11	66
 Tong Garden Marketing	103.607437	1.442460	grocery_store	grocery	No. 32, Jalan Mega 1, Taman Perindustrian Nusa Cemerlang, Iskandar Puteri, 79200	+6075566660	11	66
 Sibu Island Resort	104.007774	2.140457	hotel	lodging			11	66
-Sebana Cove Resort	104.171921	1.411685	hotel	lodging	Sebana Cove, Pengerang, 81600	+60186676119	11	66
 Dewan Smk Bakun Sg Asap Belaga	113.929994	3.050073	lodging	lodging	Sungai Asap		11	66
 Suang Sukah Lodge	116.353081	6.380444	lodge	lodging	Kota Belud, 89150	+60198117149	11	66
 Vanilla Bay Villa	100.241867	5.282858	hotel	lodging	5 Tingkat Sungai Batu, Bayan Lepas, 11920		11	66
@@ -7690,7 +7614,6 @@ Rumah Rehat Semenyih	101.857056	2.971487	hotel	lodging	Lot 425, Batu 22, Jalan S
 QOWIY Village Langat	101.890548	3.159309	resort	lodging	LOT 3665, KAMPUNG SUNGAI LUI, Hulu Langat, 43100	+60163664301	11	66
 Kairos Villa	101.993958	2.797730	hotel	lodging			11	66
 Melaka Homestay Bkt Lintang	102.329033	2.200323	hotel	lodging	8, Lrg 3 Jalan Lintang 3, Bukit Lintang, 75460	+60192733200	11	66
-武吉巴西平安花园	102.602219	2.111844	lodging	lodging	taman shi bukit pasir 84300muar johor		11	66
 79 Beach Homestay	103.422173	3.573627	holiday_rental_home	lodging	CU 79, Kuala Pahang, 26660	+60199848004	11	66
 Petronas Onshore Gas Terminal (OGT)	103.460243	4.560810	gas_station	fuel	Jalan Paka - Kertih, Kerteh, 24300		11	66
 Anjung Tamu Homestay	103.598106	2.687086	holiday_rental_home	lodging	No 249, Kg Orang Asli Batu 8, 26820	+60197578524	11	66
@@ -7857,8 +7780,6 @@ Asun Village Resort	100.422477	6.335032	bed_and_breakfast	lodging	Lot 2552 Kampu
 Homestay Damai Sri Kota	100.383378	5.566399	hotel	lodging	Jalan Rantau Panjang, Seberang Perai, 13110	+60124542081	11	66
 Homestay Selinsing Taiping	100.617125	4.919583	hotel	lodging	LOT 3393 KAMPUNG SELINSING 34400 SIMPANG EMPAT, SEMANGGOL, Janda Baik	+60195767291	11	66
 Chalet Seri Cempaka	100.830109	4.920143	cottage	lodging	Batu Kurau, 34500	+601113278472	11	66
-Teratak Nostalgia Indah	101.242798	3.406984	hotel	lodging	Teratak Nostalgia Indah, Blok B, Sawah Sempadan, Tanjong Karang 45500 Selangor D	+60149823967	11	66
-Teratak Nostalgia Indah	101.252213	3.400052	hotel	lodging	Teratak Nostalgia Indah, Blok B, Sawah Sempadan, Tanjong Karang 45500 Selangor D	+60149823967	11	66
 Villa Puteri	101.486091	3.284890	lodge	lodging	Off, Persiaran Tan Sri Low Yow Chuan, Rawang, 48020	+60360344722	11	66
 Bagan Lalang Homestay	101.700676	2.619048	holiday_rental_home	lodging	48, Taman, Jalan Tasik Angsana 3, Sepang, 43950	+60163119844	11	66
 D’ Sungai Wood Chalet	102.265053	6.193107	hotel	lodging	D’ Sungai Wood Chalet, Badang, 15350	+60133137462	11	66
@@ -7891,7 +7812,6 @@ A Serai Maju Agro Farm	100.599007	5.025068	grocery_store	grocery	Lot 12412 Parit
 Pasar Mini Choong Hoe	102.266801	2.302726	grocery_store	grocery	Jalan ST Permai 2, Durian Tunggal, 76100	+60162583233	11	67
 Burger Sis	111.848823	2.252730	burger_restaurant	fast_food	1F Lorong Mantis 7, Sibu, 96000	+60149968557	11	67
 Bukit Garam Point	117.825700	5.597986	grocery_store	grocery	Bukit Garam Point, Kinabatangan, 90200		11	67
-BHPetrol Sg Dua Southbound	100.418961	5.458537	gas_station	fuel	PMT 1170, Di KM 132.60, Lebuhraya Utara-Selatan (Arah Selatan), Permatang Pauh, 	+6043841306	11	67
 Supermarket Zen Vista	100.566948	5.420173	grocery_store	grocery	5-9, Jalan Waja Indah, Padang China, 09000	+601135031934	11	67
 Shell	101.036233	5.335008	gas_station	fuel	Jalan Gelenggang-Gerik, Lawin, Lenggong, 33410	+6057915820	11	67
 Shell Tapah Road	101.179276	4.158663	gas_station	fuel	Lot 10746, Kampung Mak Teh, Batang Padang, 35400		11	67
@@ -7903,7 +7823,6 @@ Old Chang Kee Johor	103.581062	1.504654	food_truck_stand	fast_food	2, Jalan Lama
 Pasar Borong Taman Kenari Kulim	100.574341	5.368332	flea_market	grocery	Pasar Borong Kulim, Lorong Kenari 2/2 Taman, 09000		11	67
 Supermarkets Jaya Gading	102.191911	5.611728	grocery_store	grocery	D219, Kuala Krai, 18000	+60169328502	11	67
 加亨老Tan榴莲-Kahang Uncle Tan Durian Farm	103.539124	2.212857	produce_store	grocery	P34, Jalan Senohong Kampung Baru Kahang, 86700	+60137777783	11	67
-億興蔬菜水果有限公司 Yee Heng	103.574387	1.688072	produce_store	grocery	PTD 112834, Kampung Baru Sengkang, Kulai, 81000	+60196695592	11	67
 锦合生鲜超市 De Luxe Circle Fresh Mart	103.709747	1.564750	grocery_store	grocery	41 Jalan Berjaya 8, Tebrau, 81100	+60127092889	11	67
 Kedai Runcit Azhar	116.114151	6.053391	grocery_store	grocery	Unnamed, Menggatal, 88400	+6088381240	11	67
 KFC	102.040863	5.793611	fast_food_restaurant	fast_food			11	67
@@ -7913,7 +7832,6 @@ MDS Family Hub	114.078705	4.422663	produce_store	grocery	Lot 7882 & 7883 of Pare
 Servay Sipitang	115.549460	5.053703	grocery_store	grocery	Kg Setia, KM2, Jalan Sipitang-Sindumin, Kampung Merintanam, 89850	+601169743932	11	67
 kg.nyior, paka	103.401329	4.672820	burger_restaurant	fast_food	Kuala Paka	+601119982132	11	68
 Pasar Besar Pontian	103.392302	1.476314	flea_market	grocery	Rimba Terjun		11	68
-億興蔬菜水果有限公司 Yee Heng	103.565910	1.698268	produce_store	grocery	PTD 112834, Kampung Baru Sengkang, Kulai, 81000	+60196695592	11	68
 Nasi Kukuih Abg J	100.349159	6.346990	restaurant	restaurant	Putat, 06100	+60194773647	11	68
 Chef Wan Chicken Chop	100.398604	6.288762	chicken_restaurant	fast_food	Gelong, 06000	+60133936872	11	68
 Restoran Sawah Lebar	100.428229	5.389163	malaysian_restaurant	restaurant	Lot 2277, Jln Permatang Nibong, Seberang Perai, 13500	+60133644030	11	68
@@ -7950,7 +7868,6 @@ Heritage House	110.139061	1.410239	restaurant	restaurant	1140, Lor 10, Bau, 9400
 Tea House Cafe	116.197982	6.173711	restaurant	restaurant	Lot 2, Jalan Raganan Timbuk, Tuaran, 89208	+60138890883	11	68
 August Kitchen	116.559944	5.981899	restaurant	restaurant	Jalan tamparuli Kundasang, Ranau, 89300	+60182235622	11	68
 Yi Ke Shu Tanjung Bungah	100.282997	5.458513	vegetarian_restaurant	restaurant	113, Jln Lembah Permai, Tanjong Bungah, 11200	+6048900129	11	68
-Paksu Mee Udang Pulau Sayak	100.336922	5.654257	diner	restaurant	Pak Su Mee Udang Pulau sayak, Kuala Muda, 08500	+60174011867	11	68
 Top Taste Bread 奇香面包	100.388931	5.369454	breakfast_and_brunch_restaurant	restaurant	Lorong Perusahaan 3, Perai, 13600	+60194991147	11	68
 The Daun Cafe	100.489928	5.854325	restaurant	restaurant	bertentangan kedai perabot terpakai, Lot 5936, Jalan Jenun, Sungai Petani, 08800	+60189804309	11	68
 Chapman's Bar	100.543021	4.195749	restaurant	restaurant	Pangkor Laut Resort, Pulau, Pulau Pangkor, 32300	+6056991100	11	68
@@ -7984,14 +7901,11 @@ Kulim Burger & Frozen Food Sdn Bhd	100.430664	5.532629	burger_restaurant	fast_fo
 Warungcek Dah Bakso Ketagih	100.540703	5.545328	fast_food_restaurant	fast_food	No 123 Kampung Terat Batu, Kampong Sidam		11	68
 Fadli Burger Rancak	100.526016	5.214858	burger_restaurant	fast_food	1078 Jalan Relau Sungai Baong Sungai Bakap Sungai Jawi, 14200		11	68
 阿江中泰河海鲜冷气餐馆	100.564346	5.091362	seafood_restaurant	restaurant	L4583, Bandar Baharu	+60164549999	11	68
-家乡海鲜饭店	100.704437	3.951234	seafood_restaurant	restaurant	19 ,bagan sungai burung,bagan datuk 36100 ,perak, Rungkup	+60165931596	11	68
 Hai Seng Seafood Restaurant	100.845444	3.841980	restaurant	restaurant	9, Jalan Parit Baru / Sungai Tengar, Kampung Sungai Lang, 45100	+60162153379	11	68
 Warong Shadina Panchang Bedena	100.968567	3.686375	malaysian_restaurant	restaurant	Jalan Panchang Bedena, Sungai Besar, 45300	+60122496488	11	68
 Burger Stop Western & Grill	101.042374	3.702152	burger_restaurant	fast_food	parit 7 1/2 timur, Sungai Besar, 45300	+601135335893	11	68
 Hentian D' Mangga, Kampung Sungai Limau	101.012252	3.653214	produce_store	grocery	Sungai Besar, 45300	+601118717884	11	68
 Restoran Rahim Maideen	101.127915	5.414124	indian_restaurant	restaurant	No 1 & 2, 33300		11	68
-督亚冷同乐海鲜酒家	101.075951	4.334794	restaurant	restaurant	9, Jalan Pasar, Tanjong Tualang, 31800	+60103874851	11	68
-N.16 拾綠號	101.139435	3.509779	restaurant	restaurant	Jalan Tali Air 4 Tanjung Karang, Sekinchan, 45400	+60128092216	11	68
 La Cottage Cafe and Chalet	101.215569	4.385549	asian_restaurant	restaurant	Kampung Mendok Jalan Chenderiang, Kampar, 31850	+60134966014	11	68
 CHEF TAKO	101.449722	2.963446	food_truck_stand	fast_food	No. 13, Jalan Permata 9A/KS 09, Taman Perindustrian Air Hitam, Klang, 40000	+60135122735	11	68
 Pasar Malam Kg Kanchong Darat	101.477655	2.774632	night_market	grocery	Bt 24, Jalan Utama, Banting, 42700		11	68
@@ -8084,10 +7998,8 @@ Achu Chuba Kitchen	102.375221	5.846443	asian_restaurant	restaurant	Achu Chuba no
 Murtabak Singapore pulai serkam	102.371422	2.144588	breakfast_and_brunch_restaurant	restaurant	Serkam	+601123116068	11	69
 美好園海鮮餐廳	102.640930	2.094187	seafood_restaurant	restaurant	309 Jalan Bintang Emas, Bukit Pasir, 84300	+6069859518	11	69
 Restoran Hong Hong	103.095032	3.705905	restaurant	restaurant	Gambang, 26300	+60173356808	11	69
-Corner Home Stay Kluang-居銮角头間民宿茶餐厅	103.306976	2.062520	restaurant	restaurant	2 Jalan Kiaramas 8, Kluang, 86000	+60107065558	11	69
 Acu Try Test	103.482574	4.340818	restaurant	restaurant	Kg Tengah, Kijal, 24100	+60148356199	11	69
 华叔祖传肉骨茶	103.622696	1.691439	chinese_restaurant	restaurant	Kulai	+60182623740	11	69
-Ayam Kempas Sdn Bhd	103.711007	1.622190	asian_restaurant	restaurant	429 Jalan Seelong Jaya 12, Senai, 81400	+6075986545	11	69
 万孚新村炸鸡饭	103.854646	1.566800	food_truck_stand	fast_food	14 Jalan Ban Foo, Ulu Tiram, 81800	+60108886160	11	69
 Green Restaurant	116.481949	4.709355	malaysian_restaurant	restaurant	Sa 51	+601133711900	11	69
 Sangkaq Kupang BesTuba	99.824417	6.248548	restaurant	restaurant	Jambatan Selat Tuba, Jalan Utama Pulau Tuba	+60132499553	11	69
@@ -8103,7 +8015,6 @@ D'Nyakut Molep	102.302147	6.042905	fast_food_restaurant	fast_food	Kg Seterpa, Pe
 Warong Rojak Mak Dara	102.258659	2.566503	restaurant	restaurant	KAMPUNG SIMPANG, Johol, 73100	+6064368768	11	69
 Restoran D'Mujo Klasik	102.387969	5.989229	restaurant	restaurant	Jln Jelawat - Beris Lalang, Melawi, 16310	+601115073588	11	69
 The Siblings Container	102.307830	5.942380	halal_restaurant	restaurant	Daerah, Mahligai, 16400	+60137235164	11	69
-D'Tebing Bedara Tok Langit	102.464096	3.312221	restaurant	restaurant	Kampung Tok Langit, Triang, 28200	+60147769254	11	69
 Tomyam Warisan Ibunda	102.585603	3.258902	restaurant	restaurant	lot 7052 simpang kepayang felda tementi, Bera	+60132641110	11	69
 Restoran Bonda Lin	102.726150	2.150435	restaurant	restaurant	Pusat Perniagaan Presint Sarjana, 24, Jalan Sarjana 2, Pagoh, 84500	+60178401547	11	69
 Jaman Tory Outlet	103.256096	3.921300	restaurant	restaurant	3 Lorong Bukit Goh 1, Kuantan, 26050	+60179808989	11	69
@@ -8142,7 +8053,6 @@ Tembawai Pork Burger	110.412664	1.440085	fast_food	fast_food			11	69
 Restoran Nasi Arab Cikgu Mi	100.276642	6.417169	arabian_restaurant	restaurant	1g Jalan Sanji, Arau, 02600	+60125145788	11	69
 Dapur MZ Citarasa Maktok	100.417786	6.222768	malaysian_restaurant	restaurant	5, Jalan Seri Tunku 1, Naga, 06000	+60169964282	11	69
 Kakroh Tomyam Penaga	100.377174	5.558455	thai_restaurant	restaurant	sb 1169, Jalan Permatang Bendahari, Penaga, 13100	+601119463138	11	69
-Charok Puteh Restaurant	100.935410	5.671499	restaurant	restaurant	Kg Simpang Empat, Jalan Kroh, Baling, 09100	+60196116709	11	69
 Warung Roti Tempayan	101.183113	3.472176	theme_restaurant	restaurant	Lorong 11, Tanjung Karang, 45500	+60178831125	11	69
 鸿運海鲜沙沙兰	101.300660	3.266775	seafood_restaurant	restaurant	15 Jalan 1, Bukit Rotan, 45700	+60173116459	11	69
 Chef Tako Pulau Indah	101.328858	2.933680	fast_food_restaurant	fast_food	Jalan Rahmat, Pulau Indah Pulau Indah, Pelabuhan Klang, 42920	+60132164868	11	69
@@ -8205,7 +8115,6 @@ Udang galah mak ngah	103.431465	2.882340	malaysian_restaurant	restaurant	Rompin	
 Jin Ming Kopitiam	110.407937	1.312957	restaurant	restaurant	Shop No.12 BERATOK BAZAAR JALAN KUCHING SERIAN 94200	+60168911062	11	70
 Burger Bossku	116.515488	6.461517	restaurant	restaurant	Jln Kota Belud - Kudat, 89150	+601125242309	11	70
 Warung legend unplugged	116.477271	6.346578	malaysian_restaurant	restaurant	Jln Tambulion, Kampung Tambulion, 89150	+60168382193	11	70
-Ombak Seafood	100.142624	6.369158	restaurant	restaurant	LOT 13, KOMA LAUT 2, 02000 KUALA PERLIS	+601116668131	11	70
 Marrybrown	100.419038	6.484597	restaurant	restaurant	RACC, Lebuh Raya Bukit Kayu Hitam, Pekan Changlun, 06010	+6049242011	11	70
 Garage Grill	100.735000	4.757263	restaurant	restaurant	Taiping, 34850	+601159303034	11	70
 Restoran Miah Corner	101.268394	3.359489	restaurant	restaurant	5/2, Jalan Persiaran Tengah Kampung Sepakat, Kuala Selangor, 45000	+60142612061	11	70
@@ -8219,7 +8128,6 @@ Warung Pendekar RIMBA BARA	102.092782	5.800994	restaurant	restaurant	Kampung raw
 Warung sup kawah special | Pasir Puteh	102.370178	5.765767	restaurant	restaurant	Lot 1031, Jalan Jeram Linang, Pasir Puteh, 16800	+601126655449	11	70
 Restoran Maaidah Rusila	103.184180	5.250693	malaysian_restaurant	restaurant	Restoran Maidah Rusila, 21080	+60139211193	11	70
 Kedai Makan Dapur Merah Biru	103.487457	1.593347	restaurant	restaurant	Pontian, 81500	+60197148636	11	70
-Restoran TOK PAK	103.612755	1.359930	seafood_restaurant	restaurant	Tepian sungai che manan, Kg Ladang Jln Tg kupang, Gelang Patah, 81560	+60137616623	11	70
 Restoran BENS	103.634750	1.670281	restaurant	restaurant	13020, Jalan Rajawali 1, Kulai, 81000		11	70
 Shellout Kekabu Corner	100.405311	5.110942	restaurant	restaurant	F16 Tanah Baru Utara, Bagan Tiang Tanjong Piandang, 34250	+60167887591	11	70
 Halfway Hut Langkawi	100.657623	5.584778	restaurant	restaurant	Lot G-07, Rumah Kedai PKNK Kuala Ketil Fasa Dua, Jalan Industri 12, Kawasan Peri	+60176511087	11	70
@@ -8920,7 +8828,6 @@ Apam Balik Jalan Mawai	103.949562	1.795259	cafe	cafe	Jalan Mawai, Kota Tinggi, 8
 Sharetea Batu Niah	113.745796	3.805462	cafe	cafe	Lot 1156, Palm Villa 1, Miri, 98200		11	71
 Orang-Orang Art Cafe	100.999992	3.692970	cafe	cafe	Jalan Parit 3 Timur, Sungai Besar, 45300	+60183898003	11	71
 Bunga 59 Cafe	102.287109	2.769596	cafe	cafe	No.59 Kampong, Ulu Muar, 72000	+60177127684	11	71
-Miles 5 Cafe 【5哩香茶坊】	111.883797	2.306240	cafe	cafe	40 Lorong Permai Jaya 1, Sibu, 96000	+60187889626	11	71
 Sekolah Menengah Kebangsaan Abi	100.205864	6.494953	school	school	Abi, 01000	+6049781002	11	72
 The Chef & Co.	101.401061	3.195235	cafe	cafe	The Chef & co @ Utopia East. Eco Grandeur, Puncak Alam	+601128554489	11	72
 Maahad Ihya' Al-Ahmadi	101.548874	2.789743	private_school	school	Lot 4242, Jalan Sekolah, Banting, 42700	+60331816149	11	72
@@ -8940,7 +8847,6 @@ Sekolah Menengah Tahfiz Darul Ridzuan	101.024161	5.145579	religious_school	schoo
 Sekolah Kebangsaan Simpang Lima	101.062516	3.636460	elementary_school	school	Jln Sg Besar, Sungai Besar, 45300	+60332243342	11	72
 Maahad Tahfiz Nurul Sham	101.513428	2.934845	religious_school	school	2 Jalan Merbuk, 7/23 Taman Bentara, Kampung Batu 9, Telok Panglima Garang, 42500	+60173930013	11	72
 Kompleks Raudhoh Tahfidz Al-Quran	101.799904	3.089392	religious_school	school	Lot 1820, Jalan Kuari Sungai Long, Batu 11, 3/4, Hulu Langat, 43100	+60192645994	11	72
-Maahad Muhammadi Gua Musang	102.010918	4.963699	school	school	Jalan Kampung Tiong, Gua Musang, 18300	+6099120600	11	72
 Seri Lipis College	102.009361	4.170786	high_school	school	KOLEJ TINGKATAN ENAM ( PRAUNIVERSITI ) SERI LIPIS, Penjum, 27200	+6093101321	11	72
 Glamz KHAF Cafe	102.091994	3.461276	cafe	cafe	Jalan mentakab-karak, Sabai, 28600	+601121214020	11	72
 Pondok Pesantren Darul Tauhid	102.129333	2.741047	education	school	Lot 953, Jalan Kuala Pilah, Terachi, 71500	+60196672601	11	72
@@ -8978,12 +8884,9 @@ SMK Sri Wangi	101.974335	4.791701	high_school	school	Kg. Tanah Puteh, 18300	+609
 Jelapang Teguh Driving Institute	102.386848	3.432826	driving_school	school	Temerloh, 28000	+6092968029	11	72
 Sekolah Kebangsaan Terentang	102.459976	2.289327	school	school	Km 34, Jalan Chin Chin, Jasin, 77000	+6065246537	11	72
 Gong Nangka Bistro	102.542206	5.720425	cafe	cafe	Cabang 3, Kg Gong Nangka, Kerandang, 22000		11	72
-Madrasah Tahfiz Al-Faaiz	103.284180	4.257977	religious_school	school	Lot 107 KM18 Jalan Kemaman-Air Putih,Kg Pasir Gajah, Pasir Semut, 24030	+60139846576	11	72
-SK Pahang Tua	103.355820	3.563218	school	school	Kg. Pahang Tua, 26620	+6094300157	11	72
 SMK Singai	110.139999	1.526940	school	school	Jalan Kpg Apar - Singai, Bau, 94000	+60138152353	11	72
 SJK (C) Su Lee	111.506599	2.121351	elementary_school	school	Jalan Merutun - Baji, Sarikei, 96100	+60168795768	11	72
 Jembatan Durin	112.014778	2.160803	cafe	cafe	Sibu	+601118530670	11	72
-SM Sains Labuan	115.171066	5.271070	high_school	school	Jalan Sungai Pagar, Labuan, 87032	+6087461525	11	72
 ADTEC JTM Kampus Kota Kinabalu	116.156258	6.079236	education	school	Institut Latihan Perindustrian Kota Kinabalu, 88460	+6088498504	11	72
 Sabah Tea Garden	116.744583	5.991363	tea_room	cafe	Off Jalan Sandakan, Ranau, 89300	+6088879220	11	72
 Kota Marudu JSL Driving Academy	116.807823	6.494283	driving_school	school	Jalan Langkon Pitas, Kota Marudu, 89100	+6088663699	11	72
@@ -9102,7 +9005,6 @@ Sk Gual Jedok	101.941345	5.827496	elementary_school	school	Tanah Merah	+60995821
 SMK Alor Pasir	102.124031	5.882780	high_school	school	Tanah Merah, 17500	+6099775210	11	73
 Madrasah Tahfiz Ali-Imran	102.121796	2.402280	education	school	Desa Ali-Imran, Jalan Ulu Rantau, Malacca City, 78300	+601161206724	11	73
 Smk Tanjung Bunga	102.187592	6.054616	school	school	Kubang Sepat		11	73
-SMU A Al-Hasaniah	102.189499	5.721211	elementary_school	school	SMU (A) Al-Hasaniah, Kampung Pangkal Jenereh, Panyit, 18500	+601110626383	11	73
 SK Pasir Kelang	102.137321	5.591986	school	school	KG, Pasir Kelang, Kuala Krai, 18000	+6099773348	11	73
 SK Tok Raja	102.504860	5.764729	elementary_school	school	Bukit Puteri, 22000	+6096976273	11	73
 Sekolah Kebangsaan Paya Pasir	102.638901	3.534060	school	school	Kampong Paya Pasir		11	73
@@ -9110,7 +9012,6 @@ Madrasah Miftahul Muarrif	102.642174	2.146915	high_school	school	-Madrasah Mifta
 Eden Eco	102.627784	2.037323	cafe	cafe	Lot 2063, Muar, 84200		11	73
 Sekolah Kebangsaan Seri Banang	102.939263	1.790898	school	school	Sg Ayam, Batu Pahat	+60127250531	11	73
 SMK Seri Cheneh	103.236221	4.142014	high_school	school	Bandi		11	73
-SK Kg Melayu Niyor, Kluang	103.277229	2.093001	elementary_school	school	Kg. Melayu, Kluang, 86000	+6077431289	11	73
 SK Merchong Jaya	103.428093	3.037565	public_school	school	No. 1, Kampung Kajang, 26680, Pekan, Pahang, Bebar	+601165732166	11	73
 SMK Seri Rompin	103.418823	2.926911	high_school	school	SMK Seri Rompin, 26810	+6094142366	11	73
 SK St Dominic Pichin	110.488107	1.109766	middle_school	school	D/A Pejabat Pelajaran Daerah Serian Serian, Kampung Pichin, 94700	+6082895736	11	73
@@ -9200,7 +9101,6 @@ S.K Tampulan	116.213608	6.057600	elementary_school	school	Tuaran		11	73
 SK Pandasan	116.528687	6.466988	school	school	Kampung Pandasan, Jln Kota Belud - Kudat, 89158	+6088963201	11	73
 Sekolah Kebangsaan Madai	118.205307	4.709371	school	school	Kunak		11	73
 Sekolah Kebangsaan Labu Besar	100.690491	5.497838	school	school	Kulim, 09700	+6044037688	11	73
-Madrasah Tahfiz Zaman Ar Rahmah	100.918289	4.210590	religious_school	school	Lot 97, Kampung Tanjung Bidara, Mukim Pulau Tiga, 36800	+60192867016	11	73
 SK Kampung Seri Rahmat Rasmi	101.078278	4.494346	school	school	\nJalan Changkat Larang\n, Sungai Terap	+6053665516	11	73
 Maahad Tahfiz Raudhatul Jannah	101.087913	4.130829	education	school	Maahad Tahfiz Raudhatul Jannah (MARJAN Parit 2, Jalan Imam Subari Chenderong Bal	+60148437605	11	73
 Tadika Cahaya Al Ihsan	101.405510	3.160761	preschool	school	No.2 Jalan, 1E/KU, 11 , Taman Desa Baiduri, Kapar, 42200	+60163989970	11	73
@@ -9219,7 +9119,6 @@ Sekolah Rendah Kebangsaan Seri Bandi	103.319679	4.380431	elementary_school	schoo
 SJK Ladang Sungai Plentong	103.842551	1.536383	elementary_school	school	Karung Berkunci 704, 80730, Masai, 81750	+60127124550	11	73
 SAN Kg. Naluyan	115.606888	5.114294	school	school	Kampung Naluyan, Sipitang, 89857	+60138770990	11	73
 SK Jaya Baru	116.169456	5.398671	middle_school	school	Keningau, 89009	+6089561134	11	73
-Pasti Al-Khalifah KIDS	116.210540	6.108823	preschool	school	TMN PUTERA PERDANA,TELIPOK, Tuaran, 88450	+60143989295	11	73
 SK Bukit Garam 2, Kota Kinabatangan	117.838256	5.578709	school	school	Kinabatangan		11	73
 GIATMARA Padang Terap	100.600358	6.242442	education	school	Lot 3202, Batu 20, Jalan, Belimbing Kanan, 06300	+6047902020	11	73
 Sekolah Menengah Agama Daril Iktisam	100.671425	6.323699	high_school	school	Batu 28 1/4 Jalan Padang Sanai, Padang Terap Kiri, 06300	+6047864875	11	73
@@ -9241,7 +9140,6 @@ SK Pantai Manis Papar	115.899925	5.735305	school	school	SK Pantai Manis, Peti Su
 Akademi Dar As-Saadah	118.035232	5.796895	education	school	Kampung Gas, Sandakan, 90000	+601135675683	11	73
 Sekolah Kebangsaan Gelam-Gelam, Semporna	118.655319	4.487291	school	school	Peti Surat 484, Semporna, 91308	+6089786488	11	73
 Sekolah Kebangsaan Hakim Teh	100.361434	6.256924	school	school	SK Hakim Teh, Jeram, 06000	+6049293662	11	74
-Smk Gulau	100.799988	6.033331	middle_school	school	Kampung Gulau, Sik, Kedah, Sok, 08210	+60133363609	11	74
 Baitul Barokah Wal Mahabbah	101.729820	2.792954	private_school	school	979, Jalan Haji Borhan, Labu, 43900	+60105081997	11	74
 Sek.keb. Dewan Besar..	102.253854	5.798573	school	school	Kampung Dewan Besar, Machang, 18500	+6099765362	11	74
 Sekolah Kebangsaan Aring	102.296707	4.953773	elementary_school	school	Felda Aring, Kelantan, Chiku, 18300	+6099286633	11	74
@@ -9253,12 +9151,10 @@ Sk St Alban M	110.371109	1.482570	elementary_school	school	Lorong 8, Kampung Sun
 SK Airport Belaga	113.747543	2.643417	public_school	school	Belaga		11	74
 Tadika DLP PLAYSCHOOL	114.049797	4.439348	preschool	school	LOt 1250, Jln Perak, Miri, 98000	+60138234430	11	74
 SK Trusan	115.270698	4.798970	school	school	Jalan Gelapas, Trusan, 98850	+6085285385	11	74
-Sk.Sg Megat Aris	100.384071	5.090996	elementary_school	school	SK.SG MEGAT ARIS,TANJUNG PIANDANG, Bagan Tiang, 34250	+6057255411	11	74
 SK malau, Kulim	100.727797	5.503984	school	school	Bakai	+6044722863	11	74
 SK Sungai Bayor	100.780801	5.251731	public_school	school	Hulu Selama		11	74
 SK Seri Ampang Muda	100.827515	6.050876	elementary_school	school	Kampung Belantik Sik, Sok, 08210		11	74
 SK Bukit Chupak RASMI	100.893318	4.414748	school	school	Parit	+6053775158	11	74
-Detik Erat Sdn Bhd	102.094398	2.318684	driving_school	school	LOT 4903,4904,JALAN TANJUNG BIDARA, Sungai Baru Tengah, 78300	+6063846180	11	74
 SMK Kampong Chengal	102.270706	5.976698	high_school	school	Kadok	+601165733730	11	74
 Smk Jabi	102.569200	5.687292	public_school	school	Jabi		11	74
 SK Kampong Landang	102.589692	2.610865	elementary_school	school	No. 1, Kampong Landang, Gemas, 73400	+6079482468	11	74
@@ -9278,8 +9174,6 @@ SJK Yuk Hwa	116.782005	6.902492	elementary_school	school	Jln Sungai Karang, Kuda
 Smk Madai, Kunak	118.169389	4.733272	school	school	Madai, Kunak		11	74
 Pondok Pengajian Al-Hasani	100.558060	6.160020	religious_school	school	No34 kampung bukit payung,jalan mata air, Gajah Mati, 06400	+60135025931	11	74
 Sk Telok Medan	100.581009	4.985479	public_school	school	Bagan Serai		11	74
-SMK Jeneri	100.662964	5.891896	high_school	school	Sekolah Menengah Kebangsaan Jeneri, 08320	+6044625603	11	74
-Madrasah Tahfiz Darul Alya	102.206467	5.923122	school	school	Lot 3162, Kg. Membatu, Mukim Kemubu, 16450 Ketereh, Kota Bharu Kelantan	+60146382769	11	74
 Raudhatul Childcare Centre	102.212738	5.726233	school	school	Machang	+60189100884	11	74
 Sekolah Kebangsaan Peria	102.244629	5.431469	school	school	Kilometer 15, Jalan Kk / Gua Musang, Kuala Krai, 18000	+6099340588	11	74
 SJK Ladang Semantan	102.302505	3.477107	elementary_school	school	Kampung Gajah Mati, 28400	+6092784662	11	74
@@ -9358,7 +9252,6 @@ SK Seri Gading	103.028755	1.865004	public_school	school	SK Sri Gading, 83300	+60
 SK Jerong	103.118729	5.139903	elementary_school	school	SK Jerong Wakaf Tapai, Bukit Payung, 21040	+6096122926	11	74
 SK Lembaga Endau	103.669128	2.618237	school	school	KM 10 Jalan Mersing, Endau, 86900	+6077942940	11	74
 SK Kampung Betanak	111.299660	2.624521	school	school	Kampung Betanak, Daro	+6084632703	11	74
-SK Nanga Embuau, Song Srwk	112.602478	1.993889	elementary_school	school	SK Nanga Embuau, 96850, Song		11	74
 Sk Long Lamei, Baram, Sarawak	115.386269	3.170408	public_school	school	Long Lama		11	74
 Sk Pa' Dallih. Baram.	115.553582	3.567016	school	school	Long Lama		11	74
 Sekolah Kebangsaan Ansip Keningau Sabah	116.120522	5.279348	school	school	SK ANSIP KENINGAU, 89009		11	74
@@ -9386,7 +9279,6 @@ Klinik Kesihatan Kemendor	102.406509	2.352317	medical_clinic	doctors	77000, Keme
 Klinik Kesihatan Long Lama	114.391089	3.770941	medical_clinic	doctors	Marudi		11	75
 Vapor V2	100.297715	6.398486	electronics_store	shop	sempadan kedah perlis, Jalan Kangar - Alor Setar, Kodiang, 06100	+60174374723	11	75
 Bukit Hijau MedicSpa	101.371072	3.264733	naturopathic_medicine	doctors	Jeram, 45800	+60199390873	11	75
-SkyAvenue, Resorts World Genting	101.808746	3.426554	shopping_mall	shop	SkyAvenue, Resorts World Genting, Bentong, 69000	+60327181118	11	75
 Klinik Desa Kg Jimah Lama	101.841393	2.636154	medical_clinic	doctors	N1, Labu		11	75
 Keropok Lekor Seri Peria	102.252106	5.424124	hunting_and_fishing_store	shop	Manek Urai, 18000	+60129456940	11	75
 Klinik Kesihatan Singai, Bau	110.170349	1.491261	medical_clinic	doctors	Kampung Atas		11	75
@@ -9436,5 +9328,4 @@ Parit Haji Aman	100.590523	5.001947	shopping	shop	113,Parit Haji Aman, Bagan Ser
 Masmi Furniture Sdn. Bhd.	102.694519	2.006036	home_goods_store	shop	Lot 2805, Jalan Air Manis Bukit Mor, Parit Jawa, Muar, 84150	+6069868007	11	77
 Terminal Feri Tg. Manis	111.335190	2.133419	boat_parts_store	shop	Tanjung manis, Daro, 96150		11	77
 Klinik Desa Gadong Kimanis	115.917763	5.618815	medical_clinic	doctors	Kg. Bemban Jalan Melaka Jasin, Kg. Jawa, 89600	+6088916399	11	77
-Zamri Agro Farm Nursery And Services	115.985817	5.728673	nursery_and_gardening_store	shop	Kampung Lakut 89600 Papar, Sabah	+60198107135	11	77
 Klinik Desa Babago	116.183000	5.905938	outpatient_care_facility	doctors	D/A Pejabat Kesihatan Kawasan Penampang, Lot 13 A- 2, Pusat Dagangan, Pekan Dong	+6088722054	11	77

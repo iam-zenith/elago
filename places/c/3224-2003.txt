@@ -39,7 +39,7 @@ Klinik Pergigian Al-Huda Balok	6274	13723	35	97	1	B4/1470, Aras Bawah, Lorong Ba
 Klinik Syed Badaruddin Balok Sdn Bhd (321857-P)	6877	11576	159	97	0	B14, 16, 18 & 20, Tingkat Bawah, Pusat Perkhidmatan, Jalan Balok, 26100	+6095834295
 Masjid Tengku Panglima Perang Tengku Muhammad	3045	41555	36	97	0	43, 2, Beserah, 26100	
 Restoran Sup Meletop Kak Long	7719	10766	409	97	1	Kampung balok Kuantan, 26100	+60109529228
-Roti Bakar Beserah	5244	60751	121	97	1	LOT 2646, JLN KUANTAN – KEMAMAN, KG PELINDUNG, BESERAH 26100, KUANTAN	+60103016500
+Roti Bakar Beserah	5244	60751	121	0	0	LOT 2646, JLN KUANTAN – KEMAMAN, KG PELINDUNG, BESERAH 26100, KUANTAN	+60103016500
 SK Sungai Karang	927	40170	40	97	1	Sekolah Kebangsaan Sungai Karang, Jln Kuantan - Kemaman, Balok, 26100	+6095447642
 Sekolah Islam Al-Irsyad Balok	2639	24800	52	97	1	Balok, 26080	+6095449188
 Timurbay Beachfront by Perfect Host	3731	37018	17	97	1	Timurbay Beachfront by Perfect Host Jalan Kuantan - Kemaman Balok, 26100	+60194651989
@@ -153,7 +153,7 @@ Villaku Residence	12087	13176	17	87	0	Lot 28195, Jalan Kampung Sungai Karang, Ba
 Bahulu Kaksu Balok	5534	16597	68	86	1	Lot 1109-C, KM 16, Jln Kuantan - Kemaman, Balok, 26100	+60145490006
 Chill Out Bar	5341	62198	5	86	1	Behind Mandurah Hotel, Jalan Beserah, 26100	+60169676666
 Famalia Corner	4829	65024	28	86	1	Beserah, 26100	+60169257458
-Heap Yee Trading	3089	57714	62	86	1	9 Jalan Kampung Alor Ladang, Beserah, 26100	+6095447290
+Heap Yee Trading	3089	57714	62	0	0	9 Jalan Kampung Alor Ladang, Beserah, 26100	+6095447290
 Iman Kazoku TimurBay Ville	4272	38715	1	86	1	Jln Kuantan - Kemaman, Balok, 26100	+60189078080
 Keropok Lekor Oh Fatimah	3572	31164	16	86	1	Cherating Tanjung Tengah, Mukim, Balok, 26080	+60199743832
 Nasi Ayam Noor	6027	14385	16	86	0	Jln Kuantan - Kemaman, Balok, 26080	+60199654004
@@ -195,7 +195,7 @@ Sekolah Kebangsaan Balok Makmur	1483	6623	40	83	0	Balok
 Surau Kg Batu Hitam Beserah	4244	52042	36	83	0	Beserah	
 The Chefs	5023	47069	2	83	1	Jalan Batu Hitam, Beserah, 26100	+60129083508
 CHEF TAKO BALOK Sentral	6212	12160	135	82	1	kampung balok baru, 26080 kuantan,pahang	+60142152723
-Hana Homestay Sg Karang Pantai	5108	27415	70	82	0	11 Lorong Sungai Karang Jaya 1, Balok, 26100	+601125614798
+Hana Homestay Sg Karang Pantai	5108	27415	70	0	0	11 Lorong Sungai Karang Jaya 1, Balok, 26100	+601125614798
 Nasi Kukus Pok Nik	6559	13422	16	82	1	Hadapan Masjid Pantai Balok, Jalan Beserah, 26100	+60135872779
 Pantai Beserah Chalet	5887	62169	22	82	1	1390/1 Jln Kemaman, Beserah, 26100	+60199147740
 Perumahan Balok Baru	1877	8573	77	82	0	Perumahan Baluk Baru, 8 Lorong Balok Baru 2, 26080	
@@ -223,7 +223,7 @@ Sofia Suite at Timurbay Residence Kuantan	4283	38467	1	80	1	TB-7-2 Timurbay Seaf
 Swimming Pool	8448	21015	217	80	1	De Rhu Beach Resort, 152, Kampung Sungai Karang Darat, 26100 Beserah, Kuantan, Pahang, Balok, 26080	+6095447544
 Taman Beserah Jaya 3	1951	54456	64	80	0	18, Lorong Bukit Gelugor 19, Beserah, 26100	
 aRRayyan Suite Timurbay Seafront Residence	4289	38145	1	80	1	TB-8-15, Timurbay Suites & Residences Kuantan, Jalan Kuantan-Kemaman, Sungai Karang, Balok	+60179406707
-Kampung Balok Pantai	10803	12733	22	79	0	15 Lorong Baluk Perdana 5/6, Balok, 26100	
+Kampung Balok Pantai	10803	12733	22	0	0	15 Lorong Baluk Perdana 5/6, Balok, 26100	
 LY Tint Shop & Car Accessories	62	19675	157	79	0	LY TINT SHOP & CAR ACCESSORIES\nlot 1190B Kampung Chengal Lempong balok kuantan, 26100	+60133150140
 Masjid Kubah Hijau,Balok Pantai	6752	13709	36	79	1	Balok	
 Mutiara Karang Beach Homestay	4738	43033	1	79	1	Lorong Sungai Karang Pantai 1, Beserah, 26080	+60145154014
@@ -294,8 +294,8 @@ Warung Mek Yam	3310	35950	2	77	1	Jln Kuantan - Kemaman, Balok, 26100	+6011255706
 Warung Tomyam Seri Petani	4954	23693	95	77	0	Jalan Kuantan-Kemaman, 26100	
 Zus Coffee Balok	5370	13140	28	77	0	A23, Ground Floor, Lorong Darat Makbar 13, Balok, 26100	
 dipantai@Timurbay	4943	38362	123	77	0	TBG9  Timurbay Seafront Residences, Kuantan, 26100	
-Ar Central Kitchen	7042	11601	186	76	1	B6 Pusat Perkhidmatan Balok, 26100 Kuantan, Pahang	+60123947530
-Ar Central Kitchen	2940	13632	186	76	0	B6 Pusat Perkhidmatan Balok, 26100 Kuantan, Pahang	+60123947530
+Ar Central Kitchen	7042	11601	186	76	0	B6 Pusat Perkhidmatan Balok, 26100 Kuantan, Pahang	+60123947530
+Ar Central Kitchen	2940	13632	186	0	0	B6 Pusat Perkhidmatan Balok, 26100 Kuantan, Pahang	+60123947530
 Eazy Grow Nursery	3248	40403	298	76	1	Km 11Jalan, Jln Kuantan - Kemaman, Balok, 26100	+60199846026
 Pak Cik Frozen Mart	5023	64405	311	76	1	B24 , Ground Floor, Jalan Alur Ladang, Beserah, 26100	+60102688788
 Pasar Malam Balok	5802	12225	196	76	0	Balok	+60128118450
@@ -320,7 +320,7 @@ Balok Pet Centre	4778	24736	273	73	1	Lot 5401, Jln Kuantan - Kemaman, Balok, 261
 Basf Petronas Chemicals	222	43256	30	73	1	Balok	
 Coway Temerloh - Agent CikNa	6809	12079	12	0	0	Coway Temerloh @ CikNa, Temerloh Mall, Off JALAN JAYA, 28000 Temerloh, Sungai Karang	+60172698414
 Giatmara Indera Mahkota	9594	12608	287	73	0	Balok, 26080	+6095807353
-Homestay Qamamh -Kuantan	1354	44220	70	73	1	10 Lorong Batu Hitam 1, Beserah, 26100	+60199859316
+Homestay Qamamh -Kuantan	1354	44220	70	73	0	10 Lorong Batu Hitam 1, Beserah, 26100	+60199859316
 Kedai Kuih Sungai Karang	3663	42655	2	73	0	no A2 lot 1/918 Bersebelahan Masjid Tengku Panglima Perang Tengku Muhammad, Kampung, Pantai, Balok, 26100	+60127906181
 Kg Bukit Gelugor, Beserah	3379	56606	64	73	0	Beserah	
 Kopi Saigon	5040	24193	10	73	1	Tanjung Tengah, Lot PT8710, Mukim, Balok, 26080	+601131656903
@@ -328,12 +328,12 @@ Restoran Ismail	5324	18707	2	73	1	Jln Kuantan - Kemaman, Balok, 26080	+601116455
 SK Chengal Lempong	3512	15097	40	73	0	5, Lorong Baluk Permai 12, Balok, 26080	+6095840521
 Santai Homestay	2878	12929	1	73	1	Balok, No.44, Jalan Balok, 26080	+60173791967
 Taman Batu Hitam	2821	46246	64	73	0	NO 9, LORONG 5, Beserah, 26100	
-Warung D’Klasik Piza Kayu Api Balok	9881	13940	2	73	1	2/732, Jalan Masjid Balok. 26100 Kuantan, Pahang	+60179288148
-Warung D’Klasik Piza Kayu Api Balok	4539	24332	2	73	1	2/732, Jalan Masjid Balok. 26100 Kuantan, Pahang	+60179288148
+Warung D’Klasik Piza Kayu Api Balok	9881	13940	2	73	0	2/732, Jalan Masjid Balok. 26100 Kuantan, Pahang	+60179288148
+Warung D’Klasik Piza Kayu Api Balok	4539	24332	2	0	0	2/732, Jalan Masjid Balok. 26100 Kuantan, Pahang	+60179288148
 Darsilia Homemade Bakery	2053	55529	68	72	1	51, Lorong Bukit Gelugor 13, Beserah, 26100	+60109212998
 Home of Heaven Kuantan Homestay	3828	36930	70	72	1	Jalan Kuantan-Kemaman, Balok, 26000	+60166275460
 Homestay Jasa An Nur	6178	24110	1	72	1	5, Jalan Cengal Lempong Baru 11, Balok, 26080	+60182320624
-Homestay Qamamh -Kuantan	3714	46399	70	72	1	10 Lorong Batu Hitam 1, Beserah, 26100	+60199859316
+Homestay Qamamh -Kuantan	3714	46399	70	0	0	10 Lorong Batu Hitam 1, Beserah, 26100	+60199859316
 Jeti Balok Kuantan	12111	11077	109	72	0	Jalan Masjid, Balok	
 Kampung Bukit Palas,cherating	921	5363	64	72	0	Balok	
 Keropok Lekor Kak Cik	4340	27043	147	72	0	Balok, 26080	+60148079456
@@ -341,8 +341,8 @@ Masjid AL Khariah Balok Baru	6854	13442	52	72	1	Balok
 Perpustakaan Desa Balok	7429	12196	137	72	1	Balok, 26080	
 Pondok Polis Balok	7250	12450	48	72	0	Jalan Kuantan - Kemaman, Balok	
 Pusat Pengajian Tahfiz Ribat az Zahra Balok	10393	12090	52	72	0	7/718, Jalan Balok Pantai, 26100	+60199195929
-REE AUTO Service	4107	54495	150	72	1	2 Jalan Batu Hitam, Beserah, 26100	+60162535363
-REE AUTO Service	1200	58866	150	72	0	2 Jalan Batu Hitam, Beserah, 26100	+60162535363
+REE AUTO Service	4107	54495	150	72	0	2 Jalan Batu Hitam, Beserah, 26100	+60162535363
+REE AUTO Service	1200	58866	150	0	0	2 Jalan Batu Hitam, Beserah, 26100	+60162535363
 Repair Laptop By Af Caw Balok	6081	12550	259	72	0	26 Lorong Balok Darat 22, 26100	
 Sekolah Menengah Cengal Lempong Kuantan.	8237	17139	50	72	1	Sekolah Menengah Cengal Lempong, Balok	
 The Bayu at Timurbay	3686	38064	70	72	1	Jln Kuantan - Kemaman, Balok, 26100	+60105562891
@@ -355,7 +355,7 @@ Homestay Balok Jaya Kuantan	6650	17813	1	71	1	No 3, Jalan Balok Sejahtera, Taman
 Kampung Cengal Lempung, 26100 Balok, Pahang	4056	21862	471	71	0	Jalan Chengal Lempong Damai 25, Balok, 26100	
 Masjid Baitulrahman	1717	56675	36	71	1	Masjid Baitulrahman RRM Batu Hitam, Kuantan, 26080	
 Panatronic Trading	6223	13256	144	71	1	B6, Lorong Baluk Darat 13 Pusat Perkhidmatan Balok Balok, 26100	+60199846122
-Sar Kafa Al-Khairiah Balok Baru	3037	14312	287	71	1	Penghujung Lorong 9, Balok Baru 26100 Kuantan	+60109218164
+Sar Kafa Al-Khairiah Balok Baru	3037	14312	287	71	0	Penghujung Lorong 9, Balok Baru 26100 Kuantan	+60109218164
 Smk Cengal Lempung Celss	5324	14127	50	71	1	Balok	
 Stefty Tailor	7941	9425	475	71	1	BALOQ BUNDLE N TAYLOR B 58, TINGKAT 1 LRG BALOK DARAT 14 PUSAT PERKHIDMATAN BALOK 26100 KUANTAN, PAHANG.	+60139303684
 Stesen Satelit Bumi Kuantan	790	63894	243	71	0	Beserah	
@@ -378,7 +378,7 @@ Syamnas Homestay	2804	45945	70	69	0	5, Lorong Batu Hitam 7, Beserah, 26100	+6013
 DOBI CEPAT	5506	16507	100	68	0	No 8/1109, Jalan Cengal Lempong, Balok, 26100	+60164495192
 Homestay Wan Kuantan	739	41422	70	68	0	No.13, 1, Lorong Sungai Karang Damai 15, Balok, 26100	+60199547200
 Pasar Mini Balok	6218	10817	135	68	0	Balok	
-Sar Kafa Al-Khairiah Balok Baru	5506	13129	287	68	0	Penghujung Lorong 9, Balok Baru 26100 Kuantan	+60109218164
+Sar Kafa Al-Khairiah Balok Baru	5506	13129	287	0	0	Penghujung Lorong 9, Balok Baru 26100 Kuantan	+60109218164
 Warung PokWei Roti Canai	3236	35516	16	68	0	Lot 2/1045, Balok, 26100	+60139510798
 Warung hasanah	8044	8770	10	68	0	Jalan Balok Baru, 26080	+60102016770
 ZumiZul Training Centre	330	40779	439	68	0	6 Lorong Sungai Karang Darat 10/1, Balok, 26100	+60182981789
@@ -394,7 +394,7 @@ Mr Baba Bakery	3675	38146	68	66	0	TR-3A GROUND FLOOR PODIUM BLOCK TIMUR BAY JALA
 Nasi Ayam Ain	5967	14378	2	66	0	10, Lrg Balok Permai 15, 26080	+601137579953
 Pahang Specialist Hospital	1746	3773	275	66	0	Tanjung Lumpur, Balok	
 SNAC Production Studio	6047	12999	424	66	0	B28, Tingkat 1, Lorong Balok Darat 13, Pusat Perkhidmatan Balok, 26100	+60145155606
-SNAC Production Studio	3595	17689	424	66	0	B28, Tingkat 1, Lorong Balok Darat 13, Pusat Perkhidmatan Balok, 26100	+60145155606
+SNAC Production Studio	3595	17689	424	0	0	B28, Tingkat 1, Lorong Balok Darat 13, Pusat Perkhidmatan Balok, 26100	+60145155606
 Gerai buah buahan viral kuantan	3937	46874	116	65	0	Jln Kuantan - Kemaman, Beserah, 26100	+60145278205
 SK Magic Balok	6149	12922	12	65	0	2 Lorong Balok Darat 22, 26100	+601123649568
 Sejuta Kreatif	3589	42064	241	65	0	Lot 920 B, 26100, Beserah, 26080	+60133608021
@@ -426,7 +426,7 @@ VStar Homestay	6690	17857	1	62	0	20 Lorong Balok Sejahtera 2, 26000	+60169221241
 D’Edelweiss Guesthouse	4596	48297	1	61	0	2 Lorong Batu Hitam 20, Beserah, 26100	+601159383857
 I Furniture Home Sdn Bhd	4966	64443	86	61	0	A1-A6, Lot 3280 Batu 10 1/2 Jalan Gambang , Kuantan, Malaysia, Beserah	+601116631356
 Ranisa Homegarden Enterprise	108	20390	298	61	0	4 Jalan Chengal Lempong, Balok, 26100	+60102047676
-Seaview TimurBay Kuantan	4312	38450	70	61	0	TB11-3A, Timurbay Seafront Residence, Jln Kuantan-Kemaman, Sg Karang, Sungai Karang, 26100	+60122353570
+Seaview TimurBay Kuantan	4312	38450	70	0	0	TB11-3A, Timurbay Seafront Residence, Jln Kuantan-Kemaman, Sg Karang, Sungai Karang, 26100	+60122353570
 TimurBay Seaview Studio	4084	36986	70	61	0	TB-5-13, Timur Bay Seafront Residence, Beserah, Balok, 26100	+60192112112
 Dahlia Studio	3635	37903	17	60	0	TB-10-8, Jln Kuantan - Kemaman, Balok, 26100	+60199317895
 Eden Hafiz Montessori PSJ Sg. Karang	255	35869	50	60	0	41 Lorong Sungai Karang Darat 23, Balok, 26100	+60182277545

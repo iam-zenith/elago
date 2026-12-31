@@ -44,7 +44,7 @@ Nak Pandai Mengaji Education Centre	330	59164	287	93	1	Beranang, 43700	+60133890
 Surau Al Ikhwan F4 Bandar Tasik Kesuma	568	54873	36	93	0	Jalan Kesuma 4c/3, Beranang, 43700	
 Surau Al-Uzma	13244	54125	36	93	1	Lot 10409, Jalan Kesuma 8/4d, Beranang, 43700	
 Tokong Cina Broga	44629	40825	11	93	1	Lenggeng	
-Kesuma Lake	5893	64436	416	92	1	Jalan Kesuma 7/8, Beranang	
+Kesuma Lake	5893	64436	416	92	0	Jalan Kesuma 7/8, Beranang	
 Koh Glass & Aluminium	6052	3667	683	92	1	16 Jalan Hi Tech 3/1, Kawasan Perindustrian Hi Tech 3, Semenyih, 43500	+60123280900
 SMK Bandar Rinching	554	40834	102	92	0	41, Jalan 5/42, Semenyih, 43500	+60387247578
 Sekolah Kebangsaan Tasik Kesuma	4340	56248	50	92	1	Beranang	
@@ -53,7 +53,7 @@ YM EDU - Pusat Pendidikan & Latihan Yayasan Maghfirah	51791	44818	72	92	0	PT 927
 Yokohama Batteries Sdn Bhd	5387	948	243	92	1	Jalan Sungai Lalang, Semenyih, 43500	+60387233327
 Excel Training & Country Resorts	51791	44818	375	91	0	PT 927, KAMPUNG KAPAL, ULU BERANANG, Lenggeng, 71750	+60192525201
 J&T Express Tasik Kesuma	221	60528	82	91	1	15 Jalan Kesuma 3/13, Beranang, 43700	+60387238983
-Kesuma Lake	4408	56123	416	91	1	Jalan Kesuma 7/8, Beranang	
+Kesuma Lake	4408	56123	416	0	0	Jalan Kesuma 7/8, Beranang	
 Mutiara Hills Sales Gallery	15684	36339	6	91	0	Jalan Broga, Semenyih, 43500	+60162141869
 OUTBAC Broga	33125	39633	375	91	0	315, Kampung Sri Broga 71750 Lenggeng, N Sembilan	
 Pertubuhan Kebajikan Jayaa Sri	7486	64698	30	91	1	1, Jalan Kesuma 7/16, Beranang, 43700	+60123631948
@@ -96,7 +96,7 @@ Broga Midnight Char Koay Teow	33240	37320	2	84	1	MY lenggeng broga N 34,1B jalan
 Hj Chief Catering	107	59718	291	84	1	1 Jalan Kesuma 3/1, Beranang, 43700	+60123290108
 Klinik Semenyih Impian	32801	36486	34	84	1	23 Jalan Impian 1, Semenyih, 43500	+60389207756
 MR DIY	1763	31220	38	84	1	No. 9 & 10, Jalan Mayuri, Jalan 1/5a, Semenyih, 43500	+60389611338
-Masjid Kariah Sg.machang Ulu,lenggeng	33985	37592	36	84	1	Jalan Broga, Semenyih, 71750	+601115673315
+Masjid Kariah Sg.machang Ulu,lenggeng	33985	37592	36	84	0	Jalan Broga, Semenyih, 71750	+601115673315
 Proscreen Marketing Sdn Bhd	8277	3184	683	84	1	Lot 1326, Jalan Hi-Tech 6/4, Kawasan Perindustrian Hi-Tech 6, Jalan Sungai Lalang, 43500, Semenyih, Selangor, Hulu Semenyih	+60133913873
 RH Beranang cafe Kesuma	517	59906	2	84	1	1, Jln Kesuma 3/1, Beranang, 43700	+60149393601
 Restoran Xin Fook Lai	35367	38068	11	84	1	马来西亚雪兰莪士毛月武来岸邮政编码:, Semenyih, 71750	+60162300915
@@ -108,7 +108,7 @@ Taman Tasik Semenyih	2298	27928	416	83	1	Semenyih
 UNM Mathematical Sciences	7833	33221	6	83	0	Jalan Broga, Semenyih, 43500	+60389240000
 金山拿督公庙 Kam Sun Natuk Gong	4090	32253	257	83	1	LOT 12088-1, Jln Broga, Semenyih, 43500	+60163081611
 Dewan Gemilang Ilmu KPMB	142	63360	387	82	0	Beranang	
-MJII MikroTik Academy	1723	62924	596	82	0	MARA Japan Industrial Institute, Lot 2333 Jalan Kajang Seremban 43700 Beranang Selangor Darul Ehsan	
+MJII MikroTik Academy	1723	62924	596	0	0	MARA Japan Industrial Institute, Lot 2333 Jalan Kajang Seremban 43700 Beranang Selangor Darul Ehsan	
 Restoran He Ping	39173	38922	2	82	1	Lot 4903A, jalan tanah pinggir, Semenyih, 71750	+60162338767
 Taman Tasik Semenyih 7	9756	24605	27	82	0	Jl. TTS 7, Semenyih	
 Ara Cendol Sawit	1399	55487	74	81	1	fasa 4, Bandar Tasik Kesuma, Beranang, 43700	+601110554148
@@ -133,7 +133,7 @@ Sigma Water Engineering	5535	11261	233	79	1	No 2A (Jalan 3, Jalan Hi Tech, 5, Ja
 A Famous Wood Art Gallery	34873	37877	46	78	1	Lot 2795, Jalan Besar, Semenyih, 71750	+60122130239
 Al Fatah	267	29976	2	78	1	22, Jalan TTS 3/2, Semenyih, 43500	+60125449778
 Dixpack Packaging Products sdn bhd	2013	7268	222	78	1	Lot 5, Jalan 11A, Villaraya Industrial Park 3,, 23rd Mile, Jalan Sungai Lalang, 43500 Semenyih, Selangor	+60387246181
-Ezybadminton	1394	42941	127	78	0	6 Jalan 6/4, Semenyih, 43500	
+Ezybadminton	1394	42941	127	0	0	6 Jalan 6/4, Semenyih, 43500	
 Tadika Perintis Soleh	4311	65234	50	78	1	No 23, Jalan Kesuma 5, Bandar Tasik Kesuma, Beranang, 43700	+60129754726
 Anora Cafe	3777	30919	28	77	0	Jalan Mayuri 1/5A, SETIA MAYURI, Semenyih, 43500	
 Apple Creative Work Asia Sdn Bhd	32677	44448	72	77	1	45-1 & 45-2, Jalan Eco Forest 6/1B, Eco Forest, Beranang, 43500	+60133852577
@@ -162,7 +162,7 @@ YATIE BURGER	4488	54707	203	77	0	Jalan Kesuma 4b, Bandar Tasik Kesuma, 43700 Ber
 Broga Homestay	33871	36777	1	76	1	60 Jalan Kampung Tarun Broga, Lenggeng, 71750	+60129889715
 Cuckoo Beranang	4164	64014	45	76	1	27-4 . Cuckoo Beranang Agent, 43700	+60123455285
 Eco Radiance in Klang Valley	113	58871	77	76	1	Ecoworld Gallery ECO Majestic Sdn. Bhd, 15 Jalan Kiara 1, Semenyih, 43500	+60389262255
-Goldreign Plastics Sdn Bhd	995	54958	244	76	1	2 Jalan Kesuma 4C/2, Beranang, 43700	+60387233800
+Goldreign Plastics Sdn Bhd	995	54958	244	0	0	2 Jalan Kesuma 4C/2, Beranang, 43700	+60387233800
 Homestay simfoni	5973	64815	70	76	1	47, Jalan Kesuma 7/8, Beranang, 43700	+60122429293
 Kolam Pancing Patin Koi	45732	64532	334	76	1	Kampung Batu 18,Ulu Beranang, Mantin, Lenggeng, 71750	+60179828289
 Pusat Jagaan Insan	5831	28468	146	76	1	Jalan TTS 5/6, Semenyih, 43500	+60173786804
@@ -183,7 +183,7 @@ Kg Bt 18 Ulu Beranang Negeri Sembilan	43872	62765	64	73	0	Lenggeng
 Mamasab Bandar Tasik Kesuma	813	57326	68	73	0	26, Jln Kesuma 5/1r, Beranang, 43700	+60149886887
 Restaurant Eden Kitchen 食外桃园饭店	22414	33183	11	73	0	Lot 5371, Jalan Broga, Semenyih	
 Restoran Thaqwa Corner	16	60571	44	73	0	19 Jalan Kesuma 3/11, Beranang, 43700	
-Taman Sri Haneco	455	13441	27	73	0	Jalan Sri Haneco, Semenyih, 43500	
+Taman Sri Haneco	455	13441	27	0	0	Jalan Sri Haneco, Semenyih, 43500	
 Tanah Perkuburan Islam Kampung Rinching Ulu	1041	51981	307	73	0	Jln TPS 2/3, Beranang, 43700	
 Broga Leisure Homestay	56855	49871	70	72	1	lot 4590 Kampung Tegur, Batu 18, Ulu Beranang, 71750	+60163559067
 Community Eco Market - CEM	35635	39857	413	72	1	62, Jalan Kenari 3, Taman Kenari, Broga, Lenggeng, 71750	+60123836279
@@ -254,9 +254,9 @@ Taska Pelangi Dihati	3953	48561	278	63	0	No 2 Jalan Tps 2/20 Rafflesia, Beranang
 Venus Biotech Sdn Bhd	9830	3661	889	63	0	213, Jalan Villaraya 1/10, Semenyih, 43500	+601123388031
 Aznur HomestaySemenyih	397	39130	1	62	0	6 Jalan TPS 4/3, Semenyih, 43500	+60176371728
 Hening Kesuma Homestay with Pool	3766	60883	1	62	0	14, Jalan Kesuma 5/11a, Beranang, 43700	+60105508976
-Hostel semenyih University Nottingham	5079	33349	69	62	0	Jalan TTS 5, Semenyih, 43500	+60126890907
+Hostel semenyih University Nottingham	5079	33349	69	0	0	Jalan TTS 5, Semenyih, 43500	+60126890907
 Rabbit Fun Land Farm	27119	36468	101	62	0	Rabbit Fun Land Farm P.T 133 & 134, Semenyih	+914884267135
-Sumo's Gourmet	1410	8995	55	62	0	15 Jalan 1, Semenyih, 43500	+60183792883
+Sumo's Gourmet	1410	8995	55	0	0	15 Jalan 1, Semenyih, 43500	+60183792883
 Surau Taman Tasik Semenyih	2241	30044	36	62	0	Jalan Broga, Semenyih	
 Yoke Foong Group of Companies	1376	8822	848	62	0	8 Jalan 1, Off, Jalan Sungai Lalang, Semenyih, 43500	+60387245525
 Ezzy Yomi Beauty Salon	187	60586	224	61	0	no 15, 1, Jln Kesuma 3/11, Beranang, 43700	+601128153239
@@ -316,7 +316,7 @@ Qi IT Resources	10786	24696	380	53	0	Jalan Kesuma 5/1K, Semenyih, 43700	+6012236
 Restoran Al Kareem G Sdn Bhd	278	59059	2	53	0	1g Jalan Kesuma 3/1, Beranang, 43700	+60387361692
 Sri alkhawarizmi	1667	56854	50	53	0	11 Jalan Kesuma 5/11, Beranang, 43700	+601123450187
 University Nottingham Malaysia off campus accommodation	7634	28620	56	53	0	Jalan TTS 5, Semenyih, 43500	+60162299452
-Chery Yvonne	1667	8756	61	52	0	10 Jalan 1, Semenyih, 43500	+60124314889
+Chery Yvonne	1667	8756	61	0	0	10 Jalan 1, Semenyih, 43500	+60124314889
 I Concept Living Design and Construction	563	60087	301	52	0	9-1, Jln Kesuma 3/1, Beranang, 43700	+60387278880
 Nottingham Dance Club	7918	32185	443	52	0	Jalan Broga, Semenyih, 43500	
 Lankayan Hall	8696	28759	80	51	1	Semenyih, 43500	

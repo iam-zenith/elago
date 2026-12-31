@@ -61,7 +61,7 @@ Kopi Mesin Seri Iskandar	52917	27852	10	95	1	46, Persiaran Iskandar Perdana 19, 
 Puncak Iskandar Homestay	41244	10429	1	95	1	22, Persiaran Puncak Iskandar 2A/4, Bota, 32610	+60194144144
 SMKA Sultan Azlan Shah	32500	21346	102	95	1	Seri Iskandar, Perak, Bota, 32600	+6053711689
 Universiti Teknologi Petronas( UTP.) PERAK	53941	2998	56	95	1	Bota	
-7-Eleven	51586	27188	31	94	0	257 Persiaran Sibc 9, Bota, 32610	
+7-Eleven	51586	27188	31	0	0	257 Persiaran Sibc 9, Bota, 32610	
 B-Sparkle Laundry	58618	18659	100	94	1	65, Jalan Maju Satu, Bota, 31750	+60125935375
 Bank Islam Malaysia Berhad	59590	18750	178	94	1	1;;1A, Jalan PP 1, Bota, 31750	+6053716020
 Bro Adam Steamboat and Grill	53629	25437	2	94	0	418, Persiaran SIBC 16, Bota, 32600	+601157675608
@@ -211,7 +211,7 @@ An-Nur Islamic Centre, UTP	55779	2837	90	83	1	Universiti Teknologi PETRONAS, Ser
 Balai Bomba Seri Iskandar	43178	20259	132	83	1	Bandar Seri Iskandar, Bota, 32610	
 Bandar Sri Iskandar, Perak.	59744	18297	64	83	0	Bota	
 Daddy Recipe	51888	27311	267	83	1	387, Persiaran SIBC 14, Bota, 32600	+60143138488
-Fizz Laptop Repair Seri Iskandar	35060	12592	380	83	1	Moncah, 2A Jalan IB 1, Bota, 32610	+60143055590
+Fizz Laptop Repair Seri Iskandar	35060	12592	380	0	0	Moncah, 2A Jalan IB 1, Bota, 32610	+60143055590
 JKR Perak Tengah Seri Iskandar	41693	16506	133	83	1	Bota	+6053712093
 Kedai Bundle Seri Iskandar	51308	24727	321	83	1	Persiaran SIBC 3, Bota, 32600	+60132799279
 Love MESRA CAFE Bandar U Seri Iskandar	58532	19921	28	83	1	Bota	+60175161754
@@ -222,7 +222,7 @@ SM Digital Press and Stationery	46643	21489	222	83	1	5, Jalan Ib 1 & Persiaran D
 Sek Men Teknik Seri Iskandar Bota Perak	46421	23260	50	83	1	Sek Men Teknik Seri Iskandar, Bota, 32608	
 Sofia's MediSpa & Aesthetica	52530	24086	224	83	1	No 35, Tingkat, 1, Persiaran SIBC 2, Bota, 32610	+60194111182
 As Optometrist	51996	24050	327	82	1	32610 20, Persiaran SIBC 2, Bota, 32600	+601159003462
-Bandar Universiti, Sri Iskandar, Perak	63038	14862	56	82	1	Bandar Universiti, Seri Iskandar, Bota, 32610	
+Bandar Universiti, Sri Iskandar, Perak	63038	14862	56	0	0	Bandar Universiti, Seri Iskandar, Bota, 32610	
 Body Studio Gym	51193	23816	49	82	1	3, Persiaran SIBC 2, Bota, 32600	+60175484161
 DF Auto Windscreen Service	58828	19384	392	82	1	NO.24, JALAN PP1, Bota, 32610	+60165571785
 Dahlia Laundry	51143	25252	100	82	0	Unnamed Road, Bota, 32600	
@@ -263,7 +263,7 @@ Kafe Baba Seri Iskandar	58965	19920	28	80	1	2, Jalan PP 8, Bota, 32610	+60173721
 Main Hall	54903	3184	63	80	1	Universiti Teknologi Petronas, Bandar Sri Iskandar, Belanja, 31750	
 Majlis Agama Islam Dan Adat Melayu Perak Perak Tengah Seri Iskandar	42882	19946	133	80	1	Bota	
 McCafé	53099	24334	10	80	0	Plot 531, Bandar Seri Iskandar, Mukim Bota, 32600, Perak Tengah, Perak, Malaysia	
-Pejabat Pertanian Daerah Perak Tengah	43155	19831	307	80	1	Aras 2, Kompleks Pentadbiran Daerah Perak Tengah, Sitiawan, 32610	+6053712140
+Pejabat Pertanian Daerah Perak Tengah	43155	19831	307	80	0	Aras 2, Kompleks Pentadbiran Daerah Perak Tengah, Sitiawan, 32610	+6053712140
 Pos Malaysia	47303	21067	82	80	0	No. 6, Kedai MDPT, Seri Iskandar Utama, Bota, 32600	+6053712455
 Sehat Station	52331	24180	224	80	1	61 Persiaran Sibc 4, Bota, 32610	+60139318509
 Syariah Court Seri Iskandar	41830	20030	345	80	1	Jalan, Ipoh - Lumut Highway, Bota, 32610	+6053716800
@@ -277,8 +277,8 @@ IKBN Seri Iskandar	31710	16876	287	79	1	121, Jalan Parit, Bota, 32600	+605371130
 KopiLala	62952	22934	10	79	0	49, Jln LakeVille 2, Bota, 31750	+60165644257
 Pasar Tani Seri Iskandar	50511	23895	235	79	1	72, Persiaran SIBC 4, Bota, 32600	
 Pejabat Daerah Dan Tanah Perak Tengah	42979	19954	133	79	0	Kompleks Pentadbiran Daerah Perak Tengah, Bota, 32610	
-Pejabat Daerah Dan Tanah Perak Tengah	53560	26672	133	79	0	Kompleks Pentadbiran Daerah Perak Tengah, Bota, 32610	
-Pejabat Pertanian Daerah Perak Tengah	40049	13879	307	79	1	Aras 2, Kompleks Pentadbiran Daerah Perak Tengah, Sitiawan, 32610	+6053712140
+Pejabat Daerah Dan Tanah Perak Tengah	53560	26672	133	0	0	Kompleks Pentadbiran Daerah Perak Tengah, Bota, 32610	
+Pejabat Pertanian Daerah Perak Tengah	40049	13879	307	0	0	Aras 2, Kompleks Pentadbiran Daerah Perak Tengah, Sitiawan, 32610	+6053712140
 Pocket D	50927	4668	63	79	0	Universiti Teknologi PETRONAS, Bota, 31750	
 Restoran Seri Gemilang	38086	20194	60	79	1	52, Jln Gemilang 1, Bota, 32600	+60194664317
 Surau Al-Amin	58424	17924	36	79	1	Jalan Maju, Bota, 32600	
@@ -355,7 +355,7 @@ Arkitek Azman Zainonabidin	48798	23054	545	75	1	19A, Persiaran Dataran 2, Bota, 
 Dreams Hair Salon	48992	23369	111	75	1	4, Persiaran Dataran 5, Bota, 32610	+60143046729
 FN Communication Sdn. Bhd.	26738	23180	227	75	1	KM 37, Jalan Tronoh, Bota, 32600	+6053714033
 Faculty of Art and Design, Universiti Teknologi Mara Seri Iskandar, Perak Darul Ridzuan	43076	24486	63	75	1	Bota	
-Felizzperak	53737	26371	73	75	1	No. 2A (Tingkat Atas) \nJalan Bota Sejahtera 1\nTaman Bota Sejahtera\nBota Kanan, 32600	+60189520459
+Felizzperak	53737	26371	73	0	0	No. 2A (Tingkat Atas) \nJalan Bota Sejahtera 1\nTaman Bota Sejahtera\nBota Kanan, 32600	+60189520459
 GeekFix	52605	26602	53	75	1	260, Persiaran SIBC 9, Bota, 32600	+60187771768
 Hua Yang,bandar Universiti,seri Iskandar	60250	19239	6	75	0	Bota	
 Kedai Runcit Rahmath	46483	21426	135	75	1	No. 2, Seri Iskndar Utama, Perak, Bota, 32600	+6053712858

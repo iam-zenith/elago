@@ -19,7 +19,7 @@ Shell	28256	18083	41	99	0	Lot 4458 Kg Belimbing, Tanah Merah, 17500	+6099557414
 Agip Cafe	14648	47011	28	98	1	Agip Cafe, Tanah Merah, 17500	+60139315494
 Infotech Trading	2548	49935	53	98	1	3242, Jalan Ismail Petra, Tanah Merah, 17500	+60139603603
 Klinik Intan Tanah Merah	14017	52270	34	98	1	310, Jalan Hilir Pasar, Tanah Merah, 17500	+60147955679
-Klinik Medicure WLY Tanah Merah	15001	54558	34	98	1	klinik medicure wly kompleks perniagaan humaira, Tanah Merah, 17500	+601113088484
+Klinik Medicure WLY Tanah Merah	15001	54558	34	98	0	klinik medicure wly kompleks perniagaan humaira, Tanah Merah, 17500	+601113088484
 Klinik Perdana Tanah Merah	2543	49920	34	98	1	No. 3240, Jalan Ismail Petra, Tanah Merah, 17500	+6099554144
 Klinik Pergigian Yong	15047	52103	35	98	1	363, Jalan Tasek, Tanah Merah, 17500	+6099557168
 Mahkamah Majistret	14449	55959	345	98	1	Jalan Pegawai, Tanah Merah, 17500	
@@ -90,7 +90,7 @@ J Tech Mobile	3589	49882	53	93	1	Lot 1924,Jalan, Tanah Merah, 17500	+60199151022
 Kedai Gunting Sri Sahabat	14921	52757	110	93	1	Jalan Hilir Pasar, Tanah Merah, 17500	
 Kedai Makan Kak Zan Sri Chaber	13380	57689	121	93	1	Jln Pasir Mas - Tanah Merah, 17500	+60132865344
 Kedai Makanan Kucing dan Dedak Haiwan	11184	54365	273	93	1	Tanah Merah, 17500	+60199109650
-Kg Chawas, Tanah Merah	853	30215	64	93	0	Kg Chawas, Tanah Merah, 17500	
+Kg Chawas, Tanah Merah	853	30215	64	0	0	Kg Chawas, Tanah Merah, 17500	
 Klinik Dr Nik	15183	51018	159	93	1	Lot PT 177, Jalan Hospital, Bandar Baru Tanah Merah, Tanah Merah, Tanah Merah, 17500	+6099556887
 Masjid Mukim Bagan	40140	6189	36	93	1	Mukim Bagan, Pulai Chondong, 16600	+60129459810
 Parisuddha Buddhist Center	7771	41958	287	93	1	Jalan Banggol Jenereh, MY KELANTAN 17500 Tanah Merah Pt 10030	+60179315035
@@ -228,13 +228,13 @@ Stesen Kereta Api Tanah Merah	12834	60368	446	85	1	Tanah Merah Railway Station, 
 Teratak Pets and Aquarium	12811	59826	273	85	1	Lot 1012 (B, Kedai Tepi Rail, Simpang 3, Tanah Merah, 17500	+601118689502
 Two Mind Resources	14478	48634	156	85	1	PT5670, Jln Pasir Mas - Tanah Merah, 17500	+601110827393
 Vicolo Pizzeria TM	14671	44373	47	85	1	Lot 1057 B, Jln Pasir Mas - Tanah Merah, 17500	+60179404600
-Homestay Sri Kampung Sat	27119	55551	1	84	1	Kampung Sat Hilir, Tanah Merah, 17500	+60139621460
+Homestay Sri Kampung Sat	27119	55551	1	84	0	Kampung Sat Hilir, Tanah Merah, 17500	+60139621460
 Kedai Runcit Kak Sah Jalan Klinik	11064	55315	13	84	1	D-58, Jalan Klinik, Tanah Merah, 17500	+60199446500
 Kerul Charkueytiaw tanah merah	8686	44133	2	84	1	Lot 6709 B Kampung,Jalan Banggol Jenereh,17500 Tanah Merah,Kelantan	+60134657073
 Kg Gertak Chaber, Tanah Merah	12822	60366	64	84	0	Gertak Chaber, Tanah Merah, 17500	
 Klinik Dr Zamilah	11167	51870	34	84	1	Lot 6713, Jalan Ismail Petra, Tanah Merah, 17500	+6099551620
 Mahkamah Rendah Syariah Tanah Merah	16304	52640	345	84	1	PT152, Jalan Pechong, Tanah Merah, 17500	+6099556332
-Manal Jaya 1,Tanah Merah,Kelantan	2770	50509	80	84	0	sebelah petronas manal 1, Tanah Merah, 17500	
+Manal Jaya 1,Tanah Merah,Kelantan	2770	50509	80	0	0	sebelah petronas manal 1, Tanah Merah, 17500	
 NLU Steamboat GRILL	14108	46220	6	84	0	lot 16013 kampung batu hitam, Tanah Merah, 17500	+60137944976
 Nicu Hospital Tanah Merah	17948	51166	275	84	1	Tanah Merah	
 Pejabat Agama Jajahan Tanah Merah	16509	52741	90	84	1	Jalan Pejabat, Tanah Merah, 17500	+6099554945
@@ -246,7 +246,7 @@ maznieyramli.shop	14279	53008	135	84	1	12A Jalan Hulu Pasar, Tanah Merah, 17500	
 Constant Pharmacy	14398	54024	181	83	1	PT 614@NO.22G, Kompleks Perniagaan Humaira, Jalan Taman Hiburan, Tanah Merah, 17500	+6099553018
 Froogurtz Bandar Tanah Merah	15343	51575	659	83	0	PT 460-G, Jalan Tasek, Tanah Merah, 17500	
 Gerai Muslim Tanah Merah	14791	43504	60	83	1	Jln Pasir Mas - Tanah Merah, 17500	+60169445417
-Homestay Sri Kampung Sat	27881	52294	1	83	1	Kampung Sat Hilir, Tanah Merah, 17500	+60139621460
+Homestay Sri Kampung Sat	27881	52294	1	0	0	Kampung Sat Hilir, Tanah Merah, 17500	+60139621460
 Infinity Gym Kelantan	14563	54483	6	83	0	PT 703, Jalan Humaira 2, Kompleks Perniagaan Humaira, Tanah Merah, 17500	+60134454620
 KG Joh Labok Machang Kelantan	50460	37362	44	83	1	Labok	
 Kedai Laptop Tanah Merah ( Gadget It)	14131	51723	259	83	1	lot 4, Premis MARA, Tanah Merah, 17500	+60133773032
@@ -298,7 +298,7 @@ Kedai Perabot Jati Rahmat Maju Trading 2	15189	40242	86	79	1	Lot 3150 Tanah Riza
 Kg. Belukar, Machang, Kelantan.	59391	10558	64	79	0	Pulai Chondong	
 Kg. Belukar, Machang, Kelantan.	63141	10730	64	79	0	Pulai Chondong	
 MYDonut BSH Cattery	14205	53933	6	79	0	Lot 137 , Jalan Taman Hiburan , Tanah Merah , 17500 , Kelantan	+601135501030
-TMS MotorSports Services	56991	37480	417	79	1	No 1 Kampung Tok Bok, Labok, 18500	+60179318400
+TMS MotorSports Services	56991	37480	417	0	0	No 1 Kampung Tok Bok, Labok, 18500	+60179318400
 Taman Kiara	10791	58317	77	79	0	9 Jalan Taman Kiara, Tanah Merah, 17500	
 Bee Gar Gift & Jewelry	14478	52643	73	78	1	118, Jalan Dato' Nik Mustapha, Tanah Merah, 17500	+6099556752
 DMawar Resort Tanah Merah	15246	55755	1	78	1	Sri Chalet, Jalan Pejabat, Tanah Merah, 17500	+601111004505
@@ -425,7 +425,7 @@ Kedai Kasut SB Sdn.Bhd.	15689	51244	289	72	1	PT439,Jalan Pechong Off, Jalan Hosp
 Kg Lepan Kandis, Pulai Chondong	52007	9996	64	72	0	Pulai Chondong	
 Kg Padang Siam, Tanah Merah	2645	50501	64	72	0	Tanah Merah	
 Kg. Pangkal Manak	28404	18411	64	72	0	Km 6, kg Pangkal Manak, Belimbing, Tanah Merah, 17500	
-Klinik Kesihatan Chekok - KKC	53879	9725	188	72	0	Chekok, Chetak, 17060	+6097942333
+Klinik Kesihatan Chekok - KKC	53879	9725	188	0	0	Chekok, Chetak, 17060	+6097942333
 Lot 2376 Kampong Pondok Baru Padang Siam, Tanah Merah, Kelantan	165	43888	80	72	0	Lot 2376, Kampong, Lorong Pondok Baru, Tanah Merah, 17500	
 Masjid Batu.23.	61042	65255	36	72	1	Machang	
 Radzi Eleccond Service And Trading tanah merah AIRCOND-restcond	8197	51327	45	72	1	D 389  jalan ismail petra, Tanah Merah, 17500	+6099555251
@@ -450,7 +450,7 @@ Taman Kenanga Tanah Merah	8527	48960	64	71	0	Tanah Merah
 Taman Rekreasi Bandar Tanah Merah	13869	50555	42	71	0	jalan pasir mas, Tanah Merah	
 Two Mind Telecommunication redONE Premier Shop	8026	51082	156	71	1	LOT 5999, Jalan Ismail Petra, Tanah Merah, 17500	+601110813393
 Zaraz Printing and Advertising	20110	33355	320	71	1	LOT 8717, Tanah Merah, 17500	+60148181425
-Airpue Burger 91	4573	43514	203	70	0	airpue burger91, Tanah Merah, 17500	+60148087617
+Airpue Burger 91	4573	43514	203	0	0	airpue burger91, Tanah Merah, 17500	+60148087617
 Barbershopstation_1994 Z.A.Z	15837	52055	224	70	1	Bazar Pechong,Jalan belakang Pasaraya Aneka, Tanah Merah	+601114897726
 Farmasi Nazif Tanah Merah	20752	31984	181	70	0	PT 6598, Aras Bawah Jalan Pasir Mas, Jalan Jelatok, Tanah Merah, 17500	+601156487250
 Jalan Klinik, Tanah Merah.	10393	56242	64	70	0	Jalan Klinik, Tanah Merah, 17500	+601798888882
@@ -523,7 +523,7 @@ Hannan Hair Salon Tanah Merah	20752	51361	111	63	0	LOT 445 LORONG PECHONG JALAN 
 InStyle Hair & Makeup Studio	15103	52565	224	63	0	471, Jalan Tasek, Tanah Merah, 17500	+60129295407
 Masjid Mukim Kelaweh	29559	63549	36	63	0		
 Panda Gadget	15428	51211	156	63	0	PT453 JALAN TASIK, Jalan Hospital, Tanah Merah, 17500	+60189100075
-Proodos CarWash	30133	7828	404	63	0	975, Kampung Paloh, Tanah Merah, 17500	+60188746489
+Proodos CarWash	30133	7828	404	0	0	975, Kampung Paloh, Tanah Merah, 17500	+60188746489
 Tadika Matin Pintar	14796	48581	106	63	0	MAKA, LOT 21723, MUKIM, Tanah Merah, 17500	+601135117166
 kak dah nasi ayam pedas	14722	39968	2	63	0	339, Jalan Wan Ahmad, Tanah Merah, 17500	+60199703298
 Banner Express Tanah Merah	14666	47084	6	62	0	LOT PT 5666, TAMAN BARAKAH, 17500 TANAH MERAH, KELANTAN	+60196594929
@@ -549,7 +549,7 @@ Kedai makan nazyah tomyam seafood	16975	48240	2	60	0	taman barakah, Tanah Merah,
 Masjid Mukim Kelisar	2827	49803	36	60	0	Daerah Jedok, Tanah Merah, 17500	
 Pawerkord Merch	9107	56839	239	60	0	D428B, Jalan Klinik, Tanah Merah, 17500	+601126215513
 Sekolah Menengah Agama (Arab) Darul Ulum	16509	53019	40	60	0	Tanah Merah	+6099582179
-Serasa delight bakery	55079	10432	68	60	0	https://maps.app.goo.gl/rmZ9p6gSz58m2LnS8, Pulai Chondong, 18500	+60173683389
+Serasa delight bakery	55079	10432	68	0	0	https://maps.app.goo.gl/rmZ9p6gSz58m2LnS8, Pulai Chondong, 18500	+60173683389
 Tahfiz Al-Furqan	8379	52541	50	60	0	Tahfiz Al-Furqan, Jalan pondok lama, Tanah Merah	+60138892997
 Cathay Enterprise	14261	53387	246	59	0	14,Jalan Hulu Pasar, Tanah Merah, 17500	+6099556105
 Fuziah Perabot Kayu	24314	25309	135	59	0	Jln Pasir Mas - Tanah Merah, 17500	+60129881993
@@ -557,7 +557,7 @@ GaragePlus	15678	37792	150	59	0	Jalan Tanah Merah- Pasir Mas, 17500	+60111068971
 KK Indah Homestay	14842	64090	1	59	0	Lot 15480, Tmn Desa Fatin Kg Kubang Gali, Tanah Merah, 17500	+60139741942
 Kedai makan nazyah tomyam seafood	15229	47352	2	59	0	taman barakah, Tanah Merah, 17500	+60139693667
 Pusat Terapi AL-Aufa Tanah Merah - Bekam,Homeopati,Akupuntur,Kiropraktik	20514	51317	281	59	0	PT493, LORONG PECHONG 2,  JALAN HOSPITAL, Tanah Merah, 17500	+60132966257
-Pusat Terapi AL-Aufa Tanah Merah - Bekam,Homeopati,Akupuntur,Kiropraktik	14580	50981	281	59	0	PT493, LORONG PECHONG 2,  JALAN HOSPITAL, Tanah Merah, 17500	+60132966257
+Pusat Terapi AL-Aufa Tanah Merah - Bekam,Homeopati,Akupuntur,Kiropraktik	14580	50981	281	0	0	PT493, LORONG PECHONG 2,  JALAN HOSPITAL, Tanah Merah, 17500	+60132966257
 Restoran O'Thai	14330	47147	10	59	0	15, Jln Pasir Mas - Tanah Merah, 17500	+60148493189
 WJ Bina	2895	49027	71	59	0	Lot 4982, Jln Mahsuri, Tanah Merah, 17500	+6099551706
 Zon Ria Tanah Merah	13960	54806	239	59	0	683, Jalan Humaira 2, Tanah Merah, 17500	+6099554888
@@ -588,7 +588,7 @@ U Guest House	12362	45701	70	57	0	5344 Jalan Kubor, Tanah Merah, 17500	+60116565
 YL's Studio	15934	52060	222	57	0	BAZAR PECHONG, BZ 33, Jalan Hospital, Tanah Merah, 17500	+60132113600
 7Eleven - Taman Kota Harmoni Tanah Merah	14660	51578	135	56	0	TAMAN KOTA HARMONI JALAN CEMPAKA MERAH, Tanah Merah	+60321143321
 Cosway Tanah Merah - Taman Barakah	15997	51382	188	56	0	PT 5669, Tanah Merah, 17500	+60127444364
-Cosway Tanah Merah - Taman Barakah	14421	48467	188	56	0	PT 5669, Tanah Merah, 17500	+60127444364
+Cosway Tanah Merah - Taman Barakah	14421	48467	188	0	0	PT 5669, Tanah Merah, 17500	+60127444364
 HN Karisma Enterprise	3532	33441	72	56	0	Jalan Kg Chawas, Tanah Merah, 17500	+60143727233
 Iman Budget Inn Hotel Bukit Bunga	23898	27174	1	56	0	Lot 5 Depan Masjid Kg Bukit Bunga, Tanah Merah, 17500	+6099467242
 Kedai Nasi Panas Kak Wok	13522	51653	44	56	0	Jalan Kubur, Tanah Merah, 17500	+60193236042

@@ -67,14 +67,14 @@ Lux Guard BP - Tint Coating PPF	49350	61756	157	93	1	27 Jalan Universiti 9, Pari
 PROFMs UTHM	55324	53489	56	93	1	Universiti Tun Hussein Onn Malaysia (UTHM), Parit Raja, 86400	
 Shortcut Laundry Parit Raja - ShortcutLaundry.com	50443	60791	6	93	0	No 49, Jalan Universiti 6, Taman Universiti, Batu Pahat, 86400	+6074348568
 UV Kool Tint Batu Pahat	50135	60753	157	93	1	27, Jalan Universiti 4, Parit Raja, 86400	+60136164343
-四加亭中华学校Sjkc Chong Hwa Sri Gading	16685	57334	50	93	1	SRI GADING, 83300	+6074559295
-四加亭中华学校Sjkc Chong Hwa Sri Gading	15348	50162	50	93	0	SRI GADING, 83300	+6074559295
+四加亭中华学校Sjkc Chong Hwa Sri Gading	16685	57334	50	93	0	SRI GADING, 83300	+6074559295
+四加亭中华学校Sjkc Chong Hwa Sri Gading	15348	50162	50	0	0	SRI GADING, 83300	+6074559295
 Aymas Hardware	52343	63238	71	92	1	Kg, Jalan Parit Bengkok, Parit Raja, 86400	+60107861575
 Baker's Cottage Parit Raja	50085	61383	68	92	0	15, Jalan Universiti 2, Parit Raja, 86400	+6074589969
 Flee Unisex Salon	50176	61722	110	92	1	10, Jalan Universiti 2, Parit Raja, 86400	+601133845384
 RZ Hotel	49624	63174	1	92	1	19 & 19A, Jalan Universiti 1, Parit Raja, 86400	+6074544969
 Al Kauthar Eduqids	50238	61306	50	91	1	15A & 15B, Jalan Univeriti 4, Parit Raja, 86400	+60192422580
-Bandar Universiti, Parit Raja, Johor Darul Takzim	50563	62807	45	91	1	Jalan Universiti 2, Parit Raja, 86400	
+Bandar Universiti, Parit Raja, Johor Darul Takzim	50563	62807	45	91	0	Jalan Universiti 2, Parit Raja, 86400	
 Bateri Parit Raja	62828	59207	150	91	1	Parit Raja, 86400	+60127300861
 FKEE, UTHM	57753	53488	56	91	1	Faculty of Electrical and Electronic Engineering (FKEE), Universiti Tun Hussein Onn Malaysia (UTHM), Parit Raja, 86400	
 Faculty of Civil and Environmental Engineering	56837	52553	56	91	1	Jalan Delta 1/3, Parit Raja, 86400	
@@ -101,7 +101,7 @@ Warung Wak John	58515	60688	28	90	1	no 1, Parit Raja, 86400	+60147834587
 Zara Homestay Batu Pahat	14950	62906	70	90	1	No 19, Jln Kencana 1B/7, Sri Gading, 83300	+601157888283
 Zara Homestay Batu Pahat Parit Raja	10353	61219	70	90	1	19 Jalan Kencana 1A/7, Sri Gading, 83300	+601157888283
 Akak Truck Cafe	14444	60678	2	89	1	23&25 Jalan Kencana, 1A, 24, Taman, Sri Gading, 83300	+60197886591
-Bandar Universiti, Parit Raja, Johor Darul Takzim	45773	60468	45	89	1	Jalan Universiti 2, Parit Raja, 86400	
+Bandar Universiti, Parit Raja, Johor Darul Takzim	45773	60468	45	0	0	Jalan Universiti 2, Parit Raja, 86400	
 Dewa Master Resources	49931	63070	72	89	1	no 14, 14, Jalan Universiti 1, Parit Raja, 86400	+601111900724
 Dewan Sultan Ibrahim UTHM	54046	56251	387	89	1	Persiaran Tun Ghafar Baba, Parit Raja, 86400	
 Kolej Kediaman Tun Fatimah	61018	52019	69	89	0	Kolej Kediaman Tun Fatimah, Universiti Tun Hussein Onn Malaysia,86400, Parit Raja, Batu Pahat, Johor.	+6074537102
@@ -218,7 +218,7 @@ Farmasi Biruni Taman Universiti Batu Pahat	49931	61013	181	77	0	No 12 Jalan Univ
 Grand World	50096	60507	177	77	0	34, Jalan Universiti 4, Parit Raja, 86400	
 Guardian Lotus	51342	62435	181	77	0	Lotus Parit Raja, 86400	
 Ikan Bakar Mak Leffa Batu Pahat - Parit Raja -	45277	63460	203	77	1	TL3, Kampung Parit Samijan, Parit Raja, 86400	+60197566080
-Ikan Bakar Mak Leffa Batu Pahat - Parit Raja -	10786	58958	203	77	1	TL3, Kampung Parit Samijan, Parit Raja, 86400	+60197566080
+Ikan Bakar Mak Leffa Batu Pahat - Parit Raja -	10786	58958	203	0	0	TL3, Kampung Parit Samijan, Parit Raja, 86400	+60197566080
 KLINIK SINAR	10911	58695	159	77	0	KLINIK SINAR, Batu Pahat, 83000	
 Kenangan Coffee	49300	63068	10	77	0	26 Jalan Universiti 1, Parit Raja, 86400	
 Khallegacy Pt Raja	11053	59287	6	77	0	NO 2, SUSUR JALAN KLUANG, PUSAT PERNIAGAAN PARIT RAJA, PARIT RAJA, Sri Gading, 86400	+60149819340
@@ -304,8 +304,8 @@ Rifqi Bakes	12242	59501	68	71	1	64, Jalan Kencana 1a/2, Sri Gading, 83300	+60175
 SK Magic Batu Pahat	50676	62972	50	71	1	Jalan Universiti, Taman Universiti, 86400 Parit Raja, Johor Darul Ta'zim	+60183230119
 Surau Taman universiti	47750	62266	36	71	0	Jalan universiti 17, Parit Raja, 86400	
 Tmn Sri gading	14609	53037	64	71	0	Lot 157, Jalan Gading 6, Sri Gading, 83300	
-Youn Motor X Bob Motor	14614	60160	150	71	1	1 Jalan Kencana 1A/2, Sri Gading, 83300	+601128011289
-Youn Motor X Bob Motor	11525	60958	150	71	0	1 Jalan Kencana 1A/2, Sri Gading, 83300	+601128011289
+Youn Motor X Bob Motor	14614	60160	150	71	0	1 Jalan Kencana 1A/2, Sri Gading, 83300	+601128011289
+Youn Motor X Bob Motor	11525	60958	150	0	0	1 Jalan Kencana 1A/2, Sri Gading, 83300	+601128011289
 parit yob,batu pahat,johor	23176	56	64	71	0		
 Bandar Parit Raja	58652	60556	64	70	0	Parit Raja	
 Fawwaz Tomyam Seafood	35993	62134	3	70	0	15, Jln Kluang, Parit Raja, 83300	+601127858738
@@ -432,7 +432,7 @@ Lepak Kopi	13425	62987	10	56	0	24 Jalan Kencana 1B/2, Sri Gading, 83300	+6016781
 Rumah Sewa Universiti Tun Hussien Onn	61718	62572	80	0	0	Parit Haji Rais, Parit Raja, 83000	+60137704786
 YoMom Cafe	47263	63089	28	56	0	64 Jalan Universiti 1, Parit Raja, 86400	
 Coop UTHM Gym	46159	60510	45	55	0	111a Jalan Universiti 5, Parit Raja, 86400	+6074549026
-Cuckoo Parit Raja	13357	59548	92	55	0	Jalan Universiti, Parit Raja, 83600	+60177289027
+Cuckoo Parit Raja	13357	59548	92	0	0	Jalan Universiti, Parit Raja, 83600	+60177289027
 Genting Sungei Rayat Estate	2179	21875	243	55	0	Unnamed Road, Johor, Batu Pahat, 83700	+60197778237
 Hong Family Houseware Trading	50215	61178	241	55	0	19, Jalan Universiti 4, Parit Raja, 86400	+60198712488
 Mutiara Tomyam	403	57039	2	55	0	Jln Kluang, Batu Pahat, 83300	+60166399726

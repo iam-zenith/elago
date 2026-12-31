@@ -133,7 +133,7 @@ Federal Furniture and Electrical	16469	22495	360	86	1	PT3246, Jalan Cengal, Gua 
 Ibu Pejabat Polis Daerah Gua Musang	2263	38305	48	86	1	Bandar Baru, Gua Musang, 18300	+6099121222
 MCLA Satay Padu	4744	38649	16	86	1	Gua Musang, 18300	+60133099125
 Pejabat Pendaftaran Gua Musang	4824	38359	133	86	0	Wisma Persekutuan Gua Musang, 18300	+6099122513
-Pt 8280	7850	31883	98	86	1	Pt 8280 Tingkat Bawah Wisma Sri Galas Bandar Baru, Gua Musang	
+Pt 8280	7850	31883	98	86	0	Pt 8280 Tingkat Bawah Wisma Sri Galas Bandar Baru, Gua Musang	
 Ranggos Cafe	5655	39723	28	86	1	Stesen Bas, Gua Musang, 18300	+6099125157
 Ray One Beauty Hair Studio 唯一发型屋	6906	30992	224	86	1	Gua Musang, 18300	+60123217754
 Secret Recipe Gua Musang	7526	34259	2	86	0	PT 8387, Taman Wangsa Mewangi, Jalan Persiaran Raya, Gua Musang, 18300	+6099134476
@@ -150,7 +150,7 @@ GM Sing Hong Sdn Bhd	5768	39675	71	84	1	PT 13760, 13761 & 13762, Wisma Sri Galas
 Ibu Pejabat Kesedar	6404	36180	133	84	1	Bandar Baru Gua Musang	
 KPTM Gua Musang	7315	56927	56	84	1	Gua Musang, 18300	+6099121929
 Perpustakaan Awam Gua Musang	5407	38647	137	84	0	Bandar Baru Gua Musang, 18300	+6099120421
-Pt 8280	5011	39284	98	84	0	Pt 8280 Tingkat Bawah Wisma Sri Galas Bandar Baru, Gua Musang	
+Pt 8280	5011	39284	98	0	0	Pt 8280 Tingkat Bawah Wisma Sri Galas Bandar Baru, Gua Musang	
 Bandar Utama Gua Musang	10962	47117	64	83	0	Gua Musang	
 Bandar Utama Gua Musang	16560	15222	64	83	0	Gua Musang	
 Dewan Majlis Daerah Gua Musang	8083	33079	232	83	1	Gua Musang, 18300	
@@ -180,7 +180,7 @@ Warong kaksoh pokjen	9045	26459	2	81	1	Tepi futsal, Jln Pejabat PAS, Gua Musang,
 CelcomDigi Express Lite Store Sri Galas, Gua Musang	15291	25437	288	80	0	PT 8291 Wisma Sri Galas, Bandar Baru, 18300 Gua Musang, Kelantan	
 Craving Kitchen	7287	41739	2	80	1	NO.4141,JALAN KERANJI FASA 2,BANDAR UTAMA, Gua Musang, 18300	+60128055488
 ELL Gentlemen's Barbershop	1211	41123	110	80	1	Pt 9332, Gua Musang, 18300	+60132266300
-Family Seafood	7463	56324	2	80	1	Gua Musang, 18300	+60179179774
+Family Seafood	7463	56324	2	0	0	Gua Musang, 18300	+60179179774
 Gmr Sign craft	2838	39179	420	80	1	Gua Musang, 18300	+60129090451
 Homestay Gua Musang Kaniza	967	39455	70	80	1	Taman Titiwangsa, Bandar Baru, Gua Musang, 18300	+60199180694
 Hotel O Gua Musang Near Muse Eco Park Formerly Goa Inn	7577	34995	1	80	0	Jalan Persiaran Raya, Gua Musang	
@@ -270,8 +270,8 @@ GM Cendol	6940	31379	138	72	1	PT7763, Jln Persiaran Raya, Gua Musang, 18300	+601
 J&T Express	6707	28901	244	72	0	Gua Musang	
 Little Caliphs	8066	28310	106	72	1	Jalan cindai, Gua Musang, 18300	+60145060311
 Masjid Razaleigh	9382	23318	36	72	0	Gua Musang	
-PASTI Bestari Gua Musang	7071	31114	106	72	1	Bandar Lama, 8339 Jalan Persiaran Raya, Gua Musang, 18300	+60129841732
-PASTI Bestari Gua Musang	15547	24534	106	72	1	Bandar Lama, 8339 Jalan Persiaran Raya, Gua Musang, 18300	+60129841732
+PASTI Bestari Gua Musang	7071	31114	106	72	0	Bandar Lama, 8339 Jalan Persiaran Raya, Gua Musang, 18300	+60129841732
+PASTI Bestari Gua Musang	15547	24534	106	0	0	Bandar Lama, 8339 Jalan Persiaran Raya, Gua Musang, 18300	+60129841732
 Pasaraya Borong Sakan	7520	34099	239	72	0	PT 8380-8382, Jln Persiaran Raya, Gua Musang, 18300	+60194233383
 Pasti Al-Akhlaq	8954	25677	106	72	1	Jln Pejabat PAS, Gua Musang, 18300	+60139378366
 Sekolah Menengah Kebangsaan Tengku Indra Petra	7816	29846	50	72	1	Jalan Persiaran Raya, Gua Musang, 18300	+6099121663
@@ -321,14 +321,14 @@ Fenomena RJ	7531	34683	68	65	0	No 2 kiosk penjaja Taman Titiwangsa(berhadapan ho
 Geemie	6377	26214	134	65	0	Lot Kedai No 1, Bangunan Inkubator Sebelah KPTM KESEDAR, Gua Musang, 18300	+60139304273
 Nawan The Garden Cafe	3623	39609	2	65	0	Taman Etnobotani, Lebuhraya Kuala Lumpur- Gua Musang, 18300	+60126803543
 SK Limau Kasturi	8106	31585	458	65	0	Gua Musang	
-The CHAMP Car Detailing Centre	6980	30641	274	65	0	PT 11795, Taman Wawasan, Gua Musang, 18300	+60199109744
+The CHAMP Car Detailing Centre	6980	30641	274	0	0	PT 11795, Taman Wawasan, Gua Musang, 18300	+60199109744
 Bangunan Persekutuan	4841	38295	26	64	0	Tingkat 1, Bangunan Persekutuan, Gua Musang, 18300	+6099122206
 Event Space.Rumah Hulu	6405	65026	127	64	0	Rumah Hulu, KM 5.5, Jalan Gua Musang - Kuala Lipis, 18300	+60139807855
 Isha Faisha Beauty	8317	25688	96	64	0	NO 184-B Bandar Lama, JALAN PULAI LAMA, Gua Musang, 18300	+60133929259
 Jpn Industri	15371	58393	80	64	0	Jalan Industri, Gua Musang, 18300	+6099121484
 Kedai Emas Sri Tanah Merah	7196	29099	228	64	0	Gua Musang	
 Taman Wawasan	6962	65289	64	64	0	Lebuhraya Kuala Lumpur - Gua Musang, 18300	
-Nawan The Garden Cafe	7202	58369	2	63	0	Taman Etnobotani, Lebuhraya Kuala Lumpur- Gua Musang, 18300	+60126803543
+Nawan The Garden Cafe	7202	58369	2	0	0	Taman Etnobotani, Lebuhraya Kuala Lumpur- Gua Musang, 18300	+60126803543
 Post Centre Gua Musang	5746	39586	6	63	0	LOT 12977 ( 8296 ) , WISMA SRI, Gua Musang, 18300	+601116157081
 Taska JR Kg. Lembaga	5472	13422	106	63	0	No 303 Jalan Padang Bola RPT Kesedar Sungai Terah, Gua Musang, 18300	+60173008190
 ZURA KarpeT	11110	42277	135	63	0	PT 8513 TINGKAT BAWAH TAMAN SRI GALAS, JALAN BESAR BANDAR BARU, Gua Musang, 18300	+60139802453
@@ -347,9 +347,9 @@ D' Tempoyak Restaurant	6581	57939	2	61	0	Taman Kesedar Putra 2, Gua Musang, 1830
 Surau Kg Kerinting	4203	28984	36	61	0	No.79 tmn perumahan JPN, Jln Kampung Kerinting, Gua Musang, 18300	
 Syarikat Ladang Sungai Terah Sdn. Bhd.	7293	42651	45	61	0	Jalan Persiaran Jaya, Gua Musang, 18300	+6099127270
 Air Soya Sohor	12054	49286	6	60	0	353 Jalan Melor, Gua Musang, 18300	+60199121355
-Che Mat Perabut Bundle Gua Musang	5262	39671	6	60	0	pt8323 taman wisma sri galas bandar baru 18300, Gua Musang	+60179784738
+Che Mat Perabut Bundle Gua Musang	5262	39671	6	0	0	pt8323 taman wisma sri galas bandar baru 18300, Gua Musang	+60179784738
 Kedai Kain Peluang Karisma	15467	24310	239	60	0	Jalan Cengal, Gua Musang, 18300	+60146212443
-Kedai Mainan & Basikal Gua Musang	1006	41089	6	60	0	PT9338 Taman Titiwangsa, Gua Musang, 18300	+60139277938
+Kedai Mainan & Basikal Gua Musang	1006	41089	6	0	0	PT9338 Taman Titiwangsa, Gua Musang, 18300	+60139277938
 Kolej Poly-Tech Mara KESEDAR	7247	56826	56	60	0	Gua Musang	
 Masjid Mukim Jeram Tekuh	7463	41744	36	60	0	Jeram Tekoh, Kelantan, Gua Musang, 18300	
 Masjid Mukim Razaleigh	7463	41744	36	60	0	Gua Musang	
@@ -390,7 +390,7 @@ Sinar Sahih Enterprise	7492	34836	279	54	0	PT 8401, Jln Persiaran Raya, Gua Musa
 TASTI Ummu Sulaim	6252	53704	50	54	0	158 Jalan Putra 3, Gua Musang, 18300	+60199087353
 Warung Cik Na Abe Mat Kedah	13238	14184	2	54	0	Lot 240 RPT KESEDAR, Jalan Sungai Terah, Gua Musang, 18300	+60199502704
 suzigallery.co	7793	28934	239	54	0	PT 9320 TKT BAWAH BANGUNAN KESEDAR KILANG GUA MUSANG 18300 GUA MUSANG KELANTAN	+60179016532
-suzigallery.co	5285	39184	239	54	0	PT 9320 TKT BAWAH BANGUNAN KESEDAR KILANG GUA MUSANG 18300 GUA MUSANG KELANTAN	+60179016532
+suzigallery.co	5285	39184	239	0	0	PT 9320 TKT BAWAH BANGUNAN KESEDAR KILANG GUA MUSANG 18300 GUA MUSANG KELANTAN	+60179016532
 Anggun Hijabista	6877	30031	239	53	0	PT7269, Jln Persiaran Raya, Gua Musang, 18300	+60199267052
 City Link Express	9926	23875	45	53	0	No. 2, Bazar Mara, Gua Musang, 18300	+601110772674
 Coway Gua Musang	2036	31744	12	53	0	Jln Persiaran Raya, Taman Mesra, 18300 Gua Musang, Kelantan	+60122261599

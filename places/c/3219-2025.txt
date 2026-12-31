@@ -17,13 +17,13 @@ SK Seri Medan	28330	30048	40	90	0	Jalan Besar, Seri Medan, 83000	+6074850131
 Taska Permata Kemas	19137	63183	106	90	1	NO. 1, Jalan Putera Indah 7/1, Batu Pahat, 83010	+6074153622
 Wansern Foam Industry SDN BHD	7555	37740	917	90	0	Lot 9305, Jalan Yong Peng, Mk.Sri Medan, Batu Pahat, 83400	+6074859988
 Nasi Goreng Gear Box	27306	58483	16	89	1	No. 177, batu 7, Jalan Tongkang Pechah, Batu Pahat, 83010	+60197105066
-Taman Botani Johor	32642	44068	307	89	1	Taman Botani Johor,  Lot PTD 8744, Mukim 18, Seri Medan, 83400	+6074858101
+Taman Botani Johor	32642	44068	307	89	0	Taman Botani Johor,  Lot PTD 8744, Mukim 18, Seri Medan, 83400	+6074858101
 Teck Seng Industrial Sdn. Bhd.	28990	51392	419	89	1	Lot 9363, Jalan Yong Peng, Pt. Sulong, Tongkang Pecah, Batu Pahat, 83400	+6074154180
 Daily Laundry	29018	31681	100	88	0	Jalan Besar, Seri Medan, 83000	+60166600056
 Kem Bravo	8760	35435	375	88	1	Batu 4, Batu Pahat, 83500	+60197782910
 Pertubuhan Peladang Kawasan Sri Medan	29325	25225	26	88	1	1, Pusat Perkhidmatan Pertanian, Bersepadu Sri Medan, 83400, Batu Pahat, Johor, Seri Medan, 83000	+6074850292
 Restoren Kepala Lori	19472	46439	2	88	1	PSS.260-1 KR LIT 4729 KG-MDNOOR JLN.PT SULONG, Batu Pahat, 83500	+60137384780
-Taman Botani Johor	22425	28154	307	88	1	Taman Botani Johor,  Lot PTD 8744, Mukim 18, Seri Medan, 83400	+6074858101
+Taman Botani Johor	22425	28154	307	0	0	Taman Botani Johor,  Lot PTD 8744, Mukim 18, Seri Medan, 83400	+6074858101
 BHPetrol Parit Yaani	48122	55157	41	87	0	Batu Pahat, 83700	
 Masjid Kampung Parit Warijo	27386	27318	36	87	0	Seri Medan, 83400	
 Ming Ang Restaurant Sdn Bhd	7475	37406	11	0	0	2 Jalan Melur 2, Yong Peng, 83700	+6074675482
@@ -91,8 +91,8 @@ Kg Mohd Noor	16099	47010	64	71	0	Sri Medan
 Masjid Kg Pt Laman Sri Medan Batu Pahat	8505	11635	36	71	1	Seri Medan	
 Pejabat Pos Sri Medan	27289	29368	82	71	0	JKR 2144, Jalan Besar, Seri Medan, 83300	+601300300300
 Batu 7, Tonkang Pechah	27068	62672	64	70	0	Batu Pahat	
-Cemilan Station	61565	35248	205	70	1	Lot 992, Jalan Benteng, SERI MEDAN, Batu Pahat, 83400	+60183648480
-Cemilan Station	27135	28803	205	70	1	Lot 992, Jalan Benteng, SERI MEDAN, Batu Pahat, 83400	+60183648480
+Cemilan Station	61565	35248	205	70	0	Lot 992, Jalan Benteng, SERI MEDAN, Batu Pahat, 83400	+60183648480
+Cemilan Station	27135	28803	205	0	0	Lot 992, Jalan Benteng, SERI MEDAN, Batu Pahat, 83400	+60183648480
 Klinik Desa Sri Menanti	40448	8173	295	70	0	Klinik Desa Sri Menanti, Sri Medan Sri Medan, Seri Medan, 83000	+6074293837
 Pekan Sri Medan	20912	13087	64	70	0	Seri Medan	
 Ejun enterprise	42291	21088	68	68	0	tpa 31,kampung parit terus,seri medan, Batu Pahat, 83400	+60178072990
@@ -105,7 +105,7 @@ Hazim Autoweld	44987	54520	150	65	0	TL26/1 Felcra Sri Wangi, Seri Medan, 83400	+
 Kong Lee Trading Sdn Bhd 公利贸易有限公司	27386	27318	594	65	0	Lot 3966, Jalan Muar, Parit Yaani, \nJohor, Malaysia, Seri Medan	+60197916601
 Taman Medan Jaya	27727	30098	64	65	0	Seri Medan, 83000	
 Tope-x auto parts	38860	15858	189	65	0	PPA 72 KN KG SRI PASIR , SERI MEDAN, 83400	+60177377825
-Hazim Autoweld	62549	55134	150	64	0	TL26/1 Felcra Sri Wangi, Seri Medan, 83400	+60177231064
+Hazim Autoweld	62549	55134	150	0	0	TL26/1 Felcra Sri Wangi, Seri Medan, 83400	+60177231064
 Madrasah Tahfizul Quran Al Furqan - Matqaf	32893	44516	56	64	0	jalan sri medan, Batu Pahat, 83400	+60109628425
 Masjid Parit Simis	60597	19002	36	64	0	Masjid Parit Lapis Simis, Mukim 18, Batu Pahat, 83400	
 Bukit Payung	3674	41355	64	63	0	Batu Pahat, 83500	
@@ -126,7 +126,7 @@ Medan Fitness - Sri Medan	26549	29353	49	58	0	2 Jalan Jaya, Seri Medan, 83400	+6
 Selera rossa pomen cafe	7555	37740	28	58	0	Parit Abdul Rahman Jalan Parit Jalil, Simpang Kiri, 83500	+60136403126
 Surau Ar-Rahman	7975	6077	36	0	0	Seri Medan	
 Twenty-Three 23 号 Cafe	18801	64086	28	58	0	23 Jalan Putera Indah 9/1, Linau, 83010	+60178253810
-Twenty-Three 23 号 Cafe	10785	61422	28	58	0	23 Jalan Putera Indah 9/1, Linau, 83010	+60178253810
+Twenty-Three 23 号 Cafe	10785	61422	28	0	0	23 Jalan Putera Indah 9/1, Linau, 83010	+60178253810
 Taman Emas 2	26339	28352	64	0	0	Seri Medan, 83400	
 The slumber barber	33820	21984	23	57	0	jalan parit haji Ariff, Seri Medan, 83400	+60177499314
 Warung June D' Bayu	25207	24506	2	56	0	T/L 45,Kampung Parit Warijo,Seri Medan, 83400	+60167322624

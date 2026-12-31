@@ -87,7 +87,7 @@ Cafe Cafe Sarikei	57491	49772	44	95	1	5, Lorong Bersatu 3, Sarikei, 96100	+60198
 Cendol Pulut Kak Jue	48554	49955	28	95	1	Jalan Ixora, Sarikei, 96100	+60178549161
 Friendly Supermarket	64636	56966	13	95	0	2, Lorong Tapah 1, Sarikei, 96100	+6084657768
 Grand Empire Palace	57218	50695	11	95	1	Lorong Nenas 1, Sarikei, 96100	+6084644731
-Kampong Baru seberang, Sarikei	44629	49487	314	95	1	Lot 457, Sarikei, 96100	
+Kampong Baru seberang, Sarikei	44629	49487	314	95	0	Lot 457, Sarikei, 96100	
 Kim Hing Bakery 錦興麵包店	54232	54040	68	95	1	12 Jalan Hua Tai No. 1, Sarikei, 96100	+6084652067
 Klinik Dr Wong	56092	49104	34	95	1	No. 47, Ground Floor, Jalan Masjid Lama, 96100 Sarikei, SarawakNo. 47, Ground Floor, Jalan Abdul Razak Off Jalan Masjid Lama, 96100, Sarikei, Sarawak	+6084651762
 Nadi Kampung Seberang	47263	48425	232	95	1	Lot 221, Lorong 2, Sarikei, 96100	+601162921049
@@ -175,8 +175,8 @@ Mahkamah Sarikei	58268	56782	345	90	0	Mahkamah, Jalan Bangunan Kerajaan, Sarikei
 Ngu Chung Beng & Sons Corporation	56160	58777	61	90	1	Lot 649, 1st Mile, Jalan Repok, Sarikei, 96100	+60148783923
 PMG Pharmacy Sarikei @ Jalan Merdeka - Quick Health Consult	56268	48260	181	90	1	No 6 Ground Floor, Jalan Merdeka, Sarikei, 96100	+60102392779
 Sarawak Civil Service ( Wisma Jubli Mutiara )	59220	49160	133	90	1	Resident Office Sarikei, Level 10, Wisma Jubli Mutiara, Bersatu Road, 96100 Sarikei, Sarawak	
-Seventh Day Adventist Sarikei	56331	63580	145	90	1	70 Jalan Tai Ping, Sarikei, 96100	+60137728037
-Seventh Day Adventist Sarikei	56934	53991	145	90	1	70 Jalan Tai Ping, Sarikei, 96100	+60137728037
+Seventh Day Adventist Sarikei	56331	63580	145	90	0	70 Jalan Tai Ping, Sarikei, 96100	+60137728037
+Seventh Day Adventist Sarikei	56934	53991	145	0	0	70 Jalan Tai Ping, Sarikei, 96100	+60137728037
 Style Saloon	59056	50487	111	90	1	18C, Jalan Berek, Sarikei, 96100	+60168707850
 Super Wash and Dry	26879	48147	100	90	1	Lot 164, Ground Floor, Lorong Rentap, 5A, Taman Susur Jambu, Sarikei, 96100	+60108103199
 Tapak Bulat	48116	49799	95	90	1	Tapak Bulat, Sarikei, 96100	+601157559903
@@ -199,7 +199,7 @@ Umie Aida Cafe, 15 Taman Selera	38701	49232	28	89	1	Umie Aida Cafe No 15, Sarike
 Wisma Persekutuan Sarikei	57673	56918	133	89	1	Jalan Bangunan Kerajaan, Sarikei, 96100	
 Dewan Sentral Sarikei	58207	47253	331	88	0	348, Jalan Kubu Lama, Sarikei, 96100	
 Dewan Suarah Sarikei	57169	48303	133	88	0	Jalan Nyelong, Sarikei, 96100	
-Gusto Italiano Bistro	64955	63900	2	88	1	1 Jalan Buris Lorong 1B, Sarikei, 96100	+60169809796
+Gusto Italiano Bistro	64955	63900	2	0	0	1 Jalan Buris Lorong 1B, Sarikei, 96100	+60169809796
 HDFIX-repairphonesarikei	54067	48852	53	88	1	23D Jalan Abdul Rahman, Sarikei, 96100	+60166667876
 Hamizan Garage	41580	50447	150	88	1	15 Lorong 1A Jalan Rentap, Sarikei, 96100	+60178559558
 Hammer Studio	57400	50493	443	88	1	2ND/FL S/LOT 1，No.11 Jalan Nenas 2, Sarikei, 96100	+60133608830
@@ -245,7 +245,7 @@ Agent Jus Alwiqoyah Sarawak (Kak Jijah)	46068	46560	305	85	1	No 35, Sublot 37, L
 Coway Sarikei - Authorized Agent Ekin	55950	48865	12	0	0	Jalan Berjaya, Bandar Sarikei, Sarikei, Sarawak, 96100	+60179000811
 Cross Kitchen Sarikei	57554	49996	2	85	1	No.3&4, 1st floor, Lorong Bersatu 3, Sarikei, 96100	+60107798116
 Dewan Masyarakat Sarikei	53176	53366	232	85	1	514, Lorong 3, Sarikei, 96100	
-Kampong Baru seberang, Sarikei	48588	49464	314	85	0	Lot 457, Sarikei, 96100	
+Kampong Baru seberang, Sarikei	48588	49464	314	0	0	Lot 457, Sarikei, 96100	
 Market Rejang, Sarikei	56115	47968	13	85	1	Jalan Wharf, Sarikei, 96100	
 New Riverside Cafe	54715	48048	2	85	1	20, Jalan Bank, Sarikei, 96100	
 Sarikeian Kopitiam 泗里街吹水站	57412	64848	6	85	0	12 Lorong 1 Jalan Merbau, Sarikei, 96100	+60102186863
@@ -401,8 +401,8 @@ SK Ng Babai	65319	64113	40	73	1	Sarikei
 Tekajong Cafe	53333	49082	10	73	0	36, Jalan Abdul Rahman, Sarikei, 96100	
 Top Box	59499	48667	239	73	1	Section D, Old Tamu Neylong, Jalan Jubli Mutiara, Sarikei, 96100	+60173121171
 AmBank	54601	49236	178	72	1	Jalan Masjid Lama, Sarikei, 96100	+601300808888
-Fojohn Enterprise Sdn Bhd	56212	48173	71	72	1	No.4 Jalan Merdeka, Sarikei, 96100	+6084654243
-Fojohn Enterprise Sdn Bhd	42154	48503	71	72	1	No.4 Jalan Merdeka, Sarikei, 96100	+6084654243
+Fojohn Enterprise Sdn Bhd	56212	48173	71	72	0	No.4 Jalan Merdeka, Sarikei, 96100	+6084654243
+Fojohn Enterprise Sdn Bhd	42154	48503	71	0	0	No.4 Jalan Merdeka, Sarikei, 96100	+6084654243
 Jabatan Akauntan Negara Malaysia	59915	49191	307	72	1	No. 2 & 3 Lorong Jubli, Mutiara 2, Jalan Bersatu, Jalan Bersatu, 96100 Sarikei, Sarawak	+6084654043
 Kampung Pengiran Kadir a.k.a Kampung Debah	52838	48433	64	72	0	Sarikei	
 King Kopitiam	58432	50911	28	72	0	18A, Lorong 1, Jalan Bersatu, Sarikei, 96100	+60147255467
@@ -597,7 +597,7 @@ Canteen Bulat International	58106	62669	31	52	0	Bulat International,Lorong 1 Jal
 Coway Sarikei	59198	59679	12	52	0	Jalan Masjid Lama, Bandar Sarikei, 96100 Sarikei, Sarawak	+60199802805
 Lollicup Drinks	57173	49969	202	0	0	Sarikei	
 Only Two Wholesale Sdn Bhd	57679	51245	599	52	0	72, JALAN MASJID LAMA, 96100, Sarikei	+6084659653
-Only Two Wholesale Sdn Bhd	55142	49399	599	52	0	72, JALAN MASJID LAMA, 96100, Sarikei	+6084659653
+Only Two Wholesale Sdn Bhd	55142	49399	599	0	0	72, JALAN MASJID LAMA, 96100, Sarikei	+6084659653
 QQ Mobile	55921	48885	53	52	0	10, Jalan Berjaya, Sarikei, 96100	+60122226885
 Wynyard Construction Sdn. Bhd.	41619	50723	227	52	0	26 Lorong 1B Jalan Rentap, Sarikei, 96100	+60199996151
 寶建堂参药行(poh kiong tong drug store)	55591	53275	6	52	0	1 Jalan Hua Tai No. 2, Sarikei, 96100	+601140176666

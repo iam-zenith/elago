@@ -49,7 +49,7 @@ Ibu Pejabat JPBM Negeri Sarawak	301	35968	72	95	1	Jalan Setia Raja, Kuching, 933
 KOBOI CAFE	8032	64559	28	0	0	No. 95, Lorong 13, Kpg. Paon Sg. Rimu, Kota Samarahan, 94700	+60194677365
 Kanafora Cafe	3675	50173	10	95	1	Tech Park, Lot 3500, Kuching, 93350	+60178044007
 Krista Tranquility	1006	45921	106	95	1	282, Jalan Tabuan Tranquility, Kuching, 93350	+601151283513
-Sweat Factory	8749	63900	49	95	1	11 Lorong Keranji 4, Kuching, 93350	+60128901909
+Sweat Factory	8749	63900	49	0	0	11 Lorong Keranji 4, Kuching, 93350	+60128901909
 The Tyme Table	1484	53157	2	95	0	The Tyme Table - Northbank, Phase 2, Kuching, 93000	+60165899115
 Bako National Park	4670	104	27	94	1	Bako National Park, Kuching, 93050	+601165729229
 Cafe De Summer	1888	51062	28	94	1	Ground floor, Sublot 77 & 78, Jalan Canna, Kuching, 93350	+60134893993
@@ -58,7 +58,7 @@ Mine Yogurt 麦酸奶	1365	50730	659	94	1	No.20, Ground Floor, TT3 Soho Commerci
 Mons Bakehouse	2747	53151	28	94	1	Ground Floor No 23, Lot 3146, Block 12, Muara Tebas Land District, Kuching, 93350	+60109855314
 Pulse Family Clinic	1518	51190	188	94	1	Ground Floor, Sublot 72, TT3 Plaza, Kuching, 93350	+60128806016
 SEDC	5899	16565	98	94	0	Kuching Isthmus, 93000	+6082296826
-SJSE Church Samarahan	4943	47142	145	94	1	Gereja Katolik St. Joseph, Kampung Sungai Empit, Jalan Datuk Mohd Musa, 94300 Sarawak, Kota Samarahan	+60128909027
+SJSE Church Samarahan	4943	47142	145	94	0	Gereja Katolik St. Joseph, Kampung Sungai Empit, Jalan Datuk Mohd Musa, 94300 Sarawak, Kota Samarahan	+60128909027
 Smiling Care Centre SDN BHD	4095	42167	314	94	1	4D Lorong Muara Tabuan 4A, Kuching, 93350	+601127844931
 Beau Monde	938	50857	224	93	1	1st floor, Sublot 3, TT3 Plaza, Tabuan Tranquility, Jalan Canna, Kuching, 93350	+60143922589
 Hitachi Construction Machinery	3031	30503	262	93	1	Lot 1176, Block 12 MTLD, Jalan Setia Raja, Kuching, 93350	+6082366636
@@ -93,14 +93,14 @@ Sarcargo Agencies Sdn. Bhd.	466	28658	244	90	1	Lot 700, Block 12, Kuching, 93350
 TEPUNG Fresh Pasta	1570	50795	28	90	1	3, TT3 SOHO Commercial, 51, GROUND FLOOR, Jalan Tabuan Tranquility, Kuching, 93350	+60189521503
 9 Bar	1592	50833	5	89	1	No. 53, TT3 Soho Commercial, Jalan Tabuan Tranquility, off, Jalan Canna, Kuching, 93350	+60128283911
 Dewan Serbaguna Ibu Pejabat Jabatan Bomba dan Penyelamat Malaysia Negeri Sarawak	1257	35845	133	89	1	Jalan Setia Raja, Kuching, 93350	+6082365994
-Envio Concept Store - Demak	14870	448	71	89	1	No 712, Block 7, Demak Laut Industrial Park, Kuching, 93050	+60167020331
+Envio Concept Store - Demak	14870	448	71	0	0	No 712, Block 7, Demak Laut Industrial Park, Kuching, 93050	+60167020331
 Fresh choice meat shop	210	51842	425	89	1	Lot 89 tabuan tranquility, Phase 3, Jalan Canna, Kuching, 93350	+60146888857
 IEM Sarawak Branch	9551	15201	98	89	1	Isthmus Raintree Square, Kuching, 93450	+6082288856
 J'US Coffee & Pastries	1484	50896	28	89	1	Ground Floor No 5, TT3, Soho Commercial Centre, Jalan Tabuan Tranquility, Kuching, 93350	+60172071011
 Sarawak Economic Development Corporation	5871	16724	72	89	1	Jalan Bako, Kuching, 93050	+6082551555
 Swee Delicacies Cafe	9420	15643	28	89	1	Unnamed Road, 93450, Kuching	+60109318781
 Trenocon Sdn Bhd	193	51863	227	89	1	2nd Floor, Lot 3304 (SL91, TT3 Commercial Centre, Jalan Canna, Kuching, 93350	+60198883449
-YS Jaya Supermarket 永香超级市场	10365	50175	13	89	1	Lot 16553, Tabuan Laru Commercial Center, Kuching, 93300	
+YS Jaya Supermarket 永香超级市场	10365	50175	13	0	0	Lot 16553, Tabuan Laru Commercial Center, Kuching, 93300	
 A Nine Bistro	2304	50993	171	88	1	Kuching, 93350	+60199828449
 BS Supermart	1854	30000	13	88	1	91 Jalan Setia Raja, Kuching, 93350	+6082362170
 Big Rice Cafe	2031	53241	10	88	1	GRD Floor\nSublot 31-34 Lot 4095-Lot 4098 Block 12 Northbank, Kuching, 93350	+60162882699
@@ -169,7 +169,7 @@ Chieng Pork Shop - Kuching 詹爸新鲜猪肉专卖店 - 古晋	318	51224	425	80
 Hong Yong Seafood Supplies	625	22946	95	80	1	No 556, Lot 8, Jalan Simen Raya, Kuching, 93450	+6082344073
 Pak Amin Hardware 五金批发中心	653	51455	71	80	1	Kuching	+60162308929
 Police Marin	5876	10299	48	80	1	Jalan Tenaga, Kuching, 93450	+6082334111
-Pusat Internet Komuniti Taman Sepakat Jaya	15593	1140	6	80	0	NADI Taman Sepakat Jaya, Demak Laut, Kuching, 93050	+60192256617
+Pusat Internet Komuniti Taman Sepakat Jaya	15593	1140	6	0	0	NADI Taman Sepakat Jaya, Demak Laut, Kuching, 93050	+60192256617
 Taman Palma Indah,Matang.	716	35930	27	80	0	Jalan Matang, Kuching	
 Aomori Japanese Dining	10666	61377	164	79	0	La Promenade Mall, Kota Samarahan, 94300	
 Asrama Sakura Taiyo Yuden	5	38270	27	79	0	Kuching	
@@ -181,7 +181,7 @@ V Concept	1587	50888	250	79	1	3, No.57, Ground Floor TT3 SOHO Commercial, Jalan 
 Enrich Essence Trading House	4141	9779	86	78	1	1 Jalan Pending, Kuching, 93450	+6082330671
 Grit Grid	1757	52824	42	78	1	2nd Floor, Sublot 23, SL4076, Northbank, Kuching, 93350	+60109743552
 LONGi Malaysia - Sarawak	5359	50224	816	78	1	Lot 2118, Jalan Usaha Jaya, Sama Jaya Free Industrial, 93450 Kuching, Sarawak., 93350	+6082530888
-Nizaf Mover Sarawak	13260	9863	4	78	1	Sublot 11, On Lot 3117, Parent Lot 2855, Block 7, Jalan Keruing Isthmus, Kuching, 93450	+60138117355
+Nizaf Mover Sarawak	13260	9863	4	0	0	Sublot 11, On Lot 3117, Parent Lot 2855, Block 7, Jalan Keruing Isthmus, Kuching, 93450	+60138117355
 Advance Cushion Enterprise	375	39967	484	77	1	Ground Floor, Sublot 2, Block 11 MTDL, Sama Jaya, Commercial Centre, Jalan Setria Raja, Kuching, 93350	+60168908816
 Auditorium	6218	17205	387	77	0	Level 2, Kuching, 93050	
 Blue Sky Cafe 蓝天咖啡	267	51340	399	77	0	Lot 46, (Survey Lot 3259), of Parent Lot 6, Muara Tebas Land District, Ground Floor of Private, Kuching, 93350	
@@ -243,7 +243,7 @@ VSE Electrical Sdn. Bhd.	3401	32186	301	72	1	Lot 3410, Block 12, Lorong 8, Off, 
 9 Kopitiam 9 記	830	52832	10	71	1	NBX2, Plot 10, 1st Floor Northbank, Kuching, 93350	+601116631633
 Amad's Garage	1177	29137	150	71	1	18. SL 714, Off, Jalan Setia Raja, Kuching, 93350	+6082361804
 Aplus Auto Accessories	398	50969	87	71	1	Grd Flr, L 3255, Plot 42 Jln Canna, Jalan Tabuan Tranquility, Kuching, 93350	+60102898626
-BurgerSan	28990	5681	203	71	0	41 Jalan Tun Jugah, Kuching, 93350	+60103726874
+BurgerSan	28990	5681	203	0	0	41 Jalan Tun Jugah, Kuching, 93350	+60103726874
 JV Advertising Sdn Bhd	4181	33400	320	71	1	No.63-B, Lot 3478, Block 12 Vista Industrial Park Muara Tebas Land District, Off, Jalan Setia Raja, Kuching, 93250	+601111003555
 Krista Kota Samarahan	4761	63947	106	71	1	66, Jln Tiya Vista, Kota Samarahan, 94300	+60168701558
 Lim Jiu Kha Cafe	1450	50667	5	71	0	No.56 TT3 Soho Apartment, Kuching, 93350	
@@ -287,7 +287,7 @@ Margaret Nail Studio Northbank	819	52813	214	61	0	1st Floor, Plot 7, NBX2, The N
 Murata Toko Electronic	2895	41285	144	61	0	Unnamed Road, Kuching, 93350	+6082360000
 Pui Nam Cheong Industries Sdn. Bhd.,	4164	9971	236	61	0	846 Jalan Bintawa, Kuching, 93450	+6082480882
 Timogah	3811	50450	452	61	0	Suite 5 Tegas Digital Village Lot 3500 Sama Jaya High Tech Park Block 12 Muara Tebas Land District, Kuching, 93350	+60128097078
-Amy Lek - perodua kuching Sarawak	24030	39475	6	60	0	GAMMA AUTOMOBILE SDN BHD, No. 8 Jalan Tun Jugah, Kuching, 93350	+60178667002
+Amy Lek - perodua kuching Sarawak	24030	39475	6	0	0	GAMMA AUTOMOBILE SDN BHD, No. 8 Jalan Tun Jugah, Kuching, 93350	+60178667002
 Ruti & Kupi	5893	64104	74	60	0	94300, Jln Tiya Vista, Kota Samarahan, 93350	+60102316057
 Shasta Recycles Industrial Sdn. Bhd.	2224	30665	505	60	0	1 Jalan Setia Raja, Kuching, 93350	+6082502201
 Datuk Kawada Indoor Stadium	14986	40084	277	59	0		
@@ -322,7 +322,7 @@ Helpinghandspenan-KUCHING	8379	63817	6	54	0	K1L1, Leve 1 of La Promenade mall ,K
 Jordan's Signature Catering Services	4602	33162	291	54	0	Lot 3466, No. 60, Block 12, Vista Industrial Park, MTLD, Off, Jalan Setia Raja, Kuching, 93450	+60168962826
 Muara Tabuan Food Center	222	39999	147	54	0	Muara Tebas Land District, 1207 & 1208, Jalan Muara Tabuan, Kuching, 93350	+60168628268
 Neximpact M&E	176	51944	301	54	0	2nd Floor, Lot 3305 (SL 92, TT3 Commercial Centre, Jalan Canna, Kuching, 93350	+60146892809
-Satva Sdn Bhd	1587	29824	360	54	0	Plot 1 & 2,L275,10th Mile, Jalan Kuap & Lorong 2, Kang Cheng Light Industrial Estate, Kuching, 93250	+6082619275
+Satva Sdn Bhd	1587	29824	360	0	0	Plot 1 & 2,L275,10th Mile, Jalan Kuap & Lorong 2, Kang Cheng Light Industrial Estate, Kuching, 93250	+6082619275
 Tanahmas Travel	9677	15520	8	54	0	1st Floor, C2-1-38, The Isthmus, Raintree Square, Off, Jln Bako, Kuching, 93050	+6082288599
 Japan Nail Studio	79	51889	214	53	0	No.91, Jalan Tabuan Tranquility, Kuching, 94300	+60163331128
 Masjid IPGKTAR	19996	64337	36	0	0		

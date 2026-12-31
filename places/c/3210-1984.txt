@@ -35,7 +35,7 @@ Petronas Taman Guchil Jaya	60899	61973	41	96	0	Federal Rte 8, Kuala Krai, 18000	
 Restoran Pohon Jati	53253	54065	16	96	1	Sebelah petronas, 1, Kuala Krai, 18000	+60148998108
 Shima Selera Kampung	53372	54901	2	96	1	Kuala Krai, 18000	+6099600776
 IDIN KlinikMobile Kuala Krai	53247	63919	53	95	1	207, Jalan Ah Sang, Kuala Krai, 18000	+601110610035
-Jade Garden Seafood Restaurant 園玉海鮮飯店	58191	58827	95	95	1	6322 Taman Krai, Kuala Krai, 18000	+60199625913
+Jade Garden Seafood Restaurant 園玉海鮮飯店	58191	58827	95	0	0	6322 Taman Krai, Kuala Krai, 18000	+60199625913
 Kedai Rojak KTMB	55347	62427	2	95	1	No 20, Jalan Camp Keretapi, Kuala Krai, 18000	+6097994257
 Klinik Gigi R Munusamy	51990	63366	35	95	1	20 Jalan Sultan Yahya Petra, Kuala Krai, 18000	
 Klinik Perdana Kuala Krai	60603	62494	34	95	1	Kuala Krai, 18000	+6099666934
@@ -81,7 +81,7 @@ BIG Pharmacy Kuala Krai (Rehab Flagship Store)	52741	63064	181	92	1	Lot 116, Jal
 El Saif Hotel	52451	62311	1	92	1	2662, Jalan Sultan Yahya Petra, Kuala Krai, 18000	+60350378296
 Gomo Food Kuala Krai	57133	57263	177	92	1	2455 Ground floor central park, 18000 Kuala Krai Kelantan.	+60133335601
 Ho Brother Bricks Supply Sdn Bhd	38752	20293	227	92	0	Lot 3950, Jalan Stapunal, Kg. Batu Jong, Kuala Krai, 18000	+60145011118
-Ho Brother Bricks Supply Sdn Bhd	63738	9709	227	92	1	Lot 3950, Jalan Stapunal, Kg. Batu Jong, Kuala Krai, 18000	+60145011118
+Ho Brother Bricks Supply Sdn Bhd	63738	9709	227	0	0	Lot 3950, Jalan Stapunal, Kg. Batu Jong, Kuala Krai, 18000	+60145011118
 Kedai Emas Fadhlie Omar	51905	62263	228	92	1	2661, Jalan Sultan Yahya Petra, Kuala Krai, 18000	+60199930381
 Kilang getah Seng Hin Rubber (M) Sdn Bhd	57128	8174	821	92	1	Jalan Stapunal, Kawasan Perindustrian Sg Nal, Kuala Krail, 18000	
 Lepak Cafe	47416	3128	28	92	1	Federal Rte 8, Kuala Krai, 18000	+60192882804
@@ -124,7 +124,7 @@ The Hair Artisan Salon (Bryan Oui)	60455	59103	111	88	1	PT2451, PT2451, Jalan Kr
 AL-Hafiz Network Internet Cafe	53504	52418	467	87	1	3097 Tingkat 1, Bangunan Tropikal Gemilang, Jalan Besar Guchil, Atas 7 Eleven, Kuala Krai, 18000	+601111000730
 Kedai Makan Nawi	53430	55828	2	87	1	Kuala Krai, 18000	+60199060610
 Kk Town Kopitiam	52804	63861	2	87	1	Kuala Krai, 18000	+60179669631
-Krai Central Park	62463	58351	27	87	1	batu mengkebang jalan gua musang, Kuala Krai, 18000	
+Krai Central Park	62463	58351	27	0	0	batu mengkebang jalan gua musang, Kuala Krai, 18000	
 Madrasah Tahfiz Bustanul Ulum	38752	20294	56	87	0	kampung bukit chengal, Kuala Krai, 18000	+601116970189
 Pejabat Kesihatan Kuala Krai	52292	47074	133	87	1	Pejabat Kesihatan, Kuala Krai, 18000	+6099666066
 SMK Sultan Yahya Petra	57275	61738	102	87	0	Kuala Krai, 18000	+6099666077
@@ -184,8 +184,8 @@ Permaihomestay.kualakrai	41529	63102	70	0	0	6 Lorong Permai Jaya 6, Bukit Mertaj
 Perumahan Taman Sri Nal	47115	18383	77	81	0	Taman Sri Nal, Kuala Krai, 18000	
 Sekolah Kebangsaan Kuala Nal	19114	14085	40	81	1	Parlimen, 18000	
 Taman KK Height	61018	38797	64	81	0	Kuala Krai	
-Unit Tabung Darah Hospital Sultan Ismail Petra	52719	60278	389	81	1	D223, Pekan Pahi, Jalan Kuala Krai-Gua musang, 18000	+6099611666
-Unit Tabung Darah Hospital Sultan Ismail Petra	51865	63131	389	81	1	D223, Pekan Pahi, Jalan Kuala Krai-Gua musang, 18000	+6099611666
+Unit Tabung Darah Hospital Sultan Ismail Petra	52719	60278	389	81	0	D223, Pekan Pahi, Jalan Kuala Krai-Gua musang, 18000	+6099611666
+Unit Tabung Darah Hospital Sultan Ismail Petra	51865	63131	389	0	0	D223, Pekan Pahi, Jalan Kuala Krai-Gua musang, 18000	+6099611666
 Bata	51791	52160	289	80	1	PT 5570 KUALA KRAI GRD FLR KM 1 L/RAYA-GUA MUSANG, 18000	
 Comel Comel Fashion	52838	62619	223	80	1	lot 2395,Bangunan PKINK, jln ,TG ZAINAL ABIDIN, Kuala Krai, 18000	+60179699579
 Dewan SMK SYP 1	57520	61497	102	80	1	Smk Syp 1, Kuala Krai, 18000	+6099666077
@@ -254,7 +254,7 @@ Masjid At-Taqwa	49168	53817	36	76	1	Kuala Krai, 18000
 Pasar Malam Ahad Krai	56911	55000	252	76	1	Kuala Krai	
 Success Computer Supplies SDN BHD	53236	63888	259	76	1	165, Jalan Ah Sang, Kuala Krai, 18000	+6099606616
 Bukit Sireh,kuala Krai,	44367	3247	64	75	0	Kg Bukit Sireh, Kuala Krai, 18000	
-Bukit Sireh,kuala Krai,	47377	2904	64	75	0	Kg Bukit Sireh, Kuala Krai, 18000	
+Bukit Sireh,kuala Krai,	47377	2904	64	0	0	Kg Bukit Sireh, Kuala Krai, 18000	
 Farmasi Ehsan Kuala Krai	60552	62188	181	75	1	PT 4386, TAMAN GUCHIL JAYA, Kuala Krai, 18000	+6099663344
 Happy Guest House	58550	53728	1	75	1	5323, Jalan Taman Sri Bahagia, Kuala Krai, 18000	+60199814338
 Kedai Haji Din Sate	52280	61448	16	75	1	NO 4 KEDAI PATI DEPAN JKR, Kuala Krai, 18000	+60199058558
@@ -266,7 +266,7 @@ Dianey Saloon	54032	54770	110	74	1	2423, Jalan Besar, Kuala Krai, 18000	+6019981
 Kampung Batu Lada Kuala Krai	46523	57514	64	74	0	Kampung Batu Lada, Kuala Krai	
 Kg Bukit Sireh	48850	396	64	74	0	Kuala Krai	+601119819466
 Kuala krai beteri center	47547	2913	87	74	1	pt 3138 (tingkat bawah cabang bukit sireh, Kuala Krai, 18000	+60186683033
-Nasi Kerabu Golok Krai	58556	50363	3	74	1	Jalan Sekolah Bandar, Kuala Krai, 18000	+60199371461
+Nasi Kerabu Golok Krai	58556	50363	3	0	0	Jalan Sekolah Bandar, Kuala Krai, 18000	+60199371461
 Restoran Hj Din Satay	52047	60742	16	74	1	No 4,Kedai Pati Depan JKR, Kuala Krai, 18000	+60199811537
 DVS STORE	57327	57677	13	73	1	PT 5561, Tingkat Satu Taman Yani, Kuala Krai, 18000	+601126008853
 Gerai Che Nie Selera Manggis	52110	59544	28	73	1	Jalan Stesen Keretapi Kuala Krai, 18000	+60139722075
@@ -335,14 +335,14 @@ Chef tako guchil	53367	51982	2	61	0	Jalan Kuala Krai - Gua Musang, 18000	+601356
 Coway Kuala Krai	60666	62850	135	61	0	1525, Jln Tengku Zainal Abidin, Pekan Kuala Krai, 18000 Kuala Krai, Kelantan	+601133439042
 Dewan Ibnu Sina Hospital Kuala Krai	54283	58047	387	61	0	Kuala Krai	
 Bihun SUP Sohor Pasar Krai	52132	62400	2	60	0	Kedai Bihun SUP,  Kedai Dalam PASAR BESAR KUALA KRAI, 18000	+601137490119
-Bihun SUP Sohor Pasar Krai	52542	49686	2	60	0	Kedai Bihun SUP,  Kedai Dalam PASAR BESAR KUALA KRAI, 18000	+601137490119
+Bihun SUP Sohor Pasar Krai	52542	49686	2	0	0	Kedai Bihun SUP,  Kedai Dalam PASAR BESAR KUALA KRAI, 18000	+601137490119
 Ckat Barber House	53214	49010	110	60	0	723, Jln Guchil 6, Kuala Krai, 18000	+60176914212
 Cool Town Kuala Krai	53463	50107	32	60	0	LOT 630 (NO 04) DPN SRI GUCHIL JLN GUCHIL 5, Kuala Krai, 18000	+60169259992
 Kuchu Enterprise	50670	47038	87	60	0	Lot 241, Lrg KuChu, Jln GL/3, Off, Jalan Guchil Luar, Kuala Krai, 18020	+60139316199
 MAA Frozen Food	65490	48980	13	60	0	No 2308/9 Jalan Batu Balai, Kuala Krai, 18000	+60199096002
 S.T Mini Market	54380	63836	13	60	0	kampung slow temiang jalan sg.sam - dabong kuala krai, 18000	+60179140405
 Akademi El-Insyirah	52929	52161	287	59	0	LOT 3875,TINGKAT, SATU, JALAN BESAR GUCHIL, Kuala Krai, 18000	+601119420092
-BannKrai Camping Cafe	53680	55026	74	59	0	Taman Tasik Krai, Kuala Krai, 18000	+60129471805
+BannKrai Camping Cafe	53680	55026	74	0	0	Taman Tasik Krai, Kuala Krai, 18000	+60129471805
 Golden Dragon 金龙饭店	52957	63697	11	59	0	201, Jalan Ah Sang , Kuala Krai Kelantan, 18000	+6096223034
 Pelamin Kuala Krai	54056	51578	412	59	0	22 block C Taman Sri Pinang Sg Durian, Kuala Krai, 18000	+60135365746
 Syarikat Muda Osman Sdn. Bhd	53372	62188	194	59	0	Lot 205 Tingkat Bawah, Jalan Ah Sang, Kelantan, Pekan Kuala Krai, 18000	+6099602510
@@ -378,7 +378,7 @@ Leenora Kelantan	52844	62566	239	53	0	Lot 2282, Jln Tengku Zainal Abidin, Kuala 
 Murni's Bridal Page	54021	53448	302	53	0	Lot 10954 A kg kenor,\nJln bt balai\n, Kuala Krai, 18000	+60134618179
 Wings Yap Enterprise	43662	2924	222	53	0	246,Jalan Serindik, Taman Bukit Sireh, Kuala Krai, 18000	+60105785085
 Ayam Goreng RM 1 Kg Hamzah	56854	65041	2	52	0	2573, Jalan Kampung Hamzah, Kuala Krai, 18000	+60133142548
-GATA Barbershop	63112	57705	224	52	0	37A,hadapan sekolah menengah teknik kuala krai, 18000	+60149146953
+GATA Barbershop	63112	57705	224	0	0	37A,hadapan sekolah menengah teknik kuala krai, 18000	+60149146953
 Sk Sg Sam Rasmi	43070	48944	50	0	0	SUNGAI SAM, Kuala Krai, 18000	
 Fahana Kosmetik Kelate	47388	3387	619	51	0	Taman Bukit, Kuala Krai, 18000	+6099600899
 Seng Hin Rubber	56945	8996	124	51	0	No. 1, Jalan Stapuna, Kawasan Perindustrian Sungai Nal, Kelantan, Kuala Krai, 18000	+6099601348

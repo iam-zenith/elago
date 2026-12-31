@@ -63,7 +63,7 @@ Marrybrown	12663	779	32	99	0	First World Plaza, Bentong, 69000	+60361012903
 McDonald's	11542	1405	32	99	0	Genting Highland Resort, Genting Highland, Malaysia, Bentong, 69000	+60361011469
 McDonald's Genting Sempah	9995	55705	32	99	0	Kawasan Rehat, KM 38.4, Karak Expy, Bentong, 28750	+6092330387
 Michael Kors Outlet	3111	16905	105	99	1	Premium Outlets (GHPO, Suite 710 & 712, Bentong, 69000	+60364368051
-Ming Chao 明潮	12879	998	5	99	1	Lot No T2C -11 of Level T2C Genting Sky Avenue, Bentong	+60163514818
+Ming Chao 明潮	12879	998	5	99	0	Lot No T2C -11 of Level T2C Genting Sky Avenue, Bentong	+60163514818
 Moonlight Resonance Restaurant	37252	53639	2	99	0	No.15, Jalan Pesona 1, Taman Pesona Height Bukit Tinggi, Bentong, 28750	+60103213692
 Nike Factory Store	3856	16687	246	99	1	Nike Sales (Malaysia) Sdn Bhd Suite 508 Genting Premium Outlet, Bentong, 69000	+60364368111
 Onitsuka Tiger	3987	16566	289	99	1	Resort, Suite No. 312, High Street Block E, Genting Premium Outlet, 69000, Persiaran Komersial, Bentong	+60364368103
@@ -268,8 +268,8 @@ Charles & Keith	12515	1141	25	94	1	Lot SA - T2B - 30, Bentong, 69000	+6036101322
 Dior	13078	1016	239	94	1	Lot T2a - 23a, Bentong, 69000	+60361012228
 E18hteen	13237	1159	6	94	0	e18hteen, Resorts World Genting, Genting Highlands Resort, 69000	+60361052968
 Footballhub	586	26494	458	94	1	Highlands International Boarding School, Jalan Permai 2, Bentong, 69000	+60163519667
-Genting First Word Hotel & Theme Park	13187	645	1	94	1	genting highlands, Bandar Kuala Lumpur, 69000	+60323322998
-Genting Strawberry Leisure Farms	4118	16444	101	94	1	1 Jalan Jati 1, Bentong, 69000	+60361001152
+Genting First Word Hotel & Theme Park	13187	645	1	0	0	genting highlands, Bandar Kuala Lumpur, 69000	+60323322998
+Genting Strawberry Leisure Farms	4118	16444	101	0	0	1 Jalan Jati 1, Bentong, 69000	+60361001152
 Harmony Valley Retreat | Kampung Bukit Tinggi	49094	22684	39	94	1	Lot 345, Jalan Sum Sum Dua, Tana Rimba, Off Jalan Janda Baik, Bentong, 28750	+6092330060
 Leng's Cafe	30241	45548	28	94	0	Lot 8429, Kampung Bukit Tinggi, 28750	+60169181260
 Levi's	13681	548	239	94	1	LOT NO.T2A-55A, LEVEL T2A Sky Avenue, GENTING HIGHLAND RESORT, Bentong, 69000	+60361011070
@@ -303,7 +303,7 @@ Lovisa	12657	1055	228	93	1	Lot SA - T2B - 15B, Bentong, 69000	+60392121441
 Masjid Jamek Genting	11116	3520	36	93	1	Dekat Balai Polis, Bentong, 69000	
 Plaza A Dufry Store	12618	1381	185	93	1	T2B-03A, Level 3, Sky Avenue Mall, Bentong, 69000	
 Restoran Bukit Tinggi BBQ	37529	53518	186	93	1	PT 15792 & 15793, Jalan Bukit Tinggi, Bentong, 28750	+6092330330
-Restoran Savor Jaya	28797	29661	60	93	1	Kedai perdagangan, no 2, genting permai park & res, Bentong, 69000	+60192812382
+Restoran Savor Jaya	28797	29661	60	0	0	Kedai perdagangan, no 2, genting permai park & res, Bentong, 69000	+60192812382
 Starbucks Chin Swee	8567	9454	10	93	0	Lot L12-S1, Level 12, Lobby Floor, Goh Tong, Bentong, 69000	+60193652083
 SushiZanmai	12925	1014	175	93	1	Lot T2C-11, SkyAvenue, Genting Highlands, Bentong, 69000	+60361011498
 BHPetrol Bukit Tinggi	37859	52857	41	92	0	P29, Jalan Pesona 1, Lot PT 15792 & PT 15793, Bentong, 28750	
@@ -377,7 +377,7 @@ Skyway Genting Hinglands	1359	7280	4	88	1	Genting Highlands, Pahang, Batang Kali
 The Patio Bar and Lounge	12782	517	5	88	1	First World Plaza, Bentong, 69000	+60361011118
 Wanhoi Char Chan Tian	4351	16103	44	88	1	2-8, Level 2, Awana SkyCentral, Bentong, 69000	
 Warung Nelayan	12800	329	44	88	1	Lot T2A 17/18 level 2 First World Plaza, 69000 Genting Highlands, Bentong	+60163277701
-泗和兴茶室	32870	57105	10	88	1	26 Jalan Bukit Tinggi 1, Bentong, 28750	+6092330051
+泗和兴茶室	32870	57105	10	88	0	26 Jalan Bukit Tinggi 1, Bentong, 28750	+6092330051
 茗缘阁上品黑茶 MYG Dark Tea	27181	52012	191	88	1	34 Jalan Bukit Tinggi 1, Bentong, 28750	+60162298981
 Halia Indah 姜山1景	33001	56472	2	87	1	1 Jalan Bukit Tinggi 1, Bentong, 28750	+6092331883
 Awana Bus Terminal	4295	16188	388	86	1	Bentong, 69000	
@@ -394,7 +394,7 @@ Ryo Zan Tei	48264	4102	164	86	1	Colmar Tropicale, Berjaya Hills KM 48, Persimpan
 Tong Cheng Seafood Restaurant 同珍	8118	6277	95	86	1	UG-11, Upper Ground Floor, AK Antara Signature Mall, Genting Highlands, Jalan, 69000	+601162930705
 大马美食街	12202	1447	267	86	1	Malaysian Street Food @SkyAvenue Genting First World, Bentong	
 师傅家乡味小菜馆	37222	53564	44	86	1	1 Jalan Bukit Tinggi 1, Bentong, 28750	+60129506962
-泗和兴茶室	28330	52564	10	86	1	26 Jalan Bukit Tinggi 1, Bentong, 28750	+6092330051
+泗和兴茶室	28330	52564	10	0	0	26 Jalan Bukit Tinggi 1, Bentong, 28750	+6092330051
 Bukit Tinggi 乡村美食饭店	33968	56925	64	85	0	68, Bentong	
 Burberry	4295	16669	223	85	0	No_Value_Defined, Suite 538, 69000	+60364368002
 Cafés Richard Malaysia	14096	857	10	85	1	Level 4, High Line Roof Top Market, SkyAvenue, Resorts World Genting, Genting Highlands, 69000	
@@ -440,7 +440,7 @@ Toy World	3691	16879	356	84	1	Suite 1402, Genting Highlands Premium Outlets, Ben
 Bukit Tinggi, Pahang	31806	56538	64	83	0	Bentong	
 Bukit Tinggi, Pahang	37443	53028	64	83	0	Bentong	
 Crockfords Genting	12504	1150	1	83	1	Resorts World Genting, Bentong, 69000	
-Genting Booking	12765	571	1	83	0	Pavilion Property Gallery Jalan Raja Chulan, 8, Bandar Kuala Lumpur, 50200	+60147608566
+Genting Booking	12765	571	1	0	0	Pavilion Property Gallery Jalan Raja Chulan, 8, Bandar Kuala Lumpur, 50200	+60147608566
 I-NAI Greenville	51677	61218	1	83	1	Lot 5428, Jalan Sumsum Hilir, Kampung Janda Baik, Bentong, 28750	+60182297811
 IBN Sky City Food Street	4823	29198	74	83	1	Jalan Meranti, Genting Highlands, Pahang, Bentong, 69000	+601111889115
 Michael Kors	12697	1147	105	83	1	Genting Sky Avenue, Bentong, 69000	+60361013855
@@ -448,7 +448,7 @@ Monoluxury Sdn Bhd (Genting Highland)	1911	12929	1	83	1	Unit Hidroponik, Kuala L
 Poney	12862	866	239	83	1	First World Plaza, Bentong, 69000	+60361012191
 Rafflesia Villa at Rainforest Sanctuary 大王花度假屋	28598	59776	70	83	1	67, JALAN RIMBA 2/1, TAMAN PUNCAK RIMBA, RAINFOREST SANCTUARY, PAHANG, Pahang Tua, 28750	+60122027770
 SJK(C) Bukit Tinggi	30064	55072	40	83	0	57, Lorong Seri 2, Bentong, 28750	+6092330430
-Sri Amira Resort	53378	62018	0	83	1	Lot 5589A Kg Sum Sum , Janda Baik, Bentong, 28750	+60122970081
+Sri Amira Resort	53378	62018	0	83	0	Lot 5589A Kg Sum Sum , Janda Baik, Bentong, 28750	+60122970081
 Taman EKO Rimba Chamang	13573	1256	64	83	0	Bentong	
 Wendy's	13568	1008	32	83	0	1 Avenue 3, Kuala Lumpur, 59200	
 平宿 Peng's Homestay Bukit Tinggi	29559	47040	1	83	1	peng's Homestay Bukit Tinggi, Bentong, 28750	+60129380930
@@ -492,7 +492,7 @@ Coway Genting Highlands	13152	2281	12	78	1	Lot No. 2-3, Level 2, Awana Skyway St
 RSC2 Employee Library	11246	1	137	78	0	G Floor, RSC2, Bentong, 69000	
 Ramin Apartment	1860	32932	17	78	1	Jln Meranti, Bentong, 69000	+601164379590
 Rimbara Resorts Malaysia	34167	63977	0	78	0	Lorong Lampin 1, Janda Baik, Bentong, 28750	+60165763526
-Three Cottage JANDA BAIK	54942	59531	180	78	1	lot 27796, Kg Sum Sum Hilir, Janda Baik, Bentong, 28750	+60197551549
+Three Cottage JANDA BAIK	54942	59531	180	78	0	lot 27796, Kg Sum Sum Hilir, Janda Baik, Bentong, 28750	+60197551549
 海南餐厅 @ 云顶高原	13027	669	2	78	0	Genting 1st World, Bentong	
 168 Xpress	11827	2695	31	77	0	B5, Resort Hotel, Genting Highlands, 69000	
 20th Century Fox World Studio Store	13630	1138	351	77	0	T2A-03, Level 2, Sky Avenue Mall, Genting Highlands, 69000	
@@ -695,7 +695,7 @@ myNEWS.com	12083	2534	6	77	0	Theme Park Hotel, Genting Highlands, 69000
 蘭桂坊 Lan Kwai Fong	12373	1383	2	77	1	Lot No. T2C-10 4th Floor, SkyAvenue, Genting Highlands, 69000 Genting Highlands, Pahang, Bentong	+60102344210
 Bukit Tinggi 法國村	48981	5994	64	76	0	Bentong	
 Genting Xintiandi	4380	16240	243	76	0	Lot 10363, Genting Permai, 69000 Genting Highlands, Pahang, Bentong	+60193728683
-Genting Xintiandi	11917	2615	243	76	0	Lot 10363, Genting Permai, 69000 Genting Highlands, Pahang, Bentong	+60193728683
+Genting Xintiandi	11917	2615	243	0	0	Lot 10363, Genting Permai, 69000 Genting Highlands, Pahang, Bentong	+60193728683
 GohTong Temple	7975	9778	129	76	1	Bentong	
 Monte Carlo	11980	1682	664	76	0	First World Plaza, Bentong	
 OWG Genting Highlands Premium Outlets	4409	16499	21	76	0	Bentong, 69000	

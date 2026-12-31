@@ -64,7 +64,7 @@ Restoran Sri Kassim	625	12208	2	95	1	1609 Jalan Bunga Siantan, Sungai Besar, 453
 Stadium Sg. Besar	2895	17588	49	95	1	Sungai Besar	
 Topup mobile 57e	272	10011	144	95	0	57E, Jalan Mahsuri, Sungai Besar, 45400	+60163229176
 Yong Soon Hardware Trading	108	12817	441	95	1	PT 1565, Jalan Bunga Kemboja, Sungai Besar, 45300	+60166077902
-群华楼大酒家	1439	14190	95	95	1	NO 1, JALAN 6 (TEPI LAUT), BAGAN SUNGAI BESAR, 45300	+60332242368
+群华楼大酒家	1439	14190	95	95	0	NO 1, JALAN 6 (TEPI LAUT), BAGAN SUNGAI BESAR, 45300	+60332242368
 99 Speedmart	1689	11725	31	94	1	Business Centre, No: 27 & 29, 31, Jalan SBBC 7, Sungai Besar, 45300	+60333626863
 BnY Century Trading	227	10005	53	94	1	55e, Jalan Mahsuri, Sungai Besar, 45300	+60332241345
 D'Idaman Chalet	31840	37528	180	94	1	PT5404, Jalan Hj Yunos, Pekan Selasa Lama, Sungai Besar, 45400	+60172730900
@@ -233,7 +233,7 @@ Nandong Global Food	12265	19639	2	79	1	Lot 9492 Jalan Besar Sungai Limau, Sungai
 Nasi Lemak Gadang	3851	10711	2	79	1	No 7 gerai plb, Jalan Besar, Sungai Besar, 45300	+60166586224
 Pasaraya MM	1559	10714	239	79	1	NO.15,17, BUSINESS CENTRE, 19, Jalan Ssbc 1, Sungai Besar, 45300	+601700817959
 Wan Sharifah Jamilah & Partners	3663	15733	342	79	1	1 Jalan TP 1, Sungai Besar, 45300	+60332244540
-D'Desa Resources Chalet	28472	33515	70	78	1	Lot 9176 (A) , Jalan Besar , sungai Haji Dorani\n, Sungai Besar, 45300	+60193139389
+D'Desa Resources Chalet	28472	33515	70	78	0	Lot 9176 (A) , Jalan Besar , sungai Haji Dorani\n, Sungai Besar, 45300	+60193139389
 Hock Hin Hardware and Machinery Trading	261	8503	71	78	1	9c, Jalan Bunga Raya, Sungai Besar, 45300	+60183924320
 Laman Choco	37222	31955	155	78	1	No.6, Jalan Parit 1, Parit Changkat, 45300	+60196252304
 Nasz Kerepek	29195	33896	147	78	1	BERHADAPAN BHP PETROL, JALAN BESAR, Sungai Besar, 45300	+601169268437
@@ -246,7 +246,7 @@ Bateriku.com Sabak Bernam	1183	18234	150	77	0	30, JALAN 2/1, TAMAN BEDENA 2, Sun
 Bewah Motor (M) Sdn. Bhd.	289	8438	150	77	0	10-AB, Sungai Besar, 45300	
 CC GADGETS HUB	34	10067	53	77	0	56, Jalan Mahsuri, Sungai Besar, 45300 Sungai Besar, Selangor, Pancang Bedena	
 Chua Yau Ting	949	8154	55	77	0	13 Jalan Bagan Bagan Sungai Burong, Sungai Besar, 45300	+60332241070
-D'Desa Resources Chalet	32859	36919	70	77	1	Lot 9176 (A) , Jalan Besar , sungai Haji Dorani\n, Sungai Besar, 45300	+60193139389
+D'Desa Resources Chalet	32859	36919	70	0	0	Lot 9176 (A) , Jalan Besar , sungai Haji Dorani\n, Sungai Besar, 45300	+60193139389
 Dapo Putih	48247	53109	28	77	0	Lot 27, 1, Jalan SMKA Tun Rahah, Sungai Besar, 45300	
 Din Nasi Ayam	409	9149	16	77	0	jalan sungai besar, selangor, 45300	
 Edok Kerepek	39242	41909	32	77	0	No 3 Lorong Laverda, Sungai Besar, 45300	+601110081987
@@ -344,7 +344,7 @@ Sekolah Agama Menengah Bagan Terap	4294	15256	40	70	1	Sungai Besar	+60332161640
 Simpang 5,Sg Besar	35464	12501	64	70	0	Sungai Besar	
 Ahaz Food Court and Catering	233	10655	2	69	0	Jalan Bunga Matahari, Sungai Besar, 45300	+60166241381
 F&S popcorn sg besar	29969	35943	28	69	0	jln hj yunus pekan selasa lama sg hj dorani 45300 sg besar selangor, Sungai Besar	+60136287832
-Homestay Al-HAJ Sungai Besar	5239	17083	1	69	0	Jalan Parit 2 1/2 Timur, Sungai Besar, 45300	+60173483537
+Homestay Al-HAJ Sungai Besar	5239	17083	1	0	0	Jalan Parit 2 1/2 Timur, Sungai Besar, 45300	+60173483537
 JR Sports Trading	1695	11920	246	69	0	30, Jalan SBBC 7, Sungai Besar, 45300	+60109198418
 PC perfect care your car	791	11874	274	69	0	1631, Jalan Bunga Tanjong, Sungai Besar, 45300	+60177849391
 Pusat Dialisis MAIS Cawangan Sungai Besar	3464	12251	381	69	0	No 17&19, Jalan Perwira 2, Sungai Besar, 45300	+60332241262
@@ -357,7 +357,7 @@ Paradise Kids Shoppe	2230	11908	239	67	0	22-1182, Jalan Sbbc 8, Sungai Besar, 45
 Pustaka Pemikir Sabak Bernam	28563	25677	137	67	0	TAMAN YU, Sungai Besar, 45300	+60194554508
 ST Used Car & Auto Services	5261	19340	61	67	0	23, Jalan PP 1/2, Sungai Besar, 45300	+60169686889
 Taman Gemilang	4562	12159	64	67	0	Sungai Besar, 45300	+60129264278
-seni_badiam_homestay	26089	16414	70	67	0	Parit 2 Barat, Sungai Besar, 45300	+60123457150
+seni_badiam_homestay	26089	16414	70	0	0	Parit 2 Barat, Sungai Besar, 45300	+60123457150
 Cakoi Sungai Besar	2810	5699	121	66	0	Pusat Aktiviti Warga Emas, Sebelah, Jalan Parit 1 Timur, Sungai Besar, 45300	+60192041544
 Urban Republic	1979	11618	53	66	0	18 Jalan Sbbc 7, Sungai Besar, 45300	+60332259824
 BEYNA Legacy HQ Selangor	836	11519	23	65	0	11 Jalan Sbbc 5, Sungai Besar, 45300	+60129257812
@@ -444,7 +444,7 @@ Susu Kambing Al Amr	1849	11653	55	56	0	Business Center, No 14 Tingkat Atas, Jala
 Zahar Advisory Group	4579	12451	72	56	0	PT 5610-ATAS, Jalan Gemilang 1, Sungai Besar, 45300	+601163322595
 3明治 - 大港	1683	12190	28	55	0	11 Jalan Sbbc 9, Sungai Besar, 45300	+60165114648
 D Alfa Centre Sungai Besar	5859	19206	98	55	0	2 Jalan PP 1/4, Sungai Besar, 45300	+60163178677
-D Alfa Centre Sungai Besar	2213	12250	98	55	0	2 Jalan PP 1/4, Sungai Besar, 45300	+60163178677
+D Alfa Centre Sungai Besar	2213	12250	98	0	0	2 Jalan PP 1/4, Sungai Besar, 45300	+60163178677
 Dee Sauna Hq	2241	13599	72	55	0	36 Jalan Bunga Loceng Kuning, Sungai Besar, 45300	+60176919049
 Dorani Prt 2 Homestay	28455	34081	70	55	0	prt 2 sg hj dorani, Sungai Besar, 45300	+60108349582
 Hafizfriedchickenhq	1468	11353	6	55	0	48 Jalan Sbbc 6, Sungai Besar, 45300	+60197608305

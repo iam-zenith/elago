@@ -157,7 +157,7 @@ force fitness kajang	9267	14496	49	99	1	2, Jalan Reko Sentral 6, Kajang, 43000	+
 99 Speedmart	23256	23	31	98	0	Ground Floor, No: 3A & 5, 1A, Jalan Damai Mewah, Kajang, 43000	+60333626863
 99 Speedmart Taman Kajang Sentral	14182	7181	31	98	0	No: 103 & 105, Jalan TKS 1, Kajang, 43000	+60333626863
 Agro BANK Semenyih	49470	31079	178	98	1	11-G, Jalan Semenyih Sentral 1, 43500	+60387230655
-BLT Restaurant	22164	11451	60	98	1	12 Jalan Bukit Mewah 9/10C, Kajang, 43000	+60387411325
+BLT Restaurant	22164	11451	60	0	0	12 Jalan Bukit Mewah 9/10C, Kajang, 43000	+60387411325
 Babies & Casa Montessori International Preschool	11724	6822	106	98	1	C29-G, Jalan TKS 2, Kajang, 43000	+60176037100
 Balado Etc	35612	10491	2	98	1	no 22 near, Jalan Anggerik Villa 2/3, Semenyih, 43500	+60193454246
 Bandar Teknologi Seksyen 5	27744	21965	64	98	0	12b Jalan 5/4, Semenyih, 43500	+607042228627
@@ -228,8 +228,8 @@ Prestige Wash	49185	32155	283	98	1	25G, Jalan Semenyih Sentral 4, 43500	+6017324
 Prima Merdu	37364	7097	61	98	0	Lot 1872 C & D, Jalan Semenyih 43300 Kajang	+60387375563
 Prima Vision Optical	51484	30367	258	98	1	No. 44, Jalan Pasar Baru, Semenyih, 43500	+60382100171
 Q-dees Hillpark	37449	10118	106	98	1	31A & 33A, Jalan Seri Baiduri 5, Semenyih, 43500	+60103664511
-Qualitas Health - Poliklinik Majestic Health	47627	56907	188	98	1	1 Jalan ECO Majestic 1/2A, Beranang, 43500	+60125587446
-Qualitas Health - Poliklinik Majestic Health	55250	57566	188	98	1	1 Jalan ECO Majestic 1/2A, Beranang, 43500	+60125587446
+Qualitas Health - Poliklinik Majestic Health	47627	56907	188	98	0	1 Jalan ECO Majestic 1/2A, Beranang, 43500	+60125587446
+Qualitas Health - Poliklinik Majestic Health	55250	57566	188	0	0	1 Jalan ECO Majestic 1/2A, Beranang, 43500	+60125587446
 Rahim Kajai College	4483	40374	56	98	1	Ukm Stadium, Bangi, 43600	+60389213103
 Rakuki Coffee	44890	18215	10	98	1	No. 13-1, Jalan Kiara 1, Semenyih, 43500	+601110803815
 Reko Inn	9079	13962	1	98	0	No. 1, Jalan Reko Sentral 8, Reko Sentral, Kajang, 43000	+60387398830
@@ -277,16 +277,16 @@ Xun Hoong Hardware	46216	20917	71	98	1	3-G, Jalan Vista Valley 1, Semenyih, 4350
 Yew Yik Noodle House	51023	29057	399	98	1	6, Jalan Besar, Semenyih, 43500	+60162817357
 Yunazz Laundry Semenyih Aqua Wash Centre	49015	31428	100	98	1	3-G, Jalan Semenyih Sentral 3, 43500	+60196457181
 加影圣公会Kajang Anglican Church	18244	5807	145	98	1	18 Jalan Bukit Mewah 46, Kajang, 43000	+60169967994
-和味海鲜饭店 Restaurant Womui	2196	561	95	98	1	27 Jalan Pasir Emas 8, Kajang, 43000	+601112308838
-和味海鲜饭店 Restaurant Womui	5848	2506	95	98	1	27 Jalan Pasir Emas 8, Kajang, 43000	+601112308838
+和味海鲜饭店 Restaurant Womui	2196	561	95	98	0	27 Jalan Pasir Emas 8, Kajang, 43000	+601112308838
+和味海鲜饭店 Restaurant Womui	5848	2506	95	0	0	27 Jalan Pasir Emas 8, Kajang, 43000	+601112308838
 善聖宫神料店369	37882	11009	18	98	1	36g Jalan 1/2, Semenyih, 43500	+60136655222
 团缘海鲜饭店	27949	3597	20	98	1	25-1 Jalan KP 1/1 Kajang Prima, 43000	+60193056222
 士毛月 优教育补习中心 U Edu Semenyih	50090	31121	50	98	1	1 Jalan Semenyih Sentral 6, 43500	+60166179200
 福华海鲜酒家	48611	31966	11	98	1	17 Jalan Semenyih Sentral 2, 43500	+60133101520
 童乐幼儿园	28217	2963	106	98	1	9-1, Jalan KP 1/3, Kajang, 43000	+60123581557
-萧桂辣汤-萧家	3379	4336	11	98	1	9 Jalan Berjaya Baru, Kajang, 43000	+60163383914
-A-Med Clinic	2258	492	159	97	1	36 Jalan Pasir Emas 3, Kajang, 43000	+60196910911
-A-Med Clinic	5796	2514	159	97	1	36 Jalan Pasir Emas 3, Kajang, 43000	+60196910911
+萧桂辣汤-萧家	3379	4336	11	0	0	9 Jalan Berjaya Baru, Kajang, 43000	+60163383914
+A-Med Clinic	2258	492	159	97	0	36 Jalan Pasir Emas 3, Kajang, 43000	+60196910911
+A-Med Clinic	5796	2514	159	0	0	36 Jalan Pasir Emas 3, Kajang, 43000	+60196910911
 Achieve Fitness	14222	17645	534	97	1	2-13, Block B, MIRAI Residences, Persiaran Kajang 2, 43000	+60145544605
 Aisha Kidz Planet	51535	47977	271	97	1	55 Jalan Ecohill 1/1B, Semenyih, 43500	+60175849664
 Al Reef Restaurant	64005	52034	2	97	1	Block 16-A and B, Dataran Dato’ Mohd Said, Lot 897, Jalan KL Seremban KM 23.5, Beranang, 43700	+60198171534
@@ -332,7 +332,7 @@ Kolej Aminuddin Baki (KAB)	4533	45903	56	97	1	Universiti Kebangsaan Malaysia, Ko
 Krista Setia Ecohill Kindergarten	52445	47448	106	97	1	78, Jln Ecohill 1/3M, Semenyih, 43500	+60163957908
 Kwong Yu Auto Service光渝汽车服务 Pusat Servis Kereta	8817	14080	189	97	1	7 Jalan Reko Sentral, Kajang, 43000	+60122840000
 LaundryBar Taman Mutiara Rinching	63875	50647	100	97	1	6G Jalan Mutiara Rinching 1, Semenyih, 43500	+60389207096
-LongChen Toast House Kajang	37734	11783	28	97	1	G-5, HILLPARK RESIDENCE, JALAN 1/2, Semenyih, 43500	+601115051787
+LongChen Toast House Kajang	37734	11783	28	97	0	G-5, HILLPARK RESIDENCE, JALAN 1/2, Semenyih, 43500	+601115051787
 MZ Autoworks	23972	342	150	97	1	16, Jalan Damai Mewah 1, Kajang, 43000	+60173976798
 Maahad Tahfiz Nurid Al-Ilmi	65479	60304	52	97	1	1, Jalan Kesuma 3/2, Beranang, 43700	+60136666400
 Masjid Rinching Hilir Bangi	24809	62815	36	97	0	rinching hilir, Semenyih	
@@ -344,7 +344,7 @@ Mr. DIY	9141	62870	71	97	1	LOT NO 37, NO 1, Persiaran Bangi Avenue, 43000	+60389
 MyPop Avenue Karaoke	8447	14086	2	97	1	No. 2-1, Jalan Reko Sentral 8, Reko Sentral, Kajang, 43000	+60387346333
 Nice to meet u	31454	15192	28	97	1	45 Jalan 3/6, Semenyih, 43500	+60198671868
 One Home Gallery Sdn Bhd	11246	7212	38	97	1	B11 & B13, Jalan TKS 1, Kajang, 43000	+60166657617
-OnetouchR Printing & Sticker Wrap	15223	2889	463	97	1	36 Jalan Bukit Permai 5, Kajang, 43000	+60103352061
+OnetouchR Printing & Sticker Wrap	15223	2889	463	97	0	36 Jalan Bukit Permai 5, Kajang, 43000	+60103352061
 Opera Boulangerie	43230	57982	68	97	1	1 Jalan ECO Majestic 1/2B, Beranang, 43500	+60127996926
 Pangsapuri Senja	21489	6893	80	97	1	Taman Bukit Mewah Fasa 7, Kajang	
 ParcelHub Semenyih Sentral	49726	31017	461	97	1	35-G, Jalan Semenyih Sentral 1, 43500	+601159699133
@@ -394,8 +394,8 @@ TrioAuto Service Centre	8931	24559	150	97	1	Lot 40960, Jln TB 1/1, Bandar Baru B
 U Mei Salon	28484	3562	111	97	1	11-1 ，jalan kp 1/6 , taman kajang prima Kajang prima, 43000	+60163438989
 Uptown Cafe	33803	6188	5	97	1	35, Jalan Ria 1, Semenyih, 43000	+601164218128
 Volkswagen Seremban	45727	19692	61	0	0	Lot 2489, Jalan Haruan 2, Oakland Industrial Park, Semenyih, 70300	+6066321551
-WG Glassville	8533	28784	150	97	1	96 Jalan Bukit, Kajang, 43000	+60136155753
-WG Glassville	11104	6008	150	97	1	96 Jalan Bukit, Kajang, 43000	+60136155753
+WG Glassville	8533	28784	150	97	0	96 Jalan Bukit, Kajang, 43000	+60136155753
+WG Glassville	11104	6008	150	0	0	96 Jalan Bukit, Kajang, 43000	+60136155753
 Watsons Pearl Avenue	2770	924	395	97	1	Lot PA-S-48G Ground Floor, Pearl Avenue Shop Jalan Pasir Emas, Jalan Sungai Chua, Kajang, 43000	+60387406379
 Wedrink Setia Ecohill Walk	58049	46438	58	97	0	Setia Ecohill Walk, E-07-L1 Block E, Pusat Kormasial Dataran Ecohill, Jln Ecohill 1/2, Semenyih, 43500	+60163067376
 Zul Plate 467	10632	22947	415	97	1	10-G, Jalan Hentian 1a, Bandar Baru Bangi, 43000	+60183284467
@@ -413,8 +413,8 @@ reko optic	9016	14590	258	97	1	12g, Jalan Reko Sentral 6, Kajang, 43000	+6016940
 美食缘	29252	3726	10	97	1	Kajang prima, 43000	+60163676733
 聚驛軒食館	28916	18114	2	97	1	4 Jalan 4/4, Semenyih, 43500	+601131489866
 萬宜玉皇廟	5097	62160	90	97	1	jalan aman 9, Bangi, 43000	+60389255729
-辉煌阁海鲜饭店	2281	913	11	97	1	P-S 30, Pearl Avenue Shop, Jalan Pasir Emas, 43000 Kajang, Selangor	+60102188076
-辉煌阁海鲜饭店	5523	2574	11	97	1	P-S 30, Pearl Avenue Shop, Jalan Pasir Emas, 43000 Kajang, Selangor	+60102188076
+辉煌阁海鲜饭店	2281	913	11	97	0	P-S 30, Pearl Avenue Shop, Jalan Pasir Emas, 43000 Kajang, Selangor	+60102188076
+辉煌阁海鲜饭店	5523	2574	11	0	0	P-S 30, Pearl Avenue Shop, Jalan Pasir Emas, 43000 Kajang, Selangor	+60102188076
 重天美食中心 • Restoran Choon Tien	39935	10915	11	97	1	1, Jalan 1/5, Semenyih, 43500	+60172183299
 顺来茶餐室	48469	26049	11	97	1	245, Jalan Sepuluh, Semenyih, 43500	+60126629553
 7 Audio Car Accessories	9295	14652	87	96	1	1, Jalan Reko Sentral 6, Kajang, 43000	+60122665332
@@ -457,8 +457,8 @@ Klinik Pergigian Sinar Teknologi	36943	11583	35	96	1	11 Jalan 5/2, Semenyih, 435
 Kolej Mutiara	10583	7177	63	96	0	1 Jalan TKS 1, Kajang, 43000	+60387390420
 Kompleks Perhentian Kajang	10390	22039	388	96	0	Jalan Hentian 1, Bandar Baru Bangi, 43000	+60387403846
 Kwong Yu Auto Service	8778	14145	343	96	1	15G, Jalan Reko Sentral 8, Kajang, 43000	+60122845248
-Little World Hillpark Residence	31305	21374	287	96	1	3a Jalan HP 1/2, Semenyih, 43500	+60387269486
-Little World Hillpark Residence	36039	10610	287	96	1	3a Jalan HP 1/2, Semenyih, 43500	+60387269486
+Little World Hillpark Residence	31305	21374	287	96	0	3a Jalan HP 1/2, Semenyih, 43500	+60387269486
+Little World Hillpark Residence	36039	10610	287	0	0	3a Jalan HP 1/2, Semenyih, 43500	+60387269486
 Loong Curry Kopitiam	1194	2663	11	96	1	279, Jalan Berjaya 9, Kajang, 43000	+60135206499
 Lotus Charity Care Centre	48679	21097	287	96	1	No 40, Jalan 3A, Semenyih, 43500	+60169462081
 Lotus's Semenyih	59238	42165	13	96	0	jalan TPS, 1 1, 1, Semenyih, 43500	+60123258443
@@ -620,7 +620,7 @@ Taman Semenyih Impiana	40231	41377	64	95	0	Jalan Semenyih Impiana, 43500	+601660
 Taman semenyih jaya	43656	32359	64	95	0	27, Jalan Semenyih Jaya 4, 43500	
 Taska Nur Qaseh Fatin	2906	34374	106	95	1	Jalan 3/34, Bandar Baru Bangi, 43650	+60136643102
 Tekni Direct	36107	38443	86	95	1	Lot 1950, Batu, 1.5, Jalan Bangi, 43500, Semenyih, 43000	+601155515822
-Tropicana Heights	22090	18619	77	95	1	Jalan Kajang 2, 43000	+601128030224
+Tropicana Heights	22090	18619	77	95	0	Jalan Kajang 2, 43000	+601128030224
 UKMShape	6593	40355	287	95	1	UKMShape Universiti Kebangsaan Malaysia, Kajang, 43600	+60389272100
 US Pizza Setia Ecohill	56922	46382	32	95	1	Block A, Ecohill Walk Mall, Semenyih, 43500	+60129858027
 Warong Cik Nah	6775	17384	2	95	1	5 jalan 5/12a, seksyen 5, Bandar Baru Bangi, 43650	+60135826282
@@ -814,13 +814,13 @@ Restoran Rest 1	56883	45890	60	93	1	1, Jalan Ecohill 1/5B, Semenyih, 43500	+6038
 Restoran Sayang Maju	48554	17151	2	93	1	Jalan Desa Mewah 9, Semenyih, 43500	
 Restoran Six One	9091	9432	11	93	1	68, Jalan Langat 1, Off Jalan Reko, 178, Jln Langat 1, Kajang, 43000	+60123622507
 Rhythmic Gymnastics Training Center	35214	10143	907	93	1	1-01, Jln Anggerik Perdana 1, Semenyih, 43500	+60122868046
-Roseville Confinement Villa	11013	21722	669	93	1	2-17 & 2-18 PLAZA BANGI PERDANA, JALAN GERBANG WAWASAN 1, Bandar Baru Bangi, 43650	+601155559174
-SF Garage	16930	8359	417	93	1	Slammin Flava Garage, No 21-G, Jalan Kajang Utama 3/8, Taman Kajang Utama, 43000	+60182874801
+Roseville Confinement Villa	11013	21722	669	0	0	2-17 & 2-18 PLAZA BANGI PERDANA, JALAN GERBANG WAWASAN 1, Bandar Baru Bangi, 43650	+601155559174
+SF Garage	16930	8359	417	0	0	Slammin Flava Garage, No 21-G, Jalan Kajang Utama 3/8, Taman Kajang Utama, 43000	+60182874801
 SK Kampung Rinching	63312	53397	40	93	0	SK Kampung Rinching, Jalan Rinching Tengah, Kampung Rinching, Beranang, 43700	+60387234597
 SMI Al-Amin Bangi	9392	33039	50	93	1	Lot 16, Jln Kampung Sg Tangkas, Kajang, 43000	+60389273002
 SRA Pekan Semenyih	50147	26489	1	93	1	SRA Pekan Semenyih, 43500	+60387230717
 Seksyen 5 Bdr Rinching	62538	43760	64	93	0	Semenyih	
-Semenyih,Kajang	54334	22432	40	93	1	Jalan Taman Tasik Semenyih 5 / 4, 43500	+60102201784
+Semenyih,Kajang	54334	22432	40	93	0	Jalan Taman Tasik Semenyih 5 / 4, 43500	+60102201784
 Serene Heights, Bangi for Sale	31715	52113	243	93	1	Serene Heights, Semenyih	+60193972974
 Seri Nellis	43719	64954	2	93	1	Eco Majestic, 21, Jalan Eco Majestic 10/1C, Beranang, 43500	+601112164195
 Shaaf Solleh Preschool I Bandar Teknologi Kajang	35208	10115	106	93	0	01-19, Jln Anggerik Perdana 1, Semenyih, 43600	+60199179379
@@ -846,8 +846,8 @@ XPK Garage	60894	44305	143	93	1	31G, Jalan 5/9, Semenyih, 43500	+601111265991
 大马中医 Mtcm Hub	15855	12168	188	93	1	17 Jalan Seksyen 3/15, Kajang, 43000	+60134912958
 巨无霸咖哩面 at 芽菜鸡茶室	27062	20859	44	93	1	68 Jalan 5/2, Semenyih, 43500	+60123776683
 海利海鲜饭店	2753	5173	95	93	1	1 Jalan KLLN 3, Kajang, 43000	
-齊關聖壇 / Qi Guan Sheng Tan Semenyih / 地藏閣	49522	56414	257	93	1	22A Jalan ECO Majestic 2/3A, Beranang, 43500	+60182828616
-齊關聖壇 / Qi Guan Sheng Tan Semenyih / 地藏閣	55091	57827	257	93	1	22A Jalan ECO Majestic 2/3A, Beranang, 43500	+60182828616
+齊關聖壇 / Qi Guan Sheng Tan Semenyih / 地藏閣	49522	56414	257	93	0	22A Jalan ECO Majestic 2/3A, Beranang, 43500	+60182828616
+齊關聖壇 / Qi Guan Sheng Tan Semenyih / 地藏閣	55091	57827	257	0	0	22A Jalan ECO Majestic 2/3A, Beranang, 43500	+60182828616
 88 Tint Shop - Semenyih	24940	8723	157	92	1	G9, Mewah 9 Residence, Jalan Bukit Mewah 9/1, Semenyih, 43500	+60186600088
 9teen Optical	9074	14549	258	92	1	6g Jalan Reko Sentral 6, Kajang, 43000	+60198221219
 Al Faiz Agency	9312	15474	270	92	1	5 Jalan Reko Sentral 2, Kajang, 43000	+60387374433
@@ -868,7 +868,7 @@ Elquator Sdn Bhd	32449	19700	262	92	1	20 Jalan P4/8, Semenyih, 43500
 Emam Futsal Kajang	8624	14976	109	92	1	30 Jalan Reko Sentral 4, Kajang, 43000	+60172753775
 Euro Asia Auto Care Service Centre	10535	20321	150	92	1	NO.1, Jalan Hentian 1, Bandar Baru Bangi, 43650	+60387419519
 Faculty of Social Sciences and Humanities	2332	44293	63	92	1	Universiti Kebangsaan, Bangi	+60389214198
-Fair Trade Resources Sdn Bhd	29968	192	262	92	1	18 Jalan ASA Jaya 11, Kajang, 43000	+60387338872
+Fair Trade Resources Sdn Bhd	29968	192	262	92	0	18 Jalan ASA Jaya 11, Kajang, 43000	+60387338872
 Fakulti Ekonomi dan Pengurusan UKM	3800	46517	56	92	0	UKM Area, Bangi	+60169956758
 Feng Shao	49476	20587	2	92	1	1, Jalan Hiew Piow 6, Semenyih, 43500	+60169697933
 G&B Information Station	9136	9139	380	92	1	Kajang, Malaysia, 181, Jln TB 1/1, 43000	+60387340496
@@ -906,7 +906,7 @@ Poliklinik Az-Zahrah	38274	9210	188	92	0	No.17, Jalan Seri Baiduri 2, Taman Sri 
 Pretty Valet by MOHA	23352	9	224	92	1	No. 26, Jalan Damai Mewah 1, Kajang, 43000	+60182037019
 Pulai Asli Water	42962	28506	260	92	1	No.7, Jalan Yumi, Semenyih, 43500	+60382107407
 Pusat Kepimpinan Wanita Tun Fatimah Hashim UKM	6576	43329	63	92	1	Level 2, Tun Fatimah Hashim Building, Universiti Kebangsaan Malaysia, Bangi, 43600	+60389214795
-Q-dees Sg Chua	1229	5133	106	92	1	13a Jalan Emas 1, Kajang, 43000	+60102182810
+Q-dees Sg Chua	1229	5133	106	92	0	13a Jalan Emas 1, Kajang, 43000	+60102182810
 Restaurant Siaw Kah	1285	2556	11	92	1	17G, Jalan Kajang Indah 1, 43000	+60172978113
 Restaurant Wo Mui	2167	472	95	92	1	PA-S-38, Pearl Avenue Shop, Jalan Pasir Emas, Kajang, 43000	+601112308838
 Restoran Aroma Lengkuas	53594	40512	2	92	1	42, Jalan 4/1, Semenyih, 43500	+60123234521
@@ -964,7 +964,7 @@ Dr kabinet - Penyelesaian Masalah Kabinet Rumah Klang Valley	16321	7781	604	91	1
 Eduwis Hillpark	25714	28783	106	91	1	32, Jalan HP 6/2, Eugenia, Hill Park Kajang, Semenyih, 43500	+60123288912
 Expo Perabot K Sdn Bhd	2093	10109	86	91	0	Lot: 623, Jalan Wan Siew, Sg Chua Sungai Chua, Bandar Baru Bangi, 43000	+60123153168
 Eye Level Kajang Prima	27830	2851	63	91	1	No. 6, 1, Jalan KP 1/1, Kajang, 43000	+60122019388
-Fair Trade Resources Sdn Bhd	11099	10593	262	91	1	18 Jalan ASA Jaya 11, Kajang, 43000	+60387338872
+Fair Trade Resources Sdn Bhd	11099	10593	262	0	0	18 Jalan ASA Jaya 11, Kajang, 43000	+60387338872
 Hani Auto Garage	10262	8173	150	91	1	NO 11, Jalan Seksyen 1/23, Kajang, 43000	+601133335116
 Harmoni Apartment Eco Majestic	51677	62482	6	91	0	Jln Eco Majestic 3A/5, Beranang, 43700	+60132370711
 Hay Kaffee	2304	16587	10	91	1	9A, Jalan 4/11a, Bandar Baru Bangi, 43650	+60176058697
@@ -983,8 +983,8 @@ Little Whale Child Care Centre	43730	17665	106	91	1	4-1, Kiara Plaza, Jalan Seme
 M Gadget Kajang	8663	15431	53	91	1	G, 31, Jalan Reko Sentral 2, Kajang, 43000	+60167573020
 MIS Auto Garage	9153	22238	150	91	1	121 Jalan Tenaga 18, Bandar Baru Bangi, 43000	+60142223790
 Madrasah Tahfiz Darul Mawa	57452	42792	51	91	1	15, Jalan 1/8a, Semenyih, 43500	+60173483166
-MayAir Air Filter	31573	15364	603	91	1	35 Jalan 3/6, Semenyih, 43500	+60382107373
-MayAir Air Filter	26646	18596	603	91	1	35 Jalan 3/6, Semenyih, 43500	+60382107373
+MayAir Air Filter	31573	15364	603	91	0	35 Jalan 3/6, Semenyih, 43500	+60382107373
+MayAir Air Filter	26646	18596	603	0	0	35 Jalan 3/6, Semenyih, 43500	+60382107373
 Musolla Annur D'Kristal	56354	48491	36	91	1	4395, Jalan Rinching Hulu, Semenyih, 43500	
 Mybobadrink	45710	21187	58	91	1	2 Jalan Vista Valley 3 , Semenyih Vista Valley, 43000	+60173114031
 Mybobadrink	29217	3552	58	91	0	22 Jalan KP 1/4, Kajang, 43000	+60192101822
@@ -1067,7 +1067,7 @@ Homestay Casa Mewah Suites 3 Bedroom Bandar Baru Bangi - Three-Bedroom Apartment
 Hosanna Praise Assembly Sungai Chuah	249	22046	145	90	1	Jalan Sepakat Indah, Bandar Baru Bangi	
 Hotel Puri Pujangga	6742	40486	1	90	0	Universiti Kebangsaan Malaysia (UKM), Bangi, 43600	+60123890248
 IX SURIA Residences	52502	13960	6	0	0	IX SURIA Residences Sales Gallery, Jalan Idaman 9, Taman Cheras Idaman 2, 43200	+60392233288
-Ibaker_ingredients	64904	53026	135	90	1	Jalan TPS 2/2, Semenyih, 43500	+60162457706
+Ibaker_ingredients	64904	53026	135	90	0	Jalan TPS 2/2, Semenyih, 43500	+60162457706
 Intralink Techno Sdn Bhd	29792	17150	865	90	1	Jalan P4/1, Semenyih, 43500	+60387235388
 Janghoo Eatery 江湖小厨	45511	22019	2	90	1	East, No 2-G, Jalan Kajang East Avenue Kajang, Semenyih, 43500	+60125203376
 Kajang East	41108	21996	77	90	1	Kajang East Sales Gallery, Semenyih, 43500	+60167739613
@@ -1106,7 +1106,7 @@ Restoran Nasi Kandar Al-Azura	59363	40845	16	90	1	Taman Pelangi Semenyih
 Restoran Port Lepak	5973	33491	44	90	1	Jalan reko, Kajang, 43650	+60132614446
 Roti Canai Iqbal	52497	31233	2	90	1	KJ 625 Semenyih (Selatan, Jalan, 43500	+60176117509
 Second Hand Shop Sdn Bhd	54010	34681	86	90	1	365A, Jalan Seremban Semenyih, 43500	+60387231806
-Semenyih,Kajang	59619	18426	40	90	1	Jalan Taman Tasik Semenyih 5 / 4, 43500	+60102201784
+Semenyih,Kajang	59619	18426	40	0	0	Jalan Taman Tasik Semenyih 5 / 4, 43500	+60102201784
 Sham's Burger	1205	24491	203	90	1	Jalan 4/1A, Seksyen 4, Bandar Baru Bangi, 43650	+60132610579
 Sik Lok Fong Hainam Kopitiam • 吃乐坊海南咖啡室	37854	12061	11	90	1	46, Jalan 1/10, Semenyih, 43500	+60387236353
 Stesen KTMB MKH Kajang 2 (KB06A)	11053	18115	446	90	0	Bandar Baru Bangi, 43500	
@@ -1127,7 +1127,7 @@ UK Fun Park	29645	4130	271	90	1	Taman Kajang Prima, 43500
 UniChem ProLine Sdn Bhd	32791	20072	360	90	1	Semenyih, 43500	+60387442032
 Up Or Down Town Of B.B.Bangi	9392	16076	252	90	1	Persiaran Bangi, Kajang, 43650	
 VC Car Tinted Audio Accessories - Semenyih	61633	45184	87	90	1	No.3-G,Jalan 5/9 Bandar Rinching,\n         43500 Semenyih Selangor.	+60123780814
-VC Car Tinted Audio Accessories - Semenyih	7907	16028	87	90	1	No.3-G,Jalan 5/9 Bandar Rinching,\n         43500 Semenyih Selangor.	+60123780814
+VC Car Tinted Audio Accessories - Semenyih	7907	16028	87	0	0	No.3-G,Jalan 5/9 Bandar Rinching,\n         43500 Semenyih Selangor.	+60123780814
 Wisma Moha	24052	726	72	90	1	17, Jalan Damai Mewah 2, Kajang, 43000	+60387361626
 Xin Chu Semenyih 鑫厨食馆	38622	60692	2	90	1	51 Jalan ECO Majestic 8/1A, Beranang, 43500	+60143688248
 ZEN aircond services	38007	11389	150	90	1	No.29, Jalan 1/3,  seksyen 1, bandar teknologi, Kajang, 43500	+60108415771
@@ -1165,10 +1165,10 @@ Greenie Kids - Seksyen 4 Tambahan, Bandar Baru Bangi	3026	18585	106	89	1	56 Jala
 Gym Paradise	63220	41877	49	89	1	32 Jalan 5/32, Semenyih, 43500	+60173966849
 Happy Hive Setia Ecohill, Semenyih	45323	44692	106	89	1	5 Jalan Ecohill 2/1B, Semenyih, 43500	+601170075049
 Hari-Hari Semenyih	51558	30097	239	89	1	Ground and First Floors of No, 11 & 13, Jalan Pasar Baru, Semenyih, 43500	+60387260318
-Ibaker_ingredients	61513	39384	135	89	1	Jalan TPS 2/2, Semenyih, 43500	+60162457706
+Ibaker_ingredients	61513	39384	135	0	0	Jalan TPS 2/2, Semenyih, 43500	+60162457706
 Inbiosis Ukm	7782	51066	571	89	1	Inbiosis UKM, Bangi, 43600	+60389214546
 Klinik Starmedik	28478	20695	88	89	1	65 Jalan 5/3, Semenyih, 43500	+60338319579
-Kool Stream Car Air Cond Specialist	2639	16612	143	89	1	23, Jalan 4/11a, Bandar Baru Bangi, 43650	+60125168230
+Kool Stream Car Air Cond Specialist	2639	16612	143	89	0	23, Jalan 4/11a, Bandar Baru Bangi, 43650	+60125168230
 LK Jaya Auto Tyre Services	9130	6602	104	89	1	7, Jalan Reko Jaya, Kajang, 43000	+60197165139
 Lazybone Pet Shop	28757	3937	273	89	1	7, Jalan KP 1/8, Kajang, 43000	+60387337718
 Lepak Der Cafe	8135	32862	2	89	1	LepakDer Cafe, Jln Kelisa 4, Kajang, 43000	+60192862283
@@ -1231,7 +1231,7 @@ Chef Lyns	2292	32574	28	88	1	21 Jalan 3/29, Bandar Baru Bangi, 43650	+6013350063
 Colourcycleboutique	1621	13773	135	88	1	47 Jalan 7/3A, Bandar Baru Bangi, 43650	+60123538944
 Commercial Autocare sdn bhd	11041	65225	561	88	1	Lot 3210, Bangi	
 Corner Print & Copy	10074	21309	222	88	1	18, Jalan Hentian 3, Bandar Baru Bangi, 43000	+60162010337
-Cycle Advance	22363	11451	134	88	1	8 Jalan Bukit Mewah 9/10C, Kajang, 43000	+60194093229
+Cycle Advance	22363	11451	134	0	0	8 Jalan Bukit Mewah 9/10C, Kajang, 43000	+60194093229
 Datuk Agri Hardware	65200	30637	71	88	1	No.15,17,19,21, 23, Jalan TTS 2/1, Semenyih, 43500	+601116377422
 De France Salon	1553	2497	224	88	1	Kajang, 43000	+60166287031
 Denoraz Kosmetik	63339	41735	96	88	1	6 Jalan 5/27, Semenyih, 43500	+601151597192
@@ -1274,7 +1274,7 @@ Mixue Semenyih -Taman Pelangi Semenyih	59209	41239	167	88	1	41, Jalan Tps 1/3, S
 NanoStix Semenyih	61986	47087	144	88	1	16-G, Ascotte Boulevard, 6/1, Persiaran Bandar Rinching, Semenyih, 43500	+60122977758
 Nasi Ayam, Cucur Udang and Tauhu	51029	28020	16	88	1	No 7, Gerai PLB, Semenyih, 43500	+601139352961
 Ngopi EU	26037	22406	10	88	1	33 JALAN BTK 5/7, SEKSYEN 5, FASA 8, Semenyih, 43500	+60168247483
-OnetouchR Printing & Sticker Wrap	11997	8544	463	88	1	36 Jalan Bukit Permai 5, Kajang, 43000	+60103352061
+OnetouchR Printing & Sticker Wrap	11997	8544	463	0	0	36 Jalan Bukit Permai 5, Kajang, 43000	+60103352061
 Pangsapuri Damai Residensi	2713	36520	1	88	1	Jalan 3/38, Bandar Baru Bangi, 43650	+60122463310
 Parcelhub SgChua Kajang	1495	2524	135	88	1	No 9, Ground Floor, Jalan Kajang Indah 1, Taman Kajang Indah, Sungai Chua, Selangor, 43000	+60166328997
 Pejabat Pos Semenyih	50255	29423	82	88	1	JKR 208A - B, Jalan Bangi, Semenyih, 43500	+601300300300
@@ -1288,8 +1288,8 @@ Revelation Auto Service (NS0071404-D)	11884	7758	150	88	1	4, Jalan Seksyen 1/20,
 SK Jalan Empat, Bandar Baru Bangi	1939	26753	102	88	0	Bandar Baru Bangi	+60389256971
 SOUNDSTREAM | Kajang	9079	13796	280	88	0	No. 1G, 1-1 Jalan Reko Sentral 9, Jln TB 1/1, Kajang, 43000	+60162332818
 Signature Kajang	46381	21121	135	88	1	8, Jalan Vista Valley 1, Semenyih Vista Valley, Jalan Semenyih, 43500	+60387276062
-Smootea Malaysia	15781	12780	164	88	1	3 Jalan Seksyen 3/18, Kajang, 43000	+60106551083
-Smootea Malaysia	16469	8912	164	88	1	3 Jalan Seksyen 3/18, Kajang, 43000	+60106551083
+Smootea Malaysia	15781	12780	164	88	0	3 Jalan Seksyen 3/18, Kajang, 43000	+60106551083
+Smootea Malaysia	16469	8912	164	0	0	3 Jalan Seksyen 3/18, Kajang, 43000	+60106551083
 Snogurt Taman Pelangi Semenyih	59847	42238	147	88	1	Taman Pelangi Semenyih, Malaysia	+60197968080
 Sri Mahamariamman Temple	60853	47235	264	88	0	Jalan Semenyih, Bandar Rinching, Selangor, 43500	+60162007393
 Style Labels Sdn Bhd	30475	1589	239	88	1	37, Jalan Asa 7, Kajang, 43000	+60387365815
@@ -1301,8 +1301,8 @@ Tai Kee Food Corner	1183	2117	2	88	1	19, Jalan Kajang Indah, 43000	+60123189333
 Taj briyani	65165	52863	74	88	1	2–12, Jln TPS 2/3, Beranang, 43500	+60146671741
 Taman Sepakat Indah 2,Kajang	4169	9285	64	88	0	1 Jalan Sepakat Indah 7, Kajang, 43000	+601114303631
 Taman bukit mewah kajang	17971	1602	77	88	1	13 Jalan Bukit Mewah 22, Kajang, 43000	
-The Beer Factory	58657	46332	581	88	1	1 Jalan Ecohill 2/3G, Semenyih, 43500	+601111635380
-The Beer Factory	42951	15356	581	88	0	1 Jalan Ecohill 2/3G, Semenyih, 43500	+601111635380
+The Beer Factory	58657	46332	581	88	0	1 Jalan Ecohill 2/3G, Semenyih, 43500	+601111635380
+The Beer Factory	42951	15356	581	0	0	1 Jalan Ecohill 2/3G, Semenyih, 43500	+601111635380
 Tiara East Semenyih	57628	28025	80	88	1	Taman Tiara East, 43A Jalan TE 1, Semenyih, 43500	
 Tok Ayah Cafe	9927	20777	2	88	1	7 Jalan Tenaga 1, Bandar Baru Bangi, 43000	+60146127782
 Tomyam 2000	6608	29549	2	88	0	sungai tangkas, Lot 472, Jln TB 1/1, Bandar Baru Bangi, 43000	+60186641501
@@ -1319,7 +1319,7 @@ Zheng Food Halal Dim Sum	32352	16588	55	88	1	8, Jalan P4/3, Semenyih, 43500	+603
 一记茶餐室第二分行(semenyih)	46728	22708	2	88	1	11, Jalan Kasturi, Desa, Semenyih, 43500	+60138888148
 七八君府(加影分行)	29246	468	90	88	1	5 Jalan ASA Jaya 13, Kajang, 43000	+60165573381
 二师兄肉饼猪肉粉专卖店	37791	10978	267	88	1	26 Jalan 1/2, Semenyih, 43500	
-加影公共佛堂	24735	348	90	88	1	2 Jalan Damai Mewah 1, Kajang, 43000	+60162091310
+加影公共佛堂	24735	348	90	88	0	2 Jalan Damai Mewah 1, Kajang, 43000	+60162091310
 泯和肉骨茶	29292	3320	242	88	1	23a Jalan KP 1/2, Kajang, 43000	+60182338728
 马来西亚华校董事联合会总会(董总)United Chinese School Committees’ Association Of Malaysia(Dong Zong)	10968	33	146	88	1	Jalan Bukit, Kajang, 43000	+60387362337
 1号美食中心 No.1 Cafe	43377	57071	2	87	1	1 Jalan ECO Majestic 1/1C, Beranang, 43500	+60123992239
@@ -1340,7 +1340,7 @@ City Car Salon & Wash	50392	31004	404	87	1	55-G, Jalan Semenyih Sentral 1, 43500
 Cradleton Eco Majestic	41898	57931	243	87	1	Jalan Eco Majestic 1/1A, Beranang, 43700	+60128560466
 Cta Racing Motorsport	34298	15951	150	87	1	15, Jalan P2/6, Semenyih, 43500	+60105315318
 DMan Gearbox Specialist	22146	3348	150	87	1	450 Jalan Jasmin 16, Kajang, 43000	+60122975718
-Denso Malaysia SDN BHD	9546	24518	45	87	1	2 Jalan PK 1, Kajang, 43000	+60387328888
+Denso Malaysia SDN BHD	9546	24518	45	0	0	2 Jalan PK 1, Kajang, 43000	+60387328888
 Dot To Dot Digital Image Sdn. Bhd.	33820	16212	222	87	1	5 Jalan P2/6, Semenyih, 43500	+60124949810
 ECO Optical	59966	41861	258	87	1	47 G, Jalan Tps 1/6, Semenyih, 43500	+60189892228
 Eko Cafe	51416	41011	28	87	0	8 Jalan Ecohill 7/2E, Beranang, 43500	+60122771476
@@ -1357,7 +1357,7 @@ KM 168 Car Wash and Polish	17828	6060	404	87	1	1, Jalan Bukit Mewah 67, Kajang, 
 KZ Tomyam Seafood	61229	45819	95	87	1	9g, Jalan 5/10, Semenyih, 43500	+60126866577
 Kak Ngah Selera Kampung	63721	7446	2	87	1	Batu 22¹/2, Jalan Sungai Lalang, Semenyih, 43500	+60193478231
 Kedai Kain Ban Loong	51103	29784	239	87	1	No 9, Jalan Besar, Semenyih, 43500	+60192927683
-Klinik Pergigian Denticare Kajang Prima	27130	5097	35	87	1	15 Jalan KP 3/2, Kajang, 43000	+60105575126
+Klinik Pergigian Denticare Kajang Prima	27130	5097	35	0	0	15 Jalan KP 3/2, Kajang, 43000	+60105575126
 LaksaKing	26880	2927	2	87	1	Jalan 2, Kajang, 43000	+601139561691
 La’ Pelangi Clubhouse Tmn Pelangi Semenyih	64403	34812	98	87	0	Persiaran taman pelangi semenyih, 43500	+60122638122
 Little World Kindergarten	48384	16803	106	87	1	1, Jalan Desa Mewah 3a, Semenyih, 43500	+60387236628
@@ -1446,10 +1446,10 @@ Honda Impian X - Tenaga Motor Semenyih	51046	26341	268	86	1	Jalan Lalang Semenyi
 Impian Elite Homestay	14950	31163	70	86	1	Jalan Vista Emas 3, Kajang, 43000	+60193898170
 K-Roll Autowork	60489	43892	150	86	1	No69, Jalan 5/9, Semenyih, 43500	+60108913134
 KK Super Mart	1251	1977	31	86	1	7, Jalan Kajang Indah, 43000	+60163308943
-Kajang Việt Food & Café 加影越南美食與咖啡館	18904	1237	2	86	1	16 Jalan Bukit Mewah 26, Kajang, 43000	+601155068148
+Kajang Việt Food & Café 加影越南美食與咖啡館	18904	1237	2	86	0	16 Jalan Bukit Mewah 26, Kajang, 43000	+601155068148
 Kanjo-Zoku Autoparts	52764	44080	87	86	1	27 Jalan 2/9B, Semenyih, 43500	+60179397168
 Klinik Kesihatan	47252	26348	34	86	0	43500 Semenyih, Selangor	
-LongChen Toast House Kajang	27250	24682	28	86	1	G-5, HILLPARK RESIDENCE, JALAN 1/2, Semenyih, 43500	+601115051787
+LongChen Toast House Kajang	27250	24682	28	0	0	G-5, HILLPARK RESIDENCE, JALAN 1/2, Semenyih, 43500	+601115051787
 Maqbul Cafe	50613	29493	44	86	1	Jalan Bangi Lama, Semenyih, 43500	
 Moon Touch Car wash	12436	9142	404	86	1	28, Jalan Seksyen 1/18, Kajang, 43000	+60163932540
 Musolla Al Muhibbin	52269	48190	90	86	1	Jln Ecohill 1/2, Setia Ecohill, Semenyih, 43500	+601121642515
@@ -1480,7 +1480,7 @@ SJK Ladang West Country Timur	8100	17126	50	86	1	1, Jalan 5 Seksyen 5, 43650, Ba
 See Ya Kung Semenyih	51939	28507	90	86	0	No 88 (Lot 43, Semenyih, 43500	+60124231099
 Sekolah Memandu Bangi	1490	16615	296	86	1	10A, Jalan 4/12, Bandar Baru Bangi, 43650	+60176915124
 Sevenstar Water Tank Sdn. Bhd	5483	3365	12	86	1	13 Jalan Sepakat Indah 1, Kajang, 43000	+601126611639
-Sg Carbon celop	14438	9084	189	86	1	8 Jalan Seksyen 1/4, Kajang, 43000	+601129353023
+Sg Carbon celop	14438	9084	189	86	0	8 Jalan Seksyen 1/4, Kajang, 43000	+601129353023
 ShellALot Restaurant	43201	64179	95	86	1	Eco Majestic, 56-1, Jln Eco Majestic 10/1B, Beranang, 43500	+60179812673
 Sheng Fei Auto Workshop & car Air cond Bandar Teknologi Kajang	39725	10841	150	86	1	Seksyen 1, 7, Jalan 1/5, Semenyih, 43500	+60126193074
 Shfizi Trading	61104	45903	268	86	1	5G, Jalan 5/10, Semenyih, 43500	+60194517698
@@ -1503,8 +1503,8 @@ YT nails kajang prima	27932	3304	214	86	1	No 15g, Jalan KP 1/1, Kajang, 43000	+6
 Yayasan Food Bank Malaysia	43183	36147	98	86	1	No.16, Jalan Signature Park 1, Semenyih, 43500	+60387246350
 Young Automotive Body & Paint	10734	9721	150	86	1	7, Jalan Seksyen 1/26, Kajang, 43000	+60123518181
 Zus Coffee	57867	45965	28	86	0	Setia Ecohill, C-06-01, Blok C, Pusat Komersial Dataran Ecohill, Jln Ecohill 1/2, Semenyih, 43500	+60128161340
-九五至尊白咖啡美食馆	2599	1586	2	86	1	28 Jalan Pasir Emas 3, Kajang, 43000	+60198636666
-九五至尊白咖啡美食馆	5461	2596	2	86	1	28 Jalan Pasir Emas 3, Kajang, 43000	+60198636666
+九五至尊白咖啡美食馆	2599	1586	2	86	0	28 Jalan Pasir Emas 3, Kajang, 43000	+60198636666
+九五至尊白咖啡美食馆	5461	2596	2	0	0	28 Jalan Pasir Emas 3, Kajang, 43000	+60198636666
 喜乐园	63613	9385	307	86	1	1128, Semenyih	
 士毛月新民众美食中心	47621	26444	292	86	1	322 Jalan 14, Semenyih, 43500	
 熙拉麵 Hee's Ramen	44550	41997	164	86	1	03 Jalan Ecohill 2/1G, Semenyih, 43500	+60167158682
@@ -1529,8 +1529,8 @@ Ban Lee Hin Engineering & Construction Sdn Bhd ( Factory )	34042	39135	631	85	1	
 Bandar Tasik Kesuma,Semenyih	55108	36782	64	85	0	Beranang	
 Bangi Avenue Homestay	14978	63224	70	85	1	No 16, Jalan Bangi Avenue 7/3, Bangi Avenue 3, 43000	+60172331391
 Bangi taekwondo	9136	14543	49	85	1	16 -2, Jalan Reko Sentral 6, Kajang, 43000	+60183239596
-Bbq Chicken @ Setia Ecohill Mall	47263	44431	177	85	1	1 Jalan Ecohill 2/1P, Semenyih, 43500	+60133690323
-Bbq Chicken @ Setia Ecohill Mall	44435	44964	177	85	1	1 Jalan Ecohill 2/1P, Semenyih, 43500	+60133690323
+Bbq Chicken @ Setia Ecohill Mall	47263	44431	177	85	0	1 Jalan Ecohill 2/1P, Semenyih, 43500	+60133690323
+Bbq Chicken @ Setia Ecohill Mall	44435	44964	177	0	0	1 Jalan Ecohill 2/1P, Semenyih, 43500	+60133690323
 Bc Racing Autowork	8891	25568	150	85	1	no 11, Jalan reko mutiara, 1, 2, Kajang, 43650	+60174201561
 Bioptron Center and Poliklinik Penawar	49197	32186	181	85	1	26g Jalan Semenyih Sentral 4, 43500	+601111407484
 C For Cut	8772	14107	110	85	1	12G, Jalan Reko Sentral 8, Kajang, 43000	+60387331871
@@ -1568,7 +1568,7 @@ KL Fresh Meat and Frozen Food (Semenyih Branch)	50972	30061	425	85	1	35, Jalan B
 Kajang 2	10888	18190	77	85	0	Kajang 2, 43000	+60167739613
 Kajang railway station	9642	3098	446	85	0	Kajang	
 Kika Hair Saloon	1445	22269	111	85	1	Jalan 4/5, Bandar Baru Bangi, 43650	+60183850507
-Klinik Pergigian Alan Adlan	1041	28656	576	85	1	3, Jalan 6/7B, Bandar Baru Bangi, 43650	+60389261697
+Klinik Pergigian Alan Adlan	1041	28656	576	0	0	3, Jalan 6/7B, Bandar Baru Bangi, 43650	+60389261697
 Kumon Setia Ecohill Semenyih	44845	41571	287	85	1	2 Jalan Ecohill 2/1A, Semenyih, 43500	+60183692838
 LNL Bicycle	51069	29930	91	85	1	12, Jalan Besar, Semenyih, 43500	+60382107306
 LST Aluminium and Glass	51046	28461	241	85	1	No 63, Jalan Besar, Semenyih, 43500	+60387270212
@@ -1638,8 +1638,8 @@ iTee Design & Print	25651	28492	463	85	1	NO. 11 JALAN HILLPARK 7/2, Semenyih, 43
 东林小筑 Dong Lim Xiao Ju Training	15400	564	257	85	1	Jalan Bukit Mewah 31A, Kajang, 43000	+60387396607
 加影一站式旗舰学院童乐育能	28211	2994	50	85	0	9 Jalan KP 1/3, Kajang, 43000	+60162136668
 少林古方跌打推拿	2337	5282	159	85	1	1, Jalan Kajang Raya 6, 43000	+60133619670
-法華宮 Persatuan Penganut Agama Buddha Fatt Wah	51228	24135	257	85	1	Lot 102 PT 23765, Jalan Sungai Lalang, KG Baru Semenyih, 43000	
-法華宮 Persatuan Penganut Agama Buddha Fatt Wah	57440	13878	257	85	1	Lot 102 PT 23765, Jalan Sungai Lalang, KG Baru Semenyih, 43000	
+法華宮 Persatuan Penganut Agama Buddha Fatt Wah	51228	24135	257	85	0	Lot 102 PT 23765, Jalan Sungai Lalang, KG Baru Semenyih, 43000	
+法華宮 Persatuan Penganut Agama Buddha Fatt Wah	57440	13878	257	0	0	Lot 102 PT 23765, Jalan Sungai Lalang, KG Baru Semenyih, 43000	
 香香卤味XIANG XIANG LU WEI restaurant	49527	32526	44	85	1	61, Jalan Semenyih Sentral 5, 43500	+601170295058
 ATM Maybank and CIMB	10109	16732	237	84	0	Jalan Bandar Baru Bangi, 43000	+3901047014702
 Bandar Tasik Kesuma, Beranang, Selangor	60842	63159	64	84	0	Beranang	
@@ -1656,7 +1656,7 @@ Home Star Kitchen & Furniture	58994	42467	86	84	0	Home Star Kitchen and Furnitur
 Homie PetShop	62168	45017	273	84	1	B-9-G, Jalan 5/11, Semenyih, 43500	+601128735544
 Jas16 Garage	18130	37235	134	84	1	29g, jalan universiti bangi 1, taman universiti bangi, Kajang, 43000	+60133269644
 Jebat Fruits Station	51899	30636	116	84	1	No77, Jalan Semenyih Seremban (Medan Selera Semenyih, Sebelah Petronas Semenyih), 43500	+60147241360
-JnR carwash	18745	64684	274	84	1	Lot1613b,jln batu5,bangi	+60195598142
+JnR carwash	18745	64684	274	0	0	Lot1613b,jln batu5,bangi	+60195598142
 Juliet Fitness Studios	34332	20449	49	84	0	2 Jalan Mega 2, Semenyih, 43500	+601126220374
 Kabo Legasi Oakheart	1746	17505	194	84	1	26A, Jalan 4/12b, Bandar Baru Bangi, 43650	+60133385178
 Kg Sentosa,Semenyih	53242	30338	64	84	0	Semenyih	
@@ -1701,7 +1701,7 @@ YC.Yiin Care Beauty Centre	48611	31662	224	84	1	2 Jalan Ecohill 2/1, Semenyih, 4
 Yun Loong Global Machinery	23028	22995	135	84	0	5 Jalan P6/4, Semenyih, 43500	
 火三代炭烧烧腊	38411	10412	44	84	1	D.E, 68 jalan 1 / 2 seksyen 1 bandar teknologi 43500 kajang, Semenyih	+60126386173
 重天茶餐室	824	2114	2	84	1	Kajang	+60122706539
-APM Daerah Hulu Langat	8942	8129	133	83	1	1 Jalan Reko, Kajang, 43000	+60387379077
+APM Daerah Hulu Langat	8942	8129	133	83	0	1 Jalan Reko, Kajang, 43000	+60387379077
 Alwi's Restaurant - Kajang	8652	14020	2	83	1	18 Jalan Reko Sentral 8, Kajang, 43000	+601168367352
 AnNur Homestay Kajang	26089	10069	70	83	1	Fasa 9, 42A, Jalan Bukit Mewah 9/16, Semenyih, 43000	+60148406038
 Ayam Kampung Hikmah	31653	59324	101	83	1	LOT 670, Lorong Sungai 2, Majlis Perbandaran Kajang, 43500	+60132932358
@@ -1759,7 +1759,7 @@ PrintDojo (Banner Shop)	60301	44158	222	83	1	Business Park, 24-G, Jalan Semenyih
 Pusat Jagaan Beribuan Kasih	6047	7702	98	83	1	No 3, Lot 1547, Jalan Reko, Belakang, Kajang, 43000	+60166020006
 Restoran Sin Tai Mah	47832	30662	11	83	1	Jalan Bangi Lama, Semenyih, 43500	+60192031393
 Rosly Nasi Kukus	58356	47626	2	83	1	Semenyih, 43500	+601112271434
-SK Desa Putra	17811	20823	50	83	1	Jalan Utama, Sungai Merab, Dengkil, 43000	
+SK Desa Putra	17811	20823	50	83	0	Jalan Utama, Sungai Merab, Dengkil, 43000	
 Salani Autowork	45869	27601	189	83	1	NO. 1 JALAN BUNGA RAYA 1 KAMPUNG SENTOSA, SELANGOR, Semenyih, 43500	+60192608131
 Sam Automotive Workshop	30708	52845	189	83	1	491, jalan Bangi, 43500 Semenyih selangor D. E.	+60163089373
 Sathya Sai Baba Centre Of Kajang	426	3484	90	83	1	20 Lorong Kajang Raya 2, 43000	+60102989205
@@ -1853,8 +1853,8 @@ SelviShaa Beauty House	22164	11451	224	82	1	12 Jalan Bukit Mewah 9/10C, Kajang, 
 Setia Ecohill Taipan	50175	48186	45	82	0	1 Jalan Ecohill 1/1B, Semenyih, 43500	
 Shin Hing Trading	38166	17563	338	82	1	Lot 5332, Jalan P2/1, Seksyen 2, KM 29, Semenyih, 43500	+60387231811
 Silver Glow Confectionery Sdn Bhd	35464	14957	124	82	1	SEKSYEN 2, 12 & 14, Jalan P2/3, Semenyih, 43500	+60387242017
-Swe Metal Sdn Bhd	36352	25467	419	82	1	24, jalan p2/3, Bandar teknologi kajang, 43500 semenyih Selangor	+60126868850
-Swe Metal Sdn Bhd	35197	15828	419	82	1	24, jalan p2/3, Bandar teknologi kajang, 43500 semenyih Selangor	+60126868850
+Swe Metal Sdn Bhd	36352	25467	419	82	0	24, jalan p2/3, Bandar teknologi kajang, 43500 semenyih Selangor	+60126868850
+Swe Metal Sdn Bhd	35197	15828	419	0	0	24, jalan p2/3, Bandar teknologi kajang, 43500 semenyih Selangor	+60126868850
 Tadika Iman Minda Cerdas	47883	40622	106	82	1	2, Jalan Tiara South 7, Semenyih, 43500	+60193177064
 Tadika Nasyrah	10376	21126	106	82	1	Lot 7521, Lot 7521, Jln Hentian 4, Bandar Baru Bangi, 43000	+60193044951
 Taman Permai Kajang	20792	372	64	82	0	Kajang	
@@ -1869,7 +1869,7 @@ mr.dy char kuew tiaw	16389	8912	44	82	1	11, Jalan Seksyen 3/2, Kajang, 43000	+60
 亚许辣汤	4425	3098	44	82	0	16 Jalan Sepakat Indah 1, Kajang, 43000	
 仁心中医 -加影	1934	551	281	82	1	222 Jalan Berjaya 2, Kajang, 43000	+60193182123
 创世纪美食坊	45732	21061	2	82	0	Jalan Vista Valley 2, Semenyih, 43500	
-加影公共佛堂	19063	3193	90	82	1	2 Jalan Damai Mewah 1, Kajang, 43000	+60162091310
+加影公共佛堂	19063	3193	90	0	0	2 Jalan Damai Mewah 1, Kajang, 43000	+60162091310
 向阳包伙食 Semenyih & Kajang	24825	65454	11	82	1	Semenyih, 43500	+60102579879
 扬武盟武术教育集团 Yangwumeng Wushu Academy	50290	23271	42	82	1	3 Jalan Semenyih 3, 43500	+60166452599
 鸿湘渝小炒	10376	45	45	0	0	1-2 Jalan Sierra 1, Puchong, 47120	
@@ -1878,7 +1878,7 @@ AKS Autoglass	8431	14594	150	81	1	No. 9-G, Jalan Reko Sentral 1, Reko Sentral, K
 AR Fi Auto Care Sdn Bhd - Kajang	34667	16291	150	81	1	31 Jalan P2/9, Semenyih, 43500	+60124005569
 Agensi Pekerjaan Kejora Pelangi Resources Sdn. Bhd.	9898	22646	45	81	1	5-M, Jalan Hentian 1c, Bandar Baru Bangi, 43000	+60128245655
 Agent Coway Kajang	32119	14442	12	0	0	coway bandar teknologi kajang byfirazakaria @  PT 10207 jalan harmoni 10, Taman Harmoni, 43500 Semenyih, selangor	+601126331138
-Alam Sari Bangi	14108	42801	6	81	0	sari ilmia 2, Bangi, 43000	+60342597653
+Alam Sari Bangi	14108	42801	6	0	0	sari ilmia 2, Bangi, 43000	+60342597653
 AmBank Group	51416	30979	178	81	0	Connaught Market Centre, Lot Atm 3, Jalan Cerdas, Semenyih, 56000	+601300808888
 Balai Polis Pelangi Semenyih	58094	40776	48	81	1	Semenyih	
 Bandar Teknologi Kajang	37534	14537	129	81	1	Semenyih	+60179993764
@@ -1925,7 +1925,7 @@ Pusat Tuisyen IQ Akademik & Tadika Alam Kasih	5268	2447	50	81	1	16 Jalan Impian 
 Qiara Learning Centre	18631	2128	287	81	1	18A, Jalan Bukit Mutiara 1, Kajang, 43000	+60173600749
 RH Beranang Cafe	62054	45613	60	81	0	A-1-G, Jalan 5/9, Semenyih, 43500	+60147986588
 Rasa Sayang Pet Mart Vista Valley	46512	21716	273	81	1	33-G, 33, Jalan Vista Valley 3, Semenyih, 43500	+60382118374
-Redzhuan Bateriku Pitstop Kajang	10342	2150	646	81	1	1 Jalan Jenaris, Kajang, 43000	+60193009517
+Redzhuan Bateriku Pitstop Kajang	10342	2150	646	0	0	1 Jalan Jenaris, Kajang, 43000	+60193009517
 Restaurant Dreamland Claypot	50050	25568	16	81	0	128 Jalan Semenyih, 43500	
 Restoran Four Season	27056	2320	2	81	1	43000 12, 22, Jalan Jasmin 4, Kajang	+601126351825
 Restoran Sea Town Seafood	9381	11027	95	81	1	LOT 893, Jln TB 1/1, Kajang, 43000	+60162926465
@@ -2054,7 +2054,7 @@ Zayne’s Wellness and Spa	44976	64123	23	80	1	Jalan Eco Majestic 9/1A, Beranang
 无国界农友交流区陈義泉 Farmers Without Borders Exchange Zone Chen Yiquan	48230	23614	360	80	1	79 Jalan Kemboja, Semenyih, 43500	+601135459899
 童书世界 Children's Book World	18466	5302	679	80	1	KAJANG ANGLICAN CHURCH, 43000	+60169967994
 6 Jalan Seri Mawar 4	47798	32295	80	79	0	No 6, Jalan Seri Mawar 4, Taman Seri Mawar, Semenyih, 43500	
-APM Daerah Hulu Langat	9221	16358	133	79	1	1 Jalan Reko, Kajang, 43000	+60387379077
+APM Daerah Hulu Langat	9221	16358	133	0	0	1 Jalan Reko, Kajang, 43000	+60387379077
 Alpha Fitness Semenyih	50522	29395	49	79	1	1-1, Jln Sekolah, Semenyih, 43500	+60166399967
 Amgeneral Insurance Company	34019	6211	270	79	1	33, Kajang Dispersal Link Expy, Semenyih, 43500	+60387379236
 Armstrong Tipper	60700	1192	853	79	1	Lot 18342, Jalan Sungai Lalang, 43500, Semenyih	
@@ -2083,7 +2083,7 @@ Jaya Grocer	42951	15356	13	79	0	Eco Majestic, 1 Lingkaran Eco Majestic, Semenyih
 JemariMas Beautician	64273	52889	23	79	1	23-1, Jalan Tps 2/1, Beranang, 43500	+60177777912
 KK Super Mart	2042	11391	31	79	1	2-G, Jalan 7/1G-1, Bandar Baru Bangi, 43650	+60162281822
 Kabin & Container -Smart Tiny House Sdn Bhd	51984	29108	45	79	1	45 Jalan Semenyih, 43500	+601111405255
-Kabin & Container -Smart Tiny House Sdn Bhd	13715	7098	45	79	1	45 Jalan Semenyih, 43500	+601111405255
+Kabin & Container -Smart Tiny House Sdn Bhd	13715	7098	45	0	0	45 Jalan Semenyih, 43500	+601111405255
 Kar Wei Car Centre	45152	17911	150	79	1	10-G, Jalan Kiara 2, Semenyih, 43500	+601113320183
 Klinik Pergigian Bandar	51006	30352	35	79	1	No. 22A, Jalan Besar, Semenyih, 43500	+60123051304
 Klinik Utama 24 Jam Alam Sari	19643	47589	188	79	1	1 Jalan Sari Ilmu 1/1, Semenyih, 43000	+60172662384
@@ -2142,7 +2142,7 @@ Zey Bikers	39009	11374	134	79	1	no.23 jalan 1/7,seksyen 1,bandar teknologi kajan
 Agape Community Centre	65188	30628	676	78	1	27, Jalan TTS 2/1, Semenyih, 43500	+60122321195
 Arysha's Homestay	52383	48977	70	78	1	Jln Ecohill 1/2, Semenyih, 43500	+60193832120
 Bandar Baru Bangi	1262	21158	64	78	0	Seksyen 4, Bandar Baru Bangi, 43650	+601133122533
-Bandar Tasik Kesuma Fasa 7	63607	59917	64	78	0	31 Jalan Kesuma 1/10, Beranang, 43700	+60133859090
+Bandar Tasik Kesuma Fasa 7	63607	59917	64	0	0	31 Jalan Kesuma 1/10, Beranang, 43700	+60133859090
 Beylla Medispa Semenyih	44862	41586	23	78	1	2 Jalan Ecohill 2/1A, Semenyih, 43500	+60162654936
 Bilik Majlis	1991	43391	56	78	1	Universiti Kebangsaan, Bangi, 43600	
 Bright Kidz Child Care Centre	13436	30202	106	78	1	18, Taman, Jalan Vista Emas 4a, Kajang, 43000	+60123373954
@@ -2613,7 +2613,7 @@ SOFA REKA (Sofa Manufacturer)	39657	40306	86	77	1	LOT 807, Jln Bangi Lama, Semen
 SOFT TOUCH LAUNDRY Formerly known as Aimiey Laundry	54306	63366	115	77	0	J-G-05, Block J, Semeyih, 43500	+60122869882
 STYLZ THE SALON	29041	2820	111	77	0	13G, Jalan KP 1/2 Taman Kajang Prima, 43000	+60387367766
 Saemidori Bangi	2975	34832	28	77	0	A-G-1, Jalan BG 3B/2, Seksyen 15, Bandar Baru Bangi, 43650	
-Sakae Sushi	2457	8830	175	77	0	LG 54 & 56, Putrajaya, 62500	+60383280239
+Sakae Sushi	2457	8830	175	0	0	LG 54 & 56, Putrajaya, 62500	+60383280239
 Salam Noodles	13499	45108	11	77	0	20 Jalan Sari Niaga, Kajang, 43000	
 Salon Muslimah Kajang Utama Fynna Hair Styling & House of Beauty	13357	11175	111	77	1	17 Jalan Seksyen 2/3, Kajang, 43000	+60126931361
 Sawadee Thai Food Paradise	43639	65380	2	77	0	No. 29-1, Jalan Eco Majestic 10/1C, Eco Majestic, Semeyih, 43500	
@@ -2776,13 +2776,13 @@ Darrainz Cakes	1746	17259	68	76	1	18, Jalan 4/12b, Bandar Baru Bangi, 43650	+601
 Doktor Gadget Semenyih - Laptop & iPhone Repair Specialist	58698	41024	380	76	1	26, Jalan Tps 1/2, Semenyih, 43500	+601156694469
 EA Stationery and Souvenir	27824	2916	194	76	1	7, Jalan KP 1/1, Kajang, 43000	+60162199552
 Eco Majestic Semenyih	45409	54941	1	76	0	Ecoworld Gallery ECO Majestic, 1 Lingkaran ECO Majestic, Beranang, 43500	
-Eco Majestic Semenyih	44550	63993	1	76	1	EcoWorld Gallery At Eco Majestic, 1, Lingkaran Eco Majestic, Eco Majestic, Malaysia, Semenyih, Selangor, Beranang	
+Eco Majestic Semenyih	44550	63993	1	76	0	EcoWorld Gallery At Eco Majestic, 1, Lingkaran Eco Majestic, Eco Majestic, Malaysia, Semenyih, Selangor, Beranang	
 Empire Auto Car Care-Bmw Mercedes Audi Volkswagen Specialist	60586	42161	150	76	1	70 Jalan TPS 1/7, Semenyih, 43500	+60182218830
 Estetika Medispa	1837	9070	224	76	1	6 Jalan Kajang Mewah 8, Bandar Baru Bangi, 43000	+60194702016
 Everise Veterinary Clinic	29121	3611	282	76	1	21, Jalan KP 1/4, Kajang, 43000	+60387330878
 Flat Blok RPS	15820	4219	64	76	0	Apartment Taman Bukit Permai, Kajang, 43000	
 Gk Alloy Parts	284	6501	383	0	0	16 Jalan Semarak 2, Tupai, 34000	+6074169008
-Goldreign Plastics Sdn Bhd	60336	60795	244	76	1	2 Jalan Kesuma 4C/2, Beranang, 43700	+60387233800
+Goldreign Plastics Sdn Bhd	60336	60795	244	76	0	2 Jalan Kesuma 4C/2, Beranang, 43700	+60387233800
 IDEAL Fresh Flower and Gift Shop	1240	1187	73	76	1	Pangsapuri Murah Kajang Indah Block C, cg 6, 43000	+60187934885
 IS Rest Studio	1558	1962	363	76	1	2-1, Jalan Kajang Indah, 43000	+60126781711
 JAIpro Barberesso	15781	13228	6	76	0	21 Jalan Seksyen 3/18, Kajang, 43000	+60197306295
@@ -2793,7 +2793,7 @@ Karisma & Harmoni Apartment Eco Majestic	51569	62956	243	76	0	5 Jalan ECO Majest
 Kim Foong Hardware	43736	16752	71	76	1	Lot 1535, Jalan Semenyih, 43500	+60122277294
 Klinik 1Malaysia Taman Tenaga	9369	21765	34	76	0	Taman Tenaga, Bandar Baru Bangi, 43000	
 Klinik Desa Rinching Hilir	26025	63994	34	76	0		+60390216643
-Klinik Medicenna	5028	2566	88	76	1	1 Jalan Sepakat Indah 7, Kajang, 43000	+60176024973
+Klinik Medicenna	5028	2566	88	76	0	1 Jalan Sepakat Indah 7, Kajang, 43000	+60176024973
 Kompleks Penghulu Mukim Semenyih	51586	27690	98	76	1	Semenyih	
 Koppi and Kek Cafe	58919	40931	10	76	1	38, Jalan Tps 1/2, Semenyih, 43500	+601156897589
 LC Maize Manufacturing	34594	23245	124	76	1	12, Jln Mega B, Semenyih, 43500	+60387276646
@@ -2840,13 +2840,13 @@ Twins Sport Badminton Centre Kajang @ Kajang Prima	27449	2069	277	76	1	Jalan Jas
 Universiti Kuala Lumpur (UNIKL)	10911	6896	307	76	1	Kajang	
 Warung Nasi Lemak Kak Long	5307	63812	2	76	0	25176, Jalan Aman 1, Kampung Aman Bangi, 43000	
 食家庄xo鱼头米粉	32625	14192	11	76	1	46 Jalan 3/9, Semenyih, 43500	+60126669937
-ABMC motor work	33081	15229	150	75	1	3 Jalan 3/9, Semenyih, 43500	+60163117730
-ABMC motor work	38838	12465	150	75	1	3 Jalan 3/9, Semenyih, 43500	+60163117730
+ABMC motor work	33081	15229	150	75	0	3 Jalan 3/9, Semenyih, 43500	+60163117730
+ABMC motor work	38838	12465	150	0	0	3 Jalan 3/9, Semenyih, 43500	+60163117730
 Acxus Malaysia	34332	20449	420	75	0	2 Jalan Mega 2, Semenyih, 43500	+60387276699
 AlatDapur Perniagaan W.Jaya	59022	45211	604	75	1	52-1,52-2,52-3,52A-1,52A-2,52A-3,56-1,56-2,56-3 & 56, 4, Jln Ecohill 1, Semenyih, 43500	+60129387585
 AsianMac	65291	10045	72	75	1	14, Jalan Sri Haneco 1/4, Semenyih, 43500	+60387278868
 Autotriz Kajang	34070	6307	274	75	1	29 Jalan Ria 1, Kajang, 43000	+60102197899
-Beelicious Cafe	51108	30764	28	75	1	Lot 75 Batu 1 Jalan Bangi Lama, Semenyih, 43500	+601161323486
+Beelicious Cafe	51108	30764	28	75	0	Lot 75 Batu 1 Jalan Bangi Lama, Semenyih, 43500	+601161323486
 CatLoves Petshop	35009	9577	273	75	1	13 Jalan Anggerik Perdana 2, Semenyih, 43500	+60182875106
 DNOOR Station	54209	33450	41	75	1	GM 192 Lot 979, Mukim Semenyih, 43500	+60387234859
 Dewan Anuwar Mahmud	3218	47136	72	75	1	Bangi, 43600	
@@ -2866,7 +2866,7 @@ June 21 Hair Studio	28245	3122	111	75	1	No 13, Jalan KP 1/3, Kajang, 43000	+6014
 KJR Autospa Detailing & Coating	45749	22090	404	75	1	East, 10-G, Jalan Kajang East avenue Kajang, Semenyih, 43500	+60176990071
 KK Super Mart	4192	2759	31	75	1	S- GF, 10, Jalan Sepakat Indah 1, Kajang, 43000	+60102905308
 Kampung Baru Semenyih Da Jia Hao Kopitiam 大家好茶室	50653	27094	64	75	0	246a Jalan 8, Semenyih, 43500	+60162743316
-Karisma & Harmoni Apartment Eco Majestic	49157	55951	243	75	1	5 Jalan ECO Majestic 2/3A, Beranang, 43500	+60102632323
+Karisma & Harmoni Apartment Eco Majestic	49157	55951	243	0	0	5 Jalan ECO Majestic 2/3A, Beranang, 43500	+60102632323
 Kedai Basikal Semenyih • Legend Hong Trading	65444	60057	91	75	1	11, Jalan Kesuma 3/2, Beranang, 43700	+60122369889
 Kedai Tayar Lori Semenyih • SP Muni Enterprise	61508	45555	104	75	1	No. 25G, Jalan 5/10, Semenyih, 43500	+60193432743
 KinderKeeds	51922	43759	84	75	1	45 Jalan 2/4, Semenyih, 43500	+60182151387
@@ -2917,7 +2917,7 @@ iQstudio Malaysia	34269	26354	424	75	1	G-03, GF, OFFICE BUILDING, SURIA MEWAH RE
 restoran kum tee	8715	9401	2	75	0	171-179, Taman Seri Langat, Kajang, 43000	
 加影福同兴殡葬服务 士毛月福同兴殡葬服务 Kajang Funeral Undertakers	14005	13527	483	75	1	Lot 2149, Jalan Langat 6, Taman Sri Langat, Kajang, 43000	+60123721873
 壹豐香烛神料店	38894	10100	90	75	0	No.89, Jalan 1/3, Seksyen 1, Bandar Teknologi kajang, Semenyih, 43500	
-好好食杂饭.Delicious Mix Rice	1490	2397	2	75	1	Lot 12735, Jalan Bunga Raya, Taman Setia, 43000 Kajang, Selangor	+60173757311
+好好食杂饭.Delicious Mix Rice	1490	2397	2	0	0	Lot 12735, Jalan Bunga Raya, Taman Setia, 43000 Kajang, Selangor	+60173757311
 等茶人 Deng Cha Ren	28239	3463	242	75	1	19, Jalan KP 1/3, Kajang, 43000	+601169421148
 AIC System Sdn Bhd	39054	11410	262	74	1	Seksyen 1 No 19, Jalan 1/7, Semenyih, 43500	+60173398065
 AR Raudhah Optometry Semenyih	63607	42034	327	74	0	26 Jalan 5/27, Semenyih, 43500	
@@ -2928,7 +2928,7 @@ BUkit Mewah Kajang	23933	11864	64	74	0	Semenyih
 Bandar Rinching, Sek 5	62475	43498	64	74	0	Jalan 5/36, Semenyih	
 Bandar Teknologi Gospel Centre	32653	14879	145	74	0	30 Jalan 3/8, Semenyih, 43500	
 Bandar Teknologi,Semenyih,Kajang	32728	25286	64	74	0	Bandar Teknologi Kajang Semenyih, 43500	+601123180544
-Bandar Teknologi,Semenyih,Kajang	31379	18032	64	74	0	Bandar Teknologi Kajang Semenyih, 43500	+601123180544
+Bandar Teknologi,Semenyih,Kajang	31379	18032	64	0	0	Bandar Teknologi Kajang Semenyih, 43500	+601123180544
 Bangunan Kimia, Fakulti Sains dan Teknologi, Universiti Kebangsaan Malaysia	2815	47555	56	74	0	Universiti Kebangsaan, Bangi, 43600	
 Berkat Madinah Kajang	2668	2497	13	74	1	822, Jalan Pasir Emas, Kajang, 43000	+601111119912
 Biolyn Health Risk Management	33911	36997	304	74	1	2, Jalan Semtec 2, Semenyih, 43500	+60387278166
@@ -2948,7 +2948,7 @@ Hair Porter	5318	2432	224	74	1	3 Jalan Pasir Emas 4, Kajang, 43000	+60387419698
 Hanizah Optometry • Semenyih	59204	42795	327	74	1	10, Jalan Tps 1/4, Semenyih, 43500	+60163640494
 Hashtag Trading	597	2208	105	74	1	14 Jalan Berjaya 7, Kajang, 43000	+60143573636
 Health Lane Family Pharmacy Kajang Indah Sg Chua	1501	3044	6	74	0	No 2, Ground Floor, Jalan Kajang Indah, Taman Kajang Indah, 43000	+601110913982
-Homestay MAMA Bangi	950	18507	1	74	0	9 Jalan 7/5C, Bandar Baru Bangi, 43650	
+Homestay MAMA Bangi	950	18507	1	0	0	9 Jalan 7/5C, Bandar Baru Bangi, 43650	
 Hwa Hee	18778	3823	2	74	0	2, Jalan Bukit Mewah 41, Kajang, 43000	
 Ibnu khaldun	49692	12609	314	74	1	12 Jalan Sunway 3/2A, Semenyih, 43500	+60197190641
 International Relations Centre	1968	43143	56	74	1	Level 2, Chancellory Building UKM, Bangi, 43600	+60389214797
@@ -2959,13 +2959,13 @@ Kedai Motor Kapcai Kajang	1621	2016	268	74	1	11 Jalan Kajang Indah 1, 43000	+601
 Kedai Roti Aki	8613	29784	68	74	0	PT 38979 A, Jalan Kelisa 1, Taman Kelisa Ria, Kajang	
 Kelab Pengajian Dakwah dan Kepimpinan UKM - JAKMA	18124	37023	56	74	0	Aras 4,Fakulti Pengajian Islam,universiti kebangsaan malaysia, Bangi, 43600	
 Khp Roofing M Sdn Bhd	27084	20218	419	74	1	10 Jalan P2/11, Semenyih, 43500	+60387249855
-Klinik Medicenna	4102	8551	88	74	1	1 Jalan Sepakat Indah 7, Kajang, 43000	+60176024973
+Klinik Medicenna	4102	8551	88	0	0	1 Jalan Sepakat Indah 7, Kajang, 43000	+60176024973
 Kolam Udang Galah dan Harimau KMAMS	44578	20189	299	74	0	Lot 1994 no.4128 jalan semenyih, Batu 19,43500 Semenyih, Selangor Darul Ehsan	+601123739377
 Little Caliphs Playschool Bandar Teknologi Kajang	39355	9683	287	74	1	112-1, Jalan 1/5, Semenyih, 43500	+60124210085
 Living Word Tabernacle Kajang	11149	7136	90	74	1	19 Jalan TKS 1, Kajang, 43000	+60163375989
 MatAdam Char Kuey Teow	18625	64606	2	74	0	777, 31, Majlis Perbandaran Kajang, 43000	+60193912608
-Maxoil Semenyih	61928	45439	150	74	1	23 Jalan Semenyih, Beranang, 43700	+601111427690
-Maxoil Semenyih	63493	52621	150	74	1	23 Jalan Semenyih, Beranang, 43700	+601111427690
+Maxoil Semenyih	61928	45439	150	74	0	23 Jalan Semenyih, Beranang, 43700	+601111427690
+Maxoil Semenyih	63493	52621	150	0	0	23 Jalan Semenyih, Beranang, 43700	+601111427690
 Murugayah Metals SDN BHD	62811	47832	715	74	1	LOT 416 JALAN SG LALANG 22 3/4, Semenyih, 43500	+60128463599
 Musang Heights Organic Farm	39372	36203	304	74	0	No.5, Lekas 6, Kawasan Perindustrian, Sungai Purun, Semenyih, 43500	+60122922257
 Pelamin Semenyih D'Kayangan Bridal House	48839	28372	302	74	1	JK 58, 1, Jalan Sungai Lalang, Semenyih, 43500	+60172003505
@@ -2992,7 +2992,7 @@ Taman Bukit Semenyih	40357	27306	64	74	0	18 Jalan Bukit Semenyih 3, 43500	+60122
 Taman Kajang Mewah	1569	9003	243	74	0	17-26 Jalan Kajang Mewah 9, Taman Kajang Mewah, Bandar Baru Bangi, 43000	
 Taman Kajang Prima	27568	6532	64	74	0	6 Jalan KP 2/10, Kajang, 43000	
 Taman Sri Melor	4983	12219	64	74	0	Kajang	+60123372684
-Taska Ali Imran	3009	18567	84	74	1	B-01-02 Savanna Lifestyle Retail, Jalan BBL 2 Bandar Baru Lembah Selatan, Dengkil, 43800	+60122035440
+Taska Ali Imran	3009	18567	84	0	0	B-01-02 Savanna Lifestyle Retail, Jalan BBL 2 Bandar Baru Lembah Selatan, Dengkil, 43800	+60122035440
 Vira Klid	11207	64470	808	74	1	Jalan Bangi Avenue 1/8, 43650	+60132771165
 WSS Auto Accessories and Tyre	49914	31680	150	74	1	No 25-27-29-32, Jalan Semenyih Sentral, 43500	+60387271182
 Warong cheff bella	52969	30840	2	74	1	warong chef bella, 85 kedai makanan, Semenyih, 43500	+60172528004
@@ -3027,8 +3027,8 @@ Hin Group	39361	10533	227	73	1	33, Jalan 1/5, Seksyen 1, Semenyih, 43500	+601621
 Holistic Health Care Semenyih	48605	32384	281	73	1	1f Jalan Semenyih Sentral 3, 43500	+60133377634
 House of Talent	7270	25124	287	73	1	2, 1/6A, Jalan Reko Mutiara, Bandar Baru Bangi, 43000	+601119918292
 Indah Water Konsortium Sdn Bhd - RSTP Kajang Utama HLT010	10472	13163	12	73	1	Lorong Aman 2B, Kajang, 43000	
-Janariah Zuraini & Co	7623	7957	593	73	1	20 Jalan Reko, Kajang, 43000	+60193987300
-Janariah Zuraini & Co	9489	3387	593	73	1	20 Jalan Reko, Kajang, 43000	+60193987300
+Janariah Zuraini & Co	7623	7957	593	73	0	20 Jalan Reko, Kajang, 43000	+60193987300
+Janariah Zuraini & Co	9489	3387	593	0	0	20 Jalan Reko, Kajang, 43000	+60193987300
 KATTA KAYU	56621	42604	856	73	0	1 Jalan Sungai Tekali, Hulu Langat, 43100	+60125368323
 KCH Florist	27908	2898	73	73	0	8, Jalan KP 1/1, Kajang, 43000	+60123802733
 Kajang High School	43395	16875	102	73	0	jln semenyeh, Semenyih, 43000	
@@ -3044,7 +3044,7 @@ LIT Fitness Studio Eco Majestic	46398	56503	49	73	0	42A Jalan ECO Majestic 2/1B,
 M&N Furniture Trading	46085	15303	86	73	1	Lot 5317, Kajang, Semenyih, 43500	+60387243828
 Malaysia Kajang	1768	1452	80	73	1	Jalan Berjaya 1, Kajang	+60186525050
 Masjid Al-Muhajirin Taman Kajang Utama	16378	13396	346	73	0	Taman Kajang Utama	
-Muazzin AV - PA System Masjid	19068	3148	36	73	1	25 Jalan Bukit Mewah 42, Kajang, 43000	+60194988578
+Muazzin AV - PA System Masjid	19068	3148	36	0	0	25 Jalan Bukit Mewah 42, Kajang, 43000	+60194988578
 My Event Space	43201	64430	302	73	1	2-1, Eco Majestic, Jalan Eco Majestic 10/1D, Beranang, 43500	+60123447663
 My Sixfive Sdn Bhd - Kilang Kabinet Berkualiti Bumiputera	11724	9143	86	73	1	50 Jalan Seksyen 1/21, Kajang, 43000	+60192588545
 NCC Solutions	61275	47273	714	73	1	1 Jalan 6/6A, Semenyih, 43500	+60125069281
@@ -3081,7 +3081,7 @@ Taman Tasik Bangi 3	727	37225	64	73	0	Seksyen 3, Bandar Baru Bangi, 43650
 Tanah Perkuburan Gereja Katolik Holy Family	10548	5241	145	73	1	Kajang	+60387331154
 Tangkas Auto Garage	8533	28880	45	73	1	Jln Kelisa 1, Kajang, 43000	+60176084722
 Technology PP Industries Sdn. Bhd.	64062	65157	632	73	1	9 Jalan Perusahaan 2, Beranang, 43700	+60387668823
-Ti Marina Event Hall	37956	11295	127	73	1	NO 28, JALAN 1/3, VILLA HEIGHTS, JALAN SEMENYIH, Kajang, 43000	+60387233011
+Ti Marina Event Hall	37956	11295	127	73	0	NO 28, JALAN 1/3, VILLA HEIGHTS, JALAN SEMENYIH, Kajang, 43000	+60387233011
 Tok Walid	11087	21230	74	73	0	Jalan P6/1, Berdekatan Traffic Light Tropicana Kajang2, 43000	+60192321445
 Uplift Yoga Place	48446	17225	411	73	1	1st Floor, 2A-1, Jalan Desa Mewah 9, Semenyih, 43500	+60122883285
 Velvet Co	59898	42787	25	73	1	35, Jln Tps 1/5, Semenyih, 43500	+60123374868
@@ -3106,7 +3106,7 @@ Burgerlora	45	17947	203	72	0	12a Jalan 4/4, Bandar Baru Bangi, 43650	+6011112931
 Cobalt Republic E-Sports Arena	61235	39085	28	72	1	16 Jalan TPS 2/2, Semenyih, 43500	+60176725580
 Creative Home Solutions	34975	15335	124	72	1	12, Jalan P2/4, Semenyih, 43500	+601137882021
 DHIA SCARF	48252	13624	135	72	0	DHIA SCARF LOT 3 B BAZAR MARA SEMENYIH, 43500	+60182936239
-Dobi Ena Kajang Sentral	35470	9090	45	72	1	G-13A Kompleks Sentral point Jalan TKS , Taman Kajang Sentral, 43000	+60132877689
+Dobi Ena Kajang Sentral	35470	9090	45	0	0	G-13A Kompleks Sentral point Jalan TKS , Taman Kajang Sentral, 43000	+60132877689
 Eight Six Network	50141	32245	259	72	1	No. 29-G, Jalan Semenyih Sentral 8, 43500	+601169928626
 Extechpro Sdn Bhd	8840	15084	474	72	1	19-1,4,Selangor, Jalan Reko Sentral, Kajang, 43000	+60387346981
 Farmers Green House	3401	4338	116	72	1	PT 77189-G, Jalan Berjaya 10, Taman Berjaya, Kajang, 43000	+60387354529
@@ -3147,7 +3147,7 @@ Pasar Sungai Chua (Majlis Perbandaran Kajang)	8772	516	133	72	1	Kajang
 Pelangi Semenyih	58117	41277	72	72	1	Persiaran Taman Pelangi Semenyih & 1 & Jalan Seksyen 1, Bandar Rinching, 43500	+60172185368
 Periwinkle Preschool Sg Long	12640	4851	50	72	1	1 Jalan Baru 1, Kajang, 43000	+60162290238
 Pesona D' Anggun	55381	42557	239	72	1	11A, Jalan 1/1, Semenyih, 43500	+60129047427
-Pramugari HONDA	42473	37690	61	72	0	15 Jalan Autoville 2, Cyberjaya, 63000	+60136748821
+Pramugari HONDA	42473	37690	61	0	0	15 Jalan Autoville 2, Cyberjaya, 63000	+60136748821
 Pro Media Enterprise (Signboard Printing Klang Valley & KL)	65188	30578	222	72	1	25, Jalan TTS 2/1, Semenyih, 43500	+60183971151
 Production Maghfirah Pustaka Sdn Bhd	29496	20213	424	72	1	16 Jalan P4/8A, Semenyih, 43500	+60387242215
 Pusat Pendidikan Dar Al Musthofa Kajang	50699	24339	50	72	1	Batu 13, Jalan cheras , kampung sungai balak, Semenyih, 43000	+60197275667
@@ -3225,7 +3225,7 @@ Matdan Absorber & Adjustable Services	10381	8129	150	71	1	15 Jalan Seksyen 1/23,
 MemBawang	3732	12976	203	71	0	7 Jalan 7/5, Bandar Baru Bangi, 43650	
 Mewah Caterers	21094	4672	852	71	1	96, Jalan Bukit Mewah 46, Kajang, 43000	+60162937312
 Mr. Paint Shop	51530	30861	560	71	1	8, Jalan Pasar Baru, Semenyih, 43500	+60102799282
-NASI KUKUS Majestic RM5	49527	56130	44	71	1	17 Jalan ECO Majestic 2/3A, Beranang, 43500	+601135872782
+NASI KUKUS Majestic RM5	49527	56130	44	0	0	17 Jalan ECO Majestic 2/3A, Beranang, 43500	+601135872782
 NASI KUKUS Majestic RM5	54403	63204	44	71	0	17 Jalan ECO Majestic 2/3A, Beranang, 43500	+601135872782
 Nasi Arab Ali Habi Eco Majestic Semenyih	54920	43774	75	71	0	65 Jalan 1/1A, Semenyih, 43500	
 Omega Value Sdn. Bhd.	15974	8503	419	71	1	17 Jalan Seksyen 3/15, Kajang, 43000	+60387394948
@@ -3237,8 +3237,8 @@ Pangsapuri Melor	6558	23928	80	71	0	1, Jalan 5, Taman Desa Jaya, 52100 Kuala Lum
 Piing Onn Trading	37643	10449	31	71	1	37, Jalan Seri Baiduri 1, Semenyih, 43500	+60123505777
 Post Office	38388	9358	82	71	0	Jalan Baiduri 2, Bandar Teknologi Kajang, Semenyih, 43500	
 Prima Vision Optical Taman Pelangi Semenyih	60069	41973	258	71	1	53 G, Jalan Tps 1/6, Semenyih, 43500	+601156998369
-Pusat Aksesori & Hawa Dingin Kereta C.S. Low	9079	5930	150	71	1	69 Jalan Sri Reko, Kajang, 43000	+60387375105
-Pusat Dialisis	24490	228	188	71	0	7 Jalan Damai Mewah 1, Kajang, 43000	
+Pusat Aksesori & Hawa Dingin Kereta C.S. Low	9079	5930	150	0	0	69 Jalan Sri Reko, Kajang, 43000	+60387375105
+Pusat Dialisis	24490	228	188	0	0	7 Jalan Damai Mewah 1, Kajang, 43000	
 Pusat Terapi Bekam Yeops Bersaudara	9608	33561	281	71	1	7-01 , Jalan Tropika 1a, Kajang, 43000	+60389208134
 Radwrkz	60905	44353	274	71	1	No. 45-G, Jalan 5/9, Bandar Rinching, Seksyen 5, Semenyih, 43500	+601157644329
 Restoran Semenyih Corner	51848	30540	2	71	1	1, Jalan Pasar Baru 3, Semenyih, 43500	+60382108046
@@ -3296,7 +3296,7 @@ Agape Community Centre	49470	31957	145	70	1	19g Jalan Semenyih Sentral 4, 43500	
 Ah Pek	43929	58019	232	70	0	Block Jalan Eco Majestic 10/1,Eco Majestic, 43500, Selangor, Beranang	
 Arulmigu SivaSubramaniyar Thirukovil	52036	29604	264	70	1	Jalan Bangi, Semenyih, 43500	+60143336770
 Ayam Golek Renjer Berapi	9204	34223	152	70	1	NO 1-1, BUSINESS CENTRE, Kajang, 43000	+60193448425
-Beelicious Cafe	65291	2596	28	70	1	Lot 75 Batu 1 Jalan Bangi Lama, Semenyih, 43500	+601161323486
+Beelicious Cafe	65291	2596	28	0	0	Lot 75 Batu 1 Jalan Bangi Lama, Semenyih, 43500	+601161323486
 BioPearl Seksyen 4 Tambahan, Bangi - Beauty & Wellness Centre	1735	16916	23	70	0	2A, Jalan 4/12, Bandar Baru Bangi, 43650	+60122339700
 Charm Lashes & Beauty Centre	27977	3447	23	70	0	19 Jalan KP 1/1, Kajang, 43000	+601116659575
 City Printer	49129	31948	222	70	1	19, Jalan Semenyih Sentral 4, 43500	+60166424620
@@ -3306,8 +3306,8 @@ Continental kedai tayar dan servis kereta	50045	24827	61	70	0	Jalan semenyih lam
 Danau Golf UKM	7486	38466	14	70	1	8, Persiaran Bandar, Kajang, 43600	+60389251010
 Desa Mewah, Semenyih	59624	23711	64	70	0	Semenyih	
 Dobi Express PLT	62315	38328	100	70	1	2A Jalan TPS 2/2, Semenyih, 43500	+60122739822
-Dumont Auto Sdn Bhd - Nissan Service Dealer	64227	52796	61	70	1	32g Jalan TPS 2/2, Beranang, 43700	+60382721368
-Dumont Auto Sdn Bhd - Nissan Service Dealer	61422	39503	61	70	1	32g Jalan TPS 2/2, Beranang, 43700	+60382721368
+Dumont Auto Sdn Bhd - Nissan Service Dealer	64227	52796	61	70	0	32g Jalan TPS 2/2, Beranang, 43700	+60382721368
+Dumont Auto Sdn Bhd - Nissan Service Dealer	61422	39503	61	0	0	32g Jalan TPS 2/2, Beranang, 43700	+60382721368
 Elrah Exclusive KL Selangor	15206	6508	323	70	1	47g Jalan TKS 4, Kajang, 43000	+60123960183
 FNA pemborongfooddrinktoysbirthdaypartyheliumgasballon	60455	41788	205	70	1	52 Jalan TPS 1/7, Semenyih, 43500	+60123056736
 FRD Ministry of Wheels	8823	21848	104	70	1	jalan tenaga 20 taman tenaga, Kajang, 43000	+60173163441
@@ -3331,8 +3331,8 @@ Kolam Pancing Udang Galah Bronox	43468	31514	109	70	1	19 Jalan Semenyih Jaya 5, 
 Kompleks Skuasy UKM	7389	40861	728	70	0	43600, Kompleks Squasy, Bangi	+60389215306
 LG Subscribe Beranang	53743	42294	12	70	1	Jalan Semenyih, Kampung Rinching Tengah, 43700 Beranang, Selangor	+601155537782
 Life Tree Hyrogen & Health Food 生命树	45881	22143	517	70	1	East, No 8-G & 8-1, Jalan Kajang East Avenue Kajang, Semenyih, 43500	+60163606639
-Mai Mai Cafe 海南麦麦 Diamond City,Semenyih	61599	23024	28	70	1	No. 18, Lebuh Diamond,Diamond Residence, Selangor, Semenyih, 43500	+60166589101
-Mai Mai Cafe 海南麦麦 Diamond City,Semenyih	50437	26929	28	70	0	No. 18, Lebuh Diamond,Diamond Residence, Selangor, Semenyih, 43500	+60166589101
+Mai Mai Cafe 海南麦麦 Diamond City,Semenyih	61599	23024	28	70	0	No. 18, Lebuh Diamond,Diamond Residence, Selangor, Semenyih, 43500	+60166589101
+Mai Mai Cafe 海南麦麦 Diamond City,Semenyih	50437	26929	28	0	0	No. 18, Lebuh Diamond,Diamond Residence, Selangor, Semenyih, 43500	+60166589101
 Master Photostat Centre	2735	16723	245	70	0	Seksyen 4 Tambahan, Bandar Baru Bangi	
 Muhammad Jasni	56047	45110	268	70	1	1 Jalan 1/6, Semenyih, 43500	+60143662695
 Musolla Al Adliyyah	15541	61162	232	70	1	Residensi Adelia, Persiaran Bangi Avenue 2, 43000	+601110928481
@@ -3375,7 +3375,7 @@ Tanah Perkuburan Islam Sungai Tangkas	6115	29742	307	70	1	43000, B17, Bandar Bar
 Taska Al Baghdadi	65160	52805	106	70	1	No 10, 1, Jalan TPS 2/2A, Beranang, 43500	+60125642564
 Tennis Courts Universiti Kebangsaan Malaysia	1575	39908	56	70	1	UKM, Bangi	
 The Coffee Lab @MKH Boulevard 2	10211	535	2	70	1	2-2, MKH Boulevard 2 Kajang, Jalan Bukit, 43000	+601162283996
-Ti Marina Event Hall	30645	2624	127	70	1	NO 28, JALAN 1/3, VILLA HEIGHTS, JALAN SEMENYIH, Kajang, 43000	+60387233011
+Ti Marina Event Hall	30645	2624	127	0	0	NO 28, JALAN 1/3, VILLA HEIGHTS, JALAN SEMENYIH, Kajang, 43000	+60387233011
 Tmn West Country Bangi	6735	17264	64	70	0	Bandar Baru Bangi	
 Tri Pacific Engineering	22841	22908	865	70	1	No. 5, Jalan P6/4, Seksyen 6, Semenyih, 43500	+60387232066
 UKM Pakarunding Sdn. Bhd.	6980	41411	45	70	0	Level 3, Universiti Kebangsaan Malaysia, Bangunan Wawasan, Bangi, 43600	+60389213142
@@ -3387,7 +3387,7 @@ Winson Aquarium & Pets Shop	28939	3340	390	70	1	13A, Jalan KP 1/4, Kajang, 43000
 YK Locksmith Specialist	58737	45496	558	70	1	43-49 Jalan Ecohill 1/5B Semenyih, 43200	+60178898070
 Ziz Chicken Enterprise Semenyih	57753	41183	152	70	0	No 30 1/6 Taman Sri Haneco Semenyih Selangor, 43500	+60176264212
 pasar malam seksyen 4	1132	22812	199	70	1	Bandar Baru Bangi	
-林茶餐室	18722	3808	242	70	0	1 Persiaran Cheras Raya 1, 43200	
+林茶餐室	18722	3808	242	0	0	1 Persiaran Cheras Raya 1, 43200	
 泰国仔佛堂Siam V International	65285	45900	233	70	1	23, Jln Rinching 6/5A, Semenyih, 43500	+60125277895
 AH sing&mhd.arif AUTO	2002	7755	150	69	0	5 Jalan Kajang Mewah 4, Bandar Baru Bangi, 43000	+60172729323
 AMG- Amir Mobile Gadget	8294	7979	53	69	0	12 Jalan Reko, Kajang, 43000	+60162503980
@@ -3429,7 +3429,7 @@ Modern Social	13345	7566	488	69	0	46 Jalan Seksyen 1/20, Kajang, 43000	+60182666
 Moventur Fitness Services	13408	7201	49	69	0	Unit 73-1, First Floor, Jalan TKS 1, Kajang, 43000	+601110065901
 Needs	28933	2947	10	69	0	13a Jalan KP 1/2, Kajang, 43000	+60123763899
 Netsinity Sdn Bhd	13914	7177	380	69	0	Business Park, 87-1, Jalan TKS 1 Kajang Sentral, 43000	+60387376264
-Oldscarspray	14336	13944	189	69	0	NO45 JLN 2/10 TAMAN KAJANG UTAMA, 43000	+60125205770
+Oldscarspray	14336	13944	189	0	0	NO45 JLN 2/10 TAMAN KAJANG UTAMA, 43000	+60125205770
 Omooo	59193	42728	139	69	0	8 Jalan TPS 1/4, Semenyih, 43500	+60173392978
 Perbadanan Aset Keretapi	11662	7166	133	69	0	29g Jalan TKS 1, Kajang, 43000	+60387332020
 Pusat Tuisyen Pakar Sains	2633	16240	287	69	0	28A, Jalan 4/11, Bandar Baru Bangi, 43650	+60193618841
@@ -3571,13 +3571,13 @@ Melawati Kebab Jln Reko	8857	15489	74	67	0	21g, Jalan Reko Sentral 2, Kajang, 43
 Merdeka University Berhad	10900	228	287	67	0	Lot 5, Seksyen, 10, Jalan Bukit, Kajang, 43000	+60387397080
 Midecs Machinery Trading	35731	18081	262	67	0	18, Jalan P2/13, Semenyih, 43500	+60387248850
 Mr. Wheel	44470	63725	104	67	0	Eco Majestic Ivoris, 2-2, Jln Eco Majestic 9/1B, Beranang, 43500	+60143231393
-NH Muhibbah Catering	30964	16795	291	67	0	Nasi Kukus Ma, Berhadapan Sekolah SMK Kajang Utama, Lot 20138, Jalan Aman 1, Taman Kajang Utama, 43000 Kajang, Selangor, Kajang, Malaysia, 43000, Semenyih, 43500	+60132089001
+NH Muhibbah Catering	30964	16795	291	0	0	Nasi Kukus Ma, Berhadapan Sekolah SMK Kajang Utama, Lot 20138, Jalan Aman 1, Taman Kajang Utama, 43000 Kajang, Selangor, Kajang, Malaysia, 43000, Semenyih, 43500	+60132089001
 Norsita Homestay Semenyih	43451	17876	70	67	0	KIARA PLAZA, Semenyih, 43500	+60196659966
 Pajak Gadai Wawasan Sdn Bhd	9039	14623	361	67	0	9-G, Jalan Reko Sentral 6, Kajang, 43000	+60172766009
 Pohming motorsports	8977	25420	45	67	0	No 3 , Jalan Reko Mutiara, 1, 2, Kajang, 43000	+60182906228
 Poliklinik Klinik Dr Azhar & Rakan-Rakan	8789	13538	188	67	0	9g Jalan Reko Sentral 9, Kajang, 43000	+60387372969
 Pookal Group Sdn Bhd - Pengilang Baju & Uniform	8464	8958	419	67	0	189 Jalan Langat 3, Kajang, 43000	+60138374755
-Pusat Idea Ukm	2577	41482	56	67	0	Pusat IDEA, Aras 2, Bangunan Pentadbiran Kolej Keris Mas, Universiti Kebangsaan Malaysia, Bangi, 43600	+60111901083
+Pusat Idea Ukm	2577	41482	56	0	0	Pusat IDEA, Aras 2, Bangunan Pentadbiran Kolej Keris Mas, Universiti Kebangsaan Malaysia, Bangi, 43600	+60111901083
 Pusat Komuniti IKRAM Kajang (PKIK)	9602	33553	98	67	0	7, Jalan Tropika 1a, Kajang, 43000	+601157778698
 Pusat Servis Damai Pelangi	60524	41770	150	67	0	48, Jalan Tps 1/7, Semenyih, 43500	+60129228429
 Royal Homestay Vista Bangi	5575	31171	0	67	0	Jln UKM Kajang, Vista Bangi, Bandar Baru Bangi, 43000	+60126512180
@@ -3606,7 +3606,7 @@ Cafeteria at MARA Japan Industrial Institute	64972	61907	28	66	0	Beranang
 Chanee Malaysia	58994	42467	6	66	0	No.5, Lekas 6, Kawasan Perindustrian, Sungai Purun,43500 Semenyih, Selangor Darul Ehsan.	+60124988119
 Comeylorte Laundry & Guestroom	9483	34030	100	66	0	1 Jalan Tropika 1, Kajang, 43000	+60122878441
 D'Fasha Mahligai	52809	41729	45	66	0	23 Jalan 2/3, Semenyih, 43500	+60196234086
-D'Fasha Mahligai	10729	22233	45	66	0	23 Jalan 2/3, Semenyih, 43500	+60196234086
+D'Fasha Mahligai	10729	22233	45	0	0	23 Jalan 2/3, Semenyih, 43500	+60196234086
 DJ's Western Food Stall - Ecohill Taipan	42393	49358	2	66	0	48 Jalan 3/2B, Semenyih, 43500	+601157532210
 Dodome Semenyih	59135	46773	225	66	0	E-15-L2, Blok E Pusat Komersial Dataran Ecohill, Jln Ecohill 1/2, Semenyih, 43500	+60163602069
 Dong Foong Manufacturing Sdn Bhd	11610	8905	188	66	0	42 Jalan Seksyen 1/21, Kajang, 43000	+60387392588
@@ -3630,7 +3630,7 @@ Kereta Sewa Murah Kajang Bangi Putrajaya KL	8459	13764	107	66	0	No 3G, Jln Reko 
 Kittiwake Dive and Freedive Center	1188	301	246	66	0	Lot 67784, Off, Jalan Wan Siew, Jalan Sungai Chua, Kajang, 43000	+60122998546
 Kolej Rahim Kajai, UKM Bangi	4545	40561	80	66	0	Bangi	
 Kolej Teknologi MEA	8840	15503	50	66	0	21G, Jalan Reko Sentral 2, Kajang, 43000	+60387395684
-Koperasi TERAS Semenyih Selangor Berhad - 4746/72	49658	31659	45	66	0	25 Jalan 2/4, Semenyih, 43500	+60387234479
+Koperasi TERAS Semenyih Selangor Berhad - 4746/72	49658	31659	45	0	0	25 Jalan 2/4, Semenyih, 43500	+60387234479
 Kuil Sri Maha Muthu Mariamman	46882	28367	90	66	0	Semenyih	
 Layang Bird's Nest	13408	9002	188	66	0	15 Jalan Seksyen 1/8, Kajang, 43000	+60194147088
 MYLadder Sdn Bhd	37256	16356	124	66	0	11, Jalan P2/1, Semenyih, 43500	+60387233633
@@ -3653,7 +3653,7 @@ Pusat Pengajian Tahfiz Ramadhan Qhadirah	8897	21259	287	66	0	18, Jalan Tenaga 16
 Regina Home Decor	40322	40467	86	66	0	lot 806, Jln Bangi Lama, Semenyih, 43500	+60192832063
 Richkey Creative Academy	11019	64633	554	66	0	20 Jalan Bangi Avenue 1/8, 43650	+60175675339
 Royal Car Window Film Semenyih	49550	20269	105	66	0	6 Jalan Hiew Piow 6, Semenyih, 43500	+60186691456
-Sate Kesuma	47320	30889	108	66	0	jalan tanjung idaman, Semenyih, 43500	+60123455838
+Sate Kesuma	47320	30889	108	0	0	jalan tanjung idaman, Semenyih, 43500	+60123455838
 Sekolah Kebangsaan Jalan 4	762	17432	40	66	0	Seksyen 4, Bandar Baru Bangi, 43650	
 Seni Ceria Advertising	65007	59511	320	66	1	29, Jln Kesuma 3/3, Beranang, 43700	+60132892700
 Sri Melor	5273	12188	40	66	0	Taman Sri Melor, Seksyen 7, Bandar Baru Bangi, 43000	+60387340727
@@ -3663,7 +3663,7 @@ Tadika APC Al-Baghdadi Ecohill Semenyih	49806	46917	106	66	0	No 28-2, 5a, Jln Ec
 Taman Bukit Mewah Kajang	20599	2155	64	66	0	29, Jalan Bukit Mewah 28, Kajang, 43000	+60176205708
 Tm Unifi Taman Equine	42700	51	156	66	0	11 Jalan Equine, Seri Kembangan, 43300	+60178786424
 Top Advanced Floor Design Malaysia	42239	59593	338	66	0	27 Jalan ECO Majestic 1/1A, Beranang, 43500	+60128399325
-UKM esports Arena	1023	49724	1215	66	0	KWSP, 1 Jalan Hentian 3, Bandar Baru Bangi, 43000	+60122329999
+UKM esports Arena	1023	49724	1215	0	0	KWSP, 1 Jalan Hentian 3, Bandar Baru Bangi, 43000	+60122329999
 Unit Kompetensi Siswazah, Akademik UKM	6604	43342	56	66	0	Pusat Pengurusan Akademik Lingkungan 1, Bangi, 43600	+60389215162
 好友記 Restoran Kawanku	62691	48963	2	66	0	45 Jalan Semenyih, 43500	+60123299789
 添添点心楼 Tim Chooi Dim Sum Restaurant	45790	21102	121	66	0	\nNo.3G,Jalan Viata Valley 3, semenyih Vista Valley, 43500 Sememyih ,Selangor D.E.	+60166272039
@@ -3700,7 +3700,7 @@ Freedom Empire	10859	21790	341	65	0	No.3A Level 2, Jalan Hentian 3, Bandar Baru 
 Gedung Big 10	51967	30462	13	65	0	No. 5, 7, 9, 11, 13 & 15, Jalan Pasar Baru 3, Pekan Semenyih, 43500	+60129086956
 Genius Aulad Eco Majestic, Semenyih	38940	60647	106	65	0	39 Jalan ECO Majestic 8/1A, Beranang, 43500	+60192129278
 Geocrete Sdn Bhd	29918	19180	227	65	0	22 Jalan P2/8, Semenyih, 43500	+60387242830
-Geocrete Sdn Bhd	35749	15894	227	65	0	22 Jalan P2/8, Semenyih, 43500	+60387242830
+Geocrete Sdn Bhd	35749	15894	227	0	0	22 Jalan P2/8, Semenyih, 43500	+60387242830
 HKD Products	35048	14490	262	65	0	22 Jalan P2/8, Semenyih, 43500	+60129483626
 HL Skylift	43565	28293	262	65	0	Lot 25330 Batu 1 1/2 Jalan Bangi lama 43500, Semenyih	+60123088775
 HarmoniHemodialisis Eco Majestic	39486	59706	381	65	0	39 Jalan ECO Majestic 8/1C, Beranang, 43500	+60127723025
@@ -3801,9 +3801,9 @@ Padang Sukan, Universiti Kebangsaan Malaysia	2030	40861	458	64	0	Kajang
 Pasar Raya Billion	42752	14645	13	64	0	Semenyih	
 Persatuan Insaf Murni	33285	5804	98	64	0	No. 7-1, Jalan Ria 1, Kawasan Perindustrian Ria, Semenyih, 43000	+60387398250
 Planet Crystal Lighting	2820	16287	358	64	0	32, Jalan 4/11, Bandar Baru Bangi, 43650	+60389255988
-Power Gadget PG Eco Majestic Semenyih	49470	56377	380	64	0	22 Jalan ECO Majestic 2/3A, Beranang, 43500	+60105558051
+Power Gadget PG Eco Majestic Semenyih	49470	56377	380	0	0	22 Jalan ECO Majestic 2/3A, Beranang, 43500	+60105558051
 Profumer	8658	16128	23	64	0	Lot 7524 , Jalan Reko, Kajang, 43000	+60183269124
-Pusat Fisioterapi IDEAL	42553	64412	284	64	0	36, Jln Eco Majestic 10/1B, Semenyih	
+Pusat Fisioterapi IDEAL	42553	64412	284	0	0	36, Jln Eco Majestic 10/1B, Semenyih	
 Pusat Fisioterapi IDEAL	54215	34474	284	64	0	36, Jln Eco Majestic 10/1B, Semenyih	
 Pusat Perubatan Veterinar Small Animal	12265	8462	282	64	0	8, Jalan Seksyen 1/18, Kajang, 43000	+60387376790
 Pusat Sebaran Maklumat Nasional(NaDi) Bandar Tasik Kesuma	57889	56301	232	64	0	31, Jalan Kesuma 1/1, Beranang, 43700	+601163193917
@@ -3923,10 +3923,10 @@ kueh dapokakton	4881	27083	229	63	0	2, Jalan 4/9X, Bandar Baru Bangi, 43650	+601
 ANIS Groceries Sdn Bhd	39617	11339	31	62	0	23-1,Jalan Eco Forest 6/1B,Eco Forest Semenyih,Selangor, 43500	+60192224221
 Adnluxuryhomestayvistabangi	5916	30731	70	62	0	Vista Bangi Service Apartment, 18 Jalan Reko, Kajang, 43000	+60196402747
 Aikka Paints Semenyih-CK Colour Sdn Bhd	37352	11024	61	62	0	25 Jalan Seri Baiduri 1, Semenyih, 43500	+60169155308
-Ainaa Beauty	10381	7341	23	62	0	No. 7-3R, Lot 90, Kajang Waterfront, 43000	+60105096810
+Ainaa Beauty	10381	7341	23	0	0	No. 7-3R, Lot 90, Kajang Waterfront, 43000	+60105096810
 Axia Frontier International (AFI) Malaysia Sdn Bhd	10132	22698	56	62	0	3 Jalan Hentian 1B, Bandar Baru Bangi, 43000	+60133472309
 Bawani Metal - Semenyih	51131	29304	505	62	0	22 Jalan Desa Semenyih 5, 43500	+60164157656
-Bentas VanCat Malaysia	15348	12504	273	62	0	3 Jalan Seksyen 3/17, Kajang, 43000	+60163123725
+Bentas VanCat Malaysia	15348	12504	273	0	0	3 Jalan Seksyen 3/17, Kajang, 43000	+60163123725
 Brotherhood Sticker	17027	8395	274	62	0	No. 23-G, Jalan Seksyen 3/8, Kajang, 43000	+60126117861
 Central business Park	12759	7225	2	62	0	11 Jalan TKS 1, Kajang, 43000	+60162666652
 Chocolate Machine Malaysia	18301	20971	262	62	0	38 Jalan 1/1A, Kajang, 43000	+60104645686
@@ -3957,7 +3957,7 @@ Masjid Raja Muda Musa Pekan Semenyih	51063	29461	36	62	0	Jalan Besar Semenyih, 4
 Matrix System Furniture - Malaysia	29775	17805	86	62	0	12 Jalan P4/6, Semenyih, 43500	+60163309902
 Megah Kesuma Tomyam	63852	50172	2	62	0	lot 6 Kampung rinching tengah, Semenyih, 43500	+60182323120
 Nasi Kerabu Golok	3009	16614	2	62	0	Jalan 4 / 11A NO 37, Bandar Baru Bangi, 43000	+60133083813
-Nasi ayam penyet krup krap	41699	28276	152	62	0	jalan harmoni ,bukit belimbing,balakong, Bandar Baru Bangi, 43300	+60175611597
+Nasi ayam penyet krup krap	41699	28276	152	0	0	jalan harmoni ,bukit belimbing,balakong, Bandar Baru Bangi, 43300	+60175611597
 Ninja Carwash Semenyih	52411	20819	274	62	0	56, Jalan Sahabat 5, Semenyih, 43500	+60165002034
 Pasar Mini Sri Rama	50966	30159	13	62	0	No. 113, Jalan Besar, Pekan Semenyih, Selangor, 43500	+60387238981
 Proton Sales Selangor 0129813143	41580	37718	61	0	0	1 Jalan 1, Semenyih, 43500	+60129813143
@@ -3970,13 +3970,13 @@ Segiasia Pengedar Gas	35760	15500	303	62	0	Seksen 2, NO 9, Jalan P2/7, Semenyih,
 Shepherd's Centre	46534	28141	98	62	0	20, Taman Aik Ann, 43500, Semenyih	+60387231213
 Snoc International	10165	22774	56	62	0	1-2B, Jalan Hentian 1, Bandar Baru Bangi, 43000	+60389263950
 Sumo's Gourmet	42387	37842	55	62	0	15 Jalan 1, Semenyih, 43500	+60183792883
-Sungai tangkas agro	7417	31262	243	62	0	jalan kelisa 6,kampung sungai tangkas, Kajang, 43000	+60162226498
+Sungai tangkas agro	7417	31262	243	0	0	jalan kelisa 6,kampung sungai tangkas, Kajang, 43000	+60162226498
 Tadika Intan Genius	40220	30167	106	62	0	13, Jalan Semenyih Indah 4, 43500	+60387233894
 Taj aroma bar & kitchen 2	51461	13101	5	62	0	2 Jalan Sunway 2/6, Semenyih, 43500	+60166233006
-Tayar Enkai Sdn Bhd	3544	2648	150	62	0	8 Jalan 10, Kajang, 43000	+60387343655
+Tayar Enkai Sdn Bhd	3544	2648	150	0	0	8 Jalan 10, Kajang, 43000	+60387343655
 Tenaga Nur Mutiara	9704	20695	16	62	0	9 Jalan Tenaga 2, Bandar Baru Bangi, 43000	+60387415924
 The Laundromat taman universiti bangi	18250	36765	100	62	0	Kajang	
-Tukang Besi Sg Ramal Kajang 0122283000	16019	10965	430	62	0	jalan mawar\n, Kajang, 43000	+60122283000
+Tukang Besi Sg Ramal Kajang 0122283000	16019	10965	430	0	0	jalan mawar\n, Kajang, 43000	+60122283000
 Vision Mart Optometry	8311	15040	327	62	0	Econsave Cash & Carry, No. BG 20, Lot PT 64442, Jln Reko Sentral 1, Kajang, 43000	+601112281992
 Woodble	8339	14252	71	62	0	No.1-3A, MKH Boulevard,  Jalan Changkat, Kajang, 43000	+60198283298
 YM Beauty International Academy	29445	3456	287	62	0	23a Jalan KP 1/2, Kajang, 43000	+601124370198
@@ -3984,7 +3984,7 @@ Youchew Auto Car Air Conditioning and Accessories	8493	190	150	62	0	8, Jalan Jel
 ZS Auto Service	18853	4610	150	62	0	Jalan Bukit Mewah 41, Kajang, 43000	+60182945694
 konghardware.com	36579	10061	6	62	0	No 3,  Jalan Seri Baiduri 2, Taman Baiduri, Bandar Teknologi, Semenyih, 43500	+601158938550
 慈航山莊 Universal Memorial Park	43354	31947	45	62	0	lot 570, jalan kampong pasir baru, off, Jalan Sungai Lalang, 43500 Semenyih, Selangor, Hulu Semenyih	+60122827133
-慈航山莊 Universal Memorial Park	18773	5761	45	62	0	lot 570, jalan kampong pasir baru, off, Jalan Sungai Lalang, 43500 Semenyih, Selangor, Hulu Semenyih	+60122827133
+慈航山莊 Universal Memorial Park	18773	5761	45	0	0	lot 570, jalan kampong pasir baru, off, Jalan Sungai Lalang, 43500 Semenyih, Selangor, Hulu Semenyih	+60122827133
 2CeeU	55898	25139	229	61	0	8, Jalan Sri Tanjung 26, Semenyih, 43500	+60196418013
 Aifya Sdn Bhd-Malaysia	34474	6404	6	61	0	11 Jalan Ria 1, Kajang, 43000	+60166686329
 Aliff Transport Enterprise	24280	23570	244	61	0	Jalan Harmoni 2/1, Kajang, 43500	+60176617037
@@ -4087,7 +4087,7 @@ How Food Court	36249	15374	147	60	0	Tapak Gerai, Kawasan Perindustrian, Jalan P2
 KH Paints and DIY Enterprise	52895	40361	71	60	0	20, 20, 1, Jalan 4/1, Semenyih, 43500	+60123160616
 Kabinet TV Utech	36198	18508	6	60	0	No 29, Jalan 2/13, Semenyih, 43500	+60133817857
 Kedai Tayar Dan Servis Kereta	8470	11065	61	60	0	64 Jalan Langat 1, Kajang, 43000	+6092552084
-Kedai Tayar Dan Servis Kereta	9136	8168	61	60	0	64 Jalan Langat 1, Kajang, 43000	+6092552084
+Kedai Tayar Dan Servis Kereta	9136	8168	61	0	0	64 Jalan Langat 1, Kajang, 43000	+6092552084
 Ken Kee Sdn Bhd	10842	8320	243	60	0	2A, 6&8, Jalan Seksyen 1/23, Taman Perindustrian Kajang Utama, 43007	+60387331342
 Kesuma HOME made	58629	42296	28	60	0	jalan TPS 1/1, Semenyih, 43500	+60122952354
 LK Eco Tyres Services	47746	57302	104	60	0	11 Jalan ECO Majestic 2/1E, Beranang, 43500	+60169079078
@@ -4113,7 +4113,7 @@ Sekolah Rendah Islam Wardah Addin	2487	36268	52	60	0	1, Jalan 3/42, Bandar Baru 
 Shopaholic Iphone KL - Eco Majestic	28063	25675	380	60	0	42 Jalan HP 3A/2, Semenyih, 43500	+60183211153
 Shun Xi	49658	12639	11	60	0	Jln sunway 3/6, Semenyih, 43500	+60166946932
 Soon hing auto tyre service	65035	60216	104	60	0	1, Jln Kesuma 3/3, Beranang, 43700	+60387273969
-Stokis Minyak Bidara Asli Selangor	6684	7897	188	60	0	A39-13A VISTA BANGI JALAN REKO, Kajang, 43000	
+Stokis Minyak Bidara Asli Selangor	6684	7897	188	0	0	A39-13A VISTA BANGI JALAN REKO, Kajang, 43000	
 Tabika Perpaduan Jalan Reko	8617	1233	40	60	0	Kajang	
 Taman Desa Anggerik	45732	33170	64	60	0	Lot 1762, Kg. Batu, No. 73, Taman Desa Anggerik, 3, Jln Bangi, Semenyih, 43500	
 Taman Pelangi Semenyih	44310	31454	64	60	0	14 Jalan 3, Semenyih, 43500	+601136241423
@@ -4139,7 +4139,7 @@ Big Bro's Grill	58828	40901	226	59	0	NO.32 AG, JLN TPS 1/2, TAMAN PELANGI SEMENY
 Biomics Solution SDN BHD	11104	64740	389	59	0	22A Jalan Bangi Avenue 1/8, 43650	+60185856137
 Cahaya MEGA Resources	53726	43535	72	59	0	28g Jalan 2/9A, Semenyih, 43500	+60172880904
 Caps World Semenyih	57707	46420	25	59	0	Blok D, Tingkat 3, Setia ecohill walk, Semenyih, 43500	+601128689952
-Caps World Semenyih	54829	47789	25	59	0	Blok D, Tingkat 3, Setia ecohill walk, Semenyih, 43500	+601128689952
+Caps World Semenyih	54829	47789	25	0	0	Blok D, Tingkat 3, Setia ecohill walk, Semenyih, 43500	+601128689952
 Cerita dan Rasa	61047	39488	147	59	0	12A Jalan TPS 2/2, Semenyih, 43500	+601111210915
 Coway Kajang	24535	23823	12	59	0	27 Jalan Tukang, Kajang, 43000	+60102641394
 Coway Kajang Authorized Agent Ain	8464	14752	12	0	0	JALAN REKO SENTRAL, 43000 KAJANG, SELANGOR.	+60137619574
@@ -4216,7 +4216,7 @@ The Kanopi	13209	22084	70	59	0	Jalan Zamrud Utama, Kajang, 43000	+60193968119
 Tiket Bas Kajang	10467	22267	4	59	0	Kompleks, No 109 tingkat1 platform 5, Bandar Baru Bangi, 43000	+60129787604
 Trent MARA Bangi	4704	64045	135	59	0	Jalan Bangi Lama, 43600	+60139855042
 Truckmart Malaysia	50574	23077	561	59	0	22 Jalan Semenyih 4, 43500	+601161611616
-Truckmart Malaysia	54323	36073	561	59	0	22 Jalan Semenyih 4, 43500	+601161611616
+Truckmart Malaysia	54323	36073	561	0	0	22 Jalan Semenyih 4, 43500	+601161611616
 Unic Art Studio, Eco Majestic Semenyih	40117	60490	2	59	0	21 Jalan ECO Majestic 8/1A, Beranang, 43500	+601162832121
 United Integration Technology	24701	703	71	59	0	3, Jalan Damai Mewah 2, Kajang, 43000	+60382112011
 Vista Bangi Service Apartment	5745	31227	6	59	0	18, Jln TB 1/1, Bandar Baru Bangi, 43000	+601136758879
@@ -4271,7 +4271,7 @@ Lorate Gadget Store	8339	14438	438	58	0	29 Jalan Reko Sentral, Kajang, 43000	+60
 Lorate Gadget Store	8999	6397	438	58	0	Reko Sentral, 1 Jalan Reko, Kajang, 43000	+60387331605
 Marhaban & Yassin WI Bandar Teknologi	32346	13422	127	58	0	75 Jalan 3/10, Semenyih, 43500	+60193333569
 Medetop Malaysia	29502	19247	360	58	0	4 Jalan P2/8, Semenyih, 43500	+60387237988
-Medetop Malaysia	36061	15685	360	58	0	4 Jalan P2/8, Semenyih, 43500	+60387237988
+Medetop Malaysia	36061	15685	360	0	0	4 Jalan P2/8, Semenyih, 43500	+60387237988
 Momo Ramen House	28791	3497	164	58	0	3A, Jalan KP 1/6, Kajang, 43000	+60123162588
 Nasi Kukus Kak Chiq	27540	3197	32	58	0	Jalan Jasmin 3 Taman Jasmin, Kajang, 43000	+60129744117
 Ninjaz Semenyih Ecohill Walk	58555	45887	53	58	0	F-05-01,Block F , Pusat Kemersial Dataran Ecohill, Jln Ecohill 1/2, Semenyih, 43500	+60387249445
@@ -4363,7 +4363,7 @@ Naz Autogarage	1780	17361	150	57	0	No. 26, Jalan 4/12A, Bandar Baru Bangi, 43650
 Nechang motor trading	10080	24303	134	57	0	Lot 779-6, batu 18 3/4, Jln TB 1/1, Bandar Baru Bangi, 43000	+601126307600
 Neela Tailoring	56508	39555	45	57	0	Lot 3/4443A, jln Tan Sri Manickavasagam, Taman Tan Sri Manickavasagam, Semenyih, 43500	+60193876214
 New Zealand Food Industry Sdn Bhd	38883	36999	68	57	0	1 Jalan 1, Semenyih, 43500	+60387277918
-New Zealand Food Industry Sdn Bhd	34520	6404	68	57	0	1 Jalan 1, Semenyih, 43500	+60387277918
+New Zealand Food Industry Sdn Bhd	34520	6404	68	0	0	1 Jalan 1, Semenyih, 43500	+60387277918
 Oriental Food Junction	46256	21689	11	57	0	29-1, Jalan Vista Valley 3, Semenyih, 43500	+60123263796
 Oxford Integrated Learning Centre	56991	45441	287	57	0	No 6-3, 5A, Jalan Ecohill 1, Semenyih, 43500	+60122112897
 Panggilan Bercuti	31806	4636	1	57	0	No 15, Jalan 2, Taman Maju, Jalan Semenyih, Kajang, 43000	+60195206251
@@ -4400,7 +4400,7 @@ TurboCell MY	3828	31827	53	57	0	43 Jalan 3/19, Bandar Baru Bangi, 43650	+6011542
 U Plaster Ceiling & Trading	56991	40369	38	57	0	Lot 5/4445, Jalan Tan Sri Manikavasagam, Semenyih, 43500	+60387242559
 V One Hardware(semenyih)Sdn Bhd	64039	50768	71	57	0	�-Vmax Group- V One Hardware (Semenyih) Sdn Bhd, 12-G Jalan Mutiara Rinching 1, Semenyih, Selangor：https://waze.com/ul/hw282tgqq9, 43500	+601156692838
 YC Advance Auto Car Service	34576	6323	150	57	0	9-G, Jalan Ria 1, Kawasan Perindustrian Ria, Jalan Semenyih, Kajang, 43000, 43500	+60149374134
-Yen Creative Sdn Bhd	34213	35933	415	57	0	05 Jalan Ecohill 2/1A, Semenyih, 43500	+60122309986
+Yen Creative Sdn Bhd	34213	35933	415	0	0	05 Jalan Ecohill 2/1A, Semenyih, 43500	+60122309986
 Yestapau - Nasi Ayam Kaw Kaw	91	16107	6	57	0	jalan 4/12, seksyen 4 tambahan, 43650 bandar baru bangi, Selangor	+60127338364
 Za Mieza Enterprise Beauty SPA	13334	12183	23	57	0	13 Jalan Seksyen 2/6, Kajang, 43000	+60173438546
 Zains & Co.	10638	65406	349	57	0	56-2, Taman, Jalan Bangi Avenue 1/8, 43000	+60103665623
@@ -4440,7 +4440,7 @@ Geofretti	3208	18198	28	56	0	1, Jalan 4/10g, Bandar Baru Bangi, 43650	+601793814
 German Malaysia Institute	13544	30363	50	56	0	Jalan Ilmiah, Taman Universiti, Kajang, 43000	+60135943350
 Greenpark Village Sales Gallery and Show Unit	44970	18402	77	56	0	16, Jalan Kiara 1, Semenyih, 43500	+60124936882
 Haidil Ahmad Enterprise	16640	8086	420	56	0	15, Jalan Seksyen 3/6, Kajang, 43000	+60163317407
-Highway Auto Trading	46978	31433	383	56	0	Pej Pasport Shaftsbury Putrajaya, 09 Jalan Alamanda, 62000	+60199664235
+Highway Auto Trading	46978	31433	383	0	0	Pej Pasport Shaftsbury Putrajaya, 09 Jalan Alamanda, 62000	+60199664235
 ID Wallz Interior Decoration	38126	9764	187	56	0	1 Jalan Seri Baiduri 1, Semenyih, 43500	+60162015905
 Ibakeri Sdn Bhd	39	886	68	0	0	1 Jalan Bunga Tanjung 8B, Pandan Indah, 56100	+60342930400
 JMB Pangsapuri Taman Berjaya Baru	5273	1093	98	56	0	JMB Pangsapuri Taman Berjaya Baru, Kajang, 43000	
@@ -4477,7 +4477,7 @@ Qaseh Salon	50119	31746	224	56	0	No 7, 1, Jalan Semenyih Sentral 8, 43500	+60182
 Qassih Catering and Food Services	9637	20605	72	56	0	7, Jalan Tenaga 2, Bandar Baru Bangi, 43000	+60123623056
 Qmm Machine	13903	13859	136	56	0	39, Jalan Seksyen 2/11, Kajang, 43000	+601123758436
 RapidKL Hentian Kajang (U40) (T430)	11025	20699	388	0	0	Kajang	
-Repause Balance - HQ	9187	15147	662	56	0	47 Jalan 7/7A, Bandar Baru Bangi, 43650	+60195593766
+Repause Balance - HQ	9187	15147	662	0	0	47 Jalan 7/7A, Bandar Baru Bangi, 43650	+60195593766
 Restoran & Catering Maklang Paklang	2099	5351	16	56	0	9 Jalan Kajang Raya 6, 43000	+60176077173
 Restoran Tomyam Syafirah	62691	41690	2	56	0	65g Jalan 5/16, Semenyih, 43500	+601110988357
 SLF Aquatics	8772	14027	390	56	0	14 Jalan Reko Sentral 8, Kajang, 43000	+60108321143
@@ -4485,9 +4485,9 @@ Salam Pantai Timur Family Cafe	13044	12809	2	56	0	21, Jalan Seksyen 2/13, Kajang
 Salon Muslimah Bangi	398	28303	224	56	0	2 Jalan 3/4, Bandar Baru Bangi, 43650	+60186680844
 Secure Tech DashCam	1718	2432	87	56	0	1 Jalan Kajang Indah 1, 43000	+60162143520
 Semenyih Lake Country Club	62043	29906	98	56	0	Jalan TTS 1/1, Semenyih, 43500	+60192195561
-Sky Pets Cattery & Grooming	50580	24374	142	56	0	63 Jalan Semenyih Sentral 3, 43500	+60132836888
+Sky Pets Cattery & Grooming	50580	24374	142	0	0	63 Jalan Semenyih Sentral 3, 43500	+60132836888
 Smarties Kindergarten	26834	50268	52	56	0	32, Jalan Serene 1/5, Semenyih, 43500	+60129257783
-Sport rim 4x4 murah/borong	19621	248	45	56	0	jalan 9, Kajang, 43000	
+Sport rim 4x4 murah/borong	19621	248	45	0	0	jalan 9, Kajang, 43000	
 Sr Concrete Sdn Bhd	45010	12141	471	0	0	83 Jalan PSK 10, Seri Kembangan, 43300	+60122730262
 Sri Dahlia At Tmn Sepakat Indah II	4016	8937	80	56	0	Taman Sepakat Indah 2, Kajang, 43000	
 Tac Garage	35714	7979	150	56	0	No. 16GF, Jalan Ria 4, Kawasan Perindustrian Ria, Semenyih, 43500	+60163221662
@@ -4614,8 +4614,8 @@ Dfl Sdn. Bhd	33081	15113	242	54	0	19 Jalan 3/8, Semenyih, 43500	+60172776532
 EQhaleef HOME	972	50931	80	54	0	EQhaleef Home  Persiaran Wawasan, Bangi, 43560	+60126161399
 Elrah Exclusive Bdr Baru Bangi	2997	16629	239	54	0	37 Jalan 4/11A, Bandar Baru Bangi, 43650	
 EmpireCuci Karpet - Pusat Kajang	37791	10219	6	54	0	25 Jalan Seri Baiduri 1, Semenyih, 43500	+60183644637
-Erwn Screen Printing	7350	28150	463	54	0	Lot 869, Batu 18, Sungai Tangkas, Kajang, 43000	+601123853967
-Erwn Screen Printing	9210	31307	463	54	0	Lot 869, Batu 18, Sungai Tangkas, Kajang, 43000	+601123853967
+Erwn Screen Printing	7350	28150	463	0	0	Lot 869, Batu 18, Sungai Tangkas, Kajang, 43000	+601123853967
+Erwn Screen Printing	9210	31307	463	0	0	Lot 869, Batu 18, Sungai Tangkas, Kajang, 43000	+601123853967
 Expert Corporate Advisory	1729	16900	72	54	0	6A, Jalan 4/12b, Bandar Baru Bangi, 43650	+60389222781
 Fem Physio	50022	30752	284	54	0	5-G , Jalan Sekolah Bandar Semenyih, 43500	+60192555022
 Flash Home Topfirst Connection Billion	39668	10127	461	54	0	P.T.No 16366, Jalan Semenyih, 43500	+60143228867
@@ -4671,7 +4671,7 @@ ZulAbe Nursery	20463	9420	129	54	0	2A, Jalan Seri Mewah 2/4, Kajang, 43000	+6012
 gabungmas sdn bhd	8999	15067	301	54	0	Jalan Reko Sentral 4, Kajang, 43000	+60387399375
 康师傅面馆	284	826	121	54	0	8 Jalan Putra 6, Ampang, 68000	+60166633169
 AI PET	18773	2812	142	53	0	34 Jalan Bukit Mewah 41, Kajang, 43000	+60189176632
-AINAA beauty care	2105	23831	23	53	0	7 Jalan 4/7J, Bandar Baru Bangi, 43650	+60194738177
+AINAA beauty care	2105	23831	23	0	0	7 Jalan 4/7J, Bandar Baru Bangi, 43650	+60194738177
 AK Kitchen Malaysia	41603	61080	301	53	0	63 Jalan ECO Majestic 7/1A, Beranang, 43500	+60106669287
 APJ Car Doctor	54374	44051	150	53	0	21,TKT 0,JALAN 2/9C, BDR, Semenyih, 43500	+60166174204
 Ah Kien Spray Painting	12566	13759	274	53	0	1, Jalan Seksyen 2/15, Kajang, 43000	+60123511844
@@ -4702,7 +4702,7 @@ G STICK Malaysia	8920	15424	147	53	0	23g Jalan Reko Sentral 2, Kajang, 43000	+60
 H&H ALHAM Management Resources	12583	13272	354	53	0	7 Jalan Seksyen 2/14, Kajang, 43000	+60127980635
 HBE Gratings Sdn Bhd	29855	20876	601	53	0	No. 11, Crest Hill Industrial Park, Bandar Teknologi Kajang, Semenyih, 43500	
 HEFF Beauty Studio	48730	31309	224	53	0	3 Jalan Semenyih Sentral 2, 43500	+60182928688
-HOT PIZZA Semenyih	63641	39070	47	53	0	22 Jalan TPS 3/3, Semenyih, 43500	+60105479432
+HOT PIZZA Semenyih	63641	39070	47	0	0	22 Jalan TPS 3/3, Semenyih, 43500	+60105479432
 HYK Land and Development	16321	8928	77	53	0	1st Floor, 21-1, Jalan Seksyen 3/2, Kajang, 43000	+60387399199
 Hentian kajang pasar seni	9250	3060	2	53	0	jalan reko, Kajang, 43000	+60133408888
 Jiaxin Homestay Semenyih Selangor 家馨民宿士毛月雪兰莪	45061	29281	1	53	0	1 Jalan Kenanga, Semenyih, 43500	+60167601816
@@ -4721,7 +4721,7 @@ Majistic Tailors Empire	28205	2884	239	53	0	7, Jalan KP 1/3, Kajang, 43000	+6016
 Mega Discovery Sdn Bhd	45056	21504	45	53	0	Kawasan Perindustrian Hi Tech 2, 6 Jalan 1, Semenyih, 43500	+60387230108
 Mj.Bundle Werehouse	8704	14177	6	53	0	17 Jalan Reko Sentral 8, Kajang, 43000	+601162173010
 Nadi Laundry	35026	9529	283	53	0	23 Jalan Anggerik Perdana 2, Semenyih, 43500	+60126958145
-Nadi Laundry	37506	11059	283	53	0	23 Jalan Anggerik Perdana 2, Semenyih, 43500	+60126958145
+Nadi Laundry	37506	11059	283	0	0	23 Jalan Anggerik Perdana 2, Semenyih, 43500	+60126958145
 Nail Beauty Houz SDN BHD	40186	58743	23	53	0	1 Jalan ECO Majestic 8/1E, Beranang, 43500	+60166594766
 Nasi Lemak Tja	8590	15440	74	53	0	5 Jalan Reko Sentral, Kajang, 43000	+60133382500
 Ong Lian Hing	10024	7830	301	53	0	1 Jalan Seksyen 1/20, Kajang, 43000	+60387367533
@@ -4862,7 +4862,7 @@ Dr Bags Bangi	3196	16581	599	51	0	41 Jalan 4/11A, Bandar Baru Bangi, 43650	+6010
 Ecobuild Hardware	46159	63331	71	51	0	53-1, Jln Eco Majestic 9/1A, Beranang, 43500	+60387271399
 Gen Leather Enterprise	1735	17107	87	51	0	12, Jalan 4/12b, Bandar Baru Bangi, 43650	+60122128363
 GreatStone Management Consultation Sdn Bhd	4403	2673	349	51	0	Plaza Indah, Jalan Sepakat Indah 1, Kajang, 43000	+60196766097
-Haico Printing	1649	17417	239	51	0	24a Jalan 4/12B, Bandar Baru Bangi, 43650	+60104561206
+Haico Printing	1649	17417	239	0	0	24a Jalan 4/12B, Bandar Baru Bangi, 43650	+60104561206
 Hair A Day Salon	9011	14484	110	51	0	8G,Jalan Reko Sentral 6,Taman Reko Sentral, Kajang, 43000	+60387377002
 Hentian Solat SILK	26482	8422	36	0	0	Semenyih	
 Homestay Aman Permai	21202	147	70	51	0	56 Jalan Permai 2, Kajang, 43000	+60192830855

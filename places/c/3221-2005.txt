@@ -34,7 +34,7 @@ Taman Tunas Mahkota	64432	20351	64	92	0	Kuantan, 25150	+60105757442
 Bangunan Canseleri, Universiti Malaysia Pahang, Lebuhraya Tun Razak, 26300 Kuantan, Pahang	18767	40413	56	91	1	Kuantan	
 Dunkin	23329	48732	10	91	1	Petronas Service Station, Lot 48212, Km 26 Jalan Gambang Kuantan, 26300	+60163745969
 Klinik Marmin Gambang	17561	49979	188	91	1	No A9-G, Jalan Bandar Gambang 1,  Pusat Komersial Bandar Gambang 1, Kuantan, 26300	+60108792405
-Masjid CFS IIUM - Page	33632	42084	36	91	0	Pusat Asasi, UIAM, Bukit Gambang, 26300	
+Masjid CFS IIUM - Page	33632	42084	36	0	0	Pusat Asasi, UIAM, Bukit Gambang, 26300	
 Taman sriku	60922	23225	64	91	0	18,lorong seri mahkota 42, batu 12, Jln Gambang, Kuantan, 25150	
 Center for Advanced Intelligent Materials	19063	40065	287	90	1	Universiti Malaysia Pahang, Lbh Persiaran Tun Khalil Yaakob, Kuantan, 26300	+6095498502
 Central Laboratory UMP	19069	39348	56	90	1	Universiti Malaysia Pahang, Gambang, 26300	+6094315046
@@ -91,7 +91,7 @@ Petron Gambang	17516	48247	122	77	0	Lebuhraya Tun Razak, Gambang, 26300
 Petron Jalan Gambang	29127	43443	122	77	0	Jalan Gambang, Kuantan, 25150	
 Petron Lepar	19114	58120	122	77	0	Lebuhraya Segamat-Kuantan, Gambang, 26300	
 Pok Dir Aneka Sup	19052	52087	117	77	0	P44C+PG, Kampung Pulau Manis, Gambang, 26300	
-Sek.keb.Gambang	30805	41325	50	77	0	Jalan Gambang-Kuantan, 25150	
+Sek.keb.Gambang	30805	41325	50	0	0	Jalan Gambang-Kuantan, 25150	
 UMP Advanced Education	18630	39944	63	77	0	Kompleks Pentadbiran Utama, UMP, Kuantan, 26300	
 Xin Xiang Brick factory	52645	30691	236	77	0	Jalan Kuala Lumpur – Kuantan, Gambang, 26300	
 stesen petronas KM 26Jln Gambang	23409	48839	122	77	0	Jalan Gambang, Kuantan, 25150	
@@ -104,8 +104,8 @@ Peka 4 Umpsa	22391	32724	56	75	1	Lebuhraya Tun Razak, Gambang, 26300	+6095493362
 Taman Sri Mahkota,kuantan Pahang	63829	20537	64	75	0	Kuantan	
 甘孟	3993	52292	80	75	0	43,Jalan Besar, Gambang, 26300	
 auditorium perpustakaan UMP	18705	40890	387	74	0	Kuantan	
-GTR Burger Pekan Gambang, Kuantan.	17498	49533	203	73	1	14 Lorong Gambang Jaya 4, 26300	+60139861976
-GTR Burger Pekan Gambang, Kuantan.	23221	48559	203	73	1	14 Lorong Gambang Jaya 4, 26300	+60139861976
+GTR Burger Pekan Gambang, Kuantan.	17498	49533	203	0	0	14 Lorong Gambang Jaya 4, 26300	+60139861976
+GTR Burger Pekan Gambang, Kuantan.	23221	48559	203	0	0	14 Lorong Gambang Jaya 4, 26300	+60139861976
 Pejabat Adun Lepar	21458	50297	133	73	0	26 Jalan Kampung Sri Fajar, Kuantan, 25150	+60199483440
 SK Gambang	30799	41271	50	73	1	Jln Gambang, 26300	+601165731414
 Anas Orchid Stall	60165	23006	298	72	0	104, Lrg Seri Mahkota 18, Kuantan, 25150	+60139591874
@@ -125,7 +125,7 @@ Like Gambang Chainsaw	1228	52527	298	70	1	A129, Jln Gambang, 26300	+60169343638
 Citra Semerbak Sdn Bhd	23916	30061	135	69	0	Kilang B2, Kompleks Makanan Halal Pahang, Taman Teknologi Pahang, Kuantan, 26300	+60162312316
 Pasar Malam Gambang	18494	51818	235	69	0	Sebelah Caltex, Gambang	
 Pusat Pembenihan Ikan Air Tawar Kuantan	25179	61195	481	69	0	27 Jalan Maran-Gambang, 26300	+60194274639
-Pusat Pembenihan Ikan Air Tawar Kuantan	38098	38968	481	69	0	27 Jalan Maran-Gambang, 26300	+60194274639
+Pusat Pembenihan Ikan Air Tawar Kuantan	38098	38968	481	0	0	27 Jalan Maran-Gambang, 26300	+60194274639
 Sk Magic Kuantan	42854	17407	12	69	0	Jalan Tun Ismail, Pasar Besar Kuantan, 25000 Kuantan, Pahang	+601162077595
 Triple D Technology	25958	46760	541	69	0	NO 3 LOT 110068 BATU 16, Jalan Gambang, Kuantan, 26300	+60143952901
 Balai Polis Gambang	4742	51901	48	67	0	Kuantan,Pahang, Sek 7 Bandar, Gambang	+6095483222

@@ -42,7 +42,7 @@ Burger King JB City Square	39406	24291	32	99	0	M1-06, Level 1, Johor Bahru City 
 C&K Dental Clinic	39816	5014	35	99	1	320, Jalan Dato Sulaiman, Johor Bahru, 80250	+60187853468
 CIMB Bank Tampoi	1052	3995	328	99	1	193B & C, Batu 4, 1/2, Skudai Hwy, Johor Bahru, 80200	+6072363733
 Caltex Taman Pelangi	45408	8757	41	99	0	Lot 57011, Jalan Sri Pelangi, Johor Bahru, 80400	+6073336500
-Calvary Community Church Johor Bahru	25816	23841	676	99	0	15 Jalan Dato Abdullah Tahir, Johor Bahru, 80250	+6073364400
+Calvary Community Church Johor Bahru	25816	23841	676	0	0	15 Jalan Dato Abdullah Tahir, Johor Bahru, 80250	+6073364400
 Calvary Community Church Johor Bahru	36107	10753	676	99	1	15 Jalan Dato Abdullah Tahir, Johor Bahru, 80250	+6073364400
 Capri by Fraser Johor Bahru	40425	20402	1	99	0	Menara Tiga Serangkai, Jalan Tengku Azizah, Johor Bahru, 80300	+6072770888
 Carabao Thai Restaurant	47251	22969	3	99	1	69, Jalan Ibrahim Sultan, Johor Bahru, 80300	+60187782277
@@ -392,7 +392,7 @@ Villa Warisan J.A.	34605	19986	72	99	1	88, Jalan Abdul Rahman Andak, Johor Bahru
 WW Laksa House	19137	16762	16	99	0	NO:36A1, Jalan Kolam Air, Johor Bahru, 80100	+60127032263
 Wang Xiang Noodle	46011	7764	399	99	1	26, Jln Sri Pelangi 4, Johor Bahru, 80400	+60192919191
 Warakuya Japanese Restaurant	42171	12042	175	99	0	41 Jalan Kuning, Johor Bahru, 80400	+6073320789
-Warakuya Japanese Restaurant	47848	10577	175	99	1	41 Jalan Kuning, Johor Bahru, 80400	+6073320789
+Warakuya Japanese Restaurant	47848	10577	175	0	0	41 Jalan Kuning, Johor Bahru, 80400	+6073320789
 Warung Roti Canai Bukit Chagar	41477	19467	121	99	0	394, Jalan Tengku Azizah, Johor Bahru, 80300	+60127998909
 Wesley Methodist Church	45789	13230	145	99	1	20, Jalan Ungu 7, Johor Bahru, 80400	+6073324450
 Wisma Vasty Parking	40265	25378	135	99	1	37, Jalan Meldrum, Johor Bahru, 80000	+6072231777
@@ -424,7 +424,7 @@ Zoom Inn Boutique Hotel by Ardens - Danga Bay	5290	7811	1	99	0	7, Skudai Hwy, Jo
 永相逢二号店 Jumpa Selalu Taman Sentosa	47314	231	121	99	1	173 Jalan Sutera, Johor Bahru, 80150	+60132881234
 海威传统手工云吞面 / HW Wantan Mee	43457	8492	399	99	1	30 Jalan Abiad 3, Johor Bahru, 80400	+60197559355
 海皇粿条仔	46825	9608	11	99	1	210 Jalan Sri Pelangi, Johor Bahru, 80400	+60169308981
-湘杏中医 TCM Medical Centre	43224	7403	275	99	1	L.Table, Taman Pelangi, 64 Jalan Serampang, Johor Bahru, 80400	+6073331315
+湘杏中医 TCM Medical Centre	43224	7403	275	99	0	L.Table, Taman Pelangi, 64 Jalan Serampang, Johor Bahru, 80400	+6073331315
 潮江一品 · 粿条	46910	10201	11	99	1	188 Jalan Sri Pelangi, Johor Bahru, 80400	+60127986613
 玉梅潮州面薄	41381	6747	74	99	1	25, Jalan Keris 1, Johor Bahru, 80050	+60177762481
 美乐小贩中心	38934	2246	2	99	1	83, Jalan Kemuning, Johor Bahru, 80250	+60127698741
@@ -576,7 +576,7 @@ Petron Kebun Teh Utama	34070	3018	41	98	0	52, Jalan Kebun Teh, Johor Bahru, 8025
 Petronas	13294	3890	41	98	0	Lot PTB 21742, Mukim Bandar Johor bahru, Jalan Tun Razak	+601300888181
 Pink Palette Nail Spa	38553	6595	224	98	1	1 Jalan Seladang, Johor Bahru, 80250	+601116163789
 Pro Mobile Holiday Plaza LG39	36824	4102	53	98	0	Lg 39, Jalan Dato Sulaiman, Johor Bahru, 80250	+601152013333
-Purple Cane 紫藤 - Taman Sentosa	42404	657	135	98	1	7 Jalan Sutera, Johor Bahru, 80150	+60175844131
+Purple Cane 紫藤 - Taman Sentosa	42404	657	135	0	0	7 Jalan Sutera, Johor Bahru, 80150	+60175844131
 RTM Johor	20736	9621	626	98	1	Rtm Johor Bahru, Jalan Tasek Utara, 80100	+60197965276
 Rasa & Coffee	41864	7802	2	98	1	28, Jalan Abiad 1, Johor Bahru, 80400	+60197633557
 Ray Hair and Beauty Salon	39924	26599	224	98	1	43, Jalan Segget, Johor Bahru, 80000	+60167734671
@@ -650,7 +650,7 @@ the QUBE JB	39514	27394	2	98	1	Lot 7070, Jalan Trus, Johor Bahru, 80000	+6016780
 快乐斋素食馆	44709	722	184	98	1	16 Jalan Sutera, Johor Bahru, 80150	+60177234734
 新山关爱残障儿童福利中心-Pkiijb	56109	2238	98	98	1	40A Jalan Sultanah Rogayah, Johor Bahru, 80050	+6073338044
 海龙王海鲜酒楼	19535	25152	2	98	1	1D, Skudai Hwy, Johor Bahru, 80200	+6072241400
-湘杏中医 TCM Medical Centre	49704	11592	275	98	1	L.Table, Taman Pelangi, 64 Jalan Serampang, Johor Bahru, 80400	+6073331315
+湘杏中医 TCM Medical Centre	49704	11592	275	0	0	L.Table, Taman Pelangi, 64 Jalan Serampang, Johor Bahru, 80400	+6073331315
 瑞安炖汤美食馆 Restoran Swee Ang	47809	7298	11	98	1	70, Jalan Kuning, Johor Bahru, 80400	+6073337828
 阿里山茶餐室 Alisan restaurant	37409	6186	10	98	1	23, Jalan Serigala, Johor Bahru, 80250	+60127878859
 霍有用祖传秘方凉茶	39691	26841	242	98	1	1 Jalan Pasar, Johor Bahru, 80000	
@@ -978,7 +978,7 @@ Pakar Sakitpuan Tan	39918	8958	188	96	1	47, Jalan Harimau Tarum, Taman Century, 
 Pejabat Datuk Bandar Majlis Bandaraya Johor Bahru	37580	28480	307	96	0	Jalan Ibrahim, Johor Bahru, 80000	
 Pejabat Pilihan Raya Negeri Johor	35578	25307	72	96	1	Wisma Persekutuan, PEJ PILIHAN RAYA NEGERI JOHOR TINGKAT 6 BLOK B, Jalan Ayer Molek, Johor Bahru, 80000	+6072243516
 Permai Sports	40106	8537	246	96	1	59, Jalan Harimau Tarum, Johor Bahru, 80250	+60167166696
-Pertubuhan Kebajikan Cheng En JB 承恩儿童福利之家	49555	13382	98	96	1	1 Jalan Merah 11, Johor Bahru, 80400	+60197232747
+Pertubuhan Kebajikan Cheng En JB 承恩儿童福利之家	49555	13382	98	0	0	1 Jalan Merah 11, Johor Bahru, 80400	+60197232747
 Philip Chan Hair Studio	35754	3942	224	96	1	Holiday Plaza, F2, Jalan Dato Sulaiman, Taman Abad, Johor Bahru, 80250	+60167165517
 Pin Ming Xuan	37119	6529	329	96	0	10, Jalan Serigala, Johor Bahru, 80250	+60177677399
 Poliklinik Bio-Sucinas	182	2295	159	96	1	2, Jalan Padi 2, Johor Bahru, 81200	+6072366222
@@ -1231,7 +1231,7 @@ Ward Diraja	26805	26445	188	95	1	Jalan Abu Bakar, Johor Bahru, 80100
 Warong Wok Berapi	31857	17070	74	95	1	261, Jalan Abdul Rahman Andak, Johor Bahru, 80100	+60183704606
 Watsons	37978	5460	96	95	1	G8, Ground Floor, Holiday Plaza, Taman Century, Johor Bahru, 80250	+6073349201
 We One Auto Station	34401	6386	150	95	0	127, Jalan Dato Sulaiman, Johor Bahru, 80250	+60127185569
-Xaris Childcare & Kindergarten	43002	15515	106	95	1	18 Jalan Angkasa Mas 5, Tebrau, 81100	+60177202228
+Xaris Childcare & Kindergarten	43002	15515	106	0	0	18 Jalan Angkasa Mas 5, Tebrau, 81100	+60177202228
 YST YANG SHENG TANG WELLNESS CANTER 养生堂足浴中心 Taman Abad (KSL)	37034	6314	172	95	1	11, Jalan Serigala, Johor Bahru, 80250	+60179797838
 Yash South Indian Cuisine	31351	10433	60	95	1	No 4D, Susur 3, Jalan Tun Abdul Razak, Johor Bahru, 80250	+6072213290
 Yee Siang Confectionery	43952	1010	68	95	1	No. 30, Jalan Sutera 2, Johor Bahru, 80150	+6073337084
@@ -1282,7 +1282,7 @@ Demi Quaver Rock Academy	43724	13061	266	94	1	19A, Jalan Kuning 1, Johor Bahru, 
 Dosh	35777	25340	133	94	1	Sayap Kanan, Wisma PERKESO No 11, Lorong Sempelang, Johor Bahru, 80720	+60388865083
 Dr Chong Clinic Pelangi, Johor | Skin, Laser, Aesthetic	42718	7096	224	94	1	29, Jalan Serampang, Johor Bahru, 80050	+601156222860
 Emperor Cinemas Malaysia	44709	25495	65	94	0	R&F Mall, Johor Bahru, 80300	+6072767845
-Enoch House 以诺婚纱馆	41221	1040	45	94	1	2 Jalan Permas 11/19, Masai, 81750	+60169011663
+Enoch House 以诺婚纱馆	41221	1040	45	94	0	2 Jalan Permas 11/19, Masai, 81750	+60169011663
 F1 Car Wash	44031	2299	274	94	1	36 Jalan Sutera 4, Johor Bahru, 80150	+60143333899
 FC wellness Enterprise	38434	5929	23	94	1	G12 & 13, KSL City, 33, Jalan Seladang, Johor Bahru, 80250	+60167500170
 Family Spa 天天足浴3号店	35652	4407	23	94	1	180, Jalan Dato Sulaiman, Johor Bahru, 80250	+60166029896
@@ -1468,7 +1468,7 @@ Gerai Nor Amin	20053	24476	44	93	1	20, Jalan Mohammad Amin, Johor Bahru, 80200	+
 Gerai Nurfifin	29150	6259	44	93	1	No. G7, Medan Selera Dan Bazar Larkin, Jalan Tun Razak, Johor Bahru, 80350	+60167843724
 Goh Zha Lang Restaurant Taiwan Porridge @ Taman Sentosa 古早人台湾粥馆	45357	423	11	93	1	125, Jalan Sutera, Johor Bahru, 80150	+6073344526
 Greenland Jade Palace 绿地翡翠湾	9807	14420	6	93	0	Danga Bay, Jalan Skudai, Johor Bahru, 80200	+6072911100
-Greenland Jade Palace 绿地翡翠湾	9642	18227	6	93	0	Danga Bay, Jalan Skudai, Johor Bahru, 80200	+6072911100
+Greenland Jade Palace 绿地翡翠湾	9642	18227	6	0	0	Danga Bay, Jalan Skudai, Johor Bahru, 80200	+6072911100
 Guan Seng Canvas Sdn Bhd	29690	6975	367	93	1	10 Jalan Tun Abdul Razak Susur 4, Johor Bahru, 80100	+6072243416
 HOI Insurance & Takaful - MyEG UTC Johor	39031	26106	720	93	1	L3-UTC-15, UTC Johor, Johor Bahru, 80000	+6072070017
 Ha Long Bay Cafe	52497	18280	28	93	1	Stulang Laut Johor Bahru Malaysia	+60167280004
@@ -1477,7 +1477,7 @@ Haven & Feast 酒号花园	48873	6500	3	93	1	127, Jalan Serampang, Johor Bahru, 
 Hawk Tyre Service	48856	11541	104	93	1	108, Jalan Sri Pelangi, Johor Bahru, 80400	+6073326850
 Imobile88	36249	4207	53	93	1	Lg71 & LG RSY, 08, Jalan Dato Sulaiman, Johor Bahru, 80250	+60133838783
 Imperial Paragon Cuisine 百麗皇朝	38013	9509	2	93	1	Level 1, Grand Paragon Hotel, 18, Jalan Harimau, Johor Bahru, 80250	+6073383588
-Inter-Pacific Securities Sdn. Bhd. (Ps/12738-U)	33843	17125	45	93	1	Jalan Tun Abdul Razak, Johor Bahru, 80100	+6072260930
+Inter-Pacific Securities Sdn. Bhd. (Ps/12738-U)	33843	17125	45	93	0	Jalan Tun Abdul Razak, Johor Bahru, 80100	+6072260930
 JAC Recruitment Malaysia (Johor Office)	39560	24357	566	93	1	23a, Johor Bahru City Square, 108, Jalan Wong Ah Fook, 80000	+6072781122
 JBCrew Garage	9665	3856	134	93	1	Johor Bahru, 81200	+60127687231
 Johor Bahru Court Complex	36295	28160	345	93	1	Mahkamah Sesyen / Majistret Johor Bahru, Jalan Air Molek, 80000	+6072255000
@@ -1501,7 +1501,7 @@ Lynns Food & Beverage(tanhioknee)纸船鸡饭陈旭年	39065	28260	2	93	1	31, Ja
 Mahkamah Syariah Johor Bahru	28016	26957	345	93	1	Lot 259, Jalan Abu Bakar, Johor Bahru, 80100	+60127263686
 Mahkamah Tinggi Malaya Johor Bahru	45431	23309	345	93	1	MSC Cyberport Sdn Bhd, Tingkat 23, 23A, 25,, 5, Jalan Bukit Meldrum, Johor Bahru, 80300	+6072268153
 Majlis Kebudayaan Negeri Johor	25782	15682	133	93	1	JKR 296, Jalan Petri, Johor Bahru, 80100	+6072279362
-Makam Diraja Mahmoodiah	29792	21114	307	93	1	Jalan Mahmoodiah, Johor Bahru, 80100	
+Makam Diraja Mahmoodiah	29792	21114	307	93	0	Jalan Mahmoodiah, Johor Bahru, 80100	
 Masjid Sultan Abu Bakar, Johor Bharu	29229	27546	36	93	1	Masai	
 Medical, Liver and Gastro Specialist Center	38502	9884	188	93	1	No. 12B, Jalan Harimau, Johor Bahru, 80250	+6073358535
 Mee Peng	34497	9497	44	93	1	86, Jalan Dato Sulaiman, Johor Bahru, 80250	+60167767508
@@ -1556,7 +1556,7 @@ Top Speed 4W Exhaust	34514	8954	150	93	1	100, Jalan Dato Sulaiman, Johor Bahru, 
 Unforgettable Musang King	37660	5882	116	93	1	39, Jalan Serigala, Johor Bahru, 80250	+60143493493
 Up Town Johor Bahru	40510	27352	252	93	1	Pengurup Wang Nurazia - Jln Segget, 4 Jalan Pasar, Johor Bahru, 80000	
 Wei Sheng Wan Tan Mee	39082	1982	2	93	1	19, Jalan Geronggang, Johor Bahru, 80250	+60127771575
-Wirajaya Traditional Therapeutic Massage Center	7105	7831	23	93	1	Restoran Singgah Selalu, No-36 D.E.F Jalan Skudai, Johor Bahru	+60137302330
+Wirajaya Traditional Therapeutic Massage Center	7105	7831	23	93	0	Restoran Singgah Selalu, No-36 D.E.F Jalan Skudai, Johor Bahru	+60137302330
 Xray Department HSAJB	25918	25432	188	93	1	Jalan Abu Bakar, Johor Bahru	
 shieldacademy.jb	19410	17720	317	93	1	36 Jalan Kolam Ayer, Johor Bahru, 80100	+60137798746
 和乐屋	42046	12029	164	93	1	3M Tmn Pelangi, 106 Jalan Serampang, Johor Bahru, 80400	+601115580000
@@ -1586,8 +1586,8 @@ Car Comfort Shop	37711	2666	150	92	1	30, Jln Beringin, Johor Bahru, 80250	+60173
 Century Corner	34810	10529	2	92	1	Lot17885, Block G, Jalan Dato Abdullah Tahir, Johor Bahru, 80250	+601163776066
 D ' Rebung Spa	37273	24228	23	92	1	Jalan Abdullah Ibrahim, Johor Bahru, 80000	+60126522792
 D WELLNESS SPA (Massage & reflexology)皇家足浴六号店	38166	11468	332	92	1	25E Jalan Dato Abdullah Tahir, Johor Bahru, 80250	+60165777217
-Danga Bay City	5660	7342	243	92	1	1 Jalan Skudai, Johor Bahru, 80200	+60183864483
-Danga Bay City	9415	12734	243	92	1	1 Jalan Skudai, Johor Bahru, 80200	+60183864483
+Danga Bay City	5660	7342	243	92	0	1 Jalan Skudai, Johor Bahru, 80200	+60183864483
+Danga Bay City	9415	12734	243	0	0	1 Jalan Skudai, Johor Bahru, 80200	+60183864483
 De KPMJ Boutique Hotel	19200	19245	1	92	1	41 Jalan Kolam Ayer, Johor Bahru, 80100	+6072070330
 Fendy D'Tarom Corner - Western Food	28768	18427	76	92	1	6 Jalan Tarom, Johor Bahru, 80100	+60127280783
 Final Touch Hair Studio	45067	7231	224	92	1	No.132, Ground Floor, Jalan Serampang, Taman Pelangi, Johor Bahru,, 80400, 80050	+60172749314
@@ -1611,7 +1611,7 @@ Jabatan Kesihatan Negeri Johor	35879	24831	331	92	1	Pejabat T.Pengarah Kesihatan
 Johore Bar	35322	18081	5	92	1	5 Jalan Tun Abdul Razak Susur 1/1, Johor Bahru, 80000	+6072209797
 Joo Yee Ais Kacang	47309	16331	229	92	1	Jalan Biru 3, Johor Bahru, 80400	+60197719112
 KIMDO BBQ (City Square)	39520	23825	2	92	0	J3 (Level 3, 19B, Jalan Wong Ah Fook, Johor Bahru, 80000	+60127598838
-KSL Resort	38007	8591	1	92	1	33, Jalan Seladang, Johor Bahru, 80250	+6072882888
+KSL Resort	38007	8591	1	0	0	33, Jalan Seladang, Johor Bahru, 80250	+6072882888
 Kang Bee Hong 慷美峰 (Taman Sentosa)	42257	2294	2	92	1	27, Jalan Sutera 1, Johor Bahru, 80150	+60189597929
 Kintaro Japanese Izakaya & Sake Bar	42023	631	2	92	1	87, Jalan Sutera 1, Johor Bahru, 80150	+60139327726
 Klinik Pergigian Dr Matthew Hong	40801	6086	35	92	1	106, Jalan Harimau Tarum, Johor Bahru, 80250	+60127815576
@@ -1847,7 +1847,7 @@ Cutdomos Hair Studio Pelangi	45852	6848	111	90	1	71, Jalan Serampang, Johor Bahr
 Dinoya Cafe	31334	9010	2	90	1	7m, Jalan Tun Abdul Razak, Johor Bahru, 80100	+601116883038
 Double H Motor	35248	18163	268	90	1	3 Jalan Tun Abdul Razak Susur 1/1, Johor Bahru, 80000	+60167152744
 Dr Fabian James Kurian (Victory IVF Fertility Centre)	36448	21361	623	90	1	02-04, Level 2, Medical Suites, Menara Landmark, 12, Jalan Ngee Heng, Johor Bahru, 80000	+6072722980
-FIPAI Car Beauty Centre	38945	5155	274	90	1	15 Jalan Mutiara Emas 9/5, Tebrau, 81100	+60123572278
+FIPAI Car Beauty Centre	38945	5155	274	0	0	15 Jalan Mutiara Emas 9/5, Tebrau, 81100	+60123572278
 Familia Southern Bistro	40299	25164	139	90	1	31 Jalan Meldrum, Johor Bahru, 80000	+60179079620
 Fast Bikes Motorcycles and Cars Johor Bahru	19365	17343	268	90	1	8 Jalan Kolam Air 1, Johor Bahru, 80100	+6072073007
 GKM Motors	39338	17610	134	90	1	73, TAMAN, Jalan Storey, Johor Bahru, 80300	+60127208245
@@ -1900,10 +1900,10 @@ Pinnacle Tower Homestay	35157	10839	70	90	1	PTB 18921, Jalan Dato Abdullah Tahir
 Plaza Mentari & Sun City	43025	13507	6	90	1	Johor Bahru, 80400	
 Q-dees Taman Century	38138	8407	106	90	1	15 Jalan Seladang, Johor Bahru, 80250	+60167116063
 Restoran Anjung Warisan	25849	16066	16	90	1	Jalan Mariamah, Johor Bahru, 80100	
-Restoran Ummi Kitchen	39350	11277	121	90	0	No.52 Jln Damansara Aliff 3, Johor Bahru, 81200	+60199664886
+Restoran Ummi Kitchen	39350	11277	121	0	0	No.52 Jln Damansara Aliff 3, Johor Bahru, 81200	+60199664886
 Rong shu xia 榕树下	31806	12101	2	90	1	1, Jalan Kebun Teh Lama, Johor Bahru, 80250	
 SOHO SPA	37626	5960	23	90	0	33 Jalan Serigala, Johor Bahru, 80250	+60167130776
-SSM Menara Ansar	37290	14689	278	90	1	Podium 5, Johor Bahru	
+SSM Menara Ansar	37290	14689	278	90	0	Podium 5, Johor Bahru	
 SUS Academy	36454	21332	535	90	1	Unit 31-01, Level 31, Menara Landmark, 12, Jalan Ngee Heng, Johor Bahru, 80000	+60182226206
 Saffron Mantra Cafe	41756	7821	60	90	1	24 Jalan Abiad, Johor Bahru, 80400	+60163753137
 Sai Baba Society Of Malaysia	39782	27563	314	90	0	Johor Bahru	
@@ -1923,8 +1923,8 @@ Vishwalaya	34946	17534	145	90	1	35 & 37, Jalan Tun Abdul Razak Susur 1/1, Johor 
 Wisma Tiong Hua @ Johor Bahru	43610	5295	243	90	1	Johor Bahru	+6072788999
 Wonder Play Tots Child Care Centre	5301	7864	84	90	1	G 08, Blok, 4, Danga Bay, Johor Bahru, 80200	+601110907075
 Yayasan Bandaraya Johor Bahru	36152	27708	98	90	1	No. 08-05, Tingkat 8, Menara Tabung Haji, Jalan Ayer Molek, Johor Bahru, 81720	+6072248950
-Yong Yong Ice Kacang	25076	24115	55	90	1	18 Jalan Sungai Chat, Johor Bahru, 80100	+601111111233
-Yong Yong Ice Kacang	20429	24529	55	90	1	18 Jalan Sungai Chat, Johor Bahru, 80100	+601111111233
+Yong Yong Ice Kacang	25076	24115	55	90	0	18 Jalan Sungai Chat, Johor Bahru, 80100	+601111111233
+Yong Yong Ice Kacang	20429	24529	55	0	0	18 Jalan Sungai Chat, Johor Bahru, 80100	+601111111233
 i vege	46381	8757	184	90	1	16a Jalan Pingai, Johor Bahru, 80400	+60167222830
 來回發神料有限公司	41796	5338	135	90	1	87 Jalan Keris, Johor Bahru, 80050	+60167137707
 全旺茶餐室	39577	17671	2	90	1	71, Jalan Storey, Johor Bahru, 80300	
@@ -1971,7 +1971,7 @@ Cowboy Fitness	48417	11427	49	89	1	124&126, Jalan Sri Pelangi, Johor Bahru, 8040
 Dewan Serbaguna Jalan Barli 1	4141	2021	243	89	1	38 Jalan Barli 1/5, Johor Bahru, 81200	
 Dr Cermin	34691	5460	392	89	1	148, Jalan Dato Sulaiman, Johor Bahru, 80250	+60127963990
 E & Y Restoran	41335	474	28	89	1	53 Jalan Meranti Merah, Johor Bahru, 80250	+6073357786
-Els Johor Bahru	45072	12785	427	89	1	15 Jalan Kuning, Johor Bahru, 80400	+6075502271
+Els Johor Bahru	45072	12785	427	89	0	15 Jalan Kuning, Johor Bahru, 80400	+6075502271
 Empire Sushi	13613	21188	175	89	1	19 Jalan Skudai, Johor Bahru, 80200	+60380800273
 Fives Hotel	38081	22345	1	89	0	45 Jalan Wong Ah Fook, Johor Bahru, 80000	+601165254858
 Gerai Selera A Tasek	8732	6237	121	89	1	Jalan Lembah, Johor Bahru, 80200	+60122764428
@@ -1982,7 +1982,7 @@ Hong Fong Liquor	43554	13086	247	89	1	29 Jalan Kuning, Johor Bahru, 80400	+60733
 Hs Tint Works专业汽车隔热膜	37887	2214	280	89	1	10 Jalan Bedara, Johor Bahru, 80250	+60187944792
 Ikan Bakar Sin Kee	38804	7704	95	89	1	15 Jalan Musang Bulan, Johor Bahru, 80250	
 Jabatan Agama Islam Negeri Johor	27095	25226	133	89	0	Aras 4, Blok A, Pusat Islam Iskandar Johor, Jalan Masjid Abu Bakar, Karung Berkunci 725, Johor Bahru, 80990	+6072076333
-Jabatan Agama Islam Negeri Johor	29423	26951	133	89	1	Aras 4, Blok A, Pusat Islam Iskandar Johor, Jalan Masjid Abu Bakar, Karung Berkunci 725, Johor Bahru, 80990	+6072076333
+Jabatan Agama Islam Negeri Johor	29423	26951	133	0	0	Aras 4, Blok A, Pusat Islam Iskandar Johor, Jalan Masjid Abu Bakar, Karung Berkunci 725, Johor Bahru, 80990	+6072076333
 Jabatan Perhubungan Perusahaan Johor Bahru	35242	24715	133	89	1	Wisma Persekutuan, Johor Bahru, 80000	+6072243011
 Jet Tyre Express and Trading	39429	11054	150	89	1	15, Jalan Harimau Tarum, Johor Bahru, 80300	+60167091101
 Jpn Utc Johor Bahru	38917	25478	133	89	1	Level 5, Galeria @ Plaza Kotaraya, Johor Bahru, 80000	
@@ -2047,7 +2047,7 @@ Tidak diberi nama	39685	27905	216	89	1	Johor Bahru Pasar Malam, 53 Jalan Tan Hio
 Tune Up Auto Service	38963	5223	150	89	1	288, Jalan Dato Sulaiman, Johor Bahru, 80250	+60127688833
 U Tint Tampoi 淡杯优隔热膜专家	688	3454	6	89	0	1 Jalan Skudai, Johor Bahru, 80200	+60187719000
 Ungku Mohsin Heng Heng Laksa	41079	9936	11	89	1	4 Jalan Maju, Johor Bahru, 80400	+60172758011
-Village Grocer	261	3708	13	89	1	Paradigm Mall, 2F Jalan Skudai, Johor Bahru, 81200	+6072448716
+Village Grocer	261	3708	13	0	0	Paradigm Mall, 2F Jalan Skudai, Johor Bahru, 81200	+6072448716
 Warung Saga	31260	21359	16	89	0	5, Jalan Mahmoodiah, Johor Bahru, 80100	+60174449910
 Watsons	42547	670	181	89	1	Lot L3-14A, Kompleks Pusat, Bandar Pasir Gudang, Johor Bahru, 81200	+6088267788
 Xiao Lao Ban Luk Luk	45960	7198	186	89	1	Jln Sri Pelangi 4, Johor Bahru, 80400	+60167318565
@@ -2081,14 +2081,14 @@ Cycle Evasion Automotive	40351	2755	61	88	1	157, Jln Beringin, Johor Bahru, 8025
 Di Baggai Mookata (80400)	41352	9717	2	88	1	29, Jalan Maju, Johor Bahru, 80400	+60107171999
 Digi Specialized Store	38718	6110	156	88	1	KSL City Mall & Hotel, LG-79, Jalan Seladang, Johor Bahru, 80250	+60197092288
 E Beauty Academy	48765	11480	224	88	1	110a Jalan Sri Pelangi, Johor Bahru, 80400	+60127709998
-Els Johor Bahru	40214	10356	427	88	1	15 Jalan Kuning, Johor Bahru, 80400	+6075502271
+Els Johor Bahru	40214	10356	427	0	0	15 Jalan Kuning, Johor Bahru, 80400	+6075502271
 Eshan Beauty Spa - KSL	38678	7504	23	88	1	L1-38,39&40 @ KSL city, 33, jalan seladang, taman abad, Johor Bahru, 80250	+60167223083
 Exte Hair Salon	46687	8656	111	88	0	32, Jalan Pingai, Johor Bahru, 80400	+6073334331
 Eyesmate Optical	39486	24082	327	88	1	Lot M1-13, Level 1, City Square, Jalan Wong Ah Fook, Johor Bahru, 80000	+6072231898
 G2000	39440	21815	25	88	1	Lot G19 GF Komtar Shopping Mall, Johor Bahru, 80000	
 GIATMARA Negeri Johor	40282	27129	133	88	1	Level 4, Bangunan Mara, Jalan Segget, Johor Bahru, 80000	+6072244032
-Grille TOUS	27500	13190	2	88	1	B5 Johor Street Market, Johor Bahru, 80100	+601125728377
-Grille TOUS	9966	15182	2	88	1	B5 Johor Street Market, Johor Bahru, 80100	+601125728377
+Grille TOUS	27500	13190	2	88	0	B5 Johor Street Market, Johor Bahru, 80100	+601125728377
+Grille TOUS	9966	15182	2	0	0	B5 Johor Street Market, Johor Bahru, 80100	+601125728377
 Gunung Panti Barat	3458	2969	7	88	0	Jalan Susur Panti, Johor Bahru, 81900	
 Hanns Galaxy	43292	602	156	88	1	47, Jalan Sutera, Johor Bahru, 80150	+60166787685
 Hawk Rent A Car	37353	21676	107	88	1	Jalan Wong Ah Fook, Johor Bahru, 80000	+6072242849
@@ -2128,8 +2128,8 @@ Pejabat Persekutuan Pengakap Malaysia Negeri Johor	19507	16976	133	88	1	1 Jalan 
 Perfect Line Face & Body	36426	4336	23	88	1	F4, Holiday Plaza, Jalan Dato Sulaiman, Taman Century, Johor Bahru, 80250	+6073351160
 Persatuan Cerebral Palsy Johor	34292	19275	30	88	1	161 Jalan Dato Setia, Johor Bahru, 80100	+6072235452
 Pisco Bistro and Pub	44765	7241	171	88	1	120, Jalan Serampang, Johor Bahru, 80400	+60177256195
-Ppki Sjkc Foon Yew 3	29815	2429	40	88	1	Jalan Dato Jaafar, Larkin., Johor Bahru, 80350	+6072220368
-Pusat Akuatik MBJB Larkin	30191	2619	217	88	1	Pusat Akuatik MBJB Arena Larkin, Taman Dato Onn Jaffar, Johor Bahru, 80350	
+Ppki Sjkc Foon Yew 3	29815	2429	40	88	0	Jalan Dato Jaafar, Larkin., Johor Bahru, 80350	+6072220368
+Pusat Akuatik MBJB Larkin	30191	2619	217	0	0	Pusat Akuatik MBJB Arena Larkin, Taman Dato Onn Jaffar, Johor Bahru, 80350	
 Ramada Suites by Wyndham The Straits Johor Bahru	24439	19930	1	88	0	Jalan Abdul Samad, Johor Bahru, 80100	+60124059866
 Rania Optometrist HQ	7008	5334	258	88	1	100 Jalan Tun Abdul Razak, Johor Bahru, 80350	+60197519679
 Restoran Haji Sait Zam Zam Bistro (Muslim Owned)	39144	17677	2	88	1	77, Jalan Storey, Johor Bahru, 80300	+601170179500
@@ -2151,13 +2151,13 @@ TM Johor Bahru	37569	25225	156	88	1	Johor Bahru
 Tadika Al Baghdadi	30338	23825	106	88	1	6, Jalan Dato Menteri, Johor Bahru, 80000	+60137024014
 Tadika Dzul Iman, Jalan Abd Samad	22607	18035	106	88	1	42, Jalan Abdul Samad, Johor Bahru, 80100	+60167657201
 Tai Seng Kooi Motorsports	41437	5171	134	88	1	91 & 91A, Jalan Perisai, Johor Bahru, 80050	+6073323993
-TaoYuan桃園 大马与各国特色土产零食	38303	6205	2	88	1	11 Jalan Seladang, Johor Bahru, 80250	+60167133068
-TaoYuan桃園 大马与各国特色土产零食	47684	314	2	88	1	11 Jalan Seladang, Johor Bahru, 80250	+60167133068
+TaoYuan桃園 大马与各国特色土产零食	38303	6205	2	88	0	11 Jalan Seladang, Johor Bahru, 80250	+60167133068
+TaoYuan桃園 大马与各国特色土产零食	47684	314	2	0	0	11 Jalan Seladang, Johor Bahru, 80250	+60167133068
 Teng Machinery & Engineering Services	9517	5627	150	88	1	79, Jalan Glasiar, Johor Bahru, 80200	+60137837750
 The Gardens At Polo Park	60512	4688	80	88	1	Jalan Bentara Luar 7, Plentong, Johor Bahru	
 The X-Ray Specialist Clinic	36295	20849	159	88	1	GROUND FLOOR, IBRAHIM INTERNATIONAL BUSINESS DISTRICT, Wisma Maria, SUITE 01-04, Jalan Ngee Heng, Johor Bahru, 80888	+6072882013
-TheOochadon遇茶濃	36710	7959	44	88	1	75 Jalan Harimau, Johor Bahru, 80250	+60124241388
-TheOochadon遇茶濃	40340	7670	44	88	1	75 Jalan Harimau, Johor Bahru, 80250	+60124241388
+TheOochadon遇茶濃	36710	7959	44	88	0	75 Jalan Harimau, Johor Bahru, 80250	+60124241388
+TheOochadon遇茶濃	40340	7670	44	0	0	75 Jalan Harimau, Johor Bahru, 80250	+60124241388
 Time Nook Cafe	37990	2044	2	88	1	16 Jalan Bedara, Johor Bahru, 80250	+60177407048
 Tmn Sentosa,jb	42660	694	64	88	0	Johor Bahru	
 Toyota Capital Malaysia	36141	10821	178	88	1	Unit 18.02, 18th Floor, 15, Jalan Dato Abdullah Tahir, Johor Bahru, 80300	+6073355578
@@ -2240,7 +2240,7 @@ Prodrive Enterprise	31715	8963	87	87	1	8-D, Jalan Tun Abdul Razak (Susur 3), Joh
 Project R Performance Motor Sports	40197	4776	150	87	1	213, Jalan Dato Sulaiman, Johor Bahru, 80250	+601127199291
 Qasswa Travel & Tours (M)	1353	3588	8	87	1	16, Jalan Padi 1, Johor Bahru, 81200	+60127336169
 Restaurant Kong Wah	38291	2246	2	87	1	No. 61, Jln Beringin, Johor Bahru, 80250	+6073334248
-SSM Menara Ansar	38650	25240	278	87	1	Podium 5, Johor Bahru	
+SSM Menara Ansar	38650	25240	278	0	0	Podium 5, Johor Bahru	
 Sek Men Islam Johor Bahru	34525	20560	50	87	1	Kompleks Pendidikan Al Hikmah Johor Bahru, Pekan Rabu, 81200	+6072075431
 Sekolah Kebangsaan Angkatan Tentera	37446	3467	40	87	0	Jalan Balau, Kebun Teh, Johor Bahru, 80250	+6073339334
 Sin Hou Motor Trading	30936	10690	134	87	1	3b, Jalan Tun Abdul Razak (Susur 4), Johor Bahru, 80000	+60109370686
@@ -2268,8 +2268,8 @@ Yun Nam Hair Care Sdn. Bhd	40260	10275	224	87	1	5th Floor, Plaza Pelangi, Jalan 
 爱加倍美食中心	48264	8510	2	87	1	49, Jalan Kuning, Johor Bahru, 80400	+60127696481
 萌茶茶 Cafe	38280	11835	28	87	1	26b Jalan Dato Abdullah Tahir, Johor Bahru, 80250	+60129985282
 观音堂	48497	16055	257	87	1	19, Jalan Biru 2, Johor Bahru, 80400	+6073363089
-辣妹子烤鱼鸡公煲	9403	18100	74	87	1	JAW SEAFOOD GREENLAND DANGABAY jalan Persiaran abu bakar sultan,Danga bay 80200 Johor Bahru	+601152081116
-222 Wellness Centre	36716	8526	23	86	1	49 Jalan Harimau Telap, Johor Bahru, 80250	+601159887751
+辣妹子烤鱼鸡公煲	9403	18100	74	0	0	JAW SEAFOOD GREENLAND DANGABAY jalan Persiaran abu bakar sultan,Danga bay 80200 Johor Bahru	+601152081116
+222 Wellness Centre	36716	8526	23	86	0	49 Jalan Harimau Telap, Johor Bahru, 80250	+601159887751
 AF R&F Mall JB	43610	26282	277	86	0	Lot 1-015 to Lot1-021 R&F Mall, Tanjung Puteri, Johor Bahru, 80300	+60125250857
 Agape Food Centre	48179	8500	10	86	1	67, Jalan Kuning, Johor Bahru, 80400	
 Al Damascus JB	37529	24333	207	86	1	110, Jalan Padi Makmur Bandar Baru UDA, Johor Bahru, 81200	+60198955564
@@ -2366,12 +2366,12 @@ Zona Ayam Penyet	40169	9955	16	86	1	Taman Pelangi, Johor Bahru, 81100
 新记海咪铁板烧鱼Ikan Bakar SIN KEE	38741	9444	147	86	1	10 Jalan Musang Belang, Johor Bahru, 80250	
 永生堂中医诊所	43127	1797	188	86	1	30 Jalan Sutera 3, Johor Bahru, 80150	
 泗强中医	44481	4956	466	86	1	22 Jalan Keris, Johor Bahru, 80050	+6073316767
-芙蓉烧蟹 Johor Bahru	35788	9453	95	86	1	Taman Century, 215 Jalan Dato'Sulaiman, Johor Bahru, 80250	+60175221459
-芙蓉烧蟹 Johor Bahru	40282	7916	95	86	1	Taman Century, 215 Jalan Dato'Sulaiman, Johor Bahru, 80250	+60175221459
+芙蓉烧蟹 Johor Bahru	35788	9453	95	86	0	Taman Century, 215 Jalan Dato'Sulaiman, Johor Bahru, 80250	+60175221459
+芙蓉烧蟹 Johor Bahru	40282	7916	95	0	0	Taman Century, 215 Jalan Dato'Sulaiman, Johor Bahru, 80250	+60175221459
 许记云吞面-Jalan Dato Sulaiman	34258	9947	121	86	1	77 Jalan Dato'Sulaiman, Johor Bahru, 80250	+60167855886
 Adarwina Media	13437	23495	509	85	1	Kings Bay, Persiaran Danga Perdana, Johor Bahru, 80200	+6597924748
 Aimans Station	30623	21714	2	85	1	KARLS\n4b, Jalan Mahmoodiah, \nKampung Mahmoodiah, Johor Bahru, 80100	+60127010323
-Aimans Station	37273	2253	2	85	1	KARLS\n4b, Jalan Mahmoodiah, \nKampung Mahmoodiah, Johor Bahru, 80100	+60127010323
+Aimans Station	37273	2253	2	0	0	KARLS\n4b, Jalan Mahmoodiah, \nKampung Mahmoodiah, Johor Bahru, 80100	+60127010323
 An-Nur Kota Raya Mosque	38661	25677	36	85	1	Johor Bahru	
 Arthur Lee & Company	46723	15463	342	85	0	Nu Skin @ Menara Pelangi, 13 Jalan Kuning, Johor Bahru, 80400	+6073351928
 Austin Hills Country Resorts	38945	3693	1	85	1	"Lot Ptd 58061, Taman Mount Austin, Mukim Tebrau, P.o. Box 155", Johor Bahru	+6073524300
@@ -2575,14 +2575,14 @@ Yomie's Rice X Yogurt - Tan Hiok Nee	39833	27801	10	84	0	67 Jalan Tan Hiok Nee, 
 成成药业酒庄 KEDAI UBAT SENG SENG - Taman Pelangi	48270	11484	188	84	0	128 Jalan Sri Pelangi, Johor Bahru, 80400	+6073330654
 手工面粉糕	41091	10059	74	84	1	4, Jalan Maju, Johor Bahru, 80400	+60106502296
 满汉大丰牛肉面 Manhan Beef Noodle	37131	6266	2	84	1	11 Jalan Serigala, Johor Bahru, 80250	+60125133747
-糖朝茶餐厅	28672	24576	2	84	1	G-075/076,JALAN TANJUNG PUTERI 1, R&F TANJUNG PUTERI , 80300 JOHOR BAHRU ,JOHOR ,MALAYSIA	+60125882143
-糖朝茶餐厅	43650	25666	2	84	1	G-075/076,JALAN TANJUNG PUTERI 1, R&F TANJUNG PUTERI , 80300 JOHOR BAHRU ,JOHOR ,MALAYSIA	+60125882143
+糖朝茶餐厅	28672	24576	2	84	0	G-075/076,JALAN TANJUNG PUTERI 1, R&F TANJUNG PUTERI , 80300 JOHOR BAHRU ,JOHOR ,MALAYSIA	+60125882143
+糖朝茶餐厅	43650	25666	2	0	0	G-075/076,JALAN TANJUNG PUTERI 1, R&F TANJUNG PUTERI , 80300 JOHOR BAHRU ,JOHOR ,MALAYSIA	+60125882143
 老表小炒	42837	6602	11	84	1	59 Jalan Badik 1, Johor Bahru, 80050	+60189866828
 联邦调茶局VSummerPlace	44185	23560	28	84	0	JALAN TRNTERAM, Johor Bahru, 80300	
 荣成大树下面粉粿	47917	8678	2	84	1	71, Jalan Kuning, Johor Bahru, 80400	+60177678813
 许记云吞面 ''炫华美食坊'' Restoran Xuan Hua柔佛新山大马花园	43434	5133	74	84	0	2 Jalan Kelewang, Johor Bahru, 80050	
 鼎潮61潮州粥 (Ding Chao 61)	42262	3451	2	84	1	161, Jalan Keris 1, Johor Bahru, 80050	+60132823361
-222 Wellness Centre	35782	5356	23	83	1	49 Jalan Harimau Telap, Johor Bahru, 80250	+601159887751
+222 Wellness Centre	35782	5356	23	0	0	49 Jalan Harimau Telap, Johor Bahru, 80250	+601159887751
 99SpecMart Tebing Dato Onn	37916	8892	258	83	1	LOT S-09 TAMAN RIVERSIDE, TEBING BANDAR DATO ONN, JALAN DATO ONN, Tebrau, 81100	+60169356860
 Abuba Teleshop	29593	845	53	83	1	40, Jalan Saksama, Johor Bahru, 80350	+60179797630
 Ah Kun Penang Asam Laksa	44674	748	74	83	1	22, Jalan Sutera, Johor Bahru, 80150	+60167833373
@@ -2710,7 +2710,7 @@ Johore Central Store Sdn Bhd	39293	24201	194	82	1	55-58 Jalan Ibrahim, Johor Bah
 KG Sungai Melayu	26106	26500	64	82	0	Johor Bahru	
 Kedai Makan Ismail Bawah Pokok	36238	20829	16	82	0	Jalan Ngee Heng, Johor Bahru, 80000	
 Kens Design	42188	1127	25	82	1	73, Jalan Sutera 1, Johor Bahru, 80150	+6073324658
-Larkinton Johor Bahru	19120	2580	520	82	1	LOT PTB 24466, Jalan Tun Abdul Razak, Johor Bahru, 80200	+60137773828
+Larkinton Johor Bahru	19120	2580	520	82	0	LOT PTB 24466, Jalan Tun Abdul Razak, Johor Bahru, 80200	+60137773828
 Lee Nursery	34172	7146	480	82	0	102 Jalan Wijaya, Johor Bahru, 80250	
 Long cheng motor services 龙城专业维修和改装摩托	35134	18365	224	82	0	4 Jalan A Off Tun Abdul Razak, Johor Bahru, 80000	+60167751580
 Lovely NAIL and Eyelash	38382	6458	6	82	0	27 Jalan Seladang, Johor Bahru, 80250	+601116872773
@@ -2744,7 +2744,7 @@ Warung Pojok Mbak Siti	57036	315	108	0	0	4 Jalan Indah 1/4, Iskandar Puteri, 791
 Wellness Laboratories Centre Sdn.bhd	41119	6316	224	82	0	47 Jalan Perisai, Johor Bahru, 80050	
 Xingfu Garden 幸福花园	42985	7040	2	82	1	33, Jalan Serampang, Johor Bahru, 80050	+6073311138
 Yu Pet Shop 御宠阁	45914	8855	273	82	1	6-01, Jalan Pingai, Johor Bahru, 80400	+601168125786
-元气 YuanQi Cafe	40248	9600	28	82	0	3 Jalan Austin Heights Utama, Tebrau, 81100	+60108229922
+元气 YuanQi Cafe	40248	9600	28	0	0	3 Jalan Austin Heights Utama, Tebrau, 81100	+60108229922
 兴瓦煲鸡饭	44037	24537	11	82	0	Jalan Bertingkat Skudai, Taman Bukit Mewah, 81200 Johor Bahru, Johor, 80300	
 大眼睛妈咪冰饭	43821	1865	58	82	1	Johor Bahru	+60137248218
 新山大马花园镇南古庙	41636	6271	90	82	1	Johor Bahru	+60189005119
@@ -2754,7 +2754,7 @@ Yu Pet Shop 御宠阁	45914	8855	273	82	1	6-01, Jalan Pingai, Johor Bahru, 80400
 昇记自家手工鱼丸	44088	1866	147	82	1	Johor Bahru	+60143165768
 春泥画院新山	46825	8907	535	82	1	38a Jalan Kuning, Johor Bahru, 80400	+60127300191
 柔佛潮州八邑會館	35447	18014	146	82	1	2 Jalan Tun Abdul Razak Susur 1/1, Johor Bahru, 80000	+60167148108
-沸腾烤鱼-中国最地道的烤鱼—富力广场店	49328	8698	226	82	1	G144&145，R&F Mall, Mercu 1, Jalan Tanjung Puteri, 80300 Johor Bahru, Malaysia	+6072673929
+沸腾烤鱼-中国最地道的烤鱼—富力广场店	49328	8698	226	0	0	G144&145，R&F Mall, Mercu 1, Jalan Tanjung Puteri, 80300 Johor Bahru, Malaysia	+6072673929
 温馨养生馆 Taman Pelangi	47160	8531	23	82	1	54 Jalan Pingai, Johor Bahru, 80400	+6073621190
 阿勒汽车维修	31818	8808	150	82	1	8F, Jalan Tun Abdul Razak (Susur 3), Johor Bahru, 80250	+60146036189
 顺利海鲜鱼头炉	41460	9859	11	82	1	20 Jalan Maju, Johor Bahru, 80400	+60167078411
@@ -2790,7 +2790,7 @@ KPI Broadway Cinema	39912	26085	65	81	1	Johor Bahru	+6072233568
 Kampung Heritage	39321	2910	121	81	1	54, Jln Beringin, Johor Bahru, 80250	+601169639091
 Kopi Campur	38587	5819	10	81	0	Near sushi king, Ksl city mall Jalan seladang taman abad lower ground Kopi Campur, Johor Bahru, 80250	
 Kuala Lumpur City Centre	41796	24495	1	81	1	Johor Bahru	
-Larkinton Johor Bahru	29263	6257	520	81	1	LOT PTB 24466, Jalan Tun Abdul Razak, Johor Bahru, 80200	+60137773828
+Larkinton Johor Bahru	29263	6257	520	0	0	LOT PTB 24466, Jalan Tun Abdul Razak, Johor Bahru, 80200	+60137773828
 MEGA Hair & Beauty Kota Masai.2	30168	18648	23	81	0	48 Jalan Pasar, Masai, 81750	+60123294456
 MR DIY	40351	10575	38	81	1	NO. 2, LOT NO. 4.30, LEVEL 4, PLAZA PELANGI, Jalan Kuning, Johor Bahru, 80400	+60389611338
 Marine beach bar	8761	9870	5	81	0	Jalan Skudai, Johor Bahru, 80200	
@@ -2838,7 +2838,7 @@ WinsPro Windscreen Specialist	37216	4764	392	81	1	218, Jalan Dato Sulaiman, Joho
 AMZ Automobile	40408	4851	61	80	1	350, Jalan Dato Sulaiman, Johor Bahru, 80250	+60167664669
 Aik Hua Kopi 裕華	51757	11995	2	80	1	Taman Pelangi, 4 Jalan Sri Pelangi, Johor Bahru, 80400	+60197663882
 Alpha Dental Specialist • 新山牙科专科 • Pusat Pakar Pergigian Alpha Dental	41727	7154	35	80	1	7, Jalan Serampang, Johor Bahru, 80050	+60139131688
-Apai23	1775	4468	268	80	1	268 Jalan Kaloi, Skudai, 81300	+601123518903
+Apai23	1775	4468	268	0	0	268 Jalan Kaloi, Skudai, 81300	+601123518903
 Arkib Negara Malaysia Negeri Johor	35885	25384	133	80	1	Tingkat 7, Blok B, Wisma Persekutuan, Jalan Ayer Molek, Johor Bahru, 80000	+6072282052
 BIG Pharmacy	39298	26279	181	80	1	No 107 & 107A, 108 &108A, Jalan Trus, Johor Bahru, 80000	+60167028658
 Bakery Twin	45152	4378	68	80	1	10, Jalan Kerambit, Johor Bahru, 80050	+601133764534
@@ -2865,7 +2865,7 @@ GT Performance Motor Sport	8795	5720	45	80	1	107, Jalan Glasiar, Johor Bahru, 80
 Galeri Darul Hidayah	39020	25723	135	80	1	L1-23 Level 1, Galeria @ Kotaraya, Jalan Trus, Johor Bahru, 80000	+60125840361
 Gerai Pak Atan	48065	8789	2	80	1	Jalan Jingga, Johor Bahru, 80000	+60127879186
 Great Eastern Life Assurance	40754	10785	270	80	1	10th Floor, Jalan Kuning, Johor Bahru, 80400	+6073341022
-HSIJB Blood Donation Drive Schedule	43149	25234	133	80	1	Hospital Sultan Ismail, Jalan Persiaran Mutiara Emas Utama, Johor Bahru, 81100	+6073565000
+HSIJB Blood Donation Drive Schedule	43149	25234	133	0	0	Hospital Sultan Ismail, Jalan Persiaran Mutiara Emas Utama, Johor Bahru, 81100	+6073565000
 Heesan Chatei 囍叁茶季	46603	9266	58	80	1	12 Jalan Perang, Johor Bahru, 80400	+60127757020
 Hotel O Tampoi Sojourn	2895	1257	1	80	1	Jalan Jagong 1, Kampung Skudai Kiri, Bandar Baru Uda, Johor Bahru, Johor, Malaysia, Johor Bahru	
 Hwa Ching Games	38570	6291	414	80	1	L2-53, KSL City, Jalan Seladang, Johor Bahru, 80250	+60167151135
@@ -3250,7 +3250,7 @@ CTC Skyone	39890	16941	123	77	1	PTB 18842 Lorong 2, Mukim, Bandar Johor Bahru, 8
 Cadia Nail Beauty	36403	4073	214	77	0	Holiday Plaza, Johor Bahru, 80250	
 Cafe Chendol Pantai Lido	39259	25944	229	77	0	Aras 1, UTC Johor Galleria@Kotaraya, Johor Bahru, 80000	
 Cafe Jom Bali	32671	14056	28	77	0	Danga City Mall, Johor Bahru, 80000	
-Cals Detailing	35453	21302	189	77	0	81 & 83 Jalan Jaya Putra 7/9 Taman JP Perdana, Johor Bahru, 81100	+60124898297
+Cals Detailing	35453	21302	189	0	0	81 & 83 Jalan Jaya Putra 7/9 Taman JP Perdana, Johor Bahru, 81100	+60124898297
 Cane-Link Sdn Bhd	39259	11348	124	77	1	No. 9, Jalan Harimau Tarum, Taman Century, Johor Bahru, 80250	+6073332955
 Canton Boy	39452	17057	139	77	0	L2-02 & L2-02 (AA), Level 2, SKS CITY MALL JBCC, Jalan Storey, Bukit Senyum, 80300 Johor Bahru, Johor Darul Ta'zim, Malaysia	
 Captain'S Cabin Coffee House	41522	5102	55	77	1	95 Jalan Perisai Taman Sri Tebrau, Johor Bahru, 80050	+6073331471
@@ -3491,8 +3491,8 @@ J.A. Residence Hotel JB	40630	26904	1	77	0	18, Jln Wong Ah Fook, Johor Bahru, 80
 JB Archery	33160	14610	109	77	0	Danga City Mall, Johor Bahru, 80000	
 JB City Shopping Mall Apt @ R&F	44254	24544	430	77	0	R&F Princess Cove, Jalan Tanjung Puteri, Tanjung Puteri, Johor Bahru, 80300	+60197545282
 JB Laundry Centre	36693	5490	115	77	0	173 Jalan Harimau, Taman Century, Johor Bahru, 80250	
-JDEC Co-Working Space	6257	7859	72	77	1	2 Jalan Skudai, Johor Bahru, 80200	+601112188708
-JDEC Co-Working Space	11405	21739	72	77	1	2 Jalan Skudai, Johor Bahru, 80200	+601112188708
+JDEC Co-Working Space	6257	7859	72	77	0	2 Jalan Skudai, Johor Bahru, 80200	+601112188708
+JDEC Co-Working Space	11405	21739	72	0	0	2 Jalan Skudai, Johor Bahru, 80200	+601112188708
 JKKN Johor	38268	21845	133	77	1	5 Susur 2 Jalan Tun Abdul Razak, Johor Bahru, 80100	+601128000613
 JLG Services Sdn Bhd	38729	22579	26	77	0	Level 15 Menara Komtar, Johor Bahru, 80000	+60106595562
 JS Deluxe Durian	38667	5805	2	77	1	32, Jalan Seladang, Taman Abad, Johor Bahru, 80250	+60165536458
@@ -4236,7 +4236,7 @@ Highstar Auto Works	42381	3175	343	76	1	173, Jalan Keris 1, Johor Bahru, 80050	+
 Ibusawat Telekom Johor Bahru	37233	25543	243	76	0	Jalan Abdullah Ibrahim, Johor Bahru, 80672	
 Islamic Sri JB Private School	34463	20910	50	76	0	Jalan Hassan Al-Atas, Johor Bahru	
 Iz Hair Studio	46569	8598	111	76	1	28, Jalan Pingai, Johor Bahru, 80400	+6073360673
-JB Salon Yahooo Hair	36716	8787	111	76	1	47 Jalan Harimau Telap, Johor Bahru, 80250	+60177690733
+JB Salon Yahooo Hair	36716	8787	111	76	0	47 Jalan Harimau Telap, Johor Bahru, 80250	+60177690733
 JSK Thai Foods 泰串	38713	5774	2	76	1	LOWER GROUND , KSL CITY MALL JALAN SELADANG, Johor Bahru, 80250	+60187895669
 JTE Asia Industrial Supplies	8430	5762	71	76	1	117, Jalan Glasiar, Johor Bahru, 80200	+6072325399
 Jabatan Perkhidmatan Veterinar Negeri Johor	9244	381	133	76	1	KOMPLEKS JABATAN PERKHIDMATAN VETERINAR NEGERI JOHOR, JALAN PADI BAHAGIA, BANDAR BARU UDA, Johor Bahru, 81200	+6072412771
@@ -4318,7 +4318,7 @@ IPK Johor Bahru	29241	14497	307	75	0	Jalan Tebrau, Johor Bahru
 Institut Pendidikan Guru Temenggong Ibrahim	20417	1411	56	75	1	Jalan Datin Halimah, Johor Bahru, 80350	+6072364624
 JB Bergabung	47848	7225	227	75	1	42B, Jalan Kuning, Taman Pelangi, Johor Bahru, 80400	+6073322872
 JB Orthopaedic and Trauma Surgery	38406	9858	188	75	1	No. 14, Jalan Harimau, Taman Abad, 80250 Johor Bahru, Johor	+6073338722
-JB Salon Yahooo Hair	35782	5423	111	75	1	47 Jalan Harimau Telap, Johor Bahru, 80250	+60177690733
+JB Salon Yahooo Hair	35782	5423	111	0	0	47 Jalan Harimau Telap, Johor Bahru, 80250	+60177690733
 Jay Johor Bahru 0132277189	41335	2553	61	75	1	12394, Jalan Meranti, Taman Melodies, 80250, Johor Bahru, Johor	+60132277189
 Jb Gs Hotel	42211	8653	1	75	0	16a Jalan Abiad 2, Johor Bahru, 80400	
 Jemari	35885	11054	23	75	1	9022, Jalan Dato Abdullah Tahir, Johor Bahru, 80300	+60187695130
@@ -4393,7 +4393,7 @@ Glare Auto Spa Sdn. Bhd.	39947	4882	87	74	0	205, Jalan Dato Sulaiman, Johor Bahr
 Gunung Ledang Souvenir	31095	27019	73	74	1	Zoo Johor, Jalan Gertak Merah, Taman Istana, Johor Bahru, 80000	+6075104503
 Hasnuri Johor Bahru	51	3566	310	74	0	Secret Recipe, 1 Jalan Skudai, Johor Bahru, 81200	+60177588683
 Havona Signature @ Meldrum CIQ	43201	24493	1	74	1	9N, Jalan Tenteram, Johor Bahru, 80300	+60107006668
-Jabatan Perdana Menteri	40738	22782	133	74	0	Aras 2-Kanan, Block B8, Kompleks Pentadbiran Kerajaan Persekutuan, Putrajaya Selangor, Johor Bahru, 62502	+60388881957
+Jabatan Perdana Menteri	40738	22782	133	0	0	Aras 2-Kanan, Block B8, Kompleks Pentadbiran Kerajaan Persekutuan, Putrajaya Selangor, Johor Bahru, 62502	+60388881957
 Jenny Florist And Handicraft Centre - JB	38422	6456	73	74	0	Pushcart In Front of Jaya Grocer, Mercu 1, Jalan Tanjung Puteri 1, R&F Tanjung Puteri, 80300 Johor Bahru, Johor, Malaysia	+60122422123
 Jln Straits View	13010	17673	45	74	0	jln straits view, Johor Bahru	
 Johor Youth Hub	26743	6147	72	0	0	Level 3, Wisma Sunway Big Box, Persiaran Medini 5, Sunway City Iskandar Puteri, Johor Bahru, 79250	+6072333000
@@ -4484,7 +4484,7 @@ Nasi Kandar Seri Mutiara Danga Bay	5973	7586	2	73	0	6 Jalan Batu 4 1/2, Johor Ba
 Oak Steven	45175	7263	6	73	0	347 Ridge View Dr, Johor Bahru	+608282981045
 Pacific Mall	39196	17133	92	73	1	No. 1, Jalan Storey, Johor Bahru, 80300	+6072221486
 Pasar Malam JB	40925	25997	196	73	1	Johor Bahru	
-Perniagaan Guan Soon Sheng & Kayu Kayan & Bahan Binaan PGSS	31459	11773	71	73	1	17 Flat Larkin, Johor Bahru, 80350	+60167116588
+Perniagaan Guan Soon Sheng & Kayu Kayan & Bahan Binaan PGSS	31459	11773	71	0	0	17 Flat Larkin, Johor Bahru, 80350	+60167116588
 PitBoy Bbq JB	45835	11775	2	73	1	No 18 Jalan Perjiranan 4/2, Bandar Dato Onn 81100 Johor Bahru	+60104550186
 Pusat Servis Kereta Z Sen	30208	7237	150	73	1	1, Jalan Tangki Air, Taman Bakti, 80100 Johor Bahru, Johor, Malaysia, 80200	+6072276925
 Qdees Taman Sri Tebrau, Johor Bahru, Johor.	42524	6833	287	73	1	22 Jalan Badik, Johor Bahru, 80050	+60149533235
@@ -4551,14 +4551,14 @@ House of Traditional Javanese Massage	39003	23490	23	72	1	M4, Johor Bahru City S
 Idaman Design & Printing Solutions	39622	17627	222	72	0	67, Jalan Storey, Johor Bahru, 80300	+6072243885
 JB Ten Communications	39207	28028	53	72	1	49d, bangunan metrowelth, Jalan Segget, Johor Bahru, 80000	+60197444800
 Jabatan Bantuan Guaman Negeri Johor	36448	21257	133	72	1	No. 12, Lot L4-01, Tingkat 4, Menara Landmark, Bahru, Jalan Ngee Heng, Johor Bahru, 80000	+6072234960
-Jabatan Respiratori, Hospital Sultanah Aminah Jb	25879	24673	275	72	1	Persiaran Abu Bakar Sultan, Johor Bahru, 80100	
-Jabatan Respiratori, Hospital Sultanah Aminah Jb	22340	26211	275	72	1	Persiaran Abu Bakar Sultan, Johor Bahru, 80100	
+Jabatan Respiratori, Hospital Sultanah Aminah Jb	25879	24673	275	72	0	Persiaran Abu Bakar Sultan, Johor Bahru, 80100	
+Jabatan Respiratori, Hospital Sultanah Aminah Jb	22340	26211	275	0	0	Persiaran Abu Bakar Sultan, Johor Bahru, 80100	
 Jalan Baiduri, Kolam Ayer	17846	17702	516	72	0	Jalan Kolam Ayer, Johor Bahru, 80100	
 Jati Auto Parts	39845	9482	87	72	1	40, Jalan Harimau Tarum, Johor Bahru, 80250	+6073322158
 Johor Fellowship Club	35163	17784	5	72	0	23 Jalan Abdul Razak Susur 1/1 Wadi Hana, Johor Bahru, 80300	
 Johor Indian Chamber Of Commerce And Industry	30276	5922	72	72	1	7, Jalan Dato Jaafar 1, Johor Bahru, 80350	+6072225210
 Jourdeness	47843	7900	224	72	1	46, Jalan Kuning, Johor Bahru, 80400	+6073331223
-Kereta Murah JB	12037	3417	61	72	1	40 Jalan Anggerik Emas 2, Taman Impian Emas, Johor Bahru, 81300	+60182017037
+Kereta Murah JB	12037	3417	61	0	0	40 Jalan Anggerik Emas 2, Taman Impian Emas, Johor Bahru, 81300	+60182017037
 Kiosk Dexandra JB Central CIQ	40089	22843	191	72	0	Pintu No 5, Johor Bahru	
 Klinik Harjit	42876	18064	34	72	1	36, Jalan Yahya Aldatar, Johor Bahru, 80300	+6072225071
 Klinik Uma	39162	26448	34	72	1	38 Jalan Trus, Johor Bahru, 80000	+6072239554
@@ -4575,8 +4575,8 @@ Perfect Car Polish Centre	38337	5164	404	72	1	Jalan Serigala, Johor Bahru, 80250
 Pokok Loco	40049	27871	73	72	1	145, Jalan Trus, Johor Bahru, 80000	+60127973814
 Prudential Assurance Malaysia Berhad	38462	13726	72	72	1	Level 22.02, City Plaza, Johor Bahru, 80300	+60197717177
 Pusat Dobi Bersih	42075	4365	100	72	1	123, Jalan Keris 1, Johor Bahru, 80050	+60182020567
-Rachel G&H Hair Studio	49294	1917	224	72	1	61 Jalan Nibong 18, Tebrau, 81100	+60133524927
-Redone Southern City Hypermarket - Perfect Service Provider	52679	17942	156	72	1	L1-P3, Southern City Hypermarket. No 3, Jalan Suria 19, Johor Bahru, 81100	+601110716785
+Rachel G&H Hair Studio	49294	1917	224	0	0	61 Jalan Nibong 18, Tebrau, 81100	+60133524927
+Redone Southern City Hypermarket - Perfect Service Provider	52679	17942	156	0	0	L1-P3, Southern City Hypermarket. No 3, Jalan Suria 19, Johor Bahru, 81100	+601110716785
 Restoran AZ Catering	29013	6864	2	72	1	8, Jalan Tun Abdul Razak (Susur 4), Johor Bahru, 80200	+60137304593
 Restoran E and Y Maju	45061	22542	60	72	1	39L, Jalan Ah Siang, Johor Bahru, 80300	+6072222009
 SK Taman Pelangi	47860	9288	50	72	1	Johor Bahru	
@@ -4598,7 +4598,7 @@ Triumph	38661	23459	322	72	1	35C, Jalan Wong Ah Fook, Bandar, Johor Bahru, 80000
 Trove Hotel Marquee Pub and Bistro	38991	12165	549	72	1	TROVE HOTEL, Jalan Dato Abdullah Tahir, Johor Bahru, 80300	+601159859376
 Warong Sebelah Masjid	41426	19508	28	72	1	Bukit Cagar, Johor Bahru	
 Womei Cineplex 沃美影城 R&F Mall JB	43917	25344	65	72	0	1F R&F Mall, 1, Jalan Tanjung Puteri, Tanjung Puteri, 80300 Johor Bahru, Johor	
-Woodfire SSI	52565	18157	2	72	1	1 Jalan Ibrahim, Johor Bahru, 80000	+60163255283
+Woodfire SSI	52565	18157	2	72	0	1 Jalan Ibrahim, Johor Bahru, 80000	+60163255283
 Yong Sheng Gift Shop	38303	8000	73	72	1	Surau KSL City Mall, 7 Jalan Seladang, Johor Bahru, 80250	+60189833362
 Zakir Sdn Bhd	45977	22614	461	72	1	8C, Jalan Ah Siang, Johor Bahru, 80300	+6072236833
 iCAUR Johor Bahru - Auto Galaksi	44395	6942	61	72	1	47, Jalan Serampang, Johor Bahru, 80050	+60127230883
@@ -4655,7 +4655,7 @@ Johor Bahru Malaysia Bagian Barat	39265	24089	80	71	1	106 Jalan Wong Ah Fook, Jo
 Joo Yoong Trading	38326	5244	13	71	0	212 Jalan Dato'Sulaiman, Johor Bahru, 80250	+6073334406
 Kampung kastam larkin,JB	27761	2034	64	71	0	Johor Bahru	
 Kampung mahmodddiah	28313	22281	64	71	0	Johor Bahru, 80100	
-Kedai Gunting Rambut AB	38826	1485	224	71	1	13 Jalan Taban, Johor Bahru, 80250	+6073542002
+Kedai Gunting Rambut AB	38826	1485	224	0	0	13 Jalan Taban, Johor Bahru, 80250	+6073542002
 Kg Mohd Amin, Johor Bahru	18955	18972	64	71	0	Johor Bahru	
 Klinik Pesakit Luar HSA JB	28017	23536	295	71	0	Jalan Mahmodiah, Johor Bahru	
 Korea House Restaurant	19302	21593	177	71	1	21, Jalan Kolam Air 1, Johor Bahru, 80100	+6072071772
@@ -4665,12 +4665,12 @@ M-Maju Forwarding	44748	22744	244	71	1	5j, Jalan Lekas, Johor Bahru, 80300	+6018
 MBO Cinemas	38246	6256	65	71	1	Elianto Beauty, 1 Jalan Seladang, Johor Bahru, 80250	+60376822800
 MK Grill by Izz	4249	1515	2	71	0	32-2, Jalan Barli 1/7, Johor Bahru, 81200	+601137770089
 Majlis Sukan Negeri Johor	29024	547	133	71	1	Johor Bahru	
-Makam Diraja Mahmoodiah	29508	17990	307	71	0	Jalan Mahmoodiah, Johor Bahru, 80100	
+Makam Diraja Mahmoodiah	29508	17990	307	0	0	Jalan Mahmoodiah, Johor Bahru, 80100	
 Marina Cove	57918	1932	6	71	0	Lot 5602, Jalan Sultanah Aminah, Marina Cove, 80050 Johor Bahru.	+6073338101
 Marrybrown	22260	13318	32	71	1	39-B, 39-B, Jalan Abdul Samad, Johor Bahru, 80100	+6072275304
 Maybank CDD Centre JB	40277	28161	178	71	0	No 11, Jalan Selat, Johor Bahru, 80000	
 Musang King Unforgettable 忘不了 猫山王	38064	6057	6	71	0	31 Jalan Serigala, Johor Bahru, 80250	+60143493493
-Musang King Unforgettable 忘不了 猫山王	39048	8758	6	71	0	31 Jalan Serigala, Johor Bahru, 80250	+60143493493
+Musang King Unforgettable 忘不了 猫山王	39048	8758	6	0	0	31 Jalan Serigala, Johor Bahru, 80250	+60143493493
 My Pharmacy	40033	25533	181	71	1	86 Jalan Wong Ah Fook, Johor Bahru, 80000	+6072213110
 Nasi Lemak Chill Out Corner (Taman Maju Jaya)	41091	9987	147	71	0	4, Jalan Maju, Johor Bahru, 80400	
 Nasi Lemak Kukus Beb	1865	3405	74	71	1	Jln Padi 6, Johor Bahru, 81200	+60127870582
@@ -4722,7 +4722,7 @@ Zeven Cafè Johor Bahru	36260	11178	28	71	0	25 Jalan Dato Abdullah Tahir, Johor 
 7 Spices Danga Bay	14182	21415	60	70	0	17 Jalan Skudai, Johor Bahru, 80200	
 AD Motorsport	41574	5996	87	70	1	57, Jalan Keris 1, Taman Sri Tebrau, Johor Bahru, 80050	+60167185018
 Agosto Hair Studio	38667	6450	224	70	1	KSL City Mall, Johor Bahru, 80250	+60126856761
-Austin Boulevard Shoplex	43292	14131	243	70	1	PTD 125717, Jalan Mutiara Emas 9/23, Taman Mount Austin, Tebrau, 81100	+6073570888
+Austin Boulevard Shoplex	43292	14131	243	0	0	PTD 125717, Jalan Mutiara Emas 9/23, Taman Mount Austin, Tebrau, 81100	+6073570888
 BHPETROL	27192	5701	41	70	0	Lian Hup Co, No 24-A, Jalan Larkin, Johor Bahru, 80200	
 BMWJB Sales Advisor Nickson Ong	3686	6300	61	70	1	Bangunan Rat Auto Batu 4 1/2 Jalan Skudai 81200 Johor Bahru	+60165622682
 Balai Polis Bangunan Sultan Iskandar	40777	22398	133	70	1	Jalan Jim Quee, Johor Bahru, 80200	+6072221722
@@ -4786,8 +4786,8 @@ Terminal Larkin, Johor Bahru	39845	21804	8	70	1	Johor Bahru
 United Security Services Sdn.Bhd	19365	17052	45	70	0	G-15, Nong Chik Riverside Commercial, Jalan Kolam Air 2, Taman Nong Chik, Johor Bahru, 80100	+60127716793
 Volume Holidays (M) Sdn Bhd 永億假期 (馬)有限公司	37421	5349	8	70	1	A-4-22, Pusat Komersial Bayu Tasek, Persiaran Southkey 1, Kota Southkey, Johor Bahru, 80250	+6073384913
 Yamaha Music Center Pelangi	46723	9981	127	70	0	Jalan Kuning, Johor Bahru, 80400	
-Yume Yatai	33882	16172	164	70	1	62 Jalan Tun Abdul Razak, Johor Bahru, 80200	+60132690253
-Yume Yatai	24354	21700	164	70	1	62 Jalan Tun Abdul Razak, Johor Bahru, 80200	+60132690253
+Yume Yatai	33882	16172	164	70	0	62 Jalan Tun Abdul Razak, Johor Bahru, 80200	+60132690253
+Yume Yatai	24354	21700	164	0	0	62 Jalan Tun Abdul Razak, Johor Bahru, 80200	+60132690253
 Zeekr House Skudai	153	3271	61	70	1	No. 197 & 199, Batu 4 ½, Skudai Hwy, Johor Bahru, 80200	+60126000567
 亚强粿条面汤	36625	6587	121	70	1	129 Jalan Harimau, Johor Bahru, 80250	+60127082821
 小老板榴莲durian taukey kecil	36710	6743	116	70	1	1, Jalan Harimau Akar, Johor Bahru, 80150	+60187680060
@@ -4823,7 +4823,7 @@ Homestay Johor Bharu Bbu	4653	881	1	69	0	No 25 Jalan Barli 1/1 , Bandar Baru Uda
 Hotel Jkl	34249	8722	1	69	0	Johor Bahru	
 Hotel Zamburger Skudai Kiri	369	3165	1	69	0	4 Jalan Skudai Kiri, Johor Bahru, 81200	+6072396626
 InRed Hair Studio	38514	5211	111	69	0	F24, Holiday Plaza, Jalan Dato Sulaiman, Johor Bahru, 80250	+60127677327
-Inter-Pacific Securities Sdn. Bhd. (Ps/12738-U)	31106	12041	45	69	0	Jalan Tun Abdul Razak, Johor Bahru, 80100	+6072260930
+Inter-Pacific Securities Sdn. Bhd. (Ps/12738-U)	31106	12041	45	0	0	Jalan Tun Abdul Razak, Johor Bahru, 80100	+6072260930
 Jade beauty saloon	42114	3883	224	69	0	145 Jalan Keris 1, Johor Bahru, 80050	+60102513501
 Johor Art Gallery	26996	20311	80	69	1	Johor Bahru, 80100	+6072263266
 Johor Halal Development Corporation Sdn. Bhd.	38912	27839	45	69	0	Aras 8, Bangunan PIJ Holdings, Jalan Bukit Timbalan, Johor Bahru, 80000	+6072266366
@@ -4856,7 +4856,7 @@ The North Face	38804	22351	488	69	0	Menara Komtar Jbcc No. 116 1St Floor, Johor 
 Toyota Johor Bahru Sales	24837	4229	61	0	0	Larkin Johor MY, 31, Jalan Tun Abdul Razak, Johor Bahru, 80350	+60127379211
 Trendo Hair Studio - KSL City Mall	38365	7815	224	69	0	LG-07 KSL CITY MALL, NO 33,JALAN SELADANG, TAMAN ABAD, Johor Bahru, 80250	+6072895445
 VX LED Screen and Lighting	41557	4710	144	69	0	109, Jalan Perisai, Johor Bahru, 80050	+60108888803
-Wirajaya Traditional Therapeutic Massage Center	12248	21555	23	69	0	Restoran Singgah Selalu, No-36 D.E.F Jalan Skudai, Johor Bahru	+60137302330
+Wirajaya Traditional Therapeutic Massage Center	12248	21555	23	0	0	Restoran Singgah Selalu, No-36 D.E.F Jalan Skudai, Johor Bahru	+60137302330
 Yamaha Star Centre	38559	14393	268	69	0	16-A, Tebrau Hwy, Johor Bahru, 80250	+6072248202
 Yes 4G	44731	418	53	69	0	101 Jalan Sutera, Johor Bahru, 80150	+60183330000
 Yong Sam Bou Restaurant (酿仨宝)	43138	5247	11	69	0	78, Jalan Badik, Johor Bahru, 80050	+60143016333
@@ -4908,7 +4908,7 @@ Scarlett Beauty House	48725	11589	135	68	0	110 Jalan Sri Pelangi, Johor Bahru, 8
 Securiforce	46848	9249	45	68	0	20A, Jalan Perang, Johor Bahru, 80400	+6073314019
 Sen Beauty	45163	7646	224	68	0	199a Jalan Sri Pelangi, Johor Bahru, 80400	+60108298888
 Siow Ear Nose and Throat Specialist S/B	32682	18402	544	68	0	#01-06, Block B, Wisma Maria, Jalan Ngee Heng, Johor Bahru, 80000	+601110283113
-Siow Ear Nose and Throat Specialist S/B	36306	20794	544	68	0	#01-06, Block B, Wisma Maria, Jalan Ngee Heng, Johor Bahru, 80000	+601110283113
+Siow Ear Nose and Throat Specialist S/B	36306	20794	544	0	0	#01-06, Block B, Wisma Maria, Jalan Ngee Heng, Johor Bahru, 80000	+601110283113
 Star Auto Electric and Air Conditioning Service	47826	7605	150	68	0	58, Jalan Kuning, Johor Bahru, 80400	+60137205316
 Steve Hair Shop	45084	2709	111	68	0	44, Jalan Keris 2, Johor Bahru, 80050	+6073314493
 Surau SIGS	30583	16539	63	68	0	Johor Bahru	
@@ -4920,7 +4920,7 @@ The_GimShew	39293	22522	6	68	0	Gim Shew Building, Jalan Tun Abdul Razak, Johor B
 Toyako Salon	36926	4357	111	68	0	Lot F11, 3rd Floor, Holiday Plaza, Jalan Dato Sulaiman, Johor Bahru, 80250	+60167716933
 Two Tone Coffee & Pastry	32045	22586	28	68	0	2, Jalan Yahya Awal, Johor Bahru, 80100	+601169923551
 Warong Makanan Heng	46415	9329	11	68	0	1, Jalan Perang, Johor Bahru, 80400	+60164646469
-Woodfire SSI	41870	27676	2	68	0	1 Jalan Ibrahim, Johor Bahru, 80000	+60163255283
+Woodfire SSI	41870	27676	2	0	0	1 Jalan Ibrahim, Johor Bahru, 80000	+60163255283
 友谊驰名笨珍烧鱼	34793	10504	2	68	0	Lot17885, Block G, Jalan Dato Abdullah Tahir, Jalan dato abdullah, Johor Bahru, 80250	+60146399168
 吗咯烧鱼	42126	4593	45	68	0	4 Jalan Keris 1, Johor Bahru, 80050	+60177226253
 奉茶 Feng Cha Tmn Pelangi	42450	7527	58	68	0	Sajian Pelangi, 44 Jalan Serampang, Johor Bahru, 80400	+6073305816
@@ -4934,9 +4934,9 @@ Bata	36340	4177	289	67	0	Holiday Plaza, G3-g4, Jalan Dato Sulaiman, Johor Bahru,
 Central Bolts & Nuts Sdn Bhd	29974	7458	71	67	0	15 Jalan Tangki Air, Johor Bahru, 80100	+6072234999
 Citarasa Elianas Larkin Bomba	29195	6332	32	67	0	jalan larkin, Johor Bahru	+60127962165
 DC Super Heroes Cafe	39150	23908	28	67	0	Jalan Wong Ah Fook, Johor Bahru, 80000	+6072071620
-Divine Home Johor Branch	35231	18133	45	67	0	5 Jalan Tun Abdul Razak Susur 1/1, Johor Bahru, 80000	+60187665129
+Divine Home Johor Branch	35231	18133	45	0	0	5 Jalan Tun Abdul Razak Susur 1/1, Johor Bahru, 80000	+60187665129
 GTR Burger Taman Sri Stulang,Jb	58863	243	203	67	0	Blok T, Jalan Sri Stulang 1, Taman Sri Stulang, Johor Bahru, 80150	+60197849445
-Grand Chenderawasih Event	42262	17477	138	67	0	12 Jalan Riang 22/2, Tebrau, 81200	+60167154586
+Grand Chenderawasih Event	42262	17477	138	0	0	12 Jalan Riang 22/2, Tebrau, 81200	+60167154586
 H Tag Fashion Makeup Beauty	42627	7439	363	67	0	36a, Jalan Serampang, Johor Bahru, 80400	+60137288250
 Hey Decoupage	43076	7452	225	67	0	54a, Jalan Serampang, Johor Bahru, 80400	
 Home Shopping Japan Center's 2	38707	7407	23	67	0	46 Jalan Seladang, Johor Bahru, 80250	+60187695130
@@ -4974,7 +4974,7 @@ Terra Ayu Sdn. Bhd	9426	6615	23	67	0	No. 126, Jalan Lembah, Johor Bahru, 80200	+
 Think City Johor Bahru	39537	28029	18	67	0	Jalan Pahang, Johor Bahru, 80000	+6072200536
 Unifi Johor Bahru	44373	2431	452	67	0	3 Jalan Sutera, Johor Bahru, 80150	+60199788878
 Warong Matair.	40846	9779	385	67	0	9 Jalan Maju, Johor Bahru, 80400	+60102516090
-Wirajaya Traditional Therapeutic Massage Center	9654	14204	23	67	0	Restoran Singgah Selalu, No-36 D.E.F Jalan Skudai, Johor Bahru	+60137302330
+Wirajaya Traditional Therapeutic Massage Center	9654	14204	23	0	0	Restoran Singgah Selalu, No-36 D.E.F Jalan Skudai, Johor Bahru	+60137302330
 Xiaomi Store SKS CITY MALL JBCC By Connect First	39475	17229	53	67	0	L3-13, SKS CITY MALL JBCC, Jalan Storey, Johor Bahru, 80300	+60183878826
 南洋7号报馆(柔佛)	41517	9776	130	67	0	7 Jalan Maju, Johor Bahru, 80400	+6073332759
 古乐咖啡店	42285	24145	28	67	0	138 Jalan Lumba Kuda, Johor Bahru, 80300	+60167118163
@@ -5045,14 +5045,14 @@ Tropical Maritime Transportation	45562	576	4	66	0	54, Jalan Sutera, Johor Bahru,
 Twenty-Second Century Food Junction Sdn. Bhd	36749	11185	2	66	0	18 Jalan Dato Abdullah Tahir, Johor Bahru, 80250	+6073358642
 U Whale Skin Management & Wellness	38291	3549	224	66	0	13, Jalan Balau, Johor Bahru, 80250	+60126716884
 Vacation Home by Rentradise	17732	22631	70	66	0	1 Jalan Mohd Amin, Johor Bahru, 80100	+601162613616
-Vacation Home by Rentradise	20474	24638	70	66	0	1 Jalan Mohd Amin, Johor Bahru, 80100	+601162613616
+Vacation Home by Rentradise	20474	24638	70	0	0	1 Jalan Mohd Amin, Johor Bahru, 80100	+601162613616
 Wi 8 Metal Work Sdn Bhd	10223	7653	45	66	0	3655-A Jalan Kolam Air, Kg Melayu, Ulu Choh, Johor Bahru	+60198178377
 Ximmer hair&nail salon	38479	8093	111	66	0	L1-109, Jalan Seladang, Johor Bahru, 80250	+60167408994
 Xuan Cafe 轩•女皇烘焙	47809	102	28	66	0	187, Jalan Sutera, Johor Bahru, 80150	+60129209050
 Zen zeng hotel	39497	10503	1	66	0	48 Jalan Harimau Telap, Johor Bahru, 80250	+6073309552
-Zen zeng hotel	35931	5386	1	66	0	48 Jalan Harimau Telap, Johor Bahru, 80250	+6073309552
+Zen zeng hotel	35931	5386	1	0	0	48 Jalan Harimau Telap, Johor Bahru, 80250	+6073309552
 九零 x 90’s	42610	1929	224	66	0	L3-051, R&F Mall, Mercu 1, Jalan Tanjung Puteri 1, R&F Tanjung Puteri, 80300 Johor Bahru, Johor.	+601112838696
-九零 x 90’s	51143	14562	224	66	0	L3-051, R&F Mall, Mercu 1, Jalan Tanjung Puteri 1, R&F Tanjung Puteri, 80300 Johor Bahru, Johor.	+601112838696
+九零 x 90’s	51143	14562	224	0	0	L3-051, R&F Mall, Mercu 1, Jalan Tanjung Puteri 1, R&F Tanjung Puteri, 80300 Johor Bahru, Johor.	+601112838696
 忆绮旅游 Temptraveller Holidays	48054	7541	59	66	0	03 Jalan Permas 10, Masai, 81750	+60137767225
 良心咖啡馆 benevolence cafe	32711	3820	28	66	0	33 Jalan Kebun Teh, Johor Bahru, 80250	+60177878213
 Ai Clinic Taman Pelangi JB	47195	9228	281	65	0	34, Jalan Perang, Johor Bahru, 80400	+60143144193
@@ -5101,7 +5101,7 @@ Yu EE 5 Century Garden	36972	4905	147	65	0	1, Jalan Pelanduk, Johor Bahru, 80250
 海青班新山留台專頁	38564	1900	98	65	0	1 Jalan Geronggang, Johor Bahru, 80250	+6073346200
 皇冠夜总会 Crown Ktv	38729	11681	249	65	0	28 Jalan Dato Abdullah Tahir, Johor Bahru, 80250	+60143153941
 葉记雲吞麵	38394	9175	74	65	0	9 Jalan Musang Bulan, Johor Bahru, 80250	+60143439427
-葉记雲吞麵	42108	5006	74	65	0	9 Jalan Musang Bulan, Johor Bahru, 80250	+60143439427
+葉记雲吞麵	42108	5006	74	0	0	9 Jalan Musang Bulan, Johor Bahru, 80250	+60143439427
 909 Car Tint Specialist	38655	2568	157	64	0	127, Jln Beringin, Johor Bahru, 80250	+60108898909
 A.Lashtic Nails Studio	40248	9600	224	64	0	14 Jalan Jaya Putra 1/1, Tebrau, 81100	+60182772281
 Almizan Tepian Tebrau	20184	24508	2	64	0	Jalan Mohammad Amin, Johor Bahru, 80200	+601117651195
@@ -5123,7 +5123,7 @@ Hair Break Salon	36130	4095	111	64	0	Holiday Plaza, G 14, Jalan Dato Sulaiman, J
 Ikan Bakar Yen Yen 源源铁板烧鱼大马花园	43212	4842	74	64	0	49, Jalan Keris, Johor Bahru, 80050	+60167545550
 Inovasi Dinamik Tuition Centre - JB	55728	2151	433	64	0	125 Jalan Sultanah Aminah, Johor Bahru, 80050	+60197900814
 Ishak Sharif & Co.	19581	17890	342	64	0	Heights, 18-01, Jalan Kolam Air 1, Johor Bahru, 80100	+6072072444
-JB Drums 新山鼓队	39116	28300	7	64	0	11-2, Jalan Permas 11/1C, Bandar Baru Permas Jaya, Masai, 81750	+60167973533
+JB Drums 新山鼓队	39116	28300	7	0	0	11-2, Jalan Permas 11/1C, Bandar Baru Permas Jaya, Masai, 81750	+60167973533
 Kedai Motosikal Yi Huat Motorsport	31715	9092	134	64	0	Jalan Tun Abdul Razak (Susur 3), Johor Bahru, 80250	+60167700104
 Kedai Ubat & Perniagaan Zhong Xing	37188	6512	159	64	0	18, Jalan Serigala, Johor Bahru, 80250	+6073347813
 Kim Tyre Service Centre	42017	4578	104	64	0	113, Jalan Keris 1, Johor Bahru, 80050	+6073322811
@@ -5297,9 +5297,9 @@ Bushido Shabu Shabu 武士道全新养生火锅	47786	6936	11	61	0	82 Jalan Kuni
 Cafeteria @ Wisma TNB	31232	20079	28	61	0	Tingkat 5, Wisma TNB, Johor Bahru, 80100	+60162977991
 Chong Ear, Nose & Throat Specialist Clinic	36255	20893	750	61	0	23, Ground Floor, Wisma Maria, Jalan Ngee Heng, Johor Bahru, 80000	+60197688033
 Cosway Taman Sri Tebrau Johor/大马花园	38320	6703	13	61	0	1 Jalan Badik 1, Johor Bahru, 80050	+601116322749
-Cosway Taman Sri Tebrau Johor/大马花园	42416	5623	13	61	0	1 Jalan Badik 1, Johor Bahru, 80050	+601116322749
+Cosway Taman Sri Tebrau Johor/大马花园	42416	5623	13	0	0	1 Jalan Badik 1, Johor Bahru, 80050	+601116322749
 Country Garden Danga Bay	5888	9482	6	61	0	1 Jalan Skudai, Johor Bahru, 80200	+6594568048
-Country Garden Danga Bay	4721	6183	6	61	0	1 Jalan Skudai, Johor Bahru, 80200	+6594568048
+Country Garden Danga Bay	4721	6183	6	0	0	1 Jalan Skudai, Johor Bahru, 80200	+6594568048
 Coway Johor Bahru Authorized Agent - Nurul	25725	25689	12	0	0	Jalan Datuk, 80100 Johor Bahru, Johor	+60103385360
 Dr. Ari	31943	6527	188	61	0	8 Jalan Kebun Teh 1, Johor Bahru, 80250	+6072210870
 Edward Clean Laundry	39713	1321	100	61	0	32 Jalan Sena, Johor Bahru, 80250	+60127219078
@@ -5416,7 +5416,7 @@ Rainbow Crystals	42672	4931	6	60	0	27 Jalan Keris, Johor Bahru, 80050	+601975088
 Regenic Physio Pain Management Centre 瑞晶疼痛护理中心 (R&F Branch)	43138	25421	188	60	0	165 & 166, R&F Mall, Jalan Tanjung Puteri, Johor Bahru, 80300	+601111703388
 Restoran Sri Rosmerah	11065	4852	16	60	0	37, Jalan Glasiar, Johor Bahru, 80200	+6042368517
 SKS Credit Sdn Bhd	34531	11379	355	60	0	Unit 5.11, Level 5, Plaza DNP, No. 59, Jalan Dato' Abdullah Tahir, Johor Bahru, 80300	+6073315977
-SKS Credit Sdn Bhd	38860	12110	355	60	0	Unit 5.11, Level 5, Plaza DNP, No. 59, Jalan Dato' Abdullah Tahir, Johor Bahru, 80300	+6073315977
+SKS Credit Sdn Bhd	38860	12110	355	0	0	Unit 5.11, Level 5, Plaza DNP, No. 59, Jalan Dato' Abdullah Tahir, Johor Bahru, 80300	+6073315977
 Sen Beauty Johor Bahru	39401	11256	23	60	0	Jalan Harimau Tarum, Taman Abad, Johor Bahru, 80250	+60129864025
 Seriintan Enterprise Sdn Bhd	47080	18081	189	60	0	8 Jalan Stulang Darat, Johor Bahru, 80300	+6072243382
 Shell Inner Ring Road Johor Bahru	44105	20759	41	60	0	Lot 2128, Jalan Lingkaran Dalam, Johor Bahru, 80300	+6072264003
@@ -5442,12 +5442,12 @@ smart phone trading	37421	4580	53	60	0	LG47, Jalan Dato Sulaiman, Johor Bahru, 8
 古龙金都串烧	39139	11883	186	60	0	1 Jalan Harimau Tarom, Johor Bahru, 80250	+60197475655
 台湾小吃 徐师傅 City Square	39310	24121	147	60	0	S Care Johor Bahru City Square, 108 Jalan Wong Ah Fook, 80000	+6072223566
 珍深夜工坊	38906	10025	191	60	0	GROUND FLOOR, SPACE RESIDENCY, JALAN HARIMAU, TAMAN CENTURY, Johor Bahru, 80250	+60197955599
-珍深夜工坊	36864	6057	191	60	0	GROUND FLOOR, SPACE RESIDENCY, JALAN HARIMAU, TAMAN CENTURY, Johor Bahru, 80250	+60197955599
+珍深夜工坊	36864	6057	191	0	0	GROUND FLOOR, SPACE RESIDENCY, JALAN HARIMAU, TAMAN CENTURY, Johor Bahru, 80250	+60197955599
 美羅佈莊	43548	768	239	60	0	10 Jalan Sutera 2, Johor Bahru, 80150	+6073346160
 7-11 autosports	39475	11308	383	59	0	1 Jalan Balau 1, Johor Bahru, 80250	+60177692608
 Alya Desaru Homestay	38257	2947	1	0	0	45 Jalan Balau 3, Tanjung Surat, 81930	+60197752445
 Aurora Homestay at JB	25725	314	59	59	0	10 Lorong 5, Johor Bahru, 80350	
-Ayam Penyet Ria Angsana	24337	24779	108	59	0	Plaza Angsana, Johor Bahru, 81200	+6072345678
+Ayam Penyet Ria Angsana	24337	24779	108	0	0	Plaza Angsana, Johor Bahru, 81200	+6072345678
 Baguss Hotel & Serviced Apartment	43049	13325	1	59	0	Jalan Kunning, Johor Bahru	+6073381188
 Balai Polis Lokap Ayer Molek	34047	21916	48	59	0	Jalan Ayer Molek, Johor Bahru, 80000	+6072244522
 Bell Su Buffet Steamboat Restaurant 孖苏特好味生锅店	39497	11053	429	59	0	15 Jalan Harimau Tarom, Johor Bahru, 80250	+60106549591
@@ -5553,7 +5553,7 @@ Shigoo Beauty Aesthetic Sdh. Bhd.	38376	6190	96	58	0	L1-32,33,34, KSL City, Joho
 Sin Mah Curtain Enterprise 星马窗帘布设计企业	60091	2708	431	58	0	3 Jalan Bentara 4, Johor Bahru, 80050	+6073320967
 Sk Magic Muar	30839	1088	12	58	0	3 Lorong 3, Johor Bahru, 81100	+60136891547
 Skmm	29821	28616	72	58	0	Suite 7A, Menara Ansar, Johor Bahru, 80000	+6072266700
-Skmm	38376	25025	72	58	0	Suite 7A, Menara Ansar, Johor Bahru, 80000	+6072266700
+Skmm	38376	25025	72	0	0	Suite 7A, Menara Ansar, Johor Bahru, 80000	+6072266700
 Surau Utama Wanita BSI	41033	21952	36	0	0	Bangunan Sultan Iskandar, Johor Bahru	
 VistisC	39469	16964	135	58	0	L2-13A, Level 2, SKS CITY MALL JBCC, Jalan Storey, Johor Bahru, 80300	+60138000988
 XIN FISH Village	46221	21356	62	0	0	SKY Market, 57 Jalan Bestari 1/5, Johor Bahru, 81300	+60177971779
@@ -5669,11 +5669,11 @@ IHospital.JB	36528	4065	6	56	0	Holiday Car Wash, 206 Jalan Dato'Sulaiman, Johor 
 JB Keong Auto Trading	41352	5538	150	56	0	75, Jalan Perisai, Johor Bahru, 80500	+60127525089
 JNN Johor, KPM	35424	26000	133	56	0	Jalan Ayer Molek, Johor Bahru, 80000	+6072245282
 Jarrod Mobile -Holiday Plaza	37125	4092	53	56	0	82 Jalan Dato'Sulaiman, Johor Bahru, 80250	+60108851250
-Johor Bahru Homestay	3185	7075	1	56	0	3 Jalan Persiaran Tanjung, Johor Bahru, 81200	
+Johor Bahru Homestay	3185	7075	1	0	0	3 Jalan Persiaran Tanjung, Johor Bahru, 81200	
 Kenanga	40476	10904	178	56	0	2, Jalan Kuning, Johor Bahru, 80400	+6073333600
 Key Colour	38729	6276	96	56	0	KSL City Mall & Hotel, L1-S3, Jalan Seladang, Johor Bahru, 80250	+6072882888
 Kim Gary Restaurant	38564	7627	2	56	0	KSL City Mall & Hotel, No. LG-38, Jalan Seladang, Taman Abad, Johor Bahru, 80250	+6072882888
-LSK	34583	4976	6	56	0	145 Jalan Dato'Sulaiman, Johor Bahru, 80250	+60127096177
+LSK	34583	4976	6	0	0	145 Jalan Dato'Sulaiman, Johor Bahru, 80250	+60127096177
 MY-SG Autopass Centre	35401	17925	6	56	0	8 Jalan Tun Abdul Razak Susur 1/1, Johor Bahru, 80000	+60199990167
 Meng Ai Beauty Hair Saloon	41358	6838	111	56	0	75-A, Jalan Keris 1, Johor Bahru, 80050	+60167654795
 Mier Motor	34514	6179	61	56	0	129, Jalan Dato Sulaiman, Johor Bahru, 80250	+60197788899
@@ -5722,9 +5722,9 @@ BM Auto & Battery Centre	45067	18152	150	55	0	NO. 12 JALAN KOTA 1/3, Johor Bahru
 Baode Thai 宝德泰	33428	7773	90	55	0	Jalan Seladang, Taman Abad, Johor Bahru, 80250	+601154220339
 Beger Kampung Kempas Johor Bahru	284	4073	13	55	0	5 Jalan Kupang 2, Johor Bahru, 81200	+60177637671
 Bethany Church Singapore @ Orchard Road	19256	14966	145	0	0	Johor Bahru	
-Bilik Sewa Perempuan Residensi Panorama	35811	3964	6	55	0	Residensi Panorama, Menara B, Jalan Bayu Puteri 2, Taman Bayu Puteri, Johor Bahru, 80150	+60176988865
+Bilik Sewa Perempuan Residensi Panorama	35811	3964	6	0	0	Residensi Panorama, Menara B, Jalan Bayu Puteri 2, Taman Bayu Puteri, Johor Bahru, 80150	+60176988865
 Bunga Bunga	24285	23719	73	55	0	Jalan Sungai Chat, Johor Bahru, 80100	+60167553200
-Butik Aoran	40675	2671	135	55	0	10 Jalan Sri Plentong, Masai, 81750	+601115057188
+Butik Aoran	40675	2671	135	0	0	10 Jalan Sri Plentong, Masai, 81750	+601115057188
 Caring Pharmacy	38451	5902	181	55	0	KSL City Mall, Lot 71 & 72,Level LG, 33, Jalan Seladang, Johor Bahru, 80250	+60167628294
 Celmonze The Signature	44737	740	23	55	0	20, Jalan Sutera, Johor Bahru, 80150	+601111901139
 Country Garden Danga Bay碧桂园金海湾房地产	11070	21864	243	55	0	Jalan Bertingkat Skudai,Danga Bay,80200 Johor Bahru Johor	+601117924190
@@ -5778,13 +5778,13 @@ Yayasan kebajikan R&R Bistro	7993	4610	30	55	0	no 84-A , jalan padi makmur, band
 广泉山庄 姐弟俩《福地 骨灰位 家族嗣堂》	30191	18815	6	55	0	广泉山庄 Guang Quen Memorial Park, 2014 & 2016, Jalan Ulu Pulai, 81500 Pekan Nanas, Johor\n	+601119888691
 柔佛吹水站	21037	18500	6	55	0	4 Lorong 5, Johor Bahru, 80100	+601159567742
 苓盛	42786	165	341	55	0	3A FLOOR,SUITE 3A-03, Johor Bahru, 80150	+60103747260
-茗叶林 Mellow Leaf Tea Art	41887	5361	242	55	0	G-155, Ground Floor, R&F Mall, Mercu 1, Jalan Tanjung Puteri 1, R&F Mall Tanjung Puteri, Johor Bahru, 80300	+6072323233
+茗叶林 Mellow Leaf Tea Art	41887	5361	242	0	0	G-155, Ground Floor, R&F Mall, Mercu 1, Jalan Tanjung Puteri 1, R&F Mall Tanjung Puteri, Johor Bahru, 80300	+6072323233
 茗叶林 Mellow Leaf Tea Art	42979	25677	242	55	0	G-155, Ground Floor, R&F Mall, Mercu 1, Jalan Tanjung Puteri 1, R&F Mall Tanjung Puteri, Johor Bahru, 80300	+6072323233
 起玺国际天珠 Qi Xi Global Dzi	36056	1104	135	55	0	6 Jalan Beringin, Johor Bahru, 80250	+60109633628
 Alan Lim, Poh and Oh	46239	9061	272	54	0	7B, Jalan Perang, Johor Bahru, 80400	+60177200860
 Ambok Suloh	35583	25674	6	54	0	Tingkat 7L, Menara Tabung Haji (dlm bgnn), jalan Ayer molek, Johor Bahru, 80720	+60187654115
 Amk teguh resources	535	2967	239	54	0	No 48B, Jalan Padi 1, Johor Bahru, 81200	+601126655110
-CAN studio	36477	843	424	54	0	1 Jalan Kemunting, Johor Bahru, 80250	+60187705784
+CAN studio	36477	843	424	0	0	1 Jalan Kemunting, Johor Bahru, 80250	+60187705784
 CTC Development 大通置业	35202	12957	243	54	0	PTB 24692, Jalan Senyum, Kampung Wadihanan, Johor Bahru, 80300	+601116150525
 Castivo Furniture Trading	42416	5779	86	54	0	No. 53 & 55, Jalan Badik 1, Taman Sri Tebrau, Johor Bahru, 80050	+6073361430
 Catalog Vision Studio	44646	7248	424	54	0	21 Jalan Serampang, Johor Bahru, 80400	+6073352823
@@ -5872,7 +5872,7 @@ L. A. Teleshop	47508	7407	156	53	0	Pelangi Leisure Mall, 1.10, Jalan Serampang, 
 LG PuriCare Johor	34577	5007	12	53	0	145 Jalan Dato'Sulaiman, Johor Bahru, 80250	+60142652133
 Laundry BoyFren	671	2671	100	53	0	26 Jalan Padi 2, Johor Bahru, 81200	+60187764694
 Lavish Bag & Shoe Spa - Carton King Street Mall JB	39139	9996	306	53	0	11 Jalan Harimau Tarom, Johor Bahru, 80250	+601110748700
-Learn English Speak Well Lisatohry	35948	5378	56	53	0	83a Jalan Persisiran Perling, Johor Bahru, 81200	+60194159233
+Learn English Speak Well Lisatohry	35948	5378	56	0	0	83a Jalan Persisiran Perling, Johor Bahru, 81200	+60194159233
 Lucky Chang	37802	23001	6	53	0	82c Jalan Trus, Johor Bahru, 80000	+6097333934
 Luk's Specialist Polyclinic Menara Landmark	36619	20923	188	53	0	Jalan Ngee Heng, Johor Bahru, 80000	+6072237907
 MIDAS SERI ALAM - Block D Studio from Rm193,364	46728	9011	485	53	0	2a Jalan Perang, Johor Bahru, 80400	+60167184188
@@ -5884,7 +5884,7 @@ Merlion Car Wash	38320	5490	404	53	0	3, Jalan Kijang, Johor Bahru, 80250	+601151
 Mri Centre, Johor Specialist Hospital	22346	13060	275	0	0	Johor Bahru	
 My Pharmacy	42211	1813	245	53	0	45 Jalan Sutera 1, Johor Bahru, 80150	+6073323110
 Nail Paradise	44856	6893	224	53	0	53 Jalan Serampang, Johor Bahru, 80400	+60108831238
-Nail Paradise	54101	7791	224	53	0	53 Jalan Serampang, Johor Bahru, 80400	+60108831238
+Nail Paradise	54101	7791	224	0	0	53 Jalan Serampang, Johor Bahru, 80400	+60108831238
 Navha Beauty Parlour	39196	25031	224	53	0	No. 106-G, Jalan Trus, Johor Bahru, 80000	+60127700710
 Newton's Physics	50317	17149	56	53	0	28 Jalan Pandan, Johor Bahru, 80300	+60127396936
 OCEAN Bridal SPA	36710	21415	224	53	0	JALAN NGE HENG, Johor Bahru, 80000	+60168533276
@@ -5983,13 +5983,13 @@ kedai kuda mesin slot jacpot	34770	9115	664	52	0	2 Jalan Perwira, Johor Bahru, 8
 unifi Mobile	38798	22756	452	52	0	108 Jalan Wong Ah Fook, Johor Bahru, 80000	+601110001000
 东记鸡饭	49237	1649	2	52	0	37 Jalan Kasa 7, Johor Bahru, 80150	+60182823882
 人民【良】食	39162	2753	11	52	0	1 Jalan Dedap, Johor Bahru, 80250	+60187625391
-全城最低价 Jb Recon Car & Number Plate Specialist	34776	896	61	52	0	LOT 18301 (PTB 18014), Jalan Kebun Teh, Taman Kebun Teh, Johor Bahru, 80250	+60169097272
+全城最低价 Jb Recon Car & Number Plate Specialist	34776	896	61	0	0	LOT 18301 (PTB 18014), Jalan Kebun Teh, Taman Kebun Teh, Johor Bahru, 80250	+60169097272
 廿四节令鼓文化馆 Museum of 24 Festive Drums	39042	28330	112	52	0	02-10, R&F Marina Place, Jalan Tanjung Puteri, 80300 Johor Bahru, Johor Darul Ta'zim	+60167188654
 泰悟阁佛行	34747	5110	239	52	0	154 Jalan Dato'Sulaiman, Johor Bahru, 80250	+60189578226
 泰火爆啦啦煲	38394	9175	6	52	0	10 Jalan Musang Belang, Johor Bahru, 80250	+60125372722
 Asam Pedas A1 Tepian Tebrau	19814	24365	147	51	0	Jalan Mohammad Amin, Johor Bahru, 80200	+601162037113
 Beijing Therapy Center	44008	4817	508	51	0	83, Jalan Keris, Johor Bahru, 80050	+6073328696
-Boss Toast	40641	6427	28	51	0	2 Jalan Austin Heights 1/4, Tebrau, 81100	+60167300028
+Boss Toast	40641	6427	28	0	0	2 Jalan Austin Heights 1/4, Tebrau, 81100	+60167300028
 Botak Auto Services	31664	9297	150	51	0	6N, Jalan Tun Abdul Razak (Susur 3), Johor Bahru, 80250	+60167082642
 Capital Mobile Labs	35777	4165	53	51	0	LG-85 CAPITAL MOBILE LABS LOWER GROUND FLOOR HOLIDAY PLAZA, Johor Bahru, 80250	+601110596882
 Consensusbiz	38229	22236	45	51	0	Office Tower, Level 10th,Suite 10, 02A, Jalan Wong Ah Fook, Johor Bahru, 80000	+6072220812
@@ -6005,9 +6005,9 @@ Homestay - Amour By Lovell	12560	22517	70	51	0	80200 Jalan Bertingkat Skudai ,da
 Honor Experience Store	39384	24295	53	51	0	J03, 09, Jalan Wong Ah Fook, Johor Bahru, 80000	+6072725957
 J and J Wedding Collection	41489	4936	412	51	0	87 & 89, Jalan Perisai, Johor Bahru, 80050	+6073316612
 Jemaah Nazir dan Jaminan Kualiti	35373	24694	133	51	0	Aras 2 Blok B, Wisma Persekutuan, Johor Bahru, 80000	+6072245282
-Johor Digital Economy Centre	11531	21752	6	51	0	2 Jalan Skudai, Johor Bahru, 80200	
+Johor Digital Economy Centre	11531	21752	6	0	0	2 Jalan Skudai, Johor Bahru, 80200	
 K. J. Lo and Co.	36864	20950	342	51	0	Suite 123, Level 1, Ibrahim International Business District, Johor Tower, 15, Jalan Gereja, Johor Bahru, 80888	+6072213791
-KV Nail & Eyelash Salon	33694	7900	6	51	0	Dolce Story KSL City, 27 Jalan Seladang, Johor Bahru, 80250	+60187734566
+KV Nail & Eyelash Salon	33694	7900	6	0	0	Dolce Story KSL City, 27 Jalan Seladang, Johor Bahru, 80250	+60187734566
 Laundry Station	30304	4450	100	51	0	3.02 Jalan Dato Jaffar 1, Impian Business Park, Johor Bahru, 80350	+6072794152
 MH Tyres Motorsport and Battery Service	32642	5269	104	51	0	32, Jalan Kebun Teh 1, Johor Bahru, 80250	+60187875846
 Masjid Bandar Segamat	20645	18334	36	0	0	Johor Bahru	

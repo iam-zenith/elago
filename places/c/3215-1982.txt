@@ -1,7 +1,7 @@
 Kota Putera Paragliding Park	36670	573	42	98	1	Tembila	+601118924424
 Mee Champa Rokandis	9062	7888	385	98	1	Kampung Raja, Besut, 22200	+601137531513
 Besut Paragliding Park	28365	38841	42	97	0	Jalan Ustaz Asnawi, Tembila, 22020	+60132648851
-Besut Paragliding Park	36511	447	42	97	1	Jalan Ustaz Asnawi, Tembila, 22020	+60132648851
+Besut Paragliding Park	36511	447	42	0	0	Jalan Ustaz Asnawi, Tembila, 22020	+60132648851
 NKS Chalet	64963	40187	1	97	0	Pantai Benting Lintang, Tembila, 22200	+60135949000
 Bukit Bubus Besut Paragliding Park	36875	1281	42	96	1	Jalan Ustaz Asnawi, Tembila, 22020	
 Klinik Kesihatan Sri Medang	21701	21347	34	95	0	Kampong Gong Medan	
@@ -17,7 +17,7 @@ Masjid Iqra Kampung Paya Rawa	12242	8510	36	91	0	Kg Paya Rawa, Kampung Raja
 Restaurant Anak-Anak Uji	7247	4940	2	91	1	Lot 527, Kampung gelam mas , Kampong Raja, Kampung Raja, 22200	+601126030428
 Grey House Cafe	7532	4101	2	90	1	lot 521 Jalan Kolej Vokasional Besut Kampung gelam, Keluang, 22200	+60129404521
 Kolej Vokasional Besut	7600	5016	63	90	0	kampung raja, 22200	+6096979379
-Masjid Beting Lintang, Besut, Terengganu	44225	19529	90	90	1	Masjid Kampung Beting Lintang, Tembila, 22200	+601174871744
+Masjid Beting Lintang, Besut, Terengganu	44225	19529	90	90	0	Masjid Kampung Beting Lintang, Tembila, 22200	+601174871744
 Surau Al-Ikhlas (Surau Kariah)	24445	30932	145	90	0	Surau Al-Ikhlas, Kota Putera, 22200	+60108087890
 Warung Kak Zaini Selera Kampung	48042	39890	16	90	1	Kampung Pengkalan Kubor, Tembila, 22200	+60193119078
 MGV Industries Sdn Bhd	22044	25015	124	88	1	Industrial Zone, Lot 5602, Jalan Industri 2, Besut, 22200	+6096955151
@@ -30,7 +30,7 @@ Masjid Kg Kerandang	165	54384	36	85	1	Jerteh, 22020
 Masjid Kg Limbongan	6377	1978	36	85	1	Kg Raja, Kampung Raja, 22200	
 Adik Along food pantry	45665	37182	2	84	1	Simpang 3 Kampung Pengkalan Kubor, Tembila, 22200	+60196434817
 Kg Bukit Jerok	55512	64478	64	84	0	Jerteh	
-Transit Mama Syifa	9272	4597	287	84	1	Lot 4878, Depan Sk Tengku Mahmud 2,  Jln Gong Kepas Dalam, Kampung Raja, 22200	+60139713164
+Transit Mama Syifa	9272	4597	287	84	0	Lot 4878, Depan Sk Tengku Mahmud 2,  Jln Gong Kepas Dalam, Kampung Raja, 22200	+60139713164
 Klinik Desa Gong Bayor	4812	31299	295	83	0	Jalan Kampung Tembila-Kampung Raja, 22200	+6096069001
 MHR Betta Farm	15302	6681	101	83	1	Jalan Gelam Mas 13, Keluang, 22200	+60162385143
 Mamamiera Cafe	11036	4455	110	83	1	31 jalan keluang kampung gelam mas 22200 besut	+6096962003
@@ -57,7 +57,7 @@ D'Baruh Padi Kampung Kerandang	1291	54048	6	73	0	Jalan Kerandang, Jerteh, 22020	
 Homestay Humaira Besut	1228	19799	415	73	0	Lot 2388 Jalan Bukit Keluang, Kampung Besut, 22200	+60145073375
 Kayu Kelat Auto Service	21805	21306	150	73	1	Lot 611, Jalan Kayu Kelat 3, Kuala Besut, 22300	+60194401575
 Rubi Hotel	9938	43678	1	73	1	Taman Wira Perdana, Kampung Besut, 22020	+60138009139
-Kg. Paya Rawa, Kg Raja, Besut	8709	7744	64	72	0	Km3, Jalan Tembila , Kg Paya Rawa , Besut, Keluang, 22200	
+Kg. Paya Rawa, Kg Raja, Besut	8709	7744	64	0	0	Km3, Jalan Tembila , Kg Paya Rawa , Besut, Keluang, 22200	
 Koperasi Pertanian Kontan Terengganu Berhad	47775	40016	413	72	0	Pejabat Operasi KOPERTAN, Lot 3034 (A) Bangunan Kedai Peladang, Kampung Pengkalan Kubor, Tembila, 22200 Besut, Terengganu.	
 Masjid Taman Ilmu, Unisza Kampus Tembila	47286	29671	56	72	0	Tembila	
 homestay besut	35185	40146	39	72	1	Lot 669/1, kg tembila, Kampung Raja, 22200	+60106595316
@@ -73,7 +73,7 @@ Taman Putera, Kg Raja Selatan	5501	1294	64	67	0	Kampung Raja
 Pejabat Perpaduan Daerah Besut	1126	4358	133	66	0	Pusat Aktiviti Perpaduan Kg Raja, Jalan 22200, Kampung Raja	+6096953921
 Surau Al-Naim Taman Putera	3669	1051	145	65	0	Jalan Keluang, Kampung Raja, 22200	
 Surau Ar-Raudhah, UNISZA Kampus Besut	43850	19227	36	65	0	Tembila, 22020	+601157858545
-Nur D Bridal Boutique	2457	5524	412	63	0	lot kedai jln tembila kg raja, Kampung Raja, 22000	+60193027600
+Nur D Bridal Boutique	2457	5524	412	0	0	lot kedai jln tembila kg raja, Kampung Raja, 22000	+60193027600
 Restoran Pat Musim Thai Western Besut	22420	22114	2	63	0	Jalan Kampung Tok KU-Kuala Besut, 22200 Tembila, Terengganu, Malaysia, Jerteh	+60196886446
 Hasriff Ice Sdn. Bhd.	2435	4589	124	62	0	Lot D6, Kompleks Kilang SME Bank Kampong Raja, Kampung Raja, 22200	+6096959753
 Keropok Tokki 696	15962	9106	124	62	0	3511, T3, Kampung Raja, 22200	

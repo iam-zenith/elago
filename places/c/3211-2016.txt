@@ -21,7 +21,7 @@ Hai Nam Kopitiam and Restoran	22721	53232	28	98	1	No 202, Jalan Tung Yen, Kuala 
 Hospital Tuanku Ampuan Najihah	11019	58336	275	98	0	KM 3, Jalan Melang, Ampang Tinggi, 72000	+6064818001
 Pang Kee	24786	53441	2	98	1	66, 46, Jln Dato Undang Johol, Kuala Pilah, 72000	+60163118657
 Pasar Ayam Kuala Pilah	25145	52762	13	98	1	313, N117, Kuala Pilah, 72000	
-Pejabat KPDNKK Kuala Pilah	23250	51016	133	98	1	Taman Pilah Perdana, Ampang Tinggi, 72000	+60122476060
+Pejabat KPDNKK Kuala Pilah	23250	51016	133	98	0	Taman Pilah Perdana, Ampang Tinggi, 72000	+60122476060
 Petronas Kuala Pilah 2	29530	38637	41	98	0	Kuala Pilah 2	+601300888181
 Dekwan Steamboat	16981	57340	28	97	1	Melang, Kuala Pilah, 72000	+60148358465
 Giant Kuala Pilah	950	54890	13	97	1	Jalan Melang, Ampang Tinggi, 72000	+60129207131
@@ -36,7 +36,7 @@ Mobil Kok Yu Tyre & Servis	26777	52199	6	97	0	No 1969, Jalan Industri 3/1, Kawas
 Pejabat Daerah & Tanah Kuala Pilah	23620	48684	133	97	1	Kompleks Pentadbiran Kerajaan, Kuala Pilah, 72000	+6064814155
 Salai salai waghih Fik	17704	40307	2	97	1	No.44, Ulu Muar, 72000	+601139385134
 Shell	22943	47943	41	97	0	Laluan Persekutuan 13 13, Lot 4677 Batu 1, Jalan Bahau, 72000	+60183137113
-Taman Senimas Kuala Pilah	23853	32498	27	97	1	N139, Parit Tinggi, 72000	+601145487891
+Taman Senimas Kuala Pilah	23853	32498	27	97	0	N139, Parit Tinggi, 72000	+601145487891
 Warung at Laman Nurani	45351	43855	16	97	1	No. 19, Kuala Pilah, 72000	+60196366653
 Ban Soon Motor Supply	22800	53628	87	96	1	224, Jalan Tung Yen Kuala Pilah, Negeri Sembilan Pekan, 224, Jalan Tung Yen, 72000	+601111263733
 Ibu Pejabat Polis Daerah Kuala Pilah	3965	55276	48	96	0	Melang, Ampang Tinggi, 72000	+6064842999
@@ -56,8 +56,8 @@ Foreigncy Sdn Bhd	22726	52973	119	95	1	196, Jalan Tung Yen, Kuala Pilah, 72000	+
 Hong Leong Bank	23591	54027	178	95	1	112, Jalan Yam Tuan Raden, Kuala Pilah, 72000	+60376268899
 IPD Kuala Pilah	4033	55503	133	95	1	Ampang Tinggi, 72000	+6064842222
 KP Hotel	22418	52514	1	95	0	645, Jalan Bukit Pilah, Kuala Pilah, 72000	+6064811464
-Klinik Arafah Taman Juasseh Sentosa - TJS	57185	15185	34	95	1	26 Jalan 2, Juasseh, 72500	+6064984814
-Klinik Arafah Taman Juasseh Sentosa - TJS	61650	18296	34	95	1	26 Jalan 2, Juasseh, 72500	+6064984814
+Klinik Arafah Taman Juasseh Sentosa - TJS	57185	15185	34	95	0	26 Jalan 2, Juasseh, 72500	+6064984814
+Klinik Arafah Taman Juasseh Sentosa - TJS	61650	18296	34	0	0	26 Jalan 2, Juasseh, 72500	+6064984814
 Kompleks Rakan Muda Kuala Pilah	3823	57035	42	95	0	Kompleks Rakan Muda, Ampang Tinggi, 72000	+6064811328
 Kopi Saigon Kuala Pilah	23779	52444	10	95	1	21, Jln Dato Undang Johol, Kuala Pilah, 72000	+60192782383
 Laundrybar	21566	53995	100	95	1	6, Jalan Angkasa Ria, Kuala Pilah, 72000	+60162029855
@@ -118,7 +118,7 @@ Hanizah Optometry	24223	53931	327	89	1	Undang Johol, No. 82, Jln Dato Undang Joh
 KP ENG HUP	21623	52399	45	89	1	KP HOTEL No 645, Jalan Bukit, 72000 Kuala Pilah, Negeri Sembilan.	+60173447165
 Kg. Jawa, K. Pilah.	17880	53898	64	89	0	Kuala Pilah	
 Pasar Kuala Pilah	24758	52994	135	89	0	Kuala Pilah	
-Pejabat KPDNKK Kuala Pilah	5455	55202	133	89	1	Taman Pilah Perdana, Ampang Tinggi, 72000	+60122476060
+Pejabat KPDNKK Kuala Pilah	5455	55202	133	0	0	Taman Pilah Perdana, Ampang Tinggi, 72000	+60122476060
 Pejabat Meteorologi Negeri Sembilan	24001	63321	133	89	1	PEJABAT METEOROLOGI NEGERI SEMBILAN, Kuala Pilah, 72000	+6064810901
 TV PSS SK Tunku Munawir	20798	42411	50	89	1	SK Tunku Munawir, Ulu Muar, 72000	+6064812314
 Ah Meng Kopitiam	16486	49953	10	88	1	Jalan Seremban - Kuala Pilah, 72000	+60196618931
@@ -172,7 +172,7 @@ MR DIY	11087	55230	38	85	1	No.53, 54 & 55, Ampang Tinggi, 72000	+60389611338
 Restoran Melang	12254	56691	2	85	1	Ampang Tinggi, 72000	+601164064486
 Sekolah Kebangsaan Pusat Juasseh	61229	21540	50	85	1	Juasseh	
 Taman Rekreasi Kuala Pilah	21236	51501	27	85	1	Jalan Bukit Pilah, Kuala Pilah, 72000	
-Taman Senimas Kuala Pilah	6872	18918	27	85	1	N139, Parit Tinggi, 72000	+601145487891
+Taman Senimas Kuala Pilah	6872	18918	27	0	0	N139, Parit Tinggi, 72000	+601145487891
 Kedai Emas Permata Yuen Shoon	24109	52706	228	84	1	28, Jln Dato Undang Johol, Kuala Pilah, 72000	+60126392988
 Sekolah Menengah Kebangsaan Za'ba	21395	61162	50	84	1	Kuala Pilah, 72000	+6064811040
 Taman Wira Jaya	13266	56177	27	84	0	31 Jalan Wira 9, Ampang Tinggi, 72000	
@@ -368,7 +368,7 @@ Tabika Perpaduan Tebat Kering	24558	57079	106	70	0	39, 9, Kuala Pilah, 72000
 Taman Impian Putra, Dioh, Kuala Pilah	29138	53555	64	70	0	Kuala Pilah, 72000	
 Warung Kakcik	24297	50342	16	70	0	jalan sawah, Kuala Pilah, 72000	
 AI KZ AUTO Workshop	57025	22120	150	69	0	No 2, Jalan Keretapi Lama, Ulu Muar, 72500	+60133868533
-AI KZ AUTO Workshop	61650	18296	150	69	0	No 2, Jalan Keretapi Lama, Ulu Muar, 72500	+60133868533
+AI KZ AUTO Workshop	61650	18296	150	0	0	No 2, Jalan Keretapi Lama, Ulu Muar, 72500	+60133868533
 Akademi Darul Halimah	29775	39344	90	69	0	3685 Jalan Bahau Kampung Pelangai, Ulu Muar, 72000	+60199108391
 Better U Pharmacy	23312	53119	181	69	0	155A, Jalan Yam Tuan, Kuala Pilah, 72000	+60162637278
 Bāka Teppanyaki	10604	55754	2	69	0	PT 1923 No.20 Ground Floor, Point, Jalan 9 Pusat Komersial Melang, Ampang Tinggi, 72000	+601159739571
@@ -409,7 +409,7 @@ Kodai Makan Dopan Hospital Tuanku Ampuan Najihah	12555	57002	139	65	0	Ampang Tin
 LKK Hardware Sdn Bhd	9539	56713	71	65	0	Lot 374 Jalan Melang, Ampang Tinggi, 72000	+60109003896
 Man Bundle Nogori	20565	53116	6	65	0	No 4 Bazar Mara Pelangai, Kuala Pilah, 72000	+601153105327
 Masjid Kampung Parit	10393	47563	90	65	0	Jalan Taman Pilah Jaya - Kampung Kayu Ara, Ampang Tinggi, 72000	
-Pusat Pengumpulan Hasil Pertanian PPK Pilah	27209	46987	133	65	0	Jalan Sawah Lebar, Kuala Pilah, 72000	+6064811331
+Pusat Pengumpulan Hasil Pertanian PPK Pilah	27209	46987	133	0	0	Jalan Sawah Lebar, Kuala Pilah, 72000	+6064811331
 Servis Hawa Dingin & Elektrik HM	57201	15296	354	65	0	Sentosa 2, 24 & 24a, Jln Juasseh, 72500	+60132932005
 Stesen Petrol BHP	60649	17593	4	65	0	Juasseh	
 全记十仔	24274	54632	6	65	0	Lot kosong,hadapan Bazar melayu，kumpung kuala dioh, Kuala Pilah, 72000	
@@ -428,7 +428,7 @@ Taman Sentosa	18505	57132	64	63	0	Taman Sentosa, Kuala Pilah, 72000
 VK Onn Motor	9193	56803	134	63	0	3, Jalan Ampang Tinggi 1/1, 72000	+6064842204
 Agensi Antidadah Kebangsaan	18818	51474	26	62	0	No. 14, Jalan Bukit, Kuala Pilah, 72000	+6064815030
 Anaa Mart N9	19894	51520	13	62	0	99 Speedmart 3021 NS Taman Senimas, 1 Jalan Dato Undang Johol, Kuala Pilah, 72000	+601111151050
-Anaa Mart N9	52371	23393	13	62	0	99 Speedmart 3021 NS Taman Senimas, 1 Jalan Dato Undang Johol, Kuala Pilah, 72000	+601111151050
+Anaa Mart N9	52371	23393	13	0	0	99 Speedmart 3021 NS Taman Senimas, 1 Jalan Dato Undang Johol, Kuala Pilah, 72000	+601111151050
 Eddy Ikan Bakar Kuala Pilah	10967	56565	95	62	0	Jalan 1, Pusat Komersial Melang, Ampang Tinggi, 72000	+601111485447
 FM Yong Tau Foo Kuala Pilah	23199	52643	2	62	0	Gerai No. 3, Medan Malam Bustand, Kuala Pilah, 72000	+60139147353
 GDEX Kuala Pilah	23535	53846	244	62	0	122, Jalan Yam Tuan, Kuala Pilah, 72000	+60196656653
@@ -471,13 +471,13 @@ Wawabeauty&spa	29513	54788	6	58	0	3 Jalan Taman Dioh 3, Ulu Muar, 72000	+6013642
 818香烛神料店	20792	53918	194	57	0	17, Jalan Angkasa Ria, Kuala Pilah, 72000	+60126592692
 Ban Ing Hin Enterprise	13511	57392	134	57	0	PT3171, Jalan Melang, Ampang Tinggi, 72000	+601116072328
 DC Gypsum Trading kuala pilah	23182	31612	71	57	0	no.1995 pusat bengkel dioh phase, Kuala Pilah, 72000	+60196229960
-DC Gypsum Trading kuala pilah	24029	48706	71	57	0	no.1995 pusat bengkel dioh phase, Kuala Pilah, 72000	+60196229960
+DC Gypsum Trading kuala pilah	24029	48706	71	0	0	no.1995 pusat bengkel dioh phase, Kuala Pilah, 72000	+60196229960
 GT Car Tint Shop	22681	53465	87	57	0	no.24, Jalan Tung Yen, Kuala Pilah, 72000	+60176920537
 Haruman Perfume Hq	26663	37175	23	57	0	No.16 (shop lot sebaris speedmart) ,Taman Senimas, Ulu Muar, 72000	+601118508586
 Homestay Darul Hanah - Kuala Pilah	24905	49369	70	57	0	H10 Kampung Sawah Lebar Seberang, Ulu Muar, 72000	+60123992891
 Kedai MokDe	26060	32538	44	57	0	No 30, 1, Jalan Senimas 9, Kuala Pilah, 72000	+60126582827
 Nurseri Tanjung Che Seha	22925	54151	298	57	0	No 243 Kampong Tanjong Ipoh, Kuala Pilah, 71500	+60177346867
-Restoran Tudung Saji	19268	51705	28	57	0	No 4 jalan bukit pilah, Kuala Pilah, Negeri Sembilan., 72000	+60192830163
+Restoran Tudung Saji	19268	51705	28	0	0	No 4 jalan bukit pilah, Kuala Pilah, Negeri Sembilan., 72000	+60192830163
 Santak Burger	11400	56498	203	57	0	Jalan Melang, Ampang Tinggi, 72000	+60133371542
 Bateriku Kuala Pilah	24200	52610	87	56	0	NO 24-5, 24-5, Jln Dato Undang Johol, Kuala Pilah, 72000	+60122849631
 D'permai Homestay PEKAN Juasseh	62031	20933	1	56	0	JALAN PERMAI 5, DESA PERMAI, Juasseh, 72500	+60163374463
@@ -510,7 +510,7 @@ Kuey teow blakang econsave	11417	55535	44	0	0	Kuala Pilah
 Mini RTC Kuala Pilah	23585	55136	133	53	0	Jalan Macpherson, Kuala Pilah, 72000	+60133975366
 Nasi Lemak Abang Adik	15268	48815	74	53	0	Jalan Seremban Lama, Jalan Kampung Parit, Ampang Tinggi, 72000	+60136951510
 Perkampungan Raja Teromba	10143	45334	554	53	0	Lot 1171 Kampung Terusan Seberang, Kuala Pilah, 72500	+60105095244
-Perkampungan Raja Teromba	24013	54273	554	53	0	Lot 1171 Kampung Terusan Seberang, Kuala Pilah, 72500	+60105095244
+Perkampungan Raja Teromba	24013	54273	554	0	0	Lot 1171 Kampung Terusan Seberang, Kuala Pilah, 72500	+60105095244
 SRII Tahfiz Darul Ulum Kuala Pilah	10900	56124	102	53	0	17 Jalan 3 Pusat Komersial Melang, Ampang Tinggi, 72000	+60199108391
 Chapel Of St. Joseph Kuala Pilah	22863	51706	348	0	0	Kuala Pilah	
 Homestay Kuala Pilah - Harith Homestay	20707	54101	70	52	0	107 Taman Bukit Pilah Perdana, Kuala Pilah, 72000	+60133934155

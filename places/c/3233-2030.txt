@@ -85,8 +85,8 @@ K2 Hotel Desaru	45898	6383	100	88	1	7-1 Jalan Jelutong 1, Tanjung Surat, 81930	+
 Klinik Pergigian Medissa	42882	6600	35	88	1	Jalan Kempas 3, Tanjung Surat, 82200	+60104003661
 Marrybrown	58681	20395	32	88	1	Pusat Bandar Penawar, Bandar Penawar, Desaru, Tanjung Surat, 81930	+6078221135
 PBT Pengerang, Bandar Penawar, Johor.	41506	4789	133	88	1	No 7, Jalan Kempas 1, Taman Desaru Utama, Tanjung Surat, 81930	+6078862692
-Rossie Aesthetic Desaru	52468	7405	23	88	1	No 1, 1st Floor, Jalan Semarak 1, Taman Desaru Utama, Bandar Penawar, Tanjung Surat, 81930	+60179942699
-Rossie Aesthetic Desaru	56638	21615	23	88	1	No 1, 1st Floor, Jalan Semarak 1, Taman Desaru Utama, Bandar Penawar, Tanjung Surat, 81930	+60179942699
+Rossie Aesthetic Desaru	52468	7405	23	88	0	No 1, 1st Floor, Jalan Semarak 1, Taman Desaru Utama, Bandar Penawar, Tanjung Surat, 81930	+60179942699
+Rossie Aesthetic Desaru	56638	21615	23	0	0	No 1, 1st Floor, Jalan Semarak 1, Taman Desaru Utama, Bandar Penawar, Tanjung Surat, 81930	+60179942699
 SK Bandar Penawar	55210	20314	50	88	1	Tanjung Surat, 81930	+6078221084
 Tourism KEJORA Department	59198	19950	8	88	0	Unit Pengurusan Fasiliti, Kejora Headquarters, Bandar Penawar Kota Tingg, 81900, Jalan Dato Haji Hasan Yunus, Tanjung Surat, 81930	+6078843000
 Klinik Kesihatan Bandar Penawar	61798	21358	34	87	0	No.5, Jalan Pembangunan, Tanjung Surat, 81930	+6078225887
@@ -112,8 +112,8 @@ OBL Bakery Ingredients	41193	5140	68	83	1	82, Jalan Kempas 2, Tanjung Surat, 819
 TNB Bandar Penawar	60108	17922	133	83	1	Jalan Dato Wan Idris, Tanjung Surat, 81930	+6078222646
 Desaru Utama Residence 3BR 2BA	42672	4521	70	82	1	Tanjung Surat	+60102527300
 Kopi Kita Nanyang Cafe	41045	4867	10	82	1	72, Jalan Kempas 2, Tanjung Surat, 81930	+60143113361
-Rock N Roll Gymnasium Desaru	41067	4994	49	82	1	30, Jalan Kempas 4, Taman Desaru Utama, Bandar Penawar, Tanjung Surat, 81930	+60167040610
-Rock N Roll Gymnasium Desaru	51290	15106	49	82	1	30, Jalan Kempas 4, Taman Desaru Utama, Bandar Penawar, Tanjung Surat, 81930	+60167040610
+Rock N Roll Gymnasium Desaru	41067	4994	49	82	0	30, Jalan Kempas 4, Taman Desaru Utama, Bandar Penawar, Tanjung Surat, 81930	+60167040610
+Rock N Roll Gymnasium Desaru	51290	15106	49	0	0	30, Jalan Kempas 4, Taman Desaru Utama, Bandar Penawar, Tanjung Surat, 81930	+60167040610
 SMK Bandar Penawar	56775	13601	50	82	1	Tanjung Surat, 81930	+6078222071
 MOMOYO Bandar Penawar Desaru	51416	6950	58	81	1	A4-01, JALAN CENGAL 1, TAMAN DESARU UTAMA, 81930 BANDAR PENAWAR, JOHOR Bandar Penawar, Tanjung Surat	+60162267396
 Poliklinik Penawar	41682	5860	188	81	0	Jalan Bandar Penawar, Tanjung Surat	
@@ -212,7 +212,7 @@ Desaru Utama Apartment	42655	4528	1	75	1	Desaru Utama, PANGSAPURI DESARU UTAMA, 
 Homestay Desaru putihpelangi Homes	42831	5062	70	75	1	47, Jalan Jati 11, Tanjung Surat, 81930	+601132975936
 Infinity Perfect Studio Salon	59329	20410	224	75	1	No 7,Arked Pusat Bandar,Bandar Penawar, Tanjung Surat, 81930	+60136084169
 Mini Golf - 11M5 Homestay	50762	910	70	75	1	10 Jalan Meranti 5, Tanjung Surat, 81930	+601110845031
-Pondok KUEH Desaru	57030	18896	32	75	1	104 Jalan Kempas 2, Tanjung Surat, 81930	+60177273023
+Pondok KUEH Desaru	57030	18896	32	0	0	104 Jalan Kempas 2, Tanjung Surat, 81930	+60177273023
 Tok Timah Asam Pedaz	42820	6984	16	75	1	No 36 & 37,taman desaru utama, bandar penawar, johor., Tanjung Surat	+601136218978
 Central Oasis at Pengerang	42655	6272	77	74	1	PTD 5007 Mukim Pengerang, Daerah Kota Tinggi, Tanjung Surat, 81600	
 Gadget Phone Sdn Bhd	41500	6012	144	74	1	No 110, Jalan Kempas 2, Tanjung Surat, 82200	+60177756153
@@ -270,7 +270,7 @@ Dobi Kita	41295	5452	100	61	0	94, Jalan Kempas 2, Tanjung Surat, 81930	+60137528
 Homestay Sungai Rengit, Bukit Ayam, Johor	40589	2458	1	61	0	Jalan Pulai 3, Taman Desaru Utama, Tanjung Surat, 81930	+60127553166
 Kolej Instedt Johor	51000	20259	287	61	0	jalan  dato onn bandar penawar, Tanjung Surat, 81930	+60167780454
 Southbound Desaru Homestay	41517	4322	39	61	0	Pangsapuri Desaru Utama, Jalan Kempas 5, Tanjung Surat, 81930	+60193542052
-Starex SEWA Desaru	53282	22049	70	61	0	TAMAN DESARU UTAMA, BANDAR PENAWAR, JOHOR., Tanjung Surat, 81930	+60197184357
+Starex SEWA Desaru	53282	22049	70	0	0	TAMAN DESARU UTAMA, BANDAR PENAWAR, JOHOR., Tanjung Surat, 81930	+60197184357
 Baby on Board Desaru	41295	5329	135	60	0	No 90-01 JALAN KEMPAS 2 TAMAN DESARU UTAMA BANDAR PENAWAR, Tanjung Surat, 81930	+60109526259
 Choice Field Sdn Bhd - CFSB	49203	18827	440	59	0	PTB 818, JALAN INDUSTRI A2, KAWASAN PERINDUSTRIAN PENAWAR, Tanjung Surat, 81930	+6078221069
 Muzium Nelayan	30059	2986	8	0	0	Tanjung balau beach, Pantai Timur	
@@ -279,7 +279,7 @@ Shaf Mom and Baby	49118	6387	135	59	0	135, Jln Jelutong 1, Tanjung Surat, 82200	
 Norzita & Julia	42735	6648	342	58	0	33-01, Jalan Kempas 3, Tanjung Surat, 81930	+6078280142
 Taska Lavender	52047	5485	106	57	0	12 Jalan Beringin 1, Tanjung Surat, 81930	+60197908377
 Al Fath Homestay Desaru	52298	4266	1	56	0	Pangsapuri Desaru Utama, Jalan Kempas 5, Taman Desaru Utama, 81930 Bandar Penawar, Kota Tinggi	+60149879640
-Al Fath Homestay Desaru	48628	24639	1	56	0	Pangsapuri Desaru Utama, Jalan Kempas 5, Taman Desaru Utama, 81930 Bandar Penawar, Kota Tinggi	+60149879640
+Al Fath Homestay Desaru	48628	24639	1	0	0	Pangsapuri Desaru Utama, Jalan Kempas 5, Taman Desaru Utama, 81930 Bandar Penawar, Kota Tinggi	+60149879640
 Lt Automart Trading Desaru	47115	6376	303	56	0	37, Jln Jelutong 1, Tanjung Surat, 81930	+60137676588
 HAI Homestay Desaru Utama	53122	5273	70	55	0	Pangsapuri Desaru Utama, Jalan Kempas 5, Taman Desaru Utama, Tanjung Surat, 81930	+60197041032
 Azzahra Homestay	40197	3640	243	54	0	11 Jalan Kempas 1, Tanjung Surat, 81930	+60137074145

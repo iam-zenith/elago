@@ -17,7 +17,7 @@ Public Bank Berhad	35845	46064	328	98	0	01 Jalan Semarak 1, Jabi, 06400	+6047822
 Restoran Jelapang	50784	40166	147	98	0	Jalan Kuala Nerang, Gajah Mati, 06400	+60135508227
 Kt Wen Tyres and Car Services Center Sdn Bhd	34525	46160	150	97	1	Lorong Kempas 2, Jabi, 06400	+60125603221
 Tadika taska cahayaku furqan	36044	49781	106	97	1	A103&A105, Jabi, 06400	+60195046414
-念恩园	10843	62922	307	97	1	Lot 3680,Kebun 500,Mukim Jabi, Kampong Jabi, 06400	+60164410888
+念恩园	10843	62922	307	97	0	Lot 3680,Kebun 500,Mukim Jabi, Kampong Jabi, 06400	+60164410888
 Bangah Cafe - Pokok Sena	42786	45023	28	96	1	No. 18, KM 19, Jalan, Jabi, 06400	+60109119585
 Nasi Arab Ahlan Delight	34121	46274	128	96	1	No 11, Jalan, Jabi, 06400	+60102692192
 Restoran Sena Asam Pedas	32660	45095	2	96	1	Pusat Perniagaan Sena Jaya, Jabi, 06400	+60124327666
@@ -33,7 +33,7 @@ Nasi Tomato Pokok Sena	45756	44382	2	95	1	Jabi, 06400	+60134080983
 Sekolah Kebangsaan Bukit Hijau	13795	12697	40	95	0	K355, Kampung Derang, 06200	+6047823462
 Suria Jerai Electrical	52952	37770	611	95	0	NO 12,13, Jalan Sena Sentral 1 Kompleks Perniagaan Sena Sentral, Gajah Mati, 06400	+60124984969
 Tee Ceramics Sdn Bhd	15684	51083	430	95	0	1 Jalan Sena 1, Jabi, 06400	+60134893089
-Tee Ceramics Sdn Bhd	30367	45912	430	95	1	1 Jalan Sena 1, Jabi, 06400	+60134893089
+Tee Ceramics Sdn Bhd	30367	45912	430	0	0	1 Jalan Sena 1, Jabi, 06400	+60134893089
 7-Eleven	36909	45918	31	94	0	No. 1 (Gf), Jalan Sena, Taman Bandar Baru, 06400, Pokok Sena, Kedah, Jabi	+6047822272
 BHPetrol Pokok Sena	16753	49751	41	94	0	2713, Batu 10 Jalan, Pokok Sena, 06400	+60104187818
 Farmasi Mohd Zubir Sdn. Bhd	36329	45977	181	94	1	Jabi, 06400	+6047824959
@@ -60,7 +60,7 @@ Sk Lamdin	64415	15430	40	92	1	Jalan Kampung Linchan, Padang Temak, 06350	+604785
 AlHidayah Amal Centre Pokok Sena	38508	50570	232	91	1	273 Jalan Tembusu 8, Jabi, 06400	+601135281939
 Bossku Carwash Bike Spa	34218	46232	6	91	0	4 Jalan Pekan Pendang, Ayer Puteh, 06700	+60164629362
 Chop Lee Huat Cermin & Aluminium Sdn Bhd	17942	49962	479	91	1	Batu 9, Jalan Pokok Sena, Mukim Jabi, 06400, Alor Setar, Kedah	+6047822889
-Maahad Tahfiz Sulaimaniyyah Kedah	63021	18555	56	91	1	Lot 1649 Km24, Jalan Bukit Tembaga, Kuala Nerang, 06300	+6047822030
+Maahad Tahfiz Sulaimaniyyah Kedah	63021	18555	56	91	0	Lot 1649 Km24, Jalan Bukit Tembaga, Kuala Nerang, 06300	+6047822030
 Restoran IWANA Tomyam Seafood	60319	30084	2	91	1	RESTORAN IWANA TOMYAM SEAFOOD, Gajah Mati, 06400	+60124592908
 SK Fresh Supermarket	32836	44578	13	91	1	Simpang 4 KFC, Jalan Kedondong, Jabi, 06400	+60135624783
 Sk Bukit Hijau	10291	17892	50	91	0	SK BUKIT HIJAU, Derang, 06400	+6047823462
@@ -73,7 +73,7 @@ Dr Klinik Azhar	44134	44864	159	90	1	Jalan besar, Jabi
 JESS Mobile Solutions Sdn Bhd	52218	36287	53	90	1	44 Jalan Sena 2, Jabi, 06400	
 Kampung Kiew,Pokok Sena.	41597	50740	64	90	0	Kampung Kiew, Pokok Sena, 06400	
 Kedai Tayar & Bateri Kheang Chuan	8214	53526	150	90	0	1, Taman Indah Mukim, Jabi, 06400	+6047877203
-Maahad Tahfiz Sulaimaniyyah Kedah	58214	13606	56	90	1	Lot 1649 Km24, Jalan Bukit Tembaga, Kuala Nerang, 06300	+6047822030
+Maahad Tahfiz Sulaimaniyyah Kedah	58214	13606	56	0	0	Lot 1649 Km24, Jalan Bukit Tembaga, Kuala Nerang, 06300	+6047822030
 Pejabat Tanah & Daerah Pokok Sena	36795	45712	345	90	1	Jabi	+6047822198
 Restoran D'Oasis	45334	45656	2	90	1	JALAN NAKA, Jabi, 06400	+60127767740
 SM Sains Datuk Setia Abdul Ghani Ali	54613	35975	50	0	0	Sekolah Menengah Sains Datuk Setia Abdul Ghani Ali, Kuala Sungai Baru, 76300	+6063533548
@@ -122,8 +122,8 @@ Sekolah Jenis Kebangsaan Tong Yuh	45283	44447	427	84	0	Jabi, 06400	+6047821261
 Sri Belukar Homestay	7594	55106	70	84	1	Lot 1705A, Simpang Kebun 500, Pokok Sena, Jabi, 06400	+60195024010
 Jimatjaya Audio and Aksesories Kereta	29951	46065	87	83	1	No. 40 & 41, Taman Jabi Fasa 2, 06400, Pokok Sena, Kedah	+601163038218
 Libero Coffee - Pokok Sena	42729	45032	10	83	1	No. 18, KM 19, Jalan, Jabi, 06400	+60184085205
-Maahad Derang	8726	13697	52	83	1	Kg Tengah Derang, 06400	+6047143643
-Maahad Derang	39110	15268	52	83	1	Kg Tengah Derang, 06400	+6047143643
+Maahad Derang	8726	13697	52	83	0	Kg Tengah Derang, 06400	+6047143643
+Maahad Derang	39110	15268	52	0	0	Kg Tengah Derang, 06400	+6047143643
 Munas Bakery	51035	39638	68	83	1	no 1 keda batu 13, Gajah Mati, 06400	+60137496873
 Taman Jabi, Pokok Sena. Kedah	30652	45616	64	83	0	Jabi	
 Thk Star Trading	35680	46095	53	83	1	Jabi	+60194933200
@@ -195,7 +195,7 @@ Kampung Baru, Pokok Sena	61496	55620	64	74	0	Gajah Mati
 Kampung Baru, Pokok Sena	61076	54098	64	74	0	Gajah Mati	
 Kg Bukit Mukim Derang	9807	2616	64	74	0	No 15 Kampung Bukit, Mukim Derang, Jitra	
 Kg Kelut Mukim Jabi 06400 Pokok Sena Kedah	28746	64218	64	74	0	Pokok Sena	+60174853709
-Sekolah Kebangsaan Kampong Paya	36738	46990	102	74	1	Jalan Kubor Panjang, 06400	
+Sekolah Kebangsaan Kampong Paya	36738	46990	102	0	0	Jalan Kubor Panjang, 06400	
 Taman Sena Pokok Sena	45090	45613	64	74	0	Jabi	
 Taska Maju Ceria Tadika Maju Himmah	47075	41327	106	74	1	No 34 A, Kg Sungai Durian, Gajah Mati, 06400	+601136546244
 Balai Polis Pokok Sena	44568	44164	48	73	0	Jabi	+6047822222
@@ -254,7 +254,7 @@ Surau Al-Mahabbah	32859	49063	36	65	0	Jalan Angsana, Jabi, 06400	+60193238581
 IFix Express Pokok Sena - Repair Phone Face to Face	30247	45950	53	64	0	No 34A, Tingkat Bawah, Jabi, 06400	+60175492649
 Kampung Titi Akar	58186	27058	64	64	0	Gajah Mati	
 Kedai Maklang Santap	4613	55851	28	64	0	Batu 8 ¼, Jln Langgar, Jabi, 06400	+601140361491
-Kedai Membalut Kusyen Pokok Sena	46694	46292	45	64	0	12 Jalan Naka, Gajah Mati, 06400	+60134170805
+Kedai Membalut Kusyen Pokok Sena	46694	46292	45	0	0	12 Jalan Naka, Gajah Mati, 06400	+60134170805
 Pasar Malam	10029	58746	196	64	0	Jabi, 06400	
 SheBright Spa & Salon	43406	29450	23	64	0	Kg Jambu , Jalan Panchur, Pokok Sena, 06400	+60182654375
 Tadika al-Falah Thoiyibah	35868	47360	40	64	0	36 Jalan Semarak, Jabi, 06400	+60194245447
@@ -287,7 +287,7 @@ My Man Store	36920	45950	6	59	0	1 Jalan Sena 1, Jabi, 06400	+60142485848
 Pejabat Perkhidmatan Veterinar Daerah Pokok Sena	54521	48458	282	59	0	Jalan Naka, Gajah Mati, 06400	+6047825529
 Suria Epay Furniture - Isshaeramay	54454	55040	86	59	0	66 Jalan Sena 3, Jabi, 06400	+60167796734
 Coconut Shake Pokok Sena	36687	45957	2	58	0	6 Jalan Sena 1, Jabi, 06400	+60124621035
-Coconut Shake Pokok Sena	32682	45394	2	58	0	6 Jalan Sena 1, Jabi, 06400	+60124621035
+Coconut Shake Pokok Sena	32682	45394	2	0	0	6 Jalan Sena 1, Jabi, 06400	+60124621035
 Kelab Sihat Pokok Sena	32654	48913	6	58	0	141 Jalan Angsana 6, Jabi, 06400	+60124287769
 Pasar Malam Pokok Sena	33069	48472	196	0	0	Jabi, 06400	
 Realme	33519	46415	53	58	0	5 Jalan Semarak 1, Jabi, 06400	+6047711971

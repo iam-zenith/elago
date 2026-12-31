@@ -11,7 +11,7 @@ Sekolah Kebangsaan Seri Machap	34873	55024	50	96	1	Selandar	+6065252763
 Klinik Kesihatan Machap Baru	24548	62662	34	95	0	Machap, 76100	+60188198000
 Machap Baptist Church	19968	59105	145	95	1	No.183, Lorong 5, Machap, 76100	+60183984228
 Masjid Khalid Al-Walid Kampung Ayer Pasir	26339	58594	36	95	1	Jalan Tebong, Machap, 76100	
-Lee Xiong Restaurant	18051	59896	11	94	1	2 Jalan Taman Machap Baru Indah, 78000	+60163381540
+Lee Xiong Restaurant	18051	59896	11	94	0	2 Jalan Taman Machap Baru Indah, 78000	+60163381540
 Restaurant Meei Yann	19268	59467	11	94	1	AG238,Machap Baru,76100 Durian Tunggal,Melaka.	+6065251534
 Duta Riang Villa	43229	57566	101	93	1	4852, Jalan Selandar / Alor Gajah, Jasin, 77500	+60194708899
 Warung Angah Pokok Besar	19575	60152	28	93	1	Warung Pokok Besar, Machap, 76100	+601137076010
@@ -35,9 +35,9 @@ Kenn Guan Hiong	19183	59498	68	87	1	No. 14, Machap Bahru, 77500
 Masjid Al-Ihsan Kampung Tebong	26327	3411	36	87	1	76460 Tebong, 77500	
 Restaurant Sin Loke Yuan	18659	59863	11	87	1	112 Machap Baru, Durian Tunggal, 76100	+60129590333
 SK Seri Machap TS25	34765	56330	50	87	1	Jalan Mashur, Kampung Baru Bukit Sedanan, Selandar, 77500	
-Song Han Enterprise Sdn Bhd	55682	52810	6	87	0	JB 3813, 3814 JALAN IKS, IKS S2/5, Selandar, 77500	+6065252506
+Song Han Enterprise Sdn Bhd	55682	52810	6	0	0	JB 3813, 3814 JALAN IKS, IKS S2/5, Selandar, 77500	+6065252506
 De' Coffee Mania	26726	58704	28	86	1	Warung 83, Kampung Air Pasir, Machap, 76100	+60107649287
-Kg Baru BKt Sedanan, Melaka	35265	56357	64	86	0	Kg Baru Bukit Sedanan, Selandar, 77500	
+Kg Baru BKt Sedanan, Melaka	35265	56357	64	0	0	Kg Baru Bukit Sedanan, Selandar, 77500	
 Kampung Tebong	25702	19384	64	85	0	Tebong	
 Song Han Enterprise Sdn Bhd	62958	51762	6	85	0	JB 3813, 3814 JALAN IKS, IKS S2/5, Selandar, 77500	+6065252506
 Taman Air Pasir Perdana	26271	58248	64	85	0	MC 116, Jalan Ayer Pasir Perdana 4, Machap, 76100	
@@ -84,11 +84,11 @@ Desa Mesra Perdana, Bkt Sedanan, Selandar	37251	55621	64	74	0	Selandar
 KNK Family Enterprise	37307	57843	138	74	0	JA 1514, Jalan Yu, Felcra Bukit Sedanan, 77500 Selandar, Melaka	+60172962428
 Pusat Kegiatan Masyarakat Selandar	51916	53623	232	74	0	SMK Selandar, Jalan Selandar / Alor Gajah, 77500	
 SK Magic Malim Jaya	32768	0	12	0	0	Jalan Rahmat 2, Taman Malim Jaya, 75250 Bukit Katil, Melaka	+60132646077
-Felda Tun Ghafar Air Kangkung Melaka	65280	59155	64	73	0	felda air kangkong, Selandar, 77500	
+Felda Tun Ghafar Air Kangkung Melaka	65280	59155	64	0	0	felda air kangkong, Selandar, 77500	
 KNK Family Enterprise	37592	55168	138	73	1	JA 1514, Jalan Yu, Felcra Bukit Sedanan, 77500 Selandar, Melaka	+60172962428
 Kg Jus Permai,Melaka.	57423	45218	64	73	0	Selandar	
 Kg Jus Permai,Melaka.	58863	43362	64	73	0	Selandar	
-Lee Xiong Restaurant	19006	55176	11	73	0	2 Jalan Taman Machap Baru Indah, 78000	+60163381540
+Lee Xiong Restaurant	19006	55176	11	0	0	2 Jalan Taman Machap Baru Indah, 78000	+60163381540
 Rissmart Agro Selandar	60194	44501	131	73	1	JB6409, Jalan Jus Perdana 1, Bukit Senggeh, 77500	+60186612767
 Surau selandar	56655	51973	36	73	1	Pekan selandar	+6065252222
 镇江宫	61645	52906	232	73	0	4100 selandar 77500 melaka	
@@ -110,7 +110,7 @@ Desa Mesra Perdana Bukit Sedanan	37484	59034	64	64	0	Jalan Bukit Sedanan, Seland
 Selandar Express Station	64278	60966	222	64	0	JB 8921 Jalan SM, Taman Selandar Murni, Malacca City, 77500	+60197393677
 Serama Camp & Events	32511	36416	42	63	0	Taman Negeri Melaka, Bukit Sedanan, Jalan Ayer Pasir - Tebong, Selandar, 77500	+60172729355
 Coway Selandar	1974	58683	12	62	0	Jalan Selandar / Batang Melaka, Pekan Selandar, 77500 Jasin, Melaka	+601115691961
-Coway Selandar	56137	52246	12	62	0	Jalan Selandar / Batang Melaka, Pekan Selandar, 77500 Jasin, Melaka	+601115691961
+Coway Selandar	56137	52246	12	0	0	Jalan Selandar / Batang Melaka, Pekan Selandar, 77500 Jasin, Melaka	+601115691961
 Taman Mawar	19649	56572	64	62	0	Machap	
 Airin Heritage	25093	61760	509	58	0	1 Jalan Machap Bestari Utama, 78000	+601137492291
 Dapur Ummi Selandau	59898	49632	16	58	0	Gerai No. 8, Medan Selera Selandar Selandar, 77500	+60104288664

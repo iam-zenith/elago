@@ -67,7 +67,7 @@ BSN	30492	38243	178	94	1	Lot No 3, Hone, Tuaran, 89208	+6088788959
 Dragon bay	18921	27702	1	94	0	Kg Mangkabar, Jalan Pituru Laut, Kota Belud, Tuaran, 89157	+60183506838
 Ezykleen Xpress Laundry	21066	41974	100	94	1	Tuaran, 89150	+60128103558
 Kg Bundung Tuaran	51717	33750	232	94	1	Jln Topokon Labuaya, Tuaran, 89207	+601156896144
-Little Caliphs Tuaran	16475	28949	50	94	1	Jalan Sulaman, Tuaran, 89208	+60168030391
+Little Caliphs Tuaran	16475	28949	50	0	0	Jalan Sulaman, Tuaran, 89208	+60168030391
 Masjid An Nur	28228	40348	36	94	0	Tuaran, 89150	
 Masjid Nurussaadah Kg Bolong, Tuaran	18164	26157	36	94	0	Kg Bolong, Tuaran, 88450	
 SK Berungis	20133	60202	40	94	1	Tuaran, 89208	+6088793542
@@ -118,7 +118,7 @@ Tuaran Exhaust Performance & Radiator Service Centre	23119	48445	318	91	1	Tuaran
 Unit Bimbingan dan Kaunseling SM St. John Tuaran Sabah	33086	35236	102	91	1	Tuaran, 89208	+6088788354
 WOW Coconut Shake	50778	64683	138	91	1	Bas Stop, SMK Tamparuli Tamparuli - Berungis road Tamparuli, 89257	+60109349077
 515 Machinery & Auto Service	22089	48557	136	90	1	Jalan Kampung Dungun Timbuk, Tuaran, 89207	+60168305910
-Choice Recipe Restaurant	60643	64841	2	90	1	BLOK A, G/FLOOR, LOT 11, TAMPARULI POINT JLN TAMPARULI, Tuaran, 89250	+601123252637
+Choice Recipe Restaurant	60643	64841	2	90	0	BLOK A, G/FLOOR, LOT 11, TAMPARULI POINT JLN TAMPARULI, Tuaran, 89250	+601123252637
 Institut Vis Mechatronic	32301	39263	233	90	1	LOT NO 9& 10 BLOK I, Tuaran, 89208	+6088787046
 KG Indai Tuaran	22801	11156	64	90	0	Kg Indai Tuaran	+60109300763
 Masjid Darul Iman Kg. Bunga Tenghilan	30259	37520	36	90	1	kg. Bunga Tenghilan, Tamparuli	
@@ -151,8 +151,8 @@ Unit Forensik Hospital Tuaran	20951	62631	275	88	0	Tuaran
 Allyza Bone Setting Specialist	27096	29463	96	87	1	Lot 46-1,1st Floor,Block E,Lorong Plaza CKS 3,Plaza CKS Kg Tutoh, Tuaran, 89200	+60135527974
 Borneo Motor Tuaran	27204	29457	268	87	1	Lot No 53, Ground Floor, Block G, Plaza CKS, Tuaran, 89200	+60168299212
 Kak Jainah Cafe	9938	40486	28	87	1	Bangunan Kak Jainah Cafe, Jln Marabahai Spur, Tuaran, 89207	+60146515086
-Kampung Bantayan,Tamparuli,Sabah,Malaysia	48822	55580	98	87	1	kampung Bantayan, Tuaran, 88250	+60198505445
-Kampung Bantayan,Tamparuli,Sabah,Malaysia	51143	59944	98	87	1	kampung Bantayan, Tuaran, 88250	+60198505445
+Kampung Bantayan,Tamparuli,Sabah,Malaysia	48822	55580	98	87	0	kampung Bantayan, Tuaran, 88250	+60198505445
+Kampung Bantayan,Tamparuli,Sabah,Malaysia	51143	59944	98	0	0	kampung Bantayan, Tuaran, 88250	+60198505445
 Kg Timbuk, Tuaran.	3731	20133	64	87	0	Tuaran	
 Kian Chuan Enterprise	22602	54179	86	87	1	Mile 19 1, 2, Jln Tuaran, 89208	+60129228279
 Sabah State Library	30520	37712	137	87	1	Tuaran, 89150	+6088788325
@@ -393,7 +393,7 @@ Taman lagenda	16531	26490	64	68	0	lot 124, 89150, Lorong Lagenda 3, Tuaran
 Farmasi Aslam	31544	36974	181	67	0	Ground Floor Lot 6, Block B, Datuk Dusing Tuaran, Lot 6, Block B, Datuk Dusing, 89207	+60173673360
 ISTAC SMK BADIN Tuaran	30720	37888	89	67	0	SMK Badin Tuaran, 89208	
 L Three Cafe	31249	38111	152	67	0	Kg. Torung, Jalan Tanjung, Tuaran, 89200	+60138561813
-L Three Cafe	32278	32784	152	67	0	Kg. Torung, Jalan Tanjung, Tuaran, 89200	+60138561813
+L Three Cafe	32278	32784	152	0	0	Kg. Torung, Jalan Tanjung, Tuaran, 89200	+60138561813
 Langkason Guesthouse Tamparuli	60598	56624	84	67	0	Jalan Rambai Mangkaladoi, Tamparuli	+60168466986
 Monejaya Sdn Bhd	31812	38327	45	67	0	Lot No. A2, Grd. Floor, bangunan Kowan, Jalan Sg.Damit , Tuaran Sabah, 89208	+60137445895
 Pusat Tayar Wong Teck Seng	32409	38006	104	67	0	No. 1 Block F, Jalan Sungai Damit, Tuaran, 89200	+6088788057
@@ -425,7 +425,7 @@ Stesen Minyak Nuri	22476	58657	41	64	0	Off Mile 22, Tuaran, 89200	+6088791560
 Gracia VII Tuaran	30361	38177	105	63	0	No. 4, Jalan Hone, Tuaran, 89200	+60164399897
 Homestay Taman Jelita Tuaran	31004	37377	70	63	0	Lot 24 Taman Jelita Jln Tambalang Marabahai, Sabah, Tuaran, 89208	+601161144629
 Kedai Emas Shing Cheong	31038	37937	206	63	0	Lot 6, Block A, Jln Teo Teck Ong, Tuaran, 89208	+6088889200
-Kedai Tayar & Rim Tuaran	22118	46600	189	63	0	Jalan berungis - kota belud, Tuaran, 89208	+60128205993
+Kedai Tayar & Rim Tuaran	22118	46600	189	0	0	Jalan berungis - kota belud, Tuaran, 89208	+60128205993
 QL Marine Products Sdn Bhd	8117	18454	124	63	0	CL 045081687, Kampung Bolong, Jalan Sulaman, Tuaran, 89208	+6088791866
 Ryr Barbershop	30293	37456	110	63	0	Jalan Bolong, Tuaran, 89150	+60128427105
 Seasons Mini Market	22482	49433	13	63	0	Lot2, 3,4 & 5, Mengkabong Centre Kg Sekadar, Tuaran, 89208	+60142850650
@@ -452,7 +452,7 @@ Taman Warisan	17561	24847	64	61	0	Jalan Bolong, Tuaran, 89200
 True Jesus Church (TJC) Tamparuli	61974	64990	145	61	0	P.S. 297, Sabah, Tamparuli, 89250	+60178661479
 Astaka Padang Tuaran	29605	40003	72	60	0	Tuaran, 89200	
 Bake With Yen Tuaran	27147	36621	68	60	0	Bake With Yen Lot 26,27 Blok D, Plaza Cks, Kampung Tutoh, Tuaran, 89200 Sabah	+6088788028
-Bake With Yen Tuaran	29963	37644	68	60	0	Bake With Yen Lot 26,27 Blok D, Plaza Cks, Kampung Tutoh, Tuaran, 89200 Sabah	+6088788028
+Bake With Yen Tuaran	29963	37644	68	0	0	Bake With Yen Lot 26,27 Blok D, Plaza Cks, Kampung Tutoh, Tuaran, 89200 Sabah	+6088788028
 Deo’Bayu Guesthouse Tamparuli	29878	38480	70	60	0	Jalan Bantayan Damat Sawah, 89200, Tuaran, Sabah.	+60103773522
 Dewan Sekolah Chen Sin, Tuaran	27926	36271	387	60	0	Tuaran	
 IMAX Digital Service Tuaran	31232	38557	156	60	0	BLOCK 1, NO 1 GROUND FLOOR, PEKAN TUARAN, IMAX DIGITAL SERVICE, 89208	+601113242106

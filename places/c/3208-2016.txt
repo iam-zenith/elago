@@ -51,7 +51,7 @@ Warung Nasi Lemak Jamal	11934	63229	16	98	1	Jalan Kuala Pilah, Seremban, 70300
 Abu Huraira Cafe	18733	62338	2	97	1	19&20 Jalan ppp2, pusat Perdagangan paroi, Seremban, 70400	+60196844776
 Awanmulan	46387	4033	1	97	1		
 Big Iron Fitness	4977	54053	49	97	1	472, Jalan Sri Pulai 26, Ampangan, 70400	+60126733633
-Burger Abah Den	32011	58774	203	97	1	Jalan semarak 8 taman panchor jaya seremban, Ampangan, 70400	+601117027671
+Burger Abah Den	32011	58774	203	97	0	Jalan semarak 8 taman panchor jaya seremban, Ampangan, 70400	+601117027671
 FarmVille Glamping Retreat	17027	27657	375	97	1	Kg Dato Wong Seng Chow Kg Sikamat Lama, off, Jalan Sikamat, Seremban, 70400	+60166136763
 FatBoy Barbershop	34093	63731	110	97	1	1364 Lorong Cengal 3/3, Ampangan, 70400	+60172064108
 Hartini Homestay	35584	37095	70	97	1	Batu 6 1/2, Jln Seremban - Jelebu, Pantai, 71770	+60133925606
@@ -63,8 +63,8 @@ Klinik Kesihatan Sikamat	600	56420	34	97	0	Jalan Kurshiah Atas, Ampangan, 70400
 Kompleks Belia Dan Sukan Paroi	18301	63679	42	97	0	Kompleks Belia Dan Sukan, Seremban, 70400	+6067625796
 Man Tomyam	6536	61112	3	97	0	Lot 563, 564, 565, Jln Jelebu, Seremban, 70400	+6067640866
 Mokisq Banana	4488	63641	2	97	1	Lot 1771 Batu 1 Jalan Seremban - Jelebu, Jln Jelebu, 70400	+60173632036
-Nabila Agrofarm Resort, Pantai, Seremban	27397	25081	1	97	1	Nabila Agrofarm, Pantai, 71770	+601111442394
-Nabila Agrofarm Resort, Pantai, Seremban	28825	27412	1	97	1	Nabila Agrofarm, Pantai, 71770	+601111442394
+Nabila Agrofarm Resort, Pantai, Seremban	27397	25081	1	97	0	Nabila Agrofarm, Pantai, 71770	+601111442394
+Nabila Agrofarm Resort, Pantai, Seremban	28825	27412	1	0	0	Nabila Agrofarm, Pantai, 71770	+601111442394
 Pekan Pantai	29366	22591	22	97	0	Jalan Seremban-Kuala Kelawang, Pantai, 71770	
 Petron Panchor Jaya	28814	57176	41	97	0	Jalan Dato Dagang, Ampangan, 70400	+6066796124
 SMK Warisan Puteri	15530	52281	102	97	1	Sekolah Menengah Kebangsaan Warisan Puteri, Ampangan, 70400	+6067616451
@@ -202,7 +202,7 @@ Dapur Tok Abah	24411	60624	147	89	1	Gerai MBS, 10, Jalan Nuri, Seremban, 70400	+
 Dewan Murah Seremban	25400	57906	72	89	1	57 Jalan Palma Jaya 2/2, Ampangan, 70400	+60192842499
 Durian Paradise Ent	23859	62215	116	89	1	150, Jalan Nuri, Ampangan, 70400	+60136116000
 Far East Foam	20457	53467	72	89	1	Lot 805, Jalan Jelebu, Ampangan, 70400	+60122635811
-M Car Concept Sdn Bhd - Pulai Perdana Seremban Branch	642	45994	274	89	0	9 Jalan Pulai Perdana 2, Seremban, 70400	+60162307779
+M Car Concept Sdn Bhd - Pulai Perdana Seremban Branch	642	45994	274	0	0	9 Jalan Pulai Perdana 2, Seremban, 70400	+60162307779
 Majlis Sukan Negeri Sembilan	19750	61858	133	89	1	Majlis Sukan Negeri, Kompleks Sukan Paroi, Jalan Seremban-Kuala Pilah, 70400 Seremban, Negeri Sembil	+6066751311
 Sikamat Residence	4784	43381	6	89	0	Jalan Sikamat, Seremban, 70400	
 Surau Taman Jujur Sikamat	6041	42166	98	89	1	surau taman jujur, Ampangan	
@@ -242,13 +242,13 @@ Segi Fresh Sikamat	523	43358	13	87	1	256, Jalan Bkt Coral 11, Seremban, 70400	+6
 Taman Bukit Nibong	9744	40007	77	87	1	Jalan Meranti 9, Taman Sikamat Utama, Ampangan, 70400	
 Zin Era Tomyam	7776	48854	2	87	1	1, Jalan Desa Kiara 1, Ampangan, 70400	+60197100847
 Balai Polis Pantai	29593	20742	48	86	0	Batu 8 Pekan Pantai, 71770	+6067626615
-Burger Abah Den	16185	47069	203	86	1	Jalan semarak 8 taman panchor jaya seremban, Ampangan, 70400	+601117027671
+Burger Abah Den	16185	47069	203	0	0	Jalan semarak 8 taman panchor jaya seremban, Ampangan, 70400	+601117027671
 De Serenity	51717	10514	1	86	1	Pantai Hills Orchard Resort\nKampung Pantai \nJln Jelebu Negeri Sembilan, 71770	+60126609525
 HIPcafe	20207	61602	28	86	1	11, 3P Pusat Perniagaan Paroi, Persiaran Merak, Seremban, 70400	+60192639397
 JBS Negeri Sembilan	18779	63693	277	86	1	Seremban	+6067613163
 Jasmin Massage & SPA Paroi N9	18483	62953	23	86	1	SK Paroi, 1 Jalan Kuala Pilah, Seremban, 70400	+60136096122
 Kairos Villa	30447	10183	1	86	1		
-Maahad Tahfiz Dan Tafaqquh As-Saadah	33342	36743	52	86	1	Lot 2970 Mukim Pantai Jalan Sikamat, 70400	+60104365488
+Maahad Tahfiz Dan Tafaqquh As-Saadah	33342	36743	52	0	0	Lot 2970 Mukim Pantai Jalan Sikamat, 70400	+60104365488
 Madrasah Al-Aliyah Sikamat	9807	49742	36	86	0	37A Jalan Kampung Baru Sikamat, Ampangan, 70400	+60192214302
 Madrasah Aliyah	3208	62128	36	86	1	Seremban	+60192214302
 Nasi Kandar ANS	1678	43909	44	86	1	Taman Coral Height, Ampangan	
@@ -302,7 +302,7 @@ D'Malee Seafood	8692	51029	2	83	1	1786/9, Jalan Sikamat, Ampangan, 70400	+601665
 Eskayvie Seremban MTR	6730	64917	395	83	1	NO. 50, Benteng Ampangan, Seremban, 70400	+60133451680
 Kedai Yong Tou Foo Resepi Keluarga	12163	52893	2	83	1	Batu 3 Jalan Jelebu, Ampangan, 70400	+601111912374
 Klinik Keluarga Darul Syifa	164	58043	159	83	1	12, Lorong Desa Manggis 2/1, Seremban, 70200	+6067637095
-Man'z Fishing Center	6564	64993	334	83	1	Jalan Seremban-Kuala Pilah, 70400	+60192196024
+Man'z Fishing Center	6564	64993	334	83	0	Jalan Seremban-Kuala Pilah, 70400	+60192196024
 MeatMe	23182	63999	147	83	1	Jalan Kedidi 4, Seremban, 70400	+60169606645
 Mee Bandung House Sikamat	5034	53920	16	83	1	469, Jalan Sri Pulai 26, Taman Sri Pulai 2, Ampangan, 70400	+6067612124
 Pasaraya Sikamat Zemart	13141	48131	13	83	1	Pasaraya Zemart Taman Sri Pandan, Sikamat, Ampangan, 70400	+6067623109
@@ -333,7 +333,7 @@ Bengkel Baulu Den	31823	63824	68	81	1	99 Jalan Cengal Utama 2, Ampangan, 70400	+
 Kampung Baharu Pantai, Seremban	35032	16915	287	81	1	Pantai, 71770	+60123456789
 Kg Durian Tiga Batang, Ampangan	13050	58099	64	81	0	Seremban	
 Klinik Moorthy	5387	52849	159	81	1	450, Jalan Sri Pulai 26, Ampangan, 70400	+6067639619
-Maahad Tahfiz dan Turath Ar Rasyad	27591	18908	90	81	1	Lot 519, Mukim Pantai, 71770	+60108787121
+Maahad Tahfiz dan Turath Ar Rasyad	27591	18908	90	81	0	Lot 519, Mukim Pantai, 71770	+60108787121
 Molina's Guesthouse	28728	63723	17	81	1	25, Jalan Cengal Utama 1, Ampangan, 70400	+60172513601
 Pasti As Saadah	15160	64688	50	81	1	Jalan Gedung Lalang 9, Seremban, 70400	+60193675342
 Rich Moment Photo Sdn Bhd	5956	44076	45	0	0	23-1 & 24, Jalan Dataran Kemuning 3, Dataran Kemuning\n\n, Ampangan, 70450	+6066771512
@@ -370,7 +370,7 @@ KRS Travel Sdn. Bhd.	17874	47372	8	79	1	513, Jalan Warisan Puteri A 15, Ampangan
 Kampung Sekolah, Ampangan	9642	64867	64	79	0	Seremban	
 Kampung kolam Air Pantai	41659	15551	243	79	0	Kampung Kolam Air Batu 8 Pantai 71770 Seremban Negeri Seremban	+601133936930
 Kk Sikamat	773	56486	188	79	0	Taman Desaru, Seremban	
-Maahad Tahfiz dan Turath Ar Rasyad	34634	17502	90	79	1	Lot 519, Mukim Pantai, 71770	+60108787121
+Maahad Tahfiz dan Turath Ar Rasyad	34634	17502	90	0	0	Lot 519, Mukim Pantai, 71770	+60108787121
 Madrasah Al-Barakah	14728	58913	287	79	0	Jalan Gedong Lalang 4, Seremban, 70400	
 Pasar Tani Ampangan	7042	64982	252	79	1	Seremban	
 Pasar Tani Pagi	22875	63693	235	79	1	Unnamed Road, Seremban, 70400	
@@ -515,7 +515,7 @@ night market	29861	3038	74	77	0	Jalan Jelebu, 70100 Seremban, Negeri Sembilan
 Cahya Mata Catering	10456	53463	291	76	1	LOT 31848, Ampangan, 70400	+60133894477
 Dagang Mok Sikamat Seremban	4192	41134	2	76	1	466 Jalan Sri Penaga 4, Ampangan, 70400	+60193992674
 Dr Dobi Xpress	7338	65159	100	76	1	No 15, Tkt Bawah, Bangunan uda, Seremban, 70400	+60137443275
-Kereta Sewa Senawang Paroi	18881	62020	107	76	1	C19 Pusat Perniagaan Paroi, Lot 22441, Persiaran Merak, Taman Paroi Jaya, Seremban, 70400	+60144005050
+Kereta Sewa Senawang Paroi	18881	62020	107	0	0	C19 Pusat Perniagaan Paroi, Lot 22441, Persiaran Merak, Taman Paroi Jaya, Seremban, 70400	+60144005050
 Klinik Desa Pantai	28876	19990	188	76	1	Persimpangan Pantai, 71770	+6067641067
 Persiaran Rajawali Tmn Paroi Jaya	25662	60072	80	76	1	Persiaran Rajawali Tmn Paroi Jaya., Ampangan, 70400	+60178798892
 Pusat Tuisyen Aspirasi Idaman	341	43616	287	76	1	222-1, Persiaran Bukit Coral 1, Seremban, 70400	+60189774212
@@ -545,7 +545,7 @@ Kedai Gunting Rambut Abu Ubaid	16616	62924	110	74	1	LAMA, NO 2, BT 3 KG GEDONG L
 LB Western Restoran	20542	61431	16	74	1	11 Jalan Angsana 2, Seremban, 70400	+60172773360
 Pickup Steak Stations - Lombu Godang Berapi	620	44359	76	74	1	198 Jalan Bukit Coral 8, Seremban, 70400	+601131426339
 Sekolah Menengah Haji Mohd Redza	4733	57921	133	74	1	Seremban	
-Surau Taman Sri Telawi	36306	60723	36	74	1	4 Jalan Sri Mawar 2/4, Ampangan, 70450	+60124135013
+Surau Taman Sri Telawi	36306	60723	36	0	0	4 Jalan Sri Mawar 2/4, Ampangan, 70450	+60124135013
 Taman Panchor Jaya, Seremban, N.9	32256	58615	64	74	0	639 Jalan Persiaran Semarak 2, Ampangan, 70400	+60172781792
 Warung Nurmie Seafood	9119	50803	16	74	1	804, Jalan Sikamat, Ampangan, 70400	+601111405562
 Yamanee TomYam	10097	45916	3	74	1	17jln Collegh hiegt1 taman Collegh Hiegt, Ampangan, 70400	+60122615298
@@ -609,7 +609,7 @@ Surau Taman Ampangan	32841	64093	36	71	1	Ampangan
 Tadika Rumah Si Kecil	28347	63624	106	71	1	NO 1 Jalan Cengal 70400 Seremban, Negeri Sembilan, Malaysia, Ampangan	+6066716121
 Tejasutra Seremban Homestay	16241	50869	1	71	1	4 Lorong Warisan Puteri A2, Ampangan, 70400	+60177241705
 tmn desaru,sikamat seremban	9710	46809	64	71	0	Seremban	+60136865215
-Balai Raya Taman Sri Telawi	36437	60464	27	70	0	4 Jalan Sri Mawar 2/4, Ampangan, 70450	
+Balai Raya Taman Sri Telawi	36437	60464	27	0	0	4 Jalan Sri Mawar 2/4, Ampangan, 70450	
 Bandar Baru Senawang	29889	57879	64	70	0	Ampangan	+60196382757
 Bandar Warisan Puteri	16867	47520	243	70	1	Bandar Warisan Puteri, Jalan Sikamat, Ampangan, 70400	+6067638878
 Clinique Iman	20747	61596	188	70	1	6 Jalan Angsana 2, Seremban, 70400	+6066797907
@@ -663,7 +663,7 @@ Bazar Ramadan Stadium Paroi Jaya	22812	63927	135	67	0	Jalan Kedidi Taman Paroi J
 Chef Tako	9813	45585	32	67	0	7, Jalan College Height 1, Ampangan, 70400	+601116650548
 Dewan Kahwin RNC	10017	54714	72	67	0	No 29A, Ampangan, 70400	+601158815360
 HAEL Beauty Solution	910	54246	224	67	0	204-G, JALAN S2, UPTOWN AVENUE SEREMBAN 2\n, 70300	+60126223362
-HAEL Beauty Solution	4078	50153	224	67	0	204-G, JALAN S2, UPTOWN AVENUE SEREMBAN 2\n, 70300	+60126223362
+HAEL Beauty Solution	4078	50153	224	0	0	204-G, JALAN S2, UPTOWN AVENUE SEREMBAN 2\n, 70300	+60126223362
 Hessa Creative House - Kontraktor Tiny House dll Binaan	29428	19602	227	67	0	Lot 1792, Bt 8, Jalan Dukun Jaani, Pantai, 71770	+60162209829
 Kedai durian Farid seremban	29041	58260	116	67	0	batu 2,1/3,jalan Jelebu,Ampangan\n	+60166322345
 La Casa Vape	12732	47568	339	67	0	No.222, Jalan Taman Seri Pandan 8/1, Taman Seri Pandan, Ampangan, 70400	+601111931836
@@ -704,13 +704,13 @@ Pusat perniagaan paroi	18615	62678	92	65	1	Persiaran Merak, Taman Pinggiran Golf
 Surau An-Najah	31015	61314	36	65	0	1377, Jalan Semarak 37, Ampangan, 70400	
 Tadika Cerdik Murni	31243	58280	106	65	0	942, Jalan Semarak 17, Ampangan, 70400	+6067640226
 Uptown Gapema Paroi	13846	63248	72	65	0	SK Paroi, 1 Jalan Kuala Pilah, Seremban, 70400	+601128833881
-Uptown Gapema Paroi	17675	63351	72	65	0	SK Paroi, 1 Jalan Kuala Pilah, Seremban, 70400	+601128833881
+Uptown Gapema Paroi	17675	63351	72	0	0	SK Paroi, 1 Jalan Kuala Pilah, Seremban, 70400	+601128833881
 Warung d tapau	2747	46129	2	65	0	75 Jalan Desa Rhu 19, Ampangan, 70400	+601123663740
 Ampangan Sing Loong Hardware Trading	34417	63330	441	64	0	1433, Jln Cengal 10/2, Ampangan, 70400	
 Big Brother Gym	1655	43957	49	64	0	235 - 1 Persiaran Bukit Coral 1 Taman Coral Heights Bukit Coral, Seremban, 70400	+60126287201
 Dewan Orang Ramai Sikamat	5746	49663	232	64	0	669, 660, Lorong Selasih 2, Ampangan, 70400	+60142601165
 Moon Hill Camp-Pantai Hill	30179	19033	375	64	0	Pantai Hill Orchard Resort, Jalan Kolam Air, Kampung Baru Pantai, 71770 Seremban, Negeri Sembilan	+60136062929
-Nasi Ayam Hainan Is77	34907	62976	147	64	0	10 Jalan Cengal Utama 1, Ampangan, 70400	+601158957331
+Nasi Ayam Hainan Is77	34907	62976	147	0	0	10 Jalan Cengal Utama 1, Ampangan, 70400	+601158957331
 Pasar Pagi Ahad, Beranang	30213	63106	74	64	0	Ampangan	
 Perpustakaan Desa Kampung Bahagia	10797	59477	137	64	0	Jalan Bahagia 1, Seremban, 70400	
 Platinum Engine oil Seremban	2656	44860	150	64	0	18 Jalan Bukit Coral 2, Seremban, 70400	+60193012298
@@ -754,7 +754,7 @@ Mawarku Perempuan Seremban	26532	62059	146	60	0	616 Lorong Cenderawasih 4, Ampan
 Ngopi Kanda	7935	47756	6	60	0	13, 460, Jalan Sri Penaga 9, Sikamat, 70400 Seremban, Negeri Sembilan	+60177979069
 Ocean	500	64108	92	60	0	Jalan Dato Siamang Gagap, Seremban, 70400	+6067619120
 PKEM KEMAS Seremban	30930	18436	133	60	0	Kompleks Komuniti Desa Kg Pantai, 71770	+6067636641
-PKEM KEMAS Seremban	24399	62815	133	60	0	Kompleks Komuniti Desa Kg Pantai, 71770	+6067636641
+PKEM KEMAS Seremban	24399	62815	133	0	0	Kompleks Komuniti Desa Kg Pantai, 71770	+6067636641
 Pra Universiti SMKSA	12339	63797	102	60	0	SMK SERI AMPANGAN, Seremban, 70400	
 Pusat Tuisyen Sijaya 许嘉补习中心	642	45994	287	60	0	3 Jalan Seri Pulai 4, Seremban, 70400	+60123513514
 Restoran Dzulfa	34344	63492	16	60	0	1465 Lorong Cengal 10/4, Ampangan, 70400	+60169564878
@@ -792,7 +792,7 @@ Devi Srri Maha Mariamman	41597	60218	98	57	0	Lorong Masria 3, Ampangan, 70400	+6
 Dhuha Maju Catering	33274	59163	291	57	0	Dewan Dhuha ,No 105G ( SECC )Jalan cattleya 8,Persada Cattleya Senawang, Ampangan, 70450	+60129172329
 H&F Event	9403	62276	73	57	0	13-1, Jalan Catteleya 2, Prasada Catteleya, Seremban, 70450	+60126610058
 Homestay Addin	7071	48002	1	57	0	6 Jalan Desa Rhu 1, Ampangan, 70400	+601129592319
-Idealistik ikhlas auto	14415	54870	6	57	0	LOT 20991, KM-3 JALAN JELEBU , AMPANGAN	+60162134992
+Idealistik ikhlas auto	14415	54870	6	0	0	LOT 20991, KM-3 JALAN JELEBU , AMPANGAN	+60162134992
 Kelas Membaca Ticer Mar	24928	62992	287	57	0	No. 832 Jln Kedidi 1 Tmn Paroi Jaya, Ampangan, 70400	+601128167133
 Kelas Seni Lukis Seremban - Kiub Seni	27619	65418	535	57	0	1 Lorong Casurina 1/1, Ampangan, 70400	+601132236145
 Koperasi Wanita Wawasan NS Berhad	14022	62123	239	57	0	3 Jalan Kuala Pilah, Ampangan, 70400	+60178910378
@@ -806,14 +806,14 @@ Taska Kasih Nursyifa	13084	46813	106	57	0	Jalan Sikamat\n, Ampangan	+60136251165
 Warung Pak Salleh	14631	49005	16	57	0	Near Jalan Pantai, 71050 Sirusa, Negeri Sembilan, Ampangan	+6066477080
 AFC Chicko-B	14467	47970	32	56	0	Jalan seri Pandan1, Sikamat, Ampangan, 70400	+601160706087
 Forever Living -Sikamat	6285	47855	23	56	0	1 Lorong Desa 13/1, Ampangan, 70400	+60192629621
-Koperasi Wanita Wawasan NS Berhad	19029	62223	239	56	0	3 Jalan Kuala Pilah, Ampangan, 70400	+60178910378
+Koperasi Wanita Wawasan NS Berhad	19029	62223	239	0	0	3 Jalan Kuala Pilah, Ampangan, 70400	+60178910378
 Laman Kelinci / Rabbit Garden	28615	64333	101	56	0	97 Lorong Cengal Utama 2/2, Ampangan, 70400	+60193020208
 Nasi Kukus Ayam Berempah Puan Sakura	2946	44548	16	56	0	109, Jalan Desa Rhu 19, Ampangan, 70400	+60136328846
 Picklebola	57907	64908	42	56	0	2599, 12 km, Jalan Bukit Putus, Seremban, 70400	+60126128815
 Rumah Jahit Aisy Aily	12163	52900	475	56	0	No 2 sebelah Surau Al Hadi \nRumah Rakyat Sikamat 2, jalan Palas 1, Ampangan, 70400	+60197130013
 SS Dhia Maisarah	187	46002	239	56	0	2 Persiaran Sri Pulai, Seremban, 70400	+60166044327
 Satay Ayang Pantai	12919	55656	2	56	0	Fasa, 2G Taman Kayu Manis, Jln Jelebu, Ampangan, 70400	+60197130013
-Botigo Frozen Seafood	24450	60506	95	55	0	No G5, Kompleks Paroi, Seremban, 70450	+60136341253
+Botigo Frozen Seafood	24450	60506	95	0	0	No G5, Kompleks Paroi, Seremban, 70450	+60136341253
 Giatmara Seremban	35387	37769	620	55	0	KM 9, Jln Jelebu, Pantai, 71770	+6067611971
 Joong Trading	29320	6882	134	55	0	No 19 Jalan Besar Petaling, Kuala Klawang	+601158783525
 Pak Teh Sup Utara	7674	49041	16	55	0	Berhadapan Masjid Sikamat, Persiaran Desa Rhu, Seremban, 70400	+601118864079
@@ -851,7 +851,7 @@ MedicSpa CVT Natural Wellness	33057	60924	23	53	0	1295 Lorong Semarak 28/1, Ampa
 Mega Reach Resources	10307	44860	80	53	0	A19, Ampangan, 70400	+6067670942
 Official - SMS Tuanku Munawir	4636	56908	50	53	0	Jalan Sikamat, Seremban, 70400	+6067630388
 Panchor Jaya Homestay (Fasa 6)	32215	61266	70	53	0	1326, Jalan Semarak 34, Ampangan, 70400	+60193694792
-Pesona Seremban	22209	40212	8	53	0	Majlis Perbandaran Seremban, 24392 Persiaran Forest Heights 1, Jalan Seremban-Tampin, 70450	
+Pesona Seremban	22209	40212	8	0	0	Majlis Perbandaran Seremban, 24392 Persiaran Forest Heights 1, Jalan Seremban-Tampin, 70450	
 Private Swimming Coaches	16338	47471	534	53	0	325-326 JALAN WARISAN PUTERI A 11, BANDAR WARISAN PUTERI, Ampangan, 70400	+60136673489
 Repair hp, laptop di seremban	23033	62992	53	53	0	tmn paroi jaya, Seremban, 70400	+60186661158
 Restoran A&S Family	27534	65530	2	53	0	taman casurina 1, Ampangan, 70400	+601160717137

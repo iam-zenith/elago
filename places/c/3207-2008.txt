@@ -47,7 +47,7 @@ D'Car Wash 2	50272	14626	404	91	1	Bentong	+60199812500
 Mak Chu Corner	44726	12587	2	91	1	Perhentian Bas Kampung Benus, Bentong, 28700	+60183121681
 Sin Guan Seng Motor	36691	5970	134	91	0	KT204, Bentong, 28700	+60129929808
 ROCK Forest Chalet	16304	46634	1	90	0	Lot 8363,Batu7,Jln Kuala Lumpur Lama, Bentong, 28700	+60122081223
-ROCK Forest Chalet	4750	46136	1	90	0	Lot 8363,Batu7,Jln Kuala Lumpur Lama, Bentong, 28700	+60122081223
+ROCK Forest Chalet	4750	46136	1	0	0	Lot 8363,Batu7,Jln Kuala Lumpur Lama, Bentong, 28700	+60122081223
 Taman Sri Siantan,Bentong,Pahang	34912	14569	27	90	1	Taman Sri Siantan Bentong, 28700	+6092222242
 Waroeng gjon	45494	13062	108	90	1	Jalan Lama Bentong - Karak, 28700	+60169410933
 文冬吉打里华小 SJKC Ketari Bentong	35111	4247	50	90	1	SJKC KETARI BENTONG	+6092223922
@@ -76,7 +76,7 @@ Kg. Bukit Piatu, Bentong.	44555	9943	64	85	0	Kg. Bukit Piatu, Bentong
 Hotel Kimmah	35800	1204	1	84	1	P35, Tingkat 2, Bentong, 28700	+6092232580
 SK Bukit Piatu Bentong	44680	8838	40	84	0	Sekolah Kebangsaan Bukit Piatu, Bentong, 28700	+6092221312
 大马第一丛林	25031	42787	90	84	0	Lot 2748 KM 67,Jalan Kuala Lumpur Lama Lentang, Bentong, 28750	+60133388335
-大马第一丛林	22288	40168	90	84	0	Lot 2748 KM 67,Jalan Kuala Lumpur Lama Lentang, Bentong, 28750	+60133388335
+大马第一丛林	22288	40168	90	0	0	Lot 2748 KM 67,Jalan Kuala Lumpur Lama Lentang, Bentong, 28750	+60133388335
 Nasi Ayam Gemas Hamka	51364	15156	2	83	1	D/a, DJ Bundle, Bentong, 28700	+601115050543
 Sekolah Kebangsaan Bukit Piatu	44498	9127	620	83	1	Bentong, 28700	+6092201312
 Taman Muhibbah,Bentong	44726	10308	64	83	0	Bentong	
@@ -84,7 +84,7 @@ Jabatan Pendaftaran Negara	35794	726	133	82	1	No. 33, Taman Bentong Maju, 28700	
 Lemang Toki	44179	11976	44	82	1	33, Jalan Karak, Bentong, 28700	+601129901710
 Little Habitat Campsite	24263	34628	375	82	1	Karak Expy, Bentong, 28700	+60126942275
 At Home Resort and Restaurant,bentong	41364	9937	1	81	1	Bentong	+60169456217
-Bentong Fruits Farm Hot Spring Campsite	24683	52486	80	81	0	Jalan Kuala Lumpur Lama Buta 9, Bentong, 28700	+60196625668
+Bentong Fruits Farm Hot Spring Campsite	24683	52486	80	0	0	Jalan Kuala Lumpur Lama Buta 9, Bentong, 28700	+60196625668
 HLT Motors Toyota Service Center Bentong	50693	14991	61	81	1	Lot 1503, Chegar Medang Benus, Mukim, Bentong, 28700	+6092224288
 Honda Mic	37017	7461	61	81	0	Bentong	+60169528148
 I City Bentong	36459	1353	27	81	0	Taman Rekreasi I city Marong, Kampung Sungai Marong, Bentong	
@@ -163,8 +163,8 @@ Taman Ketari, Bentong	35754	2368	64	71	0	Bentong
 Chacky's Station AgroBazaar, Lebuhraya KL-Karak	20434	59949	68	70	1	No. 2 Gerai Majlis Daerah Bentong, Stesen Minyak Shell, Lebuhraya KL-Karak	+60132501230
 Chamang Mariamman Temple	39628	9687	264	70	1	Jalan Raub, Bentong	
 Restoran Zaliah Bentong	36903	21881	2	70	0	135, Jalan Kuala Lumpur, Bentong, 28700	
-Shell Ketari,Bentong Pahang(Merdeka Filling Station)	34895	15006	41	70	1	kt 26 ketari, Bentong, 28700	+60146665661
-Shell Ketari,Bentong Pahang(Merdeka Filling Station)	35624	8728	41	70	1	kt 26 ketari, Bentong, 28700	+60146665661
+Shell Ketari,Bentong Pahang(Merdeka Filling Station)	34895	15006	41	70	0	kt 26 ketari, Bentong, 28700	+60146665661
+Shell Ketari,Bentong Pahang(Merdeka Filling Station)	35624	8728	41	0	0	kt 26 ketari, Bentong, 28700	+60146665661
 Taman Bukit Indah, Bentong	32085	483	64	70	0	Taman Bukit Indah,28700 Bentong,Pahang	
 Yus homestay Bentong	35362	3310	1	70	1	sungai Marong & Taman dahlia, Bentong, 28700	+60106577476
 99 Speedmart 1933 Taman Anggerik Utama	43110	11638	31	69	0	No: P9 & P10, Ground Floor, Jalan AU 2, Bentong, 28700	+60333626863

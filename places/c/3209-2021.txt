@@ -12,7 +12,7 @@ SMK Rahmat	8334	4475	50	99	1	SMK Rahmat, Melaka, 78200	+6063876214
 Secret Recipe	56394	15604	68	99	0	1457 Jalan Masjid Tanah Ria Utama, Sungai Baru Ulu, 75400	+6063841489
 Shell	50397	16083	41	99	0	2888 Jalan Besar, Masjid Tanah, 78300	+6063841264
 Shell	52553	19594	41	99	0	Bt 17.5 Solok Duku, Sungai Baru Ulu, 78300	+6063846055
-Taman Rekreasi Durian Daun	61360	15321	42	99	1	Jalan Empang Batu, Masjid Tanah, 78300	
+Taman Rekreasi Durian Daun	61360	15321	42	99	0	Jalan Empang Batu, Masjid Tanah, 78300	
 The Arjana Resort	20678	34707	1	99	1	Lot 3357, Jalan Pengkalan Balak, Sungai Baru Tengah, 78300	+60173225055
 Bask Bear Coffee	52076	14795	28	98	1	MT 694, Kompleks Perniagaan, Masjid Tanah, 78300	+60122898581
 Chalet Pak Sheikh	18341	31309	1	98	1	Jalan Telok Gong / Pengkalan Balak, Sungai Baru Tengah, 78200	+60162012567
@@ -79,7 +79,7 @@ Sekolah Menengah Tahfiz Al Quran Al Abqari	31903	57791	52	95	0	Kompleks Astronom
 Surau Taman Bukit Indah	46643	16625	36	95	1	Masjid Tanah, 78300	
 Taman Bidara Palma 21	38769	51377	243	95	1	Sungai Baru Tengah, 78300	+60124509399
 Taman Idaman Jaya	29713	34594	64	95	0	Masjid Tanah, Sungai Baru Tengah, 78300	
-Taman Rekreasi Durian Daun	55790	14620	42	95	1	Jalan Empang Batu, Masjid Tanah, 78300	
+Taman Rekreasi Durian Daun	55790	14620	42	0	0	Jalan Empang Batu, Masjid Tanah, 78300	
 Tealive Masjid Tanah	56963	15625	58	95	0	1473 Jalan Masjid Tanah Ria Utama, Sungai Baru Ulu, 75400	
 Baitul furqan centre	51563	15868	25	94	1	Masjid Tanah, 78300	+601164114149
 D'Ambang Sore Batu Tenggek	27432	55750	2	94	1	Jalan Sidang Haron Md Nor, Sungai Baru Tengah, 78300	+60173145473
@@ -182,7 +182,7 @@ Mr. Cikenz Yong Tau Foo Food Truck	52952	15001	74	89	1	1354-1, Jalan Durian Daun
 Pernama Kem Terendak	47348	63998	135	89	1		+60193102439
 RA Work Enterprise	52514	17907	150	89	1	Sungai Baru Ulu, 78300	+60199452452
 Tadika Ilmuan Soleh Solehah	48281	22284	106	89	1	Jalan Mawar 3, Masjid Tanah, 78300	+60145002505
-Taman Bidara Jaya	55307	15709	64	89	0	Taman Bidara Jaya, Sungai Baru Tengah, 78300	
+Taman Bidara Jaya	55307	15709	64	0	0	Taman Bidara Jaya, Sungai Baru Tengah, 78300	
 Taman Permai, Masjid Tanah	47735	19018	36	89	1	Jalan Permai 1, Masjid Tanah, 78300	
 Wellness HUB Masjid Tanah	50898	16800	49	89	1	Sebelah Peladang, Jalan Masjid Tanah / Sungai Udang, 78300	+6063846394
 As Sunnah Arab Mart	52064	14707	304	88	1	MT 696, Komplex Perniagaan, Masjid Tanah, 78300	+60166557014
@@ -205,7 +205,7 @@ kopi arca	48634	22696	10	88	1	SU 1578 A, Taman Makmur Fasa 2, Sungai Baru Ulu, 7
 九九乡林客栈 99 Mengkuang Restaurant	19649	21636	11	88	1	Lorong 1, PT 4250, Mukim Sg Baru Ilir,  Taman Mengkuang 78300 Masjid Tanah, Melaka., Sungai Baru Ilir	
 怀乡河婆擂茶馆 Huai Xiang He Po\nLei Cha	19649	21636	11	0	0	No. 5, Block A, Jalan PB4, Plaza Bachang, 75250 Melaka., Sungai Baru Ilir	
 Bidara Homestay	28001	56641	70	87	1	Jalan Balik Batu, Sungai Baru Tengah, 78300	+60196849428
-Detik Erat Sdn Bhd	39804	40063	296	87	1	LOT 4903,4904,JALAN TANJUNG BIDARA, Sungai Baru Tengah, 78300	+6063846180
+Detik Erat Sdn Bhd	39804	40063	296	87	0	LOT 4903,4904,JALAN TANJUNG BIDARA, Sungai Baru Tengah, 78300	+6063846180
 Foreigncy Sdn Bhd Masjid Tanah	52480	18396	36	87	1	Sungai Baru Ulu	
 Kampung Telok Gong, 78200 Kuala Sg. Baru, Melaka.	10558	21999	64	87	0	Kuala Sungai Baru	
 Ke Warong Mak Normah	22442	39677	2	87	1	Jalan Pantai Padang Kemunting, Sungai Baru Tengah, 78300	+601111228902
@@ -237,10 +237,10 @@ orite Cafe	32562	2745	2	86	1	Batu 20 1/2, Sungai Baru Tengah, 78300	+60113084457
 Al-Khawarizmi Astronomy Complex	32085	57767	689	85	1	Masjid Tanah, Tanjung Bidara Malacca Town, Malacca, 78300, Masjid Tanah, Melaka, Sungai Baru Tengah	+6063842148
 Beauty muslimah	50289	13998	23	85	1	MT 1259 Jalan besar pasar masjid tanah, 78300	+60183531762
 D'ceria Chalet	23825	42993	1	85	1	KM 34 Padang kemunting, Sungai Baru Tengah, 78300	+60143882327
-Detik Erat Sdn Bhd	33205	30981	296	85	1	LOT 4903,4904,JALAN TANJUNG BIDARA, Sungai Baru Tengah, 78300	+6063846180
+Detik Erat Sdn Bhd	33205	30981	296	0	0	LOT 4903,4904,JALAN TANJUNG BIDARA, Sungai Baru Tengah, 78300	+6063846180
 Giat Mara Masjid Tanah	23301	36179	63	85	1	Sungai Baru Tengah	
 Helen Hair Design & Make Up	52679	16312	111	85	1	SU 909, Jalan Bandar Baru 5, Masjid Tanah, 78300	+60167224934
-Kolam memancing air masin telok belanga	32460	54529	481	85	1	Kampung Telok Belanga, Kuala Sungai Baru, 78200	+60183121367
+Kolam memancing air masin telok belanga	32460	54529	481	0	0	Kampung Telok Belanga, Kuala Sungai Baru, 78200	+60183121367
 Masjid Tanah Sentral	51700	15474	133	85	1	Masjid Tanah	
 Pantai Suria	18972	32563	180	85	1	201, Jalan Telok Gong / Pengkalan Balak, Sungai Baru Tengah, 78200	+60122223880
 Poliklinik Komuniti Masjid Tanah	44629	12410	188	85	1	Jalan Besar, Masjid Tanah, Malacca, 78300	
@@ -283,7 +283,7 @@ Al Haziq Frozen Food	28888	32853	13	82	1	Jalan Tunas Baru Seksyen 1/1, Sungai Ba
 Alpha Tech Computer Sales and Services	52610	16982	380	82	1	SU 955, Tingkat Bawah, Jalan Bandar Baru 7, Sungai Baru Ulu, 78300	+60173761677
 Amni Home Decor	57093	15616	241	82	1	SU 1471-UP, Jalan Masjid Tanah Ria Utama, Sungai Baru Ulu, 78300	+6063844146
 Cabin Wak Lamb Chef	50955	13146	2	82	1	Batu 18 1/4, Jalan Kampung Pinang, Masjid Tanah, 78300	+60145008202
-Kg Pinang Masjid Tanah	50972	13411	232	82	1	Kg Pinang Masjid Tanah, 78300	
+Kg Pinang Masjid Tanah	50972	13411	232	82	0	Kg Pinang Masjid Tanah, 78300	
 Klinik Tan	51000	14163	188	82	1	5469, Jalan Masjid Tanah/Alor Gajah, 78300	+6063841285
 Masjid Al Ehsan Kg Londang	39423	18277	243	82	1	Sungai Baru Tengah	
 Masjid As-Salam Kampung Air Hitam Darat	37831	37500	36	82	0	KM. 33.6 Kampung Air Hitam Darat, 51, M159, Sungai Baru Tengah, 78300	+60175265426
@@ -302,7 +302,7 @@ Asam Pedas Wariqh	44088	13338	2	81	1	Lot 2, Taman Rekreasi Bukit Beringin, Jalan
 Astana Riding Stables	56997	23660	439	81	1	Lot 159 - 3, Masjid Tanah, 78300	+60132471990
 Ayam Rifqi Masjid Tanah	49384	16171	36	81	1	No 5468, Jalan Besar Masjid Tanah, 78300	+6063831514
 Homestay Lot 7040 Tanjung Bidara	37318	55095	70	81	1	Lot 7040, Jalan Bidara Palma, Sungai Baru Tengah, 78300	+60196362214
-Kg Pinang Masjid Tanah	53560	12066	232	81	1	Kg Pinang Masjid Tanah, 78300	
+Kg Pinang Masjid Tanah	53560	12066	232	0	0	Kg Pinang Masjid Tanah, 78300	
 Klinik Desa Pengkalan Balak	23830	36278	34	81	1	Sungai Baru Tengah, 78300	+6064383026
 Pantai Tanjung Bidara, Masjid Tanah, Melaka.	30782	32226	22	81	1	Sungai Baru Tengah	
 Pasar Tani Masjid Tanah	50989	15237	235	81	1	Jalan Bandar Baru 1, Masjid Tanah, 78300	+6063841121
@@ -384,7 +384,7 @@ Masjid Ayer Limau	54203	8064	36	77	0	Kg Ayer Limau, Masjid Tanah, 78300
 Masjid Nur Ihsan Solok Duku Masjid Tanah Melaka	57036	25339	98	77	0	Sungai Baru Ulu	
 Masjid Sultan Ibrahim	33137	51330	232	77	0	Lot PT 5719 Kampung Ayer Hiram Pantai, Masjid Tanah, 78300	
 Masjid Tanah's Bus Station	51894	15997	388	77	1	Masjid Tanah, 78300	
-NAQIK	54664	11093	68	77	1	Lot 3029 ,Batu 18 1/2 Lorong Khadi Hji Mahadi Jln Air Limau, Masjid Tanah, 78300	+60167701905
+NAQIK	54664	11093	68	77	0	Lot 3029 ,Batu 18 1/2 Lorong Khadi Hji Mahadi Jln Air Limau, Masjid Tanah, 78300	+60167701905
 Nasi Ayam Along Depan TNB	46728	13971	16	77	0	Berhadapan Bangunan TNB, Masjid Tanah, 78000	
 Nasi Lemak Malam Hari	52269	19252	243	77	0	B6 Bangunan Mara Masjid Tanah, 76300	
 Nasi Lemak Parking	50716	16367	74	77	0	5136, Jalan Masid Tanah / Sungai Udang, Masjid Tanah, 78300	
@@ -425,7 +425,7 @@ Kg Sri Tanjung, Masjid Tanah Melaka	54909	18107	36	76	1	Masjid Tanah
 Klinik Sofea +Surgeri Masjid Tanah	50676	14521	88	76	1	2177 Jalan Taman Bandar Baru M. T. 8, Masjid Tanah, 78300	+601139494580
 Masjid Aminin Sungai Tuang	17993	30699	36	76	0	Jalan Kuala Sungai Baru / Kuala Linggi, Sungai Baru Tengah, 78200	
 Medina Homestay	30572	33450	70	76	1	st 1967, Jalan bidara permai 10, Sungai Baru Tengah, 78300	+60126408694
-NAQIK	48696	16915	68	76	1	Lot 3029 ,Batu 18 1/2 Lorong Khadi Hji Mahadi Jln Air Limau, Masjid Tanah, 78300	+60167701905
+NAQIK	48696	16915	68	0	0	Lot 3029 ,Batu 18 1/2 Lorong Khadi Hji Mahadi Jln Air Limau, Masjid Tanah, 78300	+60167701905
 Pasar Kuala Sungai Baru	8999	9346	235	76	0	Kuala Sungai Baru	
 Pasar Ramadhan Masjid Tanah	53014	16686	74	76	1	Jalan Bandar Baru Utama, Sungai Baru Ulu, 78300	+60198047825
 Port Urut Bekam Wak Arep	47508	15154	172	76	1	Bt 18, 1/4, Kampung Tahir Kaya, Masjid Tanah, 78300	+60163628830
@@ -441,11 +441,11 @@ Warung Pak Daud Masjid Tanah	42251	16421	2	76	0	Masjid Kampung Londang, Jalan Lo
 YK Yau Motors	50932	14808	268	76	1	MT 621, Main Road, Masjid Tanah, 78300	+60102348551
 AAZ Frozen Masjid Tanah Melaka	50721	13452	538	75	1	Masjid Tanah	
 Asyraf Chalet	25184	47629	22	75	1	Jalan Persisiran Pantai, Sungai Baru Tengah, 78300	+60123945451
-Bidara GUEST HOUSE	22391	36935	1	75	1	ST1174, JALAN BIDARA JAYA 1, TAMAN BIDARA JAYA, Sungai Baru Tengah, 78300	+601110981174
+Bidara GUEST HOUSE	22391	36935	1	75	0	ST1174, JALAN BIDARA JAYA 1, TAMAN BIDARA JAYA, Sungai Baru Tengah, 78300	+601110981174
 Butik Little Hannah	51859	16135	25	75	1	SU 890, Jalan Bandar Baru 4, Masjid Tanah, 78300	+601164952525
 Kampung Balik Batu	30623	57141	64	75	0	tanjong bidara, Sungai Baru Tengah, 78300	
-Kampung Seri Tanjung, Masjid Tanah	55768	17954	36	75	1	Masjid Tanah, 78300	
-Kampung Seri Tanjung, Masjid Tanah	58993	22435	36	75	1	Masjid Tanah, 78300	
+Kampung Seri Tanjung, Masjid Tanah	55768	17954	36	75	0	Masjid Tanah, 78300	
+Kampung Seri Tanjung, Masjid Tanah	58993	22435	36	0	0	Masjid Tanah, 78300	
 Kampung Sg Tuang	16907	28930	64	75	0	Sungai Baru Tengah	
 Klinik Kerajaan Masjid Tanah,melaka	44720	12453	36	75	1	Masjid Tanah	
 Malakat MALL	53066	17773	6	75	0	Jalan IKS Masjid Tanah 3, Sungai Baru Ulu, 78300	
@@ -460,7 +460,7 @@ min aik technology ( M) Sdn bhd	27233	28686	243	75	1	Taman perindustrian masjid 
 ABADI Chalet	14336	25856	1	74	1	LOT 1958-B,JALAN TUAN HAJI BABA SYAWAL,TANJUNG BIDARA, Sungai Baru Tengah, 78300	+60192434130
 Aql Autotransmission	29104	31133	150	74	0	514 Jalan Tunas Baru 1/5, Sungai Baru Tengah, 78300	+60199738528
 Az Bakers House	51746	22821	68	74	1	Batu 17 1/2 Jalan Tulang Daing 78300 Masjid Tanah Melaka	+60129158145
-Bidara GUEST HOUSE	19364	41566	1	74	1	ST1174, JALAN BIDARA JAYA 1, TAMAN BIDARA JAYA, Sungai Baru Tengah, 78300	+601110981174
+Bidara GUEST HOUSE	19364	41566	1	0	0	ST1174, JALAN BIDARA JAYA 1, TAMAN BIDARA JAYA, Sungai Baru Tengah, 78300	+601110981174
 Cikgu Zam Garage	11212	4821	383	74	0	Jalan SG 11,Taman Seri Gamelan,Kuala Sungai Baru,Melaka, Sungai Baru Ilir, 78200	
 Ismah Beach Resort	26086	49062	1	74	0	PANTAI PADANG KEMUNTING, Sungai Baru Tengah, 78300	+6063848141
 Kampung Baru Paya Mengkuang	20405	20847	64	74	0	M143, Sungai Baru Ilir, 78300	
@@ -477,13 +477,13 @@ Pdk Seri Kemunting, Masjid Tanah , Melaka, Malaysia	31249	38393	36	74	1	Sungai B
 Pengkalan Balak	22977	41069	8	74	0	Jalan Teluk Gong Pengkalan Balak, Sungai Baru Tengah	
 Perhentian Bas & Teksi Masjid Tanah	51706	15321	388	74	0	Masjid Tanah, 78300	
 Port Salai Masjid Tanah	47132	14527	2	74	0	no 42 jalan solok duku, Masjid Tanah, 78300	+601116484345
-Port Salai Masjid Tanah	48367	18584	2	74	1	no 42 jalan solok duku, Masjid Tanah, 78300	+601116484345
+Port Salai Masjid Tanah	48367	18584	2	0	0	no 42 jalan solok duku, Masjid Tanah, 78300	+601116484345
 SK Kem Terendak 1	45966	62914	50	74	1	Sungai Udang	+6063573793
 Surau Al Hidayah	43644	5485	36	74	1	Masjid Tanah, 78300	
 Surau Taman Bidara Indah	37006	27076	145	74	1	Jalan Bidara Indah Utama, Sungai Baru Tengah, 78300	
 Tanjung Bidara Homestay	35089	59416	1	74	1	23 1/2 balik batu tanjung bidara masjid tanah melaka, Sungai Baru Tengah, 78300	+60196849428
-Telok Gong Seaview Homestay	10160	21715	70	74	1	Pengkalan Balak, Batu 27, Jalan Persiaran Pantai, Sungai Baru Tengah, 78300	+60133941550
-Telok Gong Seaview Homestay	12629	24096	70	74	0	Pengkalan Balak, Batu 27, Jalan Persiaran Pantai, Sungai Baru Tengah, 78300	+60133941550
+Telok Gong Seaview Homestay	10160	21715	70	74	0	Pengkalan Balak, Batu 27, Jalan Persiaran Pantai, Sungai Baru Tengah, 78300	+60133941550
+Telok Gong Seaview Homestay	12629	24096	70	0	0	Pengkalan Balak, Batu 27, Jalan Persiaran Pantai, Sungai Baru Tengah, 78300	+60133941550
 Batik Selat	49618	16298	239	73	1	Lot ST532, Jalan Tunas Baru, Seksyen1/4,Taman Perindustrian Masjid Tanah, 78300, Melaka	+6063846018
 Fabela Malaysia HQ	47183	13756	224	73	1	SU 950, Jalan Bandar Baru 6, Masjid Tanah, 78300	+60193676254
 Imani kafe shellout	52463	17408	2	73	1	Su 989 bandar baru fasa 8,sungai baru ulu, 78300	+60196377391
@@ -514,8 +514,8 @@ Dewan Komuniti Taman Bandar Baru	49419	13315	232	72	0	2570, Jalan Taman Bandar B
 Geraiku Di Pasar Masjid Tanah	50494	14385	147	72	0	Pasar Masjid Tanah Melaka	+60126187401
 Homestay Sg Udang	64665	65397	70	0	0	22 Jalan TP 22, Sungai Udang, 75400	+6063571401
 Hyundai Engineering Sdn Bhd	5011	11559	923	72	0	lot 20263, Kuala Sungai Baru	
-Hyundai Engineering Sdn Bhd	5615	14273	923	72	0	lot 20263, Kuala Sungai Baru	
-Kampung Solok Air Batu,Masjid Tanah	57139	16802	36	72	0	Kampung Solok Air Batu,Masjid Tanah, Sungai Baru Ulu, 75400	
+Hyundai Engineering Sdn Bhd	5615	14273	923	0	0	lot 20263, Kuala Sungai Baru	
+Kampung Solok Air Batu,Masjid Tanah	57139	16802	36	0	0	Kampung Solok Air Batu,Masjid Tanah, Sungai Baru Ulu, 75400	
 Kampung Sungai Kertah, Pengkalan Balak	19927	32266	64	72	0	Sungai Baru Tengah	
 Kg.Solok Air Batu, Masjid Tanah	62742	17708	36	72	1	Masjid Tanah	
 Klinik Amarjit	50756	14209	88	72	1	AG 5401, Masjid Tanah, 78300	+6063841342
@@ -624,7 +624,7 @@ Mastana strawberry Garden	51779	22798	116	64	0	Batu 17 1/2,Jalan Tulang Daing, M
 NADI Taman Bidara Permai	31055	32578	596	64	0	ST 2084 (KEDAI), JALAN BIDARA PERMAI 1, TAMAN BIDARA PERMAI, Masjid Tanah, Malaysia, 78300, Sungai Baru Tengah	+60193112548
 Nasi Goreng Pantai Pak Kadir	15149	26847	211	64	0	jalan persisiran, Sungai Baru Ilir, 78300	+60169432241
 Nida Rooms	24365	44590	8	64	0	87, Jalan Persisiran, Pantai Padang, Kemunting, Masjid Tanah, 78300 Melaka, Malaysia, Sungai Baru Tengah	+60379540299
-Nida Rooms	26220	46872	8	64	0	87, Jalan Persisiran, Pantai Padang, Kemunting, Masjid Tanah, 78300 Melaka, Malaysia, Sungai Baru Tengah	+60379540299
+Nida Rooms	26220	46872	8	0	0	87, Jalan Persisiran, Pantai Padang, Kemunting, Masjid Tanah, 78300 Melaka, Malaysia, Sungai Baru Tengah	+60379540299
 Perpustakaan Desa Kampung Seri Jeram	33155	3402	137	64	0	Perpustakaan Desa Kg. Seri Jeram, Sungai Baru Ilir, 78300	
 Port Bubur and Oden Sedap	8573	3755	147	64	0	Tapak penjaja, Jalan SG 1, Sungai Baru Ilir, 78200	+60196497434
 Sekolah Menengah Agama Al-Ehya Al-Karim	27562	51730	40	64	0	KM 36, Jalan Sekola, Kampung Tanjung Bidara, Sungai Baru Tengah, 78300	+6063852022
@@ -632,7 +632,7 @@ Serai Malaya	30595	23126	450	64	0	ST518, Jalan Tunas Baru, Seksyen 1/4, Kawasan 
 Sinar Malam Seafood & Tomyam	341	17262	2	64	0	1908, Jalan Telok Gong / Pengkalan Balak, Kuala Sungai Baru, 78200	+60199668730
 AMZ Homestay	30623	33528	70	63	0	ST 1974, Taman Bidara Permai, Lorong 10, Sungai Baru Tengah, 78300	+60199851525
 Apitt Durian	51387	15741	116	63	0	SU 869, Jalan bandar baru 2, Masjid Tanah, 78300	+60182374020
-Coway Masjid Tanah	50727	5388	12	63	0	MT 690, Ground Floor, Kompleks Perniagaan, Masjid Tanah, 78300	+60145177565
+Coway Masjid Tanah	50727	5388	12	0	0	MT 690, Ground Floor, Kompleks Perniagaan, Masjid Tanah, 78300	+60145177565
 Homestay Ziyad	29934	33348	70	63	0	ST 1632, Jalan Bidara Permai 13, Sungai Baru Tengah, 78300	+60123213769
 Maqbul Travel and Tours	52759	16077	72	63	0	1st Floor , Mt1395 Kompleks Perniagaan, Masjid Tanah, 78300	+6063841904
 Mastana Char Kuey Teow HQ	50841	14893	399	63	0	Jalan Bandar Baru 1, Masjid Tanah, 78300	+60176950389
@@ -667,7 +667,7 @@ NADI Taman Bidara Permai	33018	31116	596	61	0	ST 2084 (KEDAI), JALAN BIDARA PERM
 R & Y Homestay	16685	28710	70	61	0	Jalan Persisiran Pantai, Sungai Baru Tengah, 78200	+6063843997
 SK Magic Ayer Limau	50557	14715	12	61	0	2794 Jalan Masjid Tanah/Alor Gajah, 78300	+601133508789
 8 RRD Para - Airborne Ranger	53793	64285	132	60	0	8 RRD (Para) Kem Terendak, Terendak, Malacca City, 78200	
-8 RRD Para - Airborne Ranger	58652	63044	132	60	0	8 RRD (Para) Kem Terendak, Terendak, Malacca City, 78200	
+8 RRD Para - Airborne Ranger	58652	63044	132	0	0	8 RRD (Para) Kem Terendak, Terendak, Malacca City, 78200	
 AdamFayyadh Homestay	43741	5546	70	60	0	2049, Jalan Sri Aman 35, Masjid Tanah, 78300	+60122535952
 Borito Coffee Masjid Tanah	51757	15783	10	60	0	JALAN BANDAR BARU 1, Masjid Tanah, 78300	
 Coway Alor Gajah	58988	15291	12	60	0	4772-AG, Jalan Simpang Empat, 78000 Alor Gajah, Melaka, Melekek	+60133133226
@@ -744,7 +744,7 @@ Mizy Hair & Beauty Salon	46978	12917	110	54	0	2916 Jalan Taman Bandar Baru Masji
 Perpustakaan Zaaba	37415	48927	137	0	0	Kolej Matrikulasi Melaka, Sungai Baru Tengah, 78300	
 Qasturi Hom2Stay	29951	33716	1	54	0	2117 , JALAN BIDARA PERMAI 15, TAMAN BIDARA PERMAI, Sungai Baru Tengah, 78300	+60132071683
 Wan John Performance Garage	43070	4659	134	54	0	1953, Jalan Sri Aman 5, Masjid Tanah, 78300	+60173679046
-Abang’s Homestay Tanjung Bidara	47388	10124	243	53	0	Batu 23, Kg Pasir Gembur, Tanjung Bidara, Sungai Baru Tengah, 78300	+60147240069
+Abang’s Homestay Tanjung Bidara	47388	10124	243	0	0	Batu 23, Kg Pasir Gembur, Tanjung Bidara, Sungai Baru Tengah, 78300	+60147240069
 Bandar Masjid Tanah	52331	13785	36	53	0	M155, Sungai Baru Ilir, 75400	
 Chalet Abah Den	27028	54321	17	53	0	Jalan Tuan Haji Baba Syawal, Sungai Baru Tengah, 78300	+60196350695
 Coway Masjid Tanah Melaka	52428	17484	12	53	0	Jalan Bandar Baru, Masjid Tanah, 78300	+601123866604

@@ -72,7 +72,7 @@ Hijrah CAFE Bandar Baharu	26715	36627	2	98	1	Jalan sharayah, Parit Buntar, 34950
 Islah Optometri	20468	46735	327	98	1	15, Jalan Maharaja 1, Parit Buntar, 34200	+6057160655
 Janestic Cafe	22892	40735	28	98	0	9, Jalan Merbuk, Parit Buntar, 34200	+6057161981
 Jawi Tyre & Workshop Parit Buntar	17988	38545	45	98	1	7 & 9, Jalan Asuhan, Parit Buntar, 34200	+60139633008
-Klinik Metrocare 24 Jam Nibong Tebal	16082	4072	34	98	1	42 Jalan Cenderawasih Indah, Nibong Tebal, 14300	+6045955433
+Klinik Metrocare 24 Jam Nibong Tebal	16082	4072	34	0	0	42 Jalan Cenderawasih Indah, Nibong Tebal, 14300	+6045955433
 Klinik Pergigian TY Tang	18864	46442	35	98	1	GROUND FLOOR, 16A, Jalan Keli, Parit Buntar, 34200	+601128049012
 Lee Char Kuey Teow and Nasi Kukus	24434	28141	16	98	1	Tepi Carwash, Nibong Tebal, 14300	+60125754619
 Lim Aik Chew Fresh Water Prawn	2576	20704	11	98	1	Jalan Atas, Nibong Tebal, 14300	+6045932957
@@ -226,7 +226,7 @@ KCS Telecommunication	20127	44992	53	94	1	36 Jalan Temenggong, Parit Buntar, 342
 Klinik Haiwan Raudhah	15297	28745	282	94	1	Indah, 1, Lorong Seri Emas Indah 1, Nibong Tebal, 14300	+60179016210
 LCW Sport Centre	21128	42581	246	94	1	13, Jalan Perwira, Parit Buntar, 34200	+60127708084
 Laksa Tempurung Senawang Sungai Kechil	40834	9891	2	94	1	765,Jalan sekolah, Kampung Sungai Kechil, Nibong Tebal, 14300	+60129559067
-Little Pharmacy	13118	5654	181	94	1	No 8, Tingkat Bawah, Lorong Santuari Merbok 2, Taman Santuari Merbok, Nibong Tebal, 14300	+601133010205
+Little Pharmacy	13118	5654	181	0	0	No 8, Tingkat Bawah, Lorong Santuari Merbok 2, Taman Santuari Merbok, Nibong Tebal, 14300	+601133010205
 Masjid Al-Aman Parit Nibong Kedah	50369	45247	36	94	1	Bandar Baharu	
 Masjid Jamek Simpang 5	23819	63266	36	94	0	Parit Buntar, 34200	+6057161279
 Masjid Simpang 3 Nibong Tebal	4818	25486	36	94	1	Nibong Tebal	
@@ -343,7 +343,7 @@ Nasi Beryani Hafiy	10712	36064	16	91	1	Jalan Sempadan, Nibong Tebal, 14300
 Pasar Awam Taman Berjaya	10325	2896	299	91	1	taman berjaya nibong tebal, 14300	
 Pejabat Pos Nibong Tebal	12253	8414	82	91	1	No. 224, Lorong Nuri, Nibong Tebal, 14300	+601300300300
 Perpustakaan Awam Cawangan Parit Buntar	22056	35172	137	91	0	Jalan Pejabat, Parit Buntar, 34200	+60102417273
-REDAC	18147	18360	56	91	1	USM Engineering Campus, Nibong Tebal, 14300	
+REDAC	18147	18360	56	91	0	USM Engineering Campus, Nibong Tebal, 14300	
 Restoran Ji Lao Ban Chicken Pot	12754	1540	2	91	1	40A, Jalan Sungai Daun, Nibong Tebal, 14300	+60175256965
 Restoran Tomyam Number Satu	21680	44743	16	91	1	21, Jalan Shahbandar, Parit Buntar, 34200	+6057164455
 SK Nibong Tebal	10882	10667	50	91	0	Jalan Klinik, Nibong Tebal, 14300	+6045939801
@@ -380,7 +380,7 @@ Pejabat Pertanian Daerah Kerian	16035	50729	133	90	1	Jalan Simpang Tiga, Parit B
 Persatuan Amal Chin Boon Kok Hall	27534	38863	90	90	1	164, Jalan Kampung Tepi Sungai Kerian, Bandar Baharu, 34200	+6057161440
 Restaurant Kabaya (Nyonya Live Seafood)	12236	10564	2	90	1	1116, Jalan Atas, Nibong Tebal, 14300	+60126571015
 Restoran Sin Weng Soon Lee	19948	45250	10	90	0	50, Jalan Temenggong, Parit Buntar, 34200	+6057171506
-Sek. Men. Agama Al-Tahzib, Titi Serong	21379	59501	102	90	1	SEKOLAH MENENGAH AGAMA AL-TAHZIB, Parit Buntar, 34200	+60136700935
+Sek. Men. Agama Al-Tahzib, Titi Serong	21379	59501	102	90	0	SEKOLAH MENENGAH AGAMA AL-TAHZIB, Parit Buntar, 34200	+60136700935
 Taman Aman Sejahtera	9244	58386	77	90	1	JALAN TERUSAN, Parit Buntar, 34200	
 Taman Selesa, Nibong Tebal	17191	28692	64	90	0	เชียงใหม่, Nibong Tebal, 14300	
 Teh Tarik Place	17476	37729	16	90	1	Lot G-04 & G-05, Ground Floor, Kerian Sentral Mall, Jalan Sekolah, Parit Buntar, 34200	+60377272257
@@ -412,7 +412,7 @@ SK Baru Parit Buntar-ABA 3040	16042	40453	50	89	0	Jalan Permai Utama, Parit Bunt
 SK Seri Sentosa	9475	7616	50	89	0	Jalan Bayan Kecil, Nibong Tebal, 14300	
 Safelens Optic	20531	44806	258	89	1	17, Persiaran Shahbandar, Parit Buntar, 34200	+6057102668
 Saswinzayy Karate Academy	8794	9914	317	89	1	1 Lorong Nuri 3, Nibong Tebal, 14300	+60126561626
-Sek. Men. Agama Al-Tahzib, Titi Serong	494	63472	102	89	0	SEKOLAH MENENGAH AGAMA AL-TAHZIB, Parit Buntar, 34200	+60136700935
+Sek. Men. Agama Al-Tahzib, Titi Serong	494	63472	102	0	0	SEKOLAH MENENGAH AGAMA AL-TAHZIB, Parit Buntar, 34200	+60136700935
 Semetrik | Gerik	12731	37698	102	89	1	Km4, Jalan Kuala Rui, Parit Buntar, 34200	+6057916288
 Surau Seri Putra, Taman Seri Putera	14717	26856	90	89	1	Nibong Tebal	+60136850313
 Tadika Seri Comel	7634	231	106	89	1	19 Lorong Tekukur 3, Nibong Tebal, 14300	+60124728125
@@ -442,7 +442,7 @@ Percetakan PMI	22552	38333	222	88	0	201 & 203, Jln Taiping, Parit Buntar, 34200	
 Pusat Islam USM	26106	25314	36	88	1	Jabatan Pembangunan Kampus Kejuruteraan USM, Jalan Ilmu, Nibong Tebal, 14300	+6045995481
 Pusat Perabot Lagenda 昌盛发家具中心	17965	49143	86	88	0	LOT 1402, JALAN TAIPING, SIMPANG TIGA, Parit Buntar, 34200	+6057176388
 Pusat Sumber SMK Seri Nibong	8567	5483	50	88	0	SMK Seri Nibong, Nibong Tebal, 14300	
-REDAC	25810	24310	56	88	1	USM Engineering Campus, Nibong Tebal, 14300	
+REDAC	25810	24310	56	0	0	USM Engineering Campus, Nibong Tebal, 14300	
 Restoran Noor Rahman (RNR)	24371	36672	60	88	1	76, Jalan Teh Peh Kong, Parit Buntar, 34200	+601112561203
 Restoran Poh Liang	12902	2000	2	88	1	20, Jalan Sungai Daun, Nibong Tebal, 14300	+60194198198
 Restoran Simpang 9 Corner	8436	23455	2	88	0	Jalan 1, Nibong Tebal, 14300	+60195545357
@@ -477,7 +477,7 @@ Pasar Malam Parit Buntar	24337	36765	20	87	1	Bandar Baharu
 Pasti Al-Fateh	22147	19313	106	87	1	45, Jln Ilmu 2, Nibong Tebal, 14300	+601118908018
 SJK (C) Pai Teik	7139	3799	40	87	1	SJK C PAI TEIK, Jalan Ooi Kar Seng, Nibong Tebal, 14300	+6045931393
 SJK Sin Hwa	24462	38827	50	87	0	No. 1, Jalan Abd Raof, Parit Buntar, 34200	+6057161080
-SMK Tunku Abdul Rahman	47917	9718	50	87	1	Jalan Bukit Panchor, Nibong Tebal, 14300	+6045935030
+SMK Tunku Abdul Rahman	47917	9718	50	0	0	Jalan Bukit Panchor, Nibong Tebal, 14300	+6045935030
 Sekolah Kebangsaan Sungai Kechil Ulu	59403	52621	50	87	1	SEKOLAH KEBANGSAAN SUNGAI KECHIL ULU, Bandar Baharu	+6057167798
 Sekolah Menengah Sultan Ahmad Tajuddin, Bandar Baharu Kedah	33979	25043	50	87	1	Jalan Permatang Pasir, 34950	+6057161055
 Taman Helang Jaya	22630	9715	27	87	1	Jalan Bukit Panchor, Nibong Tebal, 14300	
@@ -512,7 +512,7 @@ Khai_k AutoWork & Parts	19046	30637	407	86	1	Khai_k AutoWork & Parts, Parit Bunt
 Lembaga Hasil Dalam Negeri	24114	37278	133	86	1	Pekan Lama,, Jalan Lintang, Parit Buntar, 34200	+6057173317
 Ninety Five Hair Studio	20605	46395	111	86	1	Parit Buntar, 34200	+60189595412
 Paul Auto Service	9284	22941	150	86	1	80, Jalan Permatang Keling, Nibong Tebal, 14300	+60136290608
-Pusat Sumber SMK Seri Nibong	13562	13865	50	86	1	SMK Seri Nibong, Nibong Tebal, 14300	
+Pusat Sumber SMK Seri Nibong	13562	13865	50	0	0	SMK Seri Nibong, Nibong Tebal, 14300	
 RUMAH PUTEH @ Nibong Tebal	23364	8813	28	86	1	60, Pintas Pipit 3, Nibong Tebal, 14300	+60123299236
 Red Paprika	19438	47621	2	86	1	3 Lintang Bestari 2, Parit Buntar, 34200	+601163349499
 Taman Bistari	9306	2257	27	86	1	Jalan Taman Bistari, Nibong Tebal, 14300	
@@ -540,8 +540,8 @@ Klinik Vijay Parit Buntar	20605	44395	188	85	1	7, Jalan Shahbandar, Parit Buntar
 Kuil Sri Kaala Bhairavar	13169	8001	264	85	1	Lot 377, Jalan Ooi Kar Seng, Nibong Tebal, 14300	+60175167412
 Lucies Beauty Saloon	21014	42914	224	85	1	55 Jalan Maharaja, Parit Buntar, 34200	+60178163214
 MR DIY	23802	28622	38	85	1	1 Jalan Pekaka 2, Nibong Tebal, 14300	+60389611338
-Mak Cheq's Cafe Parit Buntar	21338	43017	2	85	1	Jalan Taiping, Parit Buntar, 34200	+60102792313
-Mak Cheq's Cafe Parit Buntar	22607	38123	2	85	1	Jalan Taiping, Parit Buntar, 34200	+60102792313
+Mak Cheq's Cafe Parit Buntar	21338	43017	2	85	0	Jalan Taiping, Parit Buntar, 34200	+60102792313
+Mak Cheq's Cafe Parit Buntar	22607	38123	2	0	0	Jalan Taiping, Parit Buntar, 34200	+60102792313
 Marjeena Cafe Parit Buntar	18898	47491	28	85	0	26, Jalan Bestari 3, Parit Buntar, 34200	+60124193816
 Masjid Seri Ampangan	21278	22156	36	85	0	Jalan Ilmu 1, Taman Ilmu, Nibong Tebal, 32000	
 Nasi Lemak Kuning Pekan Lama	22744	37032	16	85	1	340a, Jalan Ria, Parit Buntar, 34200	+6057160515
@@ -598,8 +598,8 @@ USM Engineering Library	24410	25176	137	84	1	Nibong Tebal, 14300
 Universalsmoke	20889	45520	286	84	0	9 Lintang Aman 10, Parit Buntar, 34200	
 南记烧臘鸡饭	12794	9866	10	84	1	112, Jalan Atas, Nibong Tebal, 14300	+60189504960
 家啡店	22892	50348	13	84	1	28, Lorong Bunga Kantan 6, Parit Buntar, 34200	+60175990939
-达记小厨	22072	41917	2	84	1	99 Pekan Baru Food Court, 14 Jalan Enggang, Parit Buntar, 34200	+60166052669
-达记小厨	23620	31728	2	84	1	99 Pekan Baru Food Court, 14 Jalan Enggang, Parit Buntar, 34200	+60166052669
+达记小厨	22072	41917	2	84	0	99 Pekan Baru Food Court, 14 Jalan Enggang, Parit Buntar, 34200	+60166052669
+达记小厨	23620	31728	2	0	0	99 Pekan Baru Food Court, 14 Jalan Enggang, Parit Buntar, 34200	+60166052669
 Angel Beauty Studio 韩式半永久眉眼唇/蛋白翘睫毛术/嫁接睫毛/美容/镭射斑点/采耳/无创洗眉	18904	46247	23	83	1	11a Jalan Keli, Parit Buntar, 34200	+60182207599
 Cyberfix Parit Buntar	17805	34750	6	83	0	Cyberfix Mydin Mall, Lot 23252, Jalan Sekolah, 34200 Parit Buntar, Perak	+60134780610
 Dorayakee Bundle Nibong Tebal	18045	500	25	83	1	Nibong Tebal	+60174924160
@@ -740,7 +740,7 @@ Taman Sri Permatang Bandar Baharu	32420	29678	64	80	0	Bandar Baharu
 Taman Sri Tenggara Parit Buntar	18511	45187	64	80	0	Parit Buntar	
 WELL Nibong Tebal Physiotherapy & Rehabilitation 高渊物理治疗与复健	10763	13530	284	80	1	1339, Jalan Atas, Nibong Tebal, 14300	+60195755931
 sitirabeautysalon	12617	9221	224	80	1	5 Jalan Serindit, Nibong Tebal, 14300	+60194704371
-味全 Bee Chuan	24849	12152	10	80	0	2 Jalan Temenggong, Parit Buntar, 34200	
+味全 Bee Chuan	24849	12152	10	0	0	2 Jalan Temenggong, Parit Buntar, 34200	
 夜市 6363叻沙 饮食中心	12777	1611	10	80	1	36 Jalan Sungai Daun, Nibong Tebal, 14300	+60122578238
 AI Robot Space Nibong Tebal	21492	2113	603	79	1	122 Lorong Bukit Panchor 3, Nibong Tebal, 14300	+60177587580
 Balai Polis Parit Buntar	22402	36192	48	79	0	34200 Parit Buntar, Perak	+6057162222
@@ -803,7 +803,7 @@ Parit Nibong, Bandar Baharu	46876	38378	64	78	0	Bandar Baharu	+60175089610
 Pasar Kemboja Parit Buntar	21452	52865	135	78	1	Permatang Tok Mahat, Parit Buntar, 34200	
 Perniagaan Baja Chin Khai	16116	3833	131	78	1	1697, Jalan Besar, Nibong Tebal, 14300	+6045932992
 Perpustakaan Desa Taman Sempadan	21697	31245	137	78	1	Taman Sempadan, Nibong Tebal, 14300	
-Poliklinik Perdana	12578	7996	188	78	1	3738 Jalan Nuri, Taman Sentosa, Nibong Tebal, 14300	+6046396635
+Poliklinik Perdana	12578	7996	188	78	0	3738 Jalan Nuri, Taman Sentosa, Nibong Tebal, 14300	+6046396635
 SK Wawasan Perak	25685	45210	50	78	1	Jalan Merbok, Parit Buntar, 34200	+6057175922
 SMK Methodist Nibong Tebal	13988	5494	50	78	1	Jalan Sungai Daun, Nibong Tebal, 14300	+6045931317
 Sense wellness Beauty	17777	422	224	78	1	40, Jalan Besar, Nibong Tebal, 14300	+6045943717
@@ -826,7 +826,7 @@ Taman seri permai lorong 4	24229	7004	77	78	0	36, Lorong Seri Saujana 4, Nibong 
 ART MUSCLE GYM & FITNESS CENTRE	16844	49380	49	77	1	2nd Floor, No. 20, Jalan Wawasan 4, Parit Buntar, 34200	+601124106001
 AZN AUTO ASSIST CENTRE	9363	21274	189	77	0	2288, Nibong Tebal, 14300	
 Agro Bank	15763	3942	328	77	0	1695 & 1696 Jalan Besar, Nibong Tebal, 14300	+6045931144
-Al-Baek Burger	21379	21660	74	77	1	No10 , Kiosk Terbuka Seri Ampangan, Nibong Tebal, 14300	+601159363770
+Al-Baek Burger	21379	21660	74	77	0	No10 , Kiosk Terbuka Seri Ampangan, Nibong Tebal, 14300	+601159363770
 Alma Homestay Nibong Tebal	22874	29025	70	77	1	No. 43 & 44, Jalan Pekaka 4, Nibong Tebal, 14300	+60199886797
 Atomy Nibong Tebal Home Solution Center	7014	3281	6	77	0	31 Lorong Tekukur Indah 2, Nibong Tebal, 14300	
 Azrul Auto Servis	10421	24051	150	77	1	140, Jln Permatang Tok Mahat, Nibong Tebal, 14300	+60174109474
@@ -969,7 +969,7 @@ Baby Kingdom Academy, Taman Cahaya Kristal, Bandar Baharu, Kedah	52286	45251	50	
 Brilliant Auto and Air-Cond Center	23603	40020	61	76	1	390 & 391, Jalan Abdul Raof, Parit Buntar, 34200	+6057174071
 Cahayaku Legacy Nibong Tebal	21219	18744	287	76	1	1 Lorong Ilmu 15, Nibong Tebal, 14300	+60174601165
 Claypot Curry	3976	20337	2	76	0	1416, Jalan Teluk Ipil, Nibong Tebal, 14300	+60105453087
-Coway Parit Buntar	17561	46539	12	76	1	4 Jalan Damai, Parit Buntar, 34200	+601125845160
+Coway Parit Buntar	17561	46539	12	76	0	4 Jalan Damai, Parit Buntar, 34200	+601125845160
 Dewan Ramli Ngah Talib	21253	48636	72	76	0	Jalan Perusahaan, Parit Buntar, 34200	
 Kampung Kedah Parit Buntar	14028	47230	64	76	0	Parit Buntar	+60127148134
 Kg kedah Parit Buntar, Perak	12959	41808	64	76	0	Parit Buntar	
@@ -999,8 +999,8 @@ CXL Telecomunication CXL	12123	9096	156	75	1	7, Jalan Nuri, Nibong Tebal, 14300	
 Chop Kim Seng	17658	8553	13	75	0	Jalan Permai, Nibong Tebal, 14300	
 Digi Store Express Mydin Parit Buntar - Funtech Enterprise	17937	37313	452	75	0	MYDIN MALL PARIT BUNTAR, 34200	+60164289999
 Harold's Bread	17743	37229	68	75	0	G-08, Mydin Mall, Jalan Sekolah, Parit Buntar, 34200	+6057166128
-Homestay Pak Hamed , Parit Buntar Perak	14085	46144	1	75	1	89 Jalan Harmoni 1, Parit Buntar, 34200	+60124927999
-Homestay Pak Hamed , Parit Buntar Perak	11753	47966	1	75	1	89 Jalan Harmoni 1, Parit Buntar, 34200	+60124927999
+Homestay Pak Hamed , Parit Buntar Perak	14085	46144	1	75	0	89 Jalan Harmoni 1, Parit Buntar, 34200	+60124927999
+Homestay Pak Hamed , Parit Buntar Perak	11753	47966	1	0	0	89 Jalan Harmoni 1, Parit Buntar, 34200	+60124927999
 Ilmi Orchard Montessori HQ	23751	28093	106	75	1	1 Lorong Pekaka 2, Nibong Tebal, 14300	+6057102046
 Kampung Baru Sungai Buaya	61786	7482	64	75	0	Pinang	
 Kedai Jala Mad Rezeki	13339	43545	488	75	0	Jalan Bagan Serai - Parit Buntar, 34200	+60174201061
@@ -1027,7 +1027,7 @@ Taman Pinggiran Sungai Kerian - Jalan Pasola	24587	37004	232	75	1	Jalan Pasola, 
 Taman Sempadan, Nibong Tebal, P. Pinang	22050	32168	64	75	0	2 Tingkat Kedidi, Nibong Tebal, 14300	+60162715470
 Vidyarupa Discovery Kids Pre School, Morigaon Centre	14148	2137	50	75	1	Ward No. 2, Pachatia, near office of the Deputy General Manager, APDCL,\n(Near Registrar Office, Morigaon), Nibong Tebal	+919864371474
 ASTAA VELI	17362	48922	86	74	1	18,20&22, Jalan Wawasan 2, Parit Buntar, 34200	+60163273009
-Al-Baek Burger	25343	30302	74	74	1	No10 , Kiosk Terbuka Seri Ampangan, Nibong Tebal, 14300	+601159363770
+Al-Baek Burger	25343	30302	74	0	0	No10 , Kiosk Terbuka Seri Ampangan, Nibong Tebal, 14300	+601159363770
 Balai Polis Bandar Baharu Kedah	26515	35617	48	74	0	Parit Buntar	
 Bhpetrol Parit Buntar	24314	64363	41	74	0	Parit Buntar, 34200	
 Galiancon Development	10376	20587	77	74	1	5, Lorong Keramat Permai 3, Nibong Tebal, 14300	+60145376077
@@ -1038,10 +1038,10 @@ Hotlink Postpaid Payment	20400	44408	156	74	1	8, Jalan Temenggong, Parit Buntar,
 Kiosk Seri Ampangan	25298	29835	16	74	0	103, Jalan Pekaka, Nibong Tebal, 14300	
 Kopitena	5922	36693	10	74	0	Jln Sempadan, Parit Buntar, 34200	+60194136727
 Lasmenet HQ	7902	26598	147	74	1	18, Jalan Suria 2, Nibong Tebal, 14300	+60196490819
-Mee Goreng Nibong Tebal	14239	9194	60	74	0	Jalan Baru, Nibong Tebal, 14300	
+Mee Goreng Nibong Tebal	14239	9194	60	0	0	Jalan Baru, Nibong Tebal, 14300	
 Meovara Photoresearch	18858	47507	46	74	1	28, 2, Jalan Bestari 3, Parit Buntar, 34200	+60175557399
 Pibk SJKT Nibong Tebal	7230	5133	287	74	1	Jalan Ooi Kar Seng, Nibong Tebal, 14300	+6045930394
-Poliklinik Perdana	9904	9241	188	74	1	3738, Jalan Nuri, Taman Sentosa, Nibong Tebal, 14300	+6045936635
+Poliklinik Perdana	9904	9241	188	0	0	3738, Jalan Nuri, Taman Sentosa, Nibong Tebal, 14300	+6045936635
 Puteri Cafe	18989	41480	16	74	0	Jalan Bawal, Parit Buntar, 34200	+60175353169
 Restoran Mutiara TSK	11719	6859	2	74	0	3493, Jalan Tiong, Nibong Tebal, 14300	
 SGH Edaran M Sdn Bhd	20417	56151	138	74	0	Pt 758, Jalan Perusahaan 1, Kawasan Perusahaan Parit Buntar, 34200	+6057160711
@@ -1066,7 +1066,7 @@ Bandar Parit Buntar	24240	36391	64	73	0	Parit Buntar
 Bundleco	21418	1910	239	73	1	105 Lorong Bukit Panchor 3, Nibong Tebal, 14300	+60164441018
 Cafe Italia Port King	28666	35158	28	73	0	no 19 jalan Bulatan bandar baharu 34950	
 Century2u	20417	56158	6	73	0	Lot 7282, Jalan Perusahaan 1, Parit buntar industry estate, 34200	+6057171799
-Coway Parit Buntar	20349	39727	12	73	1	4 Jalan Damai, Parit Buntar, 34200	+601125845160
+Coway Parit Buntar	20349	39727	12	0	0	4 Jalan Damai, Parit Buntar, 34200	+601125845160
 Delone Digital Technology Sdn Bhd	7770	26913	262	73	1	32 Jalan Suria 2, Nibong Tebal, 14300	+60135388883
 Dhammayotin Meditation Center	8817	9420	98	73	0	2 Lorong Nuri 2, Nibong Tebal, 14300	
 HLC Logistics Sdn Bhd	20275	57877	4	73	0	LOT 9467, Sungai Rawa, Simpang Lima, Parit Buntar, 34200	+60162201482
@@ -1086,7 +1086,7 @@ SK Seri Sentosa - Rasmi	9568	7451	50	73	0	Sekolah Kebangsaan Seri Sentosa, Nibon
 SK. KAMPONG KEDAH, PARIT BUNTAR PERAK (Since 1920)	15570	45767	50	73	0	SEKOLAH KEBANGSAAN KAMPONG KEDAH, Parit Buntar, 34200	+6057175767
 Sg Kechil Nibong Tebal	38787	11294	80	73	1	Lorong Sungai Kecil 6, Nibong Tebal, 14300	+60164178469
 Siang Electrical Parit Buntar 1	22021	41142	144	73	0	1 Jalan Aman, Parit Buntar, 34200	+60125886410
-Siang Electrical Parit Buntar 1	12857	59842	144	73	1	1 Jalan Aman, Parit Buntar, 34200	+60125886410
+Siang Electrical Parit Buntar 1	12857	59842	144	0	0	1 Jalan Aman, Parit Buntar, 34200	+60125886410
 Sinar Suria Azrol Resources	8288	27032	150	73	1	No.23, Lorong Suria 1, Nibong Tebal, 14300	+601137067325
 Sinona Dialysis Center	8129	25480	188	73	1	2332 Jalan Permatang Kling, Nibong Tebal, 14300	+60124232804
 Stadium Bandaraya Pulau Pinang	50619	9191	127	73	1	Nibong Tebal	
@@ -1135,8 +1135,8 @@ Top Tax Consultant Sdn. Bhd.	19365	43802	349	72	1	75 Jalan Tengas, Parit Buntar,
 Unitec Auto & Electric Service	28131	35317	150	72	1	21, Jalan Bulatan, Bandar Baharu, 34950	+60125678383
 Warehouse Kobis Bunga Bakery	24035	37476	68	72	0	No. 11, Jalan Syarikat, Parit Buntar, 34200	
 Yashiga Resources	17851	871	546	72	1	B8, Jalan Merbah, Nibong Tebal, 14300	+60168590773
-小宇宙补习安亲 Kids Space	26817	36466	84	72	1	3 Jalan Bestari 3, Parit Buntar, 34200	+60125884405
-小宇宙补习安亲 Kids Space	33274	36417	84	72	0	3 Jalan Bestari 3, Parit Buntar, 34200	+60125884405
+小宇宙补习安亲 Kids Space	26817	36466	84	72	0	3 Jalan Bestari 3, Parit Buntar, 34200	+60125884405
+小宇宙补习安亲 Kids Space	33274	36417	84	0	0	3 Jalan Bestari 3, Parit Buntar, 34200	+60125884405
 小时光咖啡店\nTime Coffee Shop	12669	60321	10	72	0	17, Jalan Helang, Taman Pekan Baru, 34200, Parit Buntar	
 慈霖精舍	10933	1422	257	72	0	4, Lorong Rajawali 2, Nibong Tebal, 14300	
 英国仔咖啡店	12446	9113	10	72	0	Taman Sentosa, Nibong Tebal	
@@ -1241,7 +1241,7 @@ Pusat Anak PERMATA Negara	17203	44610	106	68	0	Lot 10642, Jalan Persiaran Permai
 Pusat Pengeluaran Benih Padi Sah Pertubuhan Peladang Perak	20628	56519	450	68	0	LOT 3122-B JALAN PERUSAHAAN 1, Parit Buntar, 34200	+6057178871
 Rony Burger Bakar	19222	47552	203	68	0	1, Lintang Bestari, Parit Buntar, 34200	+60174001291
 Roti Canai Mat	13858	8087	60	68	0	Jalan atas Nibong tebal pulau Pinang Pulau Pinang, 14300	+601114353141
-SGH Edaran M Sdn Bhd	23006	54972	138	68	0	Pt 758, Jalan Perusahaan 1, Kawasan Perusahaan Parit Buntar, 34200	+6057160711
+SGH Edaran M Sdn Bhd	23006	54972	138	0	0	Pt 758, Jalan Perusahaan 1, Kawasan Perusahaan Parit Buntar, 34200	+6057160711
 SK Magic Bandar Baharu	26879	35432	12	68	0	.Jalan Bagan Samak, Bandar Baharu, 34950	+60134644529
 SK Magic Bandar Baharu HQ	50847	45978	12	68	0	44 Jalan Cahaya Nilam, Bandar Baharu, 34950	+60134404258
 SK Magic Parit Buntar	21680	40877	12	68	0	2 Jalan Temenggong, Parit Buntar, 34200	+60194917045
@@ -1335,7 +1335,7 @@ Ayam Suria Parit Buntar	19603	48665	13	64	0	Jalan Bestari, Parit Buntar, 34200	+
 Big Tas'Tea Penang	12401	9255	242	64	0	4 Lorong Serindit, Nibong Tebal, 14300	+60174984919
 Coway Kerian - Agent MamaLynn	21162	42684	359	0	0	Coway Kerian_MamaLynn, Jalan Damai, Taman Damai, 34200 Parit Buntar, Perak	+601137052276
 Coway Parit Buntar	22607	33163	12	64	0	3 Jalan Wawasan 3, Parit Buntar, 34200	+60132950496
-Coway Parit Buntar	23170	29431	12	64	0	3 Jalan Wawasan 3, Parit Buntar, 34200	+60132950496
+Coway Parit Buntar	23170	29431	12	0	0	3 Jalan Wawasan 3, Parit Buntar, 34200	+60132950496
 Dira Kuey Teow Kerang	20013	48405	2	64	0	Jalan Bestari, Parit Buntar, 34200	+60194080406
 Ecotech Panel Sdn Bhd	23898	4096	419	64	0	14 Lorong Industri 9, Nibong Tebal, 14300	+6045939688
 Everglo Hair and Scalp Specialist	21799	6544	224	64	0	14, Lorong Belatuk 3, Nibong Tebal, 14300	+60175819088
@@ -1377,7 +1377,7 @@ Jabatan Ketua Pengarah Harta Dan Galian Perak	16515	48862	133	63	0	48, Jalan Waw
 Kedai Kerinting Rambut Bunga Raya	24706	36752	111	63	0	69, Jalan Teh Peh Kong, Parit Buntar, 34200	+60102144693
 Kedai Kopi 227 茶餐室	22487	41574	11	63	0	19 Jalan Helang, Parit Buntar, 34200	+6057163110
 Kuil Sri Maha Vishnu	49698	8553	264	63	0	Jalan Sungai Kechil, Nibong Tebal, 14300	+60164127525
-Libra Western Food Station	7122	26325	16	63	0	Simpang 9 , Nibong Tebal, 14300	+60124936374
+Libra Western Food Station	7122	26325	16	0	0	Simpang 9 , Nibong Tebal, 14300	+60124936374
 Masjid Al-Aman	50505	46553	36	63	0	Jalan Bagan, Bandar Baharu, 14200	
 OPV STUDIO Jamming.Soundstage.Event.Record	20081	44975	362	63	0	38 Jalan Temenggong, Parit Buntar, 34200	+60194267149
 PMI Mobile	18488	47310	45	63	0	19 Jalan Keli, Parit Buntar, 34200	+60175310214
@@ -1441,7 +1441,7 @@ Klinik H.S.Khoo	14825	4568	34	61	0	No. 2903, High Road, Nibong Tebal, 14300	+104
 Lbs Travel Sdn. Bhd.	17857	274	8	61	0	No. 28, Jalan Sungai Bakap, Nibong Tebal, 14300	+6045824032
 Madrasah Syamsul Huda	22243	41487	52	61	0	No. 29, Jalan Helang, Parit Buntar, 34200	+60124680227
 MarMeg Mini Market	13056	9592	13	0	0	16 Solok Paya Terubong 8, Air Hitam, 11060	+60125449943
-Owfoods	14762	35421	186	61	0	F395,jalan terusan,simpang 5, Parit Buntar, 34200	+601163664355
+Owfoods	14762	35421	186	0	0	F395,jalan terusan,simpang 5, Parit Buntar, 34200	+601163664355
 Pejabat Penerangan Daerah Bandar Baharu	26249	35715	133	61	1	1486, Jalan Syariah, Bandar Baharu, 34950	+6057161721
 Petron Pekan Nibong Tebal	6474	7309	41	61	0	Nibong Tebal	
 Phoenix Beauty and Slimming	12538	9028	224	61	0	5, Jalan Serindit, Nibong Tebal, 14300	+60174270190
@@ -1526,7 +1526,7 @@ Mr. Absorber Pulau Pinang	16241	3675	87	58	0	1694-0, Jalan Besar, Nibong Tebal, 
 Nasi Lemak Kuning Pak Mat Pekan Lama	18852	43282	2	58	0	8 Jalan Pari, Parit Buntar, 34200	+601128640115
 Nasi Lemak Pak Aali	23250	36258	2	58	0	NO 9, MEDAN SELERA, Jln Sempadan, Parit Buntar, 34200	
 Parit Buntar Pharmacy	22686	38270	181	58	0	207, Jln Taiping, Parit Buntar, 34200	+6057164109
-Pesuruhjaya Sumpah Dataran Masjid Daerah Kerian Parit Buntar	23370	37736	36	58	0	No. 9, Dataran Masjid Daerah Kerian, Parit Buntar, 34200	+601118702345
+Pesuruhjaya Sumpah Dataran Masjid Daerah Kerian Parit Buntar	23370	37736	36	0	0	No. 9, Dataran Masjid Daerah Kerian, Parit Buntar, 34200	+601118702345
 Rawatan Cahaya Organik HQ	17248	48871	28	58	0	lot pt 734 sungai kota bagan tiang 34250 Tanjung piandang perak, Tanjung Piandang	+60139806768
 Red ONE Parit Buntar	23460	37151	156	58	0	B4, Plaza MARA Parit Buntar, Jalan Taiping, 34200	+601110722235
 Restoran Xin Jin Hup	22220	1722	2	58	0	129, Lorong Bukit Panchor 2, Nibong Tebal, 14300	+6045943758
@@ -1566,14 +1566,14 @@ Peguam Syarie Parit Buntar: Chambers of Hakimi & Hazwani	24251	37333	342	57	0	9,
 Proton Penang Sales Online	12327	14485	61	0	0	2181, Jalan Besar, Nibong Tebal, 14300	+60166009099
 ST Beauty & Body Care	20013	45115	224	57	0	38, Jalan Temenggong, Parit Buntar, 34200	+60163594558
 Samurai spray paint	20582	516	6	57	0	1 Lorong Merbah 2, Nibong Tebal, 14300	+601162266876
-Samurai spray paint	16941	2314	6	57	0	1 Lorong Merbah 2, Nibong Tebal, 14300	+601162266876
+Samurai spray paint	16941	2314	6	0	0	1 Lorong Merbah 2, Nibong Tebal, 14300	+601162266876
 Surau Al-Fateh	21065	8830	36	0	0	Seri sanjaya, Nibong Tebal, 14300	
 Tea Tea Tree - Parit Buntar	20178	44814	242	57	0	16 Jalan Temenggong, Parit Buntar, 34200	+60193561218
 Urban Republic	10239	9960	53	57	0	9 Lorong Nuri 5, Nibong Tebal, 14300	+6045936755
 Wak Sate 1972	52690	45955	211	57	0	Km 48 jalan bagan samak, Bandar Baharu, 34950	+601113184862
 Yu Mei Seafood Porridge and Kuey Teow Soup	14023	9454	2	57	0	Jln Pintu Sepuluh, Nibong Tebal, 14300	+60125102372
 Yumi Food Bakery Ingredients House - Parit Buntar Branch	18984	48022	68	57	0	No.7 &, 9, Jalan Bestari 2, Parit Buntar, 34200	+60199511016
-健民中医诊所	24251	39697	188	57	0	28 Jalan Perpaduan, Parit Buntar, 34200	+60124258781
+健民中医诊所	24251	39697	188	0	0	28 Jalan Perpaduan, Parit Buntar, 34200	+60124258781
 D Sara Fried Chicken Cawangan Parit Buntar	13027	59175	152	56	0	8 Jalan Indah 1, Parit Buntar, 34200	+60174142823
 Hadi Catering	14012	49137	291	56	0	9 Jalan Murni 2, Parit Buntar, 34200	+60125735807
 KRT Taman Panchor Utama	51154	9750	232	56	0	taman pancur utama, Nibong Tebal, 14300	+60192195833
@@ -1586,7 +1586,7 @@ Pusat Komputer Malik	18796	46595	259	56	0	20A, Jalan Keli, Parit Buntar, 34200	+
 SK Magic Bandar Baharu	25167	6951	12	56	0	No: 8 & 9 (Ground Floor Jalan Bulatan, Bandar Baharu, Kedah, Nibong Tebal, 34950	+601164101287
 Sang Hup Trading	14267	7347	45	56	0	No. 1132, Jalan Hooi Soo, Pekan, Nibong Tebal, 14300	+6045932554
 Sulaman & Printing Mimie Fasion	8123	33329	463	56	0	1797 Permatang Keling, Parit Buntar, 14320	+60135041890
-Tadika Cilik Bakti	25184	8976	106	56	0	Jalan Ilmu 2, Nibong Tebal, 14300	+60134554078
+Tadika Cilik Bakti	25184	8976	106	0	0	Jalan Ilmu 2, Nibong Tebal, 14300	+60134554078
 Tadika Wawasan Kreatif	22777	739	106	56	0	1, Jalan Bukit Panchor 1, Nibong Tebal, 14300	+60125995352
 YCT Computer Centre Sdn Bhd (Canon Printer Authorized Service Center)	17476	49401	380	56	0	30, Jalan Wawasan 1, Parit Buntar, 34200	+6057166012
 高渊 - 郑老师绘画班 Teacher Tneh‘s Art Class	14051	7825	225	56	0	1667 JALAN ATAS, Nibong Tebal, 14300	+60164455788
@@ -1701,7 +1701,7 @@ Ciut Coffee	11827	60872	28	51	0	40, Jalan Aman 1, Parit Buntar, 34200	+601944331
 Cx Auto	10575	18668	61	51	0	Lot 530 Jalan Besar, Jalan Dato Keramat, Nibong Tebal, 14300	+6045935016
 Double Fashion	20025	45282	239	51	0	3, Jalan Temenggong 2, Parit Buntar, 34200	+60194039688
 Estee Choo Beauty	24052	28783	96	51	0	46 24, Jalan Pekaka 2, Nibong Tebal, 14300	+6057169298
-JOBMAILAGi Tow&carrier Servis 017-4006907	13704	11974	888	51	0	jalan besar nibong tebal, 14300	+60174006907
+JOBMAILAGi Tow&carrier Servis 017-4006907	13704	11974	888	0	0	jalan besar nibong tebal, 14300	+60174006907
 Jbat Barbershop	23705	28673	110	51	0	J12, 1, Jalan Pekaka 1, Nibong Tebal, 14300	+601156575975
 Jersey Cartel	12134	59932	222	51	0	1 Jalan Aman 1, Parit Buntar, 34200	+601113020568
 Parit Buntar	20326	43751	72	51	0	Jln Taiping, Parit Buntar, 34200	

@@ -133,8 +133,8 @@ Taman Haji Tuan Wook	23119	13804	27	88	1	Taman Haji Tuan Wook, Ketereh, 16450
 Taman YIK Perdana Kok Lanas	14887	43633	27	88	1	kok lanas,ketereh kelantan, 16450	+6097882787
 Zaman Sejahtera Inn	21168	29646	1	88	1	Lot 1713, Taman Arif, Ketereh, 16450	+6097889826
 D'Kok Lanas Homestay	18022	32112	70	87	1	5919, Jalan Pinggiran Atira Utama, Ketereh, 16450	+60199990193
-Darul Quran As-Saadah HQ	24359	6056	287	87	1	TINGKAT 1, PT 176, KEDAI KETEREH, 16450	+60149222409
-Darul Quran As-Saadah HQ	31596	6355	287	87	0	TINGKAT 1, PT 176, KEDAI KETEREH, 16450	+60149222409
+Darul Quran As-Saadah HQ	24359	6056	287	87	0	TINGKAT 1, PT 176, KEDAI KETEREH, 16450	+60149222409
+Darul Quran As-Saadah HQ	31596	6355	287	0	0	TINGKAT 1, PT 176, KEDAI KETEREH, 16450	+60149222409
 Ecogreen Laundry	20463	34347	100	87	1	30, Federal Rte 8, Ketereh, 16450	+6097882219
 F3 Auto Parts Supply	21140	38833	87	87	1	No.1, PT2959 kedai, Ketereh, 16450	+60129480036
 Masjid Kampung Badak, Ketereh Kelantan	13391	445	36	87	1	Ketereh	
@@ -143,12 +143,12 @@ Sekolah Menengah Kebangsaan Agama Melor	51888	1369	52	87	0	Padang Raja, Peringat
 Warong Mee Banjir Udang	23887	9660	2	87	1	Lebuhraya Kota Bharu - Gua Musang, Ketereh, 16450	+601112188392
 AZM Safetyware - Membekal PPE, Perabot Jalan & Papantanda Jalan	21350	33542	71	86	1	AZM Safety Hardware (selepas Petronas Kok Lanas), Lot 2116-C, Jalan Kuala Krai, Kok Lanas, Ketereh, 16450	+60132762239
 Cycle Lab	24587	5963	91	86	1	380, Jalan Dataran, Ketereh, 16450	+60129005592
-Fg Auto Servis N Tyre	20474	60177	150	86	1	lot 325, Pulai Chondong, 16450	+60139705894
+Fg Auto Servis N Tyre	20474	60177	150	86	0	lot 325, Pulai Chondong, 16450	+60139705894
 Kg Padang Lembek	32415	15215	64	86	0	Ketereh	
 King Coconut Kok Lanas	22118	18945	2	86	1	1066, Federal Rte 8, Ketereh, 16450	+60139776065
 Klinik AMNA Kok Lanas	18574	25103	188	86	1	488 Taman Puspa Jaya, Ketereh, 16450	+60138882551
 Klinikar - BZ Auto Services	12390	31744	150	86	1	lot 2092, jalan pasir putih, kampung pak badol, Ketereh, 16450	+60109896998
-Kolej Matrikulasi Kelantan	58686	39432	56	86	1	Lot 3317 Mukim Bukit Merbau, Bukit Jawa	
+Kolej Matrikulasi Kelantan	58686	39432	56	0	0	Lot 3317 Mukim Bukit Merbau, Bukit Jawa	
 Lip Lap Corner	20434	34093	44	86	1	30, Federal Rte 8, Ketereh, 16450	
 Nadi Kok Lanas	18704	29770	452	86	1	Kawasan Rukun Tetangga Mahang West,PT 1939 Taman Darul Salam,Kok Lanas Ketereh Kelantan, 16450	+60192242397
 Nasi Lemak Badang	20929	38752	16	86	1	Lot 8663, Jalan Kuala Krai, Ketereh, 16450	+60129013422
@@ -178,7 +178,7 @@ Anna Saloon	24405	5896	111	84	1	Ketereh, 16450	+60142110991
 Kampung Pasir Golok	12925	3804	146	84	1	Ketereh	+601150100710
 Kolej Gayong TVET	20809	36619	287	84	0	PT 5036, Tingkat 1, Kompleks Perniagaan Saidina Ali, Kok Lanas, Ketereh, 16450	+60199841881
 Krt Taman Sri Kalong	16964	38688	98	84	0	Taman Sri Kalong,kok Lanas, Ketereh, 16450	
-Madrasah Tahfiz Darul Alya	22755	15334	50	84	0	Lot 3162, Kg. Membatu, Mukim Kemubu, 16450 Ketereh, Kota Bharu Kelantan	+60146382769
+Madrasah Tahfiz Darul Alya	22755	15334	50	0	0	Lot 3162, Kg. Membatu, Mukim Kemubu, 16450 Ketereh, Kota Bharu Kelantan	+60146382769
 Mahligai Tayar	60643	4815	61	84	1	Peringat, 16810	+60179272477
 Masjid Al Yaakobiah Mukim Membatu	16895	10488	36	84	1	Masjid Al Yaakobiah, Lot 14384 Kampung Membatu, Ketereh, 16450	
 Masjid Mukim Dendang	22721	19202	36	84	1	Ketereh, 16450	
@@ -187,12 +187,12 @@ Nurin Kebab Kok Lanas	20195	38956	2	84	1	Simpang 3, jalan pangkal kalong, Ketere
 Roti Tempayan Kok Lanas	21020	41579	16	84	1	Kok Lanas, Kampong Kok Lanas, Ketereh, 16450	+60122492922
 Fr Beauty Spa & Salon	23637	6119	224	83	1	Ketereh, 16450	+60129520198
 Hard Gym Fitness	19621	36790	49	83	0	Ketereh, 16700	+60142930167
-IQ Agro Farm	42479	5198	413	83	1	lot 1260 kg. Buloh Poh ketereh, 16450	+60129605982
+IQ Agro Farm	42479	5198	413	83	0	lot 1260 kg. Buloh Poh ketereh, 16450	+60129605982
 Masjid Mukim Mahligai	61597	8982	243	83	0	Mahligai, 16400	
 Pasar Segar Banggol Kewat	21572	29317	252	83	1	Ketereh, 16450	
 SK Magic Ketereh	19126	7872	12	83	1	Jalan Kuala Krai, Kampung Buloh Poh, 16450 Ketereh, Kelantan	+60183230119
 Empower ECER Ketereh - PKSM	20958	32632	98	82	1	PT2430&2431, Taman Hj Mustapha, 16450 Kg Kok Lanas, Kelantan, Ketereh	+6097888585
-Fg Auto Servis N Tyre	21168	37647	150	82	1	lot 325, Pulai Chondong, 16450	+60139705894
+Fg Auto Servis N Tyre	21168	37647	150	0	0	lot 325, Pulai Chondong, 16450	+60139705894
 Har Snow Wash	59329	46380	274	82	1	No 3 Tepi Klinik Bidan, Kampung Bukit Merbau, Bukit Jawa, 16810	+60145166303
 Kedai Nasi Berlauk Kerutuk Serati Pak Badol	64091	14290	2	82	1	Jalan Kota Bharu - Kuala Terengganu, Mahligai, 16400	+601121008914
 Kedai Nasi Kertas	20969	42759	2	82	0	30, Federal Rte 8, Ketereh, 16450	
@@ -205,7 +205,7 @@ Rasa Thai Restaurant	62179	10163	2	82	1	Jalan Pasir puteh, Mahligai, 16400	+6010
 SMU Taqqadum Ilmi	29912	6311	287	82	1	Ketereh, 16450	+6097886591
 FMA Chili Farm	21549	9336	101	81	0	Lot 804 Kampung Tok Akil, Ketereh	
 Farmasi Ja Nazen Ketereh	24422	6767	181	81	1	LOT 1187-B MUKIM KETEREH TIMUR, DAERAH KETEREH, 16450	+6097888033
-Iq Agro Farm	36818	5702	413	81	1	Lot 1260 kg. buloh poh, Ketereh, 16450	+60129605982
+Iq Agro Farm	36818	5702	413	0	0	Lot 1260 kg. buloh poh, Ketereh, 16450	+60129605982
 Mee Celup Perut Muda, Sri Wangi	16554	11953	2	81	0	Depan Taman Sri Wangi Kampung Hutan Pasir Ketereh,16450 Kota Bharu Kelantan	
 PPJ Home Builders Sdn. Bhd.	20707	35884	77	81	1	Tingkat 2, Lot 5073 Kompleks Perniagaan Saidina Ali, Ketereh, 16450	+6097880555
 Sekolah Kebangsaan Pak Badol	65376	17184	40	81	0	Bachok, 16400	+6097532142
@@ -303,8 +303,8 @@ Bukit China	20969	42211	64	75	0	Kok Lanas, Ketereh
 Cendol Suloo	20958	37515	16	75	1	Lebuhraya Kota Bharu - Kuala Krai, Ketereh, 16450	+60139111992
 Central Masjid of Yala มัสยิดกลางจังหวัดยะลา	17687	31212	36	75	1	Ketereh	
 Goodyear Servitekar	21082	30160	150	75	1	Taman Arif, Ketereh, 16450	+6097887521
-Kakyam Tradisi Kok Lanas Enterprise	21259	29831	138	75	1	Lot 230 Belakang pejabat kenaf dan Tembakau negara, kok lanas .jln kok lanas batu tinggi, Ketereh, 16450	+601112727489
-Kakyam Tradisi Kok Lanas Enterprise	22869	33413	138	75	1	Lot 230 Belakang pejabat kenaf dan Tembakau negara, kok lanas .jln kok lanas batu tinggi, Ketereh, 16450	+601112727489
+Kakyam Tradisi Kok Lanas Enterprise	21259	29831	138	75	0	Lot 230 Belakang pejabat kenaf dan Tembakau negara, kok lanas .jln kok lanas batu tinggi, Ketereh, 16450	+601112727489
+Kakyam Tradisi Kok Lanas Enterprise	22869	33413	138	0	0	Lot 230 Belakang pejabat kenaf dan Tembakau negara, kok lanas .jln kok lanas batu tinggi, Ketereh, 16450	+601112727489
 Kampung Buloh Poh Ketereh	35157	6185	64	75	0	Ketereh	
 Kedai emas KSA	20872	36509	228	75	1	Pt 5094, komplek perniagaan saidina ali, Ketereh, 16450	+601111037896
 Maggi Pohon Setto	61183	801	2	75	0	Jln Melor - Gunong, Peringat, 16400	+60104219005
@@ -356,7 +356,7 @@ Kampung Padang Tengah Ketereh	9085	5889	64	71	0	Ketereh, 16450
 Ketereh Study Centre	24939	4621	482	71	1	Jalan Kuala Krai, Ketereh, 16450	+601129320519
 Kg Bukit Bidang	61127	48193	64	71	0	Bukit Jawa	
 Kg Buloh Poh, Ketereh	40664	4968	64	71	0	Jalan melor ketereh, Peringat, 16450	
-Kg Buloh Poh, Ketereh	36414	6346	64	71	0	Jalan melor ketereh, Peringat, 16450	
+Kg Buloh Poh, Ketereh	36414	6346	64	0	0	Jalan melor ketereh, Peringat, 16450	
 Kg Padang Tengah,Ketereh	8948	6621	64	71	0	Ketereh	
 MAR5 Car Rental	50534	32350	4	71	1	2790 Jalan Merbau 14/A, Bukit Jawa, 16810	+60179284808
 Masjid Al-Rahman Pulai Chondong	19370	63139	36	71	1	Mukim Galang, Pulai Chondong	
@@ -385,7 +385,7 @@ Stokis Do'zee Ketereh	15718	16031	135	69	0	PT604, TAMAN SRI WANGI, Ketereh, Kela
 Wee Tailor & Trading	21190	41911	514	69	0	Jalan Kuala Krai, Ketereh, 16450	+60139284721
 YOGULP and COFFEE (Frozen yogurt and coffee)	57884	1246	10	69	0	Lot 1774, Iman square, Peringat, 16450	+60133053928
 Yeinn Garage	694	15496	150	69	0	LOT 1450 KAMPUNG ALOR JALAL KETEREH, Kota Bharu, 16450	+601116847224
-KB Western Food	27363	5802	2	68	0	X6MX+V8 Ketereh, Kelantan	+60179819040
+KB Western Food	27363	5802	2	0	0	X6MX+V8 Ketereh, Kelantan	+60179819040
 Marwa Nasi Berlauk	24280	6076	304	68	0	Lot 367C, Sebelah Smk Ketereh, Jalan Kuala Krai, 16450	+60145127304
 RyNa Homestay	22908	16704	1	68	0	Lot 701, Batu 13 3/4, Kg Dendang, Ketereh, 16450	+60192681959
 AZ Alumglass & AM Furniture Empire	24280	6076	187	67	0	Depan Caltex Ketereh, Jalan Kuala Krai	+60179064527
@@ -427,7 +427,7 @@ Harmuni Bakery and Confectionery	30867	3121	68	63	0	Lot 1132, Kampung Padang Tok
 Melor Maju Homestay	52337	2253	70	63	0	Lot 1451, Kampung Padang Raja, Melor, Peringat, 16400	+60139271350
 Mutiara KokLanas Spareparts	18756	25648	189	63	0	Lot PT 936, Taman Puspa Jaya A, Ketereh, 16450	+60146567656
 Posstore Ketereh	25303	5516	244	63	0	Lot 367A, Sebelah SMK Ketereh, Kampung Dendang, 16450	+60145307030
-Posstore Ketereh	22243	18856	244	63	0	Lot 367A, Sebelah SMK Ketereh, Kampung Dendang, 16450	+60145307030
+Posstore Ketereh	22243	18856	244	0	0	Lot 367A, Sebelah SMK Ketereh, Kampung Dendang, 16450	+60145307030
 SRI LANAS	19717	36228	228	63	0	Kompleks Perniagaan Saidina Ali, Kok Lanas, Ketereh, 16450	+60102200297
 Stesen Bas Ketereh	24234	8029	388	63	0	Ketereh, 16450	
 Yin Pin Hair Salon	23875	11156	111	63	0	Lot 53-A, Jalan Kuala Krai, Ketereh, 16450	+60179892563
@@ -449,7 +449,7 @@ Pusat Dialisis Al-Ehsan (Cawangan Kok Lanas)	20787	36103	381	61	0	PT 5078 & 5079
 Taman Wadi Iman	12259	40091	64	61	0	PT 4264 Perumahan Desa Wadi Iman Pmbk Jalan Pangkal Kalong Mahang Barat, Ketereh, 16450	
 Taska Misbahul Munir	26083	5732	106	0	0	A 425, Jalan Melor-Ketereh, 10450	+60199640454
 Terminal Kok Lanas	22209	21565	388	61	0	Dataran Usahawan Kok Lanas, Ketereh, 16450	+6097887000
-Cuckoo Kok Lanas	23540	36255	6	60	0	2191 Cuckoo Kok Lanas, Ketereh, 16450	+601156725186
+Cuckoo Kok Lanas	23540	36255	6	0	0	2191 Cuckoo Kok Lanas, Ketereh, 16450	+601156725186
 Klinik drk 2	23864	6173	159	60	0	Jalan Kota Bharu-Gua Musang, 16450 Ketereh, Kelantan, Malaysia	+60179211450
 Masjid Al-Falah Mukim Rekang Hulu	64546	5438	98	60	0	Masjid Al- Falah Mukim Rekang Hulu, Ketereh	
 Masjid Al-Quddus	18944	23022	36	60	0	Ketereh, 16450	
@@ -485,7 +485,7 @@ Mahligai Maju Mesra	59483	1459	92	57	0	PT2707A Depan Pasar Melor 16400 Melor Kel
 Perubatan Homeopathy Nor Asiah	17226	34331	525	57	0	Lot 570 Kg Mahang West, Ketereh, 16450	+60179812841
 Profix Mobile kok lanas	21173	34578	380	57	0	Pt2896, Ketereh, 16450	+60166065001
 Rumah Tamu Zahra	14517	37231	17	57	0	Taman Wadi Iman, Ketereh, 16450	+60129049936
-Rumah Tamu Zahra	24342	6528	17	57	0	Taman Wadi Iman, Ketereh, 16450	+60129049936
+Rumah Tamu Zahra	24342	6528	17	0	0	Taman Wadi Iman, Ketereh, 16450	+60129049936
 Tadika Celik Intelek	18687	64276	106	57	0	LOT 1959 RUMAH KEDAI MERBAU CHONDONG, Pulai Chondong, 16600	+60124398105
 Aisy D'Tani and Consultancy	14472	35225	131	56	0	No 1, Depan Pencawang TNB, Jalan Politeknik Kota Bharu, Ketereh, 16450	+60145048136
 Akademi Warisan Naga Tempur	22726	51378	317	56	0	Cabang 3 Pangkal Gong, Pulai Chondong, 16600	+60189140708
@@ -497,7 +497,7 @@ Masjid Bukit Merbau	58885	44319	90	0	0	Bukit Jawa, 16400
 Masjid Solihin Mukim Banggol Lepah	28387	48693	98	56	0	Kampung Banggol Lepah, 16450 Ketereh, Kota Bharu, Kelantan.	+60145481882
 Padang Politeknik Kota Bharu	15763	31551	129	0	0	Politeknik Kota Bharu, Ketereh, 16450	
 Zahra Nursery No 12 RTC	19006	36579	298	56	0	12 Jalan Tanjung, Ketereh, 16450	+60169353816
-Artika Beauty -Saloon Muslimah	63174	47396	6	55	0	809D, Kampung Bukit Bidang Selising, Bukit Jawa, 16810	+601110964500
+Artika Beauty -Saloon Muslimah	63174	47396	6	0	0	809D, Kampung Bukit Bidang Selising, Bukit Jawa, 16810	+601110964500
 Bdm Maju Autoservice Dan Tyre	29872	35359	189	55	0	Lot 1306-A kampung setek kok lanas 16450 ketereh kelantan	+601155599910
 DADDY child care center	25469	42833	6	55	0	pt 761 taman wira jaya kok lanas ketereh, 16450	+60199529115
 Masjid Taman Haji Ali Ketereh	27346	5801	36	0	0	Ketereh, 16450	
@@ -510,7 +510,7 @@ Smart Enkei 2	20787	42921	134	55	0	Jalan Kuala Krai, Ketereh, 16450	+60179524001
 Tadika Syumulul Hayyah Kok Lanas	19359	32823	106	55	0	Pt 1934 Taman Desa Petaling, Ketereh, 16450	+60103985100
 AE Susu kambing Latte	19091	36569	10	0	0	579 Jalan Tanjung 9, Panji, 15300	+60179417214
 Aisyahumaira Beautyspa	18972	32086	23	54	0	Taman Desa Petaling, Kok Lanas, Ketereh, 16450	+60139395035
-Aisyahumaira Beautyspa	21782	35009	23	54	0	Taman Desa Petaling, Kok Lanas, Ketereh, 16450	+60139395035
+Aisyahumaira Beautyspa	21782	35009	23	0	0	Taman Desa Petaling, Kok Lanas, Ketereh, 16450	+60139395035
 Coway Kok Lanas	19734	3671	12	54	0	84, Laluan Persekutuan 8, Kok Lanas, Ketereh, 16450	+60133943642
 Juara Ikan Bakar Kok Lanas	21885	26073	2	54	0	Dataran Usahawan, Jalan Kuala Krai, Ketereh, 16450	+60179805768
 KAK TON Frozen FOOD	23899	5588	147	54	0	lot 252 kg serendah ,16450,ketereh,kota bharu,kela tan	+60139099203

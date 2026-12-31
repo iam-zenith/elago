@@ -1,6 +1,6 @@
 1952 Bak Kut Teh	22289	51072	2	99	1	39, Jln Flora Utama 5, Batu Pahat, 83000	+60126773889
 60 Lauk Abang Bob	4784	56988	16	99	1	180, Jalan Rugayah, Batu Pahat, 83000	+60172326775
-7-Eleven	6587	62586	31	99	1	12 Jalan Rahmat, Batu Pahat, 83000	+6096979332
+7-Eleven	6587	62586	31	0	0	12 Jalan Rahmat, Batu Pahat, 83000	+6096979332
 7-Eleven	5506	58614	31	99	0	12 Jalan Rahmat, Batu Pahat, 83000	+6096979332
 888 Boutique Hotel	16880	48702	1	99	0	33,34,35,36,37, 38, Jln Maju, Batu Pahat, 83000	+60127188157
 9% Coffee	5967	61720	10	99	0	15 Jalan Ismail, Batu Pahat, 83000	+6074393686
@@ -238,8 +238,8 @@ Zoorassic	18847	54497	648	98	1	25 Jalan Flora 7, Batu Pahat, 83000	+60142289777
 sup kambing batu pahat	6285	58696	74	98	1	No 35, 10, Jalan Pengkai, Batu Pahat, 83000	+60127056046
 休闲小栈	6411	62859	2	98	1	12b, Jalan Mohd Salleh, Batu Pahat, 83000	+6074355223
 佛光山滴水坊 Waterdrop Teahouse - Batu Pahat, Johor	6144	61831	184	98	1	Level G, Wisma Chin Yong, Jalan Ismail, Batu Pahat, 83000	
-好料食堂 holiao canteen	5796	60980	399	98	1	127 Jalan Mustaffa Kampung Pengawai, Batu Pahat, 83000	+60163338458
-好料食堂 holiao canteen	8931	58031	399	98	1	127 Jalan Mustaffa Kampung Pengawai, Batu Pahat, 83000	+60163338458
+好料食堂 holiao canteen	5796	60980	399	98	0	127 Jalan Mustaffa Kampung Pengawai, Batu Pahat, 83000	+60163338458
+好料食堂 holiao canteen	8931	58031	399	0	0	127 Jalan Mustaffa Kampung Pengawai, Batu Pahat, 83000	+60163338458
 安勝大补茶·炒粥	20883	49567	6	98	0	28, Jalan Flora Utama 3, Batu Pahat, 83000	+60148212899
 富苑點心茶樓	15115	50330	329	98	1	24 Jalan Kundang 3, Batu Pahat, 83000	+60197583305
 富贵城餐室 Restoran Flora Utama	21162	48641	11	98	1	63, Jalan Flora Utama 3, Batu Pahat, 83000	+60164473626
@@ -354,7 +354,7 @@ Yalla Madinat Hadramawt Restaurant	13533	52157	128	97	1	9, Jalan Jelawat, Batu P
 Yazid Sparepart	12612	55201	87	97	1	22, Jalan Mengkudu, Batu Pahat, 83000	+601111947849
 喜慶樓海鲜餐館	20673	55161	11	97	1	23 Jalan Flora 2, Batu Pahat, 83000	+60167732316
 大黑居酒屋	20024	43493	164	97	0	100-3, Jalan Rahmat, Batu Pahat, 83000	+60177483332
-大黑居酒屋	5381	58794	164	97	1	100-3, Jalan Rahmat, Batu Pahat, 83000	+60177483332
+大黑居酒屋	5381	58794	164	0	0	100-3, Jalan Rahmat, Batu Pahat, 83000	+60177483332
 天台上见	18619	40814	186	97	1	Jalan Bukit Pasir, Batu Pahat, 83000	+60167173170
 天福堂	7310	59839	257	97	1	130, Jalan Puteri, Batu Pahat, 83000	
 小伍烧烤	16828	51945	32	97	0	65 Jalan Kuning, Batu Pahat, 83000	+6074338228
@@ -473,8 +473,8 @@ ZigZag Hair Specialist	9517	48970	110	96	1	Jalan Desa Botani 2, Batu Pahat, 8300
 茶栈 Tea Station Cafe	20502	50083	44	96	1	2, Jalan Flora Utama 3, Batu Pahat, 83000	+6074341822
 菜头粿	5660	62809	11	96	1	7, Jalan Fatimah, Batu Pahat, 83000	+60127559400
 阿顺猪杂汤	13186	58802	11	96	1	1 Jalan Ungku Mohd Salleh, Batu Pahat, 83000	+60127703881
-阿顺饭馆	6200	61047	11	96	1	2 Jalan Mohd Akil, Batu Pahat, 83000	
-阿顺饭馆	7395	56615	11	96	1	2 Jalan Mohd Akil, Batu Pahat, 83000	
+阿顺饭馆	6200	61047	11	96	0	2 Jalan Mohd Akil, Batu Pahat, 83000	
+阿顺饭馆	7395	56615	11	0	0	2 Jalan Mohd Akil, Batu Pahat, 83000	
 隔壁老罗	24462	51721	28	96	1	10, Jalan Rotan Girang, Batu Pahat, 83000	+601125837135
 馨爱中医	8862	53233	188	96	1	1 Jalan Pulai, Batu Pahat, 83000	+6074343853
 鼎炉 Ding Charcoal BBQ & Hotpot	8709	54169	2	96	1	13, Jalan Rhu, Batu Pahat, 83000	+60122800100
@@ -505,7 +505,7 @@ Family Care Dental D'Garden Batu Pahat 家家牙科绿禾园	9972	48279	45	95	1	
 Fu Xiang Kopitiam	6145	62435	11	95	0	29, Jln Rahmat, Batu Pahat, 83000	+60127882187
 Garden Hotel	5694	60148	1	95	0	29 Jalan Jenang, Batu Pahat, 83000	+6074315999
 Hijrah Auto Trading	15177	47234	61	95	1	98, Jalan Jelawat, Batu Pahat, 83000	+60177391973
-IBBNU RAHIM Global Sdn Bhd	3464	52199	135	95	1	24a Jalan Dedaru, Batu Pahat, 83000	+60177403400
+IBBNU RAHIM Global Sdn Bhd	3464	52199	135	95	0	24a Jalan Dedaru, Batu Pahat, 83000	+60177403400
 Ibadiba Bake House	24416	52459	68	95	0	12, Jalan Rotan Batu, Batu Pahat, 83000	+60108292088
 Ipd Batu Pahat New	14740	56941	48	95	1	Jalan Bakau Condong, Batu Pahat, 83000	+6074363300
 J&J Optometrist Batu Pahat	4567	61525	327	95	1	1 Jalan Rugayah, Batu Pahat, 83000	+601163366203
@@ -535,8 +535,8 @@ Pasar Awam Batu Pahat	3837	63626	252	95	0	Jalan Ibrahim, Batu Pahat
 Pasar Malam Pt.Hj.Sidek	35311	51034	74	95	1	Pt.Hj.Sidek, Batu Pahat, 83000	+60127527484
 Pejabat Tenaga Kerja Batu Pahat	13664	56723	133	95	1	Aras 1, Bangunan Gunasama Persekutuan, Jalan Bakau Condong, Batu Pahat, 83000	+6074342595
 Perodua Sales Centre	11707	58911	61	95	1	1068 Jalan Zabedah, Batu Pahat, 83000	+6074343555
-Poliklinik Lee 康复诊所	15314	50415	159	95	1	28 Jalan Kundang 3, Batu Pahat, 83000	+6074334316
-Poliklinik Lee 康复诊所	17385	42232	159	95	1	28 Jalan Kundang 3, Batu Pahat, 83000	+6074334316
+Poliklinik Lee 康复诊所	15314	50415	159	95	0	28 Jalan Kundang 3, Batu Pahat, 83000	+6074334316
+Poliklinik Lee 康复诊所	17385	42232	159	0	0	28 Jalan Kundang 3, Batu Pahat, 83000	+6074334316
 Popular Bookstore	31397	51785	194	95	1	1.63, First Floor, Batu Pahat Mall, Jln Kluang, 83000	+6074342398
 Pusat Tuisyen Berkat Ilham	13852	54502	287	95	1	13A, Jalan Timah Sari, Batu Pahat, 83000	+60147216881
 Restaurant 188	63431	54145	2	95	1	23, Jalan Muatira 1, Sri Gading, 83300	+60127048668
@@ -784,7 +784,7 @@ BP Ocean Restaurant Sdn Bhd	3873	57931	11	92	1	83 Jalan Shahbandar, Batu Pahat, 
 Baby House Sdn.bhd- Baby Shop	7053	62496	386	92	0	4 Jalan Rahmat, Batu Pahat, 83000	+6074352360
 Baryani Sena Corner , Batu Pahat	6826	53900	2	92	1	Jalan Seraya, Batu Pahat, 83000	+60167405560
 BateriHub Batu Pahat Johor	14848	48239	87	92	1	81, Jalan Jelawat, Batu Pahat, 83000	+60327792002
-Bethany Rehabilitation Centre 伯大尼福音改造康复中心	28433	50744	98	92	1	5 Jalan Suria, Batu Pahat, 83000	+6074377996
+Bethany Rehabilitation Centre 伯大尼福音改造康复中心	28433	50744	98	92	0	5 Jalan Suria, Batu Pahat, 83000	+6074377996
 Cleanpro Express	5028	57113	100	92	1	143, Jalan Rugayah, Batu Pahat, 83000	+60327700100
 D'Garden Business Park	9636	48683	72	92	1	26, Jln Desa Botani 1, Batu Pahat, 83000	+60127170197
 D-kids Preschool Taman Suria Permai	28109	50394	106	92	1	Permai, 13, Jalan Suria Permai 1, Taman Suria, Batu Pahat, 83000	+601162413147
@@ -797,7 +797,7 @@ GPro Auto Care	10331	63212	87	92	1	1&3, lorong 1, Jln Zabedah, Batu Pahat, 83000
 Grand World Mart	3823	59926	31	92	1	47, Jalan Shahbandar, Batu Pahat, 83000	+60162031579
 HINO 3S Batu pahat-Bryan	6200	61047	246	92	1	2 Jalan Mohd Akil, Batu Pahat, 83000	+60167590609
 Han Cook BBQ Batu Pahat	9511	48940	186	92	0	Sushi Mentai Taman Desa Botani, Batu Pahat, 1 Jalan Desa, 83000	+60167100901
-Han Cook BBQ Batu Pahat	12794	54596	186	92	1	Sushi Mentai Taman Desa Botani, Batu Pahat, 1 Jalan Desa, 83000	+60167100901
+Han Cook BBQ Batu Pahat	12794	54596	186	0	0	Sushi Mentai Taman Desa Botani, Batu Pahat, 1 Jalan Desa, 83000	+60167100901
 Hong Joo Fruits Trading	18773	47354	13	92	1	77, Jalan Setia Jaya Utama, Batu Pahat, 83000	+60167821889
 Hotel City 88	13374	54073	1	92	1	1, Jalan Timah Hitam, Batu Pahat, 83000	+6074351212
 Hotel Novo Park	11263	60063	1	92	1	No. 7, Jalan Zabedah, Batu Pahat, 83000	+6074328787
@@ -867,8 +867,8 @@ Xin Hong Garment Industries	3595	52107	434	92	1	39, 41 & 43, Jalan Dedali, Batu 
 南源	3834	61667	135	92	1	142 Jalan Rahmat, Batu Pahat, 83000	+6074310399
 娘家精緻月子中心 l Cozzi Confinement Center	28114	48697	511	92	0	No.3 Jalan Satu, Parit Besar, Batu Pahat, 83000	+60127566705
 富贵香茶楼	6343	60344	242	92	0	Jalan Mohd Akil, Batu Pahat	
-尖沙咀茶餐室	14910	47917	121	92	1	86 Jalan Jelawat, Batu Pahat, 83000	+60175005128
-尖沙咀茶餐室	20599	49775	121	92	1	86 Jalan Jelawat, Batu Pahat, 83000	+60175005128
+尖沙咀茶餐室	14910	47917	121	92	0	86 Jalan Jelawat, Batu Pahat, 83000	+60175005128
+尖沙咀茶餐室	20599	49775	121	0	0	86 Jalan Jelawat, Batu Pahat, 83000	+60175005128
 水记炖品	7435	60292	11	92	0	70 Jalan Abu Bakar 83000 Batu Pahat Johor	+6074329351
 汕源经典面食	17624	49219	11	92	1	1 Jalan Setia Jaya Utama, Batu Pahat, 83000	
 玉龙宫	6001	59185	257	92	1	Jalan Pengkai, Batu Pahat, 83000	
@@ -887,7 +887,7 @@ BP Aquarium	8533	54803	62	91	1	1-6, Jalan Rhu, Taman Makmur 83000 Batu Pahat, Jo
 BS Auto Car Accessories	24183	16115	105	91	0	15, Jalan Timun taman anggerik, Batu Pahat, 83010	+60103783513
 Baryani Sedulang Benteng	2019	55183	2	91	1	M9 BARYANI SEDULANG ORIGINAL, Medan selera, Batu Pahat, 83000	+60142708626
 Baybee	32148	51433	386	91	1	Bee Choo Origin Taman Desa Botani, 2 Jalan Desa, Batu Pahat, 83000	+601156697060
-Bethany Rehabilitation Centre 伯大尼福音改造康复中心	37871	48062	98	91	1	5 Jalan Suria, Batu Pahat, 83000	+6074377996
+Bethany Rehabilitation Centre 伯大尼福音改造康复中心	37871	48062	98	0	0	5 Jalan Suria, Batu Pahat, 83000	+6074377996
 Big Apple Batu Pahat	16776	46898	106	91	1	No18, Jalan Maju 7, Batu Pahat, 83000	+601126621775
 Bijas Mediserve	6758	61238	181	91	1	118, Jalan Sultanah, Batu Pahat, 83000	+60108800008
 Bright 24	22755	49614	224	91	1	46A Jalan Flora Utama 8, Batu Pahat, 83000	+60125669100
@@ -1007,7 +1007,7 @@ Huper Optik Batu Pahat	13653	51881	274	90	1	16, Jalan Jelawat, Batu Pahat, 83000
 Hwa Tai Wholesale	22340	15824	360	90	1	Kawasan Perindustrian, 12, Jalan Jorak, Batu Pahat, 83010	+6074151688
 I Cafe	6878	56852	28	90	1	29, Jalan Penjaja 3, Batu Pahat, 83000	+601112342588
 Institut Memandu Batu Pahat	35065	33356	50	90	1	T/L 66 Jalan Parit Besar, Batu Pahat, 83000	+6074352975
-Institut Pendidikan Guru Kampus Tun Hussein Onn	49515	46537	56	90	1	KM 7.75, Jalan Kluang, Batu Pahat, Sri Gading, 83009	+6074323271
+Institut Pendidikan Guru Kampus Tun Hussein Onn	49515	46537	56	0	0	KM 7.75, Jalan Kluang, Batu Pahat, Sri Gading, 83009	+6074323271
 Ismail Accutherapy Centre	51177	42641	391	90	1	Lrg 3, Kampung Parit Hj Khamis, Batu 4 1, 1, Jln Kluang, Batu Pahat, 83000	+60197572654
 Iwanlan Windscreen Specialist Centre	17698	60817	392	90	1	136 Jalan Kluang, Batu Pahat, 83000	+60134185125
 Kah Hwa Ind Sdn Bhd	21111	14937	372	90	1	26 Jalan Kapal, Batu Pahat, 83000	+6074151992
@@ -1061,7 +1061,7 @@ hwa kee coffee	11332	56517	44	90	1	LG-17,The Summit Mall,Johor, Batu Pahat, 8300
 回味小馆 momtaste	23688	50899	184	90	1	80 Jalan Rotan Batu, Batu Pahat, 83000	+601110919927
 峇株吧辖文艺学会	8408	62980	98	90	1	32, (Lot 3, Chinese Chamber, Jln Rahmat, Batu Pahat, 83000	+60197266502
 布店街鱼丸面	4954	61536	399	90	1	Batu Pahat, 83000	+601156573544
-早膳好	8680	54334	121	90	1	Kompleks Perniagaan Taman Makmur, Jalan Rhu, Taman Makmur, Batu Pahat, 83000	
+早膳好	8680	54334	121	90	0	Kompleks Perniagaan Taman Makmur, Jalan Rhu, Taman Makmur, Batu Pahat, 83000	
 旺香	15798	49029	242	90	1	4 Jalan Kundang, Batu Pahat, 83000	
 歡樂健康營養屋 Healthy & Joyful Nutrition Home	15496	49812	243	90	1	1a Jalan Kundang 4, Batu Pahat, 83000	+60167305453
 沙巴客家美食馆 Jenny Lim	25588	11658	2	90	1	1 Lorong 6, Batu Pahat, 83000	+60122138101
@@ -1156,14 +1156,14 @@ Warung Santai D'Laman Parit Gantong	164	44519	2	89	1	Jalan Kampung Parit Gantong
 Windsor Tea Room	10979	48529	242	89	1	5 Jalan Desa Botani 8, Batu Pahat, 83000	+60139285226
 Wisma Sejarah, Bt Pahat, Johor.	11201	64393	133	89	1	Jalan Pejabat, Batu Pahat, 83000	
 YAN Murtabak	9995	58885	147	89	1	54 Jalan Omar, Batu Pahat, 83000	+60177219166
-taman peri	51922	47857	5	89	1	taman peri, Batu Pahat, 83000	
-taman peri	54675	47015	5	89	1	taman peri, Batu Pahat, 83000	
+taman peri	51922	47857	5	89	0	taman peri, Batu Pahat, 83000	
+taman peri	54675	47015	5	0	0	taman peri, Batu Pahat, 83000	
 古亭寺孝子爷	10182	59513	257	89	1	45-6 Jalan Syed Abdullah, Batu Pahat, 83000	
 吉和参茸药行 Kedai Ubat Kit Foh	5722	59123	135	89	1	41, Jalan Jenang, 83000 Batu Pahat,Johor.	+6074323259
 峇株巴辖潮州会馆	5318	59750	98	89	1	40a Jalan Soga, Batu Pahat, 83000	+6074341345
-張记新加坡海南鸡饭	8550	61907	152	89	1	24 Jalan Sultanah, Batu Pahat, 83000	+60165523322
+張记新加坡海南鸡饭	8550	61907	152	89	0	24 Jalan Sultanah, Batu Pahat, 83000	+60165523322
 敦姑博特拉国中 Smktp	25121	11524	50	89	1	KM.12, Jalan Besar, Tongkang Pechah, 83010 Batu Pahat, Johor.	+6074151030
-早膳好	15422	53429	121	89	1	Kompleks Perniagaan Taman Makmur, Jalan Rhu, Taman Makmur, Batu Pahat, 83000	
+早膳好	15422	53429	121	0	0	Kompleks Perniagaan Taman Makmur, Jalan Rhu, Taman Makmur, Batu Pahat, 83000	
 旺客石锅 小火锅 batu pahat	22903	51018	2	89	1	10 Jalan Flora Utama 4, Batu Pahat, 83000	+6074319979
 旺得富食品企业 Wonderful Good Taste Enterprise	19302	54340	360	89	1	12 Jalan Flora 5, Batu Pahat, 83000	+60127035009
 有米酸奶 Yomie's Rice X Yogurt - Batu Pahat	18756	54654	659	89	1	33 Jalan Flora 7, Batu Pahat, 83000	+60163484713
@@ -1207,7 +1207,7 @@ Honor Experience Store & Service Centre	21008	49898	53	88	1	12, Jalan Persiaran 
 Hup Lee Sportstation	10501	62054	243	88	1	Jln Zabedah, Batu Pahat, 83000	+60127806723
 IMA - Johor Taman Makmur	12492	55587	50	88	1	15a Jalan Mengkudu, Batu Pahat, 83000	+60127672593
 Jupiter Nail Studio	21179	48908	214	88	1	51, Jalan Flora Utama 3, Batu Pahat, 83000	+6074335310
-KFC	9727	53655	152	88	0	No. G05, Ground Floor, Batu Pahat Mall, 83000	+6074313789
+KFC	9727	53655	152	0	0	No. G05, Ground Floor, Batu Pahat Mall, 83000	+6074313789
 KT Office Equipment Sdn Bhd	20087	37219	402	88	1	Lot 16328, Km 5, Jln Parit Bilal, Batu Pahat, 83050	+6074336010
 Kampung Merdeka	30498	48949	64	88	0	Batu Pahat	
 Kedai Emas Bangkok Indon Suasa	199	56186	228	88	1	Batu Pahat, 83000	+60187611429
@@ -1279,8 +1279,8 @@ thesanren	5233	61969	424	88	1	111, Jln Rahmat, Batu Pahat, 83000	+60127411268
 聚香庭 中国菜 Ju Xiang Ting	23119	51444	2	88	1	13 Jalan Flora Utama 4, Batu Pahat, 83000	+60176538993
 365 Sunny Days LAUNDRY	18767	9996	100	87	1	10,JALAN PUTERA INDAH 1/3B BANDAR PUTERA INDAH, TONGKANG PECHAH, Batu Pahat, 83010	
 Ali Asam Pedas	3743	56556	16	87	1	4A, Jalan Syahbandar, Batu Pahat, 83000	
-Aroy Thai chicken rice Restaurant-My Tomyam	26953	52445	3	87	1	47 Jalan Flora 8, Batu Pahat, 83000	+601112934217
-Aroy Thai chicken rice Restaurant-My Tomyam	18443	54363	3	87	1	47 Jalan Flora 8, Batu Pahat, 83000	+601112934217
+Aroy Thai chicken rice Restaurant-My Tomyam	26953	52445	3	87	0	47 Jalan Flora 8, Batu Pahat, 83000	+601112934217
+Aroy Thai chicken rice Restaurant-My Tomyam	18443	54363	3	0	0	47 Jalan Flora 8, Batu Pahat, 83000	+601112934217
 Artistic Professional Dance Studio	20565	10346	443	87	1	10a, Jalan Putera Indah 1/7B, Batu Pahat, 83010	+60168680948
 As Sadiq Gadget Sdn Bhd	5899	60108	53	87	1	198b, Jalan Abu Bakar, Batu Pahat, 83000	+60187679091
 Asam Pedas Kampung Kak Sue	3993	56020	16	87	1	2 Jalan Shahbandar, Batu Pahat, 83000	+60197249775
@@ -1315,7 +1315,7 @@ Joycelyn Beauty	11110	56540	224	87	1	S104 , 2nd Floor, The Summit, 88, Jalan Bak
 K.U.B.P. Trading Sdn Bhd	4073	59951	281	87	1	59-5, Jalan Abu Bakar, Batu Pahat, 83000	+60127128688
 KPH Lifestyle Galleria	20588	36360	6	87	0	698, BLOCK A, LOT 3339, Jalan Parit Bilal JOHOR, Batu Pahat, 83000	+60167132434
 Kedai Kopi Bee Chin 美珍茶室	7207	61384	10	87	1	45-1, Jalan Sultanah, Batu Pahat, 83000	+601157638697
-L.K Makanan Kampung 家乡小食店	11093	56602	10	87	1	The Summit, 88 Jalan Bakau Condong, Batu Pahat, 83000	
+L.K Makanan Kampung 家乡小食店	11093	56602	10	87	0	The Summit, 88 Jalan Bakau Condong, Batu Pahat, 83000	
 Lim Auto Enterprise	11292	59275	61	87	1	lot 1483, Jln Zabedah, Batu Pahat, 83000	+60197286418
 Lionmas	5051	49822	86	87	1	Jalan rugayah, Batu Pahat, 83000	
 Long Bang Mini Market	18198	47440	135	87	1	No. 74, 76, Jln Maju, Timur, Batu Pahat, 83000	+6074394281
@@ -1327,7 +1327,7 @@ Multi Challenge Sdn Bhd	21060	37483	244	87	1	Lot 3342, Jalan Parit Bilal, 83000 
 New Sunlite Electrical Sdn Bhd	14552	49181	354	87	1	62, Jalan Jelawat, Batu Pahat, 83000	+60127723051
 Ng Hup Steel Trading Sdn. Bhd.	20696	34204	654	87	1	5 Jalan Bilal, Batu Pahat, 83000	+6074347713
 Ninso	3766	60818	135	87	0	35, Jalan Sultanah, Batu Pahat, 83000	+60168301798
-OverHype	10820	56274	289	87	1	The Summit Batu Pahat, 88 Jalan Bakau Condong, 83000	+60187873153
+OverHype	10820	56274	289	87	0	The Summit Batu Pahat, 88 Jalan Bakau Condong, 83000	+60187873153
 Overhype Batu Pahat	10643	56332	543	87	1	Batu Pahat, 83000	+60127381015
 Perkeso Batu Pahat - Sksps	18710	49903	133	87	1	17 Jalan Setia Jaya, Batu Pahat, 83000	+6074323575
 Perniagaan Tayar & Bateri Wekee	55870	48491	104	87	1	1 Jalan Sawi 3, Sri Gading, 83000	+6074557728
@@ -1389,8 +1389,8 @@ Herbaline	22061	50933	135	86	1	Jalan Flora Utama 4, Batu Pahat, 83000	+601671068
 Icon Mart Bp - Taman Budaya	29701	51945	135	86	1	14, Jalan Budaya, Batu Pahat, 83000	+60107851319
 Inmay Hair Studio	18135	47692	111	86	1	No. 62, Jalan Maju Timur, Taman Maju, Johor, Batu Pahat, 83000	+6074384113
 Jo Image Beauty Academy	22772	49852	224	86	1	58, Jalan Flora Utama 8, Batu Pahat, 83000	+601111963532
-KOTO 口豆 Concept Bar & Bistro	17840	48954	5	86	1	11 Jalan Setia Jaya Utama, Batu Pahat, 83000	+60107818008
-KOTO 口豆 Concept Bar & Bistro	6843	55303	5	86	1	11 Jalan Setia Jaya Utama, Batu Pahat, 83000	+60107818008
+KOTO 口豆 Concept Bar & Bistro	17840	48954	5	86	0	11 Jalan Setia Jaya Utama, Batu Pahat, 83000	+60107818008
+KOTO 口豆 Concept Bar & Bistro	6843	55303	5	0	0	11 Jalan Setia Jaya Utama, Batu Pahat, 83000	+60107818008
 KS Wedding	14489	54643	424	86	1	23A, Jalan Timah Sari, Kampung Kenangan Dato Onn, Batu Pahat, 83000	+60189886463
 Kedai Dewa Dobi	23432	50386	45	86	1	104 Jalan Rotan Batu, Batu Pahat, 83000	+60165010070
 Kelab Rakan Muda Batu Pahat	10325	64585	232	86	1	KELAB RAKAN MUDA BATU PAHAT (PPBM 0179/08)\nD/A PUSAT PEMBANGUNAN BELIA\n(JOYDEC) DAERAH BATU PAHAT,\nJKR 458, JALAN KELAB, 83000	
@@ -1445,7 +1445,7 @@ Zieanna Carwash	21373	31551	274	86	1	TL 111 PARIT BILAL BUKIT PASIR, Batu Pahat	
 海洋私房菜	3948	57936	11	86	1	Batu Pahat, 83000	+60137231234
 福財一站式殯儀服務 Hock Chai Coffin Maker	3663	57300	483	86	1	189, Jalan Shahbandar, Batu Pahat, 83000	+60177658989
 紫竹林观音菩萨莲花池	22550	54422	146	86	1	28 Jalan Bintang, Batu Pahat, 83000	+60127002552
-群英社体育教育机构 QYS Martial Art & Fitness Centre	22676	51413	277	86	1	2a Jalan Setia Jaya, Batu Pahat, 83000	+60167735166
+群英社体育教育机构 QYS Martial Art & Fitness Centre	22676	51413	277	86	0	2a Jalan Setia Jaya, Batu Pahat, 83000	+60167735166
 菻茶	20838	49603	58	86	1	24 Jalan Flora Utama 3, Batu Pahat, 83000	
 龍龍火锅	19012	46794	2	86	1	113, Jalan Setia Jaya Utama, Batu Pahat, 83000	+60167099382
 Affin Bank Berhad	14745	53707	178	85	1	No. 3, Jalan Merah, Batu Pahat, 83000	+6074332708
@@ -1513,8 +1513,8 @@ Suppliermalaysia	10387	62633	320	85	1	68(tkt-1), Jalan Zabedah, Batu Pahat, 8300
 Suria Homes (Big House Batu Pahat Johor)	27670	50414	17	85	1	1, Jalan Suria 2, Batu Pahat, 83000	+60127849906
 TG SNACK	3981	56133	360	85	1	2 Jalan Shahbandar, Batu Pahat, 83000	+6074347939
 Taman Mutiara ,Jalan Kluang	63317	52936	27	85	1	Tmn mutiara, Sri Gading, 83300	
-Taman Putera Indah	11901	11045	27	85	1	Jalan Parit Jalil, Batu Pahat, 83000	
-Taman Putera Indah	14842	8534	27	85	0	Jalan Parit Jalil, Batu Pahat, 83000	
+Taman Putera Indah	11901	11045	27	85	0	Jalan Parit Jalil, Batu Pahat, 83000	
+Taman Putera Indah	14842	8534	27	0	0	Jalan Parit Jalil, Batu Pahat, 83000	
 Ten Toes Preschool	21088	42724	106	85	1	28, Jalan Bendahara 2, Batu Pahat, 83000	+60107629415
 Triple Six ZV Sdn.Bhd	22203	48588	53	85	1	https://maps.app.goo.gl/D9bEKE8ttQi9dMuh7, Batu Pahat, 83000	+60177670633
 UOB ATM	11030	60793	178	85	1	Ground Floor, Wisma Sing Long, 9, Jalan Zabedah, Batu Pahat, 83000	+6072881121
@@ -1555,7 +1555,7 @@ Chee Heng Worksop	36306	50121	853	84	1	Lot 2569, Bt. 3, Jln Kluang, Batu Pahat, 
 Chelsea Flower Shop	25429	52266	73	84	1	26a Jalan Rotan Getah, Batu Pahat, 83000	+60122172346
 Chelsea and Co	25770	52048	73	84	1	26, Jalan Rotan Utama, Batu Pahat, 83000	+60172752229
 Cosplus Accessories	11809	56251	87	84	1	No. 120, Jalan Chengal, Batu Pahat, 83000	+60127095932
-DND Garage MotorSport	9648	64811	417	84	1	J17 JalanAmpuan,Batu Pahat, 83000	+60107909666
+DND Garage MotorSport	9648	64811	417	84	0	J17 JalanAmpuan,Batu Pahat, 83000	+60107909666
 Dr TK Chow ENT Specialist Batu Pahat Johor 柔佛峇株巴辖耳鼻喉专科 - 周德杰医生	23165	53691	188	84	1	Clinic 3.02, OPD D, Pantai Hospital, 9s, Jln Bintang 1, Batu Pahat, 83000	+601154021258
 Elrah Exclusive	22140	50679	475	84	1	43, Jalan Flora Utama 4, Batu Pahat, 83000	+60183842562
 G Connection Point Sdn.Bhd	31823	51496	53	84	1	15 Jalan Kluang, Batu Pahat, 83000	+60167722909
@@ -1634,7 +1634,7 @@ Hj Den Kopitiam	22601	52125	11	83	1	12 Jalan Terai, Batu Pahat, 83000	+601877717
 J&T Express Batu Pahat(Jhr 7496)	6456	61261	6	83	0	2, Jalan Sultanah, Batu Pahat, 83000	+601127179069
 J&T Express Tongkang Pechah	24274	15762	244	83	1	8 Jalan Timun, Batu Pahat, 83000	+601113134212
 JING · 净	23193	51249	188	83	1	3, Jalan Flora Utama 7, Batu Pahat, 83000	+60125083876
-K.M. LIM MOTOR - Honda 4s Batu Pahat	9693	61405	61	83	1	Lot 3323, Jalan Parit Bilal, Batu Pahat	+6074327890
+K.M. LIM MOTOR - Honda 4s Batu Pahat	9693	61405	61	0	0	Lot 3323, Jalan Parit Bilal, Batu Pahat	+6074327890
 Kampung Merdeka, Batu Pahat	14409	59372	64	83	0	36a Jalan Dato Wan Idris, Batu Pahat, 83000	
 Kedai Makan Pokok Sena	6610	54917	44	83	0	Taman, Batu Pahat	
 Kg.benteng Kiri Peserai, Batu Pahat,johor	1387	64548	80	83	0	Jalan Kampong Muhibah, Batu Pahat	
@@ -1678,7 +1678,7 @@ Wee Skylift Service	36943	46784	24	83	1	Batu Pahat	+601002401240
 英记海南芽菜鸡饭	47200	47459	2	83	1	2, Jalan Megah 1, Batu Pahat, 83000	+60132733181
 阳光诊所	18301	48127	188	83	1	Batu Pahat	+6074341191
 阿嬤小厨	23358	41747	2	83	1	7 Jalan Puteri Jaya 1, Batu Pahat, 83000	+60122937277
-食悦早午餐 SY Coffee & Brunch	15297	42292	121	83	1	20 Jalan Menara 3, Batu Pahat, 83000	+60166681383
+食悦早午餐 SY Coffee & Brunch	15297	42292	121	83	0	20 Jalan Menara 3, Batu Pahat, 83000	+60166681383
 2000 Complex	5069	62063	249	82	0	Batu Pahat	+60127282000
 88宝石面粉糕	6690	57061	121	82	0	48 Jalan Penjaja 3, Batu Pahat, 83000	
 933 KTV	14694	50644	138	82	1	Jalan Kundang 1, Batu Pahat, 83000	+6074325933
@@ -1757,7 +1757,7 @@ Zazmie Workshop	15690	10100	150	82	1	lot 355 15, 6A, jalan putera indah, Batu Pa
 进步花园综合礼堂	19706	43958	387	82	0	Taman Maju, Batu Pahat, 83000	
 酸小七Batu Pahat (Sour Little 7)	15024	51473	2	82	1	30, Jl. Kuning, Batu Pahat, 83000	+60199623696
 金元寶神料商	22721	48944	817	82	1	170, Jalan Rotan Batu, Batu Pahat, 83000	+60176144461
-食悦早午餐 SY Coffee & Brunch	33922	51185	121	82	1	20 Jalan Menara 3, Batu Pahat, 83000	+60166681383
+食悦早午餐 SY Coffee & Brunch	33922	51185	121	0	0	20 Jalan Menara 3, Batu Pahat, 83000	+60166681383
 Abdul Rahman & Associates	14922	49522	342	81	1	1B, Jalan Kundang, Batu Pahat, 83000	+6074312217
 Acong Moto Sport	21441	24711	91	81	1	Parit Bilal Bindu Tongkang Pecah, Batu Pahat, 83000	+60177969743
 Aisyah	21384	49205	2	81	1	23a Jalan Persiaran Flora Utama, Batu Pahat, 83000	+60183504879
@@ -1834,8 +1834,8 @@ zainas	25400	33011	224	0	0	21 Lorong Berlian 1, Kuah, 07000	+60124772070
 彼岸社区图书馆	15064	51228	137	81	0	31B, Jl. Kuning, Batu Pahat, 83000	
 汆悦麻辣烫Batupahat	22698	49835	2	81	1	43 Jalan Flora Utama 8, Batu Pahat, 83000	+60177180035
 满发糕饼店	7605	60577	45	81	1	180 Jalan Abu Bakar, Batu Pahat, 83000	+60166638755
-群英社体育教育机构 QYS Martial Art & Fitness Centre	19541	50297	277	81	0	2a Jalan Setia Jaya, Batu Pahat, 83000	+60167735166
-进步花园综合礼堂	16287	48402	387	81	0	Taman Maju, Batu Pahat, 83000	
+群英社体育教育机构 QYS Martial Art & Fitness Centre	19541	50297	277	0	0	2a Jalan Setia Jaya, Batu Pahat, 83000	+60167735166
+进步花园综合礼堂	16287	48402	387	0	0	Taman Maju, Batu Pahat, 83000	
 金芳麻坡乌达	5779	62688	44	81	1	Jalan Fatimah, Batu Pahat	+60106626639
 Ang Trading & Motor Credit Sdn Bhd (Batu Pahat)	6109	62868	61	80	1	No. 9, Jalan Mohd. Salleh 83000 Batu Pahat, Johor., Malaisie	
 Angkatan Pertahanan Awam Daerah Batu Pahat	20770	57951	133	80	1	Batu Pahat	+6074339508
@@ -1863,13 +1863,13 @@ Kampung Bindu	25889	22144	77	80	1	Batu Pahat	+60127063378
 Kantin Sudut Proton Kak Izan	17698	48474	44	80	1	Taman Maju, Batu Pahat, 83000	+60166563850
 Kedai Bunian	15041	53676	434	80	0	18 Jalan Kelabu, Batu Pahat, 83000	
 Kedai Makan Kwang Ah	3527	61675	2	80	0	Jalan Shahbandar, Batu Pahat, 83000	
-L.K Makanan Kampung 家乡小食店	17607	51555	10	80	0	The Summit, 88 Jalan Bakau Condong, Batu Pahat, 83000	
+L.K Makanan Kampung 家乡小食店	17607	51555	10	0	0	The Summit, 88 Jalan Bakau Condong, Batu Pahat, 83000	
 Lavender Garden 薰衣草园花坊	10785	54173	73	80	1	42 Jalan Leban, Batu Pahat, 83000	+60167130900
 Lian Hoe Ocean Convention Centre	6315	60027	2	80	1	Malaysia, Johor, Batu Pahat, 4-01,4th Floor,Lian Hoe Plaza,Jalan Abu Bakar,邮政编码, 83000	+6074386888
 Lufico Beauty Studio	24479	51749	224	80	1	No10, Jalan Rotan Girang, Batu Pahat, 83000	+6074480093
 MM Supreme Sdn Bhd (Batu Pahat)	6610	63062	150	80	0	No. 9, Jalan Mohd Salleh, 83000 Batu Pahat, Johor	
-Masjaya Property	15655	49315	243	80	1	Suite 9-7, Co-me Up, BP Avenue, No. 8, Jalan Abdul Rahman, Bandar Penggaram, Batu Pahat, 83000	+60136879796
-Masjaya Property	6166	60656	243	80	1	Suite 9-7, Co-me Up, BP Avenue, No. 8, Jalan Abdul Rahman, Bandar Penggaram, Batu Pahat, 83000	+60136879796
+Masjaya Property	15655	49315	243	80	0	Suite 9-7, Co-me Up, BP Avenue, No. 8, Jalan Abdul Rahman, Bandar Penggaram, Batu Pahat, 83000	+60136879796
+Masjaya Property	6166	60656	243	0	0	Suite 9-7, Co-me Up, BP Avenue, No. 8, Jalan Abdul Rahman, Bandar Penggaram, Batu Pahat, 83000	+60136879796
 Masjid Maktab Batu Pahat	50164	49974	36	80	1	Maktab Perguruan, Batu Pahat, 83000	
 Master Piece Timber Enterprise Sdn Bhd	6752	55265	301	80	1	VERSIS Batu Pahat, 16A & 16B, Jalan Lingkaran Bentara 1, 83000	+60197553293
 McCafé	20354	50657	10	80	0	Lot PTD 48029, Taman Flora Utama, Jalan Tan Swee Hoe, 83000, Batu Pahat, Johor, Malaysia	
@@ -1893,7 +1893,7 @@ Standard Chartered	9079	62428	328	80	0	8, BP Avenue, Jalan Abdul Rahman, Bandar 
 Surau Taman Mutiara Gading	34895	51396	36	80	0	Batu Pahat	
 Sutera Homestay Batu Pahat	23460	60153	70	80	1	2, Jln Soga Sutera 10, Batu Pahat, 83000	+60167047326
 Taman Batu Pahat	8083	53729	64	80	0	Jalan Resak, Batu Pahat	
-Taman Harmoni	28643	8912	27	80	0	Tongkang Pechah, 20 Jalan Petola, Batu Pahat, 83000	
+Taman Harmoni	28643	8912	27	0	0	Tongkang Pechah, 20 Jalan Petola, Batu Pahat, 83000	
 Taman Linau	23079	12043	27	80	0	Taman Linau Tongkang Pecah, Batu Pahat, 83010	
 Taman Puteri Jaya 2	25850	37563	64	80	0	Batu Pahat	
 Taman Tanah Merah, Batu Pahat, Johor	19615	61915	64	80	0	Batu Pahat	
@@ -1921,8 +1921,8 @@ Bal Studio 一心瑜伽 普拉提	22886	50334	411	79	1	2b, Jln Flora Utama 5, Ba
 Baroqah Frozen Food	13499	54416	55	79	1	7, Jalan Timah Sari, Batu Pahat, 83000	+60175476775
 Beauty Sport Souvenir	11451	62751	191	79	1	49-5, Jalan Pegawai, Batu Pahat, 83000	+601115058298
 Big Home Furnishing	20560	49063	86	79	1	18&19, Jalan Flora Utama 2, Batu Pahat, 83000	+60177119211
-Camy Fruits Trading	16435	49840	13	79	1	4 Jalan Kundang 10, Batu Pahat, 83000	+60177711689
-Camy Fruits Trading	20417	46765	13	79	1	4 Jalan Kundang 10, Batu Pahat, 83000	+60177711689
+Camy Fruits Trading	16435	49840	13	79	0	4 Jalan Kundang 10, Batu Pahat, 83000	+60177711689
+Camy Fruits Trading	20417	46765	13	0	0	4 Jalan Kundang 10, Batu Pahat, 83000	+60177711689
 Caring Complex MPKSM Envelope Workshop	47917	47219	98	79	1	4, Jln Kluang, Batu Pahat, 83000	+601111286527
 Cdk Snow Wash	10182	60995	127	79	1	51 Jalan Omar, Batu Pahat, 83000	+601127514072
 Chu Studio	12202	52089	96	79	1	33, Jalan Tenggiri, Batu Pahat, 83000	+601126150833
@@ -1977,7 +1977,7 @@ Witchery Ider	5450	58479	28	79	1	113, Jalan Pengkai, Batu Pahat, 83000	+60743493
 琪亿犬舍	21276	48797	273	79	1	16, Jln Flora Utama 5, Batu Pahat, 83000	+60177803450
 車站炸雞排	9727	57213	152	79	0	Jalan omar Bus stand, Batu Pahat, 83000	+601111911518
 魚烤魚香	22806	50151	2	79	0	7 Jalan Flora 7, Batu Pahat, 83000	
-AADK Daerah Batu Pahat	16054	57007	133	78	1	Jalan Bakau Chondong, Batu Pahat, 83000	+6074325316
+AADK Daerah Batu Pahat	16054	57007	133	78	0	Jalan Bakau Chondong, Batu Pahat, 83000	+6074325316
 AM PM Pharmacy	13175	49558	181	78	1	11, Jalan Seluang, Batu Pahat, 83000	+601110673286
 ASNB	15957	48154	178	78	1	9 Jalan Maju, Batu Pahat, 83000	+60743317000401
 Al Mizan Agency	15018	49833	102	78	1	4a Jalan Kundang 3A, Batu Pahat, 83000	+60197553447
@@ -2253,8 +2253,8 @@ Siam Oriental @ Batu Pahat	11577	58676	23	77	0	44, Ground Floor, Jalan Zabedah, 
 Sin Chin Hup Motor Trading Sdn.Bhd	14717	54199	134	77	0	5,Jalan Toman, Taman Bintang, Batu Pahat, 83500	+60127521053
 Sinheng Cushion Centre	9050	55453	274	77	1	73, Jalan Cengal, Batu Pahat, 83000	+60127833099
 Sk Pendidikan Khas	21640	62862	63	77	0	Jalan Soga, Kampung Pegawai, 83000 Batu Pahat, Johor	
-Sky Villa Homestay	29741	47693	70	77	1	15 Jalan Dato' Jalal, Batu Pahat, 83000	+601120885121
-Sky Villa Homestay	37170	32846	70	77	1	15 Jalan Dato' Jalal, Batu Pahat, 83000	+601120885121
+Sky Villa Homestay	29741	47693	70	77	0	15 Jalan Dato' Jalal, Batu Pahat, 83000	+601120885121
+Sky Villa Homestay	37170	32846	70	0	0	15 Jalan Dato' Jalal, Batu Pahat, 83000	+601120885121
 Soon Huat Bak Kut Teh	16793	48135	11	77	0	Jalan Maju 1, Batu Pahat, 83000	
 Sports Toto	8624	62962	559	77	0	Jln Rahmat, Batu Pahat, 83000	
 Suka Coffee	9170	62675	28	77	0	Jalan Abdul Rahman, Batu Pahat, 83000	
@@ -2365,8 +2365,8 @@ Khabari Auto Sdn. Bhd.	17334	49482	61	76	1	31, Jalan Kundang 13, Batu Pahat, 830
 Kheon Hing Goldsmith 群興金莊	4699	62730	228	76	1	30, Jalan Penggaram, Batu Pahat, 83000	+6074322268
 Koperasi Penternak Muslim Batu Pahat Berhad - KOPEN	22317	50933	454	76	1	96 Jalan Flora Utama 3, Batu Pahat, 83000	+60178310490
 Laptop Repair Specialist	18369	47265	380	76	1	82 Jalan Maju Timur, Batu Pahat, 83000	+60127673478
-Love And Light 色彩.療癒.心生活	13840	49637	605	76	1	4a Jalan Mohd Khalid, Batu Pahat, 83000	+60123827626
-Love And Light 色彩.療癒.心生活	8044	60234	605	76	1	4a Jalan Mohd Khalid, Batu Pahat, 83000	+60123827626
+Love And Light 色彩.療癒.心生活	13840	49637	605	76	0	4a Jalan Mohd Khalid, Batu Pahat, 83000	+60123827626
+Love And Light 色彩.療癒.心生活	8044	60234	605	0	0	4a Jalan Mohd Khalid, Batu Pahat, 83000	+60123827626
 Mamasab hub bukit pasir	25474	35070	68	76	1	3 Jalan Cemerlang Jaya, Batu Pahat, 83000	+601111950800
 Masjid Dato Bentara Luar Batu Pahat	9522	65250	90	76	0	83000 Batu Pahat, Johor	
 Mearosa Village Event Space	19939	31210	70	76	1	Lot 2143 Jalan Bukit Pasir, Parit Bilal, Batu Pahat, 83000	+60177796732
@@ -2563,7 +2563,7 @@ Liberty Insurance Berh	15746	47139	355	73	0	16 Jalan Maju Barat, Batu Pahat, 830
 Lion Machinery, Batu Pahat	59989	53244	189	73	0	Lorong Shukur, Sri Gading	
 Lonpac Insurance	21896	51781	270	73	1	13, Jalan Flora Utama 1, Batu Pahat, 83000	+6074338169
 Masjid Jamek Nur Hidayah Kg Sg Ayam	40686	45576	90	73	1	8 Lorong Sekolah, Batu Pahat, 83000	
-Mia zyra enterprise	1268	47354	28	73	0	10 Lorong 5, Batu Pahat, 83000	+601115188755
+Mia zyra enterprise	1268	47354	28	0	0	10 Lorong 5, Batu Pahat, 83000	+601115188755
 Millen Outlet at The Summit Batu Pahat	10615	56464	239	73	1	The Summit, 88 Jalan Bakau Condong, Batu Pahat, 83000	+60167765028
 Miracle 30 Factory	17362	48473	96	73	1	1, Jalan Maju 3, Batu Pahat, 83000	+60105667481
 Missliyashop	5011	57160	310	73	1	175 Jalan Rugayah, Batu Pahat, 83000	+60146163402
@@ -2620,7 +2620,7 @@ Carcus Auto	14933	47947	61	72	1	85, Jalan Jelawat, Batu Pahat, 83000	+6012787928
 Ching Trading Stationary	20764	48812	73	72	0	25 Jalan Flora Utama 2, Batu Pahat, 83000	
 Chua Electrical Trading Sdn Bhd 蔡贸易 Batu Pahat Johor	35857	50712	360	72	1	8，JALAN CERIA, TAMAN CERIA, Batu Pahat, 83000	+6074318703
 D'Eatery Kitchen	10103	49519	11	72	1	2, Jalan Desa Botani 2, Batu Pahat, 83000	+60165561595
-GH Jewellery	31146	51659	228	72	1	bp mall, Batu Pahat, 83000	+60177139966
+GH Jewellery	31146	51659	228	0	0	bp mall, Batu Pahat, 83000	+60177139966
 Grand Battery & Auto Parts Sdn Bhd - Batu Pahat	24200	16157	45	72	1	16 Jalan Timun, Batu Pahat, 83000	+60184048588
 Great_Aston Technology	6508	55609	438	72	0	24 Jalan Bentara, Batu Pahat, 83000	+60177436727
 H.A Mewah Sdn Bhd	11434	49715	45	72	1	6 Jalan Emas Jaya 1, Batu Pahat, 83000	+6074153089
@@ -2733,7 +2733,7 @@ Recos Industries Sdn. Bhd.	22596	13723	319	71	1	No 7, Jalan Perahu, Batu Pahat, 
 SJK (C) Tongkang	26993	11461	40	71	0	Tongkang Pecah, Batu Pahat, 83010	+6074151102
 SPD Cafe	5990	61693	28	71	1	34, Jalan Ismail, Batu Pahat, 83000	+60197303930
 Surau Al-Azim,Darul Syifa, Bukit Perdana Batu Pahat	28490	64813	36	71	0	Jalan Perdana 54, Batu Pahat, 83000	
-Surau As Sirot, Kg. Parit Besar	32301	40628	36	71	1	Kg. Parit Besar, Batu Pahat, 83000	+60197000276
+Surau As Sirot, Kg. Parit Besar	32301	40628	36	71	0	Kg. Parit Besar, Batu Pahat, 83000	+60197000276
 Surau Asy Syakirin	29707	37088	36	71	1	Jalan Sri Wangsa Utama, Batu Pahat, 83000	
 Surau Bukit Pasir	15678	41939	36	71	1	Batu Pahat	
 Syarikat Perniagaan Kheng Huat Chan	14654	48808	71	71	1	69, Jalan Jelawat, Batu Pahat, 83000	+6074347127
@@ -2778,7 +2778,7 @@ Familia Kitchen Bp	9727	57213	139	70	0	51 Jalan Omar, Batu Pahat, 83000	+6011119
 Friends Fur Ever	27323	50057	273	70	1	1A, Jalan Suria 1, Batu Pahat, 83000	+60183883283
 GB Academy Batu Pahat	22049	49325	554	70	1	11A, Jalan Flora Utama 4, Batu Pahat, 83000	+6074383391
 Ghost Satay	21583	48943	2	70	1	parit besar taman sri wangsa, Batu Pahat, 83000	+60187870492
-Great_Aston Technology	6172	61842	438	70	1	24 Jalan Bentara, Batu Pahat, 83000	+60177436727
+Great_Aston Technology	6172	61842	438	0	0	24 Jalan Bentara, Batu Pahat, 83000	+60177436727
 Guardian Malaysia	39293	36495	135	70	1	5 Jalan Kluang, Batu Pahat, 83000	+6074327235
 Homestay Casa Rahat, Homestay Rumah Beradu dan Roomstay Kamar Beradu (Kamaradu)	49715	43852	93	70	1	PHS11, No.53, Lorong Haji Dirin, Jalan Parit Haji Salleh, Batu 4 1/2, Jalan Bindu, Batu Pahat, 83300	+60127691325
 J-Coat Nails Bar 捷客吧	20372	55427	224	70	1	35 Jalan Bintang, Batu Pahat, 83000	+60167798273
@@ -2800,7 +2800,7 @@ Nasi Lemak Teriak Sekampung	22175	54027	2	70	1	No 1, Tapak Niaga Pusat Aktiviti 
 Nice Hairstyle Salon	20997	49058	111	70	1	47, Jalan Flora Utama 3, Batu Pahat, 83000	+601139739110
 One Mart Cafe	7327	63168	2	70	0	48a, Jalan Mohd Salleh, Batu Pahat, 83000	
 Parit Haji Sidek, Jln. Kluang, Batu Pahat	36158	48094	64	70	0	parit hj sidek, Batu Pahat	
-Parit Jabong, Batu Pahat, Johor	1382	17583	64	70	0	Kampung Parit Jabung, Batu Pahat, 83010	
+Parit Jabong, Batu Pahat, Johor	1382	17583	64	0	0	Kampung Parit Jabung, Batu Pahat, 83010	
 Pasar Malam Taman Ceria	35452	51127	196	70	1	Taman Ceria, Batu 3, Jln Kluang, Batu Pahat, 83000	
 Power Z Car Accessories and Tinted Shop	7014	63363	87	70	1	Jalan Mohd Salleh, Batu Pahat, 83000	+60146168688
 Pusat Jagaan Warga Tua Hayati Care Centre	21902	53200	314	70	0	8, Jalan Bintang 4, Batu Pahat, 83000	+601170233470
@@ -2884,7 +2884,7 @@ Yes Gadget Batu Pahat	6354	55458	53	69	0	NO 21 & 22, Jalan Lingkaran Bentara 1, 
 柔佛峇株吧辖李沈宗祠	16577	46144	80	69	0	84,jln sin hwa,off jalan bukit pasir,83000 batu pahat, Johor	+60127103973
 華華贪吃街面粉果	6781	57095	11	69	0	48 Jalan Penjaja 3, Batu Pahat, 83000	+60127556050
 蘇老爹 招牌燒鴨	5102	62544	494	69	0	1 Jalan Jenang, Batu Pahat, 83000	+60127363723
-77 Protein Shop - BATU PAHAT	19137	8920	49	68	0	11 Jalan Putera Indah 1/3, Batu Pahat, 83000	+60177519091
+77 Protein Shop - BATU PAHAT	19137	8920	49	0	0	11 Jalan Putera Indah 1/3, Batu Pahat, 83000	+60177519091
 77 Protein Shop - BATU PAHAT	6564	60152	49	68	0	11 Jalan Putera Indah 1/3, Batu Pahat, 83000	+60177519091
 90 Aquarium and Pet Shop	22380	51092	273	68	0	37, Jln Flora Utama 5, Batu Pahat, 83000	+60187789396
 AW Pet Shop Accessories	31197	51784	273	68	0	Batu Pahat Mall, 83000	+60129937528
@@ -3014,7 +3014,7 @@ Mary Song Enterprise	23631	716	135	66	0	Jalan Putera Indah 3/1, Taman Putera Ind
 Mi Polymer Concrete Pipes	58351	55452	72	66	0	Jalan Wawasan, Taman Perindustrian Sri Gading 2, 83300 Seri Gading, Johor, 83000	+6074558393
 Mimirahayu Haniff Heng & Partners	6980	62211	342	66	0	No. 30, Jalan Rahmat, Batu Pahat, 83000	+6074352997
 Mimirahayu Haniff Heng & Partners	8920	62448	342	66	0	No. 30, Jalan Rahmat, Batu Pahat, 83000	+6074352997
-Namianbp	8909	55022	45	66	0	41 Jalan Chengal, Batu Pahat, 83000	+60176637886
+Namianbp	8909	55022	45	0	0	41 Jalan Chengal, Batu Pahat, 83000	+60176637886
 National Registration Department	13738	56730	934	66	0	Tingkat 1, Bangunan Gunasama Persekutuan, Jalan Bakau Condong, Batu Pahat, 83000	+6074341057
 News Beauty	6923	58459	224	66	0	81 Jalan Mohd Akil, Batu Pahat, 83000	+6074387899
 OL Academy Batu Pahat	11281	56177	427	66	0	110, Jalan Cengal, Batu Pahat, 83000	+60182794296
@@ -3025,7 +3025,7 @@ Primal Tree Energetic Supplies Sdn. Bhd. 緣生樹能量用品有限公司	4044	
 Proton Edar Batu Pahat Branch	15365	48005	61	66	0	No 1,Jalan Maju,Taman Maju, Batu Pahat, 83000	+6074334435
 Pusat Tuisyen Fikrah	10621	63608	287	66	0	Second Floor, 47, Jln Rahmat, Batu Pahat, 83000	+60137559299
 Restoran Briyani Dulang BP	5842	60988	2	66	0	51 Jalan Sultanah, Batu Pahat, 83000	+60103750036
-Rumah Kayu 1953	18318	63142	2	66	0	Jalan Peserai Lama, Batu Pahat, 83000	+60163510677
+Rumah Kayu 1953	18318	63142	2	0	0	Jalan Peserai Lama, Batu Pahat, 83000	+60163510677
 SALON Kecantikan Suraya	6479	60115	224	66	0	3 Jalan Abu Bakar, Batu Pahat, 83000	+6074335378
 Scuba Corporation Sdn. Bhd.	13368	60683	239	66	0	no 109, 115, Jalan Dato Wan Idris, Batu Pahat, 83000	+6074343799
 Sekolah Kebangsaan Seri Binjai	25372	12246	63	66	0	Tongkang Pechah, Batu Pahat, 83010	+6074342161
@@ -3102,7 +3102,7 @@ Exklusivwerkz	30145	55332	150	64	0	12 Jalan Padang Tembak, Batu Pahat, 83000	+60
 Flora Utama Branch of Wanneng Learning Center	22778	49962	433	64	0	61A, Jalan Flora Utama 8, Batu Pahat, 83000	+60102982300
 Global BSA	15502	49073	144	64	0	32, Jalan Kundang 2, Batu Pahat, 83000	+60167152304
 HQ Baja Super Bio With NPK	18130	6160	101	64	0	37 Jalan Putera Indah 3/10, Batu Pahat, 83000	+60196965774
-HQ Baja Super Bio With NPK	20593	463	101	64	0	37 Jalan Putera Indah 3/10, Batu Pahat, 83000	+60196965774
+HQ Baja Super Bio With NPK	20593	463	101	0	0	37 Jalan Putera Indah 3/10, Batu Pahat, 83000	+60196965774
 Hardware 100%Bumiputra	57417	49909	430	64	0	39 B block A & B batu 9 jln kluang sri gading, Parit Raja, 83300	+60177909547
 Hayden Tan - Jaecoo Batu Pahat	5455	61144	61	64	0	48 Jalan Jenang, Batu Pahat, 83000	+60182335733
 Hidayah Educare	21032	62472	56	64	0	8 Jalan Selasih, Batu Pahat, 83000	+60102467629
@@ -3231,7 +3231,7 @@ Passage Tours and Travel	16753	57671	8	62	0	Jalan Suasa Kenangan, Jalan Dato Onn
 Pasti Alwafi 2	16577	51308	106	62	0	16, Jalan Murni 2, Batu Pahat, 83000	+601137311142
 Pisgarage autocentre	10660	60110	150	62	0	jalan omar, Batu Pahat, 83000	+60197498069
 Ruibel 瑞贝尔	10660	63218	6	62	0	Jalan Lorong 1, Kampung Pegawai, 83000 Batu Pahat, Johor	+60108899227
-SK Magic Parit Raja	9136	62521	12	62	0	No.77, Jalan Besar Parit Raja, Batu Pahat, 86400, Johor	+60169122737
+SK Magic Parit Raja	9136	62521	12	0	0	No.77, Jalan Besar Parit Raja, Batu Pahat, 86400, Johor	+60169122737
 SK Parit Lapis	2241	48929	50	62	0	No. 1, Jalan Low Piak, Batu Pahat, 83000	+6074327185
 STT Marketing Sdn. Bhd.	3817	54011	410	62	0	No. 23，23A，24, 24A, Jalan Kepayong, Batu Pahat, 83000	+6074317999
 Shi Tian Imaging RL Studio	23318	41834	424	62	0	No.9A, Jalan Puteri Jaya 1, Batu Pahat, 83000	+60186654079
@@ -3290,12 +3290,12 @@ Truly Billion Sdn. Bhd.	55039	49728	239	61	0	13, Jalan Wawasan 19, Sri Gading, 8
 V Creation Team	9642	49648	270	61	0	First Floor, No 1A & 3A, Jln Desa Botani 1, Batu Pahat, 83000	+601110852699
 X Generation Kopitiam and Bistro	6417	62313	276	61	0	100-3, Jln Rahmat, Batu Pahat, 83000	+60127956619
 Yau Garage	19085	9368	105	61	0	20 Jalan Putera Indah 12/3, Batu Pahat, 83000	+60178164287
-Yau Garage	14342	5242	105	61	0	20 Jalan Putera Indah 12/3, Batu Pahat, 83000	+60178164287
+Yau Garage	14342	5242	105	0	0	20 Jalan Putera Indah 12/3, Batu Pahat, 83000	+60178164287
 Zaim Lamb grill	7139	61390	2	61	0	Jalan sultanah off jalan pegawai, Batu Pahat, 83000	+60127738735
 合成峰神料生果店	33251	39856	6	61	0	1 Jalan B/J 6, Batu Pahat, 83000	+60107995755
 大巴力港腳濟公活佛『城隍殿』	35811	33909	6	61	0	Jalan Parit Besar, Batu Pahat, 83000	+60183249699
 天后宫婚姻注册处(峇株巴辖林氏宗祠)	5807	62814	6	61	0	3 Jalan Fatimah, Batu Pahat, 83000	+60177289027
-宏阳幼儿园 Tadika Pelangi Suria Indah	14523	4041	50	61	0	1 Jalan Putera Indah 16/2, Linau, 83010	+601110118423
+宏阳幼儿园 Tadika Pelangi Suria Indah	14523	4041	50	0	0	1 Jalan Putera Indah 16/2, Linau, 83010	+601110118423
 峇株吧轄宏願體育會	15309	48887	98	61	0	33A, Jalan Kundang 2, Batu Pahat, 83000	+6074328095
 峇株吧轄淨宗學會	15724	46684	90	61	0	24 Jalan Maju Barat, Batu Pahat, 83000	+6074328095
 峇株巴辖 同仁医社	5654	59757	30	61	0	24a Jalan Jenang, Batu Pahat, 83000	+601110869699
@@ -3303,7 +3303,7 @@ Zaim Lamb grill	7139	61390	2	61	0	Jalan sultanah off jalan pegawai, Batu Pahat, 
 暹妙泰佛行	20764	48855	90	61	0	26, Jalan Flora Utama 2, Batu Pahat, 83000	+60167129551
 炜锋门锁贸易公司	27631	51274	135	61	0	15 Jalan Keris, Batu Pahat, 83000	+60128378918
 龍寿司 Ryuu Sushi(0186652911)	14005	51334	175	61	0	46,taman bukit pasir, Batu Pahat, 83000	+60186652911
-Adadeq Station	27170	1769	2	60	0	17 Jalan Bintang, Batu Pahat, 83000	+60176711404
+Adadeq Station	27170	1769	2	0	0	17 Jalan Bintang, Batu Pahat, 83000	+60176711404
 Adadeq Station	22954	54072	2	60	0	17 Jalan Bintang, Batu Pahat, 83000	+60176711404
 Agile Solution MSC Sdn Bhd	15701	47999	426	60	0	4A, Jln Maju, Batu Pahat, 83000	+6074337670
 Aik Teck Stainless Sdn Bhd	14796	48305	360	60	0	79 Jalan Jelawat, Batu Pahat, 83000	+60143160335
@@ -3390,7 +3390,7 @@ Kasmovin General Cleaning & Supply Sdn.Bhd.	10865	63698	45	59	0	74 Jalan Rahmat,
 Layang Food Bp Trading	6980	56826	135	59	0	27, Jalan Penjaja 3, Batu Pahat, 83000	+60176079922
 Lim Homestay	16537	47955	70	59	0	14 Jalan Maju 1, Batu Pahat, 83000	+60177700668
 Mami Aida Kitchen	24610	12451	44	59	0	berhadapan masjid parit bilal, jalan tongkang Pecah, Batu Pahat, 83000	+60137576483
-Mami Aida Kitchen	21389	31586	44	59	0	berhadapan masjid parit bilal, jalan tongkang Pecah, Batu Pahat, 83000	+60137576483
+Mami Aida Kitchen	21389	31586	44	0	0	berhadapan masjid parit bilal, jalan tongkang Pecah, Batu Pahat, 83000	+60137576483
 Ms Fashion Boutique	20759	49416	310	59	0	29, Jalan Flora Utama 3, Batu Pahat, 83000	+60186657566
 Pasar mini norlie	29143	51961	31	59	0	Taman Budaya, Batu Pahat, 83000	
 Philo Hair Studio-ORGANIC	22402	50013	224	59	0	26 Jalan Flora Utama 4, Batu Pahat, 83000	+6074333101
@@ -3406,7 +3406,7 @@ Rumah Kebajikan Baitul Hanan	29030	53896	314	59	0	No 7,Jln Anggerik Desa,Jln Lim
 SMAB Jaya	4318	63165	311	59	0	BACKLANE, 22, Jalan Penggaram, Batu Pahat, 83000	+60192290118
 Seng Car Accessories & Tint House	5995	60132	87	59	0	No198, Jalan Abu Bakar, Batu Pahat, 83000	+60177102229
 Sing Stationery Trading 新文具贸易	22471	50715	135	59	0	23 Jalan Flora Utama 5, Batu Pahat, 83000	+60129397858
-Sing Stationery Trading 新文具贸易	20286	55350	135	59	0	23 Jalan Flora Utama 5, Batu Pahat, 83000	+60129397858
+Sing Stationery Trading 新文具贸易	20286	55350	135	0	0	23 Jalan Flora Utama 5, Batu Pahat, 83000	+60129397858
 Sri Shanmugas restaurant	5547	61979	2	59	0	1 Jalan Jenang, Batu Pahat, 83000	+60177614869
 Surau Taman Bakti	46358	40559	36	59	0	Taman Bakti, Batu Pahat, 83000	
 Suzuki Batu Pahat Showrooms	7168	63272	61	59	0	7 Jalan Mohd Salleh, Batu Pahat, 83000	+60127356525
@@ -3436,7 +3436,7 @@ Batu Pahat One Piece Homestay	8595	53339	69	58	0	1 Jalan Jelutong, Batu Pahat, 8
 Bee Choo Origin	17953	48658	96	58	0	25, Jalan Setia Jaya Utama, Batu Pahat, 83000	+60124399108
 Beige Zone	23154	51317	239	0	0	1 Jalan Mutiara 3, Sri Gading, 83300	+601116561920
 Bethany Church	4426	56202	145	58	0	Jalan Megat, Batu Pahat, 83000	+601111787707
-Boy Hazira Sdn Bhd	5842	62292	227	58	0	14 Jalan Rahmat, Batu Pahat, 83000	+60127955122
+Boy Hazira Sdn Bhd	5842	62292	227	0	0	14 Jalan Rahmat, Batu Pahat, 83000	+60127955122
 CJ Hing Parit Raja Kedai Aircond Sejuk Beku	6081	54616	224	58	0	43 Jalan Chengal, Batu Pahat, 83000	+60173865822
 Concept Solution Service	20314	49581	45	58	0	6 Jalan Flora Utama 2, Batu Pahat, 83000	+60182929838
 Cosway Bukit Pasir Batu Pahat	14438	51071	96	58	0	7 Jalan Kuning, Batu Pahat, 83000	+6074322993
@@ -3478,7 +3478,7 @@ Pinang Sutera Sdn Bhd	21122	49999	77	58	0	13-A, Jalan Persiaran Flora Utama, Bat
 Pokok Tin Johor	15695	46986	13	58	0	Tiang JPB24. Kg. Parit Lapis Semarang Jalan Parit Botak, Parit Raja, 86400	+60197961669
 Red One Center Summit Batu Pahat	11138	56452	156	58	0	LOWER GROUND,NO 25, The Summit, 88, Jalan Bakau Condong, Batu Pahat, 83000	+60143912688
 Ria & Sons Co / Riasons	5171	60577	360	58	0	25 Jalan Soga, Batu Pahat, 83000	+60127682424
-Rumah Kebajikan Baitul Hanan	20121	64165	314	58	0	No 7,Jln Anggerik Desa,Jln Lim Yew Leong, Batu Pahat, 83000	
+Rumah Kebajikan Baitul Hanan	20121	64165	314	0	0	No 7,Jln Anggerik Desa,Jln Lim Yew Leong, Batu Pahat, 83000	
 SZX LED Trading 002919916-H	13852	49640	358	58	0	1 Jalan Seluang, Batu Pahat, 83000	+60168120426
 Southem Pitstop Garage	15110	54887	134	58	0	41, Jalan Timah Sari, Batu Pahat, 83000	+60127129937
 TML Remittance Center	23881	16125	355	58	0	No 9, Jalan Kilang Kawasan Perindustrian, Batu Pahat, 83000	+6074152526
@@ -3578,7 +3578,7 @@ Cherry DERMA Physiological Centre	21458	48447	224	56	0	43 Jalan Flora Utama 3, B
 Creative Mobile Repair	16105	48770	45	56	0	2, Jalan Kundang 13, Batu Pahat, 83000	+60127065185
 Erol Atap Zink	24342	50416	71	56	0	28 Jalan Rotan Demuk, Batu Pahat, 83000	+60137952200
 Hari Pet Clinic and Surgery	6787	54733	282	56	0	SUMMIT PARADE and PELICAN HOTEL, Same road as SHELL PETROL KIOSK located between, 45, Jalan Cengal, Batu Pahat, 83000	+60197758723
-JOM SEDUT Coconut Shake	23131	51955	147	56	0	no 13, Gerai medan selera benteng Peserai, jalan Peserai, 83000 batu pahat \n, johor	+60167769165
+JOM SEDUT Coconut Shake	23131	51955	147	0	0	no 13, Gerai medan selera benteng Peserai, jalan Peserai, 83000 batu pahat \n, johor	+60167769165
 JV Auto Lube-Batu Pahat	14028	64986	318	56	0	Jalan Selesa Off Jalan Tanjung Labuh, Batu Pahat	+60187894060
 Jangdah Garment Industries	22920	18668	319	56	0	No. 3-5, Lot 4471, Jalan Besar, Batu Pahat, 83010	+6074151555
 Jangdahtextile	26436	13136	319	56	0	No. 3-5 (Lot 4471), Jalan Besar, Batu Pahat, 83010	+60167737000
@@ -3587,13 +3587,13 @@ Kebun Bunga & Sayuran Aerynn.	3686	64934	413	56	0	No.117 Jln Pantai Lorong Halim
 Kiong Art House 艺术之家画室	19302	54340	535	56	0	12 Jalan Flora 5, Batu Pahat, 83000	+60167690499
 Kopitiam Tong Fang	4301	63357	10	56	0	29, Jalan Pasar, Batu Pahat, 83000	+6074340481
 LYS Furniture Trading利昇傢俬贸易	10610	56286	86	56	0	LG 19/20/21,Lower Ground Floor, The summit, 88, Jalan Bakau Condong, Batu Pahat, 83000	+60127739675
-Little Penguin Bear 企鹅熊	7452	54974	535	56	0	36 Jalan Emas 5, Batu Pahat, 83000	+601156722010
+Little Penguin Bear 企鹅熊	7452	54974	535	0	0	36 Jalan Emas 5, Batu Pahat, 83000	+601156722010
 Lynn Hair Cut Muslimah - Tmn Nira	2559	52416	224	56	0	20 Jalan Kerayong, Batu Pahat, 83000	+60107199233
 Mandy Dream Dance梦舞坊 Zumba Fitness instructor	21105	49043	896	56	0	Jalan flora utama 3,Taman flora utama, Batu Pahat, 83000	+60109243921
 Nanmar Windscreen Batu Pahat Branch - 南马车镜峇株巴辖分行	15439	47484	150	56	0	7 Jalan Maju Barat, Batu Pahat, 83000	+60167716999
 Neprint Sdn. Bhd.	14136	50508	222	56	0	45, Jalan Jelawat, Batu Pahat, 83000	+60162389088
 Nippon Paint Malaysia	24195	16191	560	56	0	11 Jalan Timun, Batu Pahat, 83000	+6074152717
-Onexox Batu Pahat	2167	55989	45	56	0	1 Jalan Peserai, Batu Pahat, 83000	+60127467918
+Onexox Batu Pahat	2167	55989	45	0	0	1 Jalan Peserai, Batu Pahat, 83000	+60127467918
 Pasar Mini Bukit Pasir	15604	49854	135	56	0	No. 56, Jalan Kundang 4, Taman Bukit Pasir, Batu Pahat, 83000	+6074327439
 Room 69 Cafe	22960	50872	28	56	0	Jalan Flora Utama 6, Batu Pahat, 83000	+6074321551
 SK Machinery Trading	5256	56699	71	0	0	Batu Pahat	
@@ -3647,13 +3647,13 @@ Marrybrown	5227	59991	32	55	0	40 Jalan Soga, Batu Pahat, 83000	+6074348736
 Me Beauty Studio-Batu Pahat	27540	40039	224	55	0	2 Jalan Seri Berkat 2, Batu Pahat, 83000	+60162051102
 Mee Bandung Mak Idah Odeon	5654	60555	45	55	0	3 Jalan Jenang, Batu Pahat, 83000	+60127239796
 Memasang & Membekal Karpet	17003	48760	338	55	0	37 Jalan Maju, Batu Pahat, 83000	+60197193002
-Midon Garage (don't autobody)	699	17413	383	55	0	70a, Batu Pahat, 83050	+60127486777
+Midon Garage (don't autobody)	699	17413	383	0	0	70a, Batu Pahat, 83050	+60127486777
 Mitsubishi Motors	12788	54504	61	55	0	Jalan Rumbia, Batu Pahat, 83000	+6074340552
 Ning Ning Rice Shop	10182	59707	385	55	0	45-6, Jalan Syed Abdullah, Batu Pahat, 83000	+60102009799
 OKIA	16782	48633	6	55	0	31 Jalan Maju, Batu Pahat, 83000	+60167719035
 Oppo Specialist Fix Mobile	6161	60189	144	55	0	197-A, Jalan Abu Bakar, Batu Pahat, 83000	+6074389091
 Outpost Uniform & Camping Batu Pahat	22778	50252	92	55	0	1b Jalan Flora Utama 5, Batu Pahat, 83000	+601115367847
-Outpost Uniform & Camping Batu Pahat	19143	53967	92	55	0	1b Jalan Flora Utama 5, Batu Pahat, 83000	+601115367847
+Outpost Uniform & Camping Batu Pahat	19143	53967	92	0	0	1b Jalan Flora Utama 5, Batu Pahat, 83000	+601115367847
 Oyie Gallery Salon	20656	49916	224	55	0	10a, Jalan Flora Utama 3, Batu Pahat, 83000	+60149795242
 PHHP Stockist 長春存货中心 Batu Pahat	16742	51565	276	55	0	9 Jalan Murni 2, Batu Pahat, 83000	+6074313333
 Pasaraya Pakaian Fesyen G	4585	59840	239	55	0	Jalan Soga, Batu Pahat, 83000	+60127361888
@@ -3666,7 +3666,7 @@ QTC Hair & Beauty Supplies	18079	48752	23	55	0	16 Jalan Setia Jaya Utama, Batu P
 Ragdoll Boutique	22397	48920	25	55	0	16, Jalan Flora Utama 8, Batu Pahat, 83000	+6074321673
 Regen Rehab Batu Pahat 峇株巴辖· 康复物理治疗	17197	51528	284	55	0	75, Jalan Soga, Kampung Pegawai, Batu Pahat, 83000	+60128710814
 Rui Heng Roast Meats 瑞兴烧腊	9727	53655	74	55	0	Hawker Center Taman Batu Pahat, 83000	+60127053998
-SK Gambut	12845	63778	387	55	0	Jalan Muar-Batu Pahat, 83600	
+SK Gambut	12845	63778	387	0	0	Jalan Muar-Batu Pahat, 83600	
 SWS IT Solution Sdn Bhd	6315	59983	426	55	0	23, 1st Floor, Plaza Lian Hoe, Jalan Abu Bakar, Batu Pahat, 83000	+6074395048
 Sambal Master 叁巴师傅	20024	43493	2	55	0	2 Jalan Tasek Utama 1, Batu Pahat, 83000	+60107893845
 Shung heng restaurant	17948	48607	44	55	0	27 Jalan Setia Jaya Utama, Batu Pahat, 83000	+60177696650
@@ -3674,7 +3674,7 @@ T. K. Lim & Co.	4243	59898	342	55	0	59-1A, Jalan Abu Bakar, Batu Pahat, 83000	+6
 TANMU Homestay	25543	40837	70	55	0	3 Jalan Puteri Jaya 11, Batu Pahat, 83000	+60128085539
 The Swissberry	8402	62943	310	55	0	No. 95-3, Jalan Rahmat, Kampung Pegawai, Batu Pahat, 83000	+6074320450
 Tyhany Boutique	8390	63020	135	55	0	Aked Mara Batu Pahat, No. 12, Jalan Rahmat, 83000, Batu Pahat, Johor, Malaysia	+60197201913
-Unifi Batu Pahat	6616	61423	452	55	0	Jalan Kundang, Taman Bukit Pasir, 83000 Batu Pahat, Johor	+60107938140
+Unifi Batu Pahat	6616	61423	452	0	0	Jalan Kundang, Taman Bukit Pasir, 83000 Batu Pahat, Johor	+60107938140
 Wak Janggut Coffee	16674	53239	10	55	0	20 Jalan Kelabu Asap, Batu Pahat, 83000	+60177891401
 ah wee car service (亚魏汽车服务中心)	21651	41546	150	55	0	7 Jalan B/J 8, Batu Pahat, 83000	+60197577888
 butik pengantin puncak kasih	20428	36950	6	55	0	4 Jalan Langkat, Batu Pahat, 83000	+60127959208
@@ -3883,7 +3883,7 @@ Ching Hua Jaya	16270	43880	87	51	0	NO.161, Jalan Bukit Pasir, Batu Pahat, 83000	
 EE Jia Fruits and Grocery	14910	49704	135	51	0	7, Jalan Kundang 3a, Batu Pahat, 83000	+6074352463
 FUJIFILM BY Ideal Photo Express- TM point.	9153	63315	45	51	0	37-6, Jln Rahmat, Batu Pahat, 83000	+6074330867
 Fareeda Sukinah Selamat	13573	54430	239	51	0	8 Jalan Timah Sari, Batu Pahat, 83000	+60127412970
-Fareeda Sukinah Selamat	12031	57131	239	51	0	8 Jalan Timah Sari, Batu Pahat, 83000	+60127412970
+Fareeda Sukinah Selamat	12031	57131	239	0	0	8 Jalan Timah Sari, Batu Pahat, 83000	+60127412970
 GPRfood	6519	55388	13	51	0	lot 52885, batu 2, jalanminyak beku, Batu Pahat, 83000	+6074333099
 Gerai Mee Bandung - Kaki pedas box	17874	61293	2	51	0	23-15, Jalan Lim Yew Leong, Batu Pahat, 83000	+60143991710
 HW Pickleball BP	37017	51022	42	51	0	12, Jln Kluang, Batu Pahat, 83000	+601167408687

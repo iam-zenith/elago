@@ -29,7 +29,7 @@ Hospital Daerah Jasin, Melaka.	27613	50563	275	95	0	Jasin
 Jasin Heritage Golf Club	31055	41816	14	95	1	Jalan Pegawai, Jasin, 77000	+6065296977
 Kedai Gunting Rambut Pak Tam	1126	43431	110	95	1	Jalan Kesang Pajak, 77200	
 Masjid Lama Kg Ayer Barok	26379	46345	36	95	1	Jalan Dato Haji Musa, Jasin, 77000	
-Stadium Jasin	30242	41897	313	95	1	Jasin, 77000	
+Stadium Jasin	30242	41897	313	95	0	Jasin, 77000	
 Taman Rim Baru Jasin Melaka	42029	45706	64	95	0	Rim	
 Tomyam Melati Senja	20445	55162	44	95	1	Unnamed Road, Jasin, 77000	+60149747308
 Klinik Dr Zanawati	19034	55029	34	94	1	No.JA 6128 (Tingkat Bawah) Fasa 1B, Taman Maju, Jasin, Jasin, 77000	+6065296655
@@ -62,8 +62,8 @@ Mr. DIY	27147	45364	38	91	1	JC2361 & 1ST FLOOR, JC2360 ( GROUND & 1ST FLOOR), JC
 SK Sri Lanang	24860	41508	50	91	1	Jalan Kampung Kelubi, Jasin, 77000	+6065291459
 SMK Tan Sri Haji Abdul Aziz Tapa - Smaat	22721	53032	50	91	1	SMK Tan Sri Haji Abdul Aziz Tapa, Jasin, 77000	+6065291318
 SRA JAIM Rim	51069	39178	50	91	1	KM 32 KAMPUNG RIM, 77000	+6065291573
-AADK Daerah Jasin	11503	49641	133	90	1	JB 9819 JALAN TAMAN MAJU-KEMENDOR, Jasin, 77000	+6065294618
-AADK Daerah Jasin	14870	54031	133	90	1	JB 9819 JALAN TAMAN MAJU-KEMENDOR, Jasin, 77000	+6065294618
+AADK Daerah Jasin	11503	49641	133	90	0	JB 9819 JALAN TAMAN MAJU-KEMENDOR, Jasin, 77000	+6065294618
+AADK Daerah Jasin	14870	54031	133	0	0	JB 9819 JALAN TAMAN MAJU-KEMENDOR, Jasin, 77000	+6065294618
 Butik Andaman Kerlipan Pengantin Jasin Melaka	26994	45047	412	90	1	JC 2368-1 jalan ppj3, pusat perniagaan jasin ( area belakang pasar jasin), 77000	+60126533884
 Different Image Hair and Beauty Salon	29468	44777	96	90	1	Jalan Gan Lap, Jasin, 77000	+60192428919
 Ibu Pejabat Polis Daerah Jasin	14353	58118	48	90	0	Jalan Jasin - Melaka, 77000	+6065292222
@@ -79,7 +79,7 @@ One Medic Jasin Medical Clinic	29820	44186	295	89	1	3, JA. 9949-G, Jasin, 77000	
 Pusat Tahfiz Al-Azis	12157	39703	133	89	1	Lot 662, Jalan Ladang Kelubi, Kesang, 77000	+60143262245
 SK Sri Lanang - Sekolah Model Transformasi TS25	15650	38001	50	89	1	Jalan Kelubi, Kesang, 77000	+6065291459
 Taman Kesang Damai, Jasin Melaka	5	45104	64	89	0	9677 Jalan Kesang Damai 6, 77000	+60123456789
-Warisan Homestay Kampung Chinchin	63561	59532	70	89	1	Warisan Homestay Kampung Chinchin, Melaka, 77000	+60122718390
+Warisan Homestay Kampung Chinchin	63561	59532	70	0	0	Warisan Homestay Kampung Chinchin, Melaka, 77000	+60122718390
 Dnishaa Stylish Bridal and Beauty Salon	29900	44308	363	88	1	9948, Jalan Gan Lap, Jasin, 77000	+60102418527
 Felda Kemendor	10040	15951	64	88	0	Selandar	+60122620489
 Jasin Sentral	29679	45077	388	88	1	Jasin	+601200000481
@@ -112,7 +112,7 @@ PS Decor Sdn Bhd	27636	50688	71	86	1	J5974, Jalan Jasin, Pekan Bemban, 77200	+60
 SYKT J. V. Patel	28712	46418	86	86	1	75 & 76 Jalan Besar, Jasin, 77000	+60166406969
 SkyNet Jasin	26834	44930	82	86	1	No.JC-2381, Pusat Perniagaan, Jalan PPJ 3, Jasin, 77000	+6065291659
 Alpro Pharmacy Jasin	28046	45848	181	85	1	36, Jalan Kesang, Jasin, 77000	+60104031923
-Balai Cerap Ulul Albab	3788	41432	689	85	1	JA 5997 Jalan KJ 3/4, Kesang, 77000	+60133987455
+Balai Cerap Ulul Albab	3788	41432	689	85	0	JA 5997 Jalan KJ 3/4, Kesang, 77000	+60133987455
 Car Repair & Garage Melaka	20610	56064	189	85	0	DT 202, Jalan Mawar, Taman Mekar, Gangsa, Durian Tunggal, 76100	+60102277549
 Kampung Kelubi, Jasin, Melaka	18744	40680	64	85	0	Kesang	+601246574894
 Mahkamah Majisteret, Jasin	26794	49648	133	85	1	Jasin, 77000	+6065291315
@@ -147,8 +147,8 @@ Tun Fatimah Stadium	22135	50151	277	82	0	Jasin
 芬芳烘焙屋 fenfang bakery & cafe	27676	45288	28	82	1	J1823 PASAR JASIN, 77000	+60143163726
 Balai raya, Taman Maju	19296	55342	232	81	1	Jalan Teratai 2, Jasin, 77000	+6063353576
 Hentian Sebelah Bemban	13266	65396	24	81	1	Jasin	
-Honeybee Malaysia Jasin	16736	25689	28	81	1	JC 1114-1, Jalan Bestari 1, Bandar Jasin Bestari, Seksyen 2, 77200	+60107888428
-Honeybee Malaysia Jasin	21646	59563	28	81	1	JC 1114-1, Jalan Bestari 1, Bandar Jasin Bestari, Seksyen 2, 77200	+60107888428
+Honeybee Malaysia Jasin	16736	25689	28	81	0	JC 1114-1, Jalan Bestari 1, Bandar Jasin Bestari, Seksyen 2, 77200	+60107888428
+Honeybee Malaysia Jasin	21646	59563	28	0	0	JC 1114-1, Jalan Bestari 1, Bandar Jasin Bestari, Seksyen 2, 77200	+60107888428
 Jabatan Forensik Hospital Jasin	28580	50015	275	81	0	Jasin	
 Kampung Kesang TUA	2918	40324	64	81	0	Jalan Kesang Tua, Jasin, 77000	
 Masjid Al-Ghaffar	16776	56127	36	81	1	Masjid Al-ghaffar Jalan Melaka Bemban, 77000 Jasin	+6063333333
@@ -245,7 +245,7 @@ Kg Terentang, Jasin, Melaka	46091	63255	64	72	0	Jasin
 Pasar segar taman maju	20462	55151	27	72	1	taman maju, Jasin	
 Pejabat Tnb Jasin	16122	57807	243	72	1	Jasin	+60322965566
 Surau Simpang Air Panas	3965	39870	36	72	1	142, Kesang, 77000	+60136138688
-Taman Kelubi Damai, Jasin, Melaka	19603	43335	64	72	0	taman kelubi damai jasin, 77000	
+Taman Kelubi Damai, Jasin, Melaka	19603	43335	64	0	0	taman kelubi damai jasin, 77000	
 野新丰收教会	29923	44813	145	72	1	Jalan Gan Lap, Jasin, 77000	+6065292895
 Balai Bomba & Penyelamat Daerah Jasin	27243	47813	326	71	1	Jasin	
 Gym Bina Gagah Perkasa	19780	55267	49	71	0	Taman Maju, Jasin	
@@ -259,7 +259,7 @@ SK Chinchin	22221	56829	50	71	1	Jasin
 Sekolah Menengah Iskandar Shah	23848	41213	56	71	1	Jasin	
 Sekolah Menengah Teknik Jasin	16600	25373	50	71	1	Jalan Kemendor, Kesang, 77000	+6065291010
 Simpang Kerayong 12,jasin	37859	54771	64	71	0	Jasin	
-Stadium Jasin	23552	48764	371	71	1	Jasin, 77000	
+Stadium Jasin	23552	48764	371	0	0	Jasin, 77000	
 Surau Ar Rayyan Taman Mesra Rim	39688	44804	146	71	0	Taman Mesra Rim, 77000	
 Ten Ten Retail	29571	43960	245	71	1	JB2326 ,2327, 2328, 2329 BANDAR BARU JASIN III, 77000	+60124950303
 Warung amer jasin hilir	32505	49449	2	71	1	Ja 6687 jalan chinchin jasin hilir, 77000	+60177495180

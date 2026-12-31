@@ -21,7 +21,7 @@ HIG Hotel	4294	57943	1	99	1	Lot 1852, Jalan Penarak, Kuah, 07000	+6049668001
 IPD Langkawi	3587	57152	48	99	0	Jalan Air Hangat, Kuah	+6049666222
 Idaman Suri	12658	52370	245	99	0	Idaman Suri, No 1, Taman Seri Berlian, Kuah, 07000	+6049663353
 Institut pengurusan peladang langkawi	7531	55739	133	99	1	lot 571,jalan ayer hangat, Kuah, 07000	+6049668590
-Kak Nur Langkawi Nasi Kukus	4255	58475	2	99	1	30 Jalan Pandak Mayah 4, Kuah, 07000	+60197719778
+Kak Nur Langkawi Nasi Kukus	4255	58475	2	99	0	30 Jalan Pandak Mayah 4, Kuah, 07000	+60197719778
 Klinik Dr Ko Langkawi	4562	61063	34	99	0	16 & 18 (GF, Jalan Pandak Mayah 4, Kuah, 07000	+60133343180
 Klinik Kesihatan Kuah	3055	57815	159	99	0	Kuah, 07000	+6049663490
 Klinik Padang Matsirat	13089	52060	188	99	1	Lot 23 (Ground Floor Lorong Seri Berlian 1 Taman Seri Berlian Kuah, 07000	+6049611551
@@ -75,7 +75,7 @@ Bay Leaf Langkawi	7230	61060	28	97	1	No. 16 Medan Selera, Lencongan Putra 3, Kua
 Chong Dental Clinic	5285	63872	35	97	1	57, Bandar Baru Baron Baron, Kuah, 07000	+601135863260
 EverCare Optometrist , Langkawi	5114	61209	327	97	1	22 Jalan Pandak Mayah 7, Kuah, 07000	+60125741222
 Ka Kee Lang Restaurant	392	58590	2	97	1	47, Persiaran Mutiara 2, Kuah, 07000	+60124049637
-Kak Nur Langkawi Nasi Kukus	4761	61540	2	97	1	30 Jalan Pandak Mayah 4, Kuah, 07000	+60197719778
+Kak Nur Langkawi Nasi Kukus	4761	61540	2	0	0	30 Jalan Pandak Mayah 4, Kuah, 07000	+60197719778
 Lagenda Botak Mee Udang	5808	63777	74	97	1	1, Persiaran Putera, Kuah, 07000	+60195233444
 Langkawi Baron Hotel (702616-W)	6183	61681	1	97	1	2, Lencongan Putra 3, Kuah, 07000	+6049662000
 MAHA Tower	1587	61836	6	97	0	Persiaran Mahawangsa, Mukim, Kuah, 07000	+60172226153
@@ -154,7 +154,7 @@ Ayam Pasu Langkawi	12424	52895	186	91	1	105 Lorong Seri Aman 3, Kuah, 07000	+601
 Bank Rakyat	603	57625	178	91	0	No. 140 & 142, Persiaran Bunga Raya, Langkawi Mall, Kuah, 07000	+6049666518
 Co B Diem – Kitchen & Brew	6320	59954	28	91	1	No. 55, Kampung Padang Lalang Kuah Gudang, 07000	+601115058720
 Condo Asia Langkawi	11167	62927	1	91	1	2107, Seri Lagenda, Jalan Seri Lagenda, Kuah, 07000	+6049692288
-Jetty Point Complex Langkawi	1996	59969	135	91	1	Jetty Point Realty Sdn Bhd, 15 Jalan Padang Matsirat, Kuah, 07000	+6049667530
+Jetty Point Complex Langkawi	1996	59969	135	91	0	Jetty Point Realty Sdn Bhd, 15 Jalan Padang Matsirat, Kuah, 07000	+6049667530
 Kisap Hindu Temple	15077	29665	90	91	0	Jalan Ayer Hangat, Kuah, 07000	
 Lucky Temple	21862	39603	257	91	1	Kuah, 07000	+6049671917
 Perodua Sales Langkawi	5625	63748	61	0	0	65, PERSIARAN DAYANG 1, DAYANG BUSINESS CENTRE KUAH, 07000	+6049611864
@@ -206,9 +206,9 @@ Tokopi	4528	59928	28	88	1	10, Jalan Pandak Mayah 1, Kuah, 07000
 ACS Tech World Kuah	540	58519	53	87	1	61, Persiaran Mutiara 2, Kuah, 07000	+60102333839
 Bazar Ramadhan Kuah	5387	61479	2	87	1	20, Jalan Pandak Mayah 5, Kuah, 07000	
 Emas maju	199	57696	341	87	1	109 Jalan Kelibang, Kuah, 07000	+60134368607
-Gelato Ice Cream Langkawi	1757	61696	167	87	1	7 Lorong Langkawi Indah 1, Kuah, 07000	
+Gelato Ice Cream Langkawi	1757	61696	167	0	0	7 Lorong Langkawi Indah 1, Kuah, 07000	
 Izz Ross Wellness	13169	51586	28	87	1	No.1, Tingkat, 1, Jalan Ayer Hangat, Kuah, 07000	+60124343563
-Jabatan Pengangkutan Jalan Langkawi	4835	54666	133	87	1	Kompleks JPJ, Lebuhraya, Kuah, 07000	+6049667025
+Jabatan Pengangkutan Jalan Langkawi	4835	54666	133	87	0	Kompleks JPJ, Lebuhraya, Kuah, 07000	+6049667025
 Kampung keda wang tok Rendong	28507	36710	64	87	0	No 141, Kuah, 07000	
 Kondominium Istana	5080	58539	6	87	0	Lot 757, Jalan Penarak, Kampung, Kuah, 07000	+6049661118
 Langkawi EE burger	238	58756	203	87	1	Kuah	+60124766614
@@ -261,7 +261,7 @@ Warung JIE BAKSO	14910	14821	147	84	1	SUANTHAI NUSERY KAMPUNG BELANGA PECAH JALA
 夜猫子海鲜饭店Langkawi	205	58572	329	84	1	47 Persiaran Mutiara 2, Kuah, 07000	
 Georgetown Pharmacy | Langkawi	5592	60636	181	83	1	43, Jalan Pandak Mayah 5, Kuah, 07000	+60178572282
 Homestay Nida Adlee Sik Kedah	17293	15968	1	83	1	9 Jalan Nilam 2, Kuah, 07000	+60184077357
-Jabatan Pengangkutan Jalan Langkawi	5393	60893	133	83	1	Kompleks JPJ, Lebuhraya, Kuah, 07000	+6049667025
+Jabatan Pengangkutan Jalan Langkawi	5393	60893	133	0	0	Kompleks JPJ, Lebuhraya, Kuah, 07000	+6049667025
 Kedai Guan Thong	3060	60383	62	83	0	Persiaran Putera, Kuah, 07000	+60125386088
 Langkawi Lucky Temple	22442	48302	347	83	1	Kuah	
 Love Gepuk	4374	61461	2	83	1	2, Jalan Pandak Mayah, Kuah, 07000	+60124768794
@@ -319,7 +319,7 @@ Fad and Co Management Services	3345	61254	349	79	1	NO 17-2 ,BLOCK B, LANGKAWI CI
 Jing Yuan Fa Sdn Bhd ( 1018876-A )	199	58338	247	79	1	No 51,Persiaran Mutiara ,Kelana Mas Kuah, 07000	+601157761017
 Kg Kuah	10712	59094	64	79	0	Kuah	
 Lapangan Terbang Padang Maksirat Langkawi	4687	59818	66	79	0	Jalan Padang Mat Sirat, Kuah	
-Liew Langkawi	205	58572	89	79	1	47 Persiaran Mutiara 2, Kuah, 07000	+60124120855
+Liew Langkawi	205	58572	89	79	0	47 Persiaran Mutiara 2, Kuah, 07000	+60124120855
 Lok and Q Goldsmith	5785	60622	228	79	1	No 58 Jalan Pandak Mayan 5 Pekan Kuah, 07000	+6049666084
 Restoran Zainas	12902	52141	2	79	1	No. 16, Lorong Seri Berlian 1, Taman Berlian, 07000, Kuah Pulau, Langkawi, Kedah	+6049664413
 TC Brother Tyre and Battery Service Centre	6962	59878	104	79	1	No. 1864, Kedai Kampung Padang Lalang, MK Kuah, Kedah, 07000	+6049662877
@@ -455,7 +455,7 @@ Lib Utara Ent - Ikan Bilis Langkawi	1421	59565	62	71	1	128, Persiaran Mutiara 2,
 Monara Creative Media Enterprise	995	56785	222	71	1	Langkawi Mall, 43, Persiaran Bunga Raya, Kuah, 07000	+60104188122
 Nasi Lemak Ayam Berempah Warung Tepi Maybank	4175	60588	28	71	0	Kuah, 07000	
 PAK DAN Kedai Kasut dan Beg	13482	51814	31	71	1	No 31 Lorong Berlian 1 , Taman Seri Berlian, Malaysia, Kuah, 07000	+60125717951
-Pantai Lagenda	5666	64110	22	71	0	Taman Lagenda, Kuah, 07000	
+Pantai Lagenda	5666	64110	22	0	0	Taman Lagenda, Kuah, 07000	
 Pusat Perubatan Langkawi Sdn Bhd	13277	52178	275	71	1	18 Lorong Berlian 1, Kuah, 07000	+6049662182
 Stadium Langkawi	11258	55133	277	71	0	Kuah, 07000	
 Tadika Taska Tnb	4551	55684	106	71	1	Kuah	
@@ -466,7 +466,7 @@ Chicken Joe	779	58672	152	70	1	Unit 18, Lot 12, Persiaran Putera, Kuah, 07000	+6
 Halaman.1295	14370	12413	10	70	1	11, Taman Dayang, Jalan Ayer Hangat, Kuah, 07000	+60175498827
 Kompleks Kraf Langkawi	7014	61320	8	70	1	Jalan Telok U Mukir Bohor Kompleks Kraft Langkawi. 0,Kuah, Langkawi, 7000, 07000	+6049591913
 Langkawi Orchid Farm	20844	49524	298	70	0	Jalan Ayer Hangat, Kuah, 07000	+60124700082
-Mercedes Langkawi Aidil	5177	58240	6	70	0	Asbenz Stern Sdn Bhd\n Lot 631 Kampung Batu Asah, Kuah 07000 Langkawi Kedah Darul Aman	+60174782135
+Mercedes Langkawi Aidil	5177	58240	6	0	0	Asbenz Stern Sdn Bhd\n Lot 631 Kampung Batu Asah, Kuah 07000 Langkawi Kedah Darul Aman	+60174782135
 Pasar awam kelibang,langkawi.	5438	56897	6	70	0	Kuah	
 Taman Delima, Kuah, Langkawi, Kedah Darul Aman	20718	54460	64	70	0	Kuah	
 Taman Peringatan CHOGM	7492	65375	27	70	0	Jalan Perdana, Kuah, 07000	
@@ -529,7 +529,7 @@ Golden Eagle Langkawi Sport Centre	346	56541	246	63	0	Persiaran Bunga Raya, Kuah
 Lovely kids	12823	52770	287	63	0	132, Lorong Seri Belian 7, Kuah, 07000	+60125352615
 M. Chuharmall Sdn. Bhd	4863	61260	316	63	0	2-6, Jalan Pandak Mayah 4, Kuah, 07000	+6049662276
 MR JASEM Pasar Segar	8641	63630	13	63	0	14 Jalan Penarak, Kuah, 07000	+60135970925
-Maju Langkawi	2667	59821	71	63	0	133 Jalan Padang Matsirat, Kuah, 07000	+60124959407
+Maju Langkawi	2667	59821	71	0	0	133 Jalan Padang Matsirat, Kuah, 07000	+60124959407
 Masjid Assofiah Keda Wang Tok Rendong	4943	56794	36	63	0	Kuah	
 Maya 12 Homestay Langkawi	5262	60959	1	63	0	12 Jalan Pandak Mayah 5, Kuah, 07000	+60173602221
 Restoran Bawal Goreng Panas Kuah	5865	59705	16	63	0	Jalan Penarak, Kuah, 07000	+60164832180
@@ -552,7 +552,7 @@ Tadika Shining Glory	7964	64349	106	62	0	No.5, Taman Sri Dayang Kuah, 07000	+601
 Thunder Print	694	56622	222	62	0	30 Persiaran Bunga Raya, Kuah, 07000	+6049660005
 World Of Our Furry Friends	5768	62281	98	62	0	Lot, 2307, Jalan Bukit Lembu, Mukim Kedawang, Kuah, 07000	
 AZHA Inn Legacy	147	58333	1	61	0	No 49 & 50, Tingkat Atas, Persiaran Kelana Mas Trimula, Kuah, 07000	+60134120046
-Hana Langkawi Homestay	4039	59117	70	61	0	no 121,kg syed nahar,kuah, 07000	+601116165582
+Hana Langkawi Homestay	4039	59117	70	0	0	no 121,kg syed nahar,kuah, 07000	+601116165582
 June Homestay	5597	58272	70	61	0	Lot 268, Kg. Padang Lalang, Kuah, 07000	+601127434357
 Langkawi Saga	6036	60255	8	61	0	Komplek Layman, Flat 9/11, Tingkat 2, Kuah, 07000	
 Mahsuri Guest House	18193	17300	1	61	0	No 646 Taman Nilam ,jalan kisap, Kuah, 07000	+60162110285
@@ -613,7 +613,7 @@ Hidayah Cafe @ 12 House	4107	60489	28	55	0	21 Jalan Pandak Mayah 1, Kuah, 07000	
 Markas Operasi Pasukan Polis Marin Wilayah 1 Langkawi	6036	63179	133	55	0	1, Persiaran Putera, Kuah, 07000	+6049668678
 Oski Mega Hardware Sdn. Bhd.	14233	51408	71	55	0	No. 47 & 48, Jalan Kisap, Taman Seri Berlian, Kedah, Kuah, 07000	+6049663419
 Popai pizza & kebab - madanie cafe	4608	60233	28	55	0	jalan mata ayaq,07000 langkawi kedah, Kuah	+60107779581
-R Car Langkawi	8607	64431	0	55	0	No 29, Taman Bendang Baru, Mukim Kuah, 07000	+6049611555
+R Car Langkawi	8607	64431	0	0	0	No 29, Taman Bendang Baru, Mukim Kuah, 07000	+6049611555
 SK Magic Langkawi HQ	9824	53570	92	55	0	Jalan Ayer Hangat, Kuah, 07000	+60175993969
 Taman Hidupan Liar	13496	11634	101	55	0	Kuah	
 Telekom Langkawi	4539	60365	156	55	0	1 Jalan Pandak Mayah 6, Kuah, 07000	+60194980767
@@ -621,8 +621,8 @@ Zen 11 Homestay	4238	59036	1	55	0	11, Taman Jentayu Kuah, 07000	+60173602221
 Bakeri Ikhwan Langkawi	1109	56870	68	54	0	52 Persiaran Bunga Raya, Kuah, 07000	+601115055313
 CABIN Corner	4181	61146	13	54	0	JALAN PANDAK MAYAH 2, Kuah, 07000	+60194226402
 Is Island Langkawi	13556	50664	16	54	0	Lot 11&12 Medan Selera Sungai Kuah Langkawi	+60149070929
-Is Island Langkawi	5148	65331	16	54	0	Lot 11&12 Medan Selera Sungai Kuah Langkawi	+60149070929
-Is Island Langkawi	3993	58076	16	54	0	Lot 11&12 Medan Selera Sungai Kuah Langkawi	+60149070929
+Is Island Langkawi	5148	65331	16	0	0	Lot 11&12 Medan Selera Sungai Kuah Langkawi	+60149070929
+Is Island Langkawi	3993	58076	16	0	0	Lot 11&12 Medan Selera Sungai Kuah Langkawi	+60149070929
 Nasi Lemak Pandan Deira	5194	64684	211	54	0	NO56 LORONG AYU 4,TAMAN AYU,BUKIT KEMBOJA MUKIM BOHOR 07000 LANGKAWI KEDAH, Kuah	+601111479838
 Night Market	6564	61298	196	54	0	165, Kuah, 07000	+60174745910
 Polycall Communication & Services	79	58273	144	54	0	48 Persiaran Mutiara 2, Kuah, 07000	+6049661555

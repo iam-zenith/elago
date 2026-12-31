@@ -27,7 +27,7 @@ Shell	49772	2629	41	99	1	Jalan Rinting, Masai, 81750	+60137783815
 Shell	49817	14062	41	99	0	Ptd 198718 Jln Sierra Perdana 6/12, Masai, 81750	+6073620092
 Shell	61781	3400	41	99	0	Ptd210914 Jalan Besar Masai, 81750	+60197705570
 Shell	4015	1283	41	99	0	Bandar Baru Permas Jaya, Masai, 81750	+60127003979
-Smokey's Italian	19700	476	47	99	1	128 Jalan Permas 9/7, Masai, 81750	+60146707288
+Smokey's Italian	19700	476	47	99	0	128 Jalan Permas 9/7, Masai, 81750	+60146707288
 The Bierhaus Senibong Cove	23989	7584	33	99	1	No 2, Blok B, PTD 213068, Pembangunan, Masai, 81750	+6073862838
 The Straits View Condominium	9887	3118	42	99	1	Masai, 81750	+6073887015
 Yew's Cafe and Bistro	24871	6720	2	99	1	PTD 213069 Jalan Persiaran Senibong, Senibong Cove Masai, 81750	+60197662315
@@ -35,7 +35,7 @@ kyoto boutique hotel	33149	1247	1	99	1	10, Taman, Jln Kota 1/2, Masai, 81750	+60
 喜记茶餐室-肥婆福州美食	37416	4654	2	99	1	1 Jalan Jelatang 15, Masai, 81750	+60139310299
 AY Beauty Lounge Salon	34013	1185	111	98	1	Jln Kota 1/3, Masai, 81750	+60105369640
 Bank Rakyat	56911	450	178	98	1	31, Jalan Suria 3, Masai, 81750	+6072525776
-Calvary Community Church Boulevard	17607	205	145	98	1	Tebrau City Junction, 3 Jalan Harmonium, 81100	+60187775770
+Calvary Community Church Boulevard	17607	205	145	0	0	Tebrau City Junction, 3 Jalan Harmonium, 81100	+60187775770
 Delicious 8	24393	7048	11	98	0	6, Persiaran Senibong, Masai, 81750	+6073823939
 Dewan Bankuet BZ	51410	627	331	98	1	Taman Rinting, Masai, 81750	+601164247407
 Dr. Goh Aik Ping Care Family Clinic	32699	1951	159	98	1	Masai, 81750	+6073804002
@@ -112,7 +112,7 @@ Castrol Auto Service Workshop - Rinting Tyre & Auto Service Sdn Bhd	51250	2772	2
 Chang 9	23961	7765	3	96	1	9, Persiaran Senibong, Masai, 81750	+6072881925
 Fateh Tyre & Auto Sdn Bhd	50830	3290	150	96	1	1 Jalan Sena 11, Masai, 81750	+601119741337
 GK Phone Sdn Bhd	65155	5106	53	96	1	37, Jalan Bayan, Masai, 81750	+60177116700
-IDE Seri Alam	49772	14180	135	96	0	Lot N38,Lotus's Seri Alam,Jalan Seri Alam, Masai, 81750	+601136801654
+IDE Seri Alam	49772	14180	135	0	0	Lot N38,Lotus's Seri Alam,Jalan Seri Alam, Masai, 81750	+601136801654
 Kampung Senibong Seafood	14056	6922	95	96	1	Persisiran Pantai Senibong, Kg. Senibong, Permas Jaya,  81750 Masai	+7849476
 Nail Art by Teresa AY	33979	1131	214	96	1	27-02，jalan kota 1/3,cahaya Kota Puteri jb, Masai, 81750	+60135131095
 Pasti Al-Kauthar 17	52901	14249	106	96	1	5, Jln Sierra Perdana 4, Masai, 81750	+6072557332
@@ -139,7 +139,7 @@ Impian Senibong Apartment	6120	3905	6	95	0	Jln Persiaran Senibong, Masai, 81750	
 LS Hotel	19398	1154	1	95	1	156, Jalan Permas 15/1, Masai, 81750	+6073620123
 Masai Motor Trading	61371	3899	61	95	1	150-160, Besai Masai, 81750	+6072513625
 Masjid Al-Muhajirin	61075	2776	36	95	0	Masai, 81750	+60387230945
-McDonald's (Lot AT1, Part of Bookstore Unit, No. 3, Jalan Masai, 81750 Johor Bahru)	62851	5616	32	95	1	3 Jalan Masai Lama, 81750	+6073557099
+McDonald's (Lot AT1, Part of Bookstore Unit, No. 3, Jalan Masai, 81750 Johor Bahru)	62851	5616	32	95	0	3 Jalan Masai Lama, 81750	+6073557099
 One Mobile Fix	32898	1662	53	95	1	1 Jalan Kota 1, Masai, 81750	+60177816466
 PIZZA HUT DELIVERY OASIS KOTA PUTERI	32233	1430	47	95	1	No. 3, Jalan Kota 3, Cahaya Kota Puteri, 81750 Masai, Johor	
 Penjaja Jalan Sena Taman Rinting	52849	4364	74	95	1	Jalan Sena 10, Masai, 81750	+60107892443
@@ -272,7 +272,7 @@ Bar Wang Rice	55409	690	2	89	1	2, Jalan Ara 1, Masai, 81750	+60143048118
 Belto	52605	14100	134	89	1	21, Jln Sierra Perdana 4, Masai, 81750	+60187925795
 Chang Hoon Snooker Training Centre	33165	1146	308	89	1	1-01, Jln Kota 1/2, Masai, 81750	+60122277884
 Cove Care Clinic	32762	574	669	89	1	37, Jln Kota 3, Masai, 81750	+60137750037
-FunWorld Bandar Seri Alam	51711	7829	271	89	1	Funworld Bandar Seri Alam, Masai, 81750	+60142856974
+FunWorld Bandar Seri Alam	51711	7829	271	0	0	Funworld Bandar Seri Alam, Masai, 81750	+60142856974
 Ice Hair Design and Make Up Studio	33569	977	111	89	1	16, Jln Kota 1/3, Masai, 81750	+6073824802
 Kitty Noodles House	56075	1336	10	89	1	34, Jalan Ara 2, Masai, 81750	+601120845071
 Klinik Asia Masai	61593	4298	159	89	1	140, Jalan Tanjong, Masai, 81750	+601110687422
@@ -370,7 +370,7 @@ Goyang Motorsport	51825	2031	72	85	1	71, Jalan Sena 1, Masai, 81750	+60162621165
 KAEFER (Malaysia) SdnBhd.	16315	104	654	85	1	no 08, 02, Jalan Permas 15, Masai, 81750	+6073885116
 Kuil Arulmigu Raja Kaliamman Alayam	55011	537	264	85	1	Jalan Ara 2, Masai, 81750	+6072554444
 Living Hope Church	18881	353	264	85	1	92-01, Jalan Permas 15/1, Bandar Baru Permas Jaya, Masai, 81750	+60167351005
-MR Detroit Motorworks - Service Centre & Repairs	35908	3055	150	85	1	15 Jalan Kempas 1B, Masai, 81750	+601129570786
+MR Detroit Motorworks - Service Centre & Repairs	35908	3055	150	85	0	15 Jalan Kempas 1B, Masai, 81750	+601129570786
 Masai Heng Motor Co	64961	5915	150	85	1	5 Jalan Cempaka, Masai, 81750	+6072510368
 RV Battery Supplies	52923	10699	396	85	1	83, Jalan Sierra Perdana 2/1, johor, 81750	+60102630563
 Restoran Di Rinting	50056	4351	2	85	1	77, Jln Balau 3, Masai, 81750	+60127888009
@@ -419,7 +419,7 @@ Police Station Masai	61133	2484	156	83	0	Jalan Masai, 81750
 SK Pharma	32711	1879	181	83	0	45, JALAN KOTA 3, TAMAN CAHAYA KOTA PUTERI, Masai, 81750	+60165401786
 Sakthi Boutique	33734	972	310	83	1	No.15-1, Taman, Jln Kota 1/3, Masai, 81750	+60173075640
 Sia Traditional Chinese Medicine	32403	412	281	83	1	9，JLN KOTA 3/1, TMN, Masai, 81750	+60182089333
-TMG Pyramid Sdn Bhd	64409	5766	135	83	1	95 Jalan Masai Utama 1, 81750	+60146180978
+TMG Pyramid Sdn Bhd	64409	5766	135	83	0	95 Jalan Masai Utama 1, 81750	+60146180978
 Taman Cahaya Kotaputri	32989	1994	135	83	0	10 Jalan Jelatang 27, Masai, 81750	
 Tnb Metering P.Gudang	64636	36965	243	83	1	Pasir Gudang	+6072512721
 Warung ABC Cik Eton	58658	2880	2	83	1	Jalan Meranti 11, Masai, 81750	+60126445691
@@ -438,7 +438,7 @@ Nippon Paint Malaysia	37171	3436	71	82	0	Jalan Jelatang, Masai, 41200	+603516135
 P&L KOLAM Pancing	51404	9594	334	82	1	lot 811,kuala masai, Kampung Kuala Masai, 81750	+60197871777
 Restoran Beriani Mat2U	52548	14533	2	82	1	14, Jln Sierra Perdana 4/1, Masai, 81750	+6073868632
 Shipcon ENgineering	50300	13310	233	82	1	114-01, Jln Sierra Perdana 4/1, Masai, 81750	+6073885545
-TMG Pyramid Sdn Bhd	63624	8721	135	82	1	95 Jalan Masai Utama 1, 81750	+60146180978
+TMG Pyramid Sdn Bhd	63624	8721	135	0	0	95 Jalan Masai Utama 1, 81750	+60146180978
 Tnb Metering P.Gudang	62003	33481	243	82	1	Pasir Gudang	+6072512721
 华山烧腊	62270	5889	44	82	1	2-18, Jalan Jagung, Masai, 81750	+6072514485
 客人來美食坊	37296	3740	2	82	1	1 Jalan Jelatang 14, Masai, 81750	+60167637567
@@ -467,8 +467,8 @@ Vertex Printing	32379	645	222	81	0	28 Jalan Kota 3/1 Cahaya Kota Puteri, Masai, 
 YTL Pasir Gudang Power Station	60467	31768	243	81	1	Pasir Gudang	+6007252620
 满城香福州手工包点	40919	6162	11	81	1	26 Jalan Jelatang 33, Masai, 81750	+60189125068
 BS Family Thai Massage	33074	2214	224	80	1	17, Jln Kota 1, Masai, 81750	+60187800414
-Char Kuey Teow Boss R&Z Kitchen 1	49698	7066	2	80	1	Jalan Persiaran Pantai Senibong, Masai, 81750	+601131534619
-Char Kuey Teow Boss R&Z Kitchen 1	13318	6955	2	80	1	Jalan Persiaran Pantai Senibong, Masai, 81750	+601131534619
+Char Kuey Teow Boss R&Z Kitchen 1	49698	7066	2	80	0	Jalan Persiaran Pantai Senibong, Masai, 81750	+601131534619
+Char Kuey Teow Boss R&Z Kitchen 1	13318	6955	2	0	0	Jalan Persiaran Pantai Senibong, Masai, 81750	+601131534619
 Edaran Ilmu Didik	63015	5293	194	80	1	19 Jalan Pasar, Masai, 81750	+6072530077
 Escapefour Outdoor Johor	50864	14988	488	80	1	B2-GF-13, Pangsapuri Sierra Meridin, Jalan Sierra Perdana 6/3, Masai, 81750	+60167166346
 Gedung Ten Ten Masai	64666	4847	239	80	0	2-14, Jalan Belibis, Masai, 81750	+60129212684
@@ -527,13 +527,13 @@ YOL Motorwork	62265	7609	134	78	1	87 Jalan Masai Utama 2, 81750	+601136746393
 Actual Builder Sdn. Bhd	50705	367	26	77	0	Jalan Jelatang 4 Taman Megah Ria, 81750 Masai, Johor	+6073886624
 Akademi QORI Muslim	50005	4495	90	77	1	79 Jalan Balau 3, Masai, 81750	+601161156144
 Al Fayed Corner	46387	1677	121	77	0	Jalan Api-Api, Masai, 81750	
-Alifbata Mobile & Repair	59670	3766	189	77	0	03-15 block A, Permas City, Kawasan Perdagangan Permas Utara, Jalan Permas Utara, Permas Jaya, 81750 Masai, Johor	+60177440070
+Alifbata Mobile & Repair	59670	3766	189	0	0	03-15 block A, Permas City, Kawasan Perdagangan Permas Utara, Jalan Permas Utara, Permas Jaya, 81750 Masai, Johor	+60177440070
 Anfiled Megah Ria	31596	2957	458	77	0	Jelatang 16, JB, 81750	
 Arshines Store	56371	107	239	77	1	2 Jalan Suria 7, Masai, 81750	+60167704750
 Asam Pedas Rinting Bistro	51456	1732	44	77	0	91 Jalan Sena 1, Masai, 81750	
 Ayam Gepuk Bang Ujang	51586	259	152	77	0	No. 17, Masai, 81750	+601169842010
 Balai Polis Masai	55313	2827	48	77	0	Masai, 81750	
-Balai Polis Plentong - Official	65473	7327	48	77	1	Jalan Bunga Matahari, Masai, 81750	+6073873122
+Balai Polis Plentong - Official	65473	7327	48	0	0	Jalan Bunga Matahari, Masai, 81750	+6073873122
 Balai Polis Tmn Rinting	49100	1804	5	77	0	Jalan Keruing, Masai, 81750	
 Bazar Ramadhan Pekan Masai	64660	940	44	77	0	Sepanjang Jalan, Masai, 81750	
 Ben Soon Exhaust & Windscreen	56911	1448	150	77	1	64 Jalan Ara 2, Masai, 81750	+60189195678
@@ -641,7 +641,7 @@ Pantech Corporation Sdn Bhd	61974	16950	360	76	1	PTD 204334, Jalan Platinum Utam
 Senibong Seafood Village, Johor	13954	6846	95	76	1	39, Persiaran Pantai, Kampung Senibong, Masai, 81750	+60192680296
 UV World Automobile	59869	1518	61	76	1	PTD 92770, Jalan Meranti, Masai, 81750	+60127898858
 CIMB Bank	56172	457	178	75	1	No. 15, Jalan Suria 3, Johor, Masai, 81750	+6072525520
-D'Carlton Seaview Residences	34918	1003	6	75	0	15, Jalan Kempas, Masai, 81750	+6072887855
+D'Carlton Seaview Residences	34918	1003	6	0	0	15, Jalan Kempas, Masai, 81750	+6072887855
 Hna Auto Services	44521	5974	150	75	1	Jalan Ketapang 9, Masai, 81750	+60137789771
 KTC Hardware & Trading Sdn Bhd	56689	417	71	75	1	21 Jalan Suria 3, Masai, 81750	+60122517037
 Kian Seng Auto Accessories and Canvas	55307	905	87	75	1	1, Jalan Ara 2, Masai, 81750	+6072513296
@@ -671,7 +671,7 @@ Balai Polis Masai	61149	1891	48	74	0	JKR No.4621, Jalan Lama, Masai, 81750	+6072
 Episodes Physio Rehab Masai	48503	4662	284	74	1	KSL@AVERY PARK G-02, Indah, Pangsapuri Rinting Indah, Jln Rinting, Taman Rinting, Masai, 81750	+60182786415
 J&F Printing Studio	17379	288	514	74	1	01-50, Jalan Permas 15/1, Masai, 81750	+60106623274
 LH Auto Gate & Security System Supply	44350	5508	489	74	1	28, Jalan Ketapang 9, Masai, 81750	+60189466492
-Masai Temple	56496	197	90	74	1	137 Jalan Sekolah, Masai, 81750	
+Masai Temple	56496	197	90	74	0	137 Jalan Sekolah, Masai, 81750	
 Medicare Pharmacy	62674	5908	181	74	1	15, Jalan Jagung, Masai, 81750	+6072526882
 PETRONAS - Taman Rinting	51131	976	41	74	0	Lot PTD 205161, HSD 484338, Taman Rinting, Mukim Plentong, Masai, 81750	+60137992506
 Padang Awam Masai	63835	3301	129	74	0	Jalan Merbah, Masai	
@@ -690,7 +690,7 @@ Ashokaa Village	55802	1052	60	73	1	15, Jalan Ara 2, Masai, 81750	+6072562324
 City-Link Express	62788	8439	461	73	1	City-Link Express , 33 Ground Floor, Jalan Masai Utama 1, Taman Masai Utama, 81750	+6072542558
 Ezriders Cafe	57258	575	2	0	0	9 Jalan Nusaria 3/2, Gelang Patah, 81550	
 Generasi Prestij Resources	49584	12540	227	73	1	153, Jalan Sierra Perdana 4 Taman Sierra Perdana, Masai, 81750	+6073865447
-JB Flooring Vinyl Tiles Carpet	18084	270	338	73	1	2 Jalan Permas 15, Masai, 81750	+60146888208
+JB Flooring Vinyl Tiles Carpet	18084	270	338	0	0	2 Jalan Permas 15, Masai, 81750	+60146888208
 Jln Api Api Taman Megah Ria	44253	3168	64	73	0	Jalan Api-Api, Taman Megah Ria, Masai, 81750	
 Kaki Belacan	65188	4697	44	73	0	Jalan Belibis, Masai, 81750	
 Kg Kuala Masai	51296	18680	64	73	0	Masai	
@@ -748,19 +748,19 @@ Snackversal	32875	1654	55	71	1	TAMAN CAHAYA KOTA PUTERI, 10, Jln Kota 1/1, Masai
 Sugarbomb Rinting Outlet Sugar Vendor Shoppe	51552	5581	25	71	0	9 Jalan Balau 3, Masai, 81750	
 Surau Malabar Masai Muslim Jama'ath	63624	863	145	71	1	2, Jalan Punai, Masai, 81750	
 TipTop Barbershop PG	58037	7122	110	71	1	Taman Rinting, Masai, 81750	+601161107277
-VipEmpire JB	33046	1239	2	71	1	2 Jalan Kota 1/2, Masai, 81750	+60197755334
+VipEmpire JB	33046	1239	2	0	0	2 Jalan Kota 1/2, Masai, 81750	+60197755334
 得運好咖啡	33848	1304	10	71	0	No. 36-G, Jalan Kota 1/3, Taman Cahaya Kota Puteri, Masai	
 E Cube Childcare Centre (Permas Jaya)	16338	92	84	70	1	12-G, Jalan Permas 15/1, Masai, 81750	+60127179443
 EZ English Centre. Pusat Tuisyen Minda Berjaya	51928	9041	56	70	1	63 Jalan Sierra Perdana 2/7, Masai, 81750	+60127684062
 GBS Hardware	52087	14240	71	70	1	36, Jln Sierra Perdana 4/1, Masai, 81750	+60149311931
 HR One Stop Motor	62992	5610	383	70	1	20 Jalan Sungai Masai, 81750	+60167669021
-KZ Fiscal Consultant- KZFC	51603	13239	341	70	1	2 Jalan Keruing 10, Masai, 81750	+60197511192
+KZ Fiscal Consultant- KZFC	51603	13239	341	70	0	2 Jalan Keruing 10, Masai, 81750	+60197511192
 Kalu Vinayagar Temple	18329	4300	264	70	1	Masai	
 Kame Save Shop	49658	4066	31	70	1	99 Jalan Balau 3, Masai, 81750	+60197788874
 Kopitiam & Cafe	52388	388	6	70	0	53 Jalan Sena 2, Masai, 81750	+60167214608
 Legasi Selatan Sdn. Bhd.	49800	12734	233	70	0	143 Jalan Sierra Perdana 4, Masai, 81750	
 Masai	62515	3933	6	70	0	10, Jalan Terkukur, Masai, 81750	
-Masai Temple	64528	2900	90	70	1	137 Jalan Sekolah, Masai, 81750	
+Masai Temple	64528	2900	90	0	0	137 Jalan Sekolah, Masai, 81750	
 Oxy Beauty Megah Ria	32659	1820	224	70	1	01 Jalan Kota 1, Masai, 81750	+601111882782
 Persatuan Kebajikan Mesra Megah Ria	41659	5508	98	70	0	1, Jalan Jelatang 36, Masai, 81750	+60127179633
 Pusat Urutan Tradisional & Akupuntur Cahaya	62799	4997	391	70	1	No 11A, Jalan Pasar, Masai, 81750	+60137566667
@@ -771,8 +771,8 @@ Sri Bumisakthi Rathhn Matha Maha Durghaiyamman	64398	510	264	70	1	99A, Jalan Pek
 Stern Autowerks	33643	1664	150	70	1	36 Jalan Kota 1/2, Masai, 81750	+60127118484
 Tadika Seri Benih	51905	2113	106	70	1	69A, Jalan Sena 1, Masai, 81750	+6073888264
 Tadika Suria Senyum	49635	7736	106	70	1	2, Jalan Balau 11, Masai, 81750	+60104081018
-善纳舍利壇	36334	4066	90	70	1	38 Jalan Jelatang 13, Masai, 81750	+60187939888
-善纳舍利壇	40465	5967	90	70	1	38 Jalan Jelatang 13, Masai, 81750	+60187939888
+善纳舍利壇	36334	4066	90	70	0	38 Jalan Jelatang 13, Masai, 81750	+60187939888
+善纳舍利壇	40465	5967	90	0	0	38 Jalan Jelatang 13, Masai, 81750	+60187939888
 ABC Pasir Gudang	58134	1533	74	69	0	6, Jalan Meranti 5, Masai, 81750	+60162400012
 Bakso masai	64836	2507	108	69	0	67, Jalan Sekolah, Masai, 81750	+60167579075
 CT Best Auto Works	39008	228	491	69	0	7, Jalan Cenderai 28, Masai, 81750	+60167601188
@@ -828,14 +828,14 @@ Lorong 61 Lok Lok & Bubble Tea	33763	940	58	0	0	61 Jalan Sentral 2, Iskandar Put
 Restoran Hasyima	37569	2601	2	67	0	43, Jalan Kempas 16, Masai, 81750	+6073822002
 SK Magic Masai	64039	5181	12	67	0	5 Jalan Tengah, Masai, 81750	+60105169879
 TML Remittance Center	62810	5024	355	67	0	No.11, Jalan Pasar, Masai, 81750	+60197122771
-Top 88 magic saloon	65155	5088	224	67	0	1 Jalan Bayan, Masai, 81750	+60125211419
+Top 88 magic saloon	65155	5088	224	0	0	1 Jalan Bayan, Masai, 81750	+60125211419
 You Heng Auto Service Centre	17743	280	150	67	0	60G, Jalan Permas 15/1, Masai, 81750	+60167621188
 碧海鲜海産	46415	10279	95	67	0	42 Jalan Beringin 12, Masai, 81750	+601155854998
 Asam Pedas Kak Ano	62054	15373	2	66	0	1, Jalan Balai Raya, Pasir Gudang, 81700	+60197857121
 Char Kuey Teow Berapi Sierra Perdana Masai	52399	9996	727	66	0	Jalan balau 13, Masai, 81750	+601111409364
 El Mukmin Al Quran Centre - EMAC	52838	10085	56	66	0	1 Jalan Sierra Perdana 2/7, Masai, 81750	+60122516406
 La Cour	13943	6796	10	66	0	Grand Seafood Senibong Seafood Restaurant, 1 Pinggiran Senibong, Masai, 81750	+60197703556
-La Cour	24354	4677	10	66	0	Grand Seafood Senibong Seafood Restaurant, 1 Pinggiran Senibong, Masai, 81750	+60197703556
+La Cour	24354	4677	10	0	0	Grand Seafood Senibong Seafood Restaurant, 1 Pinggiran Senibong, Masai, 81750	+60197703556
 Lovely homestay permas jaya	14728	259	1	66	0	68, Jalan Permas 13/10, Masai, 81750	+60108826877
 Pak Mat Western Frozen	49891	13130	311	66	0	132, Jln Sierra Perdana 4/1, Masai, 81750	+601137384789
 Purnama barbers	51678	2833	110	66	0	51, Jalan Sena 9, Masai, 81750	+60167148375
@@ -850,10 +850,10 @@ Crank Autoworks	36818	1781	150	65	0	25, Jalan Kempas 15, Masai, 81750	+601278092
 Daarul Faqeeh	51581	295	287	65	0	11- 02, Jln Tembusu 1, Masai, 81750	+60189108322
 Drip Drop Cash & Carry	33911	1861	247	65	0	G-08, Taman Cahaya, Block A, Jalan Jelatang 1, Masai, 81750	+60104647057
 Fawwaz Homestay Masai Pasir Gudang	44999	664	1	65	0	6 Jalan Keruing, Masai, 81750	+60127538566
-Fawwaz Homestay Masai Pasir Gudang	49345	2155	1	65	0	6 Jalan Keruing, Masai, 81750	+60127538566
+Fawwaz Homestay Masai Pasir Gudang	49345	2155	1	0	0	6 Jalan Keruing, Masai, 81750	+60127538566
 Fong Frozen Foods	40811	6080	360	65	0	Jalan Jelatang 37, Bahru, Masai, 81750	+60197643553
 Haven Homestay	30646	1068	70	65	0	Jalan Mersawa 16, Masai, 81750	+60169216211
-KZ Fiscal Consultant- KZFC	45534	664	341	65	0	2 Jalan Keruing 10, Masai, 81750	+60197511192
+KZ Fiscal Consultant- KZFC	45534	664	341	0	0	2 Jalan Keruing 10, Masai, 81750	+60197511192
 Mah Sing Properties - Sierra Perdana	51854	9381	77	65	0	Sales Office Sierra Perdana, Jalan Sierra Perdana 2/1, Taman Sierra Perdana, Masai, 81750	+6073874888
 Mus Mini Malaysian Job	50107	13262	45	65	0	No118, Jalan Sierra 4/1, Masai, 81750	+60127919060
 Posstore Courier & Post Service - Taman Rinting	53424	3210	244	65	0	1 Jalan Sena 1, Masai, 81750	+60167124029
@@ -975,7 +975,7 @@ Muse Beauty 慕欣姿颜堂	32654	240	224	58	0	50, Jalan Kota 3/1, Masai, 81750	
 Onni pet house	56894	5872	315	58	0	115, Jalan Cendana 1, Masai, 81750	+601112086338
 Persatuan Penganut Atmasakthi Shirdi Sai Baba Illam	51666	1132	90	58	0	11, Jalan Sena 2, Masai, 81750	+60167982474
 Poliklinik uk's	34930	1004	188	58	0	23 Jalan Kempas 16, Masai, 81750	+60167831589
-Poliklinik uk's	37273	2431	188	58	0	23 Jalan Kempas 16, Masai, 81750	+60167831589
+Poliklinik uk's	37273	2431	188	0	0	23 Jalan Kempas 16, Masai, 81750	+60167831589
 Pusat Dobi Delima Chuci	50631	4871	283	58	0	57 Jalan Balau 3, Masai, 81750	+60137510913
 Pusat Rawatan Islam Terapi Hijau	51888	791	96	58	0	No 29, Jalan Sena 2, Masai, 81750	+60127641544
 Sierra Perdana Gamefarm	51518	9459	142	58	0	6 Jalan Sierra Perdana 1, Masai, 81750	+60197878462
@@ -1064,7 +1064,7 @@ Ct Roha Hassan	45027	2335	147	53	0	11 Jalan Api-Api 2, Masai, 81750	+60127484887
 Devi bridal	56137	816	224	53	0	28, Jalan Ara 1, Masai, 81750	+60187667997
 Emperor Thai Spa	33336	1753	23	53	0	17 Jalan Kota 1/1, Masai, 81750	+60187800414
 Gemini Hair Studio	33399	777	110	53	0	TAMAN CAHAYA, 5, Jln Kota 1/3, Masai, 81750	+60165003340
-Global Active Engineering SDN BHD	35071	1327	233	53	0	NO.08 Jalan Bayan 31/1 Taman Megah Ria, Masai, 81750	+60197679897
+Global Active Engineering SDN BHD	35071	1327	233	0	0	NO.08 Jalan Bayan 31/1 Taman Megah Ria, Masai, 81750	+60197679897
 Hydro Metal Sdn. Bhd	64631	29496	45	53	0	1 Jalan Perak, Pasir Gudang, 81700	+6072521848
 Juang Mobile Tech Enterprise	52810	3297	53	53	0	24, Jalan Sena 9, Masai, 81750	+601126747973
 Lash Touché Beauty House	52661	14648	224	53	0	Jalan Sierra Perdana 6/3 Taman Sierra Perdana, Masai, 81750	+60106685881

@@ -1,6 +1,6 @@
 1825 Gallery Hotel	25543	65288	1	99	0	27, Jln. Bunga Raya, Melaka, 75100	+6062882868
 362 Penang Prawn Noodles(槟城正宗虾面)	53362	24681	399	99	1	46, Jalan Seri Rama, Ayer Keroh, 75450	+60174861227
-7-Eleven	23079	61869	31	99	1	7 Jalan Persisiran Bunga Raya, Melaka, 75100	+6062815994
+7-Eleven	23079	61869	31	0	0	7 Jalan Persisiran Bunga Raya, Melaka, 75100	+6062815994
 7-Eleven	44276	43688	31	99	0	No. 21 (GF, Jalan DR 1, Bukit Baru, 75150	+6062317917
 707 Hotel Melaka	11702	64610	1	99	0	No.2A, Jalan KLJ4, Taman Kota Laksamana Jaya, Melaka, 75200	+6062839707
 AB Coffee Brewers	25577	64392	6	99	0	87, Jln. Bunga Raya, Kampung Jawa, 75100 Melaka	
@@ -422,7 +422,7 @@ Al Istiqlal Mosque	19404	20500	36	98	1	Jalan Chengal, Batu Berendam, 75350
 Along Cafe	28188	45540	2	98	1	Bachang, 75400	+60198665869
 Arang Cafe - Kilang Makan	22021	55864	95	98	1	150, Jalan Tun Ali, Melaka, 75300	+601155004310
 Arulmigu Sannasimalai Andavar Temple	6274	18572	264	98	1	Jalan Pantai Cheng, Bertam, 75260	+60193654374
-Asam Pedas King	26515	63347	2	98	1	86 Jalan Bendahara, Melaka, 75100	+60125132553
+Asam Pedas King	26515	63347	2	98	0	86 Jalan Bendahara, Melaka, 75100	+60125132553
 Asam Pedas Lagenda Restaurant	22340	54903	2	98	1	24, Jln Lagenda 3, Melaka, 75400	+6062888844
 Asam Pedas Pasar Borong Batu Berendam	16936	23785	16	98	1	12, Jalan Iks M4, Batu Berendam, 75350	+60104525255
 Atas Restaurant – Heritage Riverside Dining in Melaka	25264	65235	2	98	1	29, Jln. Bunga Raya, Melaka, 75100	+60126093690
@@ -701,8 +701,8 @@ Z. Hashim & Co.	677	10669	342	98	1	47D, Jalan Ayu, Cheng, 75250	+6063123001
 源記茶餐室 Juan Kee Kopitiam	23814	65424	121	98	1	96, Jalan Hang Kasturi, Melaka, 75200	+60175325033
 绿源素食 L.C. Vegetarian Food	43377	29279	184	98	1	652A Jalan Delima 3, Bukit Baru, 75450	+6062320563
 铭亮海鲜茶餐厅	614	9808	2	98	1	13 Jalan Seri 6, Cheng, 75250	+60138695686
-阿汉莆田麵 Hans Noodles	55643	26954	11	98	1	25 Jalan Sri Rama 1, Ayer Keroh, 75450	+60162126471
-阿汉莆田麵 Hans Noodles	53890	24338	11	98	1	25 Jalan Sri Rama 1, Ayer Keroh, 75450	+60162126471
+阿汉莆田麵 Hans Noodles	55643	26954	11	98	0	25 Jalan Sri Rama 1, Ayer Keroh, 75450	+60162126471
+阿汉莆田麵 Hans Noodles	53890	24338	11	0	0	25 Jalan Sri Rama 1, Ayer Keroh, 75450	+60162126471
 馬六甲三威宮 Sam Wei Keong Temple	14591	35527	90	98	1	20 Jalan Suria 9, Bachang, 75250	+60126239495
 鱼滑东炎面小食馆	3652	18305	11	98	1	19 Jalan CU 1, Cheng, 75260	+6063357518
 175 Gallery Cafe	20263	65132	28	97	0	175, Jalan Tun Tan Cheng Lock, Melaka, 75250	+60178250175
@@ -842,7 +842,7 @@ Mohan Barber Shop	49169	20072	110	97	1	47, Jalan Takh 15, Ayer Keroh, 75450	+601
 Moobaby BBQ Steamboat	19762	55651	3	97	1	32, Jalan Tun Perak, Kampung Enam, 75300 Melaka	+60124848771
 NAV Eye Specialist Clinic	26731	61688	685	97	1	Unit 3:08A, Level 3, Putra Specialist Hospital, 169, Jalan Bendahara, Melaka, 75100	+60122533083
 Nasi Ambeng Mama	47587	9620	2	97	1	no 45, Jalan TU41, Taman Tasik Utama, Ayer Keroh	+60196014837
-Nasi Ayam Bukit Serindit Melaka	39128	58256	152	97	1	Kompleks Perniagaan Kota Syahbandar, 2 Jalan Kpks 7, Melaka, 75200	+60123587481
+Nasi Ayam Bukit Serindit Melaka	39128	58256	152	0	0	Kompleks Perniagaan Kota Syahbandar, 2 Jalan Kpks 7, Melaka, 75200	+60123587481
 Neighbour Aunty Wang Cafe	495	2589	28	97	1	Utama, 27, Jalan Inang 2, Paya Rumput, 76450	+60122398617
 Ninso Melaka	39958	51745	31	97	1	21 Jalan M 19, Bukit Baru, 75450	
 Ninth Street Live Band Bar	10393	63358	2	97	1	No 9 & 11, Jln KLJ 9, Melaka, 75200	+60132402013
@@ -1148,7 +1148,7 @@ The Windmill Station Kota Laksamana Melaka	12322	65022	139	96	1	2 Jalan KLJ 1, M
 Thor Fitness Melaka	49083	20059	49	96	1	41-1, Jalan Takh 15, Ayer Keroh, 75450	+60172541429
 Tiam Heng Machinery	10467	51560	136	96	1	146-B & 146-C, Jalan Kesidang 1/10 Taman Kesidang Seksyen 1 Bachang, Melaka, 75250	+6063345110
 Tsukiyaki 椿鮨	8846	63971	175	96	1	K6, JALAN KPKS 1 KOMPLEKS PERNIAGAAN, Melaka, 75200	+60108662088
-Tuft Hair Studio	48531	39334	224	96	1	Melaka Mall Ayer Keroh, Bukit Baru, 75250	+6062328896
+Tuft Hair Studio	48531	39334	224	96	0	Melaka Mall Ayer Keroh, Bukit Baru, 75250	+6062328896
 UNITAR Melaka	21902	63016	56	96	1	No. 112, 114 & 116, Jalan Kubu, Melaka, 75300	+6062860686
 VVIP Cuestar Snooker Pool and Sport Bistro	4488	42895	308	96	1	B-2, No. B-2-6, 7, Jalan PPP 3 Plaza, Balai Panjang, 75250	+60162076443
 Volkswagen Melaka	38639	51174	61	96	0	259-1, Jl. Bukit Palah, Bukit Piatu, 75150	+60133303465
@@ -1259,7 +1259,7 @@ Kapten Pisang	24928	49047	74	95	1	Jalan Cempaka 1, Bachang, 75400	+60162258743
 Kedai Makan Merah	27756	16511	16	95	1	Batu Berendam, 75350	+60173314977
 Kedai Muzik Soon Kim Hok	21492	63005	457	95	1	77, Jalan Tan Chay Yan, Melaka, 75300	+6062848001
 Kelinik Ayer Keroh	55637	21216	188	95	1	25, Lorong Setia 1, Ayer Keroh, 75450	+6062326404
-Kilang kertas LEKOK PAPER SDN.BHD	10182	27387	45	95	1	1 Jalan TTC 4, Bertam, 75250	
+Kilang kertas LEKOK PAPER SDN.BHD	10182	27387	45	95	0	1 Jalan TTC 4, Bertam, 75250	
 King Kunyit Ayer Keroh	47638	8336	16	95	1	4, Jalan TU 42, Ayer Keroh, 75450	+60143444996
 Kitchen Delight Restaurant	37853	55370	32	95	0	37, Jalan Bpm 13, Bukit Piatu, 75150	+6062816049
 Klinik Paediatrik Hospital Melaka	33302	49097	34	95	0	Bukit Piatu	
@@ -1287,11 +1287,11 @@ Mohan Barber Shop	53458	19105	110	95	1	577 A, Jalan Utama, Ayer Keroh, 75450	+60
 Monsant Hair and Beauty Salon	12225	64003	224	95	1	25, Jalan KLJ 6, Melaka, 75200	+60166285169
 Montage Saloon	12475	63722	111	95	1	41, Jalan KLJ 6, Melaka, 75200	+60166630651
 Morten Dessert Cafe	24490	60272	203	95	1	100, Lorong Tun Mamat 1, Melaka, 75300	+60122582244
-Muk By Victoria Home Melaka	11303	60967	1	95	1	60 Lorong Tengkera Pantai 2B, Melaka, 75200	+60109296574
-Muk By Victoria Home Melaka	17322	62490	1	95	1	60 Lorong Tengkera Pantai 2B, Melaka, 75200	+60109296574
+Muk By Victoria Home Melaka	11303	60967	1	95	0	60 Lorong Tengkera Pantai 2B, Melaka, 75200	+60109296574
+Muk By Victoria Home Melaka	17322	62490	1	0	0	60 Lorong Tengkera Pantai 2B, Melaka, 75200	+60109296574
 Murabbi Child Care Centre	39668	51604	278	95	1	7, Jalan PNBBU 2, Bukit Piatu, 75150	+601118811987
 My Smile Dental	841	2625	6	95	0	30, Jalan Inang 1, Paya Rumput, 76450	+6063351711
-Nasi Gunting Haji Awal, Melaka Sentral	25753	46682	44	95	1	Jalan Sentral, Bachang, 75450	
+Nasi Gunting Haji Awal, Melaka Sentral	25753	46682	44	95	0	Jalan Sentral, Bachang, 75450	
 Nasi Lemak Duyong	64353	60708	121	95	1	Batu 4 1/2, Duyong, 75460	+60193919288
 Nur Nazam Car Wash	23312	55882	274	95	1	Jalan Panglima Awang, Melaka, 75400	+60138521840
 Ooi Dental Taman Lagenda	20820	52358	35	95	1	37, Jalan Lagenda 1, Melaka, 75400	+60182617088
@@ -1347,7 +1347,7 @@ Temple of Fine Arts Malacca	45471	44337	98	95	1	5392 C, Jalan Datuk Palembang, B
 The Shore Malacca River	25383	62101	243	95	1	27 Jalan Bunga Raya, Melaka, 75100	+60178466992
 The Vege Garden	12703	33230	184	95	1	9, Jalan Rahmat 2, Bachang, 75250	+60103909553
 Thien Thien Restaurant 天天鸡饭	11980	33840	11	95	1	38 Jalan Rahmat 4, Bachang, 75250	+60162312178
-Tobacco Shop LGD	28877	51035	339	95	1	389H Jalan Mawar, Peringgit, 75400	+60182079568
+Tobacco Shop LGD	28877	51035	339	95	0	389H Jalan Mawar, Peringgit, 75400	+60182079568
 Ton Japanese House	49959	20472	164	95	1	55, Jalan MH 1, Ayer Keroh, 75450	+60106665838
 Tong Bee's Stall	25941	63224	95	95	1	Off Jalan Bunga Raya, Melaka, Malacca Town, 75100	+60165004490
 Toyo Tire Mohamad Fahmi Tyre & Vehicle Service Centre	57258	40982	104	95	1	No. 26, Jln Kompleks Niaga Merak Mas, Bukit Katil, 75450	+60145003671
@@ -1374,7 +1374,7 @@ Zhing Kee Roast Shop	43031	29473	11	95	1	No.652J, Bukit Baru, 75450	+60122502959
 新友和夜市煮炒	55603	19388	147	95	1	60 Lorong Setia 1, Ayer Keroh, 75450	+60166962465
 百里香餐室	17908	27356	11	95	1	Jalan Merdeka Permai, Batu Berendam	
 馬六甲 忠靈宮 黑虎洞 張公聖君	48224	61995	257	95	0	527-1,Kampung Bukit Godek Semabok, 75050	+60126016719
-馬六甲 忠靈宮 黑虎洞 張公聖君	48600	58376	257	95	1	527-1,Kampung Bukit Godek Semabok, 75050	+60126016719
+馬六甲 忠靈宮 黑虎洞 張公聖君	48600	58376	257	0	0	527-1,Kampung Bukit Godek Semabok, 75050	+60126016719
 马六甲华德宫古庙《温府王爷》	21583	64234	90	95	1	4 Jalan Tokong, Melaka, 75200	+60126361528
 马六甲基督教会	14757	24634	145	95	1	1, Jalan Iks M6, Batu Berendam, 75350	
 马六甲普音寺	16395	53517	257	95	1	4 Jalan Kesidang 3, Melaka, 75200	+6063376946
@@ -1531,7 +1531,7 @@ Texas Instruments Melaka	33899	39212	27	94	1	Jalan Batu Berendam, Bukit Baru	+60
 Thai Lane Restaurant	40606	30908	3	94	1	691J jalan perak taman megah bukit beruang, Bukit Baru, 75450	+60169331628
 The Shore Sky Tower	24513	61144	6	94	0	193, Pinggiran @ Sungai Melaka, Jalan Persisiran Bunga Raya, 75100	+6062883833
 The Sky Deli Restaurant	24746	61130	2	94	1	The Shore, Melaka, 75100	+6062883833
-Tobacco Shop LGD	26151	51087	339	94	1	389H Jalan Mawar, Peringgit, 75400	+60182079568
+Tobacco Shop LGD	26151	51087	339	0	0	389H Jalan Mawar, Peringgit, 75400	+60182079568
 Top Grand Sanitaryware	10541	64468	441	94	1	KOMPLEKS PERNIAGAAN KOTA SYAHBANDAR, 6, Jln KPKS1, Melaka, 75200	+6062880184
 U Mobile Cheng	113	10054	156	94	1	90, Jalan Cheng Baru 1, 75250	+60108889957
 UTeM Holdings Sdn Bhd	41545	4818	211	94	1	1, Jalan TU 62, Ayer Keroh, 75350	+6062330082
@@ -1557,8 +1557,8 @@ redcup 레드컵 @Melaka branch	8760	62710	177	94	1	4, JALAN PNN 1, Melaka, 7520
 關雲宮协天大帝	18500	6798	90	94	1	26 Jalan MJ 57, Batu Berendam, 75350	+60166123633
 香园鱼翅冷气酒家	824	13469	11	94	1	Cheng	+60126877118
 马六甲紫竹林	18022	21433	145	94	1	17, Jalan Chengal 2, Batu Berendam, 75350	+60183174942
-马六甲靈仙壇	11451	39498	257	94	1	4 Jalan Malim Jaya 1/1, Bachang, 75250	
-马六甲靈仙壇	9779	45775	257	94	1	4 Jalan Malim Jaya 1/1, Bachang, 75250	
+马六甲靈仙壇	11451	39498	257	94	0	4 Jalan Malim Jaya 1/1, Bachang, 75250	
+马六甲靈仙壇	9779	45775	257	0	0	4 Jalan Malim Jaya 1/1, Bachang, 75250	
 马龙仔茶馆	21327	10800	242	94	1	24 Jalan MJ 13, Batu Berendam, 75350	
 黑桃A酒吧 Black Jack Cafe Enterprise	8851	63590	5	94	1	Kompleks Perniagaan, 7, Jalan KPKS 7, Melaka, 75200	+60128078628
 龍城茶餐室	12231	33326	121	94	1	38 Jalan Rahmat 4, Bachang, 75250	+60143674996
@@ -1808,8 +1808,8 @@ Emico Enterprise Sdn. Bhd	13260	28857	71	92	1	2, Jalan Abadi 3, Taman Malim Jaya
 Emonvox Pharmacy	37472	51371	181	92	1	3564, Jalan Bukit Baru, 75150	+6062810933
 Eurojaya Precision	8390	19294	124	92	1	27, 75250, Jalan TTC 16, Cheng, 75260	+6063374501
 F One Pitstop	38371	54889	417	92	1	9, Jalan Bpm 13, Bukit Piatu, 75150	+60123673063
-Faithview Hotel & Suites	12037	63824	1	92	1	5 Jalan KL 3/5, Melaka, 75200	+601111889261
-Faithview Hotel & Suites	15382	62795	1	92	0	5 Jalan KL 3/5, Melaka, 75200	+601111889261
+Faithview Hotel & Suites	12037	63824	1	92	0	5 Jalan KL 3/5, Melaka, 75200	+601111889261
+Faithview Hotel & Suites	15382	62795	1	0	0	5 Jalan KL 3/5, Melaka, 75200	+601111889261
 Formosa Hot Pot@寶島什鍋	10627	65186	11	92	1	26, Jalan KPKS 3, Melaka, 75200	+60177471198
 Gangsa Pharmacy	32113	4179	395	92	1	1 Jalan SB 4, Durian Tunggal, 76100	+6065530763
 Globalart Bukit Baru Melaka	39981	50838	535	92	1	Pusat Niaga, 13-1 Jalan PNBBU 1, Jalan Utama, Bukit Piatu, 75150	+60196567618
@@ -1894,7 +1894,7 @@ Paklim Gift and Souvenir	23353	6882	191	92	1	3621, Jalan Angkasa Nuri 1, Durian 
 Pandang Selera Tomyam Seafood	12464	45770	3	92	1	9495, Batu 2 1 2, Jalan Malim, Melaka, 75250	+60182268105
 Pantai Padang Kemunting	25986	61728	22	92	1	Jalan Persiaran Pantai, Melaka, 75100	
 Pegasus Strategic Alliances Sdn Bhd - Marble, Granite	10296	24111	430	92	1	2 Jalan TTC 4, Bertam, 75250	+60123622628
-Pembekal Ayam Gunting & Sotong Raja Melaka	17334	47615	2	92	1	LOT 6484,JALAN BACHANG KG BAKAR BATU,BACHANG, Peringgit, 75300	+60166584442
+Pembekal Ayam Gunting & Sotong Raja Melaka	17334	47615	2	92	0	LOT 6484,JALAN BACHANG KG BAKAR BATU,BACHANG, Peringgit, 75300	+60166584442
 Petronas Ayer Keroh 1	55561	22666	41	92	0	Lot 4351, Jalan Tun Abdul Razak, Ayer Keroh, 75450	+6062326073
 Pinjaman Wang Berlesen-Top One Melaka	24558	46254	279	92	1	25 Jalan PNDD 1, Melaka, 75400	+6062822333
 Pizza Kayu Api Melaka	34787	47946	2	92	1	Lot 896, 2, Jalan Hospital, Bukit Baru, 75150	+60136872016
@@ -1985,7 +1985,7 @@ Zakat Melaka	42438	50159	30	92	1	No.1,3 dan 5,Jalan PNBB 1, Pusat Niaga Bukit Ba
 团和电器 Tuan Hoe Electrical(1966)	255	2841	405	92	0	Tuan Hoe Lifestyle, 2, Block A, PLAZA WANG, Jalan Bachang, Melaka Tengah, 75300 Malacca	+601121955981
 多亿串 Duo Yi Chuan (OTS Food Court)	19991	26863	186	92	1	Jalan IMP 1, Batu Berendam, 75350	+60192639914
 婚纱/晚装/拍摄/化妆发型/gown/ shooting /make up hair do	12219	33202	412	92	1	1 Jalan Rahmat 3, Bachang, 75250	+60192660615
-旭日教育中心	44247	40468	50	92	1	26, Jalan PNBBU 5, Pusat Niaga Bukit Baru Utama, 75150	+60126419292
+旭日教育中心	44247	40468	50	92	0	26, Jalan PNBBU 5, Pusat Niaga Bukit Baru Utama, 75150	+60126419292
 来旺煮炒	44202	46020	10	92	1	4637 Lorong Penghulu Abbas, Bukit Baru, 75150	+601123853733
 渡小娘 Salty Aunty	19894	62090	28	92	1	47B Jalan ONG Kim Wee, Melaka, 75250	+60126799231
 源珍香肉乾	20167	57239	186	92	1	Jalan Gajah Berang, Melaka, 75200	
@@ -2031,7 +2031,7 @@ Donnell Car Service Centre	10240	51393	150	91	1	1 Jalan Pokok Mangga 25, Melaka,
 Double one hair zone	17658	25535	111	91	1	12a, Jalan MP 10, Batu Berendam, 75350	+60166371289
 EE Pilates and Workshop	11639	64098	49	91	1	Jln KLJ 5, Melaka, 75200	+601158619193
 EnnmeYp Low Sugar Lab合作伙伴	1058	9433	2	91	1	MELAKA, Cheng, 75260	+60103150313
-EnnmeYp Low Sugar Lab合作伙伴	1462	38938	2	91	1	MELAKA, Cheng, 75260	+60103150313
+EnnmeYp Low Sugar Lab合作伙伴	1462	38938	2	0	0	MELAKA, Cheng, 75260	+60103150313
 Estika Medispa Melaka	21475	53405	23	91	1	77 Jalan Lagenda 1, Melaka, 75400	+60184734056
 Fatar Hall (Fama Music)	17772	27787	72	91	1	12-1, Jalan Mp5, Batu Berendam, 75350	+60188720713
 Ford Zanna Malaysia	12981	28700	61	91	1	12 Jalan Abadi 1, Bachang, 75250	+60183891992
@@ -2072,7 +2072,7 @@ Kolej Tingkatan Enam Melaka	29929	55850	6	91	0	SMK Durian Daun, Melaka, 75400
 LaCrista Hotel Melaka	22624	61810	1	91	1	LaCrista Hotel Melaka, 146, Jalan Hang Tuah, 75300 Melaka	
 Lao Kan Pong Kopitiam	11451	57982	147	91	1	638, taman sari Indan, Melaka, 75200	
 Larizz Melaka	47360	9410	229	91	1	46, Jalan TU 42, Ayer Keroh, 75450	+60186646144
-Le QUE	21958	62996	28	91	1	110 Jalan Kubu, Melaka, 75300	+60102188626
+Le QUE	21958	62996	28	91	0	110 Jalan Kubu, Melaka, 75300	+60102188626
 M Leisure Fitness Studio	16127	60907	49	91	1	7 Jalan Siantan 2/7, Melaka, 75250	+60123623473
 M Moon Cafe	12037	33557	2	91	1	18, Jalan Rahmat 4, Bachang, 75350	+60162692263
 MCIS Insurance Bhd (Melaka)	27761	63799	26	91	1	138, Jalan Munshi Abdullah, Melaka, 75100	+6062824575
@@ -2107,7 +2107,7 @@ Pasaraya Family Store, Batu Berendam	25611	25270	13	91	1	Gudang JKR 1336, Batu B
 Pdg Property	24024	54249	77	91	1	75400, Jalan Cempaka, Melaka	+6062841919
 Peguam Syarie Melaka: Syahid Yusup & Associates	48099	8944	342	91	1	NO. 20, 1, Jalan TU 40, Ayer Keroh, 75350	+60172589528
 Pejabat Tanah dan Galian	53737	10068	133	91	1	Pejabat Pengarah Tanah dan Galian Aras 2, Wisma Negeri, Jalan Wisma Negeri, 75450, Ayer Keroh, Melaka, 75350	+6062325276
-Pembekal Ayam Gunting & Sotong Raja Melaka	19035	40035	2	91	1	LOT 6484,JALAN BACHANG KG BAKAR BATU,BACHANG, Peringgit, 75300	+60166584442
+Pembekal Ayam Gunting & Sotong Raja Melaka	19035	40035	2	0	0	LOT 6484,JALAN BACHANG KG BAKAR BATU,BACHANG, Peringgit, 75300	+60166584442
 Petron	7566	59876	41	91	0	4504C, Jln Tengkera, Klebang Kechil, 75200	+6062865636
 Petron Taming Sari	29690	53420	41	91	0	112, Jalan Taming Sari, Melaka, 75400	+6062822922
 Petronas Batu Berendam Melaka	22641	27714	124	91	1	Km 8, Batu Berendam, 75350	+6063172935
@@ -2234,7 +2234,7 @@ Goblings Barbershop	24814	65442	110	90	1	8, Jalan Kampung Pantai, Melaka, 75100	
 Golden Art Sofa Showroom	12674	20296	86	90	1	37, 39, 41, 43, Jalan Ttc 26A, Batu Berendam, 75250	+601124741480
 Gong Cha - Malaysia	22243	52222	58	90	1	11 Jalan Kampung Pantai, Melaka, 75300	+601123771803
 Heng Heng Wong Tayar Service	6638	38441	189	90	1	14 & 16 Jalan Balkis 3/2,Taman Balkis 75250 Malim Melaka, Balai Panjang	+60102161322
-Heritage Hair Salon	61127	41823	224	90	1	Jalan Lingkaran MITC, Kompleks Pernigaan MITC, Bukit Katil, 75450	+60178803736
+Heritage Hair Salon	61127	41823	224	90	0	Jalan Lingkaran MITC, Kompleks Pernigaan MITC, Bukit Katil, 75450	+60178803736
 Homestay Ayer Keroh	50653	6858	70	90	1	6, Jalan TU 38, Ayer Keroh, 75450	+60123976894
 Husin Gold Melaka	32318	34050	228	90	1	62, Jalan Mutiara Melaka 2, Batu Berendam, 75350	+60136129710
 Hygge	25030	60325	28	90	1	95 Jalan Kampung Morten, Melaka, 75300	
@@ -2265,7 +2265,7 @@ Kutharai Kovil	973	3722	264	90	1	Jalan Cheng Estate, Paya Rumput
 LIFE church Melaka	23654	7015	145	90	1	DT 3676-1, Jalan Angkasa Nuri 21, Batu Berendam, 76100	+601110105359
 LW Tyres Pro Shop	9932	19678	104	90	1	N0 1, jalan ttc12a, Cheng, 75260	+60126365415
 Lao Jie Restaurant	21111	64646	2	90	1	135, Jalan Hang Jebat, Melaka, 75200	+601115050789
-Le QUE	22363	54422	28	90	1	110 Jalan Kubu, Melaka, 75300	+60102188626
+Le QUE	22363	54422	28	0	0	110 Jalan Kubu, Melaka, 75300	+60102188626
 Lemonade Cafe	19768	61661	11	90	1	45M, Jalan Ong Kim Wee, Melaka, 75300	+601110389059
 Limbongan Food Court	7344	60085	74	90	0	Klebang Kechil	
 LongHaus Bar and Grill	22994	62511	226	90	1	98, Jalan Kampung Hulu, Melaka, 75200	+60183109946
@@ -2402,7 +2402,7 @@ Balai Polis Malim	7001	40457	48	89	0	Lebuh Amj, Balai Panjang, 75250	+6063352222
 Batu Berendam Badminton Hall	23284	24719	42	89	1	6074-2, Jalan Dato Seri Haji Mohd Zin Melaka, Batu Berendam, 75350	+60175529293
 Bavaria At Work	44048	27944	150	89	1	No. 358 D, Taman Bunga Raya, Melaka, Bukit Baru, 75450	+60197333889
 Bikeconn Melaka	13903	46870	91	89	1	23, kompleks Kesidang, Jln Tun Perak, Melaka, 75200	+60122059969
-Bintang Coffee 德隆咖啡	19393	7522	10	89	1	16 Jalan TM 13, Tanjung Minyak, 75260	+60173120533
+Bintang Coffee 德隆咖啡	19393	7522	10	0	0	16 Jalan TM 13, Tanjung Minyak, 75260	+60173120533
 Bok's Kitchen Bar	13130	34619	3	89	1	1, Jalan Berkat 4, Bachang, 75250	+60168539362
 Boleh Motors	9307	28486	150	89	1	32, Jalan Cheng Ria 2, Bachang, 75250	+60192285032
 Boon Leong Food Corner	25673	64403	74	89	1	70, Jln. Bunga Raya, Melaka, 75100	+60123952123
@@ -2428,7 +2428,7 @@ Fire Fry Cafe	10382	62850	28	89	1	18 Jalan KLJ 10, Melaka, 75200	+601110594311
 Focus Point Ayer Keroh	49106	37759	258	89	1	Jalan Tun Abdul Razak, Aeon Ayer Keroh Melaka Shopping Centre, F12, Bukit Baru, 75450	+6062328634
 GKS Food Industries Sdn Bhd	18068	17009	360	89	1	2, Jln Jasa Merdeka 1, Batu Berendam, 75350	+60122272653
 Gm Leisure Travel & Tours Sdn Bhd	10643	63981	8	89	1	Jaya, 40-2, Jln KLJ 4, Melaka, 75200	+6062821511
-Heritage Hair Salon	60638	48054	224	89	1	Jalan Lingkaran MITC, Kompleks Pernigaan MITC, Bukit Katil, 75450	+60178803736
+Heritage Hair Salon	60638	48054	224	0	0	Jalan Lingkaran MITC, Kompleks Pernigaan MITC, Bukit Katil, 75450	+60178803736
 Homestay De MITC	47490	4634	70	89	1	31, Jalan TU 25, Ayer Keroh, 75450	+60193955197
 Homestay Kayu Moden Melaka	61525	42425	70	89	1	1041-1 km9 Bukit Katil 75450 Melaka	+601111463969
 Homestay Khairul and Rozaini	8892	47295	70	89	1	22, Jalan Pandan Jaya 1/3 Seksyen 1, Balai Panjang, 75250	+60137865619
@@ -2462,7 +2462,7 @@ Madrasah At Taqwa	29161	53764	36	89	1	Jalan Taming Sari, Melaka, 75400
 Majlis Ar Rasyafat	10290	52139	90	89	1	140J Jalan Kesidang 1/10, Melaka, 75200	+601165659005
 Malaiqa By Gula Cakery	23107	64245	2	89	1	39, Jalan Kampung Hulu, Melaka, 75200	+60102595998
 Malim Duck Noodle 玛琳鸭面	13192	34394	11	89	1	46 Jalan Rahmat 1, Bachang, 75250	+60193606301
-Marrybrown	48520	39212	32	89	1	Ground Floor, Kompleks Melaka Mall, Lebuh Ayer Keroh, 75450	+6062325115
+Marrybrown	48520	39212	32	89	0	Ground Floor, Kompleks Melaka Mall, Lebuh Ayer Keroh, 75450	+6062325115
 Masjid Al Ehsan Limbongan	2014	58438	36	89	0	Jalan Klebang, Klebang Kechil, 75200	+60179313136
 Masjid Jamek Laksamana Hang Tuah	57406	63064	36	89	1	Masjid, Jln Semabok Dalam, Duyong, 75430	+60126800672
 Masjid Raudhatul Jannah Bukit Katil Melaka	61673	45602	36	89	1	Semabok	
@@ -2545,7 +2545,7 @@ ZamZam Corporate	54795	10907	45	89	1	41-1, JALAN KF1, KOTA FESYEN- MITC, Ayer Ke
 佳佳乐苦瓜汤 Batu Berendam	20497	23907	11	89	1	Batu Berendam	+60149483376
 怀恩园	39230	17367	307	89	1	Batu Berendam, 75450	+6063171599
 成哥椰浆饭&鱼鲛面&早餐店	5324	36215	121	89	0	4 Jalan Rahmat 2, Bachang, 75250	+60177115166
-旭日教育中心	37962	54787	50	89	1	26, Jalan PNBBU 5, Pusat Niaga Bukit Baru Utama, 75150	+60126419292
+旭日教育中心	37962	54787	50	0	0	26, Jalan PNBBU 5, Pusat Niaga Bukit Baru Utama, 75150	+60126419292
 景丰神料行	42280	62435	135	89	1	73, Jalan SP 1, Semabok, 75150	+6062810226
 曼味馆	7253	59644	11	89	1	Klebang Kechil	+60167353288
 桐禧咖啡店	40180	30303	10	89	1	1 Jalan BBU 1/7, Batu Berendam, 75450	+60126459619
@@ -2579,7 +2579,7 @@ Bengkel Aircond Melaka	49743	7403	150	88	1	131 Jalan Tu 3, Ayer Keroh, 75450	+60
 Beriani Warisan Pak Ngah	18437	23983	16	88	1	41 Jalan MP 1, Batu Berendam, 75350	+60137196225
 Big 10 Grocer Merdeka Permai	17618	24529	13	88	1	36 Jalan MP 18, Batu Berendam, 75350	
 Big Cat Centre Wholesale and Cash and Carry	17493	62205	273	88	1	17, Jalan Gajah Berang, Melaka, 75200	+60147728776
-BmwGarage	7014	18243	150	88	0	12 Jalan Pandan, Melaka, 75200	+60172380227
+BmwGarage	7014	18243	150	0	0	12 Jalan Pandan, Melaka, 75200	+60172380227
 Bonda Kiddo Krubong	12407	5639	287	88	1	1 Jalan Seri Krubong 3, 75260	+601162588283
 Buddyvape Global - Ayer Keroh	51108	21021	286	88	1	5, Jalan MH 1, Ayer Keroh, 75450	+601161596338
 Bukit Beruang Food Court	43184	28739	147	88	1	Bukit Baru, 75450	+60176357038
@@ -2589,7 +2589,7 @@ C Yaya Guesthouse	12401	48556	1	88	1	lot 14473 jln kesidang kg bkt larang pernu 
 CIMB	34912	53094	328	88	1	"Perniagaan Al-Azim Bukit Palah, Unit 31", Bukit Baru, 75150	+60362047788
 Catlefurnea Cats Hotel	20684	16240	142	88	1	45, Jln M7, Batu Berendam, 75350	+601120902313
 Cgym world	48014	9530	49	88	1	40 Jalan TU 40, Ayer Keroh, 75450	+60167283764
-Chumbaka	48589	61929	287	88	1	11 Jalan SP 3, Semabok, 75050	+60166507188
+Chumbaka	48589	61929	287	88	0	11 Jalan SP 3, Semabok, 75050	+60166507188
 CloClo Villa	45329	52003	17	88	1	35A, Jalan Permata 8, Bukit Baru, 75150	+60173131351
 Comzos Real Estate	17658	25253	77	88	1	2 Jalan MP 2, Batu Berendam, 75350	+60143521618
 Coquelicot & Fox	23102	64885	10	88	1	51, Jalan Hang Lekiu, Melaka, 75200	+601136796003
@@ -2607,7 +2607,7 @@ Fico Houseware	18130	22821	6	88	0	4, Jalan MP 18, Batu Berendam, 75350	+60115505
 Fortune Cat Cafe	21278	62810	10	88	0	87A, Jalan Tan Chay Yan, Melaka, 75300	+601159898837
 GZM Resources	19461	35242	222	88	1	Jalan Bachang, 75350	+60123004377
 Gerai Jagung 3 Beradik Melaka	27250	42158	74	88	1	Jalan BU 1, Bachang, 75250	+60176293599
-Gereja Tabgha Melaka	25918	43197	90	88	1	10 Jalan BU 4A, Bachang, 75350	
+Gereja Tabgha Melaka	25918	43197	90	88	0	10 Jalan BU 4A, Bachang, 75350	
 Giatmara Kota Melaka	22283	60481	620	88	1	Tingkat 3 Arked Hang Tuah, 75300, Jalan Hang Tuah, Melaka	+6062826939
 Gracell Health & Wellness Centre	13881	14255	188	88	1	102-1(first floor, Jalan KU 4, Krubong, 75250	+60162461021
 Grenzo Furniture Sdn Bhd	41830	61440	86	88	1	43, 45, Jalan SP 1, Semabok, 75050	+60192103583
@@ -2631,7 +2631,7 @@ KK Computer Sdn. Bhd.	5592	41402	380	88	1	Business Park, NO 28-1 & 30-1, Jalan P
 Kampung Padang Jambu	37979	43932	64	88	0	Melaka, Bukit Baru	
 Kelab Taekwondo MTTC	55387	23408	317	88	1	5-2, Jalan Komersial TAKH 2 Taman Ayer Keroh Heights Ayer Keroh, 75450	+60176068345
 Kelinik Gadget - Screen, LCD, Battery, Repair Phone & iPhone Melaka	38872	58633	53	88	1	No 10, Kompleks Perniagaan Musai Bistari, Jalan KPMB 1, Bukit Piatu, 75150	+60176862213
-Kilang kertas LEKOK PAPER SDN.BHD	10604	24312	45	88	1	1 Jalan TTC 4, Bertam, 75250	
+Kilang kertas LEKOK PAPER SDN.BHD	10604	24312	45	0	0	1 Jalan TTC 4, Bertam, 75250	
 Klinik Jamuna	32250	33916	34	88	1	80-1, Jalan Mutiara Melaka 2, Batu Berendam, 75350	+6063177117
 Klinik Pergigian Baru	18915	61402	35	88	1	A-1-2, Pangsapuri Jayamuda, Jalan Pelanduk Putih, Off Jalan Ong Kim Wee, Melaka, 75300	+6062811453
 Kolam Pancing NSS Fishing Village	14961	3858	299	88	1	NO 4, Jalan PK 1A, Krubong, 75260	+60168838644
@@ -2683,8 +2683,8 @@ QTS Furniture Centre	16713	20572	86	88	1	No. 4 & 4A, Jalan Meranti, Batu Berenda
 Qi Yuan Hardware Sdn. Bhd.	14353	32531	441	88	1	38, Jalan Berkat 8, Bachang, 75250	+6063360169
 Rashid Asam Pedas Bachang	19626	34387	16	88	1	Batu 3 1/4 Kampung Bachang Pasir Puteh, 75350	+60136435202
 RayVape MITC	48935	9579	286	88	1	38, Lingkaran Mitc, Ayer Keroh, 75350	+60143285674
-Restoran Bohari	15627	24418	139	88	1	5 Jalan IKS MJ 2, Bachang, 75250	
-Restoran Bohari	17953	32760	139	88	1	5 Jalan IKS MJ 2, Bachang, 75250	
+Restoran Bohari	15627	24418	139	88	0	5 Jalan IKS MJ 2, Bachang, 75250	
+Restoran Bohari	17953	32760	139	0	0	5 Jalan IKS MJ 2, Bachang, 75250	
 Restoran Habeeb Sultan	44697	23793	60	88	0	Jalan Bukit Baru, 75150	
 Rosli service centre	44816	28961	45	88	1	392 i, jalan seroja 1 jalan seroja 1 Taman bunga raya, bukit beruang, Bukit Baru, 75450	+601110723150
 SS 51 Cafe	20701	24012	171	88	1	12, Jln PB 1, Batu Berendam, 75350	+60172150051
@@ -2779,7 +2779,7 @@ Chery Melaka Showroom	17214	27206	61	87	1	1 Jalan MP 16, Batu Berendam, 75350	+6
 D Auto Accessories	14944	24130	87	87	1	7, Jalan Iks M5, Batu Berendam, 75350	+60166587520
 D'savor Cafe	11053	65214	2	87	1	31, Jalan KPKS 3, Melaka, 75200	+6062899483
 DA CUT Hair Studio	50881	20756	224	87	1	7, Jalan MH 1, Ayer Keroh, 75450	+60196638755
-Dapur Salai Mak Iti	28330	37167	45	87	1	GERAI no 14 Pasar Menggong, Kelemak, 78000	+60189584475
+Dapur Salai Mak Iti	28330	37167	45	0	0	GERAI no 14 Pasar Menggong, Kelemak, 78000	+60189584475
 Darul barokah Quran Centre	62014	34625	287	87	1	35, Jalan Puncak 2, Ayer Keroh, 75450	+601140489569
 De Cans Cans Services Sdn Bhd - Paper Straw	18551	1104	461	87	1	Lot 2645 & 2646, Jalan Krubong (PK33), Kawasan Perindustrian Krubong, 75260 Melaka, Malaysia., Batu Berendam	+60126458978
 DeReve Saloon Eco	63277	24884	111	87	1	3, Jalan Eco 1, Ayer Keroh, 75450	+60108283493
@@ -2790,7 +2790,7 @@ EQ 小宝贝安亲班	35766	51706	50	87	1	Pusat Niaga, 9-1 & 11-1, Jln PNBP 3, B
 Ee Seng Diversified	23221	60932	279	87	1	G53 TKT BAWAH PLAZA HANG TUAH, Jalan Tun Mamat, Melaka, 75300	+6062861233
 Eight Toast Nanyang Kopitiam @Ayer Keroh	48685	20535	10	87	1	No 79,Jalan Muzaffar Height, 1, Bukit Baru, 75450	+60107655581
 Ems Motorsport (Ems Adventure )	27881	970	360	87	1	2, Jalan IAN 3, Taman Angkasa Nuri, 76100 Durian Tunggal, Malacca Melaka	+60149283878
-ExcluSuites Malacca Homestay Management	11673	64587	1	87	1	5 Jalan Kota Laksamana 2/12, Melaka, 75200	+60189678168
+ExcluSuites Malacca Homestay Management	11673	64587	1	0	0	5 Jalan Kota Laksamana 2/12, Melaka, 75200	+60189678168
 FAR Auto Service	62190	59242	150	87	1	Plot 11, Bengkel Teres IKS 1 Tingkat Fasa 2B, Duyong, 75460	+60196099956
 Faculty of Mechanical Engineering, UTeM	43457	5804	63	87	1	Ayer Keroh, 75450	+6062704341
 First Class Automotive	10865	50616	157	87	1	No 9 , Jalan Kesidang 2/24 , Jalan Kesidang (Seksyen 1&2), 75200 & lorong pandan, Melaka	+60109825309
@@ -2837,11 +2837,11 @@ Mac City Sdn Bhd	21845	51744	53	87	1	2 Jalan Lagenda 3, Melaka, 75400	+606284888
 Madrasah Al-Ikhlas	42092	54508	36	87	1	Lorong Bukit Piatu A, Bukit Baru, 75150	
 Malai Curry House	53520	19151	60	87	1	No. 577D & 577E, Jalan Utama & Jalan, 1, Ayer Keroh, 75450	+60162564460
 Man Xiang Bah Kut Teh	16881	27502	11	87	0	Batu Berendam, 75350	+60178708767
-Marrybrown	55654	25368	32	87	1	Ground Floor, Kompleks Melaka Mall, Lebuh Ayer Keroh, 75450	+6062325115
+Marrybrown	55654	25368	32	0	0	Ground Floor, Kompleks Melaka Mall, Lebuh Ayer Keroh, 75450	+6062325115
 Master Prawn Mee	11337	33828	399	87	1	G61, Jalan Rahmat 1, Bachang, 75250	+601128231310
 Maxell Electronics Sdn Bhd	34918	60907	262	87	1	1 Jalan BSJ 1, Melaka, 75400	+6062841518
-Maxis Jalan Ong Kim Wee - MLK Telecommunication	12475	48555	156	87	1	49M Jalan ONG Kim Wee, Melaka, 75250	+60176068830
-Maxis Jalan Ong Kim Wee - MLK Telecommunication	18955	62996	156	87	1	49M Jalan ONG Kim Wee, Melaka, 75250	+60176068830
+Maxis Jalan Ong Kim Wee - MLK Telecommunication	12475	48555	156	87	0	49M Jalan ONG Kim Wee, Melaka, 75250	+60176068830
+Maxis Jalan Ong Kim Wee - MLK Telecommunication	18955	62996	156	0	0	49M Jalan ONG Kim Wee, Melaka, 75250	+60176068830
 Medan Bakso Peringgit	25759	41209	44	87	1	Jalan Tun Fatimah, Bachang, 75350	+60147483387
 Mee Bodoh Bahcang Sblah Masjid	19097	38858	147	87	1	Sebolah Masjid Pasir Puteh, Bachang	
 Meet Sweet	16566	26824	229	87	1	No.25 Jalan MP16, Taman Merdeka Permai Batu Berendam, 75350	+60167041288
@@ -2871,7 +2871,7 @@ R&R Delight Bistro &Cafe Western & Filipino Cuisine	10621	64454	582	87	1	No.8, J
 RK39 Recording Studio	15371	14384	362	87	1	No. 61, 1, Jalan KU 12, Krubong, 75350	+6063347839
 Ramu Specialist Orthopedic Centre	26538	61702	188	87	1	Ste 3.14, 169, Jalan Bendahara, Melaka, 75100	+60127919727
 Restaurant Swee Seng	40647	57573	11	87	1	44, Jalan BPM 4, Bukit Piatu, 75150	+60127241428
-Restaurants Mee Bandung Atok Aji	51086	7104	139	87	1	71 Jalan Tu 3, Ayer Keroh, 75450	+60182543765
+Restaurants Mee Bandung Atok Aji	51086	7104	139	87	0	71 Jalan Tu 3, Ayer Keroh, 75450	+60182543765
 Restoran Ayam Penyet 4U	20906	53014	44	87	1	58, Jalan Lagenda 5, Melaka, 75250	+60133995157
 Restoran D'Lauk	47877	10910	16	87	1	Jalan TU 41, Ayer Keroh, 75450	+60132447279
 Restoran Ikan Bakar Lagenda	21316	48864	44	87	1	Jalan Lagenda 8, Peringgit, 75000	
@@ -2964,7 +2964,7 @@ Banzai Revolution Auto Parts (specialist SUBARU parts)	15621	20548	87	86	1	Jalan
 Buddha Temple Miao Hua	26993	2438	145	86	1	Jln Industri Angkasa Nuri, 9, Jalan Ian 1, Durian Tunggal, 76100	+6065401001
 Car Motor Repairers	12663	35675	624	86	1	67-69, Jalan Suria 4, Bachang, 75250	+60102277549
 Catholic High School - Malacca	17806	61847	261	86	1	Jalan Gajah Berang, Melaka	
-Chall Vouge	27733	43064	224	86	1	No. 88A, Zone D, Terminal Melaka Sentral, Peringgit, 75400	+60104252851
+Chall Vouge	27733	43064	224	86	0	No. 88A, Zone D, Terminal Melaka Sentral, Peringgit, 75400	+60104252851
 Chang Kee Chicken Rice Ball	5933	42126	2	86	1	69, Jalan Ppm 8, Balai Panjang, 75250	+60126031135
 Cheng Permai Furniture Melaka	97	13194	86	86	1	Cheng	+60173016732
 Cheng koon teng Temple in Melaka	20850	60820	257	86	1	Melaka	
@@ -2985,7 +2985,7 @@ Farmasi Kota Sdn Bhd	21759	59963	181	86	1	503, Plaza Melaka, Jalan Hang Tuah, 75
 Fiore Garden Floral and Gifts	11571	34220	73	86	1	G120, Jalan Rahmat 1, Taman Malim Jaya, 75250 Malim Jaya, Melaka, Bachang	+60162019652
 Fomecs House	17003	52661	17	86	1	6, Jalan Kesidang 3/2, Melaka, 75250	+6062824281
 Forty Five Sportrim Repair Centre	13670	36748	150	86	1	No. 45, Jalan Suria 1, Taman Malim Jaya, Bachang, 75250	+60166396038
-Gereja Tabgha Melaka	24007	37330	90	86	1	10 Jalan BU 4A, Bachang, 75350	
+Gereja Tabgha Melaka	24007	37330	90	0	0	10 Jalan BU 4A, Bachang, 75350	
 Ghumah Che'gu	4824	13850	70	86	1	2 Jalan TTC 22, Cheng, 75260	+60162115346
 Golden Circle Food Court	20673	57060	147	86	1	Jalan Tun Perak, Melaka, 75300	+60122760660
 Guest House D'Tasik Melaka	46074	4008	1	86	1	TU 3, Taman Tasik Utama, Ayer Keroh, Melaka, 75450	+60123557429
@@ -2994,7 +2994,7 @@ Hong Xuan Dim Sum	19433	62249	329	86	1	47-G, Jalan Ong Kim Wee, Melaka, 75300	+6
 Hyundai Staria Melaka	15621	28976	61	86	1	28 Jalan Abadi 4, Bachang, 75250	+60176959340
 I Wanna Be Academy	4824	26676	254	86	1	No. 3, 1 & 3-2, Jalan Magenta 1, Bertam, 75250	+60166614200
 ICYM Tvet Centre Kolej Yayasan Melaka	38109	43669	56	86	1	No. 1 Jalan Bukit Sebukor, Bukit Baru, 75150	+6062824251
-IRON MINE GYM Melaka	2178	23568	49	86	1	2 Jalan PPM 2, Balai Panjang, 75250	+60102724083
+IRON MINE GYM Melaka	2178	23568	49	0	0	2 Jalan PPM 2, Balai Panjang, 75250	+60102724083
 IRON MINE GYM Melaka	8226	41528	49	86	1	2 Jalan PPM 2, Balai Panjang, 75250	+60102724083
 Ilkkm Melaka	32819	47368	56	86	1	Jalan Mufti Hj Khalil, Bukit Baru	
 Impresstech Engineering	17698	26908	124	86	1	No. 57, Jalan MP 3, Taman Merdeka Permai, Melaka, Batu Berendam, 75350	+6063353277
@@ -3172,7 +3172,7 @@ Castrol Auto Service Workshop - Kuang Auto Workshop	29969	44129	1090	85	1	Lot 12
 Castrol Bike Point - Perniagaan Motor Chee Hian	40556	29290	6	85	0	No. 758-J, Jalan Bukit Beruang, Taman Kerjasama, 75450	+6062310319
 Casuarina Park	495	57020	6	85	0	Casuarina Park, Jalan Klebang Besar/Klebang Kecil, Klebang Kechil, 75200	+60166112404
 Cendol Kampung Hulu Pandu Lalu	23409	63789	229	85	0	38G, Jalan Kampung Hulu, Melaka, 75200	+60134970572
-Chall Vouge	24331	46798	224	85	1	No. 88A, Zone D, Terminal Melaka Sentral, Peringgit, 75400	+60104252851
+Chall Vouge	24331	46798	224	0	0	No. 88A, Zone D, Terminal Melaka Sentral, Peringgit, 75400	+60104252851
 Chop Yat Heng Rattan Store	24132	65425	225	85	1	Jalan Kampung Pantai, Melaka, 75200	+6062823894
 Claws & paws pets shop	30850	35859	273	85	1	357 Jalan Taman Melaka Baru, Batu Berendam, 75350	+60166858525
 Collection O 88 Hotel	14204	61146	6	85	0	349, Jalan Tengkera, Malacca, 75200	+60350378296
@@ -3275,7 +3275,7 @@ Restoran Selera Suci Murni	35106	51332	2	85	1	Bukit Piatu, 75400	+60188704299
 Restoran Teja	22704	61192	2	85	1	Jalan Hang Tuah, Melaka, 75300	+60123103419
 Romantic Wedding & Co	5404	42390	412	85	1	Business Park, 106, Jalan PPM 4, Balai Panjang, 75200	+60166858550
 S Style Hair Studio	17362	25319	111	85	1	no7, Jalan MP 12, Batu Berendam, 75350	+60169292926
-SIRIM Melaka	32682	44192	133	85	1	1112-1, KAWASAN PERINDUSTRIAN BATU BERENDAM, Bachang, 75350	+6062866602
+SIRIM Melaka	32682	44192	133	0	0	1112-1, KAWASAN PERINDUSTRIAN BATU BERENDAM, Bachang, 75350	+6062866602
 SJ Garage	27836	2965	150	85	1	Jln IAN 1, Durian Tunggal, 75350	+60147202370
 San Miguel Yamamura	57542	25899	164	85	1	Jalan Usaha 4, Ayer Keroh, 75450	
 Saras Delights Bakery and Cafe	51672	34757	68	85	1	No. 2418-1, Hospital Pantai, Km 8, Air Keroh, Bukit Baru, 75450	
@@ -3316,7 +3316,7 @@ Urban Republic	22004	52549	144	85	1	Lot S53, AEON Bandaraya Melaka Shopping Cent
 Velmurugan store	14910	13417	13	85	1	33, Jalan KU 11, Krubong, 75250	+601170702209
 Vitality Kids Care Centre	13118	56657	106	85	1	264-J, Jalan Kenanga 2/2, Melaka, 75250	
 Warong Mak Senah	42069	20486	16	85	1	Jalan Sungai Putat, Ayer Keroh, 75450	+60172669509
-Warung Baru Jumpa	60324	52769	139	85	1	No 1, Jalan Tp 1F Taman tuah perdana, Bemban, 75450	+60167553070
+Warung Baru Jumpa	60324	52769	139	85	0	No 1, Jalan Tp 1F Taman tuah perdana, Bemban, 75450	+60167553070
 Warung Kami 4 Beradik	1410	48496	2	85	1	1, 115-5 Batu 3, 2, Jalan Pokok Mangga, Balai Panjang, 75250	+60163916818
 Water Station Melaka	7008	42002	260	85	1	27 Jalan PPM 8, Balai Panjang, 75250	+60176785552
 Wisma Negeri	52690	35156	133	0	0	Ayer Keroh Resort Sdn Bhd, 28 Jalan PM 3, Melaka, 75000	
@@ -3627,7 +3627,7 @@ TM Point Malim Jaya	14256	30876	72	83	1	1 Jalan Zahir 8, Bachang, 75250	+6063377
 Taman Angkasa Nuri,melaka	24718	5168	64	83	0	Durian Tunggal	+60166060671
 Taman Belia Antarabangsa	55000	2006	243	83	1	Jalan Belia Utama, Ayer Keroh, 75450	+60355237736
 Taman Bukit Beruang	38923	24346	27	83	0	24 Jalan BBB 1, Batu Berendam, 75450	
-Taman Bukit Beruang	42763	27812	27	83	0	24 Jalan BBB 1, Batu Berendam, 75450	
+Taman Bukit Beruang	42763	27812	27	0	0	24 Jalan BBB 1, Batu Berendam, 75450	
 Taman Kesidang, Bachang Melaka	13937	52613	64	83	0	Melaka	
 Taman Megah Bukit Beruang	40214	30353	27	83	0	Jalan Perak 1, Bukit Baru, 75450	
 Taman Mini Malaysia & Mini ASEAN	64688	1513	27	83	1	Mini Malaysia & Asean Cultural Park No0,Leboh Air Keroh,Leboh, Ayer Keroh, 75450	+6062349988
@@ -3690,8 +3690,8 @@ Apple Paints Sdn Bhd	18875	32947	71	82	1	Lot 2 Kawasan Perindustrian Ringan, Mal
 At Satay Semeling - caw melaka	420	2310	32	0	0	JALAN KERAMBIT 2 SUNGAI UDANG , MELAKA, Paya Rumput, 76300	+601111989389
 Auditorium MITC	50517	8944	387	82	1	Ayer Keroh, 75450	+6062333330
 Auditorium Masjid Al Azim	33160	51865	387	82	1	Bukit Piatu, 75150	
-Ayam Golek Abah	54903	22447	147	82	1	berhampiran petronas bukit katil , melaka, Ayer Keroh, 75450	+60127480064
-Ayam Golek Abah	63715	35311	147	82	1	berhampiran petronas bukit katil , melaka, Ayer Keroh, 75450	+60127480064
+Ayam Golek Abah	54903	22447	147	82	0	berhampiran petronas bukit katil , melaka, Ayer Keroh, 75450	+60127480064
+Ayam Golek Abah	63715	35311	147	0	0	berhampiran petronas bukit katil , melaka, Ayer Keroh, 75450	+60127480064
 Baby Cakoi HQ	21373	53943	2	82	1	96, Jalan Lagenda 5, Melaka, 75200	+60176238279
 Bahagian Promosi Pelancongan	57759	11678	133	82	1	Lot G-14, Bangunan, Ayer Keroh, 75450	+6062328402
 Bait Hadramawt	24996	45871	2	82	1	32A, 38, Jalan Pms 3, Bachang, 75400	+60183988153
@@ -3705,8 +3705,8 @@ Boon Hong Stationery Supplier	11622	34134	225	82	1	No. 71 & 73, Jalan Rahmat 1, 
 Bukit Katil, Melaka	56525	42723	64	82	0	Bukit Katil	
 Bukit Katil, Melaka	62384	40729	64	82	0	Bukit Katil	
 Camel Saloon	26396	42573	224	82	1	5 Jalan BU 3, Bachang, 75350	+60173211404
-Cendol Durian Bachang	19803	8597	229	82	1	Taman Rambai Tengah, Bukit Rambai Melaka, Batu Berendam, 75260	+60126517033
-Cendol Durian Bachang	16742	20490	229	82	1	Taman Rambai Tengah, Bukit Rambai Melaka, Batu Berendam, 75260	+60126517033
+Cendol Durian Bachang	19803	8597	229	82	0	Taman Rambai Tengah, Bukit Rambai Melaka, Batu Berendam, 75260	+60126517033
+Cendol Durian Bachang	16742	20490	229	0	0	Taman Rambai Tengah, Bukit Rambai Melaka, Batu Berendam, 75260	+60126517033
 Chapel of St Francis Xavier (1928)	9415	53164	348	82	0	3090-1, Jalan Pandan Indah 12, Melaka, 75200	
 Crunchy Pisang MITC	47701	8305	74	82	1	JALAN TU 42 TAMAN TASIK UTAMA AYER KEROH, 75450	+60187894049
 D Auto Maju	9375	19433	150	82	1	No. 4, Jalan TTC 15, Batu Berendam, 75250	+60137644770
@@ -3741,7 +3741,7 @@ Jkr Melaka	28996	54459	133	82	1	Caw.Kej.Mekanikal, Melaka	+6062854600
 Kafe Rumah Melaka	63630	40609	2	82	1	Pusat Promosi Perabot & Perkayuan Negeri Melaka, Lot 232-234, Jalan Tun Kudu, Melaka, Ayer Keroh, 75450	+6062682930
 Kambradu Kopitiam	12583	63735	2	82	1	Jaya, 2, Jalan KLJ 1, C, Melaka, 75200	+60166166395
 Kampung Limbongan, Melaka	4056	58765	64	82	0	Kampung Limbongan, Klebang Kechil, 75200	+60123157094
-Kawasan Perindustrian Krubong	16458	1451	243	82	0	Jalan PK1, Batu Berendam	
+Kawasan Perindustrian Krubong	16458	1451	243	0	0	Jalan PK1, Batu Berendam	
 Kedai Aksesori Ping Ann	56712	40265	61	82	1	No. 1, Jalan IKS BK 1, Taman IKS Bukit Katil, 75450, Ayer Keroh, Melaka	+6062338901
 Kedai Makan Salbiah Airport Melaka	30008	18214	2	0	0	906 Hotel, 11 Jalan KL 3/10A, Melaka, 75200	+60192394140
 Kg Bukit Baru Dalam Melaka	41460	48240	64	82	0	Bukit Baru	
@@ -3791,7 +3791,7 @@ Quicklyn Laundry	4579	60132	100	82	1	merah 2, Jln Kristal, Klebang Kechil, 75200
 Restoran Chef Low 1997 刘师傅石头鸡饭	15928	65305	11	82	1	7, Jln Kota Laksamana 3/10A, Melaka, 75200	+60105487587
 Restoran Indorosso	29201	42723	108	82	1	No. B-4, Jalan Rumah Pangsa, Bachang, 75350	+60146458203
 Roti	53042	35545	121	82	0	Warung Or Road Side Stall, Bukit Baru	
-SAMB	6804	38641	408	82	0	Wisma Air, Melaka, 75300	
+SAMB	6804	38641	408	0	0	Wisma Air, Melaka, 75300	
 Sakura House	65240	58360	164	82	1	Duyong	+6062681271
 Selera Kampung & Ikan Bakar Bukit Rambai ( CAWANGAN KEDUA )	3321	45628	2	82	1	Lot 450, Lot 1489, Mukim, Balai Panjang, 75260	+601112339702
 Skingenic Mesotheraphy & Aesthetic	6815	42405	96	82	1	Business Park, 52A, Jalan PPM 4, Balai Panjang, 75250	+60189647118
@@ -3860,7 +3860,7 @@ Ella Bache Beauty Salon	12213	64028	224	81	1	29, Jalan KLJ 6, Taman Kota Laksama
 Euro Holdings Berhad	11923	17593	402	81	1	Menara EURO Lot 20111, Jalan TTC 12 Kawasan Perindustrian Cheng, Batu Berendam, 75250	+601153913386
 Face To Face Noodle House	11912	34327	399	81	1	134 & 136, Jalan Rahmat 1, Bachang, 75250	+60173411328
 Feesco Technologies	16924	27556	45	81	1	No.9-1, Jalan Mp17, Batu Berendam, 75350	+6063345293
-Felden Design	16918	64966	86	81	1	16 Jalan KL 3/8, Melaka, 75200	+601126817850
+Felden Design	16918	64966	86	81	0	16 Jalan KL 3/8, Melaka, 75200	+601126817850
 Fix It All Auto Detailing	16259	25209	274	81	1	NO 39, Jalan Iks M6, Batu Berendam, 75350	+60178774328
 Gardens Homestay Melaka	44305	51364	1	81	1	No 2 Lorong Bukit Piatu 19,  Taman Setia Jaya, Bukit Piatu, Bukit Baru, 75150	+60126817515
 Gentle Hearts Care Centre 温心疗养与护理中心	47029	43420	314	81	1	C5101, Jalan Datuk Palembang, Bukit Baru, 75150	+60126502559
@@ -3926,8 +3926,8 @@ Print Shop Melaka - Qylich	51620	7142	222	81	1	54 Jalan Tu 2, Ayer Keroh, 75450	
 Puncak Muzaffar Homestay Melaka	48224	23122	70	81	1	Jalan MH Utama Taman Muzaffar Height, Bukit Baru, 75450	+60196698692
 Pusat Rawatan Urut dan Sauna Melaka	28085	60198	188	81	1	18-A, Jalan Tun Sri Lanang, Melaka, 75100	+60166401250
 RASA MELAKA Panggung Bangsawan Melaka	23665	62857	129	81	1	20 Jalan Munshi Abdullah, Melaka, 75300	+6062811666
-ROJAK KING	24115	5642	74	81	1	1769 Jalan Angkasa Nuri 21, Durian Tunggal, 75350	+60166096786
-ROJAK KING	25520	8327	74	81	1	1769 Jalan Angkasa Nuri 21, Durian Tunggal, 75350	+60166096786
+ROJAK KING	24115	5642	74	81	0	1769 Jalan Angkasa Nuri 21, Durian Tunggal, 75350	+60166096786
+ROJAK KING	25520	8327	74	0	0	1769 Jalan Angkasa Nuri 21, Durian Tunggal, 75350	+60166096786
 Rasa Penyet Original	25941	62130	44	81	1	164, Jln. Bunga Raya, Melaka, 75450	+60182120919
 SIB Melaka	24581	46266	145	81	1	2nd Floor, Jalan Pms 1, Peringgit, 75400	+60177440975
 SK Seri Bandar	34212	63609	50	81	1	Jalan Ayer Leleh, Melaka, 75700	+6062831020
@@ -3955,13 +3955,13 @@ Ten Toes Preschool Kota Laksamana	12914	64215	50	81	1	36,Jalan KLJ 1,TAMAN KOTA 
 Tengkera Mee Hoon Kueh	17413	62924	2	81	1	Jln Tengkera, Melaka, 75200	+60123600609
 Teratak Jebat	64585	33256	17	81	1	4,6,8, Jalan Saujana 2/4, Ayer Keroh, 75450	+60176310104
 The Woods Homestay Malacca	46915	40838	70	81	1	9115 Jalan Datuk Palembang, Bukit Baru, 75150	+601110549190
-Tuft Hair Studio	43724	40518	224	81	1	Melaka Mall Ayer Keroh, Bukit Baru, 75250	+6062328896
+Tuft Hair Studio	43724	40518	224	0	0	Melaka Mall Ayer Keroh, Bukit Baru, 75250	+6062328896
 Warung Lontong dan Nasi Lemak Hajah Zainab	19979	33855	121	81	0	C-8246 KM5, Bachang, 75350	
 Warung Wak Om	58453	49244	2	81	0	7 Jalan Bukit Katil Indah 8, 75450	+601111607471
 Ws Ekzos	16839	19573	150	81	1	No. 39, Jalan Perindustrian Merdeka 1, Batu Berendam, 75350	+60129122553
 YewGadget Repair & Accessories	33422	45453	53	81	0	10 Jalan Tun Mutahir, Melaka, 75400	+60173648614
 Zetson car air cond service & accessories centre 群胜汽车冷气及装饰中心	15547	30208	87	81	0	20 Jalan Malim Jaya 2/1, Bachang, 75250	
-马六甲颍川堂陈氏宗祠	19223	63796	98	81	1	68A Lorong Tengkera Pantai 2B, Melaka, 75200	+6062821166
+马六甲颍川堂陈氏宗祠	19223	63796	98	0	0	68A Lorong Tengkera Pantai 2B, Melaka, 75200	+6062821166
 AA Racing works ayam Melaka	9011	50435	150	80	0	29 Jalan SP 2, Klebang Kechil, 75250	
 AEON Mall Melaka	21794	51845	237	80	0	G99B, AEON Mall Bandaraya Melaka, 2, Jalan Lagenda 2, Taman 1 Lagenda, 75400, Melaka	
 AKPK Cawangan Melaka	27869	64439	133	80	0	Jalan Munshi, Melaka, 75000	
@@ -4004,13 +4004,13 @@ Deluxe Revenue Sdn Bhd	14387	29635	150	80	0	No 9, Jalan Abadi 1, Taman Malim Jay
 Ditan Hot Pot(Melaka)	9312	63763	2	80	1	KOMPLEKS PERNIAGAAN KOTA SYAHBANDAR, 2 & 2-1, Jalan KPKS 5, Melaka, 75200	+6062847027
 Dobi Fitrah	55352	23388	100	80	1	7, Jalan Komersial TAKH 2, Ayer Keroh, 75450	+60193630478
 Durian Belanda Melaka	2042	58774	2	80	1	5, Jalan Limbongan, Klebang Kechil, 75200	+601126204460
-Durian Viral Krubong	17578	995	116	80	0	Durian Viral Krubong, Batu Berendam, 75260	+60162259106
+Durian Viral Krubong	17578	995	116	0	0	Durian Viral Krubong, Batu Berendam, 75260	+60162259106
 EON Auto Mart Sdn Bhd (Melaka)	42940	3477	61	80	0	No 1, Jalan Autocity 3, Melaka Autocity, Hang Tuah Jaya, 76100, Durian Tunggal, Melaka	
 EY	30623	32054	637	80	0	Level 16-1, Jaya 99, Tower B, 99 Jalan Tun Sri Lanang, Melaka, 75100	
 Econ2 Batu Berendam	26692	6247	13	80	0	Lot 3143, Jalan Angkasa Nuri 21, Off Taman Angkasa Nuri, Batu Brendam, 75350	
 Edaran Sumber	7378	41374	194	80	1	9, Jalan Ppm 11, Balai Panjang, 75250	+6063364368
 Elite Car Air Conditioning and Accessories	26129	26821	150	80	1	8432, Batu Berendam, 75350, Melaka	+60126710390
-Excellentpack Machinery	8954	19708	419	80	1	11 Jalan TTC 15, Cheng, 75260	+60163353287
+Excellentpack Machinery	8954	19708	419	80	0	11 Jalan TTC 15, Cheng, 75260	+60163353287
 FamilyMart	472	3220	31	80	0	No. 17, Jalan Inang 4, Taman Paya Rumput Utama, Taman Seri Paya Rumput, 76450 Malacca	
 FamilyMart	24143	37826	31	80	0	L1-A006, KIP Mall Melaka, Jalan Tun Fatimah, 75250 Bachang, Melaka	
 FamilyMart	25582	62243	31	80	0	Unit No. 189-G-03, Ground Floor, Jalan Persisiran Bunga Raya, 75100 Melaka Tengah, Melaka	
@@ -4046,7 +4046,7 @@ KK Super Mart Ayer Keroh	55654	21709	31	80	0	14, Lorong Setia 1, Ayer Keroh, 754
 Kampung 6 Bachang	18056	51544	64	80	0	Melaka	
 Kampung Air Leleh	35868	64416	64	80	0	Melaka	
 Kampung Bachang Darat	20656	34963	64	80	0	Bachang	
-Kapitan Restaurant - Authentic Homecook Nyonya Cuisine	10791	63036	2	80	1	Jalan Merdeka, Melaka Raya, 75000 Melaka	+6062866288
+Kapitan Restaurant - Authentic Homecook Nyonya Cuisine	10791	63036	2	0	0	Jalan Merdeka, Melaka Raya, 75000 Melaka	+6062866288
 Kautim Foodcourt Melaka	51359	43776	147	80	1	LOT 6821, SOLOK KG.TELOK, Bukit Katil, 75450	+60123770664
 Kedai Haiwan Bukit Rambai, Melaka	15604	21769	273	80	1	LOT  5597, BATU 6½  JALAN BUKIT RAMBAI RUMAH AWAM BUKIT RAMBAI II , MELAKA, 75260	+60169096384
 Kedai Komputer	47683	9661	380	80	1	47 & 49, Jalan TU 41, Ayer Keroh, 75450	+60189534238
@@ -4165,7 +4165,7 @@ warung D'corner	64660	29927	121	80	1	Jalan Bahagia, Ayer Keroh, 75450	+601135320
 盛龍一站式殯葬服務	12310	38203	483	80	1	73 Jalan Suria 1, Bachang, 75250	+60192621898
 育文学习乐园	26544	2439	6	80	0	No 13, jalan komersial ian 2,  industri angkasa nuri, durian tunggal,76100 hang tuah	+60143913591
 装修一站式 ES 9Design & Renovation	16657	26624	187	80	1	10 Jalan MP 16, Batu Berendam, 75350	+60143272399
-马六甲联邦油条	3106	35379	6	80	0	134 Jalan Bunga Raya, Melaka, 75100	+60166518830
+马六甲联邦油条	3106	35379	6	0	0	134 Jalan Bunga Raya, Melaka, 75100	+60166518830
 96 Boutique Hotel	22568	54134	1	79	1	NO 1, JALAN 3, Melaka, 75400	+60134440577
 AZ Car Surgeons	62941	28313	150	79	0	Jalan Seri Kenanga, Kampung Tun Razak, Ayer Keroh, 75450	+60197443118
 Aik Cheong Coffee 益昌咖啡	31835	16787	10	79	1	7 Jalan TTC 30, Cheng, 75250	+6063368833
@@ -4241,13 +4241,13 @@ Moon Moo Taekwondo Academy	16986	19384	317	79	0	33, 1, Jalan PM 1, Batu Berendam
 Murtabak Singapore	63664	35390	16	79	1	37, Jalan Saujana 2/2, Ayer Keroh, 75450	+601123563174
 M·Young Brow Arts Aesthetics 美之漾·美学设计·高端定制·半永久纹绣	34224	24618	224	79	0	1 Jalan SJ 1/5, Batu Berendam, 75350	+60102753515
 NASI LEMAK Factory 97	27648	195	139	79	1	4 Jalan Angkasa Nuri 41, Durian Tunggal, 76100	+60124680544
-Nasi Gunting Haji Awal, Melaka Sentral	23148	37415	44	79	0	Jalan Sentral, Bachang, 75450	
+Nasi Gunting Haji Awal, Melaka Sentral	23148	37415	44	0	0	Jalan Sentral, Bachang, 75450	
 Nasi Lemak Janda 2.0	45846	30120	121	79	0	Tmn Bunga Raya, Bukit Baru	
 PA Elektronik	21066	62452	144	79	1	NO 8, Plaza Seri Kubu, Jalan Tan Chay Yan, Melaka, 75300	+60166067518
 Pasti Ibnu Sina	40100	56533	106	79	1	Jln Bpm 5, Bukit Piatu, 75400	+60193360902
 Pay Fong Lot 831	20223	64761	287	79	1	178, Jalan Tun Tan Cheng Lock, Melaka, 75300	+6062824217
 Perniagaan Elektronik Sentral	24399	46246	71	79	1	19, Jalan Pms 1, Peringgit, 75400	+6062831912
-Pondok Makan Asam Pedas Ketapang	42871	63988	3	79	1	LOT 1012-5, KM21, KG POKOK KETAPANG PERNU, Telok Mas, 75460	+60102212160
+Pondok Makan Asam Pedas Ketapang	42871	63988	3	0	0	LOT 1012-5, KM21, KG POKOK KETAPANG PERNU, Telok Mas, 75460	+60102212160
 Pondok Polis Peringgit	30668	47150	48	79	1	Jalan Pantai Peringgit, Bachang, 75400	+6062831744
 Power Design Garage	10785	19473	150	79	1	15, Jalan Ttc 12, Batu Berendam, 75250	+60163599788
 Proton GT One 3S - Cheng 1637318-M	12163	20156	150	79	1	Lot 9307-A, Jalan TTC 26A, Taman Teknologi Cheng, Bachang, 75250	+601160668030
@@ -4277,7 +4277,7 @@ The Balairong Banquet Hall	4738	42317	72	79	0	Blok C, Jalan PPP3 Plaza Pandan Pe
 VTCA Melaka Vocational Training Centre	55853	12247	56	79	1	12 Jalan Komersial, Ayer Keroh, 75450	+6062313098
 Veltro Aluminium Solutions	16822	26730	489	79	1	2A Jalan MP 16, Batu Berendam, 75350	+60176393122
 Villa Mikhail	51239	48886	17	79	1	Lot 2386, Solok Bukit Pulau, Bukit Katil, 75150	+60199288125
-Vital Years MP	18642	23820	106	79	0	1 Jalan Merdeka, Melaka, 75000	
+Vital Years MP	18642	23820	106	0	0	1 Jalan Merdeka, Melaka, 75000	
 Wad Lama Hospital Melaka	32984	48644	275	79	1	Blok A, Bukit Baru, 75150	
 Warong Lontong Goreng Kak Limah	29587	28731	16	79	1	5100, Jalan Tunku Abdul Rahman, Batu Berendam, 75350	+601118699012
 Warung Cik Aini	35361	63984	74	79	1	Lot 54, Jalan Ayer Leleh, Melaka, 75050	+60163121146
@@ -4312,7 +4312,7 @@ Brilliant Electronic	21527	62817	405	78	1	No,2 Pangsapuri Seri Kubu Melaka Tenga
 Bubble lite -bukit piatu mutiara	39958	58288	100	78	0	41 Jalan BPM 1, Bukit Piatu, 75150	
 Bukit Gedong	32711	64385	64	78	0	Melaka	
 Castrol Bike Point - Ban Hui Motor Acc Service Centre	47587	9262	134	78	1	35, Jalan TU 41, Ayer Keroh, 75350	+60129154699
-Cendol Pak Haron	48929	10071	147	78	0	No.8, Medan Selera Tun Ali, Jalan Tun Ali, Melaka, 75300	+60139283677
+Cendol Pak Haron	48929	10071	147	0	0	No.8, Medan Selera Tun Ali, Jalan Tun Ali, Melaka, 75300	+60139283677
 Cendol Pak Haron	23734	62004	147	78	1	No.8, Medan Selera Tun Ali, Jalan Tun Ali, Melaka, 75300	+60139283677
 Chin Chin Longevity Shop	19967	64798	483	78	1	8, Jln Tengkera, Melaka, 75200	+60196553231
 Cuckoo Ayer Keroh	51330	25536	45	78	1	4 Jalan MH 27, Ayer Keroh, 75450	+60123455285
@@ -4494,7 +4494,7 @@ Ayer keroh melaka	48360	10885	243	77	0	40 Jalan TU 40, Ayer Keroh, 75450	+601231
 Ayu Deqna Enterprise	329	11682	16	77	0	No.5 Gerai MBMB Taman Cheng Baru 2, 75250 Melaka, Melaka, Malacca	
 Azka Engineering	35925	61826	227	77	0	8, Jalan Panglima 2, Taman Panglima, Bukit Serindit, Melaka Tengah, 75400	+60123006087
 BAKATMAS USED CAR	59011	41568	553	77	0	Lot 1020, jalan bukit katil, 75450	+60187616000
-BAYVIEW Hotel Melaka	62031	3980	1	77	0	Jalan Bendahara, Melaka, 75100	+6062839888
+BAYVIEW Hotel Melaka	62031	3980	1	0	0	Jalan Bendahara, Melaka, 75100	+6062839888
 BIG PHARMACY	41523	28832	181	77	0	Jalan Emas 9, Ayer Keroh, 75450	
 BLH - BAN LEE MOTORS SDN BHD	7276	40015	189	77	1	Jalan Balkis, Balai Panjang	+6063375271
 BS Bundle	63095	37387	239	77	0	No G-17 BLOK BEGONIA SAUJANA PURI, AYET KEROH, 75450	+60129150404
@@ -4680,7 +4680,7 @@ Homecare Pharmacy	23364	47907	181	77	0	11 Y, Melaka, 75300	+6062926393
 Homestay Cozy Semi-D	44242	49202	70	77	1	28A, Jalan Permata 4, Bukit Baru, 75150	+60196550759
 Homestay Duyong Jelita	64477	62213	1	77	0	2 Jalan SD2/25C, Taman Sri Duyong 2, Ayer Molek, 75460	+60196991590
 Homestay Limas	53544	59292	70	77	0	Lorong SBBD 2/3, Ayer Keroh, 75460	+60169979659
-Homestay Man Pak Lias	26919	51258	1	77	1	762-2 Jalan Peringgit Jaya, Melaka, 75400	+60172996259
+Homestay Man Pak Lias	26919	51258	1	77	0	762-2 Jalan Peringgit Jaya, Melaka, 75400	+60172996259
 Homestay Pak Haji	938	47976	70	77	0	9119, Jalan Permatang Pasir, Balai Panjang, 75460	+60126061256
 Hong Sheng Exhaust	17470	18343	150	77	0	Taman Merdeka, Melaka, 75350	+60166467728
 Hoo Khiew Prawn Cracker Noodles	15089	61538	2	77	0	345, Jln Tengkera, Melaka, 75200	+6062843803
@@ -5038,7 +5038,7 @@ Steven Tele-World Centre Sdn Bhd	15883	65301	84	77	0	No 3, Malacca city, 75200
 Stitch Gadget Melaka	17305	26930	53	77	0	18, 18-1, Jalan Lagenda 3, Melaka, 75400	+60196666427
 Stuart's Coffee	64859	1330	28	77	0	Exit Lebuh Ayer keroh, 75450	
 Sua.sana at The Laujiat Room	16508	62481	28	77	1	243, Jalan Tengkera, Malacca, 75200	+60122949928
-Subitec Sdn Bhd	53873	6828	233	77	1	5 Jalan Tu 3, Ayer Keroh, 75450	
+Subitec Sdn Bhd	53873	6828	233	77	0	5 Jalan Tu 3, Ayer Keroh, 75450	
 Subway	10370	63876	170	77	1	46 Jalan KLJ4, Malacca, 75200	
 Subway Melaka Baru	31999	33258	170	77	0	1–9 Jalan Mutiara Melaka 4, Malacca, 75350	
 Subway, Pantai Hospital Melaka	47126	10858	32	77	0	Lot No 6, Ground Floor Block D, Ayer Keroh, 75450	
@@ -5270,8 +5270,8 @@ Kedai Lan	35987	46066	44	76	1	Jalan Desa Baru, Bukit Baru, 75350	+60136306062
 Kedai Mak Minah Durian Daun	33098	56840	2	76	1	Lot 14, Jalan Haji Ahmad, Melaka, 75400	+601170775390
 Kedai Makan Kak Nor	38457	57539	2	76	1	Lot 696, 1, Jl. Bukit Palah, Melaka, 75400	+60176970616
 Kedai Makan Sempoi	53623	24634	2	76	1	No 10, Medan Selera Ayer Keroh, Jln Tun Abdul Razak Lebuh Ayer Keroh 75450 Melaka.	+60182665844
-Kg. Tun Razak / Melaka Perdana 2	62793	29389	65	76	1	Jalan Kilang, Ayer Keroh, 75450	+601161827323
-Kg. Tun Razak / Melaka Perdana 2	59107	28327	65	76	1	Jalan Kilang, Ayer Keroh, 75450	+601161827323
+Kg. Tun Razak / Melaka Perdana 2	62793	29389	65	76	0	Jalan Kilang, Ayer Keroh, 75450	+601161827323
+Kg. Tun Razak / Melaka Perdana 2	59107	28327	65	0	0	Jalan Kilang, Ayer Keroh, 75450	+601161827323
 Klinik Famili	23552	48927	34	76	1	2, Jalan Cempaka 1, Melaka, 75400	+60196674291
 Kmg AutoGarage	45846	34707	150	76	1	4 Jalan Bukit Beruang 4, Bukit Baru, 75450	+60122686859
 Kompleks Japerun Dun Kesidang	29383	32254	133	76	1	10, Jalan Bbp 2, Batu Berendam, 75350	+6063191816
@@ -5347,7 +5347,7 @@ Yun Heng Plywood Trading	17081	57830	124	76	1	49-a, Lorong Kampung Tujuh, Melaka
 好香自助餐 Hao Xiang Restaurant	16918	20202	429	0	0	1 Jalan Meranti 4, Batu Berendam, 75000	
 家乡茶餐室	41813	29919	242	76	0	663-D Jalan Bukit Melaka 1/6 Taman Bukit Melaka 75450 Bukit Bruang Melaka, Bukit Baru	
 微整形Beauty Angle Solution 完美角度医美所	5330	36454	96	76	0	2 Jalan IMJ 1, Bachang, 75250	+60163131334
-瘦瘦哥自制猪肉酿豆腐	26032	61698	10	76	0	Es Parcel Plaza Semabok Melaka, 2 Jalan PS 4, 75050	
+瘦瘦哥自制猪肉酿豆腐	26032	61698	10	0	0	Es Parcel Plaza Semabok Melaka, 2 Jalan PS 4, 75050	
 端茶师 DuanCha Melaka	8505	64078	138	76	1	KOMPLEKS PERNIAGAAN KOTA SYAHBANDAR, 16, Jalan KPKS 6, Melaka, 75200	+6062922020
 育英小学	48725	60974	40	76	0	Jalan Semabok Jaya 8	
 雲來包點小屋	6536	34660	329	76	1	C 6107, Jalan Malim, Balai Panjang, 75260	+60123909209
@@ -5364,7 +5364,7 @@ Allwell Pest & Cleaning Sdn Bhd	31965	32924	306	75	1	55, Jalan Eco 2, Zon Indust
 Angee 安居购物中心	7713	41579	13	75	1	Lot. 4233, Plaza Pandan Malim, Jalan Balai Panjang, 75250	+6063367768
 Arkitek Ismail Othman	24490	48958	545	75	1	No. 48 & 48-A, Jalan Cempaka 1, Taman Seri Cempaka, Peringgit, 75400, Melaka, Melaka	+6062831879
 Ayam Gunting Azzam Fried Chicken	11184	44949	32	75	1	Lebuh AMJ, Balai Panjang, 75250	+60197200300
-Ayer Keroh Properties Sdn Bhd	48548	10815	520	75	1	58 Jalan Tu 3, Ayer Keroh, 75450	+6062339448
+Ayer Keroh Properties Sdn Bhd	48548	10815	520	75	0	58 Jalan Tu 3, Ayer Keroh, 75450	+6062339448
 BB Auto Parts (Pembekal Alat Ganti Kenderaan)	29400	34138	87	75	1	No. BB463, Jalan Merbok 1, Batu Berendam, 75350	+6063171222
 BHPetrol	21538	58513	41	75	0	Melaka	
 BS Pro Scalp Hair	12475	63611	111	75	1	45, Jalan KLJ 6, Melaka, 75200	+6062813275
@@ -5372,7 +5372,7 @@ Bao Teck Store	15450	23499	247	75	0	10 Jalan IKS M4, Batu Berendam, 75350
 Bess Kopitiam	40225	52311	6	75	0	11 Jalan Bukit Baru, Bukit Piatu, 75150	+60176108055
 Bright IT Sales and Services	20525	23896	489	75	1	6, Jln PB 1, Batu Berendam, 75350	+60106623931
 Buss Consulting Sdn Bhd Melaka branch	6069	42348	72	75	1	88-2/86-2/82-2, Balai Panjang, 75200	
-Buss Consulting Sdn Bhd Melaka branch	51467	55919	72	75	0	88-2/86-2/82-2, Balai Panjang, 75200	
+Buss Consulting Sdn Bhd Melaka branch	51467	55919	72	0	0	88-2/86-2/82-2, Balai Panjang, 75200	
 C and J Food Management	11975	64349	45	75	1	13-1, Jalan KLJ 6, Melaka, 75200	+60183698278
 CIP MotoSport	20348	60874	134	75	1	43L, Jalan Ong Kim Wee, Melaka, 75300	+60176767712
 Caltex Malaysia	22624	61810	41	75	1	169 Jalan Hang Tuah, Melaka, 75300	+6062863361
@@ -5387,7 +5387,7 @@ Dar Ittihad An-Nur	56035	43826	98	75	1	1, 8, Jalan Merak Mas, Bukit Katil, 75450
 Daus & Iqah Computer Services	23273	61002	357	75	1	Plaza Hang Tuah, Jalan Hang Tuah, Melaka, 75300	+60178754017
 E.S Travel	20468	60621	8	75	1	43-F, Jalan Ong Kim Wee, Melaka, 75300	+60126366566
 Eco Green Cleaning Service	10876	49724	274	75	1	Jalan Pandan, Melaka, 75250	+60126318113
-Excellentpack Machinery	12316	19828	419	75	1	11 Jalan TTC 15, Cheng, 75260	+60163353287
+Excellentpack Machinery	12316	19828	419	0	0	11 Jalan TTC 15, Cheng, 75260	+60163353287
 FOMEMA Melaka	48628	10621	525	75	0	52 Jalan Tu 3, Ayer Keroh, 75450	
 Feruni Ceramiche	23250	64474	301	75	1	14 Jalan Kampung Hulu, Melaka, 75200	+6062889606
 First Point Snooker Centre	7190	41474	308	75	1	5, Jalan Ppm 11, Balai Panjang, 75250	+60178775569
@@ -5396,11 +5396,11 @@ Fonyi Aquaculture	9892	42552	273	75	1	A5 Taman Pangsapuri Malim, Balai Panjang, 
 Frenly House	23000	62868	199	75	0	80, Jalan Kampung Hulu, Melaka, 75200	
 Fruit and joss shop	18056	53911	116	75	0	Lot 356, Jalan Tun Perak, Melaka, 75300	
 GRAND n PRO Optical	5301	40625	6	75	0	1 Jalan Mutiara, Balai Panjang, 75250	+6063175999
-Hamzajoe Enterprise	48765	39295	87	75	1	NO TPB-02,ARAS BESMEN,KOMPLEKS MELAKA MALL,LEBUHRAYA AYER KEROH, Bukit Baru, 75450	+60127876171
+Hamzajoe Enterprise	48765	39295	87	75	0	NO TPB-02,ARAS BESMEN,KOMPLEKS MELAKA MALL,LEBUHRAYA AYER KEROH, Bukit Baru, 75450	+60127876171
 Heng Long Coffee House	37279	50706	11	75	1	Jalan Rusa, Bukit Piatu, 75150	+60122539221
 Historium Coffee 南洋茶室	3976	17599	2	75	0	41, Jalan Cheng Utama, Bertam, 75250	
 Hock Tyre Service Batteries	7754	20775	150	75	1	No. 66, Jalan Ttc 13, Taman Teknologi Cheng, Batu Berendam, Bertam, 75350	+6063368189
-Homestay Man Pak Lias	29991	50492	1	75	1	762-2 Jalan Peringgit Jaya, Melaka, 75400	+60172996259
+Homestay Man Pak Lias	29991	50492	1	0	0	762-2 Jalan Peringgit Jaya, Melaka, 75400	+60172996259
 Hong Kee	19217	55954	2	75	0	Jalan Bachang, Melaka, 75300	
 Hurom Malaysia	3902	10711	6	75	0	No 2, Jalan TBC 9, Cheng, 75250	+60126013518
 Huskitory Pet Funeral	4323	36978	483	75	0	55, Jalan Taman Asean, Balai Panjang, 75250	+601155002602
@@ -5441,7 +5441,7 @@ Noor Hair and Beauty Saloon	10649	51045	111	75	1	No 147-f, Lorong Pandan, Jalan 
 Nor Florist & Gift Melaka	4016	42126	73	75	1	Jalan Seri Mangga 8, Balai Panjang, 75250	+60173921522
 Onexox Mini Centre Bukit Katil	59340	40632	156	75	1	4 Jalan S 3, Bukit Katil, 75450	+601111919300
 PYS Lab - Movement. Alignment. Healing	19797	62058	584	75	1	46b, Jalan Ong Kim Wee, Melaka, 75300	+60185735358
-Panasonic Appliances Refrigeration Devices Malaysia Sdn. Bhd	21618	24252	45	75	1	Lot 2-3 to 2-10, Batu Berendam, 75250	+6063344300
+Panasonic Appliances Refrigeration Devices Malaysia Sdn. Bhd	21618	24252	45	75	0	Lot 2-3 to 2-10, Batu Berendam, 75250	+6063344300
 Poliklinik dan Surgeri Cosmopoint	12572	28639	188	75	1	B2-g3, Jalan Abadi 1, Bachang, 75250	+6063374550
 Pupu Pet Store	8340	64139	273	75	1	KOMPLEKS PERNIAGAAN KOTA SYAHBANDAR, Jalan KPKS 7, Melaka, 75200	+60103737660
 Pusat Servis Kereta Ahpam Autoworks	56712	51235	150	75	0	Jalan Tebing Tinggi, Bukit Katil, 75450	+601131745203
@@ -5455,7 +5455,7 @@ Smart Junior	27488	18524	287	75	1	2356 Jalan TSS2 Taman Seri Songket Batu Berend
 Solar Gard Melaka By LSY Film	12942	64424	274	75	1	No 24 & 26, Jalan Gangsa 1, Taman Kota Bendahari, Klebang 75200 Melaka	+60133056363
 Soon Teak Trading Motorcycle Spare Parts	21122	63631	87	75	1	61, Jalan Kubu, Melaka, 75300	+6062820795
 Straits Signature	37797	55407	68	75	1	41, Jalan Bpm 13, Bukit Piatu, 75150	+60126182323
-Subitec Sdn Bhd	44009	11440	233	75	1	5 Jalan Tu 3, Ayer Keroh, 75450	
+Subitec Sdn Bhd	44009	11440	233	0	0	5 Jalan Tu 3, Ayer Keroh, 75450	
 Sudong Sdn. Bhd.	26419	59430	801	75	1	99, Jalan Tun Sri Lanang, Melaka, 75100	+6062277999
 Sungai Melaka Kampung Jawa Melaka	27289	57262	64	75	0	Melaka	
 Surau Agib	54095	39000	36	75	1	Lot 4972 Taman Bukit Jaya, Jalan Bukit Katil, Bukit Baru, 75450	+60194444822
@@ -5474,7 +5474,7 @@ The Green Reaper	26270	64263	298	75	0	69 Jalan Bendahara, Melaka, 75100
 The Shore Gym	24792	61197	49	75	0	The Shore, 193 Jalan Persisiran Bunga Raya, Melaka, 75100	
 Tok Su Young Roasters (Ayam & Itik Panggang MITC)	54738	11039	2	75	1	33, Jalan KF 1, Ayer Keroh, 75450	+60107921522
 Ujang Corner Lamsam	375	57575	16	75	1	Jalan Tengkera, Klebang Kechil, 75200	+601127003544
-Uncle Low Cafe 劉叔茶餐室	18619	63869	28	75	1	C-9 GF R/PANGSA TAMAN TENGKERA JAYA,75200,MELAKA	+60143338640
+Uncle Low Cafe 劉叔茶餐室	18619	63869	28	75	0	C-9 GF R/PANGSA TAMAN TENGKERA JAYA,75200,MELAKA	+60143338640
 Vang Loong	22875	63196	360	75	1	No.77, Jalan Kampung Hulu, Melaka, 75200	+6062848517
 Vincci Accessories Aeon Bandaraya Melaka	21219	51461	289	75	1	Lot F33, 1st Floor, No.2, Jalan Lagenda, Taman I-Lagenda, Melaka, 75400	+6062921989
 Wee Shien Sdn. Bhd	13738	31469	156	75	1	G8, Block Dahlia 1, Jalan Zahir 6, Taman Malim Jaya, Bachang, 75250	+6063368006
@@ -5498,7 +5498,7 @@ Apartment Sungai Naga	25623	58232	314	74	0	Lorong Tun Mamat 4, Kampung Morten, M
 Arienah Corner	41005	58289	2	74	0	81, Jln BPM Utama, Bukit Piatu, 75400	
 Atlantis Residence	10751	65499	1	74	1	Tower D, Pangsapuri Atlantis Kota Syahbandar, Jalan KSB 11A, Melaka, 75200	+60122988247
 Atomy Melaka Cheng Eternal Center	301	2963	28	74	0	21 Jalan Inang 3, Paya Rumput, 76450	
-Ayer Keroh Properties Sdn Bhd	46335	4545	520	74	1	58 Jalan Tu 3, Ayer Keroh, 75450	+6062339448
+Ayer Keroh Properties Sdn Bhd	46335	4545	520	0	0	58 Jalan Tu 3, Ayer Keroh, 75450	+6062339448
 Bahagian Pengurusan Sumber Manusia, Jabatan Ketua Menteri Melaka	63107	11712	133	74	0	Aras 1, Blok Bentara, Seri Negeri complex, Ayer Keroh, 75450	
 Bazar Jeti Tun Fatimah	23585	63139	196	74	1	Jalan Munshi Abdullah, Melaka, 75100	+60136616176
 Belle Vie Beauty and Slimming Centre	35203	64681	224	74	1	No. 30, Jalan Arked Ayer Leleh 1, 75050, Arked Ayer Leleh, Melaka	+601131867622
@@ -5594,7 +5594,7 @@ Pejabat Perikanan Daerah Melaka Tengah	28882	25736	133	74	1	Lot 349, Batu Berend
 Pejabat Pos Bt Berendam	26607	26162	82	74	1	Batu Berendam	
 Pejabat Pos Bt Berendam	28057	24082	82	74	1	Batu Berendam	
 Pejabat Sme Corp Melaka	49987	9118	133	74	0	Aras 3, Menara MITC, Ayer Keroh, 75450	
-Pejabat Urusan Zafa Kiramas Group	22175	14258	45	74	1	48 Jalan Pe 1, Paya Rumput, 76450	+6063377951
+Pejabat Urusan Zafa Kiramas Group	22175	14258	45	0	0	48 Jalan Pe 1, Paya Rumput, 76450	+6063377951
 Persatuan Orang Pekak Negeri Melaka (POPNM)	27921	57589	98	74	1	15 Jalan Durian Daun, Melaka, 75400	+6062843155
 Posthub & CollectCo Paya Rumput, Melaka	2281	1454	6	74	0	75 Jalan Zapin 1, Paya Rumput, 76450	+60103054980
 Pusat Rawatan An-Nur	31965	4560	159	74	0	Taman Seri Bayan, Durian Tunggal, 76100	
@@ -5614,7 +5614,7 @@ Screwpine Stay Homestay Melaka	10751	45177	1	74	1	1 Jalan Pandan Jaya, Balai Pan
 Sekolah Menengah Kebangsaan Ayer Keroh Taman Tasek Utama	48782	2681	63	74	0	Ayer Keroh	
 Selera An-nur	64938	41545	2	74	0	Jalan Tun Kudu Bukit Katil, 75450	+60196088639
 Semaian Seri Shen Fook盛福园艺	11372	44266	6	74	0	1 Jalan Malim Indah 2, Balai Panjang, 75250	+60126127510
-Semaian Seri Shen Fook盛福园艺	16936	47922	6	74	0	1 Jalan Malim Indah 2, Balai Panjang, 75250	+60126127510
+Semaian Seri Shen Fook盛福园艺	16936	47922	6	0	0	1 Jalan Malim Indah 2, Balai Panjang, 75250	+60126127510
 Seri Cahaya Catering & Services	33450	10709	291	74	1	Dapurannie,  Jalan SS1 Taman Seri Selendang, Batu Berendam, 75350	+60136204709
 Shell Sungai Petai	39503	28211	41	74	1	Bukit Baru	
 Sinvita Electrical Supplies Sdn Bhd	41374	60587	354	74	1	25 Jalan SP 1, Semabok, 75150	+6062881179
@@ -5641,7 +5641,7 @@ Tunedbyhadi	46318	4731	6	74	0	50 Jalan Tu 3, Ayer Keroh, 75450	+60145225403
 U Electric	921	2663	144	74	1	13 & 15, Jalan Inang 1, Paya Rumput, 76450	+60123872128
 UV Barber Shop Hair Studio	31186	33469	382	74	1	Jalan Melaka Baru 20, Batu Berendam, 75350	+60104630855
 Ummie Anggun Enterprise	26276	48564	23	74	1	bazaar mydin melaka sentral,jalan tun razak, Bachang, 75400	+60126508316
-Uncle Low Cafe 劉叔茶餐室	17135	58962	28	74	1	C-9 GF R/PANGSA TAMAN TENGKERA JAYA,75200,MELAKA	+60143338640
+Uncle Low Cafe 劉叔茶餐室	17135	58962	28	0	0	C-9 GF R/PANGSA TAMAN TENGKERA JAYA,75200,MELAKA	+60143338640
 Universiti Geomatika Malaysia Melaka	59014	10680	56	74	0	World Youth Foundation, Jalan Tun Abdul Razak, Ayer Keroh, 75450	+6063182896
 Vinyasa TCM Yoga 宁善中医瑜伽 (Batu Berendam Putra)	30088	30691	411	74	1	39-A, Jalan Bbp 1, Batu Berendam, 75350	+60166682752
 Vital Force Homeopati Melaka	50443	7470	525	74	1	104 Jalan Tu 2, Ayer Keroh, 75450	+60136040696
@@ -5682,16 +5682,16 @@ CT Label Enterprise	44828	9644	124	73	1	No. 38 & 40, Jalan Tu 54, Ayer Keroh, 75
 Cahaya Tomyam Seafood	55705	39539	95	73	1	Pusat Niaga, 75450 13, Jalan Bukit Katil, Bukit Baru	+601124318044
 Camisa Trend	16503	24653	463	73	1	12A, Jalan Iks M5, Batu Berendam, 75350	+60126205250
 Chin Huat Auto Services	15866	33972	87	73	1	No. 54, JAlan IKS MJ 4, Taman IKS, Malim Jaya, Bachang, 75350	+6063352592
-Chitty Museum	17288	62570	112	73	1	Jalan Gajah Berang, Melaka, 75200	+6062811289
+Chitty Museum	17288	62570	112	73	0	Jalan Gajah Berang, Melaka, 75200	+6062811289
 Cool Tech Battery & Service Centre	42131	28799	61	73	1	658P &, 659F, Jln Delima, Bukit Baru, 75450	+60166681018
-Cosway Tesco Melaka	26948	47789	135	73	1	17 Persiaran Tun Abdul Ghafar, Peringgit, 75400	+6062881201
-Cosway Tesco Melaka	33655	47008	135	73	1	17 Persiaran Tun Abdul Ghafar, Peringgit, 75400	+6062881201
+Cosway Tesco Melaka	26948	47789	135	73	0	17 Persiaran Tun Abdul Ghafar, Peringgit, 75400	+6062881201
+Cosway Tesco Melaka	33655	47008	135	0	0	17 Persiaran Tun Abdul Ghafar, Peringgit, 75400	+6062881201
 Dataran Pahlawan Melaka Mall	26839	58732	92	73	1	A&W-Dataran Pahlawan, 75 Jalan Merdeka, Melaka, 75000	+6062832828
 Dima Restaurant	43929	23538	75	73	1	2 Jalan Bkt. Beruang Utama, Bukit Baru, 75450	+6062323515
 Dliya Anggun Bridal	4107	23962	412	73	1	18 Jalan PB 1A, Bertam, 75250	+60102775397
 Duyong Kontena D' Village	54442	61631	17	73	1	Jln SBBD 1, Semabok, 75460	+60193213425
-EDU DMDI	58697	10916	287	73	1	Blok A, M1-4-34, Kompleks Yayasan Belia Sedunia, Hang Tuah Jaya Lebuh Ayer Keroh, 75450	+60122426757
-EDU DMDI	64403	21225	287	73	1	Blok A, M1-4-34, Kompleks Yayasan Belia Sedunia, Hang Tuah Jaya Lebuh Ayer Keroh, 75450	+60122426757
+EDU DMDI	58697	10916	287	73	0	Blok A, M1-4-34, Kompleks Yayasan Belia Sedunia, Hang Tuah Jaya Lebuh Ayer Keroh, 75450	+60122426757
+EDU DMDI	64403	21225	287	0	0	Blok A, M1-4-34, Kompleks Yayasan Belia Sedunia, Hang Tuah Jaya Lebuh Ayer Keroh, 75450	+60122426757
 ELIN Ford Melaka	15661	29439	6	73	0	12 Jalan Abadi 1, Bachang, 75250	+60127788944
 Eternal Life Care	9124	63605	483	73	1	KOMPLEKS PERNIAGAAN KOTA SYAHBANDAR, 3-1, Jalan KPKS 1, Melaka, 75200	+6062400538
 Eu Yan Sang	23074	55281	13	73	1	No. 35 & 35-1, Jalan Lagenda 1, Taman 1 Lagenda, Melaka, 75400	+6062880025
@@ -5701,7 +5701,7 @@ GHmy Melaka	51518	20063	17	73	1	113, Jalan Takh 14, Ayer Keroh, 75450	+601923310
 Go Noodle House	20820	51129	399	73	1	G-51, Ground Floor, AEON Bandaraya Melaka, Jalan Lagenda, 75400	+6062812923
 Great World Wellness Centre	23079	64569	172	73	1	19, Jalan Kampung Hulu, Melaka, 75200	+60123071198
 Guardian Health and Beauty	11594	20739	619	73	1	G01, Lot 2-13, Jalan TTC 9, Taman Teknologi Cheng, Batu Berendam, 75250	+6063365519
-HM USAHA JAYA Enterprise	19422	37989	150	73	1	Lot 617, Jln Bachang,\nKampung Pasir Puteh, Melaka, 75350	+601110200889
+HM USAHA JAYA Enterprise	19422	37989	150	73	0	Lot 617, Jln Bachang,\nKampung Pasir Puteh, Melaka, 75350	+601110200889
 HQ Bakeri Sazura Enak	23728	6125	68	73	1	DT 3638, Jalan Angkasa Nuri 1, Durian Tunggal, 76100	+60166615198
 Haircurve Hair & Make Up Studio	6365	42419	224	73	1	69 Jalan PPM 8, Balai Panjang, 75250	+60166546549
 Hanania Homestay Melaka	6183	36687	70	73	1	16, Jalan BPI 2, Balai Panjang, 75250	+60136315787
@@ -5794,7 +5794,7 @@ Taman Perindustrian Ayer Keroh	54909	24174	27	73	0	Jalan Muzaffar Shah, Ayer Ker
 Taman Usrah Jaya, Tengkera	9085	57145	64	73	0	Melaka	
 Tanah Perkuburan Islam Bukit Cina	28914	65413	307	73	1	Jalan Munshi Abdullah, Melaka, 75100	
 Taska Peringgit	28557	45259	106	73	1	3 Jalan Solok Pantai Peringgit, 75400	+60102884688
-Taska Permata Zaharah	41711	22066	84	73	0	32 Jalan MM 1/5, Bukit Katil, 75450	+60162984896
+Taska Permata Zaharah	41711	22066	84	0	0	32 Jalan MM 1/5, Bukit Katil, 75450	+60162984896
 Taska Permata Zaharah	55318	42505	84	73	1	32 Jalan MM 1/5, Bukit Katil, 75450	+60162984896
 Teh Ubat Heng Kee	25520	63719	291	73	1	1, Jalan Kee Ann, Melaka, 75100	+60132066855
 The Immaculate Conception Center	2446	49612	145	73	1	Jalan Pokok Mangga, Klebang Kechil, 75250	+6063368077
@@ -5847,7 +5847,7 @@ Casablanca Melaka	63146	48864	70	72	1	Jalan Sidang Hasan, Bukit Katil, 75450	+60
 Che Kiong Motor Repairs	12066	37178	150	72	1	No 27, Jalan Suria 4, Taman Malim Jaya, Tmn Malim Jaya, 75250, Melaka, Melaka, Bachang	+60105114934
 Chee Yam Chuan Temple	20343	65118	90	72	1	Jalan Tun Tan Cheng Lock, Klebang Besar, Melaka, 75200	+6062836538
 Chin Tek Hardware	15371	31220	71	72	1	Jln Berkat 15, Bachang, 75250	+6063357888
-Chitty Museum	18534	60063	112	72	1	Jalan Gajah Berang, Melaka, 75200	+6062811289
+Chitty Museum	18534	60063	112	0	0	Jalan Gajah Berang, Melaka, 75200	+6062811289
 D'nana melaka homestay	55455	42587	1	72	1	26 Jalan MM 1/5, Bukit Katil, 75450	+60172996493
 DM Graphic Design & Printing	38064	54639	222	72	1	Lot 2.07, Arked Usahawan, Jalan Hang Tuah, Melaka, 75300	+601110666787
 Dewan Bersalin Hospital Alor Gajah	37495	53427	275	72	1	Bukit Piatu	
@@ -5921,7 +5921,7 @@ Prosper Food Hall Limbongan火风鼎美食中心	5239	61108	147	72	0	188-3, Jln 
 Pusat Service Hino Cheng Melaka	8823	17914	189	72	0	Jalan Ttc 18, Batu Berendam	
 Pusat Tuisyen IQ Elite Melaka	48088	8813	287	72	1	15-1 Jalan TU 40, Ayer Keroh, 75450	+60195822177
 Pusat Tuisyen Multi Learning Hub	63641	35463	287	72	1	43-1 Jalan Saujana 2/2, SEKSYEN 2, Ayer Keroh, 75450	+60103614337
-QY Frozen Food	8686	18402	55	72	0	19 Jalan TTC 18, Cheng, 75260	+60167027867
+QY Frozen Food	8686	18402	55	0	0	19 Jalan TTC 18, Cheng, 75260	+60167027867
 Quickcon Specialists	16845	15953	227	72	1	37, Jalan Jasa Merdeka 1A, Batu Berendam, 75350	+60127896848
 Rahim and Lawrnee	44379	43428	342	72	1	15-1, Jalan Dr-1, Taman Delima Raya 1, Bukit Baru, 75150	+6062320382
 Rangai PMC	3384	60071	520	72	0	Shoplot # 02-01, Ocean Palms Condominium, KM 9 Batang Tiga, Tanjung Kling, Klebang Kechil, 76400	+60126181810
@@ -5959,7 +5959,7 @@ Taman Tasek Utama, Ayer Keroh	48236	4825	64	72	0	Ayer Keroh
 Tamil Methodist Church	301	9397	145	72	1	7, Jalan Seri 5, Cheng, 75250	+60176761967
 Tan Chong Ekspres Auto Servis	56188	19093	150	72	1	No. 114B, Jalan Usaha 10, Kawasan Perindustrian Ayer Keroh, 75450	+6062332597
 Taska Permata Kemas Limbongan	4738	54431	106	72	0	28, Jalan LP 9, Klebang Kechil, 75200	
-Teck Huat Granite Industries Sdn Bhd	13550	20127	225	72	1	No 6, Jalan Nobat 3, Taman Perindustrian Bukit Rambai, 75260 Melaka, Tanjung Minyak	+60129872131
+Teck Huat Granite Industries Sdn Bhd	13550	20127	225	0	0	No 6, Jalan Nobat 3, Taman Perindustrian Bukit Rambai, 75260 Melaka, Tanjung Minyak	+60129872131
 Terrace5 Guest House	46523	9965	1	72	1	5, Jalan TU57, Ayer Keroh, 75450	+60176698475
 The Ori Chicken Rice Shop	53435	24391	152	72	1	43, Jalan Seri Rama 1, Ayer Keroh, 75450	+60166605708
 Tiryaq Garage Melaka	48287	2086	224	72	1	23 Jalan Tu 20, Ayer Keroh, 75450	+60126918280
@@ -6161,8 +6161,8 @@ Advance Bolts Sdn Bhd	12914	35031	71	70	1	no 83, Jalan Suria 4, Bachang, 75250	+
 Aik Heng Used Cars Trading	23022	36115	72	70	1	1, Jalan Tun Fatimah, Bachang, 75250	+6063342977
 Ajuntha Textiles	26060	65519	135	70	0	22 & 24, Jalan Bendahara, Melaka, 75100	+6062822617
 Akids Diecast Store	61075	46548	351	70	1	18, Jalan Bayan, Bukit Katil, 75460	+60122543868
-Ana Homestay Ayer Keroh Melaka	46387	10127	70	70	1	13 Jalan TU 57, Ayer Keroh, 75450	+60123435730
-Ana Homestay Ayer Keroh Melaka	49288	6574	70	70	0	13 Jalan TU 57, Ayer Keroh, 75450	+60123435730
+Ana Homestay Ayer Keroh Melaka	46387	10127	70	70	0	13 Jalan TU 57, Ayer Keroh, 75450	+60123435730
+Ana Homestay Ayer Keroh Melaka	49288	6574	70	0	0	13 Jalan TU 57, Ayer Keroh, 75450	+60123435730
 Aubrey Florist and Gift	22112	60144	73	70	1	No.2-01, Plaza Usahawan, Lot 345, Jalan Hang Tuah, Melaka, 75300	+601155076005
 Auditorium Mahkamah Melaka	50653	36465	387	70	1	Bukit Baru	
 Balai Polis Bt Berendam	29275	24348	48	70	1	Balai Panjang	
@@ -6181,15 +6181,15 @@ Castrol Bike Point - Pusat Servis Motosikal Fook Thai	4471	17493	134	70	1	21, Ja
 Chan Furniture	55591	11419	86	70	0	No. 20 & 21-1, Jalan KF 2, Kota Fesyen MITC, Melaka, Ayer Keroh, 75450	+60162628660
 Cheng Umobile Premier Service Center - Sergio Mobile Sdn Bhd	1029	1780	156	70	1	121, Jalan Zapin 1, Paya Rumput, 76450	+60169086767
 Chinese Hill 三保山	29434	61857	103	70	0	Jalan Puteri Hang Li Poh, Melaka	
-Coconut Shake Bukit Katil	62503	29832	267	70	1	lot 5048, jalan wakaf utama 7, mukim bukit katil, melaka, Ayer Keroh, 75450	+60166233405
+Coconut Shake Bukit Katil	62503	29832	267	0	0	lot 5048, jalan wakaf utama 7, mukim bukit katil, melaka, Ayer Keroh, 75450	+60166233405
 Cosway pandan malim	7133	42258	31	70	1	39 Jalan PPM 8, Balai Panjang, 75250	+6063350097
 Cyclamen Cottage	6968	59574	17	70	1	Teck Chye Avenue, No. 2884-C, Limbongan, Klebang Kechil, 75250	+60126216031
 DOMO CAFE Malaysia	8641	63681	385	70	1	56-58,JALAN KPKS 1, KOMPLEKS PERNIAGAAN KOTA SYAHBANDAR,75200 MELAKA.	+60147699813
 Dalimay Plastic and Packaging Industry	15200	27492	124	70	1	No. 49 &amp; 51, Jalan IMJ 2, Taman Industri Malim Jaya, 75250, Melaka, Bachang	+6063367932
 Deshaz Homestay	2360	30655	70	70	1	jalan br 5, Bertam, 75200	+60192506703
 Dream Home Creative Furniture	1428	8672	86	70	0	Lot888,GM106, Batu 9 1/2,Lebuh AMJ, Jalan Paya Rumput,76450 Melaka, 75250	
-Dream Home Creative Furniture	426	13426	86	70	0	Lot888,GM106, Batu 9 1/2,Lebuh AMJ, Jalan Paya Rumput,76450 Melaka, 75250	
-EDU DMDI	55102	22284	287	70	1	Blok A, M1-4-34, Kompleks Yayasan Belia Sedunia, Hang Tuah Jaya Lebuh Ayer Keroh, 75450	+60122426757
+Dream Home Creative Furniture	426	13426	86	0	0	Lot888,GM106, Batu 9 1/2,Lebuh AMJ, Jalan Paya Rumput,76450 Melaka, 75250	
+EDU DMDI	55102	22284	287	0	0	Blok A, M1-4-34, Kompleks Yayasan Belia Sedunia, Hang Tuah Jaya Lebuh Ayer Keroh, 75450	+60122426757
 ENF Express	17681	25181	4	70	1	32, Jalan MP 10, Batu Berendam, 75350	+60127180183
 Eu Yan Sang	12726	33232	281	70	1	No. 7, Jalan Rahmat 2, Bachang, 75250	+60199164959
 FGT Malacca	40618	29869	127	70	1	2 Jalan Bukit Beruang 1, Bukit Baru, 75450	+60162810712
@@ -6204,7 +6204,7 @@ Fun Bake Enterprise	15502	21756	68	70	1	No.11, 11-1, Jalan IKS M1, Taman IKS Mer
 Gew Resources Sdn. Bhd.	9124	19985	358	70	1	8, Jalan TTC 14, Cheng, 75260	+6062400496
 GoldenGrass Printing	2832	59818	222	70	1	79 Jalan Kristal 1, Klebang Kechil, 75200	+60183116861
 HAMZA Motors Melaka	4459	41685	61	70	0	Lot 158 Mukim Cheng, Balai Panjang, 75260	
-HM USAHA JAYA Enterprise	16452	34769	150	70	0	Lot 617, Jln Bachang,\nKampung Pasir Puteh, Melaka, 75350	+601110200889
+HM USAHA JAYA Enterprise	16452	34769	150	0	0	Lot 617, Jln Bachang,\nKampung Pasir Puteh, Melaka, 75350	+601110200889
 HP Best Enterprise Sdn. Bhd.	42222	13423	124	70	1	11, Jalan TU 61, Ayer Keroh, 75450	+60162276543
 Heli Cafe	12020	33675	28	70	0	1 Jalan Rahmat 1, Bachang, 75250	
 Hikayat Auto	61588	41117	61	70	1	Jalan Tun Kudu, Bukit Katil, 75450	+60136303280
@@ -6278,7 +6278,7 @@ Stavy Vision	12600	63523	424	70	1	Jaya, 59-1, Jalan KLJ 6, Melaka, 75200	+601123
 Stor Terbuka Tnb	42655	12756	6	70	0	Ayer Keroh	
 Surau Al-Wahdah	52133	26621	36	70	0	Jln Mh 30, Ayer Keroh, 75450	
 Sutra Maya Spa	55654	12314	23	70	1	No 25-1, Jalan KF4, Kota Fesyen,, Lingkaran MITC, Hang Tuah Jaya, Ayer Keroh, 75450	+60126317389
-Syarikat Thye Hin Computer - Melaka Branch	56707	12112	259	70	1	Lot F10, First Floor, AEON Mall Shopping Centre, Lebuh Ayer Keroh, 75450 Melaka.	+601111566977
+Syarikat Thye Hin Computer - Melaka Branch	56707	12112	259	70	0	Lot F10, First Floor, AEON Mall Shopping Centre, Lebuh Ayer Keroh, 75450 Melaka.	+601111566977
 TNB Transmisson Melaka	62850	33491	346	70	0	2 Jalan 4/3A, Ayer Keroh, 75450	
 TS Yuan Auto Service	62987	25056	150	70	1	Zon Industri Ayer Keroh Baru, 9, Jalan Eco 2, 75450	+601163173055
 TWG Performance Melaka	3260	1112	134	70	1	93 , Jalan Zapin 1 , Taman Paya Rumput Utama Cheng , 76450 , Melaka	+60128383724
@@ -6326,7 +6326,7 @@ Azharudin and Associates	52735	35689	342	69	0	10-2, Bangunan Kings Hotel, Jalan 
 BKS Frozen Trading	24280	35995	135	69	0	3, Jalan KIP UTAMA KIP UTAMA, Bachang, 75350	+6063324767
 BP Mutiara Family Store	40658	57657	71	69	0	50, Jalan BPM 4, Bukit Piatu, 75150	+60193255353
 Baker Tilly Melaka	48372	62280	45	69	0	2 Jalan SP 3, Semabok, 75050	+60126618004
-Bustel Klebang Melaka	3697	63434	129	69	0	jln pantai klebang,klebang besar,melaka,malaysia, 75250	+60197414113
+Bustel Klebang Melaka	3697	63434	129	0	0	jln pantai klebang,klebang besar,melaka,malaysia, 75250	+60197414113
 CF Carwash	15382	47930	404	69	0	Jalan Malim, Balai Panjang, 75300	+60183814077
 Cammy Travel and Tours	18881	62816	8	69	0	311, Jalan Ong Kim Wee, Melaka, 75300	+6062817799
 Chao Wang Coffee Shop	31260	32954	2	69	0	25, Jalan Melaka Baru 22, Batu Berendam, 75350	+60192495218
@@ -6350,7 +6350,7 @@ Fresh Fruit Flower Sdn Bhd	3799	1009	116	69	0	13, jalan zapin 1 taman paya rumpu
 Galaxy Retirement Day Care Center	35601	51870	27	69	0	8757,JALAN HOSPITAL, PERINGGIT, Bukit Piatu, 75400	+6063123291
 Geng Asas Memanah	65519	62704	606	69	0	Jalan SD 2/26, Taman seri duyong seksyen 2	+60178856182
 Gulatis Melaka	20980	48866	239	69	0	10, Jalan Lagenda 8, Peringgit, 75300	+6062880955
-Hamzajoe Enterprise	37120	51504	87	69	0	NO TPB-02,ARAS BESMEN,KOMPLEKS MELAKA MALL,LEBUHRAYA AYER KEROH, Bukit Baru, 75450	+60127876171
+Hamzajoe Enterprise	37120	51504	87	0	0	NO TPB-02,ARAS BESMEN,KOMPLEKS MELAKA MALL,LEBUHRAYA AYER KEROH, Bukit Baru, 75450	+60127876171
 Hankook Tire Service Center	14358	26623	189	69	0	58, Jalan Imj 2, Bachang, 75250	+60122582739
 Harlyn Beauty House	44020	51581	224	69	0	PT116,16C, JALAN PERMATA 14, Bukit Baru, 75150	+60123527721
 Hock Bee Trading	10035	24507	247	69	0	16 & 18, Jalan Ttc 2, Bertam, 75250	+6063340909
@@ -6362,7 +6362,7 @@ Jabatan Pembedahan	33302	49027	188	69	0	Jalan Mufti Haji Khalil, Bukit Baru, 751
 Jt Car Wash	14773	14119	404	69	0	Jalan KU 12, Krubong, 75260	+60172226836
 Kedai Emas Poh Li	25309	65091	105	69	0	19, Lorong Jambatan, Melaka, 75100	+60106628729
 Kedai Jam Fame&Line Enterprise	54971	10874	194	0	0	1 Jalan Tun Fatimah 1, Melaka, 75400	+601111466411
-Kedai aircond one krubong melaka	17578	995	45	69	0	No 305, Jalan Satu Krubong, Taman Satu Krubong, Krubong, Melaka, 75260	+60166853909
+Kedai aircond one krubong melaka	17578	995	45	0	0	No 305, Jalan Satu Krubong, Taman Satu Krubong, Krubong, Melaka, 75260	+60166853909
 Kinderworld	1638	58541	106	69	0	5868C, Jalan Klebang Kecil MELAKA, Klebang Kechil, 75200	+60179346465
 Kittea Cafe	27744	23501	2	69	0	No 6C , Taman Pertama,Batu Berendam, 75350	+60126169114
 Lava Hair Salon (Ladies Only)	48053	9514	224	69	0	46, Jalan TU 40, Ayer Keroh, 75350	+60182040978
@@ -6412,7 +6412,7 @@ Sinwufu Enterprise	26731	58422	104	69	0	No.251, Jalan Tun Sri Lanang, Melaka, 75
 Star Cool Auto Accessories & Windows Tint	5376	21750	87	69	0	79 Jalan Seri Krubong 8, 75260	+60178877710
 Strawberry Child Care Centre	51854	7080	106	69	0	44 Jalan Tu 2, Ayer Keroh, 75450	+6062313838
 Surau Nurul Iman	40442	48705	36	69	0	Jalan Mat Riau, Bukit Baru, 75150	+6067515448
-Syarikat Thye Hin Computer - Melaka Branch	49219	37932	259	69	0	Lot F10, First Floor, AEON Mall Shopping Centre, Lebuh Ayer Keroh, 75450 Melaka.	+601111566977
+Syarikat Thye Hin Computer - Melaka Branch	49219	37932	259	0	0	Lot F10, First Floor, AEON Mall Shopping Centre, Lebuh Ayer Keroh, 75450 Melaka.	+601111566977
 TC Trucks Sales Sdn. Bhd.	13658	25060	71	69	0	No. 36, Jalan Imj 5, Bachang, 75250	+60361899832
 TEN TEN Bukit Baru	40095	50935	245	69	0	11 Jalan Bukit Baru, Bukit Piatu, 75150	
 TINT Option	21464	7133	157	69	0	Jalan Merdeka Jaya 42, Batu Berendam, 75350	+60106556927
@@ -6424,7 +6424,7 @@ U Mobile Taman Malim Jaya	11332	38036	156	69	0	Jalan Suria 2, Bachang, 75250	+60
 Unit Perolehan Organ Hospital Melaka (Organ Donation)	34076	49212	275	69	0	Jalan Hospital, Bukit Piatu, 75150	+6062892152
 Winjung Enterprise Sdn Bhd	9022	20520	71	69	0	No 16, Jln Ttc 13, Batu Berendam, 75250	+6063362961
 Yee Wat Taman Asean	17118	32522	399	69	0	G-17, Blk Anggerik 4, Jln Berkat 15, Bachang, 75250	+60126594741
-喜沁糖水Happy Bowl Tong Sui	49697	43136	2	69	0	Lot272, Jalan Tun Perak off Jalan Hang Tuah, Kg 8, Klebang Besar, 75300	+60126951920
+喜沁糖水Happy Bowl Tong Sui	49697	43136	2	0	0	Lot272, Jalan Tun Perak off Jalan Hang Tuah, Kg 8, Klebang Besar, 75300	+60126951920
 新时代教育中心 - Melaka Kenanga	18244	55157	6	69	0	2 Jalan Kenanga 3/10A, Melaka, 75200	+601121314282
 黑鲸 Black Whale MSIA	10171	63331	58	69	0	7 Jalan KLJ 9, Melaka, 75200	+60124269694
 14 Avenue Homestay Melaka	54505	41801	1	68	0	14 Jalan M14, Bukit Katil, 75450	+60192203031
@@ -6512,7 +6512,7 @@ Restoran Casa Lagenda Chinese Muslim Food	22573	54473	11	68	0	11 Jalan Lagenda 3
 Restoran Kancil Kiosk	3094	59929	139	68	0	67 Jalan Kristal 1, Klebang Kechil, 75200	+601118779839
 Rhino Tint Protection	12196	33222	157	68	0	26, Jalan Rahmat 4 Malim, Bachang, 75250	+60167732806
 Ryan Kota Satay Celup	10382	62885	2	68	0	21, Jalan KLJ 10, Melaka, 75200	+60196846684
-SHG Body & Paint Centre	42228	48959	150	68	0	259 Jalan Utama Bukit Pulau, Bukit Baru, 75150	+60138103465
+SHG Body & Paint Centre	42228	48959	150	0	0	259 Jalan Utama Bukit Pulau, Bukit Baru, 75150	+60138103465
 SK Magic Bandaraya Melaka	21925	53984	12	68	0	1 Jalan Lagenda 1, Melaka, 75400	+601114939319
 SK Magic Hang Tuah Jaya	49487	37759	12	68	0	Melaka Mall Complex, Jalan Tun Razak, Lebuh Ayer Keroh, 75450 Ayer Keroh	+60137664778
 SKA Enterprise Sdn Bhd	1080	15628	360	68	0	no 9229, Jalan Cheng Indah, 75260	+60126838755
@@ -6536,7 +6536,7 @@ The Merican Dispensary	28381	64317	295	68	0	173-191, Jalan Munshi Abdullah, Mela
 Tian Hup Seng	16599	26870	68	68	0	NO. 23, Jalan Mp 16, Batu Berendam, 75350	+601136260252
 Veggie D'Cafe	41761	29954	184	68	0	663-C, Jalan Bukit Melaka 1/6, Taman Bukit Melaka, Bukit Beruang, Bukit Baru, 75450	+6062311934
 Vigo Melaka Homestay	42620	28618	1	68	0	659 Jalan Delima 1, Bukit Baru, 75450	+60196229329
-Vigo Melaka Homestay	41454	32599	1	68	0	659 Jalan Delima 1, Bukit Baru, 75450	+60196229329
+Vigo Melaka Homestay	41454	32599	1	0	0	659 Jalan Delima 1, Bukit Baru, 75450	+60196229329
 WK Koh Auto Service	12771	36538	150	68	0	33-35, 33, Jln Suria 6, Bachang, 75250	+601110778995
 Warung Kopi Ann Gula	36556	21357	28	68	0	4, 937, Batu, 1/2, Jalan Sungai Putat, Batu Berendam, 75350	+60108459207
 Wawasan Satria Sdn Bhd	30486	31475	61	68	0	NO.67, Jalan Bbp 1, Batu Berendam, 75350	+6063361386
@@ -6723,7 +6723,7 @@ Gift For You Enterprise	17	2855	124	66	0	Utama, 33, Jalan Inang 3, Paya Rumput, 
 Guardian Aeon Melaka	48680	37673	96	66	0	LOT F19, 1ST FLOOR, JUSCO MELAKA SHOPPING CENTRE, Jalan Tun Abdul Razak, Bukit Baru, 75450	+6062346297
 Happy Super Training Centre 喜乐培训中心	27238	24315	287	66	0	30 Jalan Hang Tuah, Melaka, 75300	+60122390777
 Hey Bro Burger - Melaka	1200	53077	203	66	0	Jalan Pokok  Mangga, Klebang Kechil, 75250	+60124553154
-Hey Bro Burger - Melaka	29337	33713	203	66	0	Jalan Pokok  Mangga, Klebang Kechil, 75250	+60124553154
+Hey Bro Burger - Melaka	29337	33713	203	0	0	Jalan Pokok  Mangga, Klebang Kechil, 75250	+60124553154
 Homestay Melaka Sri Krubong	15257	7283	1	66	0	35b Jalan Seri Krubong 23, 75260	+60135787851
 Homestay Merak Mas Bukit Katil	56052	43132	1	66	0	25 Jalan Merak Mas 10, Bukit Katil, 75450	+60192697365
 Homestay Musliha, Bandar Melaka	38109	44810	1	66	0	Taman Indah Seksyen 1, Bukit Baru, 75150	+60126396926
@@ -6797,7 +6797,7 @@ Zen Ceramic Melaka	10524	63907	225	66	0	44-1, Jln KLJ 4, Melaka, 75200	+60189678
 elsaintella ( merdeka permai )	17311	23837	224	66	0	hang tuah jaya, 51, Jln MP 19, Batu Berendam, 75350	+601133366389
 一善客家擂茶 - Yi Shan Vege House	21452	10119	44	66	0	Jalan IMP 1, Taman Merdeka Permai, 75350 Batu Berendam, Melaka	+60102262665
 甜有缘 Tian You Yuan	12936	64187	229	66	0	36, Jalan KLJ 1, Melaka, 75200	+601155859528
-马六甲中医师公会	27830	32216	6	66	0	4 Jalan Rahmat 3, Bachang, 75250	+60108611839
+马六甲中医师公会	27830	32216	6	0	0	4 Jalan Rahmat 3, Bachang, 75250	+60108611839
 A1 Bakery	25651	63877	68	65	0	103 Jalan Bunga Raya, Melaka, 75100	+6062811859
 AROMA SKIN Solutions	16605	26839	224	65	0	Pt 1093, 1st floor pusat komersial nilam 73000 tampin, 75350	+601111229787
 Adrian - Proton Bunga Raya Auto City	12026	35296	415	65	0	Lot 5173, Jalan Tun Fatimah, Mukim Bachang, 75250	+601127035804
@@ -6839,7 +6839,7 @@ Excellent Pest Solutions	4386	17511	464	65	0	23, Jalan Cheng Utama, Bertam, 7525
 Fantasy Beauty and Slimming Centre	17385	26700	96	65	0	62, Jalan MP 10, Batu Berendam, 75350	+6063356298
 Farmasi Putra Sdn Bhd	26675	61737	181	65	0	169, Jalan Bendahara, Melaka, 75100	+6062835888
 Farmasi Satelit 3	33462	50247	181	65	0	Jalan Mufti Hj Khalil, Bukit Piatu, 75400	+6062892586
-Farmasi Satelit 3	32563	45834	181	65	0	Jalan Mufti Hj Khalil, Bukit Piatu, 75400	+6062892586
+Farmasi Satelit 3	32563	45834	181	0	0	Jalan Mufti Hj Khalil, Bukit Piatu, 75400	+6062892586
 GameTown Entertainment Studio	11923	33895	414	65	0	No 4, 1, Jalan Rahmat 4, Bachang, 75250	+60183773996
 Garden City Landscaping & Nursery	18221	48618	480	65	0	1, Blok B, Plaza Wang, Jalan Tun Perak, 75300, Peringgit, 75400	+6063366232
 Gene Martino	22226	49277	25	65	0	1 Persiaran Tun Abdul Ghafar, Peringgit, 75400	+60129375833
@@ -6849,7 +6849,7 @@ Hairtalks	34855	65396	110	65	0	13, Jalan Laksamana Cheng Ho 2, Taman Laksamana C
 Hiwalu Wellness	10552	63444	23	65	0	NO 2, 1, Jln KLJ 9, Melaka, 75200	+60128172586
 Homestay Melaka Selesa Cantik	54835	41122	1	65	0	Taman Merbok , Melaka, Bukit Katil, 75200	+601123234635
 Homestay al-Faizal	62219	32111	70	65	0	Taman Saujana Seksyen2/11, Ayer Keroh	+60147261565
-Homestay al-Faizal	64517	35478	70	65	0	Taman Saujana Seksyen2/11, Ayer Keroh	+60147261565
+Homestay al-Faizal	64517	35478	70	0	0	Taman Saujana Seksyen2/11, Ayer Keroh	+60147261565
 Jonker Footwear	21350	64807	289	65	0	129 Jalan Hang Jebat, Melaka, 75200	+60126118270
 KC Car Beauty Centre	9204	28579	274	65	0	22A, Jalan Cheng Ria 2, Bachang, 75250	+60149613272
 Kabinet Melaka SF	14251	47229	604	65	0	3 Jalan Malim, Melaka, 75200	+60197917245
@@ -7005,7 +7005,7 @@ New Air-cond Centre	33189	36804	150	64	0	Block C-8, Ground Floor, Rumah Pangsa, 
 Nski Stores	32352	33140	2	64	0	1 Jalan Mutiara Melaka 3, Batu Berendam, 75350	+60175977233
 Old Days Shop, Old Days Old Taste	21651	65081	2	64	0	107, Jalan Hang Jebat, Melaka, 75200	+6062884526
 Ovigin Wellness Spa	18226	55131	23	64	0	No. 35G, 35 G1, Jalan Kenanga 3/25, Taman Kenanga, Seksyen 3, Melaka, 75200	+6062838039
-Panasonic Appliances Refrigeration Devices Malaysia Sdn. Bhd	8868	21186	45	64	0	Lot 2-3 to 2-10, Batu Berendam, 75250	+6063344300
+Panasonic Appliances Refrigeration Devices Malaysia Sdn. Bhd	8868	21186	45	0	0	Lot 2-3 to 2-10, Batu Berendam, 75250	+6063344300
 Pasar Malam Limbungan Permai	4699	56517	20	64	0	Limbungan, Klebang Kechil, 75250	
 Pejabat Belia dan Sukan Daerah	21486	62900	133	64	0	Tingkat 8, Jalan Tan Chay Yan, Off Jalan Hang Tuah, Melaka, 75300	+6062819852
 Pejabat Keselamatan Pekerjaan dan Kelestarian Alam Sekitar	43508	4383	287	64	0	Jalan Mitc, Ayer Keroh, 75450	+6062704491
@@ -7103,7 +7103,7 @@ Ku Gua House	17828	55169	11	63	0	No. 35-L, Jalan Kenanga 3/25, Melaka, 75300	+60
 Kua Teck Hong Sdn. Bhd	23518	65496	45	63	0	31 Jalan Kampung Kuli, Melaka, 75200	+6062849452
 Kuil Sri Ganggadari Amman	17294	58623	264	63	0	2171, Jalan Kenanga 3/31, Melaka, 75200	
 Kumpulan Melaka Berhad_KMB	57918	11493	133	63	0	41 5, Melaka, 75200	+6062327880
-Kumpulan Melaka Berhad_KMB	49078	13696	133	63	0	41 5, Melaka, 75200	+6062327880
+Kumpulan Melaka Berhad_KMB	49078	13696	133	0	0	41 5, Melaka, 75200	+6062327880
 Lengzaii Soybean 小鲜豆豆花	11190	33441	229	63	0	92, Jalan Rahmat 1, Taman Malim Jaya, 75250 Melaka Malim Jaya, Bachang	+60176024568
 Live Star Advertising	20741	24504	72	63	0	No.13, 15, Jalan Pb 3, Batu Berendam, 75350	+6062400594
 London Star Tomyam Seafood	23751	38105	95	63	0	M7, Jalan Tun Fatimah, Bachang, 75350	+60187861402
@@ -7119,7 +7119,7 @@ Ming Stationery Trading SDN BHD	45590	24484	360	63	0	5 Jalan D1, Bukit Baru, 754
 Moi, N.K. Koh & Chee	12037	64072	342	63	0	21, Jalan KLJ 6, Melaka	+6062837182
 Movon Batu Berendam	27516	20477	135	63	0	63 Jalan MP 19, Batu Berendam, 75350	+60178241407
 Nasi Ayam Bakar XQ	31027	54349	28	63	0	1 Jalan Tun Fatimah 1, Melaka, 75400	+601111982259
-Nasi Ayam Bakar XQ	24826	37739	28	63	0	1 Jalan Tun Fatimah 1, Melaka, 75400	+601111982259
+Nasi Ayam Bakar XQ	24826	37739	28	0	0	1 Jalan Tun Fatimah 1, Melaka, 75400	+601111982259
 Nasi Lemak Simple Berlauk di Melaka	10331	64976	74	63	0	2 Jalan Kpks 3, Melaka, 75200	+60126488480
 NewGen Computer	56058	12128	259	63	0	kota fesyen, 18-1, Jalan KF 4, Ayer Keroh, 75450	+60166598828
 Oriental Food Sdn Bhd	58475	15857	13	63	0	No. 127C, Air Keroh Industrial Estate, Ayer Keroh, 75450	+6062325357
@@ -7170,7 +7170,7 @@ After 5 Pub & Cafe	12743	32021	171	62	0	3 Jalan Zahir 9, Bachang, 75250	+6016660
 Agape Care Society	12179	57896	98	62	0	609, Jalan Siantan 2/1, Melaka, 75200	+6063341121
 Agrokimia Distributors Melaka Sdn Bhd	528	12088	135	62	0	32 Jalan Cantik, Cheng, 75250	+6063122629
 Akademi Al Quran ABS Darul Ilmi Bukit Katil	57150	40969	287	62	0	26 Jalan Kompleks Niaga Merak Mas, Bukit Katil, 75450	+60123743034
-Ayer Keroh Country Resort Melaka	56075	17653	80	62	0	7 Jalan Siantan 2/7, Melaka, 75250	+6062325211
+Ayer Keroh Country Resort Melaka	56075	17653	80	0	0	7 Jalan Siantan 2/7, Melaka, 75250	+6062325211
 Ayer Keroh Melaka	48020	9097	45	62	0	28 Jalan TU 40, Ayer Keroh, 75450	+60175182067
 Balai Polis Batu Berendam	28859	24169	48	62	0	Batu Berendam	+6063172222
 Beng Kiak Lian Shieh	28387	56515	257	62	0	28, Jalan Taming Sari, Melaka, 75400	+6062823780
@@ -7223,7 +7223,7 @@ RGB Melaka	44134	43687	222	62	0	13 Jalan Dr 7, Bukit Baru, 75150	+60102250034
 Raycool Melaka Tint Specialist	2832	59818	274	62	0	79 Jalan Kristal 1, Klebang Kechil, 75200	+60177343182
 Recycle Furniture Sdn. Bhd	40163	58271	86	62	0	11&13, Jalan Bpm 1, Taman Bukit Piatu Mutiara, 75150	+6062863880
 Renee Beaute Studio	51791	17723	224	62	0	23 Jalan Takh 2, Ayer Keroh, 75450	+60182830924
-Restaurant 25	23199	65077	11	62	0	41 Jalan Bukit Cina, Melaka, 75100	+60176953018
+Restaurant 25	23199	65077	11	0	0	41 Jalan Bukit Cina, Melaka, 75100	+60176953018
 Restoran Barkat Roti John	26140	43447	2	62	0	LOT 2175, KM12, PENGKALAN PERIGI, Bachang, 76400	+60172183049
 Rumah Daun Homestay	43332	24681	70	62	0	4, Country Villas Resort, 19, Jln CVR 11, Bukit Baru, 75450	+60137660119
 Rumah Tamu Melaka	64643	35395	1	62	0	No 41, Jalan Saujana 2/11, Taman Saujana,Seksyen 2, 75450 Bukit Katil, Malacca, Ayer Keroh	+60133001011
@@ -7297,7 +7297,7 @@ Haa Woww Agro	44208	43647	28	61	0	20 Jalan Delima Raya, Bukit Baru, 75150	+60103
 Hairi Batu Permata	22681	61180	228	61	0	No 8 , R-A, Jalan Hang Tuah, Melaka, 75300	+60136904628
 Heng Heng Casket Services兴兴温情	15781	28045	483	61	0	2, Jalan Imj 2, Bachang, 75250	+60127689249
 Homestay 'TowN'	51131	54108	1	61	0	Lorong 19, Bukit Piatu, Bukit Baru, 75150	+60126389677
-Homestay 'TowN'	43696	50646	1	61	0	Lorong 19, Bukit Piatu, Bukit Baru, 75150	+60126389677
+Homestay 'TowN'	43696	50646	1	0	0	Lorong 19, Bukit Piatu, Bukit Baru, 75150	+60126389677
 Homestay Melaka	4346	54870	1	61	0	No. 29, Jalan LP5, Taman Limbongan Permai, Klebang Kechil, 75200	+60126774777
 Hospital Malacca Pathology and Blood Bank Lab	33803	52614	275	61	0	Bukit Piatu	
 JMW Autotech Service Centre Sdn Bhd	16543	25039	150	61	0	3 Jalan IKS M8, Batu Berendam, 75350	+6063377277
@@ -7321,7 +7321,7 @@ Lord Ganesha, Melaka Baru	32267	34001	257	61	0	BB400, jalan Melaka Baru, 75350 B
 M Nayzier Trading	61872	31501	71	61	0	No 13, Jalan Puyuh 2, Ayer Keroh, 75450	+60176384630
 MS Hotel	53702	6766	1	61	0	Jalan TU 3, Ayer Keroh, 75450	+60126817776
 Malacca Bukit Baru i-Edu Tuition SEG	40817	50680	287	61	0	17-1, Jalan PNBB1, Pusat Niaga Bukit Baru Seksyen IV, 75150	+60103439131
-Melaka Home Stay	62031	50654	1	61	0	16 Jalan M 2, Bukit Katil, 75450	+60192869038
+Melaka Home Stay	62031	50654	1	0	0	16 Jalan M 2, Bukit Katil, 75450	+60192869038
 Mike & Bonoe AutoCulture	51183	21189	383	61	0	1a Jalan MH 1, Ayer Keroh, 75450	+60124945855
 Moore Brow Art	41562	40566	224	61	0	37-2，jalan PPPS 1, Jalan Bukit Sebukor, Bukit Baru, 75150	+601117910155
 Mumtaz Generation Taman Bahagia	39998	49528	106	61	0	Jalan Bahagia, Bukit Piatu, 75150	+60195716220
@@ -7364,7 +7364,7 @@ Sheng Tai F&B	56433	5971	520	61	0	1, C-G-10, Jalan Pkak, &, Jalan Pkak 2, Ayer K
 Siang & Ho Auto Service Centre	42529	60173	189	61	0	29, Jalan SP 2, Semabok, 75050	+60163232592
 Siasitok Sign Language Academy	40636	58245	554	61	0	61-2, Jln BPM 1, Bukit Piatu, 75150	+60168978370
 Sidewalk Restaurant | Malacca City	18579	17087	139	61	0	NO 5 & 7 (LOT 1336) JALAN PLAZA MERDEKA, PLAZA MERDEKA, 75000 MELAKA TENGAH, Batu Berendam	+60176575534
-Siemmah Marketing	4966	28065	301	61	0	1 Jalan Rahmat 1, Bachang, 75250	+60166628982
+Siemmah Marketing	4966	28065	301	0	0	1 Jalan Rahmat 1, Bachang, 75250	+60166628982
 Soshin Electronics	30225	40747	144	61	0	14, Kawasan Perdagangan Bebas, Batu Berendam, 75350, Melaka, Melaka	+6062848501
 Sp Bro Iron Work Enterprise	19552	7381	522	61	0	HANG TUAH JAYA, 33, JALAN MJ 53, Batu Berendam, 75350	+601120122220
 Steamaster Anti Bacterial Services	11776	33342	306	61	0	8 Jalan Rahmat 3, Bachang, 75250	+60122031701
@@ -7374,14 +7374,14 @@ Takana Technology	31732	33091	259	61	0	No.88, Jalan Mutiara Melaka 1, Taman Muti
 Taste of Coffee, Premium Coffee Melaka	40078	52192	6	61	0	No. 20, Jalan P.N.B.B.U 5, 75150 Bukit Baru, Melaka.	+60173622019
 WIN COOL	24769	24932	150	61	0	13 Jalan ASB 1, Batu Berendam, 75350	+60166639136
 Wan Li Heng Meat Supply	42040	26638	13	61	0	3 Jalan Bukit Beruang 3, Bukit Baru, 75450	+60162050398
-Wan Li Heng Meat Supply	41062	32603	13	61	0	3 Jalan Bukit Beruang 3, Bukit Baru, 75450	+60162050398
+Wan Li Heng Meat Supply	41062	32603	13	0	0	3 Jalan Bukit Beruang 3, Bukit Baru, 75450	+60162050398
 West Coast Arts Academy	48862	9600	50	61	0	38-1 Jalan Lingkaran MITC, Ayer Keroh	+60163930280
 XueLash Beauty Studio	19967	64959	96	61	0	1 Jalan Tun Tan Cheng Lock, Melaka, 75200	+601113065668
 Xvipi Car Rental	39901	58181	153	61	0	33-1, Jln BPM 1, Bukit Piatu, 75150	+601155024332
 YMM Melaka 青运马六甲州分会	15582	55890	98	61	0	51 Jalan Kesidang 3/11, Melaka, 75200	+601135957245
 Yee Bao Bao Restaurant	11070	64848	11	61	0	30, Jln KPKS1, Melaka, 75200	+60135858266
 Yusof Rahmat & Co	28114	64290	342	61	0	136/4, 3rd Floor, Kompleks Munshi Abdullah, Jalan Munshi Abdullah, 75100, Melaka	+6062849106
-ZQ Perfume	6467	21550	6	61	0	28 Lorong 5 Jalan CB 3, Cheng, 75250	+60197406991
+ZQ Perfume	6467	21550	6	0	0	28 Lorong 5 Jalan CB 3, Cheng, 75250	+60197406991
 din tebo nbs maju enterprise	9375	19047	150	61	0	1, Jalan TTC 16, Cheng, 75260	+60126665664
 培风童军团 Pay Fong Scout Movement	21014	61920	540	61	0	27 Jalan Tan Chay Yan, Melaka, 75300	+6062824217
 快乐旅行社有限公司 Happy Travel and Tour Sdn. Bhd.	17373	26312	8	61	0	1 Jalan MP 1, Batu Berendam, 75350	+60166416808
@@ -7395,7 +7395,7 @@ din tebo nbs maju enterprise	9375	19047	150	61	0	1, Jalan TTC 16, Cheng, 75260	+
 Adamasa Batu Berendam	17123	25844	72	60	0	1 Jalan MP 1, Batu Berendam, 75350	+60123219345
 Afresh Hair Salon	38639	50982	224	60	0	A4, Bukit Piatu, Bukit Baru, 75150	+60146697017
 Amarul Enterprise	38012	20926	13	60	0	M126, Batu Berendam, 75350	+60146632336
-Azneesa	37324	29838	49	60	0	Jalan Saujana 2/2, Bukit Baru, 75450	+60176730518
+Azneesa	37324	29838	49	0	0	Jalan Saujana 2/2, Bukit Baru, 75450	+60176730518
 Barkay Sports Centre	22846	61579	488	60	0	No 8J, Jalan Hang Tuah, Melaka, 75300	+60196212911
 Bear vape | Malacca City	45869	21823	286	60	0	18, Jalan Bbp 1, Bukit Baru, 75450	+60126788613
 Beau Co	17106	25683	224	60	0	10, Jalan Merdeka Permai 12, Batu Berendam, 75350	+601162288278
@@ -7492,7 +7492,7 @@ Post Office Tengkera	10803	50646	82	60	0	100Q, Jalan Kesidang 2/24A, Lorong Pand
 Prestige Taste Sdn. Bhd.	8448	17345	72	60	0	2, Jalan Ttc 22, Batu Berendam, 75250	+6063371303
 Rtag Technology Sdn Bhd	97	30011	426	60	0	Jalan Pulau Gadong, Bertam, 75260	+60183771242
 S Global TVET Institute	24024	6218	287	60	0	3658, Jalan Angkasa Nuri 21 Taman Angkasa Nuri Durian Tunggal, Batu Berendam, 76100	+60166256693
-STT Engineering SDN BHD - Philippines	14347	4664	136	60	0	5 Jalan PK 1B, Krubong, 75260	+639294716634
+STT Engineering SDN BHD - Philippines	14347	4664	136	0	0	5 Jalan PK 1B, Krubong, 75260	+639294716634
 SYFE Management	51490	7206	149	60	0	54 Jalan Tu 2, Ayer Keroh, 75450	+601158643643
 Sk Magic Kampung Jawa	18836	56639	12	60	0	5 Jalan Kampung Tujuh, Melaka, 75200	+601123649568
 Soutul Azim (SMKA Sultan Muhammad)	34611	38136	6	60	0	Jalan Pengkalan Batu, Batu Berendam, 75350	
@@ -7560,7 +7560,7 @@ Ha Du Phở Vịt Quay	500	2496	475	59	0	23 Jalan Inang 2, Paya Rumput, 76450	+6
 Hamper Melaka	4227	59976	73	59	0	5, Jalan Kristal Merah 2, Klebang Kechil, 75200	+60126674326
 Harris Homestay Melaka | Ayer Keroh	57639	28224	0	59	0	B-2-3A, Jalan P6, Pangsapuri Pelangi, Taman Pelangi, Ayer Keroh, 75450	+60126970764
 Homestay HM Seri Serindit, Melaka	38769	60972	1	59	0	Jalan Taman Bandaran, Melaka, 75400	+60138331808
-Homestay Mas Merah Melaka	16662	62378	70	59	0	Taman Kenanga, Tengkera, Melaka, 75250	+60196644808
+Homestay Mas Merah Melaka	16662	62378	70	0	0	Taman Kenanga, Tengkera, Melaka, 75250	+60196644808
 Homestay Melaka Amri	49760	19746	1	59	0	Jalan Takh 14, Taman Air Keroh Heights, 75450 Ayer Keroh, Malacca	+60196141887
 Homestay Shahril Bola - Melaka	7077	56594	1	59	0	36 Jalan Pandan Mawar 3, Klebang Kechil, 75200	+60127076447
 Hong Huat Battery	17942	17381	61	59	0	36, Jalan Jasa Merdeka 2, Batu Berendam, 75350	+6063173636
@@ -7797,7 +7797,7 @@ Visi Lagenda Sdn Bhd	29900	30249	227	58	0	19A, Jalan Bbp 1, Batu Berendam, 75350
 WK CHUA Property	11992	64869	485	58	0	2 Jalan KLJ 4, Melaka, 75200	+60123539612
 Wang Wang Up Canopy Service	15763	17395	135	58	0	27 Jalan Jasa Merdeka 12, Batu Berendam, 75300	+60105591171
 Warung The One	43007	57428	28	58	0	Lorong Bukit Piatu 3, Semabok, 75150	+60122746188
-Weng Tuck Enginnering & Machinery Sdn Bhd	17505	11787	262	58	0	No. 9, Jalan Industri TMP 6, Taman Perindustrian Tanjong Minyak Perdana, Tanjung Minyak, 75260	+60126359161
+Weng Tuck Enginnering & Machinery Sdn Bhd	17505	11787	262	0	0	No. 9, Jalan Industri TMP 6, Taman Perindustrian Tanjong Minyak Perdana, Tanjung Minyak, 75260	+60126359161
 Xpress Point Management Services	14495	35069	45	58	0	6, Jalan Berkat 12, Bachang, 75250	+60167721113
 Yard TNB Ayer Keroh	58481	24712	243	0	0	Ayer Keroh	
 Yi Xiang Food and Confectionery	13778	8165	68	58	0	9, Jln Seri Krubong 6, 75260	+601133179758
@@ -7916,7 +7916,7 @@ Restaurant Sayang Corner	49959	61434	2	57	0	Jalan Semabok Dalam, Lorong Nilam 9,
 Restoran Kenang Selalu	44162	29064	60	57	0	Jalan Seroja 1, Bukit Baru, 75450	+60163311918
 Robin Malacca Properties, MY	11201	63905	485	57	0	Jalan KLJ 5, Taman Kota Laksamana Jaya, Melaka, 75200	+60102096060
 Robomatics S.E.A Sdn Bhd	15348	33293	233	57	0	10A Jalan Berkat 5, Bachang, 75250	+60166611783
-Rumah sewa di Melaka	64762	30402	243	57	0	7 Jalan Bukit Katil Indah 8, 75450	+601159376969
+Rumah sewa di Melaka	64762	30402	243	0	0	7 Jalan Bukit Katil Indah 8, 75450	+601159376969
 SDG	56547	6305	475	57	0	Hotel Metrasquare Block D, Level, 2, Jalan Pkak 2, Ayer Keroh, 75450	+601137373399
 SWM Melaka Regional Office	12088	14453	799	57	0	No. 4B-17, 18, 19, Jln TTC 26, Kawasan Perindustrian Cheng, 75250, Krubong, 75350	+6063350116
 Saleha Tahir & Partners	51046	7268	342	57	0	54-1, Jalan Tu 2, Taman Tasik Utama, Ayer Keroh, 75450	+6062319330
@@ -8051,7 +8051,7 @@ RV VILLA Melaka	53799	27439	80	56	0	2 Jalan Sri Mahkota, Ayer Keroh, 75450	+6589
 Restoran Chi Ming	30395	31343	11	56	0	75350 63, Jalan BBP 1 Taman Batu Berendam Putra Batu Berendam	+60124014618
 Restoran Se Xiang Chun	13630	7053	2	56	0	No. 54, Jalan Seri Krubong 2, 75450	+60123930383
 Restoran Yong Tau Foo Ah Peng亚朋酿豆腐	17015	24059	138	56	0	50 Jalan IKS M4, Batu Berendam, 75350	+60168101105
-Restoran Yong Tau Foo Ah Peng亚朋酿豆腐	18455	26467	138	56	0	50 Jalan IKS M4, Batu Berendam, 75350	+60168101105
+Restoran Yong Tau Foo Ah Peng亚朋酿豆腐	18455	26467	138	0	0	50 Jalan IKS M4, Batu Berendam, 75350	+60168101105
 RooMa DeQue	6889	56228	17	56	0	No 4, Jalan Pandan Indah 5F, Klebang Kechil, 75250	+60189663551
 SAM Singapore Maths	40129	52199	287	56	0	16, Jalan PNBBU 5, Bukit Piatu, 75150	+60163425554
 SRJK Siang Lin	30247	59421	40	56	0	67, Jalan Durian Daun, Melaka, 75400	+6062825475
@@ -8103,7 +8103,7 @@ Balloon4U_Malacca	18420	32031	205	55	0	9 Jalan Malim Jaya 2/7A, Bachang, 75250	+
 Bengkel Continental Melaka	53851	62931	189	55	0	lot 13184.batu 22.jalan Jasin Merlimau. bukit kepuk semujuk. 77300, Semabok	+601135197273
 Bright Wedding Studio	12976	64215	412	55	0	36, Jalan KLJ 1, Melaka, 75200	+60123605259
 Brilliant Success Management	26623	59353	270	55	0	3 Jalan Tun Sri Lanang, Melaka, 75300	+60108935095
-Brilliant Success Management	42700	29662	270	55	0	3 Jalan Tun Sri Lanang, Melaka, 75300	+60108935095
+Brilliant Success Management	42700	29662	270	0	0	3 Jalan Tun Sri Lanang, Melaka, 75300	+60108935095
 Budy's Kitchen	53378	35901	147	55	0	Floyds Kitchen, 5 Jalan Lagenda 3, Melaka, 75400	+601155586073
 Bunga Raya Parts and Services	13113	37623	150	55	0	No 17 & 19, Jalan Suria Satu, Taman Malim Jaya, Bachang, 75250	+6063341162
 BurgerDeals	12094	48628	74	55	0	Jalan Kesidang 2/17, Balai Panjang, 75250	+60173425202
@@ -8137,7 +8137,7 @@ Harrae krishna	53600	24911	145	55	0	12, Jalan Sri Rama 3, Ayer Keroh, 75450	+601
 Homestay Kg Paya Ikan	47194	44995	70	55	0	Lorong Kaloi, Bukit Baru, 75150	+60127223001
 Homestay MJ Melaka	39071	36954	1	55	0	Lorong Solok Seberang, Bukit Baru, 75150	+60136530771
 Impression Broadway Sdn Bhd	9790	24029	227	55	0	41 Jalan TTC 2, Bertam, 75250	
-Impression Broadway Sdn Bhd	7970	19984	227	55	0	41 Jalan TTC 2, Bertam, 75250	
+Impression Broadway Sdn Bhd	7970	19984	227	0	0	41 Jalan TTC 2, Bertam, 75250	
 JT Creative Sdn Bhd	4272	42737	45	55	0	7 Jalan PPP 2, Balai Panjang, 75250	+601128693883
 Johnson Window Films	21128	59551	157	55	0	Jalan Ong Kim Wee, Melaka, 75300	+60126282960
 Juragan Ngidam Malaysia	21066	53221	6	55	0	2 Jalan Lagenda, Melaka, 75400	+601161857188
@@ -8212,7 +8212,7 @@ Wira Engravers	1240	53391	135	55	0	3182-C, Jalan Pokok Mangga, Klebang Kechil, 7
 Yeowman Interior Design	9039	59837	187	55	0	547, Jln Tengkera, Melaka, 75200	+60122892313
 Yuan Taste: Taiwan Traditional Cake-Melaka	39879	32325	68	55	0	5 Jalan Delima 29, Bukit Baru, 75450	+60178869979
 myTukar	11451	15133	61	55	0	16 Jalan TTC 28, Cheng, 75260	+60162996736
-myTukar	10774	19156	61	55	0	16 Jalan TTC 28, Cheng, 75260	+60162996736
+myTukar	10774	19156	61	0	0	16 Jalan TTC 28, Cheng, 75260	+60162996736
 日来海鲜冷藏 jit lai frozen seafood	17658	16686	95	55	0	14 Jalan Jasa Merdeka 1, Batu Berendam, 75300	+60102001317
 老三古早味蛋糕铺	16412	24775	121	55	0	48 Jalan IKS M4, Batu Berendam, 75350	+60132401219
 AFA Premium GuppyBetta	64602	59435	62	54	0	1 Jalan Desa Duyong 13, 75460	+60166016527
@@ -8255,7 +8255,7 @@ GMI Jitkara Tamotsu Men Healthcare 挞摩术 男性保健品	21213	8947	323	54	0
 GT Auto Accessories & Services	14819	14008	150	54	0	MY Melaka Melaka krubong utama, 37, Jalan KU 11, 75260	+60172913391
 Gading Gula Melaka	44658	42802	147	54	0	No. 2, Ground Floor, Jalan Delima Raya 1, Bukit Baru, 75150	+60179075982
 Gerai Sebelah Caltex	51586	36669	16	0	0	Depan Mahkamah, Bukit Baru, 75450	
-Global Peace Mission - GPM Melaka	210	3296	98	54	0	jalan inang 3, Paya Rumput, 76450	
+Global Peace Mission - GPM Melaka	210	3296	98	0	0	jalan inang 3, Paya Rumput, 76450	
 Glory Collection MITC Melaka	57668	42182	135	54	0	NO 21 (GROUND FLOOR) , JALAN KF 2, KOTA FESYEN, MITC 75450 AYER KEROH MELAKA	+60197906218
 Goh2Stay Malacca Homestay	25878	58200	1	54	0	3 Jalan Tun Sri Lanang, Melaka, 75300	+60123412865
 Gordon Nissan Melaka	17772	53549	61	54	0	20 Jalan Tun Mamat, Melaka, 75300	+60104020703
@@ -8396,7 +8396,7 @@ Family ICE CREAM	30606	23553	167	53	0	14 Jalan Jati 7, Batu Berendam, 75350	+601
 GA Interior	8470	20320	187	53	0	37 Jalan TTC 14, Cheng, 75260	+60126012657
 GIVI Center Melaka	39390	50767	6	53	0	No. 6089-C, Jalan Bukit Baru, Bukit Piatu, 75150	+60166659628
 GM Auto Garage Melaka	47695	9737	150	53	0	53, Jalan TU 41, Ayer Keroh, 75450	+60129196341
-GMI Jitkara Tamotsu Men Healthcare 挞摩术 男性保健品	18364	8583	323	53	0	5 Jalan MJ 30, Batu Berendam, 75350	+60102315731
+GMI Jitkara Tamotsu Men Healthcare 挞摩术 男性保健品	18364	8583	323	0	0	5 Jalan MJ 30, Batu Berendam, 75350	+60102315731
 GT Car Spa & Detailing	11224	39110	23	53	0	Malaca, Taman Kesidang Seksyen 1, 75250 Bachang, Melaka	+6063322330
 GT Cool Tinted Melaka	10746	50907	17	53	0	1, 10, Jalan Taman Kesidang, Melaka, 75250	+60129740682
 Genix Solutions Sdn Bhd (Warehouse)	10638	15949	233	53	0	32A, Jalan TTC 38, Krubong, 75260	+60169399511
@@ -8435,7 +8435,7 @@ Lian Hing Restaurant	28279	23713	2	53	0	22 Lorong 1 Jalan SJ 6, Batu Berendam, 7
 Loft	21891	53929	232	53	0	105, Jalan Lagenda 1, Melaka, 75300	+6062889090
 MG Interior Design Concept	23699	6189	187	53	0	DT 3636-1, Jalan Angkasa Nuri 1, Durian Tunggal, 76100	+60126085958
 MSA Megladon Swimming Academy	53395	6246	428	53	0	5 Jalan Takh 5, Ayer Keroh, 75450	+60193636033
-MSA Megladon Swimming Academy	50580	18231	428	53	0	5 Jalan Takh 5, Ayer Keroh, 75450	+60193636033
+MSA Megladon Swimming Academy	50580	18231	428	0	0	5 Jalan Takh 5, Ayer Keroh, 75450	+60193636033
 MX Solutions	49755	6998	233	53	0	42 Jalan Tu 38, Ayer Keroh, 75450	+60176719668
 Mahkamah Tribunal Tuntutan Pengguna Malaysia	54215	11656	345	53	0	Aras 6, Wisma Persekutuan, Melaka, 75450	
 Majlis. Bekas Wakil Rakyat Negeri Melaka	31430	46106	72	0	0	Bachang	
@@ -8642,7 +8642,7 @@ Asam Pedas Claypot Dahlia Ria Corner	16713	23210	2	51	0	No.8, Medan Selera Pasar
 Bawal Top MITC	48020	9291	2	51	0	No 34, Jalan TU 40, Ayer Keroh, 75350	+60126204403
 Buy More Marketing	4403	54537	135	51	0	No. 30,30-1& 32,32-1, Jalan LP 2, Taman Limbongan Permai, Klebang Kecil, 75200, Melaka Tengah, Melaka, 75200, Klebang Kechil, 75250	+60178880178
 Cahaya Cafe	29769	29712	10	51	0	10 Jalan BBP 1, Bukit Baru, 75450	+6062530630
-Cahaya Cafe	45681	22000	10	51	0	10 Jalan BBP 1, Bukit Baru, 75450	+6062530630
+Cahaya Cafe	45681	22000	10	0	0	10 Jalan BBP 1, Bukit Baru, 75450	+6062530630
 Carlo UsedCar	36932	51423	61	51	0	Lot 1775 & 1776 Jalan Johor, Bukit Piatu, 75050	+60178788669
 Chubb Insurance Malaysia Berhad	17709	26949	270	51	0	63-1, Jalan MP3, Batu Berendam, 75350	+6063367208
 D Autosport Sdn Bhd	15934	25238	383	51	0	33 Jalan IKS M6, Batu Berendam, 75350	+60173883033
@@ -8686,7 +8686,7 @@ Muqmeen Group Melaka	26640	59432	270	51	0	Muqmeen Group Melaka Level 8 Menara Pr
 My-Robot Batu Berendam Melaka	17862	24672	603	51	0	82a Jalan MP 2, Batu Berendam, 75350	+60167266799
 NPG Agency Melaka Branch	10826	64157	270	51	0	26-1, Jln KLJ 4, Melaka, 75200	+60187615009
 NS DE Success Enterprise	18284	23652	402	51	0	No 72A, Jalan Mp 2, Taman Merdeka Permai, Melaka, Batu Berendam, 75350	+6063367570
-Nasi Beriani Sharlin	47525	10643	44	51	0	Taman Tasik Ayer Keroh, 75450	+60127560207
+Nasi Beriani Sharlin	47525	10643	44	0	0	Taman Tasik Ayer Keroh, 75450	+60127560207
 Newcome Food Product Centre	26385	63896	55	51	0	85,87, 89, Jalan Bendahara, Melaka, 75100	+6062812763
 Nirmala Bridal and Beauty House	26618	62843	224	51	0	43-A, Jalan Bendahara, Melaka, 75100	+60162971285
 Nur Hostel Desa Damai Cheng	2451	8428	6	51	0	20GJALAN, Jalan Bahagia 2, Cheng, 75260	+60148777726

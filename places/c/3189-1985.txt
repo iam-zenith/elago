@@ -55,7 +55,7 @@ Kushikobo Asian Bistro	16338	57619	164	99	1	Fettes 10 50, G, 1, Jalan Fettes, Ta
 Let's Meat	5352	55509	364	99	0	18, Lebuh Lembah Permai 4, Tanjong Bungah, 11200	+60162154234
 Luigi Pizzeria Penang	14939	57533	47	99	1	99-G-15, Bazaar Tanjung, Jalan Fettes, Tanjong Tokong, 10470	+60137060115
 Luxfort 118 Service Suites	16964	58534	1	99	1	118, Jalan Tanjung Bungah, Tanjong Tokong, 10470	+60126690381
-M Social Resort Penang	8442	47240	1	99	1	527 Jalan Tanjung Bungah, Tanjong Bungah, 11200	+6046058888
+M Social Resort Penang	8442	47240	1	99	0	527 Jalan Tanjung Bungah, Tanjong Bungah, 11200	+6046058888
 Mama Kim Wellness Kitchen	16691	62385	11	99	1	Ground Floor, Golden View Services Apartment, 2, Jalan Pantai Molek, Tanjong Tokong, 10470	+6048991163
 McDonald's	19000	52117	32	99	0	G10 to 14, Tesco Tanjung Pinang, Jalan Seri Tg Pinang, Tanjong Tokong, 10470	+6048930514
 Menya Miyabi Penang Honten	16161	58212	164	99	1	98-G-33A, Prima Tanjung, Jalan Fettes, Tanjong Tokong, 11200	+6048900075
@@ -265,7 +265,7 @@ Paradise by the Sea	4522	46010	1	96	1	527, Jalan Tanjung Bungah, Tanjong Bungah,
 Pasar Tani Tanjung Tokong	16970	51368	252	96	1	Jalan Tanjung Tokong, Tanjong Tokong, 10470	
 SENHENG Malaysia	15343	57111	144	96	1	21-A, 21-B, 21-C, Jalan Fettes, 10470 Tanjung Tokong, Penang., Tanjong Tokong	+601110888410
 STS Auto Garage	14210	59800	150	96	1	80G, Jalan Mount Erskine, Tanjong Tokong, 10470	+60165635125
-Savour Bakery	16725	58754	68	96	1	Island Plaza, 118 Jalan Tanjung Tokong, Tanjong Tokong, 10470	+6048902870
+Savour Bakery	16725	58754	68	96	0	Island Plaza, 118 Jalan Tanjung Tokong, Tanjong Tokong, 10470	+6048902870
 Sea Queen Restaurant	23051	51771	2	96	1	G3 & 3A, Straits Quay, Jalan Seri Tg Pinang, Tanjong Tokong, 10470	+60104040299
 Shrine (Tua Pek Kong)	18028	49436	145	96	1	Thai Pak Koong Temple, Jalan, Tanjong Tokong, 11200	+60164573103
 Sin Lee Hin Coffee Shop	773	47858	10	96	1	Menara Asas, 598, Jalan Tanjung Bungah, Tanjong Bungah, 11200	+60164888369
@@ -330,7 +330,7 @@ Kōgai Penang	15780	51905	164	94	1	2e Jalan Bunga Mawar, Tanjong Tokong, 10470	+
 Laguna Bay Beach Bar Penang	4443	45805	5	94	1	527, Jalan Tanjung Bunga, Tanjong Bungah, 11200	+60192247427
 Little Cabin Homestay	16953	60042	70	94	1	The Landmark, Jalan Tanjong Tokong, 10470	+60132627716
 MV bayu foot reflexology	7145	47859	172	94	1	1, Jalan Sungai Kelian, Tanjong Bungah, 11200	+6048901752
-Mon Cher Living Art Centre	2463	50592	535	94	0	10 Lorong Pulau Tikus, George Town, 10350	+60162256796
+Mon Cher Living Art Centre	2463	50592	535	0	0	10 Lorong Pulau Tikus, George Town, 10350	+60162256796
 Mutiara Ombak	17721	54302	16	94	1	271-G , Tanjung Tokong, Tanjong Tokong, 10470	
 Senheng	18710	51954	135	94	1	Lotus’s Tanjung Pinang, Tanjong Tokong	+601110888410
 Skyridge Garden Condominium	11468	59517	6	94	0	No 1, Halaman Halia, Tanjong Tokong, 10470	+60194066567
@@ -340,8 +340,8 @@ Straits Quay Parking	23057	53296	24	94	0	Tanjong Tokong
 Subway	16367	58848	494	94	1	City Residence Condominium, 2 Persiaran Lengkuas 2, Tanjong Tokong, 10470	
 TM Resort Tanjung Bungah	2457	46303	1	94	1	535, Jalan Tanjung Bungah, Tanjong Bungah, 11200	+6048995492
 TM Resorts Penang	2457	46195	1	94	1	Tanjung Bungah, Jalan Tanjung Bungah, Tanjong Bungah, 11200	+6048995492
-Tanjung Bunga. Penang	853	47739	22	94	1	36 Jalan Concord 12, Tanjong Bungah, 11200	
-Tanjung Bunga. Penang	421	51620	22	94	1	36 Jalan Concord 12, Tanjong Bungah, 11200	
+Tanjung Bunga. Penang	853	47739	22	94	0	36 Jalan Concord 12, Tanjong Bungah, 11200	
+Tanjung Bunga. Penang	421	51620	22	0	0	36 Jalan Concord 12, Tanjong Bungah, 11200	
 Tanjung Bungah Night Market	1040	48046	196	94	1	Jalan Sungai Kelian, Taman Tanjung Bunga, Tanjong Bungah, 11200	
 The Wave	16793	48387	1	94	1	515 Jalan C M Hashim, Tanjong Tokong, 10470	
 Yes Optical	19712	52228	258	94	1	2nd floor Lot 12, Yes Optical Inside Lotus, 1, Jalan Seri Tg Pinang, Tanjong Tokong, 10470	+60199531388
@@ -453,7 +453,7 @@ Nasim Carpets	18090	52711	338	90	1	Nasim Carpets\n3A,G,23A& 30 \nStraits Quay Ja
 Nostalgia Boutique Hotel and Restaurant	6024	46889	1	90	1	523D & 523E, Jalan Tanjung Bungah, Tanjong Bungah, 11200	+60350378296
 Penang City Mall	16213	59232	135	90	1	Jalan Tanjung Tokong, Tanjong Tokong, 10450	+6046606001
 Pepper Hillside Village Home	11087	54783	80	90	0	No. 2, 1, Pepper Estate Road, Mukim 18 Tanjung Tokong, 10470	+60124217808
-Permai Gardens	1308	55096	485	90	1	6 Lintang Lembah Permai, Tanjong Bungah, 11200	+60164438933
+Permai Gardens	1308	55096	485	90	0	6 Lintang Lembah Permai, Tanjong Bungah, 11200	+60164438933
 Pulau Tikus Voluntary Fire Association	13863	59459	326	90	1	Pantai Molek Community Centre, Tanjong Tokong	+60124109297
 Rose’s Home	392	48409	3	90	1	88-G-10, Tree Square, Tanjong Bungah, 11200	+60147088209
 The Cove Beach	7156	46198	22	90	1	Jalan Tanjung Bungah, Tanjong Bungah, 11200	+6048920229
@@ -477,7 +477,7 @@ Joy 6	6269	46485	98	89	1	6, Tingkat Laut, Tanjong Bungah, 11200	+60122743403
 Joyful Wellness	15683	58169	188	89	1	98-1-43, Jalan Fettes, Tanjong Tokong, 11200	+60147453698
 Kells Nail Spa	15473	58117	214	89	1	97-G-03, Prima Tanjung, Jalan Fettes, Tanjong Tokong, 11200	+60124230773
 Klinik Pergigian Central	15263	57065	35	89	1	No. 30, Jalan Fettes, Fettes Park, 11200, Tanjung Tokong, Pulau Pinang, Tanjong Tokong	+6048902528
-M Social Resort Penang	700	47540	1	89	1	527 Jalan Tanjung Bungah, Tanjong Bungah, 11200	+6046058888
+M Social Resort Penang	700	47540	1	0	0	527 Jalan Tanjung Bungah, Tanjong Bungah, 11200	+6046058888
 Miu Kitty Pet Paradise	14631	62238	142	89	1	57 Jalan Choong Lye Hock, Tanjong Tokong, 10470	+60124830513
 OMO Resort	17061	60067	1	89	1	The Tamarind 3A - 25 - 11A, Tanjong Tokong, 10470	
 Playground at Tg.Tokong	16605	50708	27	89	1	PlayGround, Tanjong Tokong, 10470	+6048903444
@@ -488,7 +488,7 @@ Tadika Day Star	4460	52125	106	89	1	20, Jalan Azyze, Tanjong Bungah, 11200	+6016
 The Flame Kitchen	15308	49330	2	89	1	89, Jalan Gajah, Tanjong Tokong, 11200	+60164237382
 The Palm Curry House	17078	61053	28	89	1	6, Tanjong Tokong Rd, 10250	+60124286995
 What A Bash Event Planner	17038	60853	302	89	1	6W, Jalan Siput Kepah Tanjung Tokong, Tanjong Tokong, 10450	+60164388223
-晶隆砂煲店 Chin Loong Claypot Steamboat House	14222	59770	44	89	0	23b Jalan Batu Gajah, Jelutong, 11600	+60164625498
+晶隆砂煲店 Chin Loong Claypot Steamboat House	14222	59770	44	0	0	23b Jalan Batu Gajah, Jelutong, 11600	+60164625498
 玉山祠戏台	1257	47411	145	89	1	Perhentian Bas, Tanjong Bungah, 11200	+60124333030
 Aroma Spices Villas – Authentic Famous Indian Restaurant	170	52544	60	88	1	123, Jln Lembah Permai, Tanjong Bungah, 11200	+60132777072
 Beautiful Smile Dental Clinic by Dr Jamie Khoo	18375	53817	35	88	1	C-1-5, Vantage Desiran Tanjung, Tanjong Tokong Rd, 10470	+60127980057
@@ -500,7 +500,7 @@ K Market	21816	52295	13	88	1	Jalan Seri Tg Pinang, Tanjong Tokong, 10470	+604893
 Kafe 5001	13795	59985	28	88	1	TAPAK PENJAJA SEMENTARA HILL, 7, TRACE MT ERSKINE, Tanjong Tokong, 10470	+60124209628
 Kg Bagan Jermal	18454	65187	64	88	0	Jalan Tanjung Tokong, George Town	
 Klinik Pergigian LeTooth	16025	57826	35	88	1	98-G-20, Jalan Fettes, Tanjong Tokong, 10470	+60129439820
-M Social Resort Penang	4209	45804	1	88	1	527 Jalan Tanjung Bungah, Tanjong Bungah, 11200	+6046058888
+M Social Resort Penang	4209	45804	1	0	0	527 Jalan Tanjung Bungah, Tanjong Bungah, 11200	+6046058888
 Madrasah At-Taqwa Tanjung Tokong	17908	64489	347	88	1	Madrasah At Taqwa Pangsapuri Warisan Tanjung, Tanjung Tokong., Tanjong Tokong, 10470	
 Mamu Chalet	19404	50239	17	88	1	Straits View, Straits Quay, Tanjong Tokong, 11200	+60166405646
 ONE Café Penang	12669	59218	16	88	1	11 6, George Town, 10470	+60164153339
@@ -607,7 +607,7 @@ Medan Selera Lebuh Lembah Permai	5717	55502	2	83	1	29C (SM Gerai Penjaja MPPP, L
 Nasi Lemak Lebuh Lembah Permai	5717	55502	16	83	1	29 Pesara Lembah Permai 1, Tanjong Bungah, 11200	+60164114604
 Oceano Symphony	18215	48287	2	83	1	338, Jalan Tokong Thai Pak Koong, Tanjong Tokong, 11200	+6048935366
 Pearl Hill Resort~Penang homestay	7594	52574	1	83	1	1 Solok Tan Jit Seng, Tanjong Bungah, 11200	+60164109123
-Savour Bakery	18039	65505	68	83	1	Island Plaza, 118 Jalan Tanjung Tokong, Tanjong Tokong, 10470	+6048902870
+Savour Bakery	18039	65505	68	0	0	Island Plaza, 118 Jalan Tanjung Tokong, Tanjong Tokong, 10470	+6048902870
 Skim Shack	15621	57903	488	83	1	97-1-07, Suria Tanjung, Jalan Fettes, Tanjong Tokong, 11200	+60124035097
 Sri Mahamariamman Temple, Penang	2821	47478	264	83	1	Tanjong Bungah	
 Station Warung Kita	16833	57952	74	83	0	Island Plaza, 118 Jalan Tanjung Tokong, Tanjong Tokong, 10470	
@@ -633,10 +633,10 @@ Tanjung Bungah Beach Hotel Penang	14614	48712	1	82	1	501 Jalan Tanjung Bungah, T
 Bio Crystal Purify Centre	16088	57912	12	81	1	3 Lorong Halia, Tanjong Tokong, 10470	+60124122143
 Ember Roast at Viva Local Food Haven	18346	51208	32	81	1	283 Jalan Tanjung Tokong, Tanjong Tokong, 10470	+60164804752
 Gadgetworms	18102	50099	53	81	1	Block K Flat Uda, Tanjong Tokong, 10470	+60175515525
-Herbal SPA Penang	14147	60796	23	81	1	Jalan Mt Erskine, Mt Erskine, George Town, 10470	+60164127711
+Herbal SPA Penang	14147	60796	23	81	0	Jalan Mt Erskine, Mt Erskine, George Town, 10470	+60164127711
 Island Plaza	16884	58781	92	81	1	3-07A, Island Plaza, 118, Tanjong Tokong Rd, 10470	+6048908228
 Jungle Jumpscape	19205	55495	6	81	0	15 Jalan Pinang 18, Tanjong Tokong, 10470	+60174930620
-Kg Rhu HomeStay	16799	51172	1	81	0	Home Stay Jalan Sungai Ujong, 11, George Town, 10100	+60124366445
+Kg Rhu HomeStay	16799	51172	1	0	0	Home Stay Jalan Sungai Ujong, 11, George Town, 10100	+60124366445
 Medan Selera Desiran Tanjung	18989	57048	235	81	1	Lorong Seri Tanjung Pinang, Tanjong Tokong, 10470	+6046566774
 Mizu Hair Studio	12225	56032	224	81	0	97-G-10 Prima tanjung ,jalan fettes ,bandar tanjung tokong, Tanjong Tokong, 11200	
 Pearl Garden Cafe	16378	49165	11	81	1	Lot 303, Jalan C M Hashim, Tanjong Tokong, 11470	+601116750375
@@ -652,11 +652,11 @@ Artsy Sip Art Center	16036	58254	535	80	1	Persiaran Lengkuas, Tanjong Tokong, 10
 AwesomeLife Nutrition Club	18375	53811	28	80	1	17 Jalan Tanjung Tokong, Tanjong Tokong, 10470	+60123791997
 Colleen Optometry	16003	59420	258	80	1	2-1-2 (LOT B) ,City Junction ,Persiaran Lengkuas 2, Kampung Belachan Georgetown, Tanjong Tokong, 10470	+60125973328
 Daniel thai @ hillside	6838	47397	147	80	1	Jalan Tanjung Bunga, Tanjong Bungah, 11200	+60124047665
-DeePee Tailor and Collections	21731	55545	239	80	1	3H-G-6, Ground Floor, Straits Quay Marina Mall, Jalan Seri Tanjong Pinang, 10470 Tanjong Tokong, Penang.	+6048997129
+DeePee Tailor and Collections	21731	55545	239	80	0	3H-G-6, Ground Floor, Straits Quay Marina Mall, Jalan Seri Tanjong Pinang, 10470 Tanjong Tokong, Penang.	+6048997129
 EY	20661	52254	637	80	1	Block J, Level 13A, Wisma AIA, Jalan Seri Tanjung Pinang, Tanjung Tokong, Penang, 10470	
 FamilyMart	2418	46470	31	80	0	533b, Jalan Tanjung Bungah, 11200 Tanjung Bungah, Pulau Pinang	
 H.I Signature Prima Tanjung	15564	57518	224	80	1	Prima Tanjung, Tanjong Tokong, 10470	+6048999569
-Home Cafe Penang	14768	54317	211	80	0	12a Jalan Sungai Ujong, George Town, 10100	+601111343194
+Home Cafe Penang	14768	54317	211	0	0	12a Jalan Sungai Ujong, George Town, 10100	+601111343194
 Indah Bay Condominium	16412	51472	6	80	0	1, Jalan Bunga Tongkeng, Tanjong Tokong, 11200	+60164395298
 KaKi Creation	15431	57564	46	80	0	98-2-11B, Jalan Fettes, Tanjong Tokong, 11200	+60124940426
 Klinik Mediviron Tanjung Tokong	18260	54114	88	80	1	Vantage, B-G-9, Jalan Seri Tanjung Pinang 1, Tanjong Tokong, 10470	+60126682540
@@ -665,7 +665,7 @@ Market Tanjong Tokong	16890	51448	347	80	1	Tanjong Tokong
 McCafé	16674	61092	10	80	0	No. 6, Jalan Tanjung Tokong, 10250 George Town Pulau Pinang	
 McCafé	19097	52017	10	80	0	Lot G10, 11, 12, 13 & 14, Tesco Tanjung Pinang, No 1, Jalan Seri Tanjung Pinang, 10470, Tanjung Tokong, Pulau Pinang, Malaysia	
 Northern Cove Penang	16844	48503	2	80	1	515, Jalan C M Hashim, Tanjung Tokong Tanjung Bungah, Tanjong Tokong, 11200	+60122049413
-Performing Arts Centre of Penang	18011	54616	501	80	1	Straits Quay Marina Mall, Lot 3H-4-1, Jalan Seri Tanjung Pinang, Tanjong Tokong, 10470	+6048991722
+Performing Arts Centre of Penang	18011	54616	501	80	0	Straits Quay Marina Mall, Lot 3H-4-1, Jalan Seri Tanjung Pinang, Tanjong Tokong, 10470	+6048991722
 Petz Grooming Academy 宠物美容学院/ Petz Saloon 宠物美容院(Penang)	14939	52774	142	80	1	9 Jalan Bunga Tanjung, Tanjong Tokong, 10470	+60124677794
 Profolio	21856	52368	1	80	1	3H-1-2, Straits Quay Jalan Seri Tanjung Pinang Tanjung Tokong, Tanjong Tokong, 10470	+60122006922
 Tanjung Tokong, Penang	15138	59099	347	80	1	Tanjong Tokong	
@@ -681,7 +681,7 @@ Jennyfit Sdn Bhd / Jenny Tan Physiotherapist	17680	62134	284	79	1	3T, Lorong Pan
 Korean Supermarket	22158	52911	13	79	1	Yc's Apartment, 2 Jalan Seri Tanjung Pinang 6, Tanjong Tokong, 10470	+6048930868
 Lo Physiotherapy Tanjung Tokong, Penang	18352	53726	284	79	1	C-1-6, Vantage, Jalan Seri Tanjung Pinang 1, Tanjong Tokong, 11900	+60169341230
 Paradise Suite	4568	45839	80	79	1	Jalan Tanjung Bungah, Tanjong Bungah, 11200	+60182266617
-Performing Arts Centre of Penang	22118	52249	501	79	1	Straits Quay Marina Mall, Lot 3H-4-1, Jalan Seri Tanjung Pinang, Tanjong Tokong, 10470	+6048991722
+Performing Arts Centre of Penang	22118	52249	501	0	0	Straits Quay Marina Mall, Lot 3H-4-1, Jalan Seri Tanjung Pinang, Tanjong Tokong, 10470	+6048991722
 Sekolah Menengah Kebangsaan Tanjong Bunga	4789	45768	102	79	1	1 Jalan Tan Jit Seng, Tanjong Bungah, 11200	+6048908377
 Straits Quay Suites Seri Tanjung Pinang Penang	22357	52851	6	79	0	Jalan Seri Tanjung Pinang, Tanjung Tokong, Tanjong Tokong, 10470	
 Tanjung Tokong	18738	54826	70	79	1	I-Santorini, Tanjong Tokong, 10470	+6042915131
@@ -773,7 +773,7 @@ Cuddles Veterinary Hospital	16378	60546	282	77	0	C-G-7 Vantage Desiran, Mukim 18
 Cuvée	16856	59659	5	77	0	Tanjung Tokong 10-C-18 & 19, Precinct 10, Jalan Tanjung Tokong, Penang, Georgetown, 10470	+60124218486
 DaLe Restaurant	4778	46881	11	77	1	11 Jalan Tanjung Bungah, Tanjong Bungah, 11200	+60126624926
 Dare Solution	16469	56568	26	77	0	19-G-2, Lorong Batu Bukit 2, Mukim 18 (Tanjung Tokong), 10470	
-DeePee Tailor and Collections	22431	52383	239	77	1	3H-G-6, Ground Floor, Straits Quay Marina Mall, Jalan Seri Tanjong Pinang, 10470 Tanjong Tokong, Penang.	+6048997129
+DeePee Tailor and Collections	22431	52383	239	0	0	3H-G-6, Ground Floor, Straits Quay Marina Mall, Jalan Seri Tanjong Pinang, 10470 Tanjong Tokong, Penang.	+6048997129
 Deluxcious Restaurant and Bar	17351	56570	2	77	0	101 Jalan Tanjong Tokong, 10470	
 Desa Embun Emas	2509	49819	123	77	0	Jalan Sungai Kelian, Tanjung Bungah, 11200	
 Direct Factory Outlet	17453	55588	25	77	0	139 Jalan Tanjung Tokong, 10470	
@@ -1085,7 +1085,7 @@ myTESOL Penang Malaysia	16247	57915	427	77	1	1 Lebuhraya Utara Fettes, Tanjong T
 豪煎	17965	54795	74	77	0	10-J Jalan Air Itam, 11500	
 鱼滋鱼味 Yu Zi Yu Wei	17385	58496	95	77	0	Island88, George Town, 10470	
 688海鲜米粉 688 Seafood Noodle Coffee House	15769	58178	10	76	0	CIMB Bank, 29 Jalan Fettes, Tanjong Tokong, 10470	
-Continental Tyre Malaysia	2941	46897	104	76	1	3 Jalan Tanjung Tokong, Tanjong Tokong, 10470	+6048992807
+Continental Tyre Malaysia	2941	46897	104	0	0	3 Jalan Tanjung Tokong, Tanjong Tokong, 10470	+6048992807
 Everever After Furniture	16879	58484	86	76	1	island plaza, jalan tanjung tokong, seri tanjung tokong tanjung tokong, Tanjong Tokong, 10470	+60164072852
 MUMING Premium Fine Tea	9938	56635	242	76	0	22 Jalan Fettes, Tanjong Tokong, 10470	
 PBC Coffee	18255	54313	452	76	1	B-3-9 Vantage, Jalan Seri Tanjung Pinang 1, Tanjong Tokong, 10470	+60182914890
@@ -1114,12 +1114,12 @@ W Clinic	16992	59725	460	75	1	10-C-16, Precinct, 10, Jln Tanjung Tokong, Tanjong
 Yenshen Hardware	17015	57572	71	75	1	125-C, Desa Tanjung, Jln Tanjung Tokong, Tanjong Tokong, 10470	+6048997359
 Char Koay teow wak Segan	16560	49752	2	74	1	Jln Tanjung Tokong Lama, Tanjong Tokong, 11200	+60172518299
 Danai Wellness Boutique	16668	62018	188	74	1	3X, Jalan Pantai Molek, Tanjong Tokong, 10470	+6048991689
-Dewan Mppp, Tanjung Bungah Pulau Pinang	1046	48336	331	74	0	Jalan Lembah Permai, Tanjong Bungah, 11200	
+Dewan Mppp, Tanjung Bungah Pulau Pinang	1046	48336	331	0	0	Jalan Lembah Permai, Tanjong Bungah, 11200	
 Happy Fit Studio	16401	58223	534	74	1	Block 98-01, 31, Jalan Fettes, Tanjong Tokong, 10470	+60165363398
 I-Media Educational Group	15854	57727	443	74	1	Jalan Fettes, Tanjong Tokong, 10470	+6048903116
 Kechara Soup Kitchen, Pg	13670	53545	30	74	0	6, Halaman Ariffin, (off Jln Burma) 10400, Tanjong Tokong	
 Liberty Toys	5597	55007	356	74	1	3 Jalan Desiran Tanjung 8, Tanjong Tokong, 10470	+60105661620
-Mizu Hair Studio	15786	58166	224	74	0	97-G-10 Prima tanjung ,jalan fettes ,bandar tanjung tokong, Tanjong Tokong, 11200	
+Mizu Hair Studio	15786	58166	224	0	0	97-G-10 Prima tanjung ,jalan fettes ,bandar tanjung tokong, Tanjong Tokong, 11200	
 Sekolah Kebangsaan Pendidikan Khas Persekutuan	9284	59591	50	74	1	Tanjong Tokong	
 Station FIX - Tanjung Tokong, Penang	17117	56404	53	74	1	125-V, Desa Tanjung, Jalan Tanjung Tokong, Seri Tanjung Pinang, Tanjong Tokong, 10470	+60124411335
 Surau Kampung Bagan Jermal	18318	64722	36	74	1	Jalan Tanjong Tokong, Jln Kampung Bagan Jermal, 10470	
@@ -1136,7 +1136,7 @@ Hompton Swimming Pool	16332	48712	217	73	0	Level 10, Tanjong Tokong
 John's Getaway	4164	52819	142	73	1	32 Medan Lembah Permai, Tanjong Bungah, 11200	+60164178126
 Kampung Tanjong Tokong	17589	49715	347	73	1	Tanjong Tokong	
 Minsiz Burger	17567	54446	203	73	1	Jln Tanjung Tokong Lama, Tanjong Tokong, 11200	+60164963706
-Permai Gardens	3737	57695	485	73	1	6 Lintang Lembah Permai, Tanjong Bungah, 11200	+60164438933
+Permai Gardens	3737	57695	485	0	0	6 Lintang Lembah Permai, Tanjong Bungah, 11200	+60164438933
 Secret Recipe	21953	52799	68	73	1	3A-G-12, Block A Ground Floor, Straits Quay, Jalan Seri Tanjung Tokong, Tanjong Tokong, 10470	+6048982313
 Sân Bay Malaysia	10416	56469	57	73	0	Jalan Fettes, Tanjong Tokong	
 TAR UMT Penang Library	1388	57647	137	73	0	24, Lorong Lembah Permai 6, Tanjong Bungah, 11200	
@@ -1163,13 +1163,13 @@ Aikka Paint Butterworth - Aik Huat Heng Sdn Bhd	15553	54429	45	71	0	6609, Jalan 
 Gwen School Of Dance	15985	58245	443	71	1	Jalan Fettes, Tanjong Tokong, 10470	+6048903116
 I-Santorini Retail Outlets	19547	56028	135	71	0	Jalan Desiran Tanjung, Seri Tanjung Pinang, 10470 Tanjung Tokong, Penang, Tanjong Tokong	
 Intan Glass Hall	5176	56548	72	71	1	53, Lebuh Lembah Permai 1, Tanjong Bungah, 11200	+601111572890
-Papa's sushi tanjong tokong	12515	46324	175	71	1	Tanjung Tokong, Tanjong Tokong, 10470	+60164153853
+Papa's sushi tanjong tokong	12515	46324	175	71	0	Tanjung Tokong, Tanjong Tokong, 10470	+60164153853
 Penang Kendo Club	16941	58432	317	71	1	Balai Rakyat Jalan Cantonment, 37B Cantonment Road, George Town, 10250	+60143479149
 Permai Galleria	2224	53408	77	71	1	Lot10111, Jln Lembah Permai, Tanjong Bungah, 11200	+6048912828
 Rainb Ragazzo Academy	18260	54432	287	71	1	B-1-3, Vantage Desiran Tanjung, Jln Tanjung Tokong, Tanjong Tokong, 10470	+60133998419
 Rich Bamboo Cafe	779	52625	28	71	1	141 Jalan Lembah Permai, Tanjong Bungah, 11200	+60173536906
 Straits Quay,Tanjung Tokong,Penang	17812	55260	28	71	1	Tanjung Tokong, Tanjong Tokong, 10470	
-Sunshine PT	9500	60188	222	71	0	279 Jalan Thean Tek, Air Hitam, 11500	+60189003889
+Sunshine PT	9500	60188	222	0	0	279 Jalan Thean Tek, Air Hitam, 11500	+60189003889
 Surau Ar Raudzah Tanjong Tokong	17879	53834	36	71	1	Jalan Tanjung Tokong, 10470 Tanjong Tokong, Pulau Pinang, Malaysia, George Town	
 Tanjong Tokong , Penang	17487	64288	347	71	1	George Town	
 Umi Nail	12896	55328	214	71	0	10 Tingkat Fettes, Mukim 18 Tanjung Tokong, 11200	
@@ -1198,10 +1198,10 @@ Ba Taling House	16998	57735	1	68	0	125 R & S, Desa Tanjung, Jalan Tanjung Tokong
 Family Mini Mart & Cafe	10706	59160	28	68	0	2-1-6, THE LATITUDE COMMERCIAL SHOPLOT, Persiaran Halia 3, Tanjong Tokong, 11200	+60164309472
 Gakken Classroom Tanjung Tokong	19091	56520	50	68	0	8 Jalan Desiran Tanjung 10, Tanjong Tokong, 10470	+60125782820
 Han shi BBQ	5939	46805	2	68	0	523D&E, Jalan Tanjung Bungah, Tanjong Bungah, 11200	+6048901109
-Itp Lebuh Victoria	2292	52378	56	68	0	"No. 245, 3rd Floor, Lbh Victoria", George Town, 10300	+6042614257
+Itp Lebuh Victoria	2292	52378	56	0	0	"No. 245, 3rd Floor, Lbh Victoria", George Town, 10300	+6042614257
 Javrie's Flatbread Pizza Lotus Tanjung Pinang	19023	52263	47	68	0	Lot F29, Lotus's Tanjung Pinang, 1-F, Jalan, Tanjong Tokong, 10470	+60174924468
 Michelin tanjung tokong	16065	49538	61	68	0	Tanjong Tokong	
-Papa's sushi tanjong tokong	17100	57123	175	68	0	Tanjung Tokong, Tanjong Tokong, 10470	+60164153853
+Papa's sushi tanjong tokong	17100	57123	175	0	0	Tanjung Tokong, Tanjong Tokong, 10470	+60164153853
 Tepi Laut, Tanjung Tokong	17698	49935	22	68	0	Tanjong Tokong	
 Top Group Life Planning - Northern Region	14432	56893	45	68	0	30 Jalan Fettes, Tanjong Tokong, 10470	+6048992829
 Yojoy Care Centre (Tanjung Tokong)	14285	60514	314	68	0	80W, Jalan Mount Erskine, Tanjong Tokong, 10470	+601164806080
@@ -1253,7 +1253,7 @@ Star Light Golden Cinema	14461	54242	65	63	0	6 Jalan Bintang, Tanjong Tokong, 11
 Taska Lin	13687	56952	106	63	0	2, Halia Hwy, Mukim 18 Tanjung Tokong, 10470	+60164186414
 Warung Kita	16680	50046	16	63	0	Jln Tanjung Tokong Lama, Tanjong Tokong, 11200	+60194992527
 Beautimax Tailoring.	10365	56682	239	62	0	Blok D-G-06, flat UDA Fasa 2., Tanjong Tokong, 10470	+60175260848
-Beautimax Tailoring.	17493	49443	239	62	0	Blok D-G-06, flat UDA Fasa 2., Tanjong Tokong, 10470	+60175260848
+Beautimax Tailoring.	17493	49443	239	0	0	Blok D-G-06, flat UDA Fasa 2., Tanjong Tokong, 10470	+60175260848
 Bio Crystal Purify Centre	10399	59757	124	62	0	Shop Lot 1-1, The Peak, 10, Persiaran Halia 3, Tanjong Tokong, 10470	+60124122143
 Datavatic SEO Malaysia	15496	57678	320	62	0	Prima Tanjung Business Centre Jalan Fettes, Tanjong Tokong, 10470	+60124825032
 Ladybug Family Homestay	3902	55879	70	62	0	41, Lorong Lembah Permai 3, Tanjong Bungah, 11200	+60125617100
@@ -1293,7 +1293,7 @@ Stonedale Crystals & Minerals	16941	58208	351	59	0	Lot 1-25, 1st Floor, Island P
 Autobacs Lubricants	17862	65293	105	58	0	70-C, Jln Tanjong Tokong (Opposite Balai Bomba), 10470	+6048991906
 Celine Exclusive Aesthetic	16713	59943	96	58	0	100-2-3, The Landmark, Tanjong Tokong, 10470	+60165101093
 Chaste by Conscious Eats	17066	57137	242	58	0	6 Jalan Tanjung Tokong, George Town, 10470	+60164452553
-Chaste by Conscious Eats	17510	60962	242	58	0	6 Jalan Tanjung Tokong, George Town, 10470	+60164452553
+Chaste by Conscious Eats	17510	60962	242	0	0	6 Jalan Tanjung Tokong, George Town, 10470	+60164452553
 Derfla Le Atelier	10831	59173	73	58	0	2-2-3, The Latitude, Persiaran Halia 3, Tanjung Tokong, Tanjong Tokong, 10470	+60103862754
 Gina Beauty Academy	16947	58190	110	58	0	Lot 31 Island Plaza, 10470, Penang, 6, Tanjong Tokong, 11200	+60194702201
 HanCook BBQ	18301	53994	177	58	0	1 Jalan Desiran Tanjung 5, Tanjong Tokong, 10470	+6048908749
@@ -1350,14 +1350,14 @@ Beach Holiday Homestay	17243	48722	70	54	0	Jalan C M Hashim, Tanjong Tokong, 104
 Dare Solution	14478	59583	187	54	0	62-H, Jalan Choong Lye Hock Tanjung Tokong, Tanjong Tokong, 10470	+6048920989
 Desiran Auto Artisan	19808	54758	134	54	0	5, Jalan Desiran Tanjung 6, Tanjong Tokong, 10470	+60125151423
 Grain Loaf Bread and Cakes	17135	58518	68	54	0	G-12, Island Plaza, No. 118, Jalan Tanjong Tokong, 10470	+6048908228
-Iva Penginapan	18398	52528	93	54	0	Jln. Tan Sri Teh Weeh Lim -Depan Hospital Lam Wah Ee, Jelutong, 10100	+60174650499
+Iva Penginapan	18398	52528	93	0	0	Jln. Tan Sri Teh Weeh Lim -Depan Hospital Lam Wah Ee, Jelutong, 10100	+60174650499
 Lieu Nail	700	47482	214	54	0	598-2, 42, Jalan Tanjung Bungah, Tanjong Bungah, 11200	+60199155062
-Luxe.47 Curves	17914	54911	310	54	0	482 JLN TANJUNG TOKONG, Tanjong Tokong, 10470	+601168218824
+Luxe.47 Curves	17914	54911	310	0	0	482 JLN TANJUNG TOKONG, Tanjong Tokong, 10470	+601168218824
 MK Hair Expert - Hair Loss & Receding Hairline Specialist	17083	58490	332	54	0	208 & 209, Island 88 Mall, 118, Jln Tanjung Tokong, Tanjong Tokong, 10470	+60124337997
 MX Academy	16156	57877	224	54	0	98-1-23, Prima Tanjung Business Centre, Jalan Fettes, Tanjong Tokong, 10470	+6048990323
 Madam Kong Malaiko Kuih House	15036	60188	68	54	0	68, Jalan Choong Lye Hin, Tanjong Tokong, 10470	+601155556887
 SIAM CRAB	19797	52669	138	54	0	2 Jalan Seri Tanjung Pinang 6, Tanjong Tokong, 10470	+601121225225
-SIAM CRAB	21254	55305	138	54	0	2 Jalan Seri Tanjung Pinang 6, Tanjong Tokong, 10470	+601121225225
+SIAM CRAB	21254	55305	138	0	0	2 Jalan Seri Tanjung Pinang 6, Tanjong Tokong, 10470	+601121225225
 Sfaera Marketing Sdn Bhd	13283	54047	410	54	0	3 Lebuhraya Barat Fettes, Tanjong Tokong, 11200	+6048901809
 Trillion Star Sound and Light	14631	62253	72	54	0	57-J, Jalan Choong Lye Hock, Tanjong Tokong, 10470	+60125313232
 zi yu gong dou mu gong temple紫玉宫斗母宫	3731	53980	90	54	0	8 Lorong Lembah Permai 3, Tanjong Bungah, 11200	
@@ -1366,7 +1366,7 @@ zi yu gong dou mu gong temple紫玉宫斗母宫	3731	53980	90	54	0	8 Lorong Lemb
 11 CAFE	4261	46812	28	53	0	15 Jalan Tanjung Bungah, Tanjong Bungah, 11200	+60197811673
 City Harvest Church	16935	58567	145	53	0	Island Plaza, Tanjong Tokong, 10470	+6048901784
 Dozo Island 88 Mall, Tanjung Tokong	16929	58239	164	53	0	118-G-1, Island 88, Jln Tanjong Tokong, Seri Tanjung Pinang, 10470	+6048931061
-Dozo Island 88 Mall, Tanjung Tokong	21942	54811	164	53	0	118-G-1, Island 88, Jln Tanjong Tokong, Seri Tanjung Pinang, 10470	+6048931061
+Dozo Island 88 Mall, Tanjung Tokong	21942	54811	164	0	0	118-G-1, Island 88, Jln Tanjong Tokong, Seri Tanjung Pinang, 10470	+6048931061
 Juma Bee Homestay	15866	56767	70	53	0	Lorong Batu Bukit 2, Tanjong Tokong, 11200	+601136815313
 Menara Asas	641	47676	439	53	1	Tanjong Bungah, 11200	
 Prime Business	22368	52660	482	53	0	Suite 9.01-7, Level 9, Straits Quay, Office Block, Jalan Seri Tg Pinang, Tanjong Tokong, 10470	+60164465829

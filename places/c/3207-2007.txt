@@ -22,7 +22,7 @@ Secret Recipe Bentong	31578	56646	68	99	0	No. 99 & 100, Ground Floor, Jalan Loke
 Shell	34582	59301	41	99	0	Jalan Bentong Ketari, 28700	+6092221322
 Smart Reader Kids	27318	46524	106	99	1	P11-1, Jalan MG 1, Bentong, 28700	+6092222434
 TAK Ice Cream Corner	31220	58738	167	99	1	89, Jalan Chui Yin, Bentong, 28700	+6092227097
-Tenno Cafe	37085	61857	10	99	1	P7-G, Jln Bentong Avenue, 28700	+6092221764
+Tenno Cafe	37085	61857	10	99	0	P7-G, Jln Bentong Avenue, 28700	+6092221764
 The Hall Coffee	30719	57730	10	99	1	92, Jalan Chui Yin, Bentong, 28700	+60132455848
 Tras Mutiara Hotel Bentong	27016	46553	1	99	1	P.22, Jalan MG2 (off, Jalan Tras, Bentong, 28700	+6092227788
 UOB Branch	32694	58001	178	99	1	61-62, Jalan Loke Yew, Bentong, 28700	+6092221600
@@ -192,7 +192,7 @@ RHB Group	20337	15397	178	91	1	PT 16477 & 16478, Pusat Perniagaan Indrapura, Jln
 Restoran Kwong Sai	37131	64048	11	91	1	Bentong, 28700	+60109108435
 TAO Auto Transmission Specialist	36989	61747	150	91	1	Jln Bentong Avenue, 28700	+60172347407
 Tealive Taman Bentong Prima	36084	64701	28	91	0	No. A4, Phase 1B, Bentong, 28700	
-Tenno Cafe	30589	60841	10	91	1	P7-G, Jln Bentong Avenue, 28700	+6092221764
+Tenno Cafe	30589	60841	10	0	0	P7-G, Jln Bentong Avenue, 28700	+6092221764
 Tong Fatt Supermarket	32375	58629	135	91	1	Jalan Ah Peng, Bentong, 28700	
 Yi Guo Shu by Firstcup	30856	57322	11	91	1	78b, Jalan Ah Peng, Bentong, 28700	+60102000539
 文冬麗晶閣酒樓	32176	59242	2	91	1	113 Jalan Chan Siang Sun, Bentong, 28700	
@@ -279,13 +279,13 @@ Syarikat Perniagaan Yee Thian	31920	57251	135	85	1	Bentong, 28700	+60162278029
 Western Union	32739	58198	94	85	0	1st Floor 121 Jalan Loke Yew, Bentong, 11900	+60169201684
 Windscreen2U Bentong	32358	57619	6	85	0	73, Jalan Loke Yew, Bentong, 28700	+60122329389
 東城記茶水檔	30776	57829	2	85	1	41c Jalan Chui Yin, Bentong, 28700	+60123131650
-聯順海產貿易公司(文冬)	20291	23618	360	85	1	10, JALAN PERTIWI, MEDAN DESA PERTIWI, Bentong, 28700	+60166770633
+聯順海產貿易公司(文冬)	20291	23618	360	0	0	10, JALAN PERTIWI, MEDAN DESA PERTIWI, Bentong, 28700	+60166770633
 聯順海產貿易公司(文冬)	38997	61372	360	85	1	10, JALAN PERTIWI, MEDAN DESA PERTIWI, Bentong, 28700	+60166770633
 阿松猪肠粉	30441	57569	44	85	1	92, Jalan Chui Yin, Bentong, 28700	
 Adi Nasi Kerabu	28148	47610	2	84	1	Federal Rte 8, Bentong, 28700	+60149893381
 Azidah Eyewear	26726	45867	327	84	1	No P10-G, Jalan BG 2, Bentong, 28700	+60165833751
-Bentong Happy Farm	2303	55872	101	84	1	G Y HAPPY FARM SDN. BHD. (201101043010 / 971130-M), PT417, Jln Sg Lebak, 3rd mile, Jalan Chamang, Bentong, 28700	+60167744869
-Bentong Happy Farm	11133	56991	101	84	1	G Y HAPPY FARM SDN. BHD. (201101043010 / 971130-M), PT417, Jln Sg Lebak, 3rd mile, Jalan Chamang, Bentong, 28700	+60167744869
+Bentong Happy Farm	2303	55872	101	84	0	G Y HAPPY FARM SDN. BHD. (201101043010 / 971130-M), PT417, Jln Sg Lebak, 3rd mile, Jalan Chamang, Bentong, 28700	+60167744869
+Bentong Happy Farm	11133	56991	101	0	0	G Y HAPPY FARM SDN. BHD. (201101043010 / 971130-M), PT417, Jln Sg Lebak, 3rd mile, Jalan Chamang, Bentong, 28700	+60167744869
 Bentong Hardware Trading	27801	46584	71	84	1	NO 61, Batu 1, Jalan Tras, Bentong, 28700	+6092234788
 Bentong Hindus Cemetery	25633	42937	307	84	0	1978, Jalan Tras, Bentong, 28700	
 Coway Bentong Authorized Agent - Nurul	31710	57879	12	0	0	Jalan Ah Peng, Bentong, Pahang, 28700	+60103385360
@@ -519,7 +519,7 @@ Pahang Pharmacy	31613	59116	181	71	1	106 Ground Floor, Jalan Chui Yin, Bentong, 
 Pekan Bentung,pahang	32392	59050	64	71	0	Bentong	
 Pusat Perkhidmatan Industri Tenusu Bentong Pahang	26829	52686	133	71	0	Jalan Chamang Bentong Pahang, 28700	
 Tokey Sambal Hitam	25406	60060	124	71	1	P3, Jalan Utama Taman Saga, Bentong, 28700	+60149080106
-Bentong Agro And Feed Enterprise	30901	56801	131	70	1	P3, Tingkat Bwah, Pusat Perniagaan Repas Point, Jalan Bentong-Raub, 28700	+60169540031
+Bentong Agro And Feed Enterprise	30901	56801	131	0	0	P3, Tingkat Bwah, Pusat Perniagaan Repas Point, Jalan Bentong-Raub, 28700	+60169540031
 Blue Moon and Pets	31368	57473	273	70	1	26 Jalan Ah Peng, Bentong, 28700	+60129562723
 Coway Bentong	31243	65506	12	70	1	1 Lorong Bentong Height 2, 28700	+60133405759
 Hara Bundle	30884	57092	239	70	1	NO. 60, Jalan Ah Peng, Bentong, 28700	+601156666546

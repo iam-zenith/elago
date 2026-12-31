@@ -19,7 +19,7 @@ Klinik Adra	64992	56948	34	98	0	Lot 61197 & 61198 Tingkat Bawah, Taman D’Harah
 Klinik Perubatan dan Pergigian Dr Aqilah	43286	32279	188	98	0	4209, kg pacakan, Kuala Besut, 22300	+6096906494
 Kopi Saigon Besut	57275	34974	10	98	1	Depan Petronas Kg Raja, Bawah Pohon Pinang, Tepi Jalan, Kampung Raja, 22200	+601129545211
 U.n.i Klinik Besut	61218	58600	188	98	0	Lot 7221, Taman Sri Mas Sekupang, Kampung Raja, 22200	+6096962000
-UNI Klinik Besut	64597	57980	188	98	1	Lot 7221 Taman Sri Mas Sekupang Kampung Raja, 22200	+601163500202
+UNI Klinik Besut	64597	57980	188	0	0	Lot 7221 Taman Sri Mas Sekupang Kampung Raja, 22200	+601163500202
 Zainab Cottage	31021	15306	1	98	1	Lot 1396, Jalan Pantai, Semerak, 16700	+60193446097
 Zul Ikan Bakar	60965	37541	95	98	0	Kampung, Kuala Besut	+60139003143
 7-Eleven	46091	33779	31	97	0	D7, Kampung Gertak Seratus, Kuala Besut, 22300	
@@ -99,7 +99,7 @@ Guesthouse Besut Empire	23398	52215	1	89	1	No 26, Kampung Gong Manak, Pengkalan 
 Kedai Nasi Belauk Kak Long	49516	35789	2	89	1	65 Jalan Semerak Depan Sek. Keb. Kuala Besut, 22300	+601151486352
 Kg. Gong Manak,pasir Puteh	16179	43276	64	89	0	kg gong manak, Jerteh	
 Kota Putera Square	63557	61467	387	89	0	Kampung Raja, 22200	
-Optik Barokah Tok Bali	23734	10390	258	89	1	7610 Taman D'Bali Harmoni, Semerak, 16700	+60197342711
+Optik Barokah Tok Bali	23734	10390	258	0	0	7610 Taman D'Bali Harmoni, Semerak, 16700	+60197342711
 Perbadanan Perpustakaan Awam Terengganu	60905	63739	137	89	1	7, 84, Kampung Raja, 22200	+6096956973
 Taman Sri Intan	41659	33713	64	89	0	PT 3555, Jalan Alor Peroi, Kuala Besut, 22300	
 Tanah Besut Bakery	46306	34066	68	89	0	Kuala Besut, 16700	+60173089959
@@ -165,7 +165,7 @@ Homestay Tok Bali	17408	5568	70	83	1	Tok Bali, Pasir Puteh	+601117950804
 Kedai Nasi Ayam Corner Lot Goreng	46699	34090	2	83	1	18, 189, Kuala Besut, 22300	+60139837981
 Tanah Perkuburan Islam Kuala Besut	56045	36190	307	83	1	102, Jln Besar, Kuala Besut, 22300	
 Terminal Pelancongan Kuala Besut	57367	35542	80	83	1	Jln Besar, Kuala Besut, 22300	+6096975854
-Transit Mama Syifa	62702	61005	287	83	0	Lot 4878, Depan Sk Tengku Mahmud 2,  Jln Gong Kepas Dalam, Kampung Raja, 22200	+60139713164
+Transit Mama Syifa	62702	61005	287	0	0	Lot 4878, Depan Sk Tengku Mahmud 2,  Jln Gong Kepas Dalam, Kampung Raja, 22200	+60139713164
 D’Qaseh Guest House 3	50545	38222	17	82	1	1538, Jalan Alor Pisang, Kuala Besut, 22300	+60183161056
 Kg Beris Lampu	44520	45738	5	82	1	lorong jenahak. pt 1286, Kuala Besut, 22300	+60199485488
 Kg sri Kemunting besut	54243	44893	36	82	1	Kuala Besut	
@@ -246,12 +246,12 @@ Sekolah Kebangsaan Kampung Baharu Kuala Besut	29286	58297	50	76	0	Pengkalan Nang
 Sekolah Rendah Kebangsaan Kuala Besut 1	49812	36091	102	76	0	Kuala Besut	
 Teratak Abah Homestay	41420	46548	78	76	1	2956, Jalan Panchor, Kuala Besut, 22300	+601112151665
 Tuna Bay Island Resort	62685	39324	179	76	1	No. 120, Jalan Besar, Kuala Besut, Terengganu, Malaysia, 22330	+6096902902
-Adirasa Theraphy Centre	51700	40136	74	75	0	500 kg pakwong, jertih trengganu\nPoskod 22000 (Pusat Terapi berdekatan Masjid Haji Abas,Kg Pak Wong, Kubang Bemban	+601115477190
+Adirasa Theraphy Centre	51700	40136	74	0	0	500 kg pakwong, jertih trengganu\nPoskod 22000 (Pusat Terapi berdekatan Masjid Haji Abas,Kg Pak Wong, Kubang Bemban	+601115477190
 G-Yaa Kidz & Frozen Kg Raja	62953	60141	386	75	0	No.13 GERAI PELBAGAI,PERKEDAIAN KOTA PUTRA,JALAN BESAR,22200 KG RAJA BESUT, Kampung Raja	
 J&t Kuala Besut	45903	33755	98	75	0	5 Jalan Semerak, Kuala Besut, 22300	
 Kedai Emas Ziezan Dalam Pasar Kuala Besut Besut Terengganu	53390	36168	415	75	1	Dalam Pasar Kuala Besut. Besut. Terengganu, 22300	
 Kedai Makan Mok Su Esah	57798	35500	2	75	1	No 7, Jalan Pasar, Kuala Besut, 22300	+60199459694
-Kemudi Timur Elektronik	17663	8320	144	75	0	PTB7614,7615,7616 JALAN TOK BALI SEMARAK CHERANG RUKU TAMAN D'BALI HARMONI, Kampong Kuala Semerak, 16700	+60129989470
+Kemudi Timur Elektronik	17663	8320	144	0	0	PTB7614,7615,7616 JALAN TOK BALI SEMARAK CHERANG RUKU TAMAN D'BALI HARMONI, Kampong Kuala Semerak, 16700	+60129989470
 Kg Gong Tengah	20218	53294	64	75	0	Pengkalan Nangka	
 Kilang keropok Cap Ikan Mas | Kuala Besut	50016	32537	45	75	1	No 100 Kampung Teluk Bayu, Kuala Besut, 22300	+60148445350
 Lovecoffee	65092	57325	10	75	0	Mas Kupang, Lot7205, Taman D’Maarof, Kampung Raja, 22200	+601163489980
@@ -295,7 +295,7 @@ SK Magic Kuala Besut	55682	45358	12	71	1	Pasar, Mdb Pasar Besar, 22300 Besut, Te
 TEN TEN Besut	36705	26396	239	71	1	Lot 4603, Jalan Utama Tok Bali/Kuala Besut, Kampung Pachakan, Semarak, 16700	+60179260910
 Tanah Perkuburan Islam Mukim Cherang Ruku	13343	18603	307	71	1	Pasir Puteh, 16700	
 klinik desa Dalam Rhu	36614	26194	34	71	1	Kuala Besut	
-Bengkel Komputer Besut	65439	50684	380	70	1	LOT RUMAH BELAKANG MASJID, JALAN PENGKALAN NYIREH, Kampung Raja, 22200	
+Bengkel Komputer Besut	65439	50684	380	70	0	LOT RUMAH BELAKANG MASJID, JALAN PENGKALAN NYIREH, Kampung Raja, 22200	
 Caltex	60712	49208	41	70	1	Kampung Raja, 22200	+60322896688
 Coway Kuala Besut - Agent Fira	52269	36505	12	0	0	No. Mdb B Perkedaian 2 Tingkat ( Blok A ) Pasar Kuala Besut, Kuala Besut 22300, Terengganu	+601126331138
 D Steel Welding & Workshop Enterprise	28535	31721	301	70	0	3858,Kampung telaga papan Cherang ruku, Semerak, 16700	+60199273891
@@ -352,7 +352,7 @@ Maldives Perhentian	54914	37480	59	64	0	Lot No. 4 Arked MARA Kuala Besut, 22300	
 Ocean Lodge Kuala Besut	53327	36532	1	64	0	16, 189, Kuala Besut, 22300	+60196143291
 Sapro Printing T-Shirt	62765	59878	463	64	0	No A4 Blok Bangunan Mara, Jalan Pasar Kg Raja, Kampung Raja, 22200	+60164821172
 Empire Warisan Keluarga	41876	35154	147	63	0	Lot 1577 cabang tiga kampung kayu KELAT, Kuala Besut, 22300	+60142105979
-Kg. Pachakan	38991	28625	239	63	0	8 Jalan Semerak, Kuala Besut, 22300	+601114958086
+Kg. Pachakan	38991	28625	239	0	0	8 Jalan Semerak, Kuala Besut, 22300	+601114958086
 Munie'S Beauty & Spa	64273	59414	23	63	0	NO 6A PERKEDAIAN 2 TINGKAT PASAR ALOR LINTAH, Kubang Bemban, 22000	+60179466657
 Muss Auto Service	38556	27806	189	63	0	189, Kampung Pachakan, Kuala Besut, 22300	+601126012611
 Pejabat Taman Laut Daerah Besut	60526	36980	27	63	1	Kuala Besut	

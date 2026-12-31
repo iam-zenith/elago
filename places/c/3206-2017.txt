@@ -6,7 +6,7 @@ Masjid Sri Sendayan	50189	28856	36	99	0	Persiaran Idaman Villa, Labu, 71950	+606
 Petron Sendayan Merchant Square	64062	33216	41	99	0	PT 10871, Persiaran 1 Sendayan Utama (Sendayan Merchant Square) , Pusat Dagangan, Labu, 71950	+601300228211
 Petron Sendayan Metro Park	54619	24678	41	99	0	1056, Labu, 70300	+6067923206
 Secret Recipe	52121	27454	68	99	0	29 Persiaran Cheras Raya 1, 43200	+6067923887
-Sendayan GreenPark	53128	24213	27	99	1	9 Jalan Idaman Villa 1, Labu, 71950	
+Sendayan GreenPark	53128	24213	27	99	0	9 Jalan Idaman Villa 1, Labu, 71950	
 Shell	39935	16165	41	99	0	Lot No Pt 26134 Mukim Labu, 71000	+60126016572
 U.N.I Klinik	65473	31565	88	99	1	313, Jalan Pusat Dagangan Sendayan 3/6 Sendayan Merchant Square, Labu, 71950	+60172055080
 X Park Malaysia	65126	35343	27	99	1	Jalan Pusat Dagangan Sendayan 1, Bandar Sri Sendayan, Labu, 71950	+60174473913
@@ -58,7 +58,7 @@ MMA at XPark Sendayan	64261	35211	147	93	1	Jalan Pusat Dagangan Sendayan 1, Labu
 Masjid Gadong Jaya	54442	18464	36	93	1	Malaysia, Labu, 70300	
 PETRONAS AutoExpert	50284	27606	150	93	1	196, Jalan Metro Sendayan 2/3, Labu, 71950	+60136026832
 Politeknik Nilai	13351	2411	80	93	0	politeknik nilai lbj/enstek, Labu	
-Sendayan GreenPark	56906	20733	27	93	1	9 Jalan Idaman Villa 1, Labu, 71950	
+Sendayan GreenPark	56906	20733	27	0	0	9 Jalan Idaman Villa 1, Labu, 71950	
 Sk Seremban Jaya 2	51774	22322	50	93	1	Labu	
 VG Frozen Foodmart	50813	28032	311	93	1	Metro Sendayan, No.86, Sendayan Metro Park, Jalan Metro Sendayan 1/4, Labu, 71950	+601116639362
 Jabatan Kehakiman Syariah Negeri Sembilan	54044	25295	72	92	0	Jalan Felda Sendayan, Labu, 71950	+6067812444
@@ -104,13 +104,13 @@ Wali Azri and Associates	53276	26404	272	87	1	NO 2-1, SENDAYAN METROPARK, Persia
 Agrobazaar Sendayan	60603	17997	147	86	1	No. 1275 & 1276, Jalan Suriaman Biz 1, Suriaman Biz, Rasah, 71950	+60125577026
 Bandar Sri Sendayan	54840	24553	64	86	0	Labu	
 Bunks Brothers Motor Seremban	60330	17794	8	0	0	319 Jalan Angsana 1, Ampangan, 70400	+601110643976
-Fairy Park Seremban 芙蓉仙境山庄 - KL Branch	39156	36479	27	86	1	411, Jalan Sendayan Indah, 71900 Sendayan, Seremban	+60126172888
+Fairy Park Seremban 芙蓉仙境山庄 - KL Branch	39156	36479	27	86	0	411, Jalan Sendayan Indah, 71900 Sendayan, Seremban	+60126172888
 Florence Coffee	63903	36146	10	86	1	PT 12653, Jalan Pusat Dagangan Sendayan 1, Labu, 71950	+60162165813
 Pangkalan TUDM Sendayan	57525	27774	132	86	1	Bandar Sri Sendayan, Labu, 71950	
 Syamiera Corner	53242	26355	2	86	1	No.1,Ground Floor,Persiaran Metro Sendayan 1 Sendayan Metro Park, Labu, 71950	+6067921521
 Taman Gadong Jaya,labu,negeri Sembilan	40715	16970	64	86	0	gadong, Labu	+60192591559
 AMICO Barbier	51467	28329	110	85	1	42-1, TINGKAT BAWAH, SENDAYAN, METRO PARK, 1, Jalan Metro Sendayan 1/2, Labu, 71950	+60172634517
-Fairy Park Seremban 芙蓉仙境山庄 - KL Branch	11099	11054	27	85	1	411, Jalan Sendayan Indah, 71900 Sendayan, Seremban	+60126172888
+Fairy Park Seremban 芙蓉仙境山庄 - KL Branch	11099	11054	27	0	0	411, Jalan Sendayan Indah, 71900 Sendayan, Seremban	+60126172888
 JThai Cuisine	64210	36585	2	85	1	PT 12653, Jalan Pusat Dagangan Sendayan 1, Labu, 71950	+60177628383
 Jabatan Kejuruteraan Mekanikal, Politeknik Nilai	13454	2668	63	85	0	Labu, 71350	
 Kampung Felda Sendayan	48458	34940	64	85	0	Labu	
@@ -133,7 +133,7 @@ X Park Futsal Court	63806	35238	129	84	1	Labu, 70300	+60176123913
 A-Plus Manufacturing SB	42251	40843	383	83	1	Lot 6307, Jalan Techvalley 2/1, Sendayan Techvalley, Labu, 71950	+60193181188
 Carbootsale Xpark Sendayan	63863	35177	127	83	1	XPARK SENDAYAN, Labu, 71950	
 Embun Courier Center Sendayan	53964	30249	4	83	1	NO. 91-G, JALAN METRO SENDAYAN 2, SENDAYAN METROPARK, BANDAR SRI SENDAYAN, Labu, 71950	+60104455091
-Grobest Malaysia - Vio Star International Sdn. Bhd.	43127	49609	450	83	1	Lot 46741 (PT10280), Jalan Techvalley 3/1 Kawasan Perindustrian Sendayan Techvalley, 71950 Bandar Sri Sendayan, Mukim Labu, Daerah Seremban, Negeri Sembilan.	+6067922228
+Grobest Malaysia - Vio Star International Sdn. Bhd.	43127	49609	450	83	0	Lot 46741 (PT10280), Jalan Techvalley 3/1 Kawasan Perindustrian Sendayan Techvalley, 71950 Bandar Sri Sendayan, Mukim Labu, Daerah Seremban, Negeri Sembilan.	+6067922228
 Klinik Medina Sendayan	39486	15982	188	83	1	No. 36-G, Jalan Pusat Komersial Irama Sendayan 1/2, Taman Irama Sendayan 1, Labu, 71900	+601172848281
 Petronas Bandar Sri Sendayan	52161	28286	41	83	0	BANDAR SRI SENDAYAN, Rasah, 71950	
 Pos Mini Sendayan	65336	31701	461	83	1	299, Jln Pusat Dagangan Sendayan 3/6, Labu, 70300	+60173633256
@@ -145,7 +145,7 @@ Surau Al-Kautsar	15046	23097	36	82	1	Jalan Jerneh 1/3, Labu, 71950
 Xpark Bandar Sri Sendayan	64176	35216	42	82	1	club house, Labu	+60193588119
 Baan thai bymikako	50215	26978	3	81	1	208 jalan metro sendayan 2/3 sendayan metropark Sendayan, Labu, 71950	+60183935852
 Euroworld Engineering & Construction Sdn Bhd	46290	41759	6	81	0	LOT 43820, JALAN TECHVALLEY 2/1, BANDAR SRI SENDAYAN, 71900	+6067202808
-Grobest Malaysia - Vio Star International Sdn. Bhd.	41244	45246	450	81	1	Lot 46741 (PT10280), Jalan Techvalley 3/1 Kawasan Perindustrian Sendayan Techvalley, 71950 Bandar Sri Sendayan, Mukim Labu, Daerah Seremban, Negeri Sembilan.	+6067922228
+Grobest Malaysia - Vio Star International Sdn. Bhd.	41244	45246	450	0	0	Lot 46741 (PT10280), Jalan Techvalley 3/1 Kawasan Perindustrian Sendayan Techvalley, 71950 Bandar Sri Sendayan, Mukim Labu, Daerah Seremban, Negeri Sembilan.	+6067922228
 Sendayan Techvalley	43570	34734	233	81	1	Seremban	
 Tadika Wawasan Jaya	40413	19459	106	81	1	621 Jalan Gadong Jaya 11, Labu, 71900	+6067911130
 Bandar Sri Sendayan	52087	23618	64	80	0	Labu	
@@ -176,7 +176,7 @@ Az Detailed Car Wash	60512	17950	404	77	0	No 1268G, Seremban, 70300
 Baker’s Cottage	65177	32016	68	77	0	303 Jalan Pusat Dagangan Sendayan 3/6, Seremban, 71950	
 Beriani Asam Pedas	50141	24837	2	77	0	215, Metropark Sendayan 2/3, Seremban, 71950	+60133419696
 Blue Wave Bubbles (DrZack)	51905	27503	115	77	0	32 Persiaran Metro Sendayan 1, Bandar Sri Sendayan, 71950	
-Cuckoo Sendayan	55967	33007	45	77	1	27 Jalan Sendayan Indah 2, Labu, 71950	+60123455285
+Cuckoo Sendayan	55967	33007	45	77	0	27 Jalan Sendayan Indah 2, Labu, 71950	+60123455285
 Domino’s Pizza (Sendayan Merchant Square	65074	32033	47	77	0	300, Jalan Pusat Dagangan Sendayan 3/6, Seremban, 71950	
 Enata Bundle	51376	27999	321	77	0	54 Jalan Metro Sendayan 1/3, Labu, 71900	
 Farmasi Elexia	31430	16096	181	77	1	Pusat Komersial, 27-G, Jalan Tiara Sendayan Biz 1, Labu, 71900	+60162004989
@@ -240,16 +240,16 @@ Proton 3S Sendayan - One Stop Car Service Centre	43810	42753	61	73	0	No. 1 & 2, 
 XL Motor	50710	28135	268	73	1	89, Jalan Metro Sendayan 1/4 Sendayan Metropark, Labu, 71950	+6067759898
 Bandar Sri Sendayan	32466	22483	64	72	0	Bandar Sri Sendayan, Labu, 71900	+601110972893
 Dolphino	50989	30175	274	72	0	PT 12653, Jalan Pusat Dagangan Sendayan 1, Bandar Sri Sendayan, Labu, 71950	+60143310786
-Double J Snooker	53873	25327	308	72	1	114, JALAN METRO SENDAYAN 1, SENDAYAN METRO PARK, Labu, 71950	+60123234103
-Double J Snooker	54163	30048	308	72	0	114, JALAN METRO SENDAYAN 1, SENDAYAN METRO PARK, Labu, 71950	+60123234103
+Double J Snooker	53873	25327	308	72	0	114, JALAN METRO SENDAYAN 1, SENDAYAN METRO PARK, Labu, 71950	+60123234103
+Double J Snooker	54163	30048	308	0	0	114, JALAN METRO SENDAYAN 1, SENDAYAN METRO PARK, Labu, 71950	+60123234103
 Ha Roti John Terkilan Gadong Jaya	40453	22516	32	72	1	11 Jalan Gadong Indah 1, Labu, 71900	+60126459881
 Kampung Jimah Baru	57958	47337	64	72	0	Labu	
 Khairan Wellness Spa	51228	28573	332	72	1	53, Jalan Metro 1/1 Metro Park, Labu, 71950	+60127979067
 Mahkamah Syariah Seremban, Negeri Sembilan.	61934	20644	345	72	1	Labu	
 Rehal Kafe	13670	3928	28	72	0	No.15, Jalan Timur Enstek, Mercato, Labu, 71760	+60183994712
 Surau An Nur, Bandar Sri Sendayan, Seremban	54550	21295	90	72	1	Bandar Sri Sendayan, Labu	
-Tangxing - Microtunnelling machine	51712	27641	419	72	1	PT 42807, Jalan Techvalley 2a/3, Sendayan Tech Valley, Negeri Sembilan, Malaysia, Labu	+60103976995
-Tangxing - Microtunnelling machine	53151	30623	419	72	1	PT 42807, Jalan Techvalley 2a/3, Sendayan Tech Valley, Negeri Sembilan, Malaysia, Labu	+60103976995
+Tangxing - Microtunnelling machine	51712	27641	419	72	0	PT 42807, Jalan Techvalley 2a/3, Sendayan Tech Valley, Negeri Sembilan, Malaysia, Labu	+60103976995
+Tangxing - Microtunnelling machine	53151	30623	419	0	0	PT 42807, Jalan Techvalley 2a/3, Sendayan Tech Valley, Negeri Sembilan, Malaysia, Labu	+60103976995
 Treat Of India	51899	28050	2	72	0	Merchant Square, 229, Jalan Pusat Perdagangan Sendayan 3/4, Bandar Sri Sendayan, 71950 Siliau, Negeri Sembilan, Labu	+601136114626
 Agent Coway Sendayan	64153	36333	430	0	0	Coway sendayan @byfirazakaria PT 12653 JALAN PUSAT DAGANGAN SENDAYAN 1, BANDAR SRI SENDAYAN, Labu, 71950	+601126331138
 Kg Sendayan,Seremban	52588	40668	64	71	0	Labu	
@@ -257,7 +257,7 @@ Kopi Saigon Sendayan	50381	27794	10	71	1	92, Jalan Metro Sendayan 2, Persiaran M
 MC Square Group Seremban	51251	27973	270	71	0	No.76-1 suite 1.04 Jln metro sendayan 1/4 sendayan Metro Park ,Bandar Sendayan, Labu	
 Taman Gadong Putra	43417	13255	64	71	0	No 54, jalan gadong putra 3, Labu, 71900	
 Kampung Pantai, Seremban, Negeri Sembilan	62930	28968	64	70	0	Labu	
-Kampus Satelit CIAST -Ipgkpt	12913	2287	133	70	0	Kompleks Pendidikan Nilai, Labu, 71760	+60108717554
+Kampus Satelit CIAST -Ipgkpt	12913	2287	133	0	0	Kompleks Pendidikan Nilai, Labu, 71760	+60108717554
 Kg Gadong sc	55353	13331	64	70	0	Labu	
 Pizza Hut	55267	24364	47	70	1	Metro Sendayan, 9, Jalan Metro Sendayan 1/4, Labu, 71950	+601300882525
 Printing Sendayan	54892	24142	222	70	1	NO.40-1,JALAN METRO SENDAYAN 1/2,SENDAYAN METRO PARK, BANDAR SRI SENDAYAN, Labu	+60197288775
@@ -278,7 +278,7 @@ Pusat Jagaan Warga Emas Al Ikhlas	48566	27271	314	66	0	19 Jalan Idaman Villa 2, 
 DP Tuned	54829	34333	150	65	0	No.296, Jalan Pusat Dagangan Sendayan 3/6, Labu, 71950	+60122960703
 Onwera	53122	28160	13	65	0	273, Jalan Perdagangan 3/5, Labu, 71950	+60144006060
 Balai Polis Tanah Merah	6286	54999	48	64	0	Tanah Merah, Port Dickson, 71960	+6066673217
-Double J Snooker	51592	28350	308	64	0	114, JALAN METRO SENDAYAN 1, SENDAYAN METRO PARK, Labu, 71950	+60123234103
+Double J Snooker	51592	28350	308	0	0	114, JALAN METRO SENDAYAN 1, SENDAYAN METRO PARK, Labu, 71950	+60123234103
 Masjid Terapung Labu	42228	17017	24	64	0	Labu	
 Pan Asian Dairies	39196	30210	515	64	0	Jalan Techvalley ½, Sendayan Techvalley, Labu, 71950	
 Tabika Kemas Taman Gadong Jaya	40755	16967	106	64	0	Lorong6, Labu, 71900	+60183254301

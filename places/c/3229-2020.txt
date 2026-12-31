@@ -25,7 +25,7 @@ Mersing Lucky Restaurant	28745	22124	11	98	0	Jalan Dato Mohd Ali, Mersing, 86800
 Mersing Seafood Restaurant	27318	25701	95	98	0	7411-20, Jalan Jemaluang, Mersing, 86800	+60187667012
 Pulau Tioman	29462	19996	59	98	1	Tioman, Mersing, 86800	+60148227742
 QQ Quantan Wonton Noodles	28939	21403	399	98	1	68, Jalan Abu Bakar, Mersing, 86800	+60127128370
-SM Sains Sultan Iskandar Mersing - Official	39201	51771	482	98	0	KM 4 JALAN JEMALUANG, Mersing, 86800	+6077997754
+SM Sains Sultan Iskandar Mersing - Official	39201	51771	482	0	0	KM 4 JALAN JEMALUANG, Mersing, 86800	+6077997754
 Sekolah Kebangsaan Bandar Mersing	33245	21164	50	98	0	288 jalan aminah, Mersing	
 丰盛港福顺廟	26959	22273	90	98	1	Jalan Jemeluang, Mersing, 86800	+60127382628
 Domino's Pizza	27909	22340	47	97	1	2, Jln Ismail, Mersing, 86800	+601300888333
@@ -86,7 +86,7 @@ Pasar Tani Kekal Mersing	29741	16890	320	95	1	J80, Mersing, 86800	+6077991170
 Paya Beach Sdn. Bhd.	29571	20126	1	95	1	868, Jalan Abu Bakar, Mersing, 86800	+6077991432
 Politeknik Mersing	22442	32054	56	95	0	Jalan Nitar, Mersing, 86800	+6077980003
 Rawa Island Resort	29946	19601	1	95	1	Jalan Abu Bakar, Mersing, 86800	+6077991204
-SK Seri Pantai	31402	20711	50	95	1	SK Seri Pantai, Kampung Sri Pantai, Mersing, 86800	+6077991207
+SK Seri Pantai	31402	20711	50	95	0	SK Seri Pantai, Kampung Sri Pantai, Mersing, 86800	+6077991207
 Sekolah Menengah Kebangsaan Anjung Batu	33421	35353	102	95	0	Jalan Jemaluang, Mersing, 86800	+6077994912
 Ukhty D Gazi Hairstyle	26555	19983	224	95	1	944-2, Jalan Endau, Mersing, 86800	+60134471215
 星级 • Fengsheng Hong Kong Star Tea Room	27022	22188	11	95	1	2, Mersing, 86800	+60147736033
@@ -167,11 +167,11 @@ Medan Niaga Seri Tanjung	28810	15224	2	89	1	J80, Mersing, 86800
 Muzium Mersing	30623	20560	112	89	1	Jalan Ibrahim, Mersing, 86800	+6077980627
 Pejabat Kesihatan Daerah Mersing	34770	22487	133	89	1	Jalan Ismail, Mersing, 86800	+6077991836
 S-Gadget	28984	21090	53	89	1	2, Jalan Abu Bakar, Mersing, 86800	+6077995073
-SK Seri Pantai	44106	51727	40	89	1	SK Seri Pantai, Kampung Sri Pantai, Mersing, 86800	+6077991207
+SK Seri Pantai	44106	51727	40	0	0	SK Seri Pantai, Kampung Sri Pantai, Mersing, 86800	+6077991207
 Sekolah Agama Bukit Timbalan	31782	22733	50	89	0	Jln Ismail, Mersing, 86800	+6077996282
 Siti Ena Bakery	26055	15229	68	89	1	No 3, mersing kanan 1	+60197340435
 Tadika CIlik Alam	29673	32548	63	89	1	144, Jalan Wawasan 13, Mersing, 86800	+60132269622
-Taman Laut Sultan Iskandar, Mersing, Johor	29781	16955	22	89	1	Taman Laut Sultan Iskandar, Mersing, 86800	
+Taman Laut Sultan Iskandar, Mersing, Johor	29781	16955	22	89	0	Taman Laut Sultan Iskandar, Mersing, 86800	
 Wafiz Homestay Mersing	33797	31140	70	89	1	1, Jalan Sawi, Mersing, 86800	+60137131931
 Zakuan Lam Sdn Bhd	30435	32760	417	89	1	131, Jalan Wawasan 2, Mersing, 86800	+6077992252
 柔佛州丰盛港培智小学	29110	22674	50	89	1	52 Jalan Ismail, Mersing, 86800	+6077993580
@@ -186,15 +186,15 @@ Masjid KG SAWAH DATO - MKSD	28222	30881	90	88	1	kampung sawah dato, Tenglu	+6013
 Pasar Segar Bandar Mersing	25247	21708	252	88	1	Mersing	
 Pastry Jk holdings Sdn Bhd	28427	21101	68	88	1	98 Jalan Sulaiman, Mersing, 86800	+6077996771
 Pejabat Belia dan Sukan Daerah Mersing	28882	20667	133	88	1	No. 83, Jalan Sulaiman, Mersing, 86800	+6077994013
-Pejabat Kesihatan Daerah Mersing	27568	22393	133	88	1	Jalan Ismail, Mersing, 86800	+6077991836
+Pejabat Kesihatan Daerah Mersing	27568	22393	133	0	0	Jalan Ismail, Mersing, 86800	+6077991836
 Perusahaan Keropok Hj. Ramli	28256	14459	72	88	1	JM 14, Jalan Makam, 86800 Mersing, Johor	+6077991426
 Satar Pak Dol Mersing	28495	14840	16	88	1	No 617 Jalan Makam 86800 Tanjung, Mersing	
 Surau Taman Seri Mersing Johor	33751	33057	36	88	1	Mersing	
 Sweet Hotel	26504	22825	1	88	0	Mersing, 86807	+6077992228
 TNB Mersing	29872	22602	437	88	1	48, Jln Ismail, Mersing, 86800	+601300885454
-Taman Laut Sultan Iskandar, Mersing, Johor	32938	19773	22	88	0	Taman Laut Sultan Iskandar, Mersing, 86800	
+Taman Laut Sultan Iskandar, Mersing, Johor	32938	19773	22	0	0	Taman Laut Sultan Iskandar, Mersing, 86800	
 Taman Seri Nakhoda 1, Mersing	34776	30698	64	88	0	231, Jalan Seri Nakhoda 12, Mersing, 86800	
-Umobile Premier Shop Mersing	28444	21062	6	88	0	Lot 175-B , Jalan Sulaiman , Bandar Tepian Sungai 2, Mersing, 86800	+60167418888
+Umobile Premier Shop Mersing	28444	21062	6	0	0	Lot 175-B , Jalan Sulaiman , Bandar Tepian Sungai 2, Mersing, 86800	+60167418888
 Kedai Makan Trafik Light	28182	30398	2	87	1	7020, Jalan Rakit, Mersing, 86800	+601117989937
 Kedai makan Ayah Dee Mersing - Pok Dee	26094	15789	2	87	1	Lot 1065 jalan endau mersing, 86800	+60194977644
 Marqaya Enterprise	32756	30778	2	87	1	Lot 8118 - B, Jalan Mahkota, Mersing, 86800	+60177152636
@@ -227,8 +227,8 @@ Abu tomyam	26959	11828	409	85	1	2A-5 JLN MAKAM KG SRI LALANG LAUT MERSING, 86800
 Car wash Sri Pantai Mersing	43827	50304	299	85	1	NO TG JSP 16, Jalan Sri Pantai, Mersing, 86800	+601158982374
 KWSP Mersing	26566	22733	133	85	1	2, Jalan Jemaluang, Mersing, 86800	+60389226000
 Kedai Kerinting Dan Kecantikan Yin	30315	33242	224	85	1	313 Jalan Wawasan 3, Mersing, 86800	+60177781934
-Klinik Johor 14 Jam - Mersing	20030	15987	188	85	1	No 4 Jalan Jemaluang , Bandar Tepian Sungai, Mersing, 86800	+60139300136
-Klinik Johor 14 Jam - Mersing	26464	22790	188	85	1	No 4 Jalan Jemaluang , Bandar Tepian Sungai, Mersing, 86800	+60139300136
+Klinik Johor 14 Jam - Mersing	20030	15987	188	85	0	No 4 Jalan Jemaluang , Bandar Tepian Sungai, Mersing, 86800	+60139300136
+Klinik Johor 14 Jam - Mersing	26464	22790	188	0	0	No 4 Jalan Jemaluang , Bandar Tepian Sungai, Mersing, 86800	+60139300136
 MSG Champion Car Accessories	28296	28397	87	85	1	1873, Jalan Bawal, Mersing, 86800	+6077998890
 Masjid Jamek Mersing	31914	23451	36	85	0	Mersing	+60192496561
 Masjid Mersing Atas Bukit	32022	23507	36	85	1	Mersing	
@@ -262,11 +262,11 @@ Taman Sri Pantai, Mersing	40049	50273	64	83	0	Mersing
 Thriftstudio Naail	25258	16602	239	83	1	NO 6, 01, JALAN SRI MERSING 2, 86800	+60182382980
 Ulfah Cafe Masakan Panas No 1	25912	21910	1	83	1	41, Jalan Jeti, Mersing, 86800	+60102205156
 Air Papan Chalet	24126	17860	70	82	1	Jalan Endau, Pusat Peranginan Air Papan Laut, Johor, Mersing, 86800	+6077992993
-Bawal Anggun Gallery	28768	27025	135	82	1	17 Jalan Ismail, Mersing, 86800	+60123929554
-Bawal Anggun Gallery	28143	22296	135	82	1	17 Jalan Ismail, Mersing, 86800	+60123929554
+Bawal Anggun Gallery	28768	27025	135	82	0	17 Jalan Ismail, Mersing, 86800	+60123929554
+Bawal Anggun Gallery	28143	22296	135	0	0	17 Jalan Ismail, Mersing, 86800	+60123929554
 Embassy Hotel Mersing	27875	22333	1	82	0	Jln Ismail, Mersing, 86800	+60106659167
 KG Sri Pantai Mersing	49493	45213	64	82	0	Kg Sri Pantai Pprt, Mersing, 86800	
-KG Sri Pantai Mersing	44333	49911	64	82	0	Kg Sri Pantai Pprt, Mersing, 86800	
+KG Sri Pantai Mersing	44333	49911	64	0	0	Kg Sri Pantai Pprt, Mersing, 86800	
 Kin Wah Hair and Beauty Saloon	27818	21259	111	82	1	261, Jalan Sulaiman, Mersing, 86800	+60137133223
 Kompleks Mahkamah Mersing	30867	21418	345	82	1	Mersing	
 Kuntum Cafe	25196	8762	28	82	1	Teluk buih, air papan, Tenglu, 86800	+601149774786
@@ -377,7 +377,7 @@ Bilik Mayat Hospital Mersing	35982	23605	275	76	1	Mersing
 D'Faiso	29872	28130	1	76	1	115 Jalan Melayu, Mersing, 86800	+60104044365
 Laman Samudera Mersing	27624	21763	27	76	0	Laman Samudera , Jalan Abu Bakar, Mersing, 86800	
 MINI STALL AYAM Cheese	12714	37474	152	76	0	76 Jalan Bunga Raya, Mersing, 86800	
-MINI STALL AYAM Cheese	34218	33115	152	76	0	76 Jalan Bunga Raya, Mersing, 86800	
+MINI STALL AYAM Cheese	34218	33115	152	0	0	76 Jalan Bunga Raya, Mersing, 86800	
 Olive House Mersing	25605	30792	6	76	0	Olive House Mersing, No 34, Jalan Awang Daik, 86800 Mersing, Johor	+60197539290
 kampung tenglu, Mersing	29417	22474	64	76	0	Mersing	
 Jeti Kargo (Majlis Daerah Mersing)	29952	19051	281	75	1	Jalan Abu Bakar, Jeti, Mersing, 86800	+60197781120
@@ -496,7 +496,7 @@ Zeeadam Backpackers	29121	20860	69	66	0	1C-1, Jalan Abu Bakar, Mersing, 86800	+6
 Grato Cafe	23080	3466	47	65	0	186, Mersing, 86800	+601154298918
 Kedai Makan INTAN	15018	217	2	65	0	4 Jalan Intan 8, Mersing, 86800	+60177789170
 Kg Air Merah	19012	16756	64	65	0	112.Kg Air Merah, Mersing, 86800	+60122433964
-Liza Di'laila Spa,Mersing	32432	31083	23	65	0	26 Jalan Mawar, Mersing, 86800	+60107740968
+Liza Di'laila Spa,Mersing	32432	31083	23	0	0	26 Jalan Mawar, Mersing, 86800	+60107740968
 Wad Kecemasan Hospital Mersing	31493	25359	248	65	0	Mersing	
 Wad Kecemasan Hospital Mersing	34469	23148	248	65	0	Mersing	
 Warong maklong senibong mersing	24143	29309	2	65	0	rs 17 jalan haji gombri kampung pengkalan batu, Mersing, 86800	+60127975690
@@ -527,7 +527,7 @@ Pusat Tuisyen Inspirasi Cerdik	30339	33325	287	63	0	NO 315-1, Jalan Wawasan 3, M
 Yong Soon Car Service Centre | Endau	28398	30311	150	63	0	NO 1214,GM 166,km2,Jalan mersing 86900 endau,johor	+60197561686
 Cik Dah Nasi Kerabu	28301	31643	2	62	0	13 Jalan Wawasan 1, Mersing, 86800	+60196963309
 Kopi Cedok	30168	31937	10	62	0	Surau, Depan, Jalan Wawasan 1, Mersing, 86800	+60137683003
-LG PuriCare Mersing	29718	21657	12	62	0	22 Jalan Ismail, Mersing, 86800	+60173235600
+LG PuriCare Mersing	29718	21657	12	0	0	22 Jalan Ismail, Mersing, 86800	+60173235600
 Mee Celup Warisan Bonda	35112	31818	2	62	0	Gerai MDMG, Jalan, Mersing, 86800	+60127471191
 Mersing Inn	33422	20476	1	62	0	No. 38, Jalan Tun Dr. Ismail, Mersing, 86800	+6077991919
 Pasar Lambak Mersing	29986	32840	252	62	0	Jalan Wawasan, Mersing	

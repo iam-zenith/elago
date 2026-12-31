@@ -26,7 +26,7 @@ Hai Kan Kopitiam	1843	55156	10	97	1	No. 16, 2 (G, Jalan Besar, Kuala Selangor, 4
 Route Five Hostel	1439	57212	69	97	1	Level 1, 205, Jalan Pasir Penambang, Kuala Selangor, 45000	+60146743413
 SJKT Ladang Raja Musa	23751	9203	50	97	1	2, Jalan 7, Kuala Selangor, 45500	+60192606024
 Sunflower World Hotel	4517	58851	1	97	1	12, Jln Peninsular Utama 1, Kuala Selangor, 45000	+601117538188
-海运海鲜楼 Hai Ung Seafood Restaurant	2713	53222	95	97	1	4 Jalan Sri Penambang 1, Kuala Selangor, 45000	+60127106989
+海运海鲜楼 Hai Ung Seafood Restaurant	2713	53222	95	0	0	4 Jalan Sri Penambang 1, Kuala Selangor, 45000	+60127106989
 Restoran Makanan Laut Traffic Light KS Seafood	2161	53798	95	96	1	66, Jalan Besar, Kuala Selangor, 45000	+601131908733
 River View Seafood Restaurant	1166	57943	95	96	0	No1, Jalan Besar, Kuala Selangor, 45000	+60332892238
 SMK Pengkalan Permatang	3931	60600	50	96	0	SMK Pengkalan Permatang, Pasir Penambang, Kuala Selangor, 45000	+60332893611
@@ -36,7 +36,7 @@ SMK Pengkalan Permatang	3931	60600	50	96	0	SMK Pengkalan Permatang, Pasir Penamb
 Aunti Foo Kuala Selangor	28	63579	10	95	1	No. 1, Jalan Raja Abdullah, Kuala Selangor, 45000	+60332811939
 CelcomDigi Express Store Econsave Kuala Selangor	4471	61005	288	95	0	KSE12 Econsave Jalan Bagan Pasir Penambang 45000 Kuala Selangor, Selangor	
 Econsave Kuala Selangor	4164	60866	13	95	0	Lot 619, Jalan Bagan Pasir Penambang, Kuala Selangor, 45000	
-Indah Home Curtain KS Sdn Bhd	3749	56708	431	95	1	52 Jalan Peninsula Lili 1, Kuala Selangor, 45000	+60166268304
+Indah Home Curtain KS Sdn Bhd	3749	56708	431	0	0	52 Jalan Peninsula Lili 1, Kuala Selangor, 45000	+60166268304
 Pondok Darul Quran Nurul Hasanah	14296	29769	52	95	1	Jalan Bukit Belimbing, Kuala Selangor, 45000	+60132544600
 Thyme Taste and Grill Restaurant	4272	57918	139	95	1	No 21, Peninsular Park, Kuala Selangor, 45000	+60187734510
 Warong Udang Galah	4203	55537	2	95	1	66, Jln Peninsular Utama 1, Kuala Selangor, 45000	+60136584897
@@ -83,11 +83,11 @@ Kampung Permatang Kuala Selangor	142	44922	64	85	0	Kuala Selangor
 Klinik Kesihatan Kampung Kuantan	39026	48820	159	85	1	Jalan Kelab, Kuala Selangor, 45000	+60332894515
 Kompleks LKIM Kuala Selangor	2857	62124	133	85	1	Kuala Selangor	
 MadrasatulQuran Kg Permatang	386	33233	287	85	0	99 Jalan Hujung Permatang, Hujong Permatang, 45000	+60172218669
-Nurul Hasanah Riding Center	17003	26153	277	85	1	Kampung Bukit Belimbing, Kuala Selangor, 45000	+60133526743
-Teratak Nostalgia Indah	1650	19152	1	85	1	Teratak Nostalgia Indah, Blok B, Sawah Sempadan, Tanjong Karang 45500 Selangor Darul Ehsan, Tanjung Karang	+60149823967
+Nurul Hasanah Riding Center	17003	26153	277	85	0	Kampung Bukit Belimbing, Kuala Selangor, 45000	+60133526743
+Teratak Nostalgia Indah	1650	19152	1	0	0	Teratak Nostalgia Indah, Blok B, Sawah Sempadan, Tanjong Karang 45500 Selangor Darul Ehsan, Tanjung Karang	+60149823967
 泰好烤bar	3139	53233	186	85	1	33，Jalan Besar,Pasir Penambang \n45000 Kuala Selangor	+60105187793
 Bilik Seminar Kuala Lumpur	25315	40235	72	0	0	28a Jalan Utama 35, Telok Panglima Garang, 42500	
-Nurul Hasanah Riding Center	13920	29268	277	84	1	Kampung Bukit Belimbing, Kuala Selangor, 45000	+60133526743
+Nurul Hasanah Riding Center	13920	29268	277	0	0	Kampung Bukit Belimbing, Kuala Selangor, 45000	+60133526743
 Taman Bukit Belimbing Indah	15007	30393	27	84	0	Taman Bukit Belimbing Indah, Kuala Selangor, 45000	
 Veggie In Your Heart	1302	56488	184	84	1	Kuala Selangor, 45000	+601128287025
 玄恩寺Xuan En Zi|Officail.my	15007	25502	257	84	1	29 Jalan 10, Kuala Selangor, 45000	+60122352552
@@ -185,7 +185,7 @@ Feel Like Homestay𓃰象是我家民宿	2719	52340	39	73	1	9 Jalan 1 KS Botanic
 Sekolah Jenis Kebangsaan Khai Tee	1774	52334	50	73	1	Kuala Selangor, 45000	
 iProfix2u	671	44254	53	73	0	Lot 226, Simpang 4, Kuala Selangor, 45000	+60166677546
 Bandar Baru Kuala Selangor	2793	55191	64	72	0	Kuala Selangor	
-KS Tour Station Sdn Bhd 瓜雪旅游总站旅游公司	3555	52611	59	72	1	No 3, Bagan Sungai Yu, Kuala Selangor, 45000	+60189887293
+KS Tour Station Sdn Bhd 瓜雪旅游总站旅游公司	3555	52611	59	72	0	No 3, Bagan Sungai Yu, Kuala Selangor, 45000	+60189887293
 Kg Bukit Belimbing	18477	41641	64	72	0	Kuala Selangor	
 Kg Kuantan, Kuala Selangor	1683	56266	64	72	0	Bestari Jaya	
 好马招牌蒸鱼头	3174	62177	95	72	1	384B, Jalan Besar, Pasir Penambang, 45000 Kuala Selangor, Selangor	+60163374012

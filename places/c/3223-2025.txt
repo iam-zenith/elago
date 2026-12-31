@@ -79,8 +79,8 @@ ENF Express Logistic - Seri impian	62890	12710	244	95	1	58 Jalan Seri Impian 1/2
 FamilyMart	18005	19035	31	95	1	No 126, Jalan Tasik Indah 1/4, Taman Tasik Indah, 86000 Kluang, Johor	
 Jomship	63521	12748	946	95	1	NO 48 JALAN SERI IMPIAN 1/2, KLUANG, 86000	+60197133320
 Klinik Pergigian Delima	32403	13202	35	95	1	8, Jalan Delima 16, Kluang, 86000	+601110850227
-Little Caliphs Taman Saujana	2707	7517	106	95	1	73 Jalan Saujana Perdana 1, Kluang, 86000	+60137332545
-Little Caliphs Taman Saujana	3805	3885	106	95	1	73 Jalan Saujana Perdana 1, Kluang, 86000	+60137332545
+Little Caliphs Taman Saujana	2707	7517	106	95	0	73 Jalan Saujana Perdana 1, Kluang, 86000	+60137332545
+Little Caliphs Taman Saujana	3805	3885	106	0	0	73 Jalan Saujana Perdana 1, Kluang, 86000	+60137332545
 Masjid Jamek Mardi	62554	57244	36	95	1	Rengam	
 Menara Hasil Kluang	14631	3365	133	95	1	Jalan Baru Pahat, Kluang, 86000	
 Poliklinik P&Lee (Taman Intan)	23370	1500	295	95	0	12, Jalan Intan 2/1, Kluang, 86000	+6077769968
@@ -94,9 +94,9 @@ Toujours Spa	35624	8064	23	95	1	15, Jalan Hang Tuah, Kluang, 86000	+6077768960
 Unique C & L Auto	8106	11642	150	95	1	1, Jalan Teknologi 6, Kluang, 86000	+6077763133
 友谊海鲜饭店	37939	11153	95	95	1	11 Jalan Hang Tuah 4/1, Kluang, 86000	+60177033118
 家园茶餐室	30760	12904	2	95	1	40 Jalan Delima 3, Kluang, 86000	+60166633354
-居銮恩福基督浸信会 Kluang Baptist Church	45801	7121	90	95	1	1 Jalan Indah 2/4, Kluang, 86000	+60197553800
-居銮恩福基督浸信会 Kluang Baptist Church	45994	4053	90	95	1	1 Jalan Indah 2/4, Kluang, 86000	+60197553800
-5ive Garage Dynotune Kluang	16059	15682	268	94	1	No 46 & 46-1, Kluang, 86000	+601165125656
+居銮恩福基督浸信会 Kluang Baptist Church	45801	7121	90	95	0	1 Jalan Indah 2/4, Kluang, 86000	+60197553800
+居銮恩福基督浸信会 Kluang Baptist Church	45994	4053	90	0	0	1 Jalan Indah 2/4, Kluang, 86000	+60197553800
+5ive Garage Dynotune Kluang	16059	15682	268	0	0	No 46 & 46-1, Kluang, 86000	+601165125656
 Bangunan Persekutuan	13135	4212	133	94	1	Bangunan Persekutuan Daerah Kluang Jalan Batu Pahat, 86000	+6077721852
 De A Mano	18164	22842	28	94	1	7 Jalan Tasik Indah 6/8, Kluang, 86000	+601173954791
 Golden Rich Recycle Trading Kluang 鑫灃再循环贸易公司	44794	3689	236	94	1	72a Jalan Yap Tau Sah, Kluang, 86000	+60123092778
@@ -153,7 +153,7 @@ Fruits Master	11110	5401	58	91	1	Jalan Desa, Kluang, 86000
 Guocera Tiles Industries Kluang Sdn.bhd	52252	51199	236	91	1	Kluang	+6077730810
 Klinik Pakar Mata Dan Surgeri Masran	17465	3277	188	91	1	22, Jalan Berlian 2, Kluang, 86000	+6077745016
 Klinik Pesakit Luar	57509	9707	34	91	1	Kluang	+607708310181
-La Dairy Goat Farm	46057	3477	836	91	1	No. 160, Jalan Yap Tau Sah, Kluang, 86000	+6077878676
+La Dairy Goat Farm	46057	3477	836	91	0	No. 160, Jalan Yap Tau Sah, Kluang, 86000	+6077878676
 Madrasah Asmaul Husna	27699	5902	52	91	1	Kluang, 86000	+60137466781
 Masjid Jamek Bandar Seri Impian	61695	12754	90	91	1	Masjid Jamek Bandar Seri Impian, Kluang, 86000	+60106564809
 Masjid Taman Delima	29303	9315	36	91	1	Masjid, Jalan 20, Kluang, 86000	
@@ -177,7 +177,7 @@ Klinik Pergigian Intan Kluang	22789	3762	35	90	1	8, Jalan Intan 2/5, Kluang, 860
 MTS Kluang	38212	17373	106	90	1	8 Jalan Mengkibol1 2/4, Kluang, 86000	+60193581855
 Masjid Taman Delima Kluang	28376	12159	90	90	1	Taman Delima, Kluang	
 Meridian at Taman Kluang Barat	10848	9263	1	90	1	Jln 49, Taman Kluang Barat, 86000	+60147953859
-Poliklinik Pakar Yoga	35049	17149	88	90	1	3 Jalan Mengkibol 3/20, Kluang, 86000	+6077724611
+Poliklinik Pakar Yoga	35049	17149	88	90	0	3 Jalan Mengkibol 3/20, Kluang, 86000	+6077724611
 Restoran Sijamilah	64023	12428	2	90	1	Jln Seri Impian 1/1, Kluang, 86000	
 SK Seri Intan - SKRIN	22909	2175	50	90	0	jalan intan taman intan, Kluang, 86000	+6077727908
 Smiley Aquatic	17197	18781	390	90	1	90, Jln Tasik Indah 1/4, Kluang, 86000	+60177058699
@@ -193,8 +193,8 @@ DX Auto Detailing Centre	17203	18767	404	89	1	89, Jln Tasik Indah 1/4, Kluang, 8
 Electrolead Sdn.bhd佳陞电器店	22960	1728	144	89	1	22 Jalan Intan 2/4, Kluang, 86000	+6077719115
 GT Auto Car Spa	39236	54	274	89	1	No 1-I, Jalan Yap Tau Sah, Kluang, 86000	+60183954868
 Gemie Pastry Manufacturing	23932	3467	55	89	1	42, 66 & 68, Jalan Intan 3, Kluang, 86000	+6077719202
-K Ballet	28114	344	443	89	1	22, Jalan 1, Taman Bersatu, Kluang, 86000	+60127373673
-K Ballet	28763	8334	443	89	1	22, Jalan 1, Taman Bersatu, Kluang, 86000	+60127373673
+K Ballet	28114	344	443	89	0	22, Jalan 1, Taman Bersatu, Kluang, 86000	+60127373673
+K Ballet	28763	8334	443	0	0	22, Jalan 1, Taman Bersatu, Kluang, 86000	+60127373673
 Klinik Otorinolaringologi Hospital Kluang	57190	10876	34	89	1	Kluang	
 Klinik Pergigian Putra Kluang	21810	2579	35	89	1	45, Jalan Intan 2/2, Kluang, 86000	+6077739262
 Kulaan Kafe	11127	4138	16	89	1	22, Jalan Desa, Kluang, 86000	+60136076128
@@ -204,14 +204,14 @@ MemberKu Auto Detailing Enterprise-JR0126958-K	41074	1667	274	89	1	2 Lorong 3, K
 New Home Style Furniture	37916	11138	86	89	1	7, 8, & 9, Jalan Hang Tuah 4/7, Kluang, 86000	+6077713328
 Night City Cafe	33661	12899	44	89	1	Jln Satria 1/1, Kluang, 86000	+6077744316
 Pizza Hut	64653	12753	47	89	1	86, Jln Seri Impian 1/1, Kluang, 86000	+601300882525
-Poliklinik Pakar Yoga	37546	15355	88	89	1	3 Jalan Mengkibol 3/20, Kluang, 86000	+6077724611
+Poliklinik Pakar Yoga	37546	15355	88	0	0	3 Jalan Mengkibol 3/20, Kluang, 86000	+6077724611
 RIDz Bridal Studio & Boutique	32944	17701	302	89	1	7 Jalan Mengkibol 3/29, Kluang, 86000	+601161279592
 SK Abdul Rahman Yassin	50889	65	40	89	0	Jalan Ara, Kluang, 86000	+6077764280
 Ten Q 24 Jam	33461	12962	31	89	1	No 11, Tingkat Bawah, Jln Satria 1/1, Kluang, 86000	+601156785625
 TongTor Development 東土發展有限公司	40089	6420	77	89	1	3 Jalan Indah 3/2, Kluang, 86000	+6077738222
 Tushima Trading Sdn Bhd	10604	4024	87	89	1	86000, No.7, Jalan Desa 5/3, Kluang	+6077731993
 居銮清新民宿sweet homestay kluang	38223	17843	39	89	1	2 Jalan Mengkibol 2, Kluang, 86000	+60177380520
-ETD HEBHK Kluang	56251	10471	98	88	1	Jabatan Kecemasan Dan Trauma Hospital Enche’ Besar Hajjah Khalsom Kluang,KM 5 Jalan Kluang-Kota Tinggi, 86000	+6077787000
+ETD HEBHK Kluang	56251	10471	98	0	0	Jabatan Kecemasan Dan Trauma Hospital Enche’ Besar Hajjah Khalsom Kluang,KM 5 Jalan Kluang-Kota Tinggi, 86000	+6077787000
 Everbright Electronics	32989	13903	250	88	1	50, Jalan Satria 2, Kluang, 86000	+6077729785
 Hari-Hari Kluang	22431	1894	239	88	1	32 & 33, Jalan Intan 2/1, Kluang, 86000	+6077743880
 Iwan Nasi Ayam	63601	12340	2	88	1	NO 27, Jln Seri Impian 1/1, Kluang, 86000	+601111491646
@@ -254,14 +254,14 @@ Uli Enterprise Sdn. Bhd	24501	3375	301	87	1	No. 5, Jalan Intan 1, Taman Intan, K
 興興漆料五金貿易\nHeng Heng Paint & Hardware Trading	16816	19407	71	87	1	94 Jalan Tasik Indah 6/10, Kluang, 86000	+6077718811
 Fahami Seafood	38383	12918	95	86	1	23, Jln Hang Tuah 4/2, Kluang, 86000	+60177002779
 Fatat Auto Enterprise	24991	826	61	86	1	4, Jln Intan 1/1, Kluang, 86000	+60177383788
-Ford Kluang, Johor - Supreme Priority Sdn Bhd	14534	5709	61	86	1	42 Jalan 1, Kluang, 86000	+60168683055
+Ford Kluang, Johor - Supreme Priority Sdn Bhd	14534	5709	61	0	0	42 Jalan 1, Kluang, 86000	+60168683055
 Hoe Tian Xia Enterprise	44407	5701	242	86	1	8, Jln Indah 1/4, Kluang, 86000	+6077390751
 Homestay Corner Kluang No1 角頭民宿	35316	6656	70	86	1	No1, Jalan Hang Tuah, Kluang, 86000	+60132800890
 Hoong Tat Art and Advertising Design	23443	3560	320	86	1	21, Jalan Intan 2/5, Kluang, 86000	+60127113652
 Just Sit	44633	4979	17	86	0	No 4, 1st Floor, Jalan Indah 1/1, Kluang, 86000	+60103613510
 Klinik Kesihatan Kahang Timur	32716	13189	459	86	1	Kluang	+6077866633
 Klinik Rengam	38280	12686	34	86	1	Jln Hang Tuah 4/2, Kluang, 86000	+6077737318
-Lesong Mart Bandar Seri Impian	62600	13028	13	86	1	Jalan Kota Tinggi ke Kluang, 86000	+60102826995
+Lesong Mart Bandar Seri Impian	62600	13028	13	0	0	Jalan Kota Tinggi ke Kluang, 86000	+60102826995
 Little Bites	63482	12335	229	86	1	58, Jln Seri Impian 1/2, Kluang, 86000	+60197714767
 NY yoga	44464	4887	411	86	1	20, Jalan Indah 1/1, Kluang, 86000	+60177230133
 Nasi Beriyani Ramadhan Original Kluang	24399	8073	2	86	1	Gerai No. 10, Selera Seri Intan, Jalan Intan 2, Kluang, 86000	+60177077236
@@ -292,7 +292,7 @@ Stadium Majlis Perbandaran Kluang,Johor	11167	11071	133	85	1	Kluang
 TOP-BASE METHOD (M) Sdn Bhd	32756	16863	1041	85	1	No. 35, 1st Floor, Jalan 1/3, Kluang, 86000	+60167654888
 Taman Titiwangsa, Kluang	33826	12757	27	85	1	2 Jalan Satria 8, Kluang, 86000	
 Terence Hair Studio Kluang (hair salon & hair academy )	23273	3459	224	85	1	19 Jalan Intan 2/5, Kluang, 86000	+60106650525
-Terminal Bas Kluang	5552	32785	388	85	1	Jalan Bakawali, Kampung Masjid Lama, Kluang, 86000	
+Terminal Bas Kluang	5552	32785	388	0	0	Jalan Bakawali, Kampung Masjid Lama, Kluang, 86000	
 Wash & Relax	63965	12419	100	85	1	34 Jalan Seri Impian 1/1, Kluang, 86000	+60167100902
 Xin Hair Style Products 馨发宝	36329	12314	224	85	1	57 Jalan Hang Tuah 4, Kluang, 86000	+60177667886
 居鑾 明善素食 台灣小吃	23392	3100	184	85	1	12 Jalan Intan 7/1, Kluang, 86000	+60127086080
@@ -317,8 +317,8 @@ Aleesa Saloon Muslimah	63954	12425	110	83	1	31, Jln Seri Impian 1/1, Kluang, 860
 Bread Town Coffee	40072	7173	2	83	1	17 Jalan Indah 3/4, Kluang, 86000	+60182592348
 Dapur Panaszz	35271	16918	16	83	1	11 Jalan Mengkibol 3/19, Kluang, 86000	+60177221239
 KT Copier Sdn Bhd	16765	16485	222	83	1	37 Jalan Kluang Perdana 1, 86000	+601137277223
-Klg Saujana Auto	2582	9824	553	83	1	NO67, TAMAN TASIK INDAH(PARKLAND), Kluang	+60188745888
-Klg Saujana Auto	38746	6278	553	83	1	NO67, TAMAN TASIK INDAH(PARKLAND), Kluang	+60188745888
+Klg Saujana Auto	2582	9824	553	83	0	NO67, TAMAN TASIK INDAH(PARKLAND), Kluang	+60188745888
+Klg Saujana Auto	38746	6278	553	0	0	NO67, TAMAN TASIK INDAH(PARKLAND), Kluang	+60188745888
 Klinik Pakar hospital kluang	37233	9911	34	83	1	Kluang, 86000	
 Mr DIY	14569	12929	38	83	1	NO 3A & 6, Jalan Kluang Perdana 23, 86000	+60389611338
 Restoran Afra Sdn. Bhd.	26840	9339	2	83	0	114, Jalan 1, Kluang, 86000	
@@ -388,7 +388,7 @@ Zk Car Service 凯汽车与罗哩维修	17823	23006	6	79	0	53 Jalan Tasik Indah 
 Cuckoo Kluang	28478	9434	45	78	1	27 Jalan 4, Kluang, 86000	+60123455285
 Filem Penapis Haba Murah Kluang	22493	3192	157	78	1	7, Jalan Intan 7/3, Kluang, 86000	+601151858458
 First Tint Taman Desa	10866	5519	407	78	1	NO8, Jln Desa 1, Kluang, 86000	+60177842707
-Kluang Fountain	39281	15287	27	78	0	Jalan Jubli, Kluang, 86000	
+Kluang Fountain	39281	15287	27	0	0	Jalan Jubli, Kluang, 86000	
 MS Furniture & Renovation Sdn Bhd	16526	22133	86	78	0	76 Jalan Tasik Indah 6/9, Kluang, 86000	+601136100417
 Proton Service Tmn Intan	23921	1687	153	78	1	1, Jalan Intan 2/2, Kluang, 86000	+6077761998
 Qiss Shellout	25605	11060	16	78	0	Taman Delima 3, Kluang, 86000	
@@ -461,7 +461,7 @@ Mimee Noodles	15724	17657	399	77	0	Jln Tasik Indah 1/5, Kluang, 86000
 Misha Seafood	42348	8758	95	77	0	Jalan Kluang Indah 2/6, 86000	
 Mork Apam Mini	2912	6045	229	77	0	Jalan Saujana Utama, Kluang, 86000	
 NSM Taman Delima	32608	13168	139	77	0	Taman Delima, Kluang, 86000	
-Nam Yick Food Trading	20127	4183	68	77	0	31, Jalan 10, Kluang, 86000	
+Nam Yick Food Trading	20127	4183	68	0	0	31, Jalan 10, Kluang, 86000	
 Nasi Beriani Kukus Hijrah	15331	17171	2	77	0	45, Jln Tasik Indah 1/5, Kluang, 86000	
 Nasi Kandar Indah Maju	17345	18996	16	77	0	Jln Tasik Indah 1/4, Kluang, 86000	
 Nour Butik	15490	17493	25	77	0	57 tingkat 1, jalan tasik indah 1/5, Kluang, 86000	
@@ -547,7 +547,7 @@ Redone sfe fighter kluang	23056	936	53	74	1	10 Jalan Sahabat 1, Kluang, 86000	+6
 Restoran Azli Corner	10609	7996	2	74	0	18, Jln 53A, Kluang, 86000	
 Restoran GL Ikan Asam Pedas	19905	18719	11	74	1	45, Jln Kluang Perdana 6, 86000	+601155058268
 Seri Jubli	25736	698	50	74	1	8 Jalan Emas, Kluang, 86000	+60168160039
-Shell	3003	9740	41	74	1	Jalan Batu Pahat, Kluang, 86000	+6077767299
+Shell	3003	9740	41	0	0	Jalan Batu Pahat, Kluang, 86000	+6077767299
 Skynet Kluang	23006	4153	82	74	1	12 Jalan Intan 3, Kluang, 86000	+6077729636
 Taman Desa , Kluang , Johor	11269	4534	64	74	0	Kluang	
 Taman Tasik Indah	15985	21929	64	74	0	7, Persiaran Tasik Indah, Kluang, 86000	
@@ -574,7 +574,7 @@ Restoran Won Kee	23711	2539	11	72	1	24, Jalan Intan 2/4, Kluang, 86000	+60777152
 Simple Farm Sdn Bhd	23261	2783	101	72	1	11 Jalan Intan 7/1, Kluang, 86000	+6077771110
 Sri Vel Murugan Temple	29127	1706	264	72	1	Jalan Batu Pahat, Kluang, 86000	
 Stadium Kluang Taman Kluang Barat	10979	12302	80	72	0	Kluang	
-Taman Seri Setia, Kluang	33820	16794	27	72	0	Taman Seri Setia, Kluang, 86000	
+Taman Seri Setia, Kluang	33820	16794	27	0	0	Taman Seri Setia, Kluang, 86000	
 Wangi Beauty Taman Intan Kluang HQ	22915	1673	224	72	1	23, 1 st floor, Jalan Intan 2/1, Kluang, 86000	+6077715633
 泰金佛行 Thai Jin Amt Trading	17203	18812	124	72	1	90, 1st FLOOR, Jln Tasik Indah 1/4, Kluang, 86000	+601153353113
 糠荘大稻 Green Gourmet	44020	5457	28	72	1	32 Jalan Indah 2/2, Kluang, 86000	+6077722498
@@ -584,7 +584,7 @@ City Star Book Centre	44458	1772	597	71	1	No. 88, Ground & 1st Floor, 06-953 828
 Comfort Inn Hotel	37205	126	1	71	0	47;;49, Besar Rd, Kluang, 86000	+6077711127
 D' Delima Homestay	27283	9956	70	71	1	26 Jalan 2, Kluang, 86000	+60197202463
 Desa Harmoni Kluang	27260	7172	64	71	0	Jalan Pisang Lemak Manis, Kluang, 86000	
-Komputer Kluang Rezqy	13886	12782	259	71	1	61 Jalan Perdana 4, Kluang, 86000	+601153343110
+Komputer Kluang Rezqy	13886	12782	259	0	0	61 Jalan Perdana 4, Kluang, 86000	+601153343110
 MAI People Studio	15684	17538	49	71	1	65 (1st floor, Jln Tasik Indah 1/5, Kluang, 86000	+601159143934
 Maahad Diniah Al-Fatah	17772	3097	52	71	1	tingkat 2, 6, Jalan Berlian 2, Kluang, 86000	+601137346612
 Minchee Skin Solutions	44538	4914	224	71	1	6-01, Jalan Indah 1/1, Kluang, 86000	+60128739314
@@ -698,7 +698,7 @@ Superior Voyager Sdn. Bhd.	23142	4120	301	64	0	10, Jalan Intan 3, Kluang, 86000	
 Surau Al-Khairiah	16805	1418	36	64	0	Jalan Berlian 9, Kluang, 86000	
 Take Eat Vendor & Cafe	37506	12038	28	64	0	7 Jalan Hang Tuah 4, Kluang, 86000	+601111440515
 Yakin De Cafe	17664	3118	28	64	0	6 Jalan Berlian 2, Kluang, 86000	
-妆艺美容彩妆造型学院·服务 Fascinate Beauty & Make up Academy.Service	15769	17024	807	64	0	1 Jalan Tasik 1, Kluang, 86000	+601111663765
+妆艺美容彩妆造型学院·服务 Fascinate Beauty & Make up Academy.Service	15769	17024	807	0	0	1 Jalan Tasik 1, Kluang, 86000	+601111663765
 CTS Engineering Enterprise	9932	4439	227	63	0	16, Jalan Desa 5/2, Kluang, 86000	+60147751055
 Chason Lim Automotive	23222	1630	61	63	0	Jalan Kluang Perdana 1,Taman Kluang Perdana, 86000	+60197288626
 Chery 3S Kluang	19490	19042	61	63	0	No. 5 & No, 6, Jalan Kluang Perdana 1, 86000	+60198187500
@@ -745,7 +745,7 @@ Dhasnor barbershop	23990	2100	110	60	0	11 Jalan Intan 1, Kluang, 86000	+60177210
 Farmasi Hospital Kluang	56916	9892	181	60	0	Kluang	
 Golden Rich Metal Enterprise	44663	3624	72	60	0	72A, Jalan Yap Tau Sah, Kluang, 86000	+60123092778
 HOME Garage Kluang Johor	10541	5329	150	60	0	17 Jalan Mengkibol1 2/5, Kluang, 86000	+60177575974
-HOME Garage Kluang Johor	37842	17343	150	60	0	17 Jalan Mengkibol1 2/5, Kluang, 86000	+60177575974
+HOME Garage Kluang Johor	37842	17343	150	0	0	17 Jalan Mengkibol1 2/5, Kluang, 86000	+60177575974
 Homestay No 10 Kluang	17482	2295	70	60	0	10, Jalan Berlian 4, Kluang, 86000	+601110775740
 JYT Beauty Studio	38673	8673	224	60	0	14 Jalan Indah 4/5, Kluang, 86000	+60167541999
 Kluang Saujana Aquapet	4363	1801	142	60	0	7 Jalan Saujana Bistari 8, Kluang, 86000	+60187725701
@@ -778,7 +778,7 @@ Seri Selasih Homestay Kluang	61741	12650	70	59	0	Jalan Seri Impian 7/24, Kluang,
 Taman Intan	24951	8969	64	59	0	7, Jalan Intan 5, Kluang, 86000	
 Tian Ee Machinery Hardware	36790	12239	71	59	0	No. 39, Jln Hang Tuah 4, Kluang, 86000	+6077733690
 surau an-nur, IKWAS	17043	4524	36	0	0	Kluang	
-唐僧肉汉堡 Tasty Burger.Kluang	49151	16383	203	59	0	16 Jalan Haji Manan, Kluang, 86000	+60108258980
+唐僧肉汉堡 Tasty Burger.Kluang	49151	16383	203	0	0	16 Jalan Haji Manan, Kluang, 86000	+60108258980
 谢有旋中医馆	22835	2078	11	59	0	25 Jalan Intan 7, Kluang, 86000	+60177347977
 Atomy Kluang Love Go Center	16844	6974	28	58	0	28, 1st Flr, Jalan  1/2, Taman Kluang Indah, Johor., 86000	+6077785666
 B.I.G Fishery pasar Borong Peladang Kluang	17476	863	62	0	0	pasar Borong Peladang\n, Kluang, 86000	+60127291205
@@ -813,7 +813,7 @@ Kejuruteraan Letrik Etara (Kluang) Sdn Bhd	10490	4551	124	57	0	3, Jalan Desa 5/1
 Kluang Cuci Karpet	62429	12921	829	57	0	No 67 bawah, Jln Seri Impian 1/2, Kluang, 86000	+60197279964
 Koperasi Kemajuan Tanah Negeri Johor Berhad - Kopketa	63653	12381	72	57	0	28 Jalan Seri Impian 1/1, Kluang, 86000	+60137734863
 LH Plastic and Trading	11929	4969	632	57	0	5, Jalan Desa 2, Kluang, 86000	+60127703345
-La Dairy Goat Farm	41995	2033	181	57	0	No. 160, Jalan Yap Tau Sah, Kluang, 86000	+6077878676
+La Dairy Goat Farm	41995	2033	181	0	0	No. 160, Jalan Yap Tau Sah, Kluang, 86000	+6077878676
 La Fienna Buaian Berendoi Kluang	39190	16224	72	57	0	7 Jalan Mengkibol 2/4, Kluang, 86000	+601161279592
 Majlis Bandaraya Johor Bahru	16952	4867	324	0	0	Kluang, 81200	
 Mesh Construction Sdn Bhd	63698	12390	227	57	0	29, Jln Seri Impian 1/1, Kluang, 86000	+60128292934
@@ -871,7 +871,7 @@ AMAT HEBAT	64085	12434	32	54	0	36 Jalan Seri Impian 1/1, Kluang, 86000	+60183534
 Bakeria 烘焙日志	20104	4256	68	54	0	28 Jalan 10, Kluang, 86000	+60187609868
 Bao Bao Seafood Restaurant	22880	2910	95	54	0	Jalan Intan 7/2, Kluang, 86000	+60127723836
 Big10 Superstore Simpang Renggam	63300	12352	135	54	0	22 Jalan Seri Impian 1/1, Kluang, 86000	+60122253210
-Cartec Johor	27835	11165	274	54	0	43 Jalan 1/2, Kluang, 86000	+60146608400
+Cartec Johor	27835	11165	274	0	0	43 Jalan 1/2, Kluang, 86000	+60146608400
 Cendol Ahmad Sathar	36727	11814	147	54	0	Pasaraya Borong Songmart, 1 Jalan Perwira 1, Kluang, 86000	+601135195631
 ENG HUAT Kluang	10780	7735	135	54	0	8 Jalan 53A, Kluang, 86000	+6077745327
 EUM Realty -Kluang	45590	6047	520	54	0	1 Jalan Indah 2/1, Kluang, 86000	+60198781668
@@ -885,7 +885,7 @@ Project S Garage	31647	12851	150	54	0	21 Jalan Delima 3, Kluang, 86000	+60177900
 Selera Kak Nor Flyfood Taman Skodeng	22545	1413	44	54	0	Taman Rekreasi(SKODENG) , Jalan Batu Pahat, Kluang, 86000	+60137090266
 Surau Taman Mengkibol	34287	17832	98	0	0	Kluang	+60127790134
 T1 IT Service Centre	43872	5003	380	54	0	19, 1st Floor, Jalan Indah 1/1, Kluang, 86000	+60177751252
-Trapaca Tailor	44674	956	337	54	0	19 Jalan Penghulu Kassim, Kluang, 86000	+60169600970
+Trapaca Tailor	44674	956	337	0	0	19 Jalan Penghulu Kassim, Kluang, 86000	+60169600970
 大马东森Eckare	35077	16604	92	54	0	28 Jalan Mengkibol 3/20, Kluang, 86000	+60194871389
 手工美	40334	1660	129	54	0	3 Lorong 2, Kluang, 86000	+60167712495
 锦源迷你市场	27221	9207	6	54	0	7 Jalan 14/3, Kluang, 86000	+60187722817
@@ -925,7 +925,7 @@ SPA BEB	34531	15449	23	52	0	9 Jalan Satria 7/6, Kluang, 86000	+60197099730
 SPRM Kluang Johor Branch	13147	4263	133	52	0	Aras 3, Bangunan Persekutuan, Kluang, 86000	+6077714610
 Sql Account Payroll Kluang	16264	16962	426	52	0	33-01, Jalan Tasik Indah 1/1, Kluang, 86000	+60179166383
 Warung Jalanan Taman Seri Impian	64711	12541	2	52	0	No 85, Jalan Taman, Jln Seri Impian 1/1, Kluang, 86000	+601112107376
-YiPin Grill Fish一品烧鱼	16913	19776	6	52	0	1 Jalan Tasik 5, Kluang, 86000	+60176934779
+YiPin Grill Fish一品烧鱼	16913	19776	6	0	0	1 Jalan Tasik 5, Kluang, 86000	+60176934779
 洪纪早点来	27459	9987	2	52	0	No 5 jalan 2/5 taman intan 86000 kluang johor	+60177337826
 肥仔椰浆饭 Nasi Lemak Fei Zai	44771	6226	2	52	0	16 Jalan Indah 2/2, Kluang, 86000	+60129949135
 Kluang Perfect Car Audio & Accessories	15639	3481	87	51	0	6,7, Jalan Nilam 2, Kluang, 86000	+60182098088

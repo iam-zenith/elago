@@ -17,7 +17,7 @@ Kedai Laksa Cik Ti	7572	13493	2	98	1	GERAI NO 5, BANGUNAN PKNP, Jalan Raja, Bata
 LF Hotel Tapah	9483	14056	1	98	0	110 Jalan Bukit Baldwin Bukit Baldwin Business Center, Batang Padang, 35000	+6054013628
 Majlis Daerah Tapah	5415	12880	133	98	0	Batang Padang	+6054011326
 Pak Tam Cafe	29411	24918	28	98	0	Lebuhraya Utara - Selatan, Batang Padang, 44160	+60124011753
-Pasar Malam Tapah	5108	1991	196	98	1	Jalan Tapah, Batang Padang, 35000	
+Pasar Malam Tapah	5108	1991	196	98	0	Jalan Tapah, Batang Padang, 35000	
 Peladang Square Tapah	9176	20187	147	98	1	Peladang Square Tapah, Jalan Damai, Batang Padang, 35000	
 Restaurant Shi Zhi Wei	10820	5775	11	98	0	9, Jln Pahang, Batang Padang, 35000	+6054019315
 SK Toh Tandewa Sakti	4380	13636	40	98	0	sek toh tandewa sakti, Batang Padang, 35000	+6054011341
@@ -85,7 +85,7 @@ Kafe Teh Rebus Bella	7293	12430	16	91	1	255, Jalan Panggung Wayang Lama, Batang 
 Klinik Pergigian Shah	6669	13188	35	91	0	Lot 362 Tingkat Bawah, Jalan Raja, Batang Padang, 35000	+6054181607
 Klinik Sentosa	7492	12951	188	91	0	59 Jalan Stesen, Batang Padang, 35000	+6054011584
 Kolej Tingkatan Enam Tapah	13459	25986	56	91	0	Jalan Bidor Lama35000, TapahNegeri Perak, Malaysia, Batang Padang	
-Kolej Tingkatan Enam Tapah	12191	20212	56	91	1	Jalan Bidor Lama35000, TapahNegeri Perak, Malaysia, Batang Padang	
+Kolej Tingkatan Enam Tapah	12191	20212	56	0	0	Jalan Bidor Lama35000, TapahNegeri Perak, Malaysia, Batang Padang	
 Mahkamah Syariah Tapah	8061	10939	345	91	1	Batang Padang	
 NK Spa	9813	13669	332	91	1	37, Jln Baldwin 2, Batang Padang, 35000	+60168900611
 Pasar Tani Masjid Daerah Tapah	8937	13033	235	91	1	Batang Padang, 35000	+6054011598
@@ -98,7 +98,7 @@ Gerai Makan & Minum D'Ruby	9807	6187	16	90	1	Batang Padang	+60175072054
 Kampung Bukit Pagar	12549	22466	64	90	0	67, Jalan Bukit Pagar, Batang Padang, 35000	
 Kelas Bimbingan Ar-Rayyan	9876	13628	287	90	1	No.37A, Lot 4901, Jln Baldwin 2, Batang Padang, 35000	+60164449877
 Lokoes Coffee	7531	13175	10	90	1	11, Jalan Raja, Batang Padang, 35000	+60163458825
-Pasar Malam Tapah	10353	5565	196	90	1	Jalan Tapah, Batang Padang, 35000	
+Pasar Malam Tapah	10353	5565	196	0	0	Jalan Tapah, Batang Padang, 35000	
 Taman Bunga Raya	12862	8960	243	90	1	NO33Taman bunga raya, Batang Padang, 35000	+60195051118
 Tapah Hardware Sdn Bhd	6053	5126	71	90	1	Lot 1458 Jalan Temoh Tapah, Batang Padang, 35000	+6054013661
 Farmasi Tapah	9909	13203	181	89	1	25, Jalan Baldwin, Batang Padang, 35000	+6054010630
@@ -106,7 +106,7 @@ Phoon Kee Bakery	6746	12851	68	89	1	77, Jalan Stesen, Batang Padang, 35000	+6054
 AADK Daerah Batang Padang	4192	12996	133	88	1	Jkr 435, Jalan Stesen, Batang Padang, 35000	+6054010357
 Balai Bomba dan Penyelamat @ Chenderiang Lama	6763	7428	326	88	0	Jalan Chenderiang Lama, 35000 Tapah, Batang Padang	+6054011444
 E Tower Telecommunication	6866	12897	53	88	1	74, Jalan Stesen, Batang Padang, 35000	+60165513802
-Kampung Simpang 3 Bidor Perak	19029	57153	64	88	0	Kampung Simpang 3, Bidor, 35500	
+Kampung Simpang 3 Bidor Perak	19029	57153	64	0	0	Kampung Simpang 3, Bidor, 35500	
 Kedai Jahit & Alter Tapah	8357	12737	239	88	1	No. 8, Jalan Besar, Batang Padang, 35000	
 Overtake Telecommunication	7384	12922	156	88	1	62, Jalan Stesen, Batang Padang, 35000	+60165573008
 PETRONAS	8550	15316	41	88	0	Lot 1317 GRN 12990, Jalan Bidor, Batang Padang, 35500	+6054032547
@@ -221,7 +221,7 @@ Pak Tam, Rnr Tapah	29439	25065	2	76	0	r&r tapah, Batang Padang
 SK Tapah	13535	24967	40	76	0	Jalan Bidor Lama, Batang Padang, 35000	+60127957624
 Shell	8232	10480	41	76	1	Jalan Pahang, Batang Padang, 35000	+601300881808
 找到食饭店	10774	16208	2	76	1	No 14 TKT BAWAH, PUSAT PGAAN, JLN BIDOR, 35000 Tapah, Perak\n\n, Batang Padang	+60122882283
-4 RAMD	14210	7123	132	75	0	4 RAMD, Batang Padang, 35000	+6054013230
+4 RAMD	14210	7123	132	0	0	4 RAMD, Batang Padang, 35000	+6054013230
 Damai Riverside	27932	61733	375	75	1	Jalan Petalin Hulu, Bidor, 35500	+60103818485
 Highland agro cafe	8260	8981	2	75	0	No 4, Bangunan PLB, Jln Pahang, Batang Padang, 35000	+60142502388
 Juara Travel & Tours | Umrah	6434	12830	59	75	1	Tingkat 1, Bangunan Kospek, 83, Jalan Stesen, Batang Padang, 35000	+60192495306
@@ -248,8 +248,8 @@ Kafe Lepak Lct	8214	13366	28	73	1	11 Jalan Raja, Batang Padang, 35000	+601259329
 Restoran Sing Seng Kee	10706	15957	11	73	1	No. 14, Jalan Bidor | Ground Floor, Pusat Perniagaan, Perak Darul Ridzuan, Tapah, Batang Padang, 35000	+60125928263
 Sk Magic Tapah	0	22527	12	73	1	53, Jalan Besar, Kampung Lubok Katak, 35000 Tapah, Perak, Batang Padang	+60146407871
 Yes Optical	8390	13306	258	73	0	35000, 47, Jalan Besar, Batang Padang, 30020	+6054018382
-打巴强华国民型华文小学	10569	6458	50	73	1	Jalan Bidor, Batang Padang, 35000	
-打巴强华国民型华文小学	16389	29579	50	73	1	Jalan Bidor, Batang Padang, 35000	
+打巴强华国民型华文小学	10569	6458	50	73	0	Jalan Bidor, Batang Padang, 35000	
+打巴强华国民型华文小学	16389	29579	50	0	0	Jalan Bidor, Batang Padang, 35000	
 Bangunan UMNO Tapah	7257	13538	243	72	1	Batang Padang, 35000	+6054011843
 Batu Melintang Tapah Perak	26709	12196	64	72	0	Batang Padang	
 Homestay D.Baldwin Tapah	12174	6694	1	72	1	98 Jalan Taman Tapah, Batang Padang, 35000	+601126445656
@@ -345,7 +345,7 @@ Shahrini Homestay	9255	13588	70	56	0	Jln Baldwin 2, Batang Padang, 35000	+601242
 South Hill Auto Air Cond & Accessories	5933	4726	61	56	0	9, Persiaran Mewah 1, Batang Padang, 35000	+60124416668
 Tapah Foot Reflexology	7315	12824	188	56	0	No.28 &28A, Jalan Stesen, Batang Padang, 35500	+6054181828
 Eta Seafood	12970	6818	95	55	0	52 Jalan Bidor-Tapah, Batang Padang, 35000	+60173722650
-Eta Seafood	8407	13819	95	55	0	52 Jalan Bidor-Tapah, Batang Padang, 35000	+60173722650
+Eta Seafood	8407	13819	95	0	0	52 Jalan Bidor-Tapah, Batang Padang, 35000	+60173722650
 Great health medical supplies	10006	14368	395	55	0	No. 103, Jalan Baldwin 3, Pusat Perniagaan Baldwin., Batang Padang	+6054013266
 Petronas	12641	19288	41	0	0	Batang Padang	
 Tong Bakar Tt2	14620	5206	2	55	0	133 Jalan TT 2/4, Batang Padang, 35000	+60125240101

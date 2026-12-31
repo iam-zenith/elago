@@ -119,7 +119,7 @@ Wing Sing Goldsmith	58413	58896	228	97	1	60, Jln Idris, Kampar, 31900	+601130583
 独木成林火锅店	52224	44229	11	97	1	42, Jln Kolej, Kampar, 31900	+601113074122
 甘香肉骨茶饮食馆	52798	44696	11	97	1	No.39, Persiaran Batu Karang, Taman Kolej Perdana, Kampar, 31900	+60165506418
 盛一品菜馆	52707	47360	11	97	1	2212 Jalan Timah, Kampar, 31900	+60105664212
-督亚冷同乐海鲜酒家	1291	41455	2	97	1	9, Jalan Pasar, Tanjong Tualang, 31800	+60103874851
+督亚冷同乐海鲜酒家	1291	41455	2	0	0	9, Jalan Pasar, Tanjong Tualang, 31800	+60103874851
 金宝卫理公会 Kampar Chinese Methodist Church - KCMC	59425	52552	145	97	1	5 Jalan Kuala Dipang, Kampar, 31900	+601155581196
 Bank Rakyat Kampar	60284	44984	178	96	0	No 7 & 8, Jalan Siswa, Kampar, 31900	+6054660563
 Bateriku Kampar	57707	48880	396	96	1	No. 17 Laluan Batu Sinar 2, Kampar, 31900	+601111917541
@@ -147,7 +147,7 @@ Woody House	52502	45733	164	96	1	Lot 126029, Jalan Hala Timah 3, Kampar, 31900	+
 my home cafe	51826	44558	2	96	1	40, Persiaran Batu Karang, Kampar, 31900	+601116677053
 己子当归 Homey Eatery Restaurant	51820	47208	11	96	1	2292-2293, 2292-2293, Jalan Hala Timah 1, Kampar, 31900	+60124678197
 明珠肉骨茶	60575	34512	11	96	1	kuala dipang, Kampar, 31900	+60165516258
-明珠肉骨茶	60831	10305	11	96	0	kuala dipang, Kampar, 31900	+60165516258
+明珠肉骨茶	60831	10305	11	0	0	kuala dipang, Kampar, 31900	+60165516258
 福记瓦煲鸡饭	58094	56055	11	96	1	145 Jalan Idris, Kampar, 31900	
 金宝东海鱼翅酒家有限公司	58196	40712	95	96	1	36 Jalan Perdana, Kampar, 31900	+6054658890
 金宝豪记港式烧腊饭面	40385	53438	11	96	1	味之阁茶餐室， Jalan Angkasa, Kampar, 31900	+60165922366
@@ -208,7 +208,7 @@ Tunku Abdul Rahman University College	51296	43702	56	94	1	Jalan Kolej, Taman Ban
 Watsons	54232	46567	181	94	1	Lot S12 Ground Flor,Tin Villagemall Lot 312205 Jalan Batu Karang Off Jalan Batu Sinar 31900 Kampar Perak	+601300880847
 天天好料茶铺 Tian Tian Hao Tea Kopitiam	51569	46572	10	94	1	2312, Jln Kolej, Kampar, 31900	+60182941832
 新成记美食店	58345	59847	44	94	1	21 Jalan Idris, Kampar, 31900	
-金宝36档_23号	57639	60031	2	94	1	10 Jalan Perak, Kampar, 31900	+60165339833
+金宝36档_23号	57639	60031	2	94	0	10 Jalan Perak, Kampar, 31900	+60165339833
 霖β記大排檔 Restoran Lam Bee Kee	54903	53178	147	94	1	5951a Jalan Angkasa, Kampar, 31900	+601121526686
 霞姐茶餐室	54089	58755	242	94	1	21 Jalan Masjid, Kampar, 31900	+60169163762
 麦记茶餐厅 Mak Restaurant	51723	46060	2	94	1	1 Jalan Timah, Kampar, 31900	+60165212726
@@ -234,7 +234,7 @@ Victory Cafe	58202	56725	2	93	0	Kampar, 31900	+6054668626
 利丰茶餐室	50625	55332	242	93	1	no 852 jln industri tmn bdr baru 31900 kampar perek	
 富成酿豆腐茶餐室	55848	44427	177	93	1	11 Jalan Jaya 1, Kampar, 31900	+60173886223
 汉记海鲜饭店	52599	44602	2	93	1	No.26, Persiaran Batu Kajang, Taman Kolej Perdana, Kampar, 31900	+6054668599
-金宝36档_23号	47075	47679	2	93	1	10 Jalan Perak, Kampar, 31900	+60165339833
+金宝36档_23号	47075	47679	2	0	0	10 Jalan Perak, Kampar, 31900	+60165339833
 金龍茶餐室	51888	46793	28	93	1	2310 jalan kolej , taman bandar baru ,31900 kampar perak	+60106674299
 阿BOY Ah Boy Diner	54152	44795	399	93	1	21, Jalan Batu Karang, Off, Jalan Batu Sinar, Taman Bandar Baru, Kampar, 31900	
 阿安烧腊	51859	47448	28	93	1	2283, Jalan Hala Timah 1, Kampar, 31900	+601151542065
@@ -300,8 +300,8 @@ Restoran Hoong Wan Kopitiam	49265	49000	2	90	1	409, Jalan Perak 4, Kampar, 31900
 The Windmill Cafe	51979	47290	28	90	1	2288, Jalan Hala Timah 1, Kampar, 31900	
 The Windmill Cafe	58566	60024	28	90	0	2288, jalan hala timah 1, taman bandar barat, Kampar	
 Warung King	58356	59804	74	90	1	Jalan Baru, Kampar, 31900	
-Westlake Park	46745	44313	27	90	1	1 Jalan Iskandar, Kampar, 31900	
-Westlake Park	59016	60287	27	90	1	1 Jalan Iskandar, Kampar, 31900	
+Westlake Park	46745	44313	27	90	0	1 Jalan Iskandar, Kampar, 31900	
+Westlake Park	59016	60287	27	0	0	1 Jalan Iskandar, Kampar, 31900	
 Wonderful Pet Shop & Care	58402	54002	273	90	1	S17, Jalan Kuala Dipang, Kampar, 31900	+60165208831
 sOONLI MINI MARKET 順利迷你市場	37148	21918	13	90	1	no.199, Jalan Balau.taman bina jaya, Kampar, 31700	+60189494056
 一级棒美食坊	54152	44508	2	90	1	No.28, Jalan Batu Karang, Off, Jalan Batu Sinar, Kampar, 31900	+60189641368
@@ -336,17 +336,17 @@ Westlake Villas Condominium	44031	46619	6	89	0	Lot 311559, Jalan Batu Sinar, Kam
 Yakiniku Kampar	52144	44595	186	89	1	33, Persiaran Batu Karang, Kampar, 31900	+601157680612
 二师兄肉骨茶餐厅	52975	44648	242	89	1	Kampar	+60195061658
 仔記金瓜板麵	57765	60157	147	89	1	27, Medan Selera Sungai, Jalan Baru, Kampar, 31900	+60162418211
-双溪古月英华冷气酒家	30879	23784	16	89	1	538 Jalan Bunga Seri Pagi, Kampar, 31700	
-双溪古月英华冷气酒家	33462	25829	16	89	1	538 Jalan Bunga Seri Pagi, Kampar, 31700	
+双溪古月英华冷气酒家	30879	23784	16	89	0	538 Jalan Bunga Seri Pagi, Kampar, 31700	
+双溪古月英华冷气酒家	33462	25829	16	0	0	538 Jalan Bunga Seri Pagi, Kampar, 31700	
 清凉一夏 Cool Summer Drink	52559	46333	229	89	1	Jalan Hala Timah 3, Kampar, 31900	+6052414080
 APM KAmpar	60546	58124	72	88	1	22, Jalan Hospital, Kampar, 31900	+6054658818
 Appalams Curry House	52025	48326	60	88	0	1621, Jalan Batu Sinar, Kampar, 31900	+601110851621
 Batu Karang Kampar Perak	60347	28742	64	88	0	Kampar	
-Cafe RBC Bistro at Malim Nawar	31146	25400	28	88	1	Jalan Pasar Awam, Kampar, 31700	+60195712197
-Cafe RBC Bistro at Malim Nawar	35634	22896	28	88	1	Jalan Pasar Awam, Kampar, 31700	+60195712197
+Cafe RBC Bistro at Malim Nawar	31146	25400	28	88	0	Jalan Pasar Awam, Kampar, 31700	+60195712197
+Cafe RBC Bistro at Malim Nawar	35634	22896	28	0	0	Jalan Pasar Awam, Kampar, 31700	+60195712197
 Double Success Hardware Sdn Bhd	38752	48916	71	88	1	3-G,Pusat Perdagangan kampar barat, Jalan Kampar Barat 1, 31900	+60167454803
 Eroma Saloon	52383	48358	111	88	1	1630, Jalan Batu Sinar, Kampar, 31900	+60177267875
-Hashtag Hair salon	47951	47715	224	88	1	No.2271,Jalan Hala Timah 1,Taman Bandar Baru,31900 KAMPAR,perak	+60104642628
+Hashtag Hair salon	47951	47715	224	88	0	No.2271,Jalan Hala Timah 1,Taman Bandar Baru,31900 KAMPAR,perak	+60104642628
 L&V Auto Service Center	59932	44633	150	88	1	13G, Jalan Siswa 2, Kampar, 31900	+60165636076
 Lao Tong Restaurant	51575	46419	2	88	1	2351Jalan Hala Timur 2, Kampar, 31900	+601116362738
 Pasar Sabtu Malim Nawar	35521	22873	196	88	1	Kampar	
@@ -389,7 +389,7 @@ Dobi Express 24 Hours	55898	54361	100	86	1	1 Jalan Permai 1, Kampar, 31900	+6054
 E Century Unisex Hair Saloon	52900	52803	224	86	1	Kampar	+60165429191
 Kampar Bakery	54038	45111	68	86	1	Jalan Batu Karang, Kampar, 31900	+60165372032
 Kampung Malim Nawar	26186	35281	64	86	0	Kampung malim nawar, Kampar, 31700	
-Kampung Malim Nawar	34372	22878	64	86	0	Kampung malim nawar, Kampar, 31700	
+Kampung Malim Nawar	34372	22878	64	0	0	Kampung malim nawar, Kampar, 31700	
 Kg Batu Karang	60621	28985	64	86	0	Kampar	
 Masjid Al-Muttaqin	26208	33380	36	86	0	Kampar, 31700	
 Masjid As Syuhada Kampar	48196	59592	10	86	1	Taman Bandar Baru Kampar, 31900	+60195594449
@@ -404,7 +404,7 @@ Wang Wang Petlife Store	58760	60262	273	86	1	1, Jln Idris, Kampar, 31900	+601136
 Agrobank Kampar	56826	58954	178	85	0	46 Jalan Balai, Kampar, 31900	
 Champs Elysees, Bandar Agacia, 31910 Kampar, Perak	37751	50799	243	85	1	Champs Elysees, Lingkaran Agacia, Bandar Agacia, Kampar, 31910	
 Global Art Bandar Baru Kampar	53708	45545	535	85	1	18,GROUND FLOOR, Persiaran Batu Karang, Kampar, 31900	+60166986886
-Hashtag Hair salon	51723	47365	224	85	1	No.2271,Jalan Hala Timah 1,Taman Bandar Baru,31900 KAMPAR,perak	+60104642628
+Hashtag Hair salon	51723	47365	224	0	0	No.2271,Jalan Hala Timah 1,Taman Bandar Baru,31900 KAMPAR,perak	+60104642628
 J Cuts	30657	30010	224	85	1	Kampar, 31700	+60165678534
 Joey Beauty Studio	53509	47294	111	85	1	2218A, Jalan Timah, Kampar, 31900	+60165621664
 Kampar Golden Dragon Homestay	60040	55660	1	85	1	102, Jalan Naga Emas 9, Kampar, 31900	+60163248821
@@ -426,13 +426,13 @@ kampung baru jeram	53998	12120	127	85	1	Jalan Besar, Kampar, 31850
 成功烧腊鸡饭 Successful Chicken Rice	59920	1666	152	85	1	No. 301 Kg. Baru Jeram, Kampar, 31850	+60165361768
 珍城素食轩	56877	54686	184	85	1	No. 2, Lorong 1, Aston Settlement, Kampar, 31900	+60143092562
 菊姐家乡饭店	55631	52853	11	85	1	5954a Jalan Angkasa, Kampar, 31900	+60125630882
-FST Kampar	60029	59700	65	84	1	LOT. 554, 555 & 583, Jalan Baru, Taman Tasik Emas, Kampar, 31900	
+FST Kampar	60029	59700	65	84	0	LOT. 554, 555 & 583, Jalan Baru, Taman Tasik Emas, Kampar, 31900	
 Farmer Fresh & Frozen Meat Kampar 金寶豬肉便利店	57497	56996	31	84	1	65 Jalan Ampang, Kampar, 31900	+601111983999
 Hoong Kee 鸿记 -金宝36 Stall	58919	59883	74	84	1	No.16 Jalan Baru, Taman Tasik Emas, 31900 Kampar, Negeri Perak.	+60143430183
 Kampar Boutique Hotel	57742	59927	1	84	1	LOT553, Jalan Baru, Kampar, 31900	+6054670000
 Kampar Frozen 金宝冷藏	58032	57269	32	84	1	41 Jalan Ampang, Kampar, 31900	+601176015603
 Kampar Homestay - Taman Bandar Baru Selatan 金宝状皇苑度假屋	53162	56276	1	84	0	85 Jalan Selatan, Kampar, 31900	
-Kampar Homestay - Taman Bandar Baru Selatan 金宝状皇苑度假屋	51547	52084	1	84	0	85 Jalan Selatan, Kampar, 31900	
+Kampar Homestay - Taman Bandar Baru Selatan 金宝状皇苑度假屋	51547	52084	1	0	0	85 Jalan Selatan, Kampar, 31900	
 Kg Baru Malim Nawar Kampar,Perak	34048	26850	64	84	0	Malim Nawar, Kampar, 31700	
 Kg. Malim Nawar, Perak	26089	36074	64	84	0	Kampar	
 Kuala dipang	61030	34526	2	84	0	Jalan Kuala Dipang, Kampar, 31900	
@@ -450,7 +450,7 @@ Wah Seng Workshop	46244	50475	343	84	1	Jalan Perindustrian 3, Kampar, 31900	+601
 家香味	52377	44598	44	84	1	Kampar	+60165683938
 Cardpybara Board Game Cafe @ Kampar | 金宝 卡牌巴拉桌游咖啡厅	54152	45156	28	83	1	12A, Jalan Batu Karang, Kampar, 31900	+601111128641
 HS Hotel Siswa near UTAR	60392	42714	1	83	0	2, Jalan Siswa, Kampar, 31900	+6054668122
-Hume Cement Plant, Kota Baru Gopeng	11332	1660	236	83	1	Lot 300254, Jalan Gopeng Kota Bharu, Kampar, 31610	+6053583888
+Hume Cement Plant, Kota Baru Gopeng	11332	1660	236	83	0	Lot 300254, Jalan Gopeng Kota Bharu, Kampar, 31610	+6053583888
 Kampung Baru Jeram, Kampar, Perak.	60239	1776	64	83	0	Kampar	
 Klinik Bergerak 1 Malaysia	53629	46829	34	83	1	Klinik Kesihatan Kampar, Jalan Degong, Kampar, 31900	+6054667011
 Klinik Rowland	58970	57855	34	83	1	98, 1, Kampar, 31900	+6054662135
@@ -643,7 +643,7 @@ ARK Design & Printing	51643	48146	222	76	1	1606A, Jalan Batu Sinar, Kampar, 3190
 Bata	56837	52459	289	76	1	LOT G-06 TESCO KAMPAR , NO 1 JALAN KAMPAR PERDANA , 31900 KAMPAR , PERAK.	+6054667216
 Chan Kee Chicken Rice 陳記家香雞飯	52104	47819	2	76	1	2249G, Jalan Batu Sinar, Kampar, 31900	+60167915341
 Chef Tako	50221	46980	2	76	1	Jalan Batu Hijau, Kampar, 31900	+601126598202
-Coway Malim Nawar	51888	12396	12	76	1	26a Jalan Malim Nawar, Kampar, 31700	+60176794218
+Coway Malim Nawar	51888	12396	12	76	0	26a Jalan Malim Nawar, Kampar, 31700	+60176794218
 Dewan Azman Mahalan	61576	13090	72	76	0	Kuala Dipang, Kampar	
 Gemass Gemas Kampar	58265	58941	53	76	1	53 Jalan Idris, Kampar, 31900	+60105408117
 Graha Pratama Fish	57355	56481	481	76	1	Jl. Syech Jafar Desa Koto Masjid Kec. XIII Koto Kampar, 28453	+628127530830
@@ -739,7 +739,7 @@ Yatie’s Food Stall	51416	47231	10	72	1	2301, Jalan Hala Timah 1, Kampar, 31900
 kg Batu Satu,Malim Nawar	54613	12166	64	72	0	Kampar	
 金宝永和长生寿板店/wing woh chinese funeral	57657	56872	11	72	1	64 Jalan Ampang, Kampar, 31900	+60124285563
 金宝芳与明糕点之家	54585	54395	74	72	0	Jalan Pasar, Kampar, 31900	
-金宝芳与明糕点之家	56900	58500	74	72	0	Jalan Pasar, Kampar, 31900	
+金宝芳与明糕点之家	56900	58500	74	0	0	Jalan Pasar, Kampar, 31900	
 Bandar Agacia	56707	52899	64	71	0	32 1ST Avenue, Kampar, 31900	
 Bandar Baru Selatan	50659	54172	64	71	0	Kampar	
 Chee Kee Restaurant (SEAFOOD)	30549	30251	95	71	1	Lot 16,17 main road, Kampar, 31700	+60125887038
@@ -826,7 +826,7 @@ Urban Republic	47302	47560	53	67	0	54 Jalan Batu Sinar, Kampar, 31900	+605467096
 双溪古月莲花三太子庙	31129	25402	80	67	0	LOT 301200 Tokong cina MALIM NAWAR, Kampar, 31700	+60103674934
 Ayam Suria	60944	63161	311	66	0	Jalan Batu Berangkai, Kampar, 31900	+6054672778
 Bread First House	53304	44717	68	66	0	No 31, Persiaran Batu Karang, Kampar, 31900	+60149073826
-Coway Malim Nawar	31897	42550	12	66	0	26a Jalan Malim Nawar, Kampar, 31700	+60176794218
+Coway Malim Nawar	31897	42550	12	0	0	26a Jalan Malim Nawar, Kampar, 31700	+60176794218
 GS Bakery	55876	54849	23	66	0	62, Jalan Terminal 1/C, Kampar, 31900	+6054658486
 Hong City Car Accessories & Air Cond	49032	48360	87	66	0	339 Jalan Perak 11, Kampar, 31900	+60108020702
 Kampar House	46580	46108	80	66	0	1505, Jln Seksyen 1/5, Kampar, 31900	+601163060818
@@ -852,7 +852,7 @@ Uni Culture Printing	51854	45995	222	65	0	Ground Floor, No 2379, Jalan Hala Tima
 X-Shark Swimming Academy-Kampar	53128	47483	287	65	0	2222 Jalan Batu Karang, Kampar, 31900	+60175351320
 Alex and Jenny Enterprise	55625	54892	2	64	0	67, Jln Terminal Kampar 1/C, 31900	+60105636613
 Bawira Enterprise	54499	61042	355	64	0	3 Jalan 13, Kampar, 31900	+60166686088
-Coway Malim Nawar	26174	34624	12	64	0	26a Jalan Malim Nawar, Kampar, 31700	+60176794218
+Coway Malim Nawar	26174	34624	12	0	0	26a Jalan Malim Nawar, Kampar, 31700	+60176794218
 Coway Malim Nawar	59204	40553	13	64	0	10 Jalan Perak, Kampar, 31900	+60177563696
 Gold Label Bistro Cafe	53611	47452	28	64	0	No.2221, Jalan Lengkok Timah 1,Taman Bandar Baru, Kampar, 31900	+60165214443
 Homestay Bandar Baru Kampar	49703	47262	1	64	0	2527 Jalan Batu Hijau 2, Kampar, 31900	+60164733516
@@ -876,7 +876,7 @@ JnJ Onexox	58328	59654	53	63	0	31 Jalan Idris, Kampar, 31900	+60165553170
 Maximum Cyber Cafe at East Lake, Kampar	58191	39888	129	63	0	87 Jalan Perdana 3, Kampar, 31900	+6054651000
 Nombor Plate Malaysia	60342	9649	150	63	0	No 2914 Kg Tersusun Paya Basung, Kampar, 31700	+60125163493
 Pasar kampar	45573	47964	13	63	0	Kampar	
-SR Kampar Homestay	57958	60616	1	63	0	16 Jalan 2, Kampar, 31900	+60165410351
+SR Kampar Homestay	57958	60616	1	0	0	16 Jalan 2, Kampar, 31900	+60165410351
 Sun Fine Art Academy	58043	49339	225	63	1	8A, Laluan Batu Sinar 1, Kampar Sentral, 31900	+60143380601
 UTAR Askar Wataniah Army Reserve Unit - Kampar Campus	50881	39544	56	63	0	Jalan Universiti, Bandar Barat, Kampar, 31900	
 UTAR Kampar Campus Aikido Club	46671	38096	317	63	0	UTAR, Jalan Universiti, Kampar, 31900	+60174308299
@@ -894,7 +894,7 @@ Printing Tshirt Murah Kampar	48958	50328	222	62	0	548, Jalan Perak 16, Kampar, 3
 Tamil Methodist Church	59010	58126	145	62	0	Wisma Tamil Methodist Kampar/Gopeng 82/86, Jalan Gopeng, Perak, 31900	+6054662449
 Tanah Perkuburan Islam Kampar Baru	59261	44469	307	62	0	Jalan Siswa 2, Kampar, 31900	
 UTAR Chemical Engineering - Process	51034	38464	56	62	0	Department of Chemical Engineering, Faculty of Engineering and Green Technology (FEGT), Universiti Tunku Abdul Rahman (Perak Campus), Jalan Universiti, Bandar Barat, Kampar 31900, Perak, Malaysia.	
-UTAR Chemical Engineering - Process	56558	53950	56	62	0	Department of Chemical Engineering, Faculty of Engineering and Green Technology (FEGT), Universiti Tunku Abdul Rahman (Perak Campus), Jalan Universiti, Bandar Barat, Kampar 31900, Perak, Malaysia.	
+UTAR Chemical Engineering - Process	56558	53950	56	0	0	Department of Chemical Engineering, Faculty of Engineering and Green Technology (FEGT), Universiti Tunku Abdul Rahman (Perak Campus), Jalan Universiti, Bandar Barat, Kampar 31900, Perak, Malaysia.	
 三清觀神料专卖店 San Qin Guan	56997	58587	45	62	0	No.G13 Jalan Pasar,31900 Kampar Perak	+601136561628
 珍城素食轩 Zhen Cheng Vegetarian Restaurant	46990	47844	184	62	0	12 Jalan Perak, Kampar, 31900	+60143092562
 美食之家 Lok Lok	54124	45431	74	62	0	2312, JALAN KOLEJ, Kampar	+60165182923
@@ -928,7 +928,7 @@ Pusat Pakaian Abdul Ghani	58214	57150	239	60	0	128, Jln Idris, Kampar, 31900	+60
 Ricebowl 职南针	53327	48074	242	60	0	Wisma Fuma, 87 Jalan Putra Berlian 2, Kampar, 31900	
 Rumah mayat Hospital Kampar	50295	58676	275	60	0	Kampar	
 TF1 Malaysia	57668	56847	13	60	0	65 Jalan Ampang, Kampar, 31900	+601111683999
-TF1 Malaysia	59568	52794	13	60	0	65 Jalan Ampang, Kampar, 31900	+601111683999
+TF1 Malaysia	59568	52794	13	0	0	65 Jalan Ampang, Kampar, 31900	+601111683999
 Twenty One Juice	58743	56556	6	60	0	87 Regat Sri Cempaka, Ipoh, 31400	+60196666687
 pejabat kebajikan masyarakat daerah kampar	53550	47384	133	60	1	Kampar	+6054653133
 金寶複印中心	56729	58889	45	60	0	47 Jalan Balai, Kampar, 31900	+60165131219

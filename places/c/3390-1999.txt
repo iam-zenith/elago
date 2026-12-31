@@ -6,7 +6,7 @@ Shell	495	34345	41	99	0	Km 9 Jalan Apas, Tawau, 91000	+6089911878
 PUSPAKOM Tawau	5893	34539	307	98	1	batu 5, Tawau	
 Restaurant Linda Delight	44743	27601	11	98	0	10, Lorong Bandar Sri Indah 1, Tawau, 91000	+60168232136
 Vision Secondary School	46250	17403	50	98	0	10, Jalan Apas, Tawau, 91000	+6089759277
-斗湖普门观音庙	17430	49623	90	98	1	LOT39,JALAN TINAGAT,OFF JALAN APAS., Tawau, 91000	+601116003907
+斗湖普门观音庙	17430	49623	90	0	0	LOT39,JALAN TINAGAT,OFF JALAN APAS., Tawau, 91000	+601116003907
 Sekolah Rendah Visi	45022	27164	52	97	0	tb13738, lot 235, tingkat 1, blok C3, bandar sri indah, jalan apas batu 10, AH150, Tawau, 91000	+6089756811
 Terminal Bas Express Bt.10 Bsi	43537	28453	388	97	1	Bandar Sri Indah, Tawau	+60108148419
 Tinagat Beach	28842	58897	22	97	0	Jalan Kampung Batu Payung, 91000	+601112060152
@@ -36,7 +36,7 @@ Addeen Playschool	3049	34899	50	89	0	TB 13133, Bandar Sri Indah, Fasa 1, Lorong 
 BT 5 Kopitiam	2263	34713	28	89	1	BATU 5, Jln Apas Membulua, Tawau, 91000	+60108829711
 Kg Ranggu Tawau...	21970	22518	64	89	0	Ranggu, Tawau	+60198814697
 Kg Ranggu Tawau...	18795	23638	64	88	0	Ranggu, Tawau	+60198814697
-Sekolah Rendah Agama Kinabutan	2753	35325	40	88	1	SRA Kinabutan , Peti Surat 1540, Tawau, 91000	
+Sekolah Rendah Agama Kinabutan	2753	35325	40	0	0	SRA Kinabutan , Peti Surat 1540, Tawau, 91000	
 Tadika Little Caliphs Bandar Sri Indah Tawau	14632	25671	106	88	1	Tawau	+601129916883
 Bird's Nest Seafood	45044	26612	2	87	0	No 9198,new hua dat light industrial estate ,batu, 3, Jalan Apas, Tawau, 91000	+60143286794
 Cafe Ibu, Kampung Ranggu	27221	12664	28	87	0	Kg Ranggu, Batu 9, Tawau, 91000	
@@ -46,7 +46,7 @@ Kopiewai.Kopi	27244	12515	10	87	0	Cafe Ibu, Kg Ranggu, Batu 9, Tawau, 91000	+601
 OUM Tawau	43776	26732	56	87	1	Tawau	+6089751300
 BSI Residents Sports and Recreational Park	46358	22590	42	86	0	Jln Sri Indah, Tawau, 91000	
 Bukit Panchang Tinagat Tawau	21754	38352	64	86	0	Batu 6, Tawau, 91000	
-TONO CYCLE	45420	30778	972	86	1	GF 10246, lot 71/72, Taman Megah Jaya Batu 3½, Jalan Apas, 91000, Tawau	+60136059279
+TONO CYCLE	45420	30778	972	0	0	GF 10246, lot 71/72, Taman Megah Jaya Batu 3½, Jalan Apas, 91000, Tawau	+60136059279
 Castrol Auto Service Workshop - Popular Auto Service	7014	35074	6	85	0	TB 16085, Lot 13, Mile 3, Leeka Light Industrial Centre, Tawau, 91000	+60104086353
 Masjid Nurul Falah Kg Membalua	48531	41531	98	84	0	Batu 11, Tawau, 91000	
 Masjid Sri Ranggu	26976	6087	36	84	0	Jalan Mariano, Tawau, 91000	
@@ -66,7 +66,7 @@ SawiThai	45124	30568	2	80	1	Phase 4B Mile, TB 19580, Lot 210 Bandar Sri Indah, 1
 Batu 6 Jalan Apas Tawau	7754	39409	64	78	0	Tawau	
 Klinik Kesihatan Ibu Dan Anak Batu 5	2412	35454	34	78	1	Jalan Apas, Tawau, 91000	
 Pakopi 1969 Bandar Sri Indah (BSI) Tawau	45329	30728	28	78	1	LORONG BS1 4B 1/1, LOT 19583, GROUND FLOOR BANDAR SRI INDAH, Tawau, 91000	+60124868132
-Bandar Sri Indah Residences	46125	15308	64	77	0	Lrg. Sri Indah 3, Bandar Sri Indah, Mile 10, Jln. Apas, Tawau	
+Bandar Sri Indah Residences	46125	15308	64	0	0	Lrg. Sri Indah 3, Bandar Sri Indah, Mile 10, Jln. Apas, Tawau	
 Batu 6 Jalan Apas Tawau	10991	35682	64	77	0	Tawau	
 Batu 6 Jalan Apas Tawau	7702	42309	64	77	0	Tawau	
 City Fresh Mart	3720	34470	13	77	0	TB 3 - TB 8, Pusat Komersial Kinabutan Jaya, Batu 6, Jalan Apas, Tawau, 91000	
@@ -99,8 +99,8 @@ Oppa My Pet shop/ Oppa Cathouse	45061	27638	273	72	1	lot 249 block B2, Bandar sr
 Sk. Batu Payung	5671	24918	50	72	1	Tawau	
 TAWAU Vending Machines	45078	27288	575	72	1	TB 13833 LOT 231 Bandar sri indah, Tawau, 91000	+60126262912
 Taman Sri Apas	21657	24306	64	72	0	Tawau, 91000	+60128333669
-U U Bay Garden 优悠农家乐园	13300	46880	42	72	1	C15  Jalan Tinagat, Batu Payung, Tawau, 91000	+60146515896
-Moo Chuu Malaysia	18238	4928	289	71	0	3 Jalan Apas, Tawau, 91000	+60164411577
+U U Bay Garden 优悠农家乐园	13300	46880	42	0	0	C15  Jalan Tinagat, Batu Payung, Tawau, 91000	+60146515896
+Moo Chuu Malaysia	18238	4928	289	0	0	3 Jalan Apas, Tawau, 91000	+60164411577
 Nusa Inpira Bsi	45909	26925	71	71	0	Mile 10 BSI, Tawau, 91000	
 Surau Al Ikhlas Residensi Prima Ranggu	46131	5728	90	71	1	Jalan Residensi Ranggu, Tawau	
 Yago Barbershop	45101	26756	110	71	0	91000, Lor Bandar Sri Indah 1, 91000 Tawau	

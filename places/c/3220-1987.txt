@@ -20,7 +20,7 @@ Klinik Ummu Ain	55489	33592	34	97	1	2259k, Bangunan Sedc, Pasar Manir, Kuala Ter
 Kolej Universiti Darul Quran Islamiyyah	28928	55576	56	97	1	Belara, 21200	+6096154624
 Masjid Batu Hampar	18192	59701	36	97	1	Jalan Kuala Telemong, Kuala Terengganu	+60192495849
 Masjid Kampung Padang Machang	43315	55064	36	97	1	4368, Manir, 21200	+60195161413
-Mee Royale	60404	58066	16	97	1	Kampung Pengadang Baru, Jalan Kepong, Tok Jamal, 20050	+60168021157
+Mee Royale	60404	58066	16	97	0	Kampung Pengadang Baru, Jalan Kepong, Tok Jamal, 20050	+60168021157
 OYO 89822 Hotel As Salam	62691	5969	1	97	0	No. 9006-K, Tingkat 1, Pekan, Jalan Kelantan, Kuala Nerus, 21200	+60350378296
 OptoPro Optometry	55751	31536	327	97	1	Sebelah pejabat pos manir, Jalan Kota Bharu, 21200	+601110929241
 PKG Tok Jiring	57645	200	287	97	1	D/A SK Tok Jiring, Kuala Nerus, 21060	+6096670344
@@ -63,7 +63,7 @@ Klinik Kesihatan Padang Air	47206	708	459	93	1	Kuala Terengganu
 Mad Tayar Auto Servis	56444	31668	417	93	1	Depan Pejabat Pos Manir, 20050	+60199534340
 Masjid Jamek Banggol Peradong	31027	21130	36	93	1	Belara, 21200	
 Masjid al-Muhtadin, Kampung Peradong	29064	62172	36	93	1	Jalan Kuala Berang, Belara, 21210	+60162615513
-Petron Padang Macang	46330	55709	124	93	1	Lot 5839 Kampung Padang Macang, Manir, 21200	+6096153101
+Petron Padang Macang	46330	55709	124	93	0	Lot 5839 Kampung Padang Macang, Manir, 21200	+6096153101
 Quno gym	50232	2050	49	93	1	tingkat atas 7 eleven padang air, Manir, 21060	+60139556770
 Sekolah Kebangsaan Kampung Tengah	52485	12396	50	93	1	T141, Kampung Petai Bubus, Manir, 21200	+6096152737
 Sekolah Kebangsaan Telok Pasu	61900	23470	50	93	1	Pejabat Pos Manir, Kuala, 21200	+6096151098
@@ -79,7 +79,7 @@ Masjid Kampung Tualang, Manir	45585	38195	90	92	1	Masjid tualang, Manir, 21200
 Nasi Arab Taiba	55250	4242	2	92	1	No 129, Kuala Nerus, 21060	+601161335195
 OLIVE HOUSE Kuala Terengganu	28922	55246	188	92	1	Jalan Pulau Bahagia, Lot 74435, Kampong Peradong, Manir, Belara, 21200	+60139221134
 Pasar Batu Enam	62559	5259	252	92	0	Pekan Batu 6, Kuala Nerus, 21060	+8801738176513
-Petron Padang Macang	50409	55620	124	92	1	Lot 5839 Kampung Padang Macang, Manir, 21200	+6096153101
+Petron Padang Macang	50409	55620	124	0	0	Lot 5839 Kampung Padang Macang, Manir, 21200	+6096153101
 Pizza Medira	54272	10685	47	92	1	7712-B, Jln Jeram, Manir, 21200	+60199704359
 Pok Shariff Homestay	55813	31190	70	92	1	No 79.Jln Muhibbah 6 Tanah Lot, Manir, 21200	+601137581365
 Pusat Perkhidmatan Tayar Bakti	61047	10672	104	92	1	Lot 3182, Jalan Kelantan, Manir, 21200	+60107879007
@@ -99,8 +99,8 @@ KG. Banggol Binjai, Tepoh, Kuala Terengganu	32466	5966	64	91	0	Kuala Nerus
 Kampung Wakaf Gomok	29627	2155	77	91	1	Pt 24680 Kg Wakaf Gomok Tepoh, Kuala Nerus, 21060	+60199058934
 Kedai Gunting Adimiz Tok Jiring	55609	4304	110	91	1	Jalan Tok Jiring, Kuala Nerus, 21060	
 Kg. Jeram Kuala Nerus	36061	11750	64	91	0	Manir	
-LNS Global Sdn Bhd	30145	54940	227	91	1	LOT 9529 KAMPUNG KUBANG BUJUK, MANIR, Serada, 21200	+60199559773
-LNS Global Sdn Bhd	44094	52871	227	91	1	LOT 9529 KAMPUNG KUBANG BUJUK, MANIR, Serada, 21200	+60199559773
+LNS Global Sdn Bhd	30145	54940	227	91	0	LOT 9529 KAMPUNG KUBANG BUJUK, MANIR, Serada, 21200	+60199559773
+LNS Global Sdn Bhd	44094	52871	227	0	0	LOT 9529 KAMPUNG KUBANG BUJUK, MANIR, Serada, 21200	+60199559773
 Masjid KG Tualang	47456	36062	36	91	1	Kg Tualang Manir	
 Masjid Kampung Banggol Binjai	32881	5772	36	91	1	Jalan Kota Bharu-Kuala Terengganu, Kuala Nerus, 21060	
 Mat Leh Ikan Segar Paloh	65143	33087	852	91	1	1108 Jalan Kelantan, Paloh, Paluh, 20050	
@@ -119,7 +119,7 @@ Klinik Desa Tualang	45875	38234	188	90	1	Jalan Durian Mas Kuala Terengganu, Mani
 Klinik Pergigian Cendana - Gigi Palsu, Crown & Bridges	53566	29126	35	90	0	13880 Kampung Padang Sekati, Manir, 21200	+601154135112
 MPC Kuala Terengganu	52736	18409	133	90	1	Manir	+6096301833
 Macang jaya resources	45124	56094	86	90	1	868 kampung padang macang, Manir, 21200	+60179703364
-Maecon D'river Resort	53879	61600	0	90	1	Lot 2850, Kampung Beladau Selat, Serada, 20050	+60143458661
+Maecon D'river Resort	53879	61600	0	0	0	Lot 2850, Kampung Beladau Selat, Serada, 20050	+60143458661
 Masjid Al-Mustaqim	6251	2592	36	90	1	Kuala Nerus, 21060	+60199939251
 Masjid Ibadurrahman	63289	40067	36	90	1	Jalan Masjid Badman D-454, Paluh, 20050	
 Masjid Kg Padang Air	50352	6203	36	90	1	Kuala Nerus, 21060	
@@ -140,7 +140,7 @@ Masjid Kampung Tanjung Sabtu	42871	9438	36	89	1	lot 5946, Manir, 21200
 Masjid Kg. Tanjung Sabtu	42826	9630	36	89	1	Jalan Lubuk Aji, Manir	
 Nasi Ayam Batu 6	63092	5387	16	89	0	Kuala Nerus, 21200	+60199697766
 Talha Jati Rendang Jaya	63430	2845	86	89	1	Lot 16608, Kampung banggol air lileh intan zaharah, Jalan Tengku Ampuan Bariah, Kuala Nerus, 21300	+60192099122
-Tepi shell paloh	55842	21209	24	89	1	2, Paluh, 21200	
+Tepi shell paloh	55842	21209	24	0	0	2, Paluh, 21200	
 Warung Rizqi Roti Canai Dapur Arang	49476	35046	2	89	1	Manir, 21200	+601116912004
 Amwal Jaya Enterprise	55427	4279	222	88	1	Kuala Nerus, 21060	+60132028357
 Etech Tyre and Service Center	57975	16409	150	88	1	Manir, 21200	+60189027000
@@ -178,7 +178,7 @@ Klinik Desa Beladau Kolam	52639	54278	159	85	1	21070 Kuala Terengganu, Terenggan
 Pejabat Pos Manir	55944	31826	82	85	0	Manir, 21200	+6096152992
 Quantum Auto Pakar Cermin Kereta	58379	15721	61	85	1	Jalan Kota Bharu - Kuala Terengganu, Manir, 21200	+60126785675
 Semaian Cikgu Tok Jiring	56075	3317	298	85	1	Jalan Tok Jiring, Kuala Nerus, 21300	+60126006957
-Zawiyah Yusufiyyah(ZAYTUN)	43554	4166	90	85	1	Jalan Tanjung Sabtu, Kuala Terengganu, 21200	+60177215019
+Zawiyah Yusufiyyah(ZAYTUN)	43554	4166	90	85	0	Jalan Tanjung Sabtu, Kuala Terengganu, 21200	+60177215019
 taman hamparan permai	25343	63284	64	85	0	Kampung Batu Hampar, Kuala Terengganu	
 Ak Smarttec Servise	28694	28416	150	84	0	Lot 7702-B,KG BUKIT GUNTUNG,BANGGOL PERADONG,MANIR 21200 KUALA TERENGGANU, Belara	
 Ayam Pusing Pening Musing	55944	33238	152	84	0	Berhadapan Pasar Manir, 21000	+60139449643
@@ -213,7 +213,7 @@ Old Yaman Restaurant	55825	34320	2	83	1	Manir, 21070	+601128983198
 Petronas	58385	4093	41	83	0	Kuala Nerus, 21060	+6096230432
 Sekolah Kebangsaan Kepong	58783	58315	40	83	1	Jalan Kepong, Serada, 20050	+6096227689
 Warung Che Wan	48839	1414	16	83	1	Kampung Jeram Hilir, 21060	+60179585378
-Zawiyah Yusufiyyah - Zaytun	32158	20710	6	83	0	Jalan Tanjung Sabtu, Kuala Terengganu, 21200	+60177215019
+Zawiyah Yusufiyyah - Zaytun	32158	20710	6	0	0	Jalan Tanjung Sabtu, Kuala Terengganu, 21200	+60177215019
 Agro Resort Setiu	50807	11207	1	82	1	Manir	
 Eco-Shop	58800	15161	13	82	0	Lot 8323, Manir, 21200	+6072830123
 Kampung Gemuroh	6462	2840	127	82	1	Kuala Nerus	+60199927364
@@ -226,7 +226,7 @@ AZ 007 Technology	63965	5176	144	81	1	623-A, Jalan Tengku Mizan, Kuala Nerus, 21
 Bengkel Kereta Aqeef Garage	40868	59363	150	81	1	Lot 1481D, Kuala Terengganu, 21200	+60148211108
 Bengkel Kereta Kuala Terengganu - Tie Jie Garage	52331	18924	150	81	1	Manir	+60189046934
 Bulatan Kg. Batu Enam	63322	5079	35	81	0	6 Jalan Kampung Daik, Kuala Terengganu, 20100	
-Butik Imanishijab - Manir	53788	37329	239	81	1	11357 H, Kg Banggol, Manir, 21200	+60198598797
+Butik Imanishijab - Manir	53788	37329	239	81	0	11357 H, Kg Banggol, Manir, 21200	+60198598797
 Kedai ABC Farah	34878	62184	28	81	1	34, T9, Kuala Terengganu, 21070	+601116536326
 Kedai Makan Juedin	56388	1981	28	81	1	Lot 10229, Kg Tok Jiring, Kuala Nerus, 21060	+60166816451
 Kedai Manir Hardware	54397	29633	71	81	0	Jalan Kota Bharu, Manir, 21200	
@@ -238,7 +238,7 @@ Samsul racha tomyam ala thai	57804	4228	2	81	1	Kuala Nerus, 21060	+601121195250
 Sekolah Kebangsaan Kebor Ayer	43172	26541	261	81	1	Kampung Kebor Ayer, W/Pos Manir, Kuala, 21200	+6096156680
 Sham Auto Tinted and Accessories	56985	51969	415	81	1	Manir, 21070	+601119291880
 kampung kota manir	48002	38737	64	81	0	10866 - D, Jalan Padang Bola, Manir, 21200	+6096151508
-Butik Imanishijab - Manir	56257	35082	239	80	1	11357 H, Kg Banggol, Manir, 21200	+60198598797
+Butik Imanishijab - Manir	56257	35082	239	0	0	11357 H, Kg Banggol, Manir, 21200	+60198598797
 Giant Kuala Terengganu	37069	31359	13	80	1	Kuala Terengganu, Paluh	
 Homestay Amida Terengganu	63385	57971	1	80	1	Serada, 20500	+60199315123
 KG. Sungai Rengas	57696	52149	64	80	0	Rengas	
@@ -365,7 +365,7 @@ Keropok Lekor Damai	59426	13606	2	74	1	1, Jalan Kota Bharu, Manir, 21200	+601390
 Kg Kubang Jela	53771	22056	64	74	0	Manir	
 Kg Paya Lima Amas	64506	7620	64	74	0	Kuala Nerus	
 Kuala bekah	65468	39857	80	74	1	jalan pulau musang, Paluh	+60199813956
-Limbungan Sejati	63891	10690	150	74	1	Jalan Pengkalan Arang, Manir, 21200	+6096664711
+Limbungan Sejati	63891	10690	150	0	0	Jalan Pengkalan Arang, Manir, 21200	+6096664711
 PG Aircond Services	59693	12215	150	74	0	2929B Buloh Gading, Manir, 21200	
 Pejabat Hutan Daerah Terengganu Utara	61610	8292	133	74	1	Batu 6, Jalan Kuala Terengganu, Terengganu, Manir, 21200	+6096667473
 Pertubuhan Peladang Kawasan Manir/Belara	54118	29163	133	74	1	Km10, Manir, 21200	+6096151389
@@ -387,7 +387,7 @@ Surau Al-Mukhlisin Banggol Donas	47746	19605	145	73	1	Manir, 21200
 Banggol Tuan Muda	56195	16876	80	72	1	Jalan Kota Bharu, Manir, 21200	+60126785675
 JR Design	43082	10503	87	72	1	Lot 8119, Manir, 21200	+601151119423
 Kampung Kuala Bekah	64659	40971	64	72	0	Jalan Pulau Musang, Paluh, 20050	
-Kedai Emas SeriWali	58549	4380	6	72	0	Lot 28550, Jalan Gong Badak, Kawasan Perindustrian Gong Badak, Kuala Nerus, 21300	+60178989342
+Kedai Emas SeriWali	58549	4380	6	0	0	Lot 28550, Jalan Gong Badak, Kawasan Perindustrian Gong Badak, Kuala Nerus, 21300	+60178989342
 Kedai Menjual Barangan Plastik	60381	11915	360	72	0	Jln Buluh Gading - Kg Perdung, Manir, 21200	+60139225225
 Madrasah Darul Taqwa - Batu Enam	63635	6387	52	72	0	Cabang Tiga	
 Nippon Paint Malaysia	53452	32263	135	72	0	11860B Jalan Kebor Air, Manir, 21000	+6096152070
@@ -474,11 +474,11 @@ SK Kesom	15689	51198	40	62	0	Jln.sek keb.Kesom, Kuala Terengganu, 21200	+6096152
 Seri Manir Ent.	49834	55289	450	62	0	857 kampung padang macang , manir, 21200	+6096154780
 Syarikat Mohd Abdullah	57668	17455	360	62	0	Jalan Taman Sri Manir, 21200	+6096153402
 Umrah Consultant FIKRI	63624	4996	8	62	0	Lot Pt11874-B,Tingkat Satu,Kg Batu 6,Jalan Sultan Mizan 21200 Kuala Terengganu, Kuala Nerus	+60174778213
-Warong 3A char kuew teow "ngosek" papa sado	50147	2339	6	62	0	Warong 3 amah char kuew teow ngosek hadapan 7 eleven taman desa solehah kg padang air Kuala Terengganu, Kuala Nerus	+60139556770
+Warong 3A char kuew teow "ngosek" papa sado	50147	2339	6	0	0	Warong 3 amah char kuew teow ngosek hadapan 7 eleven taman desa solehah kg padang air Kuala Terengganu, Kuala Nerus	+60139556770
 Warung Az	60404	57939	16	62	0	T101, Serada, 21070	+60199345980
 Kolam Ngail Udang Galoh Telok Pasu	63248	23481	334	61	0	133, KAMPUNG TELUK PASU, Manir, 21200	+60109167384
 Masjid Pulau Rusa	62229	31622	36	61	0	Jalan Kampung Pulau Rusa Hulu, Paluh, 20050	
-Onexox Terengganu Centre	62458	37830	156	61	0	D-520 KAMPUNG KUALA BEKAH, Paluh, 20050	+60105780662
+Onexox Terengganu Centre	62458	37830	156	0	0	D-520 KAMPUNG KUALA BEKAH, Paluh, 20050	+60105780662
 Pakmat Western Terengganu	55187	11430	2	61	0	Kedai Runcit Noradziah Bt Yatim, 8585, Manir, 21200	+601136501041
 Petron KG Padang Machg	56803	33528	41	61	0	Manir	
 Terengganu Animal Clinic	63186	20630	282	61	0	Lot 14242, Jalan Pulau Bahagia, Kampung Teluk Menara, Manir, 21200	+60102390302
@@ -509,17 +509,17 @@ Az Cool Tinted	57514	32097	87	57	0	8188b, Jalan Sekolah, Paluh, 21200	+601129841
 Bengkel Perabot Pok Awang	33234	30517	241	57	0	LOT 70668, Kuala Terengganu, 21200	+60148148595
 Ganuci Jaya Enterprise	60200	58423	316	57	0	239-B, KG BELADAU KEPONG, Serada, 20050	+60108294657
 Pondok Remaja Inabah 2 Terengganu	53970	29002	146	57	0	Kg Sungai Ikan, Jalan kelantan, Manir	+60179352158
-Pusat Tuisyen Citra Warisan, Manir, Kuala Terengganu	43093	46536	287	57	0	Lot 6886D, Kampung Durian Mas, \n, Manir, 21200	+60132332684
+Pusat Tuisyen Citra Warisan, Manir, Kuala Terengganu	43093	46536	287	0	0	Lot 6886D, Kampung Durian Mas, \n, Manir, 21200	+60132332684
 Saripdol Cats Pet Shop	52366	51673	273	57	0	Dar el warda,Lot 1266 Kg Padang Tengir ,Manir, 21200	+60179183686
 Desa Murni Batik HQ	61991	30508	239	56	0	LOT 1089, Jalan Kelantan, Paluh, 20050	+6096220366
 Dhialova Cat Hotel And Spa	64159	56524	6	56	0	1225 taman desa sepakat , kepong kuala terengganu, Manir	+60139907289
-Homestay Iman Kuala Terengganu	60029	4430	1	56	0	855E Kampung Tok Adis, Bukit Besar, 20400	+60167761399
+Homestay Iman Kuala Terengganu	60029	4430	1	0	0	855E Kampung Tok Adis, Bukit Besar, 20400	+60167761399
 Keropok Lekor dan Keping 313	64313	681	147	56	0	Jalan Gong Badak, Kuala Nerus, 21300	+60179416284
 Mang Tyre Service Centre 2	26095	62104	189	56	0	3256 Kg Batu Hampar, Belara, 21210	+60179414481
 Masjid Kuala Bekah	63419	39877	36	56	0	732a, Jln Pulau Musang, Paluh, 20050	
 My Ar-Rahnu Koguru Manir	57025	37002	355	56	0	LOT 14244 GM 10744 TINGKAT BAWAH BANGUNAN RUMAH KEDAI KG. TELOK MENARA, Manir, 21200	+6096380381
 Nuur Counselling and Training Centre	52679	18322	605	56	0	Kompleks Usahawan Terengganu, Manir, 21200	+601157823786
-Saripdol Cats Pet Shop	48025	53461	273	56	0	Dar el warda,Lot 1266 Kg Padang Tengir ,Manir, 21200	+60179183686
+Saripdol Cats Pet Shop	48025	53461	273	0	0	Dar el warda,Lot 1266 Kg Padang Tengir ,Manir, 21200	+60179183686
 Tamu Homestay Manir	56951	37100	70	56	0	PT 14245 TINGKAT ATAS, BANGUNAN RUMAH KEDAI, KG TELUK MENARA, MANIR, 21200	+601155532276
 Warung Maggi Udang Pok Mie	63345	46926	13	56	0	5262, kampung pasir tebakang manir, 21200	+60199180390
 Mystreet Pizza Kitchen	28825	25379	68	55	0	Kampung Banggol Peradong, Manir, 21200	+60122245054
@@ -537,7 +537,7 @@ Kedai Dacing MEGA JAYA SCALE	62486	7120	541	54	0	Jalan Kota Bharu, Kuala Nerus, 
 Kedai Gunting Rambut Mat Nasir	54823	23480	110	54	0	7710, Jalan Kota Bharu - Kuala Terengganu, Manir, 21200	+60129540162
 Nasi Lemak Padu Terengganu	50056	36638	2	54	0	3038 Jalan Haji Muda, Manir, 21000	+601155047743
 Nazalani Homestay Kuala Terengganu	27130	57721	1	54	0	Lot 3581 Kg.Banggol Katong, Serada, 20050	+60109211682
-Nazalani Homestay Kuala Terengganu	53316	63015	1	54	0	Lot 3581 Kg.Banggol Katong, Serada, 20050	+60109211682
+Nazalani Homestay Kuala Terengganu	53316	63015	1	0	0	Lot 3581 Kg.Banggol Katong, Serada, 20050	+60109211682
 Nor Gemilang Enterprise	50056	36649	6	54	0	3111 Jalan Kampung Haji Awang, Manir, 21200	+60199802454
 Nurrifa HQ	52559	18328	96	54	0	Kuala Terengganu Bypass, Manir, 21200	+60145146576
 Pusat tahfiz ANNUR	61678	32789	13	54	0	Lot 7880, jalan dungun, Kampung pulau rusa, Paluh, 21610	+601120753710

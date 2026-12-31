@@ -155,7 +155,7 @@ Sekolah Menengah Kebangsaan Agama Tun Datu Mustapha	12497	56108	52	85	0	Papar, 8
 Shell	26754	34377	41	85	0	Jalan Tun Hussein Onn, Jalan Pulutan, Penampang, 88100	+6088762691
 Tien Nam Shi Temple	22010	40198	90	85	1	Kampung Langsat, Kinarut, Jalan Kinarut Spur, Papar, 89500	
 Fordeco Kinarut Quarry	34844	36436	904	84	1	Fordeco kinarut quarry, Papar	+60168480231
-Perabot Kawanku	21253	13899	86	84	1	Perabot Kawanku, Lot 92-1 Park Lane Benoni Papar SABAH., Putatan	+6088772867
+Perabot Kawanku	21253	13899	86	84	0	Perabot Kawanku, Lot 92-1 Park Lane Benoni Papar SABAH., Putatan	+6088772867
 St. Paul's Chapel on the Hill	21088	48580	348	84	1	Jln. Papar Lama, 89600	+6088755811
 Taman Kinarut Ceria	21902	56024	64	84	0	Kinarut, 89500	+60162682484
 Taman Sutera Jaya	1029	52466	243	84	0	Papar, 89500	+6088311911
@@ -208,7 +208,7 @@ Golden KBOX	20952	35732	249	78	1	Lorong Palm Square, Papar, 89500	+6088734843
 Juliah Garden	30999	21912	298	78	0	Jalan Kg. Potuki, Putatan, 89500	+601116808766
 Kinarut Seventh Day Adventist (SDA) Church	21401	30846	145	78	1	Papar, 89500	+60198222262
 Multimex Steel & Construction Sdn Bhd	24877	24384	419	78	1	Lot 138, Sedco Industrial Estate, Lok Kawi, Putatan, 88200	+6088752388
-Pekan Kinarut	20428	35536	64	78	0	Jalan Dinawan, Papar, 89600	
+Pekan Kinarut	20428	35536	64	0	0	Jalan Dinawan, Papar, 89600	
 Pendawaian Elektrik IKBN Kinarut Sabah	13317	54960	354	78	1	8 Jalan Kinarut Jaya, Papar, 89600	+6088755929
 Taman Pantai Lok Kawi	20423	28259	64	78	0	176, Lorong Layang 2, Papar, 89500	
 Tmn Ketiau, Putatan Sabah	33689	3014	64	78	0	putatan, Kota Kinabalu, 88100	
@@ -282,7 +282,7 @@ Kinarut Chinese Temple	21207	40822	11	73	0	Papar
 Masjid Kampung Meruntum	24291	8444	36	73	1	Kampung Meruntum, Putatan	
 Smk. Putatan	26988	1118	50	73	1	Putatan	
 Taman Kinarut Ria Blok G	19086	46844	64	73	0	Taman Kinarut, Papar, 89500	
-Timpohon Gate Kinabalu National Park	30930	22090	204	73	0	Sabah Parks, 46 Jalan Coastal, Kota Kinabalu, 88100	
+Timpohon Gate Kinabalu National Park	30930	22090	204	0	0	Sabah Parks, 46 Jalan Coastal, Kota Kinabalu, 88100	
 Type S Autoworks	24303	30554	150	73	0	12 Lorong Kedai Perindustrian 1, Papar, 89600	+601126212125
 kg tampasak Kinarut Papar	37791	53609	64	73	0	Papar	
 Homescape Furniture Sdn Bhd 家品居	25980	23501	419	72	0	Lot 127, Sedco Indah Ph 1, Lok Kawi Industrial Estate, Jalan Lok Kawi Penampang, Putatan, 88100	+60163832319
@@ -334,7 +334,7 @@ Bugisstance Garage Sabindo Lokkawi	17578	33896	157	63	0	Ground floor lot 20-0 Lo
 Coway Palm Square	21629	36516	12	63	0	The Palm Condominium, Jalan Kinarut Spur Kinarut, 89600 Papar, Sabah	+60149590589
 Dewan Pekan Kinarut	20485	41017	145	63	0	Papar	
 Warung Nasi katok kuah kari	19717	29567	267	63	0	Lorong Sabindo, Papar, 89500	+601126427446
-5 SKN RAJD	22237	22135	307	62	0	SKUADRON KE-5 REJIMEN ASKAR JURUTERA DIRAJA, KEM LOK KAWI, Putatan, 88200	+6088516670
+5 SKN RAJD	22237	22135	307	0	0	SKUADRON KE-5 REJIMEN ASKAR JURUTERA DIRAJA, KEM LOK KAWI, Putatan, 88200	+6088516670
 DooMe Design & Build Sdn Bhd	26038	27241	604	62	0	RH1/A/07. First Floor , Lorong Bukit Rimba 1,  Pusat Komersial Bukit Rimba,   Jalan Lama Penampang  – Kinarut/Papar, 89600	+60148644468
 Mikrama pixel world	19888	38675	222	62	0	1st floor, Lot 07, Kinarut Mall, Jalan Kinarut Spur, Papar, 89600	+6088902042
 Mondulus CarWash	31356	7504	274	62	0	IMW Jalan Tombovo, Meruntum, Putatan, 88200	+60168136118
@@ -351,10 +351,10 @@ Tadika Sunshine Lok Kawi	20849	33319	50	61	0	Taman Pantai Lok Kawi, Papar	+60168
 99 Speedmart	34929	4858	31	60	0	Lot No: 3 & 4, Block A, Ground Floor Tmn Ketiau, Phase 1, Jalan Kg. Tombovo, Putatan, 88200	+60333626863
 AN Auto Car Aircon Service and Tint Performance	20895	33220	87	60	0	lot 13, ground floor LKH galleria commercial shop, lok kawi height, Papar, 89600	+60178169562
 Dekan Gudang Perabot - Lokkawi Branch	25759	25794	6	60	0	Lot 52, Lokkawi Industrial Estate, Jalan Papar, 89500	+601139539099
-Dekan Gudang Perabot - Lokkawi Branch	22596	33438	6	60	0	Lot 52, Lokkawi Industrial Estate, Jalan Papar, 89500	+601139539099
+Dekan Gudang Perabot - Lokkawi Branch	22596	33438	6	0	0	Lot 52, Lokkawi Industrial Estate, Jalan Papar, 89500	+601139539099
 KK Centre Point Motor	24541	31003	87	60	0	No. 136, Kawasan Perindustrian Lok Kawi, Papar, 89500	+6088751929
 SS SMALL GOODS Enterprise	16862	34279	203	60	0	19 Kinarut Mall, Kinarut, Papar, 89600	+60146510075
-SS SMALL GOODS Enterprise	20149	38621	203	60	0	19 Kinarut Mall, Kinarut, Papar, 89600	+60146510075
+SS SMALL GOODS Enterprise	20149	38621	203	0	0	19 Kinarut Mall, Kinarut, Papar, 89600	+60146510075
 ikan bakar 313 seafood	15513	37012	95	60	0	Lot no14 LKH galleria lok kawi, Papar	+60178654456
 Dailo Auto Parts Sdn Bhd	19165	35168	61	59	0	Jalan. Pengalat Lok Kawi, Papar	+60162138499
 Dazam Borneo Travel & Tours SDN. BHD	19097	38621	8	59	0	Lot No. 12, 1st Floor, Rose Garden Plaza, Jalan Kinarut Spur, Papar, 89600	+60165096010
@@ -367,7 +367,7 @@ Ono Sports Centre	20963	36428	246	57	0	178, Lorong Sungai Wang 4, Papar, 89500	+
 88 Auto Car Accessories & Air-cond Service	9466	38556	61	56	0	Lot 10 , Jalan Lor Mawar 1 , ROSE GARDEN PLAZA , KINARUT , 89500 ,SABAH ., Papar	+60146537614
 AZTEX FORCE Malaysia	22453	26968	87	56	0	4 Jalan Industrial Area, Kota Kinabalu, 88600	+60168346691
 Al Hamra Restaurant And Bistro	17584	34384	2	56	0	2 Lorong 1A, Papar, 89600	+60128237808
-Coway KK	35305	4181	359	56	0	C-06-01 & C-07-01, Block C, Aeropod Commercial Square, Jalan Kepayan, Kota Kinabalu, Sabah, 88200	+601110816504
+Coway KK	35305	4181	359	0	0	C-06-01 & C-07-01, Block C, Aeropod Commercial Square, Jalan Kepayan, Kota Kinabalu, Sabah, 88200	+601110816504
 J&S FAM'S	34377	4777	135	56	0	LOT 35, BLOCK SD, GROUND FLOOR, TAMAN KETIAU, Putatan, 88200	+60168486781
 Pasar Tani Putatan	30293	1965	235	0	0	Putatan	
 Borneo Inspection and Integrated Services Sdn Bhd	33991	5599	474	55	0	Jalan Ketiau Tombovo, Putatan, 89500	+6088774757
@@ -386,7 +386,7 @@ Lydia's Cafe & Catering	18044	34516	28	53	0	Jalan Baru Papar, 89600	+60168602949
 One Stop Center For Burger- Barokah Choice	19478	29225	203	53	0	Kedai no 18 jalan dewan taman pantai lok kawi, Papar, 89580	+60138962632
 Pearlnita ConfinementCare	10262	46864	188	0	0	59,Lrg Bunga Patuma 2, Kepayan Low Cost Housing Phase 2, Penampang, 88200	+601151711163
 Roti Bun Kukus Kk	14922	46928	6	53	0	Tepi Jalan Kampung Madang, Kinarut, Papar, 89600	+60143680377
-蜀天下老火锅	31607	3647	2	53	0	3A block k Aeropod, Kota Kinabalu, 88100	+60168603503
+蜀天下老火锅	31607	3647	2	0	0	3A block k Aeropod, Kota Kinabalu, 88100	+60168603503
 Bina Rumah Sabah - Doome Design Sdn Bhd	26003	29183	301	51	0	RH1/A/07. First Floor , Lorong Bukit Rimba 1,  Pusat Komersial Bukit Rimba,   Jalan Lama Penampang  – Kinarut/Papar, Kinarut, Malaysia, 89600, 88200	+60102214468
 Desa Hatchery	26487	24957	425	51	0	23 KM, Jalan Penampang / Papar, 88200	+6088753013
 Fifty 3 Garage	21469	28900	45	51	0	Lot 54 jalan sabindo kinarut Jalan sabindo- kinarut, Papar, 89500	+601112570128

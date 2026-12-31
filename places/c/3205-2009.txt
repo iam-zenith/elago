@@ -24,7 +24,7 @@ Greenwoods Event Spaces	62561	31905	1	98	1	Lorong Genting View 7, Bentong, 69000
 Makanan Enak Genting Permai	63561	30164	2	98	1	NO 7, JALAN BOULEVARD 2, Bentong, 69000	+60122553369
 Petron Genting Permai	62816	28844	41	98	0	NO 12, Jalan Bendahara, Bentong, 69000	+601300228211
 Restoran Ratha Raub	59614	21577	60	98	0	No. 20, Goh Thong Jaya, Bentong, 69000	+60361001208
-Restoran Savor Jaya	63402	29756	60	98	1	Kedai perdagangan, no 2, genting permai park & res, Bentong, 69000	+60192812382
+Restoran Savor Jaya	63402	29756	60	98	0	Kedai perdagangan, no 2, genting permai park & res, Bentong, 69000	+60192812382
 Vista Residences Genting highlands	62014	28593	6	98	0	Jalan Permai, Bentong, 69000	+60361002322
 Xin Yong Kee Restaurant	62970	29137	11	98	1	P1, Jalan Permai, Bentong, 69000	+60126190837
 池哥适耕庄风味小炒 Chi Ge Sekinchan Style Stir-Fry	63601	28860	11	98	1	p27, Jalan Permai 2, Bentong, 69000	+601172378733
@@ -40,7 +40,7 @@ SnowWorld Genting Highlands	65376	27842	50	97	1	T2A-07 Level T2A, First World Pl
 Xiao Ming Kopitiam	59244	23433	11	97	1	Jalan Jati 1, Bentong, 69000	+60361000996
 Your Hotel Genting Highlands	59232	23237	1	97	0	Goh Tong Jaya, 51, Jalan Jati 1, Bentong, 69000	+60361002788
 iGo Glamz	64085	34040	375	97	1	Lot 12254, Jln Meranti, Bentong, 69000	+60193245269
-泽源海鲜楼	59448	22320	95	97	1	11 Jalan Jati 1, Gohtong Jaya, 69000 Bentong, Pahang, Malaysia	+60122644759
+泽源海鲜楼	59448	22320	95	97	0	11 Jalan Jati 1, Gohtong Jaya, 69000 Bentong, Pahang, Malaysia	+60122644759
 3号渔村海鲜火锅 Fish Village Seafood Steamboat Restaurant@Genting Permai	63100	29200	2	96	1	P3 genting permai Genting permai avenue, Bentong, 69000	+60127839118
 Restoran Seng Huat Bak Kut Teh	63658	29012	11	96	1	Unit No.2, Ground Floor, Lot No. 21075, Jalan Permai 2 Genting Permai, Bentong, 69000	+60361060628
 Restoran Tak Kee	59221	23313	11	96	0	52, Jalan Jati 1, Bentong, 69000	+60361001218
@@ -58,14 +58,14 @@ Surewin Seafood Porridge	59175	23430	11	95	1	54, Jalan Jati 1, Bentong, 69000	+6
 D' Hill Inn	63487	29989	1	94	1	No 5, Genting Permai Boulevard, 10km, Bentong, 69000	+60361001111
 Daily 366 Cafe Restaurant	63647	29084	28	94	1	P-22 G Floor, Jalan Permai 2, Genting Permai Avenue, Bentong, 69000	+601151203833
 Genting First Word Hotel & Theme Park	63567	29371	1	94	0	genting highlands, Bandar Kuala Lumpur, 69000	+60323322998
-Genting Strawberry Leisure Farms	57668	20157	101	94	1	1 Jalan Jati 1, Bentong, 69000	+60361001152
+Genting Strawberry Leisure Farms	57668	20157	101	94	0	1 Jalan Jati 1, Bentong, 69000	+60361001152
 Happy Bee Farm and Insect World	62731	33036	101	94	1	Lot 6452, Genting View Resort, KM11-3, Bentong, 69000	+60126962939
 Madam Tay Bak Kut Teh	59084	20231	2	94	1	5, Jalan Jati 1, Bentong, 69000	+60102261201
 Nanyang Kopitiam	63226	28743	10	94	0	Bentong, 72100	+6064541996
 Alps Aesthetics and Wellness Centre	64045	29527	188	93	1	Lot 2, Ground Floor, Lot PT21077, Jalan Permai 2, Bentong, 69000	+60361060777
 Chuan Kie Restaurant	59545	22141	11	93	1	Goh Tong Jaya, 28-30, Jalan Jati 1, Bentong, 69000	+60361001151
 Hoong Jie Seafood Restaurant	59227	22931	2	93	1	G Floor, 44, Jalan Jati 1, Bentong, 69000	+60122919912
-Ming Chao 明潮	64938	34103	5	93	1	Lot No T2C -11 of Level T2C Genting Sky Avenue, Bentong	+60163514818
+Ming Chao 明潮	64938	34103	5	0	0	Lot No T2C -11 of Level T2C Genting Sky Avenue, Bentong	+60163514818
 Pulse Cafe	64142	28853	28	93	1	Geo38 Residence, T2-G-CAFE, Jalan Permai 2, Bentong, 69000	
 Restoran Har Wong	59210	22583	11	93	0	41, Jalan Jati 1, Bentong, 69000	+60361000121
 人间美味自制手工饼	59670	21431	2	93	1	22 & 23, Jalan Jati 1, Bentong, 69000	+60123255890
@@ -94,7 +94,7 @@ King's Park Genting Highlands	65188	28753	77	89	1	King's Park Property Gallery, 
 三公炭炉火锅-云顶半山 Sangong Charcoal Hot Pot Gohtong Jaya	58732	22048	6	89	0	42 Jalan Jati 3, Bentong, 69000	+60108626608
 好味饭馆	59301	23694	44	89	1	Jalan Genting Sempah, Bentong	
 池哥肉骨茶	63163	29059	267	89	0	No GF-P27,  Jalan Permai 4, Genting Permai Avenue, Gotong Jaya, Bentong	
-泽源海鲜楼	63083	28797	95	89	1	11 Jalan Jati 1, Gohtong Jaya, 69000 Bentong, Pahang, Malaysia	+60122644759
+泽源海鲜楼	63083	28797	95	0	0	11 Jalan Jati 1, Gohtong Jaya, 69000 Bentong, Pahang, Malaysia	+60122644759
 重庆纸包鱼火锅烧烤	59647	21737	44	89	1	23a, Jalan Jati 1, Bentong, 69000	+60183620855
 Arulmigu Shree Maha Kaliamman Temple, Genting Highlands	60592	18810	264	88	1	Genting Higkand, Batang Kali, 69000	+601136529604
 Old London Cafe - Vista Residences, Genting	63129	29327	28	88	1	P-G-13 Vista Residences, Genting Permai Avenue, Bentong, 69000	+60162381974
@@ -107,7 +107,7 @@ Impiana Reflexology	64296	30071	172	87	1	Windmill Upon Hills, Swiss-Garden Hotel
 ALG Genting Restoran	63544	29853	2	85	1	Boulevard, 2, Genting Permai, Bentong, 69000	+60148302936
 CT Concept	59169	22616	2	85	0	kuala lumpur, Bentong, 58200	+60103877959
 Genting Highlands - Midhills	63619	28929	1	85	0	Gohtong Jaya, Genting Highlands, Bentong, 68100	+60125221925
-Genting Highlands - Midhills	59534	21301	1	85	0	Gohtong Jaya, Genting Highlands, Bentong, 68100	+60125221925
+Genting Highlands - Midhills	59534	21301	1	0	0	Gohtong Jaya, Genting Highlands, Bentong, 68100	+60125221925
 Restaurant Hoong Jie Sdn Bhd	63390	28841	13	85	1	Lot. PT 21074 Genting Permai Avenue 10km Genting Highland, Bentong, 69000	+60124779912
 Sephora	63777	32281	135	85	1	Suite 544, Genting Highlands Premium Outlets, KM13, Genting Highlands Resorts, 69000	+60364368038
 Banana Leaf Curry House Genting Highlands, Genting Permai.	63567	29061	139	84	1	Avenue C-01-P25,Jln Permai 2 Genting,Permai Avenue Genting Highlands Pahang, Bentong, 69000	+60166524559
@@ -197,7 +197,7 @@ Songlin Restaurant	59232	23389	11	0	0	54 Jalan Jejaka 1, Bandar Kuala Lumpur, 55
 Nippon Paint Malaysia	63083	29027	135	55	0	PT 21075, Jalan Permai 2, Genting Permai Avenue, Genting Highlands, Bentong, 69000	+60122500110
 B4 Bus Terminal	56826	12235	388	0	0	Batang Kali	
 Backerei Coffee shop (SPECIAL VN Coffee)	59192	23181	10	54	0	50, Jalan Jati 1, Bentong, 69000	+60179626686
-云顶王城商业中心	59630	21237	77	54	0	1 Jalan Jati 1, Bentong, 69000	+60143256494
+云顶王城商业中心	59630	21237	77	0	0	1 Jalan Jati 1, Bentong, 69000	+60143256494
 Genting Bus Terminal Bay 21	63556	48270	388	0	0	Genting Highland	
 Sugu Satti Sorru	63329	28863	2	53	0	PT 21074, Jalan Permai 2, Bentong, 69000	+60179457805
 Makngah Patin Royale	63630	28897	31	52	0	MAKNGAH PATIN ROYALE “The Taste of Pahangrian” No 3,Food Bazzar Lot nom 21075 Jalan Permai 2, Km 10 Genting Permai Avenue, Bentong, 69000	+60172062729

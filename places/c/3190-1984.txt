@@ -78,7 +78,7 @@ Pasar Tepi Jalan Tikam Batu	51040	20538	62	90	1	K175, Pekula
 Pejabat Pos Tikam Batu	50738	21351	82	90	1	JKR P2277, Jalan Batu Lintang, Pekula, 08600	+601300300300
 PitStop Famous Asam Laksa	1052	28245	2	90	1	simpang empat lampu isyarat, P100, Seberang Perai, 13110	+60189422294
 Aiskrim Hafizly Penaga	1041	60480	167	89	1	3 Lorong Perda 1, Penaga, 13100	+60166345297
-GS Yuasa Battery Malaysia Sdn Bhd	57406	32128	124	89	1	Lot 1385, Kawasan Perusahaan Tikam Batu, Sungai Petani, 08600	+60356338939
+GS Yuasa Battery Malaysia Sdn Bhd	57406	32128	124	89	0	Lot 1385, Kawasan Perusahaan Tikam Batu, Sungai Petani, 08600	+60356338939
 KIJ Excellence Titanium	52212	25608	840	89	1	No PT 402, Jalan Satu, Tikam Batu Industrial Estate, Pekula, 08600	+6044391191
 KopiBonet	44265	62934	10	89	1	41-G, Jln Paya Keladi 2, Kepala Batas, 13200	+60174382346
 Masjid Al-Ikhlas	53743	21627	36	89	0	Kampung Pulau Sepom, Tikam Batu, Pekula, 08600	
@@ -90,8 +90,8 @@ Sekolah Menengah Kebangsaan Sri Muda	6450	61760	102	89	1	Penaga, 13100	+60457911
 Tadika Cahaya Permata Ibu	48821	61583	106	89	1	2, Lorong Bertam Permai 5, Kepala Batas, 13200	+60194226913
 Taman Desa Baiduri Fasa 2	44998	4616	64	89	0	Jalan Desa Baiduri 7, Simpor, 08300	
 Balai Islam Tikam Batu	51125	24033	50	88	1	Pekula, 08600	+60182394825
-D' Port Santai Penaga	7145	58726	2	88	1	LOT 2229,MK 5 JALAN BESAR PENAGA	+601110924005
-D' Port Santai Penaga	8072	64779	2	88	1	LOT 2229,MK 5 JALAN BESAR PENAGA	+601110924005
+D' Port Santai Penaga	7145	58726	2	88	0	LOT 2229,MK 5 JALAN BESAR PENAGA	+601110924005
+D' Port Santai Penaga	8072	64779	2	0	0	LOT 2229,MK 5 JALAN BESAR PENAGA	+601110924005
 Kampung Padang Kepala Batas	38786	60216	64	88	0	Kepala Batas	
 Kg Permatang Tinggi C, Kepala Batas, Pulau Pinang	52013	56927	64	88	0	Kepala Batas	
 Laksa Cabin	12726	63626	44	88	1	1167, Jalan Permatang Rambai, Seberang Perai, 13100	+60195908498
@@ -100,10 +100,10 @@ Masjid Lahar Minyak	24240	44528	36	88	1	Jalan Rantau Panjang, Seberang Perai, 13
 Medina Pet Shop	7953	65236	273	88	1	Lot 2152-A, Jln Besar, Penaga, 13100	+60126047064
 Roti Canai Mamu Penaga	8180	65274	16	88	1	next to 460 d jalan besar penaga, 13100	+60189749667
 Sham's Nasi Campur	50147	29336	2	88	1	Tapak 31,32 Medan Selera Tikam Batu, Kawasan Perindustrian Tikam Batu, Sungai Pasir, 08600	+60124108097
-Bihun Sup Pak Jang Daud	51592	23069	409	87	1	Jambatan Merdeka Tikam Batu, Pekula, 08600	+60174922771
+Bihun Sup Pak Jang Daud	51592	23069	409	87	0	Jambatan Merdeka Tikam Batu, Pekula, 08600	+60174922771
 Chot Corner	50409	16303	16	87	1	LORONG 3,KAMPUNG BERAPIT,TIKAM BATU, Sungai Petani, 08600	+60135891070
-Institut Pertanian Bumbong Lima, Pulau Pinang	47865	48732	133	87	1	Institut Pertanian Bumbong Lima, Kepala Batas, 13209	+6045756439
-Institut Pertanian Bumbong Lima, Pulau Pinang	53884	48013	133	87	1	Institut Pertanian Bumbong Lima, Kepala Batas, 13209	+6045756439
+Institut Pertanian Bumbong Lima, Pulau Pinang	47865	48732	133	87	0	Institut Pertanian Bumbong Lima, Kepala Batas, 13209	+6045756439
+Institut Pertanian Bumbong Lima, Pulau Pinang	53884	48013	133	0	0	Institut Pertanian Bumbong Lima, Kepala Batas, 13209	+6045756439
 KG Simpor Besar, Sungai Petani, Kedah	28763	9317	64	87	0	Kampung Simpor, Tikam Batu	
 Millions Rack & Product Packaging Sdn.Bhd	46347	60971	45	87	1	5 Lorong Paya Keladi 2, Kepala Batas, 13200	+60174196629
 SJK Nung Min	48241	46114	50	87	0	Kepala Batas, 13200	+6045751946
@@ -132,7 +132,7 @@ Pak Mat Bihun Sup	43503	63252	2	85	1	NO JKR (P) 2655 i GERAI, JALAN LAHAR KEPAR,
 Pakndak Char Koeyteow	37962	58527	20	85	1	273, Kepala Batas	
 Paktam Bunkers Corner	1166	22657	2	85	1	Belakang Pejabat Pos, Kota, 08500	+60174486037
 Surau Saadah Ad Darani, Paya Keladi Hujung	48691	59719	36	85	1	Surau Saadah Ad Darani, Paya Keladi Hujung, Kepala Batas, 13200	
-Bihun Sup Pak Jang Daud	42917	36084	409	84	1	Jambatan Merdeka Tikam Batu, Pekula, 08600	+60174922771
+Bihun Sup Pak Jang Daud	42917	36084	409	0	0	Jambatan Merdeka Tikam Batu, Pekula, 08600	+60174922771
 Eain Ikan Bakar	49794	28331	16	84	0	Tikam Batu, Pekula	
 Kedai Makan Pteh Pinang Sebatang	8146	65126	16	84	1	460, Jalan Besar, Penaga, 13100	+60134261864
 Kg. Pasir Gebu	3908	51214	64	84	0	Jalan Pasir Gebu, Penaga, 13110	
@@ -144,7 +144,7 @@ Restoran Kayu Inn	42501	3887	2	84	0	Jalan Bukit Belah, Simpor, 08300	+6012563878
 Taman Penaga, Butterworth, Penang	2923	62151	64	84	0	Penaga	
 Taman Seri Jenaris, Tikam Batu	58669	16214	77	84	1	Pekula, 08000	+60195289300
 Bazar MARA	51171	21711	121	83	0	K175, Pekula	
-GS Yuasa Battery Malaysia Sdn Bhd	51911	22389	124	83	1	Lot 1385, Kawasan Perusahaan Tikam Batu, Sungai Petani, 08600	+60356338939
+GS Yuasa Battery Malaysia Sdn Bhd	51911	22389	124	0	0	Lot 1385, Kawasan Perusahaan Tikam Batu, Sungai Petani, 08600	+60356338939
 Masjid Jamek Permatang Janggus	13778	45569	36	83	1	Jalan Sekolah, Seberang Perai, 13100	
 Min char kuey teow	6479	63226	399	83	1	955 B, Jalan Bawah, Penaga, 13100	+60173910539
 Paksu Plate Number	44236	62327	124	83	1	1256 Jalan Kedah, Jalan, Lahar Ikan Mati, Kepala Batas, 13200	+60123756421
@@ -156,7 +156,7 @@ Taman Sri Pekula 2	55347	19632	243	83	1	Taman Sri Pekula 2, Tikam Batu, 08600
 Bahulu	50767	21943	74	82	1	tikam batu, Pekula, 08000	+60194498548
 Hentian Sebelah Tikam Batu	61662	31517	24	82	1	North-South Expy, Sungai Petani, 08600	
 Juwita Chalet Pantai Merdeka	2536	21058	375	0	0	Kota	+60192752003
-Katering Donut - Aura Bakery	36300	28712	68	82	1	D'Lovita Pink Kedai Aura Bakery 390G / 363 ( 1 ) , Batu 44 3/4 Kampung Padang 08500 Kota Kuala Muda , 08500 , Kedah, Sungai Petani	+60195906693
+Katering Donut - Aura Bakery	36300	28712	68	0	0	D'Lovita Pink Kedai Aura Bakery 390G / 363 ( 1 ) , Batu 44 3/4 Kampung Padang 08500 Kota Kuala Muda , 08500 , Kedah, Sungai Petani	+60195906693
 Kedai makan ikan bakar simpang 3 pasir gebu	5046	51717	2	82	0	1341, Jalan Permatang Bendahari, Penaga, 13100	
 Kg Padang Tembusu, Penaga, Pulau Pinang	11895	58600	64	82	0	Penaga	
 Maahad Tahfiz Darul Irfan	3566	33675	40	82	1	Seberang Perai, 13100	+60125542786
@@ -201,7 +201,7 @@ KP Haji Yusoff Travel and Tours	52997	21320	8	78	1	No 8, Tingkat 1, K14, Pekula,
 Kampung Permatang Tinggi A	46529	54087	64	78	0	Kepala Batas	
 Klinik Dr Ainiyah	51666	22671	159	78	1	Jalan Padang Temusu, Pekula, 08600	+6044388181
 Masjid Jamek Bakar Kapor	5683	57017	36	78	0	Jalan Permatang Bendahari, Kampung Bakar Kapor, Penaga, 13100	
-Nasi Kandar Berkat	47599	60255	2	78	1	Jalan Bertam, Kepala Batas, 13100	+60162176464
+Nasi Kandar Berkat	47599	60255	2	0	0	Jalan Bertam, Kepala Batas, 13100	+60162176464
 Siput Belitung Tikam Batu	51086	21563	62	78	1	Berhadapan Pejabat Peladang, Jalan, Pekula, 08600	+601117868177
 A One Fitness Gym	7759	65391	49	77	0	Jalan Penaga, 13100	
 ABR Bundle	30577	39945	239	77	0	No 621, Pengkalan Bongor, Seberang Perai, 13200	+60194585268
@@ -262,7 +262,7 @@ Tanah Perkuburan Islam Masjid Al-Baraqah	47103	26827	36	76	1	Pekula, 08600
 Balai Islam Rantau Panjang	14461	35533	80	75	0	Jalan Rantau Panjang, Kampung Kota Aur, 13100 Kepala Batas, Pulau Pinang, Malaysia, Kota Kuala Muda	
 Gfa Silkscreen	45016	61553	239	75	0	910a, Jln Paya Keladi, Kepala Batas, 13200	+60194335753
 Kampung Agong Tourism	6251	58645	64	75	0	841, Bakar Kapur, Kampung Bakar Kapur, Penaga, 13100	
-Kapit Pro HQ	48862	22734	32	75	1	292 F/E Kampung Masjid, Tikam Batu, Pekula, 08600	+601129288780
+Kapit Pro HQ	48862	22734	32	75	0	292 F/E Kampung Masjid, Tikam Batu, Pekula, 08600	+601129288780
 Kg lahar minyak,penaga.	22249	44133	64	75	0	Kepala Batas	
 Klinik Desa Batu Lintang	28734	7709	98	75	1	Kampong Simpor Besar	+6044251939
 Klinik Desa Bumbung Lima	48230	46662	295	75	1	Kepala Batas, 13200	+60175184530
@@ -288,13 +288,13 @@ Aef Electronic Services	42052	2139	843	73	0	BH5, Simpang Tiga Jalan Bukit Belah,
 D’rusa Restaurant	47701	49967	2	73	0	Aroma, 17 Persiaran Seksyen 4/7, Kepala Batas, 13200	+60124043630
 Global Spray Painting	42928	4642	274	73	0	No 2793 Kg Bkt Berapit Bukit Kechil, Simpor, 08600	+60162498903
 Kampung Bukit Petai	26805	4559	64	73	0	Sungai Pasir	
-Kapit Pro HQ	48748	19551	32	73	1	292 F/E Kampung Masjid, Tikam Batu, Pekula, 08600	+601129288780
+Kapit Pro HQ	48748	19551	32	0	0	292 F/E Kampung Masjid, Tikam Batu, Pekula, 08600	+601129288780
 Sekolah Kebangsaan Kota Kuala Muda	2178	20720	40	73	1	Kota	
 Sekolah Menengah Kebangsaan Kota Kuala Muda	1641	18432	254	73	0	Smk, Jalan Pantai Merdeka, Kota, 08500	+6044374224
 877 permatang kuang	25440	65286	80	72	0	877, Jalan Permatang Kuang, Kepala Batas, 13200	
 Ampang Jajar RTB Sungai Muda.	29138	31821	133	72	1	Pejabat Pengurusan Lembangan Sungai Muda Km4 Jalan kota kuala muda 08500 kota kuala muda	
 Awana Seafood Tikam Batu	50829	25605	95	72	0	Tikam, Pekula	
-D'anjung Bayu	48958	25167	2	72	0	115 F, Depan SK Darulaman, Kg.Bukit Kechil Simpor, Tikam Batu, Kedah, 08600	+60175510079
+D'anjung Bayu	48958	25167	2	0	0	115 F, Depan SK Darulaman, Kg.Bukit Kechil Simpor, Tikam Batu, Kedah, 08600	+60175510079
 Kampung Agong	2679	62570	98	72	0	20 Jalan Penaga, 13100	
 Kampung Padang Regent, Tikam Batu,	49595	35788	64	72	0	Sungai Petani	
 Kg Permatang Merbau, Tikam Batu	37290	27699	64	72	0	Pekula	
@@ -354,7 +354,7 @@ Cabin Street Vaporz	50136	27359	144	63	0	Taman Setia Budi, Tikam Batu, Pekula, 0
 Kolam Pancing Udang Harimau	2514	27752	334	63	0	10073,jalan bendahari, Penaga	+60175657118
 RND Garage Motors	5006	24166	268	63	0	Lot 945c Jambatan, Kota, 08500	+60124011427
 Taman Bertam Permai	51575	60894	64	63	0	4, Lorong Bertam Permai 10, Kepala Batas, 13200	
-Wakaf & Infaq Maahad Attahfiz Annur	3231	22287	52	63	0	27 jalan seberang terus, Kota, 08500	+60179852135
+Wakaf & Infaq Maahad Attahfiz Annur	3231	22287	52	0	0	27 jalan seberang terus, Kota, 08500	+60179852135
 Homestay long pah	11480	32310	70	62	0	196 Kota Aur, Lorong Dewan, Kepala Batas	+60166692550
 Pasti Al-Helmy	45357	63038	106	62	0	No.1, Lintang Bertam Indah 13, Kepala Batas, 13200	+601159290902
 Wakil Insurans Dan Takaful	50966	21376	270	62	0	No 2 Hadapan Pejabat Pos Tikam Batu, Pekula, 08600	+601172101558
@@ -383,7 +383,7 @@ Bundle Nain	53350	21375	312	0	0	Tikam Batu, Pekula
 D Global Creative Ent	49846	29440	222	57	0	NO 331B, JALAN BUTTERWORTH, TIKAM BATU, Pekula, 08600	+60124626756
 Homestay Pak Tam	41346	42616	70	57	0	Jalan Guar Kepah, Kampung Permatang Bongor, Kepala Batas, 13110	+60189564559
 Homestay Tok Wan	35299	29590	70	57	0	F50E Kampung Permatang Pasir, Kota Kuala Muda, 08500	+60164973444
-Iqmal KW Keat Wei Motor	50381	22424	383	57	0	NO 4, Sungai Petani	+601136018901
+Iqmal KW Keat Wei Motor	50381	22424	383	0	0	NO 4, Sungai Petani	+601136018901
 KAFA Madrasah Nurulhuda	6411	63480	40	57	0	Lorong Nurul Huda, Taman Penaga, 13100	+60124225650
 New City Electrical & Service	44550	62315	144	57	0	19 Lorong Paya Keladi 2, Kepala Batas, 13200	+60175166606
 Pahat Kota Trading	4392	22491	71	57	0	K670, Kota, 08500	+6044374343

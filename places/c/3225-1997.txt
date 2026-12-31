@@ -7,7 +7,7 @@ Pizza Hut	654	27726	47	99	0	Jalan Kemaman - Dungun, Kerteh, 24210	+6098643498
 TGV Cinemas Mesra Mall	688	27831	65	99	0	MA1, Mesra Mall, 6490, Jalan Kemaman-dungun, Kerteh, 24200	+6098640068
 Maybank	591	27243	178	98	0	Mesra Mall, 6490, Mukim, Kerteh, 24300	+6098642605
 Sekolah Kebangsaan Kemasek	1688	38346	40	98	0	Jalan Ayer Jernih, Kemasik, 24200	+6098640643
-TMC Hypermarket	472	27021	92	98	1	Mesra Mall Shopping Centre, Kerteh, 24300	+6098649111
+TMC Hypermarket	472	27021	92	98	0	Mesra Mall Shopping Centre, Kerteh, 24300	+6098649111
 Dhia Ikan Bakar Route 3 Kemasek	5706	36781	2	97	1	dhia ikan bakar pantai tampin, Kemasik, 24200	+60199496556
 Masjid Bukit Kukuran	723	55587	36	97	0	Kemaman, 20400	
 Masjid Jamek Kemasik	3578	42411	36	97	1	Jalan Besar, Kemasik, 24210	
@@ -69,7 +69,7 @@ Wanza Kitchen	3993	38809	28	77	0	Jalan Penghulu Setapang, Kemasek, 24200
 Warung Seri Tanjung Kemasik	6485	44184	16	77	0	Jalan Penghulu Setapang, Kemasek, 24200	
 Windows Steak House Awana Kijal Hotel Resort	3583	38744	76	77	0	Exit 3, Kemasik, 24210	
 Gerai No 1 Pantai Kuala Kemasik	5740	36737	74	76	0	jalan pantai kuala kemasik, 24200	+60163059871
-Gerai No 1 Pantai Kuala Kemasik	6667	46400	74	76	0	jalan pantai kuala kemasik, 24200	+60163059871
+Gerai No 1 Pantai Kuala Kemasik	6667	46400	74	0	0	jalan pantai kuala kemasik, 24200	+60163059871
 Gerai Pagi Hidayah 466	574	53186	74	76	0	Perumahan 466 Gong Cengal Kemasik, 24200	
 Sembonia Mesra Mall	449	27806	239	76	0	Lot 10, GF Mesra Mall, Lot 6490, Jalan Kemaman Dungun, Kerteh, 24200	+6098640513
 Tunas Manja Kemasik	3208	40285	135	75	0	Kemasik	
@@ -104,7 +104,7 @@ Dewan Serbaguna Mesra Mall	660	27520	129	0	0	Kerteh
 Hentian Mesra Kemasik	5176	46170	307	0	0	Kemasik	
 Hola - Tasty Street Choice	1956	28440	135	58	0	Lot 2013/1, Jalan Kemaman - Dungun, Hadapan Mesra Mall, Kemasik, 24200	+601154141145
 Petronas Telok Kalong	4556	46240	41	58	0	pt lot 5010 kampung bukit kuang, Kemasik, 24000	
-MESRA Sports	159	27400	49	57	0	MESRA MALL, Kijal, 24100	+601116829109
+MESRA Sports	159	27400	49	0	0	MESRA MALL, Kijal, 24100	+601116829109
 M.A.R Corner	3220	39289	74	56	0	LOT 0024 KG FERI KEMASEK, Kemasik, 24200	+601114932074
 Cuckoo Kemasik	3680	39353	12	55	0	2191, Kemasik, 24100	+601158637646
 KEK CINTA Dungun Promoter	1382	27098	68	54	0	KEK CINTA DUNGUN (KCD) CAWANGAN KERTEH\n�Kampung Baru, 24210 Kemasik, Terengganu\nhttps://goo.gl/maps/3yA2aZmgRhnRVqrj6	+60104066112
@@ -114,6 +114,6 @@ AQUA FM	267	53044	2	53	0	323-1 kampung Padang sekolah Kemasik 24200 Kemaman Tere
 Rasa Kampung Mesra Mall	938	28117	147	53	0	FC10 Ground Floor Mesra Mall Mesra Mall Lot 6490, Jalan Kemaman-Dungun Kemasik, Kerteh, 24200	+60199902562
 Taman sri kemasek	6547	46327	28	53	0	lorong taman sri kemasek, Kemasik, 24200	+6098643469
 Infaq Homestay	4096	47688	1	52	0	Lot 1023, kg Tanah lot, 24210 Kemasik, Terengganu	+60139591436
-Infaq Homestay	3572	43382	1	52	0	Lot 1023, kg Tanah lot, 24210 Kemasik, Terengganu	+60139591436
+Infaq Homestay	3572	43382	1	0	0	Lot 1023, kg Tanah lot, 24210 Kemasik, Terengganu	+60139591436
 Big Apple Donuts & Coffee	853	27964	126	51	0	Mesra Mall, Lot RES 1, Jalan Kemaman-Dungun, Kerteh, 24300	+6098643672
 Oppo Experience Store Mesramall	734	28197	53	50	0	LOT17, GROUND LEVEL, MESRA MALL, LOT 6490, Jalan Kemaman - Dungun, Kerteh, 24200	+60198332486

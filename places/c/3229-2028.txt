@@ -13,11 +13,11 @@ Restoran AinSyah ,Kota Besar	63607	29776	16	94	1	Jalan. Johor-Kota Tinggi, 81900
 Sri Maha Mariamman Temple	52616	49200	264	94	1	Jalan Kota Tinggi, Taman Sri Saujana, 81900	+60197720874
 KOTA VISTA Management	22362	33653	127	93	1	TOURISM INFORMATION CENTRE , BALAI KOTA, Kota Tinggi, 81900	+60105554154
 Sekolah Agama Sungai Telor	34298	16047	50	93	1	Sekolah Agama Sungai Telor, Kota Tinggi, 81900	+60197869587
-Kampung Kelantan Kota Tinggi Johor	63226	19908	127	92	1	jalan sungai kemang, Kota Tinggi, 81900	+60192857106
+Kampung Kelantan Kota Tinggi Johor	63226	19908	127	92	0	jalan sungai kemang, Kota Tinggi, 81900	+60192857106
 Kg Sri Jaya,kota Tinggi	8038	23574	64	92	0	Johor Bahru	
 Q'Luv Cafe	38491	65387	28	92	1	7, Jalan SS 2/6d, Kota Tinggi, 81900	+60127742002
 Surau Nurul Yaqin	39634	65011	36	92	1	Jalan SS 2/4, Kota Tinggi, 81900	
-TAMAN R.E.M Kota Tinggi	63669	37081	243	92	1	Taman REM, Kota Tinggi, 81900	+6078590515
+TAMAN R.E.M Kota Tinggi	63669	37081	243	92	0	Taman REM, Kota Tinggi, 81900	+6078590515
 YX Nursery Sdn Bhd	21771	38781	298	92	1	Lot 1178, Jalan Sri Aman, Ulu Sungai Johor, 81900	+60127551511
 Pertanian Tan	65263	29163	450	91	1	Kota Tinggi, 81900	+6078833991
 Restoran Nasi Ayam Penyet Deswita	38911	63991	121	91	1	Jalan SS 2/6, Kota Tinggi, 81900	+60197436964
@@ -35,7 +35,7 @@ Mazfara Global Sdn Bhd	57861	41601	6	87	0	16 Jalan Kemajuan 4, Kota Tinggi, 8190
 NEK MAH Frozen FOOD	29770	18130	32	87	1	Lot 1050,Lorong Hijau,Kampung Sungai Telor\n, Ulu Sungai Johor, 81900	+60168885036
 Restoran Baser	40055	62188	2	87	0	no 11, Jalan SS 1/1, Kota Tinggi, 81900	+60127589155
 Restoran Rakan Mulia	40624	60868	2	87	1	1, Jalan SS 1/4, Kota Tinggi, 81900	+60177836255
-Kulim agrotech center	62418	32388	6	86	0	Lot 2135 batu 23 1/2, Kota Tinggi, 81900	+6078821145
+Kulim agrotech center	62418	32388	6	0	0	Lot 2135 batu 23 1/2, Kota Tinggi, 81900	+6078821145
 2gojes Salon	38792	65270	111	85	1	Jalan ss2/6d, Kota Tinggi, 81900	+60137938139
 Ainish Gift Shop	38798	64782	73	85	1	6B, 10 Jalan SS 2, Taman, Persiaran Sri Saujana, Kota Tinggi, 81900	+60127173027
 Aqif Nlan Autopart Service	40681	60605	150	85	1	Kota Tinggi, 81900	+60177051459
@@ -47,10 +47,10 @@ Tomyam 40 Hari	62622	30127	3	84	1	Taman Kota Intan, Jalan Johor, Kota Tinggi, 81
 Nasi Kandar Kota	40362	61833	2	83	1	jalakiosk mdkt no14 jalan ss1, Taman, Persiaran Sri Saujana, Kota Tinggi, 81900	+601160797493
 Songkok Pita Bunga	65086	14007	239	83	1	No 68, Jalan Rambai, Kota Tinggi, 81900	+601125828388
 Taman Kuso	63522	14775	64	83	0	11 Jalan Belinjau 3, Kota Tinggi, 81900	+60107117751
-AROS ADV BIZ - advertising	59852	41151	320	81	1	11 Jalan SS 2/6, Kota Tinggi, 81900	+60197948085
+AROS ADV BIZ - advertising	59852	41151	320	81	0	11 Jalan SS 2/6, Kota Tinggi, 81900	+60197948085
 Mr. Absorber Kota Tinggi	59773	42026	87	81	1	No32, Jalan Kemakmuran 1, Kota Tinggi, 81900	+60104402327
 Pasar Borong Tai Hong	59431	40088	105	81	1	Tai hong, Kota Tinggi	
-AROS ADV BIZ - advertising	40220	63093	320	80	1	11 Jalan SS 2/6, Kota Tinggi, 81900	+60197948085
+AROS ADV BIZ - advertising	40220	63093	320	0	0	11 Jalan SS 2/6, Kota Tinggi, 81900	+60197948085
 Istana Beta	63237	26910	1	80	0	DD Astana, 36 Jalan Niaga 14, Kota Tinggi, 81900	
 Kg Sg Telor, Kota Tinggi.	21629	17651	64	80	0		
 Klinik Adham Sri Saujana	39958	62312	88	79	0	5, Jalan SS 1/1, Kota Tinggi, 81900	+6078827330
@@ -117,7 +117,7 @@ SK Sungai Telor	27693	18276	40	61	0	Ulu Sungai Johor, 81900	+6078826099
 Zanitz Event Hall Kota Tinggi	59773	41553	98	61	0	38 & 39, Jalan Kemakmuran, Kota Tinggi, 81900	+60176563347
 Pusat Tuisyen Karisma Gemilang	40078	63085	287	60	0	19a Jalan SS 2/6, Kota Tinggi, 81900	+60182018280
 NCP勝香餐室	62776	22668	2	59	0	20 Jalan Merdesa 3, Kota Tinggi, 81900	+60123260012
-Pusat Khidmat Pelanggan TNB @ Kota Tinggi	50835	50306	133	59	0	Jalan Tun Habab, Kota Tinggi, 81900	+601300885454
+Pusat Khidmat Pelanggan TNB @ Kota Tinggi	50835	50306	133	0	0	Jalan Tun Habab, Kota Tinggi, 81900	+601300885454
 Tadika Permata Assofiyyah	65251	30740	50	59	0	3a Jalan Berlian Utama, Kota Tinggi, 81900	+60134420789
 Ladybird Telecommunication Centre	39890	63158	156	58	0	25 Jalan SS 2/6, Kota Tinggi, 81900	+60137796969
 Wawa Cosmetics_Kotatinggijohor	7822	15665	135	58	0	No.1-E Kampung Baru Sungai Telor, Kota Tinggi, 81900	+60108802049

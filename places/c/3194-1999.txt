@@ -19,7 +19,7 @@ Trinity Methodist Church	15229	61135	145	96	0	Sitiawan, 32000	+6056914317
 Poliklinik Samudera Ayer Tawar	27232	178	159	95	1	Sitiawan, 32400	+6056722010
 Rhb Bank Air Tawar	25884	1437	178	95	0	33, Jalan Besar, Sitiawan, 32400	+6056722385
 爱大华慈文人文教育中心	22271	6080	98	95	1	No 344, Kg Baru, Sitiawan, 32400	+60164167858
-真佛宗爱大华明法堂	21327	12993	257	95	1	No.96, Tingkat Bawah, Kedai Pejabat Teres Tiga Tingkat, Taman Dindings, Sitiawan, 32400	+6056724635
+真佛宗爱大华明法堂	21327	12993	257	95	0	No.96, Tingkat Bawah, Kedai Pejabat Teres Tiga Tingkat, Taman Dindings, Sitiawan, 32400	+6056724635
 Fortune Garden	6678	28963	73	94	1	LOT 12794, Sitiawan, 32400	+60177694414
 Hong Leong Bank	27152	298	328	94	0	86 & 88, Jalan Besar, Sitiawan, 32400	+60376268899
 Kean Guan L.P.G Sdn Bhd	25685	2265	41	94	1	210 & 212 Main Road, Sitiawan, 32400	+60125481707
@@ -27,7 +27,7 @@ Sakura Fresh	22340	7836	111	94	1	153, Lorong Seri Indah 1, Sitiawan, 32400	+6016
 Sekolah Kebangsaan Sungai Wangi	3367	31372	40	94	1	355, A178, Sitiawan, 32400	+6056924192
 Lee Ji Pao Shop	17163	59487	68	93	1	1177, Pekan Gurney, Sitiawan, 32010	+60164777198
 OYO 89454 Hotel Pavilion Inn	18141	12685	1	93	1	No 5 & 6, Sitiawan, 32400	+60350378296
-真佛宗爱大华明法堂	17885	13174	257	93	1	No.96, Tingkat Bawah, Kedai Pejabat Teres Tiga Tingkat, Taman Dindings, Sitiawan, 32400	+6056724635
+真佛宗爱大华明法堂	17885	13174	257	0	0	No.96, Tingkat Bawah, Kedai Pejabat Teres Tiga Tingkat, Taman Dindings, Sitiawan, 32400	+6056724635
 Cin Cin Goldsmith & Jewellery Sdn. Bhd.	27334	54	206	92	1	96, Bwh, Jalan Besar, Sitiawan, 32400	+60124996337
 Mini Driving Institute	8095	25953	296	92	0	Jalan, Sitiawan, 32400	+60125246414
 Hu Chu Kee Plumbing Contractor	23443	7022	714	91	1	95, Jalan Seri Sentosa 2, Sitiawan, 32400	+6056722558
@@ -45,7 +45,7 @@ Kang Kang Bakery and Cafe	26362	2824	68	89	1	1027, Jalan Ling Sing Hang, Sitiawa
 格尼市普仙书院九皇大帝斗母宫	17214	62637	257	89	1	Lot 227, Pekan Gurney, Tokong Kau Ong Yah, Sitiawan, 32010 Manjung, Perak	
 榆香茶餐室	28711	4874	242	89	1	180A,jalan ayer tawar, Sitiawan, 32400	+60185717698
 爱大华小荳荳	27721	1273	287	89	1	Jalan Central, Sitiawan, 32400	+601135116413
-Ocean Park Center	23603	6631	217	88	1	100 Jalan Seri Sentosa 2, Sitiawan, 32400	+60103993332
+Ocean Park Center	23603	6631	217	88	0	100 Jalan Seri Sentosa 2, Sitiawan, 32400	+60103993332
 Pasar Ayer Tawar	25264	3953	235	88	1	PASAR AWAM AYER TAWAR, Sitiawan	
 Surau Al-Madrasatul Ihsaniyah	24194	3747	36	88	1	Sitiawan, 32400	
 格尼民宿 Gurney Homestay	14432	58198	39	88	1	Gurney Homestay, Pekan Gurney, Sitiawan, 32010	+60123752355
@@ -64,8 +64,8 @@ Masjid At-Taqwa	21185	10689	36	85	1	5, Lor Dinding 6, Sitiawan, 32400	+601111165
 Restoran Ing Hua	22425	7706	2	85	1	155, Lorong Seri Indah 1, Sitiawan, 32400	+6056723252
 Happy Gym	17567	7666	49	84	1	Lot 1379,Main Road, Sitiawan, 32400	+60165340036
 Masjid Ar-Rahmaniah	3242	31395	36	84	0	Kampung Sungai Wangi, Sitiawan, 32400	+60388864000
-Ocean Park Center	30975	4524	173	84	1	100 Jalan Seri Sentosa 2, Sitiawan, 32400	+60105393332
-Ocean Park Center	28234	6405	173	84	1	100 Jalan Seri Sentosa 2, Sitiawan, 32400	+60105393332
+Ocean Park Center	30975	4524	173	0	0	100 Jalan Seri Sentosa 2, Sitiawan, 32400	+60105393332
+Ocean Park Center	28234	6405	173	0	0	100 Jalan Seri Sentosa 2, Sitiawan, 32400	+60105393332
 Pondok Hidayatullah Tg. Kepah Batu8 Lekir	8095	26078	287	84	0	Lot 1169 tg.Kepah , Batu8, Sitiawan, 32020	
 Siew Hua Biscuit	23147	6000	68	84	1	181, Jalan Seri Sentosa 1, Sitiawan, 32400	+6056724870
 U Hair and Beauty Saloon	24075	3921	224	84	1	15, Sitiawan, 32400	+60135628628
@@ -160,7 +160,7 @@ SJK Ayer Tawar	29144	6084	56	65	0	Sekolah Jenis Kebangsaan (Cina) Ayer Tawar, Lo
 Tadika Iswara	21998	2053	50	64	0	15 Jalan Ayer Tawar Jaya 1, Sitiawan, 32400	+60165480523
 Jom Santai Cafe	3020	30755	2	63	0	Jalan Persiaran, Jalan Pm/4, Sitiawan, 32400	+60165429900
 SKS Hardware & Electrical Enterprise 徐兄弟五金企业	26550	1013	71	63	0	No.119&120, Medan Sri Sentosa,32400 Ayer Tawar,Perak, Sitiawan	+6056726118
-慶昌宝号 CHING CHONG wholesale and retail	25878	2630	13	63	0	No.7,9,11&13 , Jalan Ling Sing Hang, Sitiawan, 32400	+60149014085
+慶昌宝号 CHING CHONG wholesale and retail	25878	2630	13	0	0	No.7,9,11&13 , Jalan Ling Sing Hang, Sitiawan, 32400	+60149014085
 胜香堂爱大华	26225	2190	135	63	0	jalan ling sing hang, Sitiawan, 32400	+60165551562
 B.S. Yeap Trading Sdn Bhd	18141	8757	594	62	0	No. 288-290, 7, Lorong Matahari 2, Sitiawan, 32400	+6056722014
 Restoran Seri Jelita	26089	1476	60	62	0	12F, Jalan Besar, Sitiawan, 32400	+6056728262
@@ -177,7 +177,7 @@ Mini.Co Eyelashes & Nails	15507	63704	224	59	0	Taman Gurney Jaya2, 45B, Pekan Gu
 Kixx Northern Malaysia	20252	10171	150	58	0	LOT 16105, MAIN ROAD, JLN SITIAWAN,TAMAN DINDING, AYER TAWAR, PERAK., 32400	+60185748688
 Mini.Co Beauty	15354	63946	224	58	0	2 Jalan Gurney Jaya 1, Sitiawan, 32010	+60185736010
 Pusat Dialisis Mutiara	23580	6366	381	58	0	213, Jalan Seri Sentosa 6, Sitiawan, 32400	+6056722685
-Pusat Membaiki Kusyen & Canvas Wooi	29525	3058	45	58	0	4 Taman Ayer Tawar, Sitiawan, 32400	+60103382338
+Pusat Membaiki Kusyen & Canvas Wooi	29525	3058	45	0	0	4 Taman Ayer Tawar, Sitiawan, 32400	+60103382338
 RAMKA Travel and Tours Sdn.Bhd	22487	7426	8	58	0	30 Jalan Seri Sentosa 4, Sitiawan, 32400	+60125059712
 Shuan Fu	25815	2737	68	58	0	32400, 1014, Jalan Ling Sing Hang, Sitiawan	+60167388793
 WONG Electronics Service Centre(黄电子服务中心)	16412	59788	301	58	0	822, Pekan Gurney, Sitiawan, 32010	+60165589717
@@ -194,7 +194,7 @@ Pakwan Homestay	1866	32440	1	56	0	116 Taman Sri Manicavasagam\n, Sitiawan, 32000
 Siang Electrical Ayer Tawar	24439	4959	6	56	0	📌29, Lorong Biru 1, Taman Biru, 32400 Ayer Tawar, Sitiawan	+60125348410
 Taman Sg Wang 1	8225	26912	64	56	0	Lorong 2, Sitiawan, 32400	
 YS Gold Jewellery 016-5577166/05-6722827	25406	2768	6	56	0	64 MAIN ROAD, Sitiawan, 32400	+60165577166
-Coway Ayer Tawar	19512	9877	12	55	0	33 Lorong Matahari 1, Sitiawan, 32400	+601110049229
+Coway Ayer Tawar	19512	9877	12	0	0	33 Lorong Matahari 1, Sitiawan, 32400	+601110049229
 Coway Ayer Tawar	22238	7337	12	55	0	174 bawah, Medan Seri Indah, Taman Seri Indah, Ayer Tawar, Perak, Malaysia., Sitiawan, 32000	+60166939500
 乡味 Hiong Mi	25287	2236	44	55	0	237, Jalan Besar, Sitiawan, 32400	
 SK magic Ayer Tawar	47820	28444	359	54	0	Jalan Besar, 32400, Ayer Tawar, Perak	+60167715366

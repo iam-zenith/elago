@@ -1,5 +1,5 @@
 7-Eleven	30742	2392	31	99	1	19, Jalan Bacang 36, Pasir Gudang, 81750	+6072553457
-AKG Autoworks- EcoWorld Kota Masai	39663	9620	150	99	1	No 20 , Jalan Ekoperniagaan 3, Taman Kota Masai, Pasir Gudang, 81700	+60194736765
+AKG Autoworks- EcoWorld Kota Masai	39663	9620	150	99	0	No 20 , Jalan Ekoperniagaan 3, Taman Kota Masai, Pasir Gudang, 81700	+60194736765
 Amd Clinic Pasir Gudang	1126	6904	295	99	1	71, Jalan Serangkai 4, Pasir Gudang, 81700	+60128077720
 Balai Polis Taman Pasir Putih	34741	16823	133	99	0	Jalan Siakap 10, Taman Pasir Putih, Pasir Gudang, 81700	+6072524122
 CCC Masai	1069	7135	145	99	1	43 Jalan Serangkai 4, Pasir Gudang, 81700	+60127128857
@@ -119,9 +119,9 @@ Tanjong Puteri Golf and Resort	39862	38947	1	98	1	Jalan Tanjong Puteri 1, Pasir 
 Times Ceramica Sdn Bhd	61422	15061	124	98	1	Plo 153, Jalan Teruntum 3, Johor Bahru, 81700	+6072130130
 UPM Raflatac	8522	26784	124	98	1	Plo 434, Jalan Perak 4, Pasir Gudang, 81700	+6072551510
 ADTEC JTM Kampus PG & Senai	21811	29300	56	97	1	Kolej Teknologi Termaju (ADTEC JTM) Kampus Pasir Gudang, Jalan Gangsa, 81700	+6072544170
-AKG Autoworks- EcoWorld Kota Masai	50039	6928	150	97	1	No 20 , Jalan Ekoperniagaan 3, Taman Kota Masai, Pasir Gudang, 81700	+60194736765
-Al Kauthar Eduqids Kota Masai, Pasir Gudang Johor	46193	16276	84	97	1	4a Jalan Cermai 11, Pasir Gudang, 81700	+60108794569
-Al Kauthar Eduqids Kota Masai, Pasir Gudang Johor	44572	6866	84	97	1	4a Jalan Cermai 11, Pasir Gudang, 81700	+60108794569
+AKG Autoworks- EcoWorld Kota Masai	50039	6928	150	0	0	No 20 , Jalan Ekoperniagaan 3, Taman Kota Masai, Pasir Gudang, 81700	+60194736765
+Al Kauthar Eduqids Kota Masai, Pasir Gudang Johor	46193	16276	84	97	0	4a Jalan Cermai 11, Pasir Gudang, 81700	+60108794569
+Al Kauthar Eduqids Kota Masai, Pasir Gudang Johor	44572	6866	84	0	0	4a Jalan Cermai 11, Pasir Gudang, 81700	+60108794569
 Amaron PITSTOP Masai Battery Shop	1155	5330	87	97	1	No 73, Jalan Kiambang, Pasir Gudang, 81750	+60127339698
 Anfield Bundle 安菲中古衣店 Pasir Gudang	11320	20596	323	97	1	L2-57 Kompleks Pusat Bandar, Pasir Gudang, 81750	+60127219628
 Asam Pedas Kong Kong	15433	21470	16	97	1	3 Jalan Perjiranan 9/7, Pasir Gudang, 81700	+60187662655
@@ -250,7 +250,7 @@ Muhammad Garage	13841	5465	150	95	1	32, Jalan Cendana 13, Pasir Gudang, 81700	+6
 NSM Muslims Collections	2644	8591	239	95	0	S66, Kip Mart Masai, Persiaran Dahlia 2, Pasir Gudang, 81700	+601163141975
 PETRONAS - Taman Bukit Dahlia	3458	6691	41	95	0	166495, Jalan Masai Lama, Pasir Gudang, 81750	+6072543148
 Pasar Malam Jalan Betik	21833	4627	196	95	1	Jalan Betik, Pasir Gudang, 81700	
-Pasaraya Maslee, Taman Cendana	19347	3526	13	95	1	Taman Cendana, Pasir Gudang, 81750	
+Pasaraya Maslee, Taman Cendana	19347	3526	13	95	0	Taman Cendana, Pasir Gudang, 81750	
 Poliklinik Dr Abdullah	22254	4201	159	95	1	95, Jalan Betik 1, Pasir Gudang, 81700	+6072554560
 Poliklinik Rozikin	33917	38669	295	95	1	52, Jalan Pengkalan 5, Pasir Gudang, 81700	+6072712988
 Restoran Miqa	48804	3304	2	95	1	12, Jalan Jambu 2, Pasir Gudang, 81700	+60197709022
@@ -382,8 +382,8 @@ White Horse Ceramic Industries Tanjung Langsat	61002	20366	904	93	1	PLO 29, Kawa
 7-Eleven	4562	15906	31	92	1	29 Jalan Mawar 1, Pasir Gudang, 81700	
 Anchor Barbershop	33154	40533	110	92	1	6978, Jalan Pasir Merah, Pasir Gudang, 81700	+60108868443
 Anjung Selera Nasi Ayam	18380	26866	2	92	1	NO 1,KEBAYAN SENA, Jln 10/17, Pasir Gudang, 81700	+601161220465
-Anne Nur Bridal Gallery	48958	4476	72	92	1	56 Jalan Jambu 9, Pasir Gudang, 81700	+60186624426
-Anne Nur Bridal Gallery	31277	2074	72	92	1	56 Jalan Jambu 9, Pasir Gudang, 81700	+60186624426
+Anne Nur Bridal Gallery	48958	4476	72	92	0	56 Jalan Jambu 9, Pasir Gudang, 81700	+60186624426
+Anne Nur Bridal Gallery	31277	2074	72	0	0	56 Jalan Jambu 9, Pasir Gudang, 81700	+60186624426
 Asia Trans Supply Chain Sdn Bhd	17783	15821	244	92	1	537 Jalan Keluli 12, Pasir Gudang, 81700	+6072529866
 Banana Barbershop Pasir Gudang	45863	6406	110	92	1	67, Jalan Rambai 12, Pasir Gudang, 81700	+60149386345
 Bank Islam Malaysia Berhad - Pasir Gudang	12731	19621	178	92	0	Pusat Perdagangan, 11, Jalan Bandar, Pasir Gudang, 81700	+6072668999
@@ -520,7 +520,7 @@ Barbershop Aiman	49754	9378	110	89	1	11 Jalan Tembikai 9, Pasir Gudang, 81700
 Chia Hardware and Machinery Trading	31175	2419	71	89	1	35 37 & 39, Jalan Bacang 36, Pasir Gudang, 81700	+6072551388
 Cubana Edar	7890	16149	31	89	1	17 Jalan 9/19, Pasir Gudang, 81700	+60127251190
 DGM Motorsport	42012	7366	134	89	1	NO 3, 3A, Jln Mangga 1, Pasir Gudang, 81750	+60177419776
-ECO Business Park 3	37449	10486	27	89	1	Jalan Kota Masai, Pasir Gudang, 81700	
+ECO Business Park 3	37449	10486	27	89	0	Jalan Kota Masai, Pasir Gudang, 81700	
 Eco Tropics at Iskandar Malaysia	41733	5177	80	89	1	1 Jalan Rambai 1, Pasir Gudang, 81700	+6072522255
 Far East Mobile Studio	22659	3537	53	89	1	NO 63, Jalan Betik 1, Pasir Gudang, 81700	+60135019811
 Fiffy Babymall Kota Masai	36705	7574	386	89	1	10, Jalan Ekoperniagaan 1, Pasir Gudang, 81700	+6072553122
@@ -544,11 +544,11 @@ Surau Al-Hafiz	10621	8778	36	89	1	Jln Semerbak 1, Pasir Gudang, 81700
 Swee Hing Tyres	31459	1828	104	89	1	1a Jalan Bacang 37, Pasir Gudang, 81700	+6072895034
 Taman Kota Masai	33211	5975	243	89	1	67 Jalan Ciku 28, Pasir Gudang, 81700	+60167393303
 Taman Pasir Putih, Pasir Gudang, Johor	33843	14951	64	89	0	Pasir Gudang, 81700	+60179947590
-Taman Pasir Putih, Pasir Gudang, Johor	35766	19809	64	89	0	Pasir Gudang, 81700	+60179947590
+Taman Pasir Putih, Pasir Gudang, Johor	35766	19809	64	0	0	Pasir Gudang, 81700	+60179947590
 Taman Tanjung Puteri Resort	34531	31429	27	89	1	Pasir Gudang	+60174687530
 Taman Tanjung Puteri Resort	33239	28502	27	89	1	Pasir Gudang	+60174687530
 Tanah Perkuburan Islam Kampung Pasir Putih,Pasir Gudang	32802	40941	307	89	1	379, Jalan Limbungan, Pasir Gudang, 81700	
-Temu & Co - Nasi Ayam & Kopi	1108	8034	2	89	1	22 Jalan Serangkai 13, Pasir Gudang, 81700	+601113005708
+Temu & Co - Nasi Ayam & Kopi	1108	8034	2	0	0	22 Jalan Serangkai 13, Pasir Gudang, 81700	+601113005708
 Tmn Pasir Putih, Pasir Gudang	38075	17840	64	89	0	Pasir Gudang	
 Tnb Motor	38468	8343	61	89	1	34, Jalan Ekoperniagaan 2, Pasir Gudang, 81700	+60104627388
 WR Performance	36300	8997	134	89	1	81700, 3, Jalan Ekoperniagaan 3, Pasir Gudang	+601123282890
@@ -669,7 +669,7 @@ Tips Motorsport	22647	4979	150	86	1	75, Jalan Cempedak 1, Pasir Gudang, 81700	+6
 U Tintz Pasir Gudang	2702	7866	340	86	1	19, Jalan Serangkai 5, Pasir Gudang, 81700	+60167033000
 Zya Dr Jeans	49658	9820	188	86	1	No 10, Jalan Tembikai 10, Pasir Gudang, 81700	+60137198585
 koo cushion masai enterprise	44504	7780	491	86	1	95, Jln Mangga 7, Pasir Gudang, 81700	+60126438052
-Abenik Nasi Kukus Pusat Bandar	8323	14803	147	85	1	28 Jalan Mawar 9, Pasir Gudang, 81700	+60197551757
+Abenik Nasi Kukus Pusat Bandar	8323	14803	147	85	0	28 Jalan Mawar 9, Pasir Gudang, 81700	+60197551757
 Alfagomma Asia Sdn Bhd	6809	25803	262	85	1	PLO 405, Jalan Perak 4, Pasir Gudang, 81700	+6072572000
 Alfagomma Malaysia Sdn Bhd	6991	26321	857	85	1	PLO 344, Jalan Perak 4, Pasir Gudang, 81700	+6072572000
 All Cosmos Industries (Malaysia Fertiliser Manufacturing Plant, Jln Suasa)	22254	39988	964	85	1	PLO 442, Jalan Suasa, Pasir Gudang Industrial Estate, Johor Bahru, 81700	+6072528066
@@ -694,7 +694,7 @@ OJ OPTICAL	11485	20812	258	85	1	L2-15, KOMPLEKS PUSAT, Pasir Gudang, 81700	+6011
 One Garden and Nursery	27681	4443	298	85	0	ONE Garden & Nursery, Jalan Duku 14, Pasir Gudang, 81700	+60177166657
 PDB Pasir Gudang Terminal	12419	40924	316	85	1	Jalan Sawit 2, Pasir Gudang	
 PEC (Malaysia) Sdn Bhd	6377	30966	262	85	1	wikipedia MY, PLO 331, Jalan Tembaga 1, Pasir Gudang, 81700	+6072521633
-Padang Futsal Taman Mawar	3788	20909	129	85	1	Jalan Mawar 41, Taman Mawar, Pasir Gudang, 81700	
+Padang Futsal Taman Mawar	3788	20909	129	85	0	Jalan Mawar 41, Taman Mawar, Pasir Gudang, 81700	
 Pustaka Azhar Cawangan Kota Masai	49914	7713	194	85	1	21, Jalan Tembikai 3, Pasir Gudang, 81700	+6072559157
 RelyOn Johor Bahru (Firefighting Training Ground)	19979	40176	620	85	1	Jalan Pukal, Pasir Gudang, 81700	+60326392639
 RelyOn Johor Bahru (Formerly known as MSTS Johor Training Center)	11923	44077	620	85	1	Oasis Complex, Landing Craft Jetty, Johor Port, Pasir Gudang, 81700	+60326392639
@@ -766,7 +766,7 @@ kimlee colour & paints trading	22795	4261	274	84	0	Jalan Cempedak 1, Pasir Gudan
 perjiranan 10 Pasir Gudang	17533	28636	80	84	1	9 Jalan 10/2, Pasir Gudang, 81700	
 廖爸爸 肉骨茶	33717	14538	409	84	1	55 Jalan Asli 17, Pasir Gudang, 81700	+60167939187
 9111 Auto Detailing	20986	4909	404	83	1	19, Jl. Cendana 9/1, Pasir Gudang, 81700	+60133638991
-Abenik Nasi Kukus Pusat Bandar	10973	16988	147	83	1	28 Jalan Mawar 9, Pasir Gudang, 81700	+60197551757
+Abenik Nasi Kukus Pusat Bandar	10973	16988	147	0	0	28 Jalan Mawar 9, Pasir Gudang, 81700	+60197551757
 Bateriku.com Southern	4357	10520	87	83	1	2 Jalan Sejambak 14, Pasir Gudang, 81700	+60196998279
 Bowling Alley	39884	38773	368	83	1	Kg Pasir Putih, Pasir Gudang, 81700	+60179772479
 Celcomdigi Express Lotus’s Eco Tropics Kota Masai Pasir Gudang	36141	6244	384	83	0	L5 PTD 117754, LOTUS'S KOTA MASAI JALAN EKO PERNIAGAAN,TAMAN KOTA MASAI, Pasir Gudang, 81700	+60167167624
@@ -818,9 +818,9 @@ Gelanggang Futsal Perjiranan 9	20941	25692	458	82	1	Jalan 9/7, Pasir Gudang, 817
 Genius Generation Childcare Centre	47678	4273	106	82	1	No. 1, Jalan Jambu 8, Pasir Gudang, 81700	+60146641744
 Guan Chong Berhad	20645	34439	72	82	1	273 Jalan Timah 2, Pasir Gudang, 81700	+6072511588
 Homestay Pasir Gudang	46455	7284	70	82	1	19, Jalan Nenas 1, Pasir Gudang, 81700	+60127510950
-Lubuk Pakaian Kanak-Kanak RM5 Pasir Gudang	49032	3924	386	82	1	59 Jalan Jambu 8, Pasir Gudang, 81700	+60105085157
+Lubuk Pakaian Kanak-Kanak RM5 Pasir Gudang	49032	3924	386	82	0	59 Jalan Jambu 8, Pasir Gudang, 81700	+60105085157
 Nasi Kandar Hijrah	36790	5831	2	82	1	6A, Jalan Ekoperniagaan 12, Pasir Gudang, 81700	+60127786404
-Padang Futsal Taman Mawar	7611	14148	129	82	0	Jalan Mawar 41, Taman Mawar, Pasir Gudang, 81700	
+Padang Futsal Taman Mawar	7611	14148	129	0	0	Jalan Mawar 41, Taman Mawar, Pasir Gudang, 81700	
 Panagawa Sdn Bhd	27369	25132	848	82	1	Plo 527, Jalan Keluli 5, Pasir Gudang, 81700	+6072516228
 Pusat Tuisyen Pasir Emas	33655	39796	433	82	1	5A, Jalan Pengkalan 5, Pasir Gudang, 81700	+60122440343
 Pusat Tuisyen Riang Pintar	47575	3185	433	82	1	57, Jalan Jambu Utama, Pasir Gudang, 81700	+60167343226
@@ -933,7 +933,7 @@ Masjid Al-Munawwarah	31334	4942	36	79	1	Jalan Ciku Utama 2, Pasir Gudang, 81700
 Mss Asia Logistic Sdn Bhd	7941	28965	4	79	1	244 Jalan Emas, Pasir Gudang, 81700	+60137313916
 Nasi Lemak Seri Tanjung	16452	29294	2	79	1	32, Jalan 10/2, Pasir Gudang, 81700	+60177555352
 Pakya Corner	50597	7290	16	79	0	47, Jalan Tembikai 2, Pasir Gudang, 81700	
-Pasaraya Maslee, Taman Cendana	15007	4590	13	79	0	Taman Cendana, Pasir Gudang, 81750	
+Pasaraya Maslee, Taman Cendana	15007	4590	13	0	0	Taman Cendana, Pasir Gudang, 81750	
 Pasir Gudang Homestay	43798	19827	1	79	1	16 Jalan Selasih 26, Pasir Gudang, 81700	+60127692524
 Pejabat Laut Pasir Gudang	12014	35130	133	79	1	Pejabat Laut Pasir Gudang, Lot 51602, Jalan Besi, 81700	+6072511567
 Pt. Venture Technocom Sdn.bhd	14034	3408	250	79	0	Jalan Firma 1 Tebrau,Johor,Malaysia, Pasir Gudang	
@@ -961,8 +961,8 @@ Kolam Pancing Udang Biru Pasir Gudang	20167	4774	334	78	1	42 Jalan Cendana 9, Pa
 Kolam Pancing Udang Biru Pasir Gudang	15143	3864	334	78	1	10 Jalan Cendana 3, Pasir Gudang, 81700	+60196610690
 Kredit Komuniti - Pinjaman Peribadi Berdaftar PasirGudang Cik Syikin	12231	19072	279	78	1	2 Jalan Bandar, Pasir Gudang, 81700	+60187929389
 Lotte Chemical Titan	57839	25692	303	78	1	Industrial Estate, PLO 8, Jalan Nibong 1, Johor Bahru, 81700	+6072538888
-MKPP Enterprise M Sdn Bhd	39247	8281	303	78	1	44 Jalan Ekoperniagaan 2, Taman Kota Masai, Pasir Gudang, 81700	+6072559985
-MKPP Enterprise M Sdn Bhd	34389	2816	303	78	1	44 Jalan Ekoperniagaan 2, Taman Kota Masai, Pasir Gudang, 81700	+6072559985
+MKPP Enterprise M Sdn Bhd	39247	8281	303	78	0	44 Jalan Ekoperniagaan 2, Taman Kota Masai, Pasir Gudang, 81700	+6072559985
+MKPP Enterprise M Sdn Bhd	34389	2816	303	0	0	44 Jalan Ekoperniagaan 2, Taman Kota Masai, Pasir Gudang, 81700	+6072559985
 Malaysia Marine and Heavy Engineering Holdings Berhad - MHB	29661	36453	233	78	1	18 Jalan Pekeliling, Pasir Gudang, 81700	+6072682111
 Masjid Almunawarah. Jalan Ciku 8. Taman Kota Masai	31493	4975	36	78	1	Pasir Gudang	
 Mox Linde & Gases, Pasir Gudang	14814	30336	236	78	1	2 Jalan Gangsa, Pasir Gudang, 81700	+6072511652
@@ -1140,7 +1140,7 @@ Nasi Padang Kota Masai	40431	2319	108	77	0	79 Jalan Ekoperniagaan 27, Kampung Pa
 Ninso Pasi Gudang	13590	18229	245	77	0	Jalan Bandar, Kampung Pasir Gudang, 81700	
 No Barbershop	1797	7720	224	77	1	42,Jalan Serangkai 18, Taman Bukit Dahlia 81700 pasir gudang, 81900	+601132366924
 Nurich Training and Rehab Centre	18090	1675	466	77	1	16b, Jln Rusa 3, Pasir Gudang, 81700	+601155819276
-Nursery U Garden 优植园艺	17561	2369	298	77	1	Nursery u garden\nPTD 185183, Jalan Kelisa 1, Taman Scientex, 81700 Pasir Gudang, Johor	+60193377977
+Nursery U Garden 优植园艺	17561	2369	298	0	0	Nursery u garden\nPTD 185183, Jalan Kelisa 1, Taman Scientex, 81700 Pasir Gudang, Johor	+60193377977
 OYO 89772 Roselyn Inn	42808	7348	80	77	0	NO 41, 01, Jalan Mangga 1, Pasir Gudang, 81700	
 Olympia fitness equipment Malaysia	44299	6697	49	0	0	1 Jalan Belati 2, Tebrau, 81300	+60167133714
 Open Yard 8A, Johor Port	21037	45032	664	77	0	Jalan Pelabuhan, 81700 Pasir Gudang, Johor	
@@ -1195,7 +1195,7 @@ Sekolah Rendah Agama Taman Mawar	6667	16065	63	77	1	Jalan Mawar, Taman Mawar, Pa
 Selera Roti Man	33911	39991	44	77	0	Jalan Tenang, Pasir Gudang, 81700	
 Seruling Emas	3908	6707	590	77	0	No 02-GF, Takan Bukit Dahlia, 81700	
 Seven One Five Autopart	33882	17826	150	77	0	6 Jalan Berlian, Johor Bahru, 81100	
-Shell	10883	15050	122	77	1	Lot PTD 69991, Jalan Bandar, Pasir Gudang, 81700	+6072514562
+Shell	10883	15050	122	0	0	Lot PTD 69991, Jalan Bandar, Pasir Gudang, 81700	+6072514562
 Shell Malaysia Trading	10991	29358	122	77	0	Pasir Gudang	+6072502150
 Sin Sin Optic Centre	11360	20699	327	77	0	LOT 49187, Kompleks Pusat Bandar, Pasir Gudang, 81700	
 Smart Bee Grocer	4664	10897	350	77	0	54 Jalan Sejambak 14, Pasir Gudang, 81750	
@@ -1236,7 +1236,7 @@ BTK Garage	35202	23232	150	76	1	12, Jl. Seluang 35, Pasir Gudang, 81700	+6017970
 Eco Lotus Umobile - Kota Masai	37586	6706	156	76	1	4 Jalan Nenas 7, Pasir Gudang, 81700	+60187901180
 Efco	28018	33816	441	76	1	Zon, PLO 454, 10, Jalan Keluli, Pasir Gudang, 81700	+6072564366
 Flat MMHE	19535	28994	243	76	0	5 Lorong 4, Pasir Gudang, 81700	+60177714917
-Halawashop	7019	9171	13	76	1	16 Jalan Bandar, Pasir Gudang, 81700	+60197788492
+Halawashop	7019	9171	13	76	0	16 Jalan Bandar, Pasir Gudang, 81700	+60197788492
 Homestay Insyirah	569	8990	1	76	1	22, Jalan Serangkai 16, Pasir Gudang, 81700	+60177187634
 Kedai jajan & jeruk asam, pemborong makanan ringan Dan hamper	30623	2089	135	76	1	10 Jalan Bacang 37, Pasir Gudang, 81700	+60127622153
 Klasik Seafood	50580	9751	95	76	0	Jalan Tembikai 10, Pasir Gudang, 81700	
@@ -1298,7 +1298,7 @@ Poliklinik Sihat Kota Masai	44276	6333	188	75	1	1 Jalan Rambai 12, Pasir Gudang,
 Pondok SRSL Jalan Rusa	20007	1272	45	75	0	Jalan Rusa, Pasir Gudang	
 Pos Srs Lavender, Taman Scientex	19979	1491	27	75	0	Taman Scientex, Masai, 81700	
 Seri Delima Corner	49658	8851	2	75	1	10, Jalan Tembikai 6, Pasir Gudang, 81700	+60137829642
-Taman Air Biru Pasir Gudang	17317	23664	64	75	0	Taman Air Biru, Pasir Gudang, 81700	
+Taman Air Biru Pasir Gudang	17317	23664	64	0	0	Taman Air Biru, Pasir Gudang, 81700	
 Tiaraa Homestay Pasir Gudang	7122	8745	1	75	1	59, Jalan Sejambak 8, Pasir Gudang, 81700	+60127142143
 Tok Nan Cafe	2747	7753	2	75	1	19A, Jalan Serangkai 5, Pasir Gudang, 81700	+60137494949
 Uncle Sabry's Pizza	18483	22266	47	75	0	7 Jalan Sena, Pasir Gudang, 81700	+60197663010
@@ -1314,11 +1314,11 @@ Kebayan Seri Wani , nasi beriani	24200	24292	16	74	1	Kebayan Seri Wani, Nasi Ber
 Klinik Dr Ko Kota Masai	39452	7634	188	74	1	No. 40 (GF, Jalan Ekoperniagaan 1, Pasir Gudang, 81700	+60133342846
 Koperasi Pelabuhan Johor Berhad	17345	24674	72	74	1	14, Jln 10/17, Pasir Gudang, 81707	+6072510819
 Kuntuman Dahlia HOMESTAY	12146	5229	1	74	1	14, Jalan Sekuntum 21, Pasir Gudang, 81700	+60107607265
-Lubuk Pakaian Kanak-Kanak RM5 Pasir Gudang	50152	7652	386	74	1	59 Jalan Jambu 8, Pasir Gudang, 81700	+60105085157
+Lubuk Pakaian Kanak-Kanak RM5 Pasir Gudang	50152	7652	386	0	0	59 Jalan Jambu 8, Pasir Gudang, 81700	+60105085157
 MR DIY	5643	12562	38	74	1	18 Jalan Serangkai 27, Pasir Gudang, 81700	+60389611338
 MW Rich Container	25684	16530	815	74	1	572 Jalan Keluli 10, Pasir Gudang, 81700	+60197081916
 Master Audio Accessories and Air Conditioning	31089	2003	150	74	1	30, Jalan Bacang 37, Pasir Gudang, 81700	+60167472829
-McDonald's (Lot AT1, Part of Bookstore Unit, No. 3, Jalan Masai, 81750 Johor Bahru)	14262	3274	32	74	1	3 Jalan Masai Lama, 81750	+6073557099
+McDonald's (Lot AT1, Part of Bookstore Unit, No. 3, Jalan Masai, 81750 Johor Bahru)	14262	3274	32	0	0	3 Jalan Masai Lama, 81750	+6073557099
 Nasi Beriani Malaya	1973	7383	44	74	1	10, Jalan Serangkai 4, Pasir Gudang, 81700	+601115833716
 Nasi Kukus & Nasi Lemak Kukus Ayam Berempah Ezral NK	49937	7218	2	74	1	No21, Jalan Tembikai 2, Pasir Gudang, 81700	+60197199191
 Nasi Lemak Wak Lan - Lan Kuih	33957	37780	74	74	1	100 Jalan Pengkalan 5, Pasir Gudang, 81700	+60197426043
@@ -1355,7 +1355,7 @@ Dewan Paduka Event Space	38957	8115	72	73	0	No.33, Jalan Ekoperniagaan 2, Eco Bu
 Dhia Motorsport	42302	7680	134	73	1	22, Jln Mangga 7, Pasir Gudang, 81700	+60143582528
 Fateh Security	20405	3080	45	73	1	11-A, Jalan Perdagangan Damai, Pasir Gudang, 81700	+60167116538
 Gerai Wak Lan	33791	37577	74	73	1	100, Jalan Pengkalan 5, Pasir Gudang, 81700	+60197426043
-Halawashop	12908	19096	13	73	1	16 Jalan Bandar, Pasir Gudang, 81700	+60197788492
+Halawashop	12908	19096	13	0	0	16 Jalan Bandar, Pasir Gudang, 81700	+60197788492
 Hares Mini Market	34736	16679	13	73	1	28, Jalan Siakap 10, Pasir Gudang, 81700	+6072561505
 Harta Tanah Orang Lama	20974	24115	32	73	1	NO 1 JALAN TENANG 3 KAMPUNG PASIR PUTIH, Pasir Gudang, 81700	+60177917982
 Hock Heng Tyre & Service Enterprise	31448	2024	150	73	1	32 - 34, Jalan Bacang 37, Pasir Gudang, 81700	+6072563298
@@ -1377,7 +1377,7 @@ Pusat Rawatan Dsufi	44043	7666	172	73	1	84 , jalan mangga 7 , taman kota masai p
 Qasa D Qaseh Home Space Event	32551	27870	72	73	0	No 51, Jln Kaloi 1, Pasir Gudang, 81700	+60197005645
 RNR Bundle	6456	11778	239	73	1	No 8, Kedai MPJBT, Jalan Seroja, Taman Plentong Baru, Pasir Gudang, 81750	+60177475981
 RNZ Rose Frozen	34036	4375	55	73	0	10, Jalan Ciku 18, Pasir Gudang, 81700	+60197276612
-Restoran AlKhalifa	10780	19235	2	73	1	No.34 Jalan Mawar Merah 4/1, Kawasan Perindustrian Pasir Gudang, 81700	+60197234060
+Restoran AlKhalifa	10780	19235	2	73	0	No.34 Jalan Mawar Merah 4/1, Kawasan Perindustrian Pasir Gudang, 81700	+60197234060
 Rocco’s Coffee	22095	4536	10	73	1	Tapak penjaja, jalan perdangangan damai, off, Jalan Betik, Pasir Gudang, 81700	+601111331420
 SL Steady	1553	7652	143	73	1	33, Jalan Serangkai 11, Pasir Gudang, 81700	+60168685148
 Sekolah Mengah Pasir Gudang 2	7816	15814	102	73	1	Pasir Gudang	
@@ -1393,7 +1393,7 @@ Taman Scientix Pasir Gudang	17811	1586	27	73	0	Jalan Nuri Taman Scientex, Pasir 
 Technofibre International Sdn Bhd	23494	3704	45	73	1	10 Jalan Cempedak 3, Pasir Gudang, 81700	+6072552181
 Teddy Auto	42194	7693	45	73	1	20, Jln Mangga 7, Pasir Gudang, 81700	+60194540795
 Tmn Bukit Dahlia	10894	8634	64	73	0	Pasir Gudang	+7338180
-Uncle Sabry's Pizza	17977	26917	47	73	1	7 Jalan Sena, Pasir Gudang, 81700	+60197663010
+Uncle Sabry's Pizza	17977	26917	47	0	0	7 Jalan Sena, Pasir Gudang, 81700	+60197663010
 WL Daiko Auto Sdn Bhd	50113	7577	87	73	1	26 , 26A, 28, Jalan Tembikai 3, Pasir Gudang, 81700	+60182879808
 Wan Pool Villa Kota Masai	39844	571	72	73	0	2 jalan Belimbing 8 taman kota masai, Pasir Gudang, 81700	+60127645688
 Warung Surau Ciku	31982	4956	74	73	1	Jalan Ciku 8, Pasir Gudang, 81700	
@@ -1506,7 +1506,7 @@ Pertubuhan Penganut Dewa Sri Mariamman Kota Masai	44868	11272	264	70	1	Jalan Man
 Pinky Restoren Masai	2395	6980	307	70	0	Jalan Masai Lama, Pasir Gudang	
 Pusat Tuisyen Nadi Intelek	49743	8529	287	70	1	16A, Jalan Tembikai 5, Pasir Gudang, 81700	+601117724228
 Pusat Tuisyen Teguh Intelek	3055	8297	433	70	1	No 1B, Jalan Serangkai 11, Pasir Gudang, 81750	+6072527113
-Restoran AlKhalifa	3578	32716	2	70	1	No.34 Jalan Mawar Merah 4/1, Kawasan Perindustrian Pasir Gudang, 81700	+60197234060
+Restoran AlKhalifa	3578	32716	2	0	0	No.34 Jalan Mawar Merah 4/1, Kawasan Perindustrian Pasir Gudang, 81700	+60197234060
 STYLE Vision MASAI	2241	6562	357	70	1	LOT NO : A007/T025-026-027 KIP MART MASAI, MUKIM PLENTONG, JLN MASAI, Pasir Gudang, 81700	+60107173495
 Selatan Timur Corner	2850	7503	2	70	1	1 Jalan Serangkai 5, Pasir Gudang, 81700	+60183944901
 Smart Reader English Tutorial	19074	1230	287	70	1	No. 8B, Jalan Rusa, Pasir Gudang, 81700	+60167676794
@@ -1552,7 +1552,7 @@ UO Superstore	11047	20439	13	69	0	Kompleks Pusat Bandar, Pasir Gudang, 81750	+60
 WAZIMotocraft	41864	7808	268	69	0	3, Jln Mangga 7, Pasir Gudang, 81700	+601116174733
 Balai Komuniti Zon Air Biru 2	17282	24996	232	68	0	1 Jalan 10/17, Pasir Gudang, 81700	+60108879551
 Bitara Halls Event Space	46341	14620	72	68	0	60 Jalan Cermai 3, Pasir Gudang, 81700	+60107613835
-Bubur Ayam Dahlia Pasir Gudang JB	26436	19592	152	68	0	Tapak Penjaja Jalan Serangkai 1 , Taman Bukit Dahlia , 81700 Pasir Gudang Johor	+60177532735
+Bubur Ayam Dahlia Pasir Gudang JB	26436	19592	152	0	0	Tapak Penjaja Jalan Serangkai 1 , Taman Bukit Dahlia , 81700 Pasir Gudang Johor	+60177532735
 Bubur Ayam Dahlia Pasir Gudang JB	3367	7773	152	68	0	Tapak Penjaja Jalan Serangkai 1 , Taman Bukit Dahlia , 81700 Pasir Gudang Johor	+60177532735
 CBL Money Transfer	19677	26707	355	68	0	14, Jalan 9/9, Pasir Gudang, 81700	+6072513534
 Citra Hall	40874	8179	302	68	0	59, Jalan Ekoperniagaan 2, Pasir Gudang, 81700	+60179343595
@@ -1660,7 +1660,7 @@ GE LED Electrical Suppliers	46489	6855	358	65	0	Jln Rambai 11, Pasir Gudang, 817
 Inno Wangsa Oils And Fats	27716	39564	124	65	0	PLO 455, Jalan Suasa, Pasir Gudang, 81700	+6072553888
 Kg Sri Bahagia	34548	16386	64	65	0	45 Jalan Siakap 8, Pasir Gudang, 81700	
 Mairaa Homestay Pasir Gudang	34173	32775	1	65	0	No 46 Jalan Lampam 8, Taman Tanjung Puteri Resort, Pasir Gudang, 81700	+60127142143
-Mid Vill Logistic Company	16224	29777	244	65	0	10 Jalan Perjiranan 10, Pasir Gudang, 81700	+60137202269
+Mid Vill Logistic Company	16224	29777	244	0	0	10 Jalan Perjiranan 10, Pasir Gudang, 81700	+60137202269
 Mycarshop auto accessories	20963	4700	87	65	0	No.13,13-01 Jalan Cendana 9/1 Taman Cendana, Pasir Gudang, 81700	+60127778442
 NSF Engineering Sdn Bhd - Trading Department	24507	18991	45	65	0	PLO 819A, Jalan Platinum 4, Platinum Business Park, Kawasan Perindustrian Pasir Gudang, Zon 12B, 81700	+6072557761
 Nfauzi Services - m Sdn Bhd	34366	16293	45	65	0	9 Jalan Siakap 8, Pasir Gudang, 81700	+6072525244
@@ -1855,9 +1855,9 @@ Kedai Telekomunikasi WST	8994	16284	144	59	0	NO 47, Jalan Mawar 1, Pasir Gudang,
 Keria Gula Melaka Cik Ita	50255	7765	74	59	0	Red Mart, 34 Jalan Tembikai 8, Pasir Gudang, 81700	+601128689786
 Ladies Hair Saloon & Beauty	9699	8690	224	59	0	48 Jalan Semerbak 2, Pasir Gudang, 81700	+60127504006
 Meiyer Sdn Bhd	15154	31621	293	59	0	Lot 8, Jalan Gangsa 2, Pasir Gudang, 81700	+6072511890
-Murtabak Cheese Cendana Pasir Gudang	17544	4992	2	59	0	Bersebelahan dewan serbaguna Taman Cendana, Pasir Gudang, 81700	+60177280134
+Murtabak Cheese Cendana Pasir Gudang	17544	4992	2	0	0	Bersebelahan dewan serbaguna Taman Cendana, Pasir Gudang, 81700	+60177280134
 Nasi Briyani Haji Karim	19023	27081	2	59	0	20, KEBAYAN Jalan Jati, Pasir Gudang, 81700	+601127345646
-Nasi Campo 3 Meja	20161	26250	2	59	0	Perjiranan 9\n, Pasir Gudang	+60177603837
+Nasi Campo 3 Meja	20161	26250	2	0	0	Perjiranan 9\n, Pasir Gudang	+60177603837
 Parrot World Paradise	47746	2750	273	59	0	49A, JALAN JAMBU 1, TAMAN KOTA MASAI JOHOR BAHRU, Pasir Gudang, 81700	+60197533086
 Permata Qalbi Event Hall	48071	4491	72	59	0	20a Jalan Jambu 9, Pasir Gudang, 81700	+601115194763
 Pondok Ngaji -QSPQ	34565	31582	287	59	0	20 Jalan Lampam 21, Pasir Gudang, 81700	+60139939963
@@ -1911,7 +1911,7 @@ Boommzzz Corner	32876	36448	147	57	0	4 Jalan Tenang, Pasir Gudang, 81700	+601772
 Cendol, goreng pisang kak Linda	34480	40181	147	57	0	109.jln sek agama kg Pasir Putih Pasir gudang Pasir Gudang, 81700	+601135985068
 Fair Carwash	50124	8017	404	57	0	9, Jalan Tembikai 7, Pasir Gudang, 81700	+601127348133
 Genius Ayden	3942	7178	287	57	0	5A, Jalan Seharum 5, Pasir Gudang, 81700	+60162832420
-Ikleens Factory Outlet	17493	4320	408	57	0	No 3,(PTD222279) Jalan IHP 1/8, Kawasan Perindustrian Halal Park, Pasir Gudang, 81700	+60173545707
+Ikleens Factory Outlet	17493	4320	408	0	0	No 3,(PTD222279) Jalan IHP 1/8, Kawasan Perindustrian Halal Park, Pasir Gudang, 81700	+60173545707
 KejosPerfect Printing	7679	21102	6	57	0	18 Jalan Mawar 46, Pasir Gudang, 81700	+60197990149
 Kim Heng Tyre and Car Service Centre	30213	1784	189	57	0	Jalan Bacang, Pasir Gudang, 81700	+6072511253
 Midas Carpet and Decor	21003	5155	338	57	0	24, Jl. Cendana 9/1, Pasir Gudang, 81700	+601110030682
@@ -1935,7 +1935,7 @@ Sehcom Industries Sdn. Bhd	20548	34565	26	57	0	PLO 291, Jalan Timah 2, Pasir Gud
 Selera Sedap Sokmo	9505	8608	44	57	0	12 Jalan Semerbak 2, Pasir Gudang, 81700	+60179701351
 Surau Johor Port	15154	40709	36	57	0	Jalan Pasir Gudang, 81700	
 Syalala Homestay	36744	30351	1	57	0	26 Jalan Lampam 38, Pasir Gudang, 81700	+60137144297
-Syalala Homestay	34269	32857	1	57	0	26 Jalan Lampam 38, Pasir Gudang, 81700	+60137144297
+Syalala Homestay	34269	32857	1	0	0	26 Jalan Lampam 38, Pasir Gudang, 81700	+60137144297
 TML Remittance Center	21521	26661	355	57	0	No 9, Jalan Perjiranan 9/7, Pasir Gudang, 81700	+6072511345
 Taman Komuniti Mawar - TMF5	4113	15723	146	57	0	Taman Mawar Pasir Gudang, 81700	+60127320291
 Uncle Rasta Distro	43263	8862	28	57	0	49A Jalan Mangga 1, Pasir Gudang, 81700	+60127593318
@@ -1960,7 +1960,7 @@ Cs steel & iron engineering (jm0614917-D)专业白钢与铁器工程 johor bahru
 D Ilham Transport and Logistics	11218	7555	72	56	0	75, Jalan Semerbak 20, Pasir Gudang, 81700	+60127957041
 Dessertqueen Cake & Dessert	5887	11756	68	56	0	4 Jalan Serangkai 16, Pasir Gudang, 81700	+60122501526
 Hada Beauty and Spa	37939	6433	224	56	0	25B, Jln Ekoperniagaan 8, Pasir Gudang, 81700	+60195082756
-Ikleens Factory Outlet	17863	35013	408	56	0	No 3,(PTD222279) Jalan IHP 1/8, Kawasan Perindustrian Halal Park, Pasir Gudang, 81700	+60173545707
+Ikleens Factory Outlet	17863	35013	408	0	0	No 3,(PTD222279) Jalan IHP 1/8, Kawasan Perindustrian Halal Park, Pasir Gudang, 81700	+60173545707
 Ikobana Kota Masai	49481	5020	244	56	0	15 Jalan Jambu 11, Pasir Gudang, 81700	+601169383379
 Jantan's Barberia Barbershop	21361	27249	110	56	0	Unnamed Road, Pasir Gudang, 81700	+60179933947
 Jayausaha Kredit Komuniti	4704	10739	279	56	0	54 Jalan Sejambak 14, Pasir Gudang, 81700	+60127306929
@@ -1976,7 +1976,7 @@ Pasar Malam	22402	2087	252	56	0	Jalan Kota, Pasir Gudang
 Posstore Taman Air Biru	19501	26340	4	56	0	47 Jalan 9/17 Taman Air Biru Pasir Gudang, 81700	+60177557871
 Pusat Dialisis Sinar Care	13323	18352	381	56	0	LOT 204273, Jalan Bandar, Pasir Gudang, 81700	+60167444237
 Pusat Tuisyen Dunia Kasturi	12038	7978	50	56	0	Jalan Semerbak 20, Pasir Gudang, 81700	+60129740800
-Pusat Tuisyen Dunia Kasturi	5165	9928	50	56	0	Jalan Semerbak 20, Pasir Gudang, 81700	+60129740800
+Pusat Tuisyen Dunia Kasturi	5165	9928	50	0	0	Jalan Semerbak 20, Pasir Gudang, 81700	+60129740800
 Pusat Tuisyen Sri Wibawa	13653	5065	50	56	0	24a Jalan Cendana 13, Pasir Gudang, 81700	+60127376210
 SC Southern Tours & Travel	20161	2959	8	56	0	No. 5, Jalan Perdagangan Damai, Pasir Gudang, 81700	+60167100843
 Sinar Permata Solution	2741	8863	23	56	0	44 Persiaran Dahlia 2, Pasir Gudang, 81700	+60179464779
@@ -1998,7 +1998,7 @@ Coway Pasir Gudang	12606	19551	12	55	0	12, Jalan Bandar, Kawasan Perindustrian P
 D'Sufi Homestay Pasir Gudang	52127	3745	1	55	0	41 Jalan Pulasan 4, Pasir Gudang, 81700	+60182481077
 Dr Computer	50597	8057	259	55	0	14 Jalan Tembikai 8, Pasir Gudang, 81700	+601111342141
 EVO Auto Spa	31010	2037	274	55	0	26, Jalan Bacang 37, Pasir Gudang, 81700	+60167802145
-Eco-Homestay	44299	2900	70	55	0	1 Jalan Rambai 1, Pasir Gudang, 81700	+60137426730
+Eco-Homestay	44299	2900	70	0	0	1 Jalan Rambai 1, Pasir Gudang, 81700	+60137426730
 GFG Pasir Gudang - idevice Specialist	9699	8690	53	55	0	41 Jalan Semerbak 20, Pasir Gudang, 81700	+60137448581
 Jabatan Kecemasan Dan Trauma, Hospital Sultanah Aminah, Johor Bahru	21043	20177	275	0	0	Hospital Sultanab Aminah, Johor Bahru, 80100	
 Jade Training Sdn Bhd	3094	8287	45	55	0	02 Jalan Serangkai 14, Pasir Gudang, 81700	
@@ -2046,7 +2046,7 @@ Mom's Kitchen	12566	24399	147	54	0	Kebayan Sungai Buloh, Jalan Sena, Pasir Gudan
 Mukbang Seafood JB	18226	24424	55	54	0	6a Jalan 8/21, Pasir Gudang, 81700	+60107646853
 My Chinta Wedding	5057	11004	302	54	0	45A, Jalan Sejambak 14, Pasir Gudang, 81700	+60127009942
 MyHomeland Rumah Impian	15149	25898	485	54	0	1 Jalan Sena, Pasir Gudang, 81700	+60162989835
-NG 99 hair salon	50949	2902	23	54	0	20a, JALAN EKOPERNIAGAAN 8 TAMAN KOTA MASAI PASIR GUDANG, 81700	+601139713599
+NG 99 hair salon	50949	2902	23	0	0	20a, JALAN EKOPERNIAGAAN 8 TAMAN KOTA MASAI PASIR GUDANG, 81700	+601139713599
 Padang Bola Sepak Kuarters TNB Pasir Gudang	15758	21617	458	0	0	Pasir Gudang	
 Post T.K.I - Johor Bahru	33837	37527	82	54	0	84 Jalan Pengkalan 5, Pasir Gudang, 81700	+60198622947
 Printing Simply Dyana Enterprise	15314	26107	222	54	0	17 Jalan Sena, Pasir Gudang, 81700	+60197489817
@@ -2085,7 +2085,7 @@ Murtabak Special Cheese Amir	3970	8248	147	53	0	JALAN SEHARUM, Pasir Gudang, 817
 NOVA Car Wash & Cleaning Service	45670	9630	404	53	0	41 Jalan Mangga 7, Pasir Gudang, 81700	+60172804860
 PSL Auto Wiring & Enterprise	39788	17478	45	53	0	8 Jalan Selasih 8, Pasir Gudang, 81700	+60167786145
 Pak Bilis	49942	11107	13	53	0	16 Jalan Tembikai 3, Pasir Gudang, 81700	+60102282360
-Pak Bilis	49794	7571	13	53	0	16 Jalan Tembikai 3, Pasir Gudang, 81700	+60102282360
+Pak Bilis	49794	7571	13	0	0	16 Jalan Tembikai 3, Pasir Gudang, 81700	+60102282360
 Pasir gudang	3322	23115	156	53	0	Unnamed Road, Pasir Gudang, 81700	+6073512481
 Pembekal Sayur dan Runcit RRJ	1906	6236	13	53	0	59, Jalan Serangkai 11, Pasir Gudang, 81750	+60177251941
 Petsology Premium Pet Grass JB	13254	5796	273	53	0	9 Jalan Sekuntum 18, Pasir Gudang, 81700	+601154146474
@@ -2104,7 +2104,7 @@ Surau Ar Raudhah SMK Pasir Gudang 3	18938	26376	50	53	0	Jalan Jati, Taman Air Bi
 Tnb Pencawang Masuk Utama Tanjung Langsat Johor Bharu	54414	15256	243	0	0	Pasir Gudang	
 Tnb Pencawang Pembahagian Utama Pasir Gudang Town Centre, Johor Bharu	10615	16911	243	53	0	Jalan Pasir Gudang	
 Tnf Auto Service & Aircond	45989	16008	150	53	0	37,jalan rambai 11, Pasir Gudang, 81700	+60177116816
-Tnf Auto Service & Aircond	43076	5177	150	53	0	37,jalan rambai 11, Pasir Gudang, 81700	+60177116816
+Tnf Auto Service & Aircond	43076	5177	150	0	0	37,jalan rambai 11, Pasir Gudang, 81700	+60177116816
 Tuisyen Cemerlang	30020	1580	287	53	0	64A, Jalan Bacang 38, Pasir Gudang, 81700	+60197955964
 Vestojaya	26413	38897	72	53	0	Lot 478, Pasir Gudang Industrial Estate,, Jalan Suasa, 81700	+6072520711
 Wood Station Cafe	38473	15955	28	53	0	31 Jalan Selasih 1, Pasir Gudang, 81700	+60196755495

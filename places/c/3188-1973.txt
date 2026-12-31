@@ -20,7 +20,7 @@ Sekolah Rendah Islam At	25269	44121	52	98	1	km 10 Jalan Kaki Bukit, Beseri, 0240
 The Wheel Estate Campsite	61963	11895	375	98	1	Lot 3862, Lorong 7 (B), Belukar, Kangar, 02500	+60127119973
 Tok Mek Motel and Restaurant	27323	12016	16	98	0	KM 17, Jalan Kaki Bukit, Beseri, 01000	+60194775999
 Cement Industries of Malaysia Berhad	46853	48933	124	97	1	Bukit Ketri Mukim Of Chuping, 02450, Kangar, Perlis	+6049382006
-Farmasi Azam - Beseri	25116	20425	181	97	1	FARMASI AZAM PLT : 202504002562 (LLP0044071-LGN) No. 22, Jalan Medan Beseri Indah, Medan Beseri Indah, 02400	+60199597294
+Farmasi Azam - Beseri	25116	20425	181	97	0	FARMASI AZAM PLT : 202504002562 (LLP0044071-LGN) No. 22, Jalan Medan Beseri Indah, Medan Beseri Indah, 02400	+60199597294
 Rali Nasi Kandar	36374	47499	60	97	1	Beseri, 02450, Kangar, Perlis, Malaysia	+60194181255
 SK Chuping	52201	63531	50	97	1	Jalan Chuping, 02500	+6049381677
 SMK Dato' Jaafar Hassan	48716	38843	102	97	0	Jalan Kilang, Kangar, 02450	+6049382744
@@ -86,7 +86,7 @@ Masjid Jamek, Beseri Perlis	27272	13228	36	88	1	Beseri
 PASTI Imtiyaz	36517	45037	106	88	1	1, Jln Kampung Bukit Kerang, Beseri, 02400	+60134043843
 Vetville Veterinary Clinic	25662	33027	282	88	1	11 Jalan Beseri Permai, 02400	+60103134003
 YEN Koey Teow Kerang	22135	56601	2	88	1	Kedai Koperasi, KM 8.3, Jalan Kaki Bukit, Paya, 02400	+60135300363
-Batu belah batu bertangkup village	65302	19153	80	87	1	jalan kilang gula, Chuping, 02710	+60196634069
+Batu belah batu bertangkup village	65302	19153	80	0	0	jalan kilang gula, Chuping, 02710	+60196634069
 Bukit Keteri,Chuping Perlis	45846	43805	64	87	0	Chuping	+60132698558
 D'Melati Bakery and Western Cafe	34263	46945	28	87	1	Beseri, 02400	+60175411250
 Hotel Seri Malaysia Kangar	42712	51879	1	87	1	Chuping	+6049771777
@@ -101,8 +101,8 @@ Kg. Paya, Beseri, Perlis	23164	54588	64	86	0	Paya
 Kg. Paya, Beseri, Perlis	19535	57272	64	86	0	Paya	
 Laman Kafe	63181	59008	2	86	1	Jalan Kg Chelong Balik Bukit, Kampung Balik Bukit, 02500	+60135132820
 Laundrybar	24866	49010	100	86	0	Jalan Kaki Bukit, Beseri, 01000	+601300820018
-Madi Maju Serumpun Trading	25093	34874	273	86	1	Madi Maju Serumpun Trading, Paya, 02400	+60124799955
-Madi Maju Serumpun Trading	24894	49042	273	86	1	Madi Maju Serumpun Trading, Paya, 02400	+60124799955
+Madi Maju Serumpun Trading	25093	34874	273	86	0	Madi Maju Serumpun Trading, Paya, 02400	+60124799955
+Madi Maju Serumpun Trading	24894	49042	273	0	0	Madi Maju Serumpun Trading, Paya, 02400	+60124799955
 Masjid Al Muhammadiah	47206	42993	36	86	1	Bukit Keteri, Chuping, 02450	
 Sk bukit keteri(Rasmi)	49408	37726	50	86	1	SEKOLAH KEBANGSAAN BUKIT KETERI, Chuping, 02450	+6049387477
 Taman Emas Bukit Keteri Perlis	40789	44081	64	86	0	Beseri	+60164621617
@@ -135,8 +135,8 @@ Maktam.Kopitiam	44310	23877	13	81	1	Kampung Paya Kelubi, Perlis, 02400	+60198078
 NZ Auto Garage	19837	60133	150	81	1	Batu 4 1/2, Jalan Kaki Bukit, Padang Pauh, 02400	+60104067448
 Surau Al-Musafirin	26345	41158	36	81	1	Beseri	
 Cardinal Health, Beseri, Perlis	31686	49428	262	80	0	Jalan Santan, Beseri, Paya	
-Dapur Mentara	22857	54800	2	80	1	Lot 3077 , Kampung Paya	+60108009004
-Dapur Mentara	19341	58323	2	80	1	Lot 3077 , Kampung Paya	+60108009004
+Dapur Mentara	22857	54800	2	80	0	Lot 3077 , Kampung Paya	+60108009004
+Dapur Mentara	19341	58323	2	0	0	Lot 3077 , Kampung Paya	+60108009004
 Dyza Route 489	29274	62632	2	80	1	489, Jalan Alor Sena, Padang Pauh, 02400	+60125642638
 Harum Manis Country House	28518	46360	80	80	1	20, Lorong 2, Beseri, 02400	+60124746820
 Klinik Desa Padang Malau	25292	19548	34	80	0	Beseri, 01000	+6049383439
@@ -246,7 +246,7 @@ Pasar Pagi Beseri	26931	46493	13	71	1	Beseri
 Sekolah Kebangsaan Seri Tunjong	27995	45876	50	71	1	Beseri	
 Sk Panggas	57156	45792	40	71	1	Bukit Keteri, Mata Ayer, Chuping	
 Sk Panggas	57338	47674	40	71	1	Bukit Keteri, Mata Ayer, Chuping	
-Suria Paya United SC	34486	43394	451	71	1	Rumah Kelab, P/S 7401, Lorong Memori Duka, Paya Kg Besar, Batu 4 3/4, Jalan Kaki Bukit, 02400 Beseri, Perlis	+60195582759
+Suria Paya United SC	34486	43394	451	71	0	Rumah Kelab, P/S 7401, Lorong Memori Duka, Paya Kg Besar, Batu 4 3/4, Jalan Kaki Bukit, 02400 Beseri, Perlis	+60195582759
 Taman Haz Melati Beseri	35049	45818	27	71	0	41 Jalan Haz Melati 5, Beseri, 02400	
 Bukit Chabang,padang Besar,perlis	35174	43981	64	70	0	Beseri	
 Homestay Medina	35942	44750	1	70	1	4 Jalan Haz Melati 5, Beseri, 02400	+60135334281
@@ -255,7 +255,7 @@ Masjid Al Saadah,Kg Baroh,Perlis	30754	64136	90	70	1	Jalan santan, Padang Pauh, 
 Padang Malau, Beseri	22897	21971	129	70	0	Km 12.5	
 Sek Keb Paya , Perlis	21766	56706	40	70	0	Jalan Kangar-Padang Besar, Perlis	
 Stadium Tuanku Syed Putra , Kangar , Perlis .	34480	43453	277	70	1	Beseri	
-Suria Paya United SC	17089	56624	451	70	1	Rumah Kelab, P/S 7401, Lorong Memori Duka, Paya Kg Besar, Batu 4 3/4, Jalan Kaki Bukit, 02400 Beseri, Perlis	+60195582759
+Suria Paya United SC	17089	56624	451	0	0	Rumah Kelab, P/S 7401, Lorong Memori Duka, Paya Kg Besar, Batu 4 3/4, Jalan Kaki Bukit, 02400 Beseri, Perlis	+60195582759
 Tokwi Char Kuey Teow	22783	55111	2	70	0	8047, Jalan Kaki Bukit, Paya, 01000	+60109745644
 Aura Dobi. Dobi Layan Diri	25252	33394	283	69	0	Jalan Kaki Bukit, Beseri, 01000	+60175412885
 K Style Bundle	36602	10322	289	69	0	NO.A4, ARKED MARA KANGAR, 01000 KANGAR PERLIS	+60124300227
@@ -298,13 +298,13 @@ Zurin D Corner	35248	52574	16	62	0	Jalan Tasik Melati, Beseri, 02400	+6010398640
 Bendang Station Official	63317	47956	129	61	0	Jalan Kampung Baru Panggas, Kangar, 02500	+60134283712
 H Homestay	41625	45458	70	61	0	11, Jalan Emas 12, Beseri, 02450	+60173463228
 Kg Paya Kelubi	46284	33276	64	61	0	Kg Paya Kelubi, Chuping, 02450	
-Kg Paya Kelubi	47314	30554	64	61	0	Kg Paya Kelubi, Chuping, 02450	
+Kg Paya Kelubi	47314	30554	64	0	0	Kg Paya Kelubi, Chuping, 02450	
 NKE Gadget Zone	24882	32524	380	61	0	Batu 7, Jalan Kaki Bukit, Beseri, 02400	+60137609600
 Penginapan Sungai Paya	19274	41681	1	61	0	Lorong BD 10, Beseri Dalam, Kg.Sungai Paya, Jalan Kg.Darat - Padang Melangit., 02400	+60194546830
 Perpustakaan Desa Kampung Bongkok	30839	62038	137	61	0	Kampung Bongkok, Padang Lati,, Jalan Santan, Padang Pauh, 01000	+6049383263
 Pusat Khidmat Ahli Parlimen Padang Besar	24729	49921	232	61	0	Lot 1805A, KM 9, Jalan Kaki Bukit, Paya, 02400	+60195119002
 Sarbila House Of Beauty	26447	23772	23	61	0	10 Jalan Beseri Murni Enam, 02400	+60193882205
-Bendang Station Official	35515	52545	129	60	0	Jalan Kampung Baru Panggas, Kangar, 02500	+60134283712
+Bendang Station Official	35515	52545	129	0	0	Jalan Kampung Baru Panggas, Kangar, 02500	+60134283712
 Happy Smile Cafe	60643	3939	10	60	0	973, R16 Jalan Ladang Chuping, Kangar, 02450	+60164400755
 Homestay Beseri Murni	25605	24684	1	60	0	7 Jalan Beseri Murni, 02400	+60125979719
 Masjid mahmudiah, bukit kateri	46916	43026	36	60	0	Chuping	
@@ -314,7 +314,7 @@ Snookerclub Bbc Malaysia	25998	46043	308	59	0	lot, Lorong 3 Taman Bahagia, Beser
 Taman Sri Tunjong	29667	46792	64	0	0	Beseri, 02400	
 Kedai Runcit Abang Edy	28091	45508	28	58	0	KM 8.2 Jalan Kaki Bukit, Beseri, 02400	+601119601111
 Kedai Teh O' 5 Kupang Beseri	25668	30734	16	58	0	3 Jalan Beseri Permai, 02400	+60146443939
-Kedai Teh O' 5 Kupang Beseri	26914	33433	16	58	0	3 Jalan Beseri Permai, 02400	+60146443939
+Kedai Teh O' 5 Kupang Beseri	26914	33433	16	0	0	3 Jalan Beseri Permai, 02400	+60146443939
 Lue Nursery	25679	22593	298	58	0	Jalan Kaki Bukit, Beseri, 01000	+60175710332
 Obey Fikri Trading	25457	20437	53	58	0	Map Salah Lokasi..tak tau nak perbetoi... 1B, KM10(Pokok Asam),Jalan Kaki Bukit, Beseri,Perlis, 02400	+60195990090
 Surau Kampung Bulat Batu	20508	30656	36	0	0	Beseri	

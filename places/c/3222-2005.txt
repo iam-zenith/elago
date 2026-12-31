@@ -105,7 +105,7 @@ Fryerzone Western Food	62447	31738	2	93	1	b46, Lrg IS 1, Kuantan, 26060	+6011255
 Kedai Gunting Rambut Sri Suria	62878	32363	110	93	1	Kuantan, 25150	+60179669280
 Klinik An'nisa	62754	32424	34	93	1	B36, Lrg IS 1, Kuantan, 25150	+60199388385
 Lawopetz	35299	5849	273	93	1	A21, Lorong Seri Damai Aman 37, Kuantan, 25050	+60126402602
-Madrasah Tahfiz AL- HAJJ	60928	3407	50	93	1	Kg Sc Taman Guru, Kuantan, 25150	+60199335354
+Madrasah Tahfiz AL- HAJJ	60928	3407	50	0	0	Kg Sc Taman Guru, Kuantan, 25150	+60199335354
 Restoran EdDe Indera Sempurna	62538	31928	32	93	1	B38 & B40 lorong is1 Taman Indera Sempurna, Kuantan, 25150	+6095124264
 Restoran MsR Tomyam	4483	22289	3	93	1	batu 11, Kuantan, 26070	+601119933130
 Rumah Karya	65433	5193	320	93	1	22 Lorong Karyawan 18, Kuantan, 25150	+60179109940
@@ -156,7 +156,7 @@ Pusat Dialisis Yayasan PHIM	53407	4481	381	90	1	B2, Lorong Seri Damai Perdana 4,
 Pusat Tuisyen Bimbingan Ilmu	15712	18471	287	90	1	16 Lorong Jaya Gading 18, Kuantan, 25150	+601120829818
 Salloma Nursery and Landscape	60848	1701	73	90	1	Lot C-5042, Batu 5, Jln Gambang, Kuantan, 25150	+60133159296
 Surau Al-Ikhtiar	49675	7102	36	90	1	24, Lorong Seri Damai Perdana 41, Kuantan, 25150	+60127503135
-VC Jaya 2 Hardware kuantan	35242	5864	71	90	1	19 Lorong Seri Damai Aman 37, Kuantan, 25150	+60199856368
+VC Jaya 2 Hardware kuantan	35242	5864	71	90	0	19 Lorong Seri Damai Aman 37, Kuantan, 25150	+60199856368
 Warung Nasi Berlauk Tayar	19370	20207	121	90	1	Jln Jaya Gading Sri Damai, Kuantan, 25150	+60179487739
 Autocrat Motor Sdn. Bhd.	26396	2771	491	89	1	Lot PT153509 (Lot 2876 Lama Jalan, Lorong Pandan Perdana 1/4, Jln Lapangan Terbang, Kuantan, 26070	+60109032826
 Darussyifa' Kuantan	63658	2009	146	89	1	78 Lorong Karyawan 11, Kuantan, 25150	
@@ -201,7 +201,7 @@ MR.DIY Indera Sempurna	61662	30173	38	86	0	NO B74, B76, & B78 GROUND & FIRST FLO
 Masjid Sultan Ahmad Shah Tok Sira Kuantan Pahang DM	38713	4977	36	86	1	Kuantan	
 PPDK Taman Guru	64819	5624	287	86	1	13, Lorong Karyawan 18, Kuantan, 25150	+6095368612
 Tinted E-one WAN GARAGE	55301	6923	157	86	1	Kuantan	+60123765620
-VC Jaya 2 Hardware kuantan	38269	8339	71	86	1	19 Lorong Seri Damai Aman 37, Kuantan, 25150	+60199856368
+VC Jaya 2 Hardware kuantan	38269	8339	71	0	0	19 Lorong Seri Damai Aman 37, Kuantan, 25150	+60199856368
 Villa Damai Resort	31175	17631	0	86	1	Kuantan, 25150	+601110515352
 Casway Mart	36966	4957	13	85	1	12, Lorong Pandan Damai 2/2, Kuantan, 25150	+60129678866
 Dewan Serbaguna Taman Tas	38149	35	243	85	1	Dewan serbaguna, 29, Jalan Tas 5, Kuantan, 25150	+60148403802
@@ -240,11 +240,11 @@ SK Pengkalan Tentera	11417	10490	50	83	1	Jalan Gambang, Kuantan, 25150	+60953837
 Desa Sungai Pelung	4005	7407	64	82	0	Jalan Air Terjun Panching, Kuantan, 26070	
 Homestay Siti Kuantan	28637	22848	70	82	1	DU 309, Lorong Bahagia, Kuantan, 25150	+60139275568
 LKM Plywood & Timber Sdn. Bhd.	33433	5063	45	82	0	2 Jalan Gudang Rasau 1, Kuantan, 25150	+6095381328
-Nasi Arab Abu Aish Kuantan	59551	32019	2	82	1	24 Lorong IS 1/9, Kuantan, 25150	+60133031401
+Nasi Arab Abu Aish Kuantan	59551	32019	2	82	0	24 Lorong IS 1/9, Kuantan, 25150	+60133031401
 Pintar Sukses EduCentre - Tuisyen Kuantan 016 543 7792	47928	4418	554	82	0	Permatang Badak Perdana, Kuantan, 25150	+60165437792
 The Dapur's	17977	21657	2	82	1	DU 121, KAMPUNG, Jalan Jaya Gading, Kuantan, 25150	+60179765220
-Ync Furniture Kuantan	46478	6276	6	82	0	5 Jalan I M 14/6, Kuantan, 25200	+60185997169
-7-Eleven	25764	8824	31	81	1	Pusat Komersial Batu 3 Jalan Gambang No A-29 Gf, Kuantan, 25150	+6095381033
+Ync Furniture Kuantan	46478	6276	6	0	0	5 Jalan I M 14/6, Kuantan, 25200	+60185997169
+7-Eleven	25764	8824	31	0	0	Pusat Komersial Batu 3 Jalan Gambang No A-29 Gf, Kuantan, 25150	+6095381033
 An-Nur Pizza	47672	5818	47	81	1	B-34, Lrg Seri Damai Perdana 57, Kuantan, 25150	+60177636460
 Annur Pizza Kuantan	47672	5818	47	81	1	5 Lorong Seri Damai Perdana 54, Kuantan, 25150	+60177636460
 D Damai Food Court	39088	6647	147	81	1	5460, Jalan Seri Damai Aman 2, Kuantan, 25150	+601126071597
@@ -351,8 +351,8 @@ High Electronic Sale & Service	9989	24372	71	77	0	3 Gerai Permatang Badak, Kuant
 Jem Panjang Seri Mahkota	7981	18922	975	77	0	Jalan Gambang, Kuantan, 25150	
 Jump Retail	28012	7812	45	77	0	16, Lorong Seri Damai Baru 2, Seri Damai Baru, 25150 Kuantan, Pahang	
 Just Relax Western Food Restaurant	35294	4520	2	77	0	Jalan Sultan Ismail, Kuantan, Pahang, 25120	
-KRT Taman Seri Damai Aman	36642	8418	27	77	1	TAMAN SERI DAMAI AMAN, Kuantan, 25150	
-KRT Taman Seri Damai Aman	38451	6269	27	77	1	TAMAN SERI DAMAI AMAN, Kuantan, 25150	
+KRT Taman Seri Damai Aman	36642	8418	27	77	0	TAMAN SERI DAMAI AMAN, Kuantan, 25150	
+KRT Taman Seri Damai Aman	38451	6269	27	0	0	TAMAN SERI DAMAI AMAN, Kuantan, 25150	
 Kabinet Dapur	53942	4075	86	77	1	5, Jln Gambang, Kuantan, 25150	+60179523830
 Kae Yuan Hardware Trading	39122	2948	71	77	0	12, Jalan 4 , Taman Tas, Kuantan, 25150	+6095384054
 Kaki Kucing Pet Shop	60973	28582	142	77	0	B10, Lorong IS 102, Perkampungan Indera Sempurna, Jalan Kuantan - Pekan, 25150	
@@ -362,7 +362,7 @@ Keria Comel Kuantan	39349	6491	16	77	0	No 1 Lot 997/1 Arked Damai 6268, Batu 7, 
 Klinik Asniza	36664	4606	159	77	1	Lorong Pandan Damai 2/3, Kuantan, 25150	+6095396100
 Kolej Poly-Tech Mara	62043	3856	6	77	0	KM 8, Jalan Gambang, Kuantan, 25150	+6095366701
 Kolej Universiti Islam Pahang Sultan Ahmad Shah (KUIPSAS)	58003	1228	56	77	0	Km 8, Kuantan, 25150	
-Kolej Universiti Islam Pahang Sultan Ahmad Shah (KUIPSAS)	58038	4736	56	77	0	KM 8, Kuantan, 25150	+6095365353
+Kolej Universiti Islam Pahang Sultan Ahmad Shah (KUIPSAS)	58038	4736	56	0	0	KM 8, Kuantan, 25150	+6095365353
 Laundry Hub	62793	32435	115	77	0	B16 Lorong IS 1, Kuantan, 25150	
 Laundry Hub Indera Sempurna	54818	31530	115	77	0	Jalan IS 3, Kuantan, 25150	
 Legend Futsal Batu 6	50102	3513	42	77	0	Lot 346 Batu 6, Jalan Kuantan - Gambang, 25150	
@@ -380,7 +380,7 @@ Nasi Kandar Al Nabeesa	58237	18867	16	77	0	Taman Seri Inderapura, Kuantan, 25150
 Nizzam Handasa Services	50659	5232	869	0	0	BB-14, FIRST FLOOR, JALAN PUTRA SQUARE 3, PUTRA SQUARE, Kuantan, 25200	+60173255306
 Nuriqa Hair Salin	62668	32272	224	77	1	b20, Lrg IS 1, Kuantan, 26060	+601125533977
 One Naufal Printing	58663	18899	222	77	1	B14 Ground Floor, Lorong Seri Inderapura 8, Kuantan, 25150	+60195828597
-Pappajack Kuantan	13590	15907	361	77	0	B-12, JALAN JAYA GADING 1, KUANTAN, 26070	+60189541888
+Pappajack Kuantan	13590	15907	361	0	0	B-12, JALAN JAYA GADING 1, KUANTAN, 26070	+60189541888
 Pasar Malam Taman Indera Sempurna	57793	29407	74	77	0	Perkarangan kedai is, Pekan, 25150	
 Perkampungan Rasau Aman Kuantan	62145	1185	300	77	0	No 14 Lorong Rasau Aman 1, kuantan, 25200	
 Pet Eyes Station	15866	15739	273	77	0	B-12, Kuantan, 25990	
@@ -468,7 +468,7 @@ NADI Taman Sri Mahkota Jaya	6166	21008	467	74	1	Dewan Balairaya Taman Sri Mahkot
 Nasi Campur Selera Pantai Timur	37244	4549	44	74	0	Food Court Belakang Tunas Manja Taman Tas, Kuantan	
 Pasar Malam Inderapura	58174	19091	196	74	1	Kuantan, 25150	+60179029620
 Poklan rimba western	43406	4961	2	74	0	Lorong rasau aman 1 ,kuantan malaysia 25150 kuantan	+601124000472
-Poklan rimba western	61712	1289	2	74	1	Lorong rasau aman 1 ,kuantan malaysia 25150 kuantan	+601124000472
+Poklan rimba western	61712	1289	2	0	0	Lorong rasau aman 1 ,kuantan malaysia 25150 kuantan	+601124000472
 Poliklinik Az Zahra	13425	16066	295	74	1	No 24 & 26 Tingkat Bawah, Jalan Jaya Gading 1, Kuantan, 26070	+60134301090
 Pusat Khidmat Rakyat Ahli Parlimen Paya Besar	1149	24232	98	74	1	No23, Jalan Gambang, Kampung Batu Sebelas, 25150 Kuantan, No23, Jln Gambang	+6095384488
 SK Bunut Rendang Kuantan	58231	19181	50	74	1	12 Jalan Kuantan-Pekan, 25150	+6095343152
@@ -576,7 +576,7 @@ Warung sik mok bt8	5990	20384	20	69	0	7A Jalan Gambang, Kuantan, 25150	+60134740
 Ws Auto Workshop	51404	3738	392	69	0	B8 LORONG PERMATANG BADAK PERDANA 1, BATU 6, Jalan Gambang, Kuantan, 25150	+60172286228
 88 Barbershop Kuantan	57343	5529	110	68	0	Lorong 3 Taman Tas, 25150 Kuantan, Pahang.	+60169897321
 Adam Car Wash	60040	30197	404	68	0	B8, Lorong IS 1/4, Kuantan, 25150	+601123792063
-Bundle B Store	14785	17850	239	68	0	Jalan Jaya Gading 3, Kuantan, 25990	+60104590801
+Bundle B Store	14785	17850	239	0	0	Jalan Jaya Gading 3, Kuantan, 25990	+60104590801
 Chaw kuey tiaw udang selambom taman tas	5944	20377	2	68	0	7 Jalan Gambang, Kuantan, 25150	+60139321473
 Dapur Infaq	29030	941	98	68	0	101 Jalan Pandan Perdana 1, Kuantan, 26070	+60168841894
 Dapur Infaq	31937	3974	98	68	0	6 Lorong Pandan Perdana 1/27, Kuantan, 25150	+60168841894
@@ -625,7 +625,7 @@ Second Tyre Kuantan	29894	6095	104	65	0	Second Tyre Kuantan  B-2 JALAN PANDAN PE
 Surau Al-Raudhah, Taman Guru	64375	2881	36	65	0	Kuantan	
 Surau Perumahan Makmur Seri Damai Jaya	49089	6140	98	65	0	Surau Perumahan Makmur Seri Damai Jaya, Kuantan	+601110035171
 Umrah Clock Tower	58669	19002	45	65	0	8 Lorong Seri Inderapura 8, Kuantan, 25150	+60195828597
-Venzol Furniture Concept	56980	34339	86	65	0	28 Jalan Gambang, Kuantan, 25150	+60177681011
+Venzol Furniture Concept	56980	34339	86	0	0	28 Jalan Gambang, Kuantan, 25150	+60177681011
 Warung Sri Bahagia	27824	20721	2	65	0	LOT 11756, Kuantan, 25150	+60139888171
 Bole House Trading	39332	4354	53	64	0	46, Jalan Tas 4, Kuantan, 25150	+60129835194
 GEE TYRE and Service - Permatang Badak	62077	1222	189	64	0	Jalan Gambang, Kuantan, 25100	+60139507262
@@ -700,7 +700,7 @@ LaundryBar-IS	60961	28672	100	59	0	16 Lorong IS 1/2, Kuantan, 25150
 Minyak Kenderaan Padu	35987	4034	150	59	0	20 Lorong Pandan Damai 2/1, Kuantan, 25150	+601111297490
 Mukmin Homestay Private Pool Kuantan	5984	18359	1	59	0	81 Lorong Seri Mahkota Aman 4, Kuantan, 26070	+60199742170
 My One Shop	35993	4531	73	59	0	A9/A11/A13,GF, Lorong Pandan Damai 2/2, Kuantan, 25150	+60126639005
-NA Blasting, Tyres & Services	26635	3079	870	59	0	B-14 Lorong Pandan Damai Perumahan Pandan Damai 1, Kuantan	+601133883100
+NA Blasting, Tyres & Services	26635	3079	870	0	0	B-14 Lorong Pandan Damai Perumahan Pandan Damai 1, Kuantan	+601133883100
 Pasti Al Fatah Batu 3 Kuantan	62435	1049	106	59	0	jalan gambang, Kuantan	+60139492220
 Restoran Al-Deif	15365	18605	16	59	0	13, Jalan Jaya Gading 4 Kawasan Perindustrian Jaya Gading Kampung Jaya Gading, Kuantan, 26070	+60194012004
 Selera pantai Timur Mek Lin Sri Damai kuantan	39572	6580	6	59	0	7 Jalan Gambang, Kuantan, 25150	+60132500851
@@ -713,7 +713,7 @@ Tok Li Kafe	32295	7763	6	59	0	5 Lorong Seri Damai Aman 5, Kuantan, 25150	+601791
 Warung Cik Nora	51114	3865	44	59	0	Unnamed Road, Kuantan, 25150	+60184638345
 17 TUDM Gong Kedak Warships	11519	15766	514	58	0	Lot Jahitan Pernama TUDM Kuantan, 26070	+60138498432
 Agromas Pahang	5922	20392	138	58	0	9 Jalan Gambang, Kuantan, 25150	+6095366110
-Arnab Kuantan	51182	2891	574	58	0	15 Lorong Permatang Badak Perdana 1, Kuantan, 25150	+60179662513
+Arnab Kuantan	51182	2891	574	0	0	15 Lorong Permatang Badak Perdana 1, Kuantan, 25150	+60179662513
 Banner Max	27505	7339	222	58	0	No B24 Lorong Pandan Perdana 6/1, Jln Gambang, Kuantan, 25150	+60182546345
 Barbercito De Cafe	59284	29770	110	58	0	22 Lorong IS 1/2, Kuantan, 25150	+601136613983
 Bypass Corner	3208	23456	147	58	0	1 Jalan Gambang, Kuantan, 26070	+60177752316
@@ -729,7 +729,7 @@ KAFA Al Ubudiah Al Jariah Taman Guru	65331	5171	63	58	0	Lorong Karyawan 9, Kuant
 Kedai Basikal Yob	14478	16027	91	58	0	A7, Lorong Jaya Gading 13, Kuantan, 25150	+60139852008
 Kolej Profesional MARA Indera Mahkota	2036	23808	287	58	0	Kolej Profesional MARA Indera Mahkota , Jalan Sungai Lembing, Kuantan	+6095736304
 Muslim Organic Mart Kuantan	15400	17074	360	58	0	No 54 dan 55, Bangunan LKNP, Bandar Baru Jaya Gading, Kuantan, 26070	+60196722197
-NZ EduVentures Consultancy	37666	2136	222	58	0	38 Lorong Pandan Damai 1/27, Kuantan, 25150	+601159363535
+NZ EduVentures Consultancy	37666	2136	222	0	0	38 Lorong Pandan Damai 1/27, Kuantan, 25150	+601159363535
 Nasi Kerabu Daun Herba	39736	4886	2	58	0	11 Jalan Gambang, Kuantan, 25150	+60198336785
 Pak Samad Kitchen	6513	19340	147	58	0	Gerai No 6 Pusat Jaja, Kuantan, 26070	+601126292807
 Service Laptop Kuantan	54420	5618	380	0	0	1 Jalan Seri Teruntum 1, Kuantan, 25100	+60183933139
@@ -744,8 +744,8 @@ Hombre & Studio Event Hall	15781	18098	72	57	0	1 Lorong Jaya Gading 20, Kuantan,
 Homestay Kaklong Kuantan - Taman Guru	38985	25907	8	57	0	Taman Guru, Kuantan, Pahang, 25150	
 Hotlink Jaya Gading	14728	15687	156	57	0	B14 Arked Jaya Gading, Kuantan, 26060	+601165576775
 I Furniture Home Sdn Bhd	8618	17574	86	57	0	1 Jalan Gambang, Kuantan, 25150	+601157791356
-I Furniture Home Sdn Bhd	6013	20317	86	57	0	1 Jalan Gambang, Kuantan, 25150	+601157791356
-I Furniture Home Sdn Bhd	16196	13694	86	57	0	1 Jalan Gambang, Kuantan, 25150	+601157791356
+I Furniture Home Sdn Bhd	6013	20317	86	0	0	1 Jalan Gambang, Kuantan, 25150	+601157791356
+I Furniture Home Sdn Bhd	16196	13694	86	0	0	1 Jalan Gambang, Kuantan, 25150	+601157791356
 Joebulat Garage	60387	30033	150	57	0	A7, Jalan inderasempruna 1/3, Kuantan, 25150	+60129656198
 Klinik Philip Dan Rakan, Taman Tas	38394	4688	188	57	0	Jalan Tas 2, Kuantan, 25150	+6095393232
 Lo13/1 teluk mahang	61439	5528	80	57	0	Lot13/1, lorong bahagia, Kuantan, 25150	+60129537237
@@ -770,7 +770,7 @@ Kedai Perabut Indera Sempurna	60074	2131	86	56	0	No. 1/4313, Batu 5, Jalan Gamba
 Kedai basikal kuantan	58231	19234	246	56	0	14 Jalan Kuantan-Pekan, 25150	+60133303889
 Kptm Kuantan	61366	3785	56	0	0	Kuantan	
 Ming Siah Trading	14540	15381	299	56	0	4 Jalan Gambang, Kuantan, 26300	+60127316096
-Ming Siah Trading	52468	4518	299	56	0	4 Jalan Gambang, Kuantan, 26300	+60127316096
+Ming Siah Trading	52468	4518	299	0	0	4 Jalan Gambang, Kuantan, 26300	+60127316096
 Mini Kraf	15206	15736	105	56	0	No 54, Bandar Baru Jaya Gading, Kuantan, 26070, Kuantan, Pahang, 25150	+6095382910
 Multitec Electronics Service	15115	15335	144	56	0	A1, Lorong Jaya Gading 11, Bandar Baru Jaya Gading, Kuantan, 26070	+6095383125
 Pejabat Bendahari UnIPSAS	57770	4471	72	56	0	Universiti Islam Pahang, Sultan Ahmad Shah, KM 8 Jalan Gambang, Kuantan, 25150	+6095535555
@@ -819,7 +819,7 @@ Lempera	27830	20724	147	54	0	WARUNG SRI BAHAGIA LOT 11756, Kuantan, 25150	+60139
 Mahkota Aman Guest House	4931	17702	93	54	0	No 4 Lorong 5 Taman Seri Mahkota Aman, Kuantan, 26070	+60179821087
 PJ10 Kuantan	29678	5140	77	54	0	24 Lorong Pandan Perdana 1/6, Kuantan, 26070	+60132693722
 Pasar Borong Ekonomi Batu 6	54340	4681	594	54	0	A1, Jalan Seri Damai Perdana 3, Kuantan, 25150	+60129383355
-Pusat Herba dan Nurseri Inderapura	62361	27887	188	54	0	kompleks Pertanian Jabatan Pertanian, Kuantan, 25150	+60104590215
+Pusat Herba dan Nurseri Inderapura	62361	27887	188	0	0	kompleks Pertanian Jabatan Pertanian, Kuantan, 25150	+60104590215
 Sk Magic Pahang	63886	3277	12	54	0	Jalan Tun Ismail, Pasar Besar Kuantan, 25000 Kuantan, Pahang	+601162077595
 Takina Produk	35407	1222	2	54	0	Hadapan Rumah Orang Tua Seri Permai\nLorong Pandan Damai 2/4\n25150 Kuantan\nPahang	+601129342414
 AZ ReBuild	60757	29867	227	53	0	Indera Sempurna, 35 Lorong IS 89, Kuantan, 25150	+60124927020
@@ -858,7 +858,7 @@ Pes Ikan Bakar by Ceq Jue	58254	29667	55	51	0	Indera Sempurna Lorong IS 95, Jala
 Pre Tahfiz Education Centre Darul Hafidz	56018	31243	287	51	0	61, Lorong IS 63, Kuantan, 25150	+60104166156
 Akie Burger Taman Tas	38007	372	32	50	0	Akie Burger Taman Tas, Berhadapan Dewan Sebaguna Taman Tas ( Jalan Tas 1 ), Kuantan, 25150	+60142900544
 Awning gate grill kuantan	60848	30667	301	50	0	14 Lorong IS 1/14, Kuantan, 25150	+601111433706
-Awning gate grill kuantan	40271	25016	301	50	0	14 Lorong IS 1/14, Kuantan, 25150	+601111433706
+Awning gate grill kuantan	40271	25016	301	0	0	14 Lorong IS 1/14, Kuantan, 25150	+601111433706
 Azaass Enterprise	60422	30097	301	50	0	No A5, Jalan Indera Sempurna 1/3 Taman, Jalan Kuantan-Pekan, 25150	+60179422802
 DSJ Steel&Metal SDN BHD【Kuantan/TERENGGANU】	6832	19417	419	50	0	1 Lorong Seri Mahkota Aman 3, Kuantan, 26070	+60148995322
 LH Tailor & Laundry	6104	6467	337	50	0	Selatan, 13Q, Jalan Sungai Panching, Batu 10, Batu 10, Kuantan, 25150	+601115657229

@@ -88,7 +88,7 @@ Kopi Lot 1979	32409	12854	10	98	1	Lot 1979, Lorong Sepakat Jenderam Hilir Dengki
 Linguine	2225	59761	125	98	0	20, 1/A, Jln Saujana KLIA 2/4, Dengkil, 43900	+60129779435
 Little Caliphs Islamic Kindergarten	36903	49533	106	98	1	No. 47, Jalan Taman Mawar 3B Taman Mawar, Bandar Baru Salak Tinggi, 43900	+60192846500
 Lucky Auto Service Sdn Bhd	33666	60701	104	98	1	Kosmopleks 1, Jalan 8, Bandar Baru Salak Tinggi, 43900	+60176106868
-Marrybrown	11417	55294	2	98	1	1 Jalan Warisan Megah 1/4, Dengkil, 43900	+60387069144
+Marrybrown	11417	55294	2	0	0	1 Jalan Warisan Megah 1/4, Dengkil, 43900	+60387069144
 Masjid Al-Ridha	30930	22193	36	98	1	Kg. Jenderam Hulu, Dengkil, 43800	+60146290062
 Maybank	35692	65507	178	98	0	Service Centre, 4 & 6, Jalan ST 1c/4, Bandar Baru Salak Tinggi, 43900	+60387063549
 Mdesign Hotel KLIA,Sepang	3493	57406	1	98	1	93 Jalan Warisan Sentral 1, Dengkil, 43900	+60387066113
@@ -192,7 +192,7 @@ University College Of Aviation Malaysia	22398	9438	54	96	0	Lot PT 2141, Jalan Ka
 Urban Hardware	36693	65397	71	96	1	5 , 7, 9 & 11, Jalan ST 1c/9, Bandar Baru Salak Tinggi, 43900	+60182723021
 Warisan Seafood	13109	55357	95	96	0	53, Jalan Warisan Megah 1/5, Dengkil, 43900	+60182608403
 Warung Nasi Daun Masakan Padang	50739	832	2	96	1	34, B18, Dengkil, 43800	+601145229343
-Warung Sambal Bakar Sepang, Selangor	30771	53372	2	96	1	7 Jalan Seroja 5, Bandar Baru Salak Tinggi, 43900	+60174885773
+Warung Sambal Bakar Sepang, Selangor	30771	53372	2	96	0	7 Jalan Seroja 5, Bandar Baru Salak Tinggi, 43900	+60174885773
 Xiamen University Malaysia	9625	51114	56	96	1	Dengkil, 43900	+60376102079
 ZUS Coffee	3441	58246	28	96	0	Unit 63-G, Jln Warisan Sentral 1, Dengkil, 43900	+60128161340
 十號冰室	54493	65082	16	96	1	Nilai	+60169569595
@@ -279,8 +279,8 @@ Hasani Books	5108	57019	194	93	0	KIP SENTRAL, kipmall kota warisan LOT G33A, 5, 
 Idris Philly Steaks	4255	57161	10	93	0	Dengkil	+60176318094
 KPJ Seremban Specialist Hospital	28842	49186	275	0	0	Lot 6219 & 6220, Jalan Kerapu 7, Bandar Baru Salak Tinggi, 70200	+6067677800
 Kampung Ampar Tenang Dengkil Selangor	8237	37725	64	93	0	Dengkil	
-Kampung Jenderam Hulu, Sepang	33245	30009	314	93	1	Jalan Sepang-Dengkil, 43800	
-Kampung Jenderam Hulu, Sepang	32597	25619	314	93	1	Jalan Sepang-Dengkil, 43800	
+Kampung Jenderam Hulu, Sepang	33245	30009	314	93	0	Jalan Sepang-Dengkil, 43800	
+Kampung Jenderam Hulu, Sepang	32597	25619	314	0	0	Jalan Sepang-Dengkil, 43800	
 Klinik Komuniti BBST	32972	62393	295	93	1	181 Jalan 6, Bandar Baru Salak Tinggi, 43900	
 Klinik Mumtaz Kota Warisan, Sepang	11650	55585	188	93	0	14, Jalan Warisan Megah 1/4, Dengkil, 43900	+60103694998
 Lumiere Dental Clinic	3629	57165	35	93	0	Kip Sentral, G02 & M03A, KIPMall, Jalan Warisan Sentral 3, Dengkil, 43900	+601116083188
@@ -298,7 +298,7 @@ Selera Tomyam	13010	55658	3	93	0	Jalan Warisan Megah 1/4, Dengkil, 43900
 Seroja Book and Stationery	30378	54077	194	93	1	No. 33, Jalan Seroja 4, Taman Seroja, Bandar Baru Salak Tinggi, 43900	+60387051409
 Surau Al Islah	25520	49743	36	93	0	Jalan Dahlia 1/4, Bandar Baru Salak Tinggi, 43900	
 TASKA Altamis	24803	49986	106	93	1	45 Jalan Dahlia 1/3, Bandar Baru Salak Tinggi, 43900	+60199458861
-Taman Jenderam Harmoni, Dengkil	4744	19760	27	93	1	Dengkil, 43800	
+Taman Jenderam Harmoni, Dengkil	4744	19760	27	0	0	Dengkil, 43800	
 Tiny Champs Playschool Kota Warisan	12089	55510	6	93	0	30 Jalan Warisan Megah 1/4, Dengkil, 43900	+60199562675
 Vss Auto Garage	14813	56359	150	93	1	70, Jalan Airport City 2, Bandar Baru Salak Tinggi, 43900	+601169345168
 Warung Toko Kueh	33775	62659	2	93	1	561 Jalan 5, Bandar Baru Salak Tinggi, 43900	+60133939015
@@ -404,9 +404,9 @@ Tadika Dzul Iman Smart Khalifah	3515	57692	106	89	1	Lot 73, KIP Sentral, 1, Jln 
 Vape Pod Corner	4329	58052	286	89	0	120, 4, Jalan Warisan Sentral 2, Dengkil, 43900	+601127732797
 AJ Autospeed	3954	56756	87	88	1	G17 KIPMALL, KOTA WARISAN, Dengkil, 43900	+60182225700
 Adikme Travel and Tours	53264	58481	8	88	1	29, Jalan Melati 3, Nilai, 71800	+60173283703
-Cendol Azah	26077	50090	74	88	1	1 Jalan Dahlia 1/2, Bandar Baru Salak Tinggi, 43900	+60133131174
+Cendol Azah	26077	50090	74	88	0	1 Jalan Dahlia 1/2, Bandar Baru Salak Tinggi, 43900	+60133131174
 Double AA Motorsport Garage	61058	4483	150	88	1	13, Jalan Impian Putra 1/4, Bangi, 43000	+601126214689
-E Sheng Hardware - Jenderam Hilir	27574	10441	6	88	0	1 Jalan Utama 1, Dengkil, 43800	+60123151651
+E Sheng Hardware - Jenderam Hilir	27574	10441	6	0	0	1 Jalan Utama 1, Dengkil, 43800	+60123151651
 HH Auto Works	24581	51241	150	88	1	1, Jalan Dahlia 4/6, Bandar Baru Salak Tinggi, 43900	
 JomSate Kota Warisan	3470	59939	2	88	1	Restoran Nasi Lemak Royale No. 29, KIP Sentral, Dengkil, 43900	+60136014176
 Kinai Hair Studio	3975	57510	224	88	0	101-G Jalan Warisan Sentral 2, Jalan Warisan Sentral, Dengkil, 43900	+60179176898
@@ -445,13 +445,13 @@ MRFIX Kota Warisan - Repair Phone & Laptop Face2Face	2605	54904	380	87	1	21-G, A
 Medan Selera Sepang	33160	63295	2	87	1	Medan Selera, Bandar Baru Salak Tinggi, 43900	+60165027255
 NH Boutique & Bundle	12305	55518	239	87	1	40 Jalan Warisan Megah 1/4, Dengkil, 43900	+60183658038
 Nazvilla Cottage B & B (nazvilla)	9614	56281	39	87	1	24, Jalan Warisan Mulia 4/2, Dengkil, 43900	+60193684303
-Ngopi Bay	53464	688	10	87	1	A-G-43, Savanna Lifestyles Retail, Jalan BBLS 2, Bandar Baru Lembah Selatan, 43800 Dengkil	+60129808033
+Ngopi Bay	53464	688	10	0	0	A-G-43, Savanna Lifestyles Retail, Jalan BBLS 2, Bandar Baru Lembah Selatan, 43800 Dengkil	+60129808033
 Pejabat Pos Bandar Baru Salak Tinggi	33461	62860	82	87	1	55-1-h Jalan 5, 43900 Sepang, Bandar Baru Salak Tinggi	+60387068489
 Pop Meals	4283	57032	267	87	0	G06, Kipmall, Jalan Warisan Sentral 3, Dengkil, 43900	+60387061882
 Restoran Bondi Nilai	54482	64265	2	87	1	636 Jalan Melati 23, Nilai, 71800	+60102261258
 Restoran Cita Rasa Timur Imah	31021	52772	121	87	1	33, Jln Seroja 3, Bandar Baru Salak Tinggi, 43900	+60123624473
 Restoran Sierra Niaga	33786	62927	2	87	1	7, Jalan 1 kosmopleks, Bandar Baru Salak Tinggi, 43900	+60173933095
-Salak Perdana Residences, Sepang	26698	46760	243	87	1	Jalan Belian 1, Taman Salak Perdana, Bandar Baru Salak Tinggi, 43900	+601156787691
+Salak Perdana Residences, Sepang	26698	46760	243	87	0	Jalan Belian 1, Taman Salak Perdana, Bandar Baru Salak Tinggi, 43900	+601156787691
 Seroja Hair and Beauty	31140	52982	224	87	1	23, Jln Seroja 3, Bandar Baru Salak Tinggi, 43900	+601110600114
 Surau Al-Fateh Taman Mawar, Bandar Baru Salak Tinggi, Sepang, Selangor	35947	65337	90	87	1	Lot 2278, Jalan Mawar 3B, Taman Mawar, Bandar Baru Salak Tinggi, 43900, Sepang	+60192904264
 TT Tyre Care & Sportrim	61793	4334	150	87	1	13, Jalan Impian Putra 1/2, Bangi, 43000	+601161197183
@@ -476,7 +476,7 @@ Pusat Tuisyen Pro Bestari	60871	4243	287	86	1	1A, Jalan Impian Putra 1/4, Bangi,
 Restoran Nija Nasi Kandar	37290	49515	2	86	1	No. 50 Jalan Mawar 1b Taman Mawar, Bandar Baru Salak Tinggi, 43900	
 Restoran Wita Tomyam	13232	55547	3	86	0	Kota Warisan, Dengkil, 43900	
 Salak City Group	28637	54741	243	86	1	16 Jalan Seroja 16, Bandar Baru Salak Tinggi, 43900	+60122202335
-Salak Perdana Residences, Sepang	24115	44208	243	86	1	Jalan Belian 1, Taman Salak Perdana, Bandar Baru Salak Tinggi, 43900	+601156787691
+Salak Perdana Residences, Sepang	24115	44208	243	0	0	Jalan Belian 1, Taman Salak Perdana, Bandar Baru Salak Tinggi, 43900	+601156787691
 Shada Cafe	2241	26946	28	86	1	Dengkil, 43800	+60133100428
 Street Speed Garage	1572	59754	134	86	0	NO 46, 1/A, Jln Saujana KLIA 2/4, Dengkil, 43900	+601137563587
 Sunsuria Medical Clinic	13391	52657	188	86	0	Dengkil	+60192609177
@@ -492,8 +492,8 @@ Aviation Management College Putrajaya Campus	22317	9814	63	85	1	Dengkil	+6038760
 Castrol Auto Service Workshop - C & T Plus Car Care & Services	61252	4122	189	85	1	NO. 29, JALAN IMPIAN 1/4, TAMAN IMPIAN PUTRA, BANGI, 43600	+60389120923
 Castrol Bike Point - Jian Ceng Auto Centre	13954	55884	6	85	0	73, Jalan Airport City 1, Kota Warisan, Sepang, 43900	+60387067018
 Celebration Centre	14575	52259	232	85	0	Persiaran Sunsuria, Sepang, 43900	+60187750777
-Chek.phone service	25110	50590	53	85	1	1 Jalan Dahlia 4/2, Bandar Baru Salak Tinggi, 43900	+60109228465
-Chek.phone service	33638	60938	53	85	1	1 Jalan Dahlia 4/2, Bandar Baru Salak Tinggi, 43900	+60109228465
+Chek.phone service	25110	50590	53	85	0	1 Jalan Dahlia 4/2, Bandar Baru Salak Tinggi, 43900	+60109228465
+Chek.phone service	33638	60938	53	0	0	1 Jalan Dahlia 4/2, Bandar Baru Salak Tinggi, 43900	+60109228465
 Diabetes Tea No more insuline	13277	52482	6	85	0	13-13 Bell Suites, Kota Warisan, Sepang, 43900	+601156853854
 Excellent Builder	3430	57654	6	85	0	No 81-2, Jalan Warisan Sentral 1, KIP Central, Sepang, 43900	+601128184969
 Farmasi Aisyah	8004	44869	181	85	1	9-G, JASPER SQUARE, Jln Sunsuria 1b/2, Dengkil, 43900	+601155005187
@@ -533,7 +533,7 @@ Continental Tyre Malaysia	4209	58376	87	84	1	Powerdrift Auto KW, 132 Jalan Waris
 DK Cat Hotel and Spa	33569	62335	142	84	1	E032 Level, 1, Jalan 6 Kosmopleks, Bandar Baru Salak Tinggi, 43900	+60169600071
 Hayrol Enterprise	15479	56462	87	84	1	Airport City Business Centre, 50 & 52, Jalan Airport City 2, Dengkil, 43900	+60126493845
 Hospital Selayang	59539	8600	275	84	1	Bangi	
-Kampung Jenderam Hulu, Sepang	33411	32823	314	84	0	Jalan Sepang-Dengkil, 43800	
+Kampung Jenderam Hulu, Sepang	33411	32823	314	0	0	Jalan Sepang-Dengkil, 43800	
 Klinik Fuziah Kota Warisan	13050	55627	159	84	0	60, Jalan Warisan Megah 1/4, Dengkil, 43900	+60387064258
 Klinik Mesra Bayu	54288	64141	159	84	1	631, Jalan Melati 23, Nilai, 71800	+6067946151
 Klinik Pergigian Madihah	8874	53270	35	84	1	37 Jalan Warisan Permai 2/8, Dengkil, 43900	+60197097129
@@ -544,7 +544,7 @@ Nbk Maju Enterprise	33786	63093	13	84	1	16, Jalan 7 Kosmopleks, Bandar Baru Sala
 Oe Auto Detailing	33484	62748	274	84	1	63 Jalan 9, Bandar Baru Salak Tinggi, 43900	+60146690155
 Pasar Seroja, Salak Tinggi	29872	53541	211	84	1	Bandar Baru Salak Tinggi	
 Pejabat Jualan Saujana KLIA	324	59701	77	84	1	B, No.2, Jalan Saujana 1, Dengkil, 43900	+60387059888
-Putro Romo Tomyam Seafood	2264	22317	2	84	1	2 Jalan Si 2, Dengkil, 43800	+60147112286
+Putro Romo Tomyam Seafood	2264	22317	2	0	0	2 Jalan Si 2, Dengkil, 43800	+60147112286
 Restoran Fadhiya	29974	54220	60	84	0	Taman Seroja, Bandar Baru Salak Tinggi	
 Rimbun Kasia, Nilai	62241	58949	77	84	1	Rimbun Kasia Property Gallery, Jalan Desa Kasia, Taman Desa Kasia, Dengkil, 71800	+601800186388
 Roti Canai Anak Abah	12302	55283	2	84	0	41, Jalan Warisan Megah 1/5, Dengkil, 43900	+601151549212
@@ -604,7 +604,7 @@ Steel Barbershop	35856	64920	110	82	1	10, Jln St 1c/7, Bandar Baru Salak Tinggi,
 Tadika Permata Ixora	28688	61380	106	82	1	67, Jalan Ixora 1/2, Bandar Baru Salak Tinggi, 43900	+60175336605
 Vapor Kartel	50187	65062	286	82	1	NO LK3-G-09 BLOK LK3, JLN LAMAN KOMERSIL, Nilai, 71800	+60179893677
 WOW Family Karaoke Snooker	64312	65134	249	82	1	Persiaran Ilmu Bbn, Desa Kolej 71800 Bandar Baru Nilai	+60122686614
-Warung Sambal Bakar Sepang, Selangor	28563	50405	2	82	1	7 Jalan Seroja 5, Bandar Baru Salak Tinggi, 43900	+60174885773
+Warung Sambal Bakar Sepang, Selangor	28563	50405	2	0	0	7 Jalan Seroja 5, Bandar Baru Salak Tinggi, 43900	+60174885773
 適苑餐馆	3777	58377	2	82	1	52 Jalan Warisan Sentral 2, Dengkil, 43900	+60387053768
 7-Eleven	26117	49832	31	81	1	Bandar Baru Salak Tinggi	
 A&A Homestay KLIA	4647	47090	1	81	1	Tangerine Suite, Sunsuria City Sepang, Dengkil, 43900	+60126955340
@@ -639,7 +639,7 @@ AquaPlus Speed Laundry	60973	4343	283	80	1	Jalan Impian Putra 1/4, Bangi, 43000
 Atfaal Bestari Serenia Branch	2582	44416	106	80	1	23 Jalan Cipta Serenia 1, Dengkil, 43900	+60192472450
 Ayam Golek Madu Tiga	52042	809	74	80	1	berhadapan Agensi Nuklear Malaysia Pintu 1, Jalan Besar, Dengkil, 43000	+60143620352
 Bandar Baru Salak Tinggi Sepang.	35891	64767	64	80	0	16 Jalan ST 1C/7, Bandar Baru Salak Tinggi, 43900	
-Dahlia Impiana	27232	60599	243	80	0	Jalan Dahlia Pewira, Bandar Baru Salak Tinggi, 43900	+60376801018
+Dahlia Impiana	27232	60599	243	0	0	Jalan Dahlia Pewira, Bandar Baru Salak Tinggi, 43900	+60376801018
 Dewan Orang Ramai Taman Dahlia	24627	53685	127	80	1	Jalan Dahlia 6/3a, Bandar Baru Salak Tinggi, 43900	+60172109586
 FamilyMart	7838	39312	31	80	0	No. 36 - Ground, Jalan Citra Serenia 3/2, Bandar Serenia City, 43900 Sepang, Selangor	
 First Generation Advertising & Printing	32711	61139	222	80	1	3 Jalan 7, Bandar Baru Salak Tinggi, 43900	+60193175654
@@ -654,7 +654,7 @@ Pasar Ekonomi Econsave Seroja	30606	52944	13	80	0	No. 5 & 7, Jalan Seroja 6, Tam
 Pasar Ekonomi Salak Tinggi	36369	65191	13	80	1	No.35 & 37, Jalan ST 1C/6, Medan 88 Bandar Baru Salak Tinggi Sepang, 43900	
 Pasar Segar Syed @ Kota Warisan	11224	55389	196	80	1	Dengkil	
 Pkg Jais Daerah Sepang	32039	21773	307	80	0	Jalan Jenderam, Dengkil	
-Roti Canai MalayLeh	8004	44110	16	80	1	2 Jalan Sunsuria 1B/2, Dengkil, 43900	+601168121169
+Roti Canai MalayLeh	8004	44110	16	0	0	2 Jalan Sunsuria 1B/2, Dengkil, 43900	+601168121169
 Senshi Martial Arts & Fitness Centre	3805	58071	317	80	0	Dengkil	+60163532930
 Skechers KIP Mall	4818	57429	289	80	0	KIPMALL KOTA WARISAN. Lot No. G50 & G51, Jln Warisan Sentral 3. KIP Sentral, Kota Warisan., Sepang, 43900	
 Tahsin Jenderam Murni	17572	8299	77	80	1	2a Jalan Murni 9, Sepang, 43900	+60136851725
@@ -1000,7 +1000,7 @@ Siti Hajar Villa	57173	51861	312	77	1	jalan casuarina 2, Nilai, 71800	+601235566
 Sk Kota Warisan	10553	54602	40	77	0	SK Kota Warisan, Sepang, 43900	
 Sogno Coffee Serenia	8738	46043	28	77	0	12, Jln Sunsuria, Bandar Sunsuria, Sepang, 43900	
 Soi 55 Thai Kitchen	12834	52513	3	77	0	S-G-3A, Bell Suites, Sepang, 43900	
-Sri Beverly Hills	53396	48126	1	77	1	Jalan Bucida Hijauan 1/1, Taman Bucida Hijauan, 71800 Nilai, Negeri Sembilan, Malaysia	+60193946670
+Sri Beverly Hills	53396	48126	1	0	0	Jalan Bucida Hijauan 1/1, Taman Bucida Hijauan, 71800 Nilai, Negeri Sembilan, Malaysia	+60193946670
 Starbucks	12072	52507	10	77	0	R-G-20, Bell Avenue, Sepang, 43900	
 Subang Burger, Roti John & Kebab	12822	55311	203	77	0	Jalan Warisan Megah, Kota Warisan, 43900	
 Subway	3686	56773	170	77	0	G13 & G13A, KIPMall Kota Warisan, Sepang, 43900	
@@ -1198,7 +1198,7 @@ Sk Putrajaya Presint 18 - 1	386	54902	40	71	1	Dengkil
 Swapper Kota Warisan | Sepang | Bandar Baru Salak Tinggi	2349	53052	53	71	0	Arena warisan, 49, Jalan arena warisan puteri, Dengkil, 43900	+601153731740
 Taska Ixora Gemilang	27858	60915	106	71	1	2, Jalan Ixora 1/3, Bandar Baru Salak Tinggi, 43900	+60186689759
 Universiti Kuala Lumpur International College - UNIKL Icolebmi	36648	34172	56	71	0	british malaysian institute, Gombak, 53100	+60321754000
-A Julius Coffee	26760	54079	10	70	0	995C, Jalan Haji Jumani, Kg Giching Hulu, Bandar Baru Salak Tinggi, 43900	+60143195627
+A Julius Coffee	26760	54079	10	0	0	995C, Jalan Haji Jumani, Kg Giching Hulu, Bandar Baru Salak Tinggi, 43900	+60143195627
 Amazing Seed Salak Tinggi	26026	49963	106	70	1	9 Jalan Dahlia 1/2, Bandar Baru Salak Tinggi, 43900	+60128185084
 Bazar Raya Kosmopleks	33058	63831	274	70	1	Bazar Raya, Jalan 3, Kosmopleks, Bandar Baru Salak Tinggi, Selangor, Malaysia, 43900	+60135798838
 Cambridge English For Life Putra Nilai	50192	65061	427	70	1	LK3-G-08 & LK3-1-08, Block LK3, Laman Komersial Areca (Starz Valley), Jalan BBN 12/1, Nilai, 71800	+6067909693
@@ -1276,7 +1276,7 @@ Soupaholics	3037	62673	55	67	0	5 Jalan Sungai Pelek, Sepang, 43950	+601155024115
 Super balloon party shop / Fresh Flower Shop Sepang - Nilai	32739	62342	205	67	0	Kosmoplex, F241, Jalan 6, Bandar Baru Salak Tinggi, 43900	+601139328956
 Tadika Baik Baik Sayang Taman Dahlia	22403	54726	84	67	0	2 Jalan Dahlia 8/1, Bandar Baru Salak Tinggi, 43900	+60126587523
 Taman Ixora 2 - Camellia 2	27710	64264	27	67	0	2 Jalan Ixora 1/1, Bandar Baru Salak Tinggi, 43900	
-Taman Ixora 2 - Camellia 2	28422	60679	27	67	0	2 Jalan Ixora 1/1, Bandar Baru Salak Tinggi, 43900	
+Taman Ixora 2 - Camellia 2	28422	60679	27	0	0	2 Jalan Ixora 1/1, Bandar Baru Salak Tinggi, 43900	
 Taska Fasya Sayang	28284	50431	106	67	0	No. 1&3, Jalan Mawar 11C, Taman Mawar, Selangor, Bandar Baru Salak Tinggi, 43300	+60387065671
 Uncle Tan Kopitiam	53868	64133	11	67	0	641, Jalan Melati 23, Nilai, 71800	+60109378363
 Vital Eyecare Optometry	62515	65318	327	67	0	R-02 PT, 13717, Jalan BBN 2/1, Nilai, 71800	+601127025467
@@ -1391,7 +1391,7 @@ Tadika Adiwarna 星彩幼稚园	36289	51725	278	0	0	1 Jalan Megah 2A, Cheras, 43
 Taman Jenderam Impian, Dengkil, Selangor	7953	14314	64	62	0	Taman Jenderam Impian, Dengkil, 43800	
 Villa Larut Malam	8851	17079	17	62	0	16 Jalan JD 3/3, Taman Jenderam Damai, Sepang, 43800	+60122822169
 WasaPower	25110	50628	287	62	0	52 Jalan Keranji 1, Dengkil, 43900	+601156412152
-WasaPower	37023	47072	287	62	0	52 Jalan Keranji 1, Dengkil, 43900	+601156412152
+WasaPower	37023	47072	287	0	0	52 Jalan Keranji 1, Dengkil, 43900	+601156412152
 Bondamama Kids Center	32580	61117	106	61	0	Kids Centre No. 2, Jalan Vista 1/11, Taman Desa Vista, Selangor Darul Ehsan, Bandar Baru Salak Tinggi, 43900	+60126300912
 FLIT Malaysia Sdn Bhd	33394	60684	244	61	0	32 Jalan 10, Bandar Baru Salak Tinggi, 43900	+60387066020
 Fatimah Homestay	7332	54331	1	61	0	7 Jalan Warisan Permai 2/5, Dengkil, 43900	+60192065509
@@ -1480,7 +1480,7 @@ Coway Cyberjaya	14335	59096	12	57	0	Persiaran Flora, Cyberjaya, 63000 Cyberjaya,
 Doktor Gadget Kota Warisan - Kedai Baiki Telefone & Laptop	4443	57702	53	57	0	28 Jalan Warisan Sentral 2, Dengkil, 43900	+601110859767
 Embroidery World	30975	53681	463	57	0	7 Jalan Seroja 4, Bandar Baru Salak Tinggi, 43900	+60107768067
 Fukuzen	50772	64923	164	57	0	blok lk4-g-02 jalan laman komersil areka, bandar baru nilai, 71800	+60176964897
-Gereja Lion of Judah Charismatic Church	32529	62341	145	57	0	Jalan 6, Bandar Baru Salak Tinggi, 43900	
+Gereja Lion of Judah Charismatic Church	32529	62341	145	0	0	Jalan 6, Bandar Baru Salak Tinggi, 43900	
 I-Score Park AADK	12782	55234	42	57	0	Jalan Warisan Indah, Kota Warisan, Dengkil, 43900	
 Institut Kemahiran Memandu Sepang	36386	63345	296	57	0	14568, Dataran Ikmas, Jalan ST 1B/10, Bandar Baru Salak Tinggi, 43900	+60387063592
 Kelas Mengaji Al-Quran Azdan Salak Tinggi,Kota Warisan,Dengkil & Jenderam	30953	53517	554	57	0	6a Jalan Seroja 7/1, Bandar Baru Salak Tinggi, 43900	+601156227455
@@ -1505,7 +1505,7 @@ Brainy Bunch Montessori Playschool Kota Warisan	3476	57589	106	56	0	KIP SENTRAL,
 Fast Cash King	35698	65409	279	56	0	2 Jalan ST 1C/4, Bandar Baru Salak Tinggi, 43900	+60102083736
 Herba An-Nabaat	26533	10588	281	56	0	No 9, Dengkil, 43800	+60193917945
 Homestay Nur	21367	9598	1	56	0	18 Jalan JH 2, Dengkil, 43800	+60192358952
-Homestay Nur	5939	20048	1	56	0	18 Jalan JH 2, Dengkil, 43800	+60192358952
+Homestay Nur	5939	20048	1	0	0	18 Jalan JH 2, Dengkil, 43800	+60192358952
 Insurans Roadtax Cepat & Senang	36528	65402	270	56	0	23 Jalan ST 1C/6, Bandar Baru Salak Tinggi, 43900	+601112339300
 Klinik Nasrah - AH Medicare	27130	45454	188	56	0	58 Jalan Belian 1, Dengkil, 43900	+60122847075
 Koperasi Kolej Pengurusan Penerbangan - KOPEN	18471	9023	54	0	0	Aviation Management College Putrajaya Campus, Dengkil, 43000	+60172130385
@@ -1513,7 +1513,7 @@ Kota Warisan Nyor Resources	15166	55996	13	56	0	39, Jalan Airport City 1, Bandar
 Mix Media Agency	6274	44917	320	56	0	No 11 - 2, Horizon Square, Jalan HVO 3, Dengkil, 43900	+601154143374
 Realme	35726	64887	53	56	0	9 Jalan ST 1C/5, Bandar Baru Salak Tinggi, 43900	+60333593489
 Signature Kota Warisan, Sepang	4818	59714	430	56	0	47 Jalan Warisan Permai 2/1, Dengkil, 43900	+60195041008
-Signature Kota Warisan, Sepang	8914	55159	430	56	0	47 Jalan Warisan Permai 2/1, Dengkil, 43900	+60195041008
+Signature Kota Warisan, Sepang	8914	55159	430	0	0	47 Jalan Warisan Permai 2/1, Dengkil, 43900	+60195041008
 Stadium MPS Selayang,Selangor	30594	23345	458	0	0	Dengkil	
 Twins Z Homestay	14279	10106	70	56	0	Lot 148B Batu 28, Sepang, 43800	+60166633489
 Warisan Puteri, Sepang	7668	54284	77	56	0	IOI Galleria @ Warisan Puteri, Lot PT 49511, Persiaran Warisan Permai, Kota Warisan, Dengkil, 43900	+60387058688
@@ -1535,7 +1535,7 @@ Surau Kg Semarang	3379	22105	36	0	0	Dengkil
 TS AutoWorks Enterprise	24917	14157	150	55	0	No 156a, Lorong 5, Selangor Dreging, Dengkil, 43800	+60176166058
 Ugisp Sdn Bhd	13022	24	438	55	0	11a Jalan Pinggiran Putra 4A/8, Dengkil, 43000	+60389289418
 WasaPrint	28592	42393	222	55	0	16 Jalan Keranji 5, Dengkil, 43900	+601162851308
-Wauavieco Sdn Bhd	52502	57914	244	55	0	13 Jalan Melati 1, Nilai, 71800	+601700821489
+Wauavieco Sdn Bhd	52502	57914	244	0	0	13 Jalan Melati 1, Nilai, 71800	+601700821489
 Zekun TCM Healthcare	12230	52613	188	55	0	53 Jalan Sunsuria 3A/5, Dengkil, 43900	+601156765218
 九宫格香辣锅-Nilai	54692	57218	11	55	0	31 Jalan Melati Square, Nilai, 71800	+601123429794
 汝来大学华文学会 Chinese Cultural Society Nilai University	58629	62629	56	55	0	Nilai University, No 1, Persiaran Universiti, Putra Nilai	

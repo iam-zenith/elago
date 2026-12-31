@@ -206,7 +206,7 @@ Zam Laptop BSP	56348	30539	380	96	1	54 Jalan SP 4/27, Jenjarom, 42610	+601837577
 台湾媳妇 - 台式火锅 Restaurant TWW Taiwanese Steamboat	20178	33062	551	96	1	No. 8, Jalan Eco Santuari 8/2B, Eco Santuari, Jenjarom, 42500	+60122637632
 3Q MRC	56661	15731	287	95	1	84, Jalan PP 5/26, Puchong, 47100	+60163119910
 7PM Hair Lounge	20912	32537	111	95	1	8/1C, Eco Sanctuary, 33, Persiaran Eco Sanctuary, Jenjarom, 42500	+60386851687
-Acacia Montessori Kota Kemuning	15303	43	50	95	1	1 Jalan Anggerik Eria 31/111A, Shah Alam, 40460	+60187767366
+Acacia Montessori Kota Kemuning	15303	43	50	0	0	1 Jalan Anggerik Eria 31/111A, Shah Alam, 40460	+60187767366
 Amverton Greens	6581	301	6	95	0	Jalan 32/112, Shah Alam, 40460	+60189816638
 Awang Corner	17868	14901	2	95	0	Jalan Bani, Shah Alam, 40460	+601128341911
 Azby Auto Work	52622	34865	491	95	1	95, Jalan SP 8/5, Jenjarom, 42610	+60173036284
@@ -360,7 +360,7 @@ Jalan PP5/14 Tmn Putra Prima	53561	11560	77	92	1	Jalan PP5/14 Tmn Putra Prima, P
 KB Berjaya Park	2918	1312	458	92	1	Berjaya Park, Seksyen 32, Shah Alam, 40460	+60172317875
 Kleenson Marketing Sdn Bhd	51211	9916	360	92	1	20, Jalan Industri Mas 1, Puchong, 47130	+60380666187
 LAMAN SARI Steamboat grill	205	11074	429	92	1	batu 7, Jln Kebun Tambahan, Shah Alam, 40460	+60126744727
-LC Bandar Saujana Putra	53691	31342	287	92	1	24 Jalan SP 5/5, Jenjarom, 42610	+60192962241
+LC Bandar Saujana Putra	53691	31342	287	92	0	24 Jalan SP 5/5, Jenjarom, 42610	+60192962241
 LCM- Kota Lutheran Church 马来西亚信义会国达堂	25855	4433	145	92	1	15 Jalan Anggerik Mokara 31/51, Shah Alam, 40460	+60126981318
 Ladies Salon by Grace Cassandra	13858	10234	224	92	1	35 Jalan Tanjung Rhu 30/1, Shah Alam, 40460	+60102578182
 MK Curtain B.Putera 2, Klang	3373	20465	431	92	0	77 Jalan Kebun Nenas 8A/Ks8, Klang, 41200	+601116368861
@@ -400,7 +400,7 @@ Kampung Sri Aman, Puchong	54232	4381	64	91	0	Puchong
 Kg Kuala Sg Baru, Puchong	50113	12	64	91	0	Puchong	+60380706963
 Klinik Pergigian Kita Dental	46802	26143	35	91	1	No 9-G, (Aras Bawah, Jln SP 1/1, Jenjarom, 42610	+60102877781
 Kuwait Finance House Malaysia Berhad	49379	25490	178	91	1	No. 78, Bandar Saujana Putra, Jenjarom	+60321680580
-LC Bandar Saujana Putra	48526	36863	287	91	1	24 Jalan SP 5/5, Jenjarom, 42610	+60192962241
+LC Bandar Saujana Putra	48526	36863	287	0	0	24 Jalan SP 5/5, Jenjarom, 42610	+60192962241
 LKS Flowsys Sdn Bhd	495	4392	360	91	1	50 Jalan Sungai Rasau D 32/D, Shah Alam, 40460	+60355255038
 MF Auto Accessories	46620	25879	150	91	1	6,Jalan SP 1/2,Bandar Saujana Putra,42610,Jenjarom,Selangor Darul Ehsan	+60132889896
 Mahintech Parts and Service	15883	6221	150	91	1	23, Jln Tanjung Rhu 30/165, Shah Alam, 40460	+60169296090
@@ -409,12 +409,12 @@ Nasi Kandar Ar Ainul	26282	39729	16	91	1	25, Jln Flora 2, Jenjarom, 42500	+60351
 PETRONAS AutoExpert @Detroit Auto (Bandar Putera 2)	3180	20216	150	91	1	59, Jln Kebun Nenas 7A/KS8/, Klang, 41200	+60127294646
 PS 5 Motor Service	50801	25724	134	91	1	37 & 39, Jalan SPU 2, Jenjarom, 42610	+60176599536
 Poliklinik An-Nisa	14649	5726	188	91	0	13, Jalan Sungai Keranji Q 32/Q, Shah Alam, 40460	+60105332189
-Putra Heights, Seksyen 10	36244	502	80	91	1	11A Jalan Putra Permai 10/2E, Subang Jaya, 47650	+60163244679
+Putra Heights, Seksyen 10	36244	502	80	91	0	11A Jalan Putra Permai 10/2E, Subang Jaya, 47650	+60163244679
 Putra Prima, Puchong	57861	7164	80	91	1	putra prima puchong	+601121303808
 Restoran Kawanku	57753	6546	44	91	1	Taman Putra Prima, Puchong, 47100	
 Restoran Nasi Bajet Syakirtini	9000	5981	2	91	1	Off, Kampung, Lot 3757 Lorong Haji Said, Jln Kebun, Shah Alam, 40460	+60165497170
 Restoran SOHHO	147	4781	2	91	1	no E32/E, Jalan Sungai Rasau 32/24, Shah Alam, 40460	+601139838289
-Richiamo Coffee Tropicana Aman Rimbayu	10495	30798	2	91	1	18 Jalan Aman, Telok Panglima Garang, 42500	+60126725667
+Richiamo Coffee Tropicana Aman Rimbayu	10495	30798	2	0	0	18 Jalan Aman, Telok Panglima Garang, 42500	+60126725667
 Saujana putra	53600	35534	80	91	0	jln sp 8/24, Jenjarom, 42610	
 Surau Al Amin	2747	505	36	91	1	Gerai Berjaya Park, 32 Jalan Sungai Renggam 32/4, Shah Alam, 40460	
 Tadika Kurniamu	60040	7287	106	91	1	49, Jalan PP 1/3, Puchong, 47130	+60166998293
@@ -466,8 +466,8 @@ Ys Chen Hardware Timber Trading	24775	16912	71	90	1	LOT3333, Jalan Kampung Lombo
 濟世堂 Persatuan Kebajikan Ji Shi	51148	9391	98	90	1	1 Lingkaran Dagang Mas, Puchong, 47130	+60122886299
 Akademi Al Khayr	3726	17230	51	0	0	7 Jalan Balik Pulau, 11000	+60193818616
 Beacon Hill Scholars	29530	25631	50	89	1	No 18 & 19, Gamuda Kemuning, Pusat Perniagaan Amber, 25.7, Persiaran Oleander, Jenjarom, 42500	+60173676785
-Bsp Skypark	47832	26599	243	89	1	BSP Skypark Residence, Persiaran Saujana Putra, Jenjarom, 42610	+60176233242
-Bsp Skypark	59284	33810	243	89	1	BSP Skypark Residence, Persiaran Saujana Putra, Jenjarom, 42610	+60176233242
+Bsp Skypark	47832	26599	243	89	0	BSP Skypark Residence, Persiaran Saujana Putra, Jenjarom, 42610	+60176233242
+Bsp Skypark	59284	33810	243	0	0	BSP Skypark Residence, Persiaran Saujana Putra, Jenjarom, 42610	+60176233242
 Cendol Garden Road	4721	11109	229	89	1	Jln Kebun, Shah Alam, 40460	+60173795468
 Cheong Meat Grocery 昌记猪肉便利商店	18687	41216	425	89	1	No. 22-G Jln Flora 1/3, Blossom Square Bandar Rimbayu, Jenjarom, 42500	+60162348943
 Cilantro Cafe	20497	732	10	89	1	13, Jalan Anggerik Doritis BB 31/Bb, Shah Alam, 40460	+60122360940
@@ -525,8 +525,8 @@ Pak Teh Nasi Kukus - SP4	53271	25440	74	88	1	3 Jalan Palma 5, Jenjarom, 42700	+6
 Prof Auto Garage	53919	32105	150	88	1	Village, 32-G, Jalan SP 5/3, Jenjarom, 42610	+601133784616
 RBM Radiator Specialist	53316	34878	150	88	1	74, Jalan SP 8/4, Jenjarom, 42610	+60177539516
 Restaurant ColourFULL (Rimbayu)	25093	41073	11	88	1	21-G, Jalan Flora 1/4, Jenjarom, 42500	+60132018108
-Semake Garage	39560	4119	189	88	1	41 Lorong Ikan Kelisa 7, Subang Jaya, 40400	+60193745862
-Semake Garage	32642	2812	189	88	1	41 Lorong Ikan Kelisa 7, Subang Jaya, 40400	+60193745862
+Semake Garage	39560	4119	189	88	0	41 Lorong Ikan Kelisa 7, Subang Jaya, 40400	+60193745862
+Semake Garage	32642	2812	189	0	0	41 Lorong Ikan Kelisa 7, Subang Jaya, 40400	+60193745862
 Sunny World	10290	31638	106	88	1	No 23, Jalan Aman Sinaria 2, Jenjarom, 42500	+60126668370
 Surau Al-Falah	18563	17938	36	88	1	Lot 3770, Jln Haji Abu Bakar, Shah Alam, 42450	+60355143718
 TASKA HAYA	63607	29386	278	88	1	2 Jln Pp 13/10, Puchong, 47130	
@@ -572,7 +572,7 @@ WG Bridal House	22438	29561	412	87	0	16-1, Jalan Eco Sanctuari 8/2B, Jenjarom, 4
 taman bandacaya greenpark villa	9352	21175	77	87	1	Taman Bandacaya Greenpark Villa, Shah Alam, 40460	
 盛宝神料贸易-分行 SengPoh Marketing Trading	25179	40428	45	87	1	5G,jalan flora 1/3,bandar rimbayu,42500 telok panglima garang,selangor, Jenjarom	+60196692629
 香杉木桶鱼Quayside Mall	29991	23263	11	87	1	2 Jalan Amal 11, Telok Panglima Garang, 42500	+60331324578
-Ayam Geprek Razain Cafe	17646	16794	2	86	1	Jalan Haji Said, Shah Alam, 40460	+60162576568
+Ayam Geprek Razain Cafe	17646	16794	2	86	0	Jalan Haji Said, Shah Alam, 40460	+60162576568
 Balai Polis Putra Perdana	58911	8657	48	86	0	4 Jalan Putra Prima 1/4, Puchong, 47130	+60380604222
 Bengkel Cat KSK SPRAY	42638	5433	150	86	1	Lot 595 Bukit Lanchong, Subang Jaya, 40400	+60125695651
 CIC Where Leaders Are Born	54283	32246	287	86	1	17-1, Jalan SP 5/3, Jenjarom, 42610	+60351031375
@@ -581,7 +581,7 @@ Dzul Iman Smart Khalifah	19683	18838	106	86	1	18, Taman Mesra Indah, Shah Alam, 
 GTM Precision Engineering Sdn. Bhd.	21242	7310	136	86	1	13, Jalan Anggerik Mokara 31/61, Shah Alam, 40460	+60351247835
 Klinik Cik Man	20326	410	88	86	1	21 Jalan Anggerik Doritis BB 31/Bb, Shah Alam, 40460	+60351211595
 Laman impian suhaiya	2827	11132	72	86	1	Lot 7122 Off, Jalan Besar, Lor Kampung Batu 7, Shah Alam, 40460	+60176873031
-Lorong Haji Abu Bakar	17936	16787	74	86	1	30 Jalan Kampung Sri Gambut, Shah Alam, 40460	
+Lorong Haji Abu Bakar	17936	16787	74	0	0	30 Jalan Kampung Sri Gambut, Shah Alam, 40460	
 Love & Mercy Church 爱悯教会	20394	779	145	86	1	21 Jalan Anggerik Doritis BB 31/Bb, Shah Alam, 40460	+60179591931
 Morning Stars Playhouse	16350	39185	106	86	1	Jenjarom	+60122860603
 Pangsapuri Putra PH 7A	52576	8026	6	86	0	Jln Putra Prima Utara, Puchong, 47130	+60380662779
@@ -601,7 +601,7 @@ Aura Apparel	56337	30537	239	85	1	48, Jalan SP 4/27, Jenjarom, 42610	+6017225619
 Bionion Sdn Bhd	14233	4780	1105	85	1	no 1 jalan sungai jeluh 32/192, kawasan industrian kota kemuning, 40460	+60356366063
 Buan Hoa Leong Manufacturing	20036	5928	41	85	1	8, Jalan Anggerik Mokara 31/59, Shah Alam, 40460	+60351221125
 Castrol Auto Service Workshop - PS1 Tyres & Car Services Sdn Bhd	50722	25113	135	85	1	No. 53, Jalan SPU 2, Bandar Saujana Putra, Jenjarom, 42610	+60127078344
-DEANYS CLEAN Puchong Prima	59193	2163	100	85	1	3 Jalan Prima 7/7, Puchong, 47150	+60193861021
+DEANYS CLEAN Puchong Prima	59193	2163	100	85	0	3 Jalan Prima 7/7, Puchong, 47150	+60193861021
 Dewan Pelet	12566	19411	98	85	1	30 Jalan Tanjung Medan 30/148, Shah Alam, 40460	
 Dexsteel - One stop Roofing Centre	57651	6971	654	0	0	11 Jalan 4/4, Semenyih, 43500	+60167894756
 Dumbwaiter Malaysia	51979	11596	857	85	1	10, Jalan Industri Mas 4, Puchong, 47100	+60192203295
@@ -674,7 +674,7 @@ Zul's Garage	51268	8506	61	84	0	Taman Mas, Puchong, 47100
 禄䬧新鲜市场	58106	6820	135	84	1	21 Jalan PP 2/1, Puchong, 47130	+60124017528
 AJ Car Wash and Cafe	49174	8668	404	83	1	Lot 19351, Jalan Dagang Mas 1, Puchong, 47310	+60132460657
 Autism Experience Centre - AXCC	46927	25765	466	83	1	16 Jalan SP 1/2, Jenjarom, 42610	+60193151680
-Ayam Geprek Razain Cafe	37444	11026	2	83	1	Jalan Haji Said, Shah Alam, 40460	+60162576568
+Ayam Geprek Razain Cafe	37444	11026	2	0	0	Jalan Haji Said, Shah Alam, 40460	+60162576568
 Bengkel JJ & JY	11844	6561	383	83	1	7 Lorong Sarkawi, Shah Alam, 40460	+60146061123
 Bright Motta Property Management Sdn Bhd	8840	28148	520	83	1	11A-1, Jalan Aman Tiara 3, Jenjarom, 42500	+60127988941
 CABIN CAFE	24365	16521	28	83	1	7 Jalan Kampung Lombong, Shah Alam, 42450	+60177946038
@@ -755,7 +755,7 @@ Persimpangan Saujana Putra	43815	5583	8	81	0	Highway Global, 30a Jalan Tun Abdul
 Phywon.com	20605	7584	138	81	1	JALAN ANGGERIK MOKARA 31/61, Shah Alam, 40460	
 Pmm Components Sdn Bhd	24786	1328	124	81	1	Lot 11 & 13, Jalan Anggerik 31, 48, Seksyen 31, Shah Alam, 40460	+60351221929
 Restoran ZAMIR ARINA	9642	19394	16	81	0	2 Lorong Hj Mardikon, Shah Alam, 40460	
-Rizz Concept	8340	29012	157	81	0	5 Jalan Amal 2, Telok Panglima Garang, 42500	+60196915695
+Rizz Concept	8340	29012	157	0	0	5 Jalan Amal 2, Telok Panglima Garang, 42500	+60196915695
 SOS Print Services	30179	9800	222	81	0	Taman Tulip 3, 2, Jalan Lombong Besi 29/54, Shah Alam, 40460	
 Tadika Orange	18676	2924	50	81	1	1 Jalan Anggerik Doritis 31/165, Shah Alam, 40460	+60351228952
 The Secret Six	25321	40624	226	81	0	No 6, Jalan Flora 1, 3, Blossom Square, Jenjarom, 42500	
@@ -837,7 +837,7 @@ Amron Satay Kajang	7207	11018	2	78	1	Mameen Medan Selera, Kampung, PT 111097-A, 
 Amverton	6775	2496	243	78	1	Amverton Sales Gallery, Jalan Sungai Kelubi 32/112, Seksyen 32, Shah Alam, 40460	+60122777838
 Apex Burger Station	1871	11088	203	78	1	No. 2, Kedai hadapan Masjid An-Naim, Kampung Jalan Kebun, Seksyen 30, Shah Alam, 40460	+60126437168
 Arabica Restaurant	47786	26257	75	78	0	S-G-31 BSP Skypark, Jenjarom, 42610	
-Arabica Restaurant	55614	33620	75	78	0	S-G-31 BSP Skypark, Jenjarom, 42610	
+Arabica Restaurant	55614	33620	75	0	0	S-G-31 BSP Skypark, Jenjarom, 42610	
 Bandar Rimbayu	24729	40700	64	78	0	Jenjarom	
 Banglong Motorpart Garage	32790	844	268	78	0	Jalan Besar Kampung Bukit Lanchong, Subang Jaya, 40400	
 Bolila Garden	55227	34948	298	78	1	54, Jalan SP 7/2, Jenjarom, 42610	+601110820216
@@ -849,7 +849,7 @@ KPJ Medical Centre Sect 20 Shah Alam	51382	25235	275	78	0	Section 20 Shah Alam, 
 Kai Shen Marketing Sdn. Bhd.	23676	8063	104	78	1	10, Jalan Anggerik Mokara 31/56, Kawasan Perindustrian Kota Kemuning, Shah Alam, 40460	+60351219232
 Kelengkapan Pelamin CheNor Bridal	50477	8371	412	78	1	No 13 GF Block L, Jalan Dagang Mas 3, Puchong, 47130	+60183810481
 Klinik Utama 24 Jam Bandar Saujana Putra	54061	31049	188	78	0	Pusat Perdagangan BSP, 2, Jalan SP 5/5, Jenjarom, 42610	+60146246100
-Kota Kemuning	18323	4103	80	78	1	Jalan Anggerik, Shah Alam, 40400	+60126087773
+Kota Kemuning	18323	4103	80	0	0	Jalan Anggerik, Shah Alam, 40400	+60126087773
 M Ice Cream Bandar Tropicana Aman	10108	30762	167	78	0	Jalan Aman Sinaria 3, Jenjarom, 42600	+60123866675
 Mhome Curtain	29047	25789	431	78	1	NO. 1F-20, PUSAT PERNIAGAAN AMBER, Persiaran Oleander, Jenjarom, 42500	+60173610703
 Multimix	51075	11136	262	78	1	21 Jalan Industri Mas 12, Puchong, 47130	+60380513940
@@ -1207,10 +1207,10 @@ KK Super Mart	50710	26092	31	76	1	32, Saujana Business Park, Jenjarom, 42610	+60
 Kedai Basikal D'Eyzzhan	54050	34518	246	76	1	27, Jalan SP 8/4, Jenjarom, 42610	+60126569152
 Kg. Lombong	27181	15175	127	76	0	Seksyen 29. Shah Alam.	
 Koi Prima Condominium	46939	8375	6	76	0	Koi Prima, Jalan Pinggiran Mas 1, Jenjarom, 47130	+60380842386
-Komuniti JALAN HAJI TAIB	3777	9219	98	76	1	jln haji  taib, Shah Alam, 40460	+60107975238
+Komuniti JALAN HAJI TAIB	3777	9219	98	76	0	jln haji  taib, Shah Alam, 40460	+60107975238
 Lisa Hair Saloon	53771	35032	111	76	1	No. 60, Jalan SP 8/1, ELITE, Jenjarom, 42610	+60129252535
 MR DIY	53936	31925	71	76	1	25-G & 1st, 27-G & 1st, Jalan SP 5/4, Jenjarom, 42610	+60389611338
-Mr Bakar & Seafood	10524	31275	2	76	0	16 Jalan Aman, Telok Panglima Garang, 42500	
+Mr Bakar & Seafood	10524	31275	2	0	0	16 Jalan Aman, Telok Panglima Garang, 42500	
 Pak Teh Nasi Kukus - SP8	53048	35466	74	76	1	Gerai di Jalan SP8 Bandar Saujana Putra, Jenjarom, 42610	+60122882230
 Printing labelling	54903	34454	222	76	1	2, Jalan SP 8/1, Jenjarom, 42610	+60192224052
 Restoran Al-Ayman	47405	25742	2	76	1	38 & 40-G, Jalan SP 1/2, Jenjarom, 42610	+60338506189
@@ -1243,10 +1243,10 @@ News Sound Quest	4044	21738	280	75	1	137, Jln Kebun Nenas 7A/KS8/, Klang, 41200	
 Pembekal Jasmin7- HQ	15121	16399	224	75	0	Jalan Kebun, Shah Alam, 40450	+60172438922
 Prompt Auto Works	53094	34829	150	75	1	78 Jalan SP 8/4, Jenjarom, 42610	+60124447890
 Proton Bintang Premium 3S - Kota Kemuning	22436	890	61	75	1	26, Jalan Anggerik Mokara 31/47 Kota Kemuning, Shah Alam, 40460	+601149544186
-Quarry Solution Asia Sdn Bhd	65416	3711	262	75	0	5 Jalan TP 6, Puchong, 47150	+60380668569
+Quarry Solution Asia Sdn Bhd	65416	3711	262	0	0	5 Jalan TP 6, Puchong, 47150	+60380668569
 RBM Motorsport	53356	34777	417	75	1	72, Jalan SP 8/4, Jenjarom, 42610	+60351036917
-Restoran Makan Makan at Saujana	48423	21598	2	75	1	9 Jalan SP 1/9, Jenjarom, 42610	+60351032729
-Restoran Makan Makan at Saujana	46899	26036	2	75	1	9 Jalan SP 1/9, Jenjarom, 42610	+60351032729
+Restoran Makan Makan at Saujana	48423	21598	2	75	0	9 Jalan SP 1/9, Jenjarom, 42610	+60351032729
+Restoran Makan Makan at Saujana	46899	26036	2	0	0	9 Jalan SP 1/9, Jenjarom, 42610	+60351032729
 Sk-Tec Automation & Engineering Sdn Bhd	57833	7028	419	75	1	28a Jalan Putra Prima 3/2, Puchong, 47130	+60380608771
 Smukey pet shop	14068	5313	273	75	1	18, Jalan Sungai Keranji P 32/P, Shah Alam, 40460	+60132207999
 Sumitomo Drive Technologies Malaysia	25878	6650	262	75	0	9 Jalan Anggerik Mokara 31/56, Shah Alam, 40460	+60351210455
@@ -1284,7 +1284,7 @@ Picklehub Twentyfive.7	28944	24132	42	74	1	Lot 43495, Persiaran Oleander, Jenjar
 Prima Dinamik Supplies	21265	7272	869	74	1	No.11, Jalan Anggerik Mokara 31/61,Kota Kemuning, Shah Alam, 40460	+60351247531
 Richiamo Coffee Saujana Putra	53481	31689	10	74	1	33, Jalan SP 5/5, Jenjarom, 42610	+60127668337
 Rovena Beauty Studio	55972	8038	224	74	0	53, Jalan PP 3/8, Puchong, 47130	+60176850877
-Satey Qalot Station	921	5457	6	74	0	Jln Sungai Rasau D 32/D, Shah Alam, 40460	+60172871138
+Satey Qalot Station	921	5457	6	0	0	Jln Sungai Rasau D 32/D, Shah Alam, 40460	+60172871138
 Sekolah Rendah Islam Attanzeel Bandar Saujana Putra	53805	31284	52	74	1	Village, Jalan SP 5/5, Jenjarom, 42610	+60167705671
 Tip Top Motor	10217	16447	268	74	1	Pt98331,Jalan Kampung Lombong, Batu 7, Jln Kebun, Shah Alam, 40460	+60136661091
 Total Drive Transmissions	23330	1519	262	74	1	1, Jalan Anggerik Mokara 31/48, Shah Alam, 40460	+60351226030
@@ -1329,8 +1329,8 @@ Go Green Play	21179	10145	27	72	1	3 Jalan Anggerik Mokara 31/64, Shah Alam, 4046
 IJM Rimbayu	24934	29298	6	72	0	Jenjarom	
 Ikan Bakor Abang Besor	30629	14849	2	72	0	Jalan Kampung Lombong, Shah Alam, 40460	
 Kety Zety Motorsports	31248	7216	318	72	1	No 25, Jalan Lombong Timah 2, Shah Alam, 40460	+60102935794
-Kids Public Speaking Fusion Music Studio	64039	1364	45	72	1	3 Jalan Tasik Prima 4/3, Puchong, 47150	+60176999814
-Komuniti JALAN HAJI TAIB	15564	12427	98	72	1	jln haji  taib, Shah Alam, 40460	+60107975238
+Kids Public Speaking Fusion Music Studio	64039	1364	45	72	0	3 Jalan Tasik Prima 4/3, Puchong, 47150	+60176999814
+Komuniti JALAN HAJI TAIB	15564	12427	98	0	0	jln haji  taib, Shah Alam, 40460	+60107975238
 Kuali Panas Kakjue	11167	8421	17	72	0	Taman Nurhijrah,Lrg Sarkawi,Jln Kebun, Shah Alam	
 Main Gate Services	53737	34148	301	72	1	98, Jalan SP 8/5, Jenjarom, 42610	+60166927308
 Myteamkit: T-shirts, Sportswear, Gifts, Printing Store	4517	7284	239	72	0	Team Kit Enterprise, 9 Jalan Tanjung Pahang 30/102A, Shah Alam, 40460	+60123235700
@@ -1428,7 +1428,7 @@ Zeepaard Engineering Sdn Bhd	25736	40008	71	70	1	No. 35, 1, Jalan Flora 2/2, Jen
 mataoptometrist.bsp	48776	21852	327	70	1	17 Jalan SP 1/17, Jenjarom, 42610	+60172130879
 居銮海洋体育会(泰拳馆)	57975	1577	49	0	0	1 Jalan 1/3A, Kluang, 86000	+6077728388
 AST Machinery	19979	8070	262	69	0	2, Jalan Anggerik Mokara 31/H, Shah Alam, 40460	+60351213155
-Akademi Nurul Huda Putra Heights	37717	102	287	69	0	33 Jalan Putra Permai 10/1N, Subang Jaya, 47650	+60145150688
+Akademi Nurul Huda Putra Heights	37717	102	287	0	0	33 Jalan Putra Permai 10/1N, Subang Jaya, 47650	+60145150688
 Amy Sweeties Bakery	984	13809	28	69	0	Lorong Haji Kassim, Shah Alam, 40460	+60129153690
 Baju Renang Muslimah by Moonaz Swimming	10290	6048	370	69	0	No 4 Lot, Yuna Valet, 4011, Jln Kebun Barat, Shah Alam, 40460	+60123957875
 Biruni MY	47798	25845	181	69	0	51 Jalan SP 1/1, Jenjarom, 42610	
@@ -1464,7 +1464,7 @@ H & T Industries	24143	7783	992	68	0	6, Jalan Anggerik Mokara 31/56, Kota Kemuni
 Hani Garden	50750	35098	73	68	0	58, Jln SP 8/11, Jenjarom, 42610	+60172851195
 I-Cool Engineering	24945	40745	143	68	0	15-1, Jalan Flora 1/3, Jenjarom, 42500	+60355252816
 JP Consultancy & Engineering	22306	9476	233	68	0	41, Jalan Anggerik Mokara 31/64, Shah Alam, 40460	+60351316514
-KONTENA	3509	5859	147	68	0	7 Jalan Kebun, Shah Alam, 42450	+60182166456
+KONTENA	3509	5859	147	0	0	7 Jalan Kebun, Shah Alam, 42450	+60182166456
 Ketupat Palas Warisan	49635	36009	135	68	0	22 Jalan SP 8/23, Jenjarom, 42610	+60168523730
 LAFH Care Centre Berjaya Park	853	4661	106	68	0	431 & 432, Jln Sg Rasau E 32/E, Shah Alam, 40460	+60102309485
 MSA Engineering & Autoworks	48622	7638	407	68	0	Lot 19848, Lorong Seri Aman Mas 3, Jalan Taman Mas Sepang, Subang Jaya, 47130	+60173552410
@@ -1477,7 +1477,7 @@ Prima Laguna Sdn Bhd	57719	6142	227	68	0	12, Jalan PP 2/4, Puchong, 47130	+60125
 Restoran Saujana 64	50642	25750	2	68	0	43, Jalan SPU 2, Jenjarom, 42610	+60183696958
 RhinePro Rimbayu	20201	32547	157	68	0	17-G, Jalan Eco Santuari 8/1B, Persiaran Eco Sanctuary, Jenjarom, 42500	+60174838169
 Roda Radius Studio	56382	30971	268	68	0	Jalan SP 4/28, Jenjarom, 42610	+60169296736
-SLC Technology Sdn Bhd- PCB Assembler	8527	33007	250	68	0	36 Jalan Aman Ceria 8, Jenjarom, 42600	+60126779567
+SLC Technology Sdn Bhd- PCB Assembler	8527	33007	250	0	0	36 Jalan Aman Ceria 8, Jenjarom, 42600	+60126779567
 Sci Cabinet Industry	50978	9480	604	68	0	9 Lingkaran Dagang Mas, Puchong, 47130	+60380603119
 Selera Sarawak	8925	54196	44	68	0	GM12-E, Arah Timur, kawasan Rehat, Lebuhraya Lembah Klang Selatan, Telok Panglima Garang, 42600	+60143249872
 Skool Mart	47439	25612	2	68	0	Jalan SP 1/2, Jenjarom, 42610	+60163218202
@@ -1519,9 +1519,9 @@ Salon Muslimah Zaharah	6724	8468	224	67	0	Jln Kebun Bt 7, Lorong Abdullah, Shah 
 Super Seven Taman Mas Puchong	50671	8353	13	67	0	1 Jalan Dagang Mas 3, Puchong, 47130	+60126892605
 Supercool Creative Culture	62646	27960	227	67	0	12 Jalan Permai 4, Puchong, 47100	+60109413453
 Superhero Academy	10536	31271	287	67	0	16-1, Jalan Sinaria Aman 4, Jenjarom, 42500	+60125476785
-Tadika Hidayatul Ummi	586	65170	106	67	0	Jalan haji yusuf 1, Jenjarom	+601125469945
+Tadika Hidayatul Ummi	586	65170	106	0	0	Jalan haji yusuf 1, Jenjarom	+601125469945
 Taska Tadika Seri Kiambang	62594	29132	106	67	0	38 Jln Pp 13/3, Puchong, 47130	+601165603677
-Tele Power Sdn Bhd	21134	7237	6	67	0	2 Jalan Sungai Rasau 32/24, Shah Alam, 40460	+60167720618
+Tele Power Sdn Bhd	21134	7237	6	0	0	2 Jalan Sungai Rasau 32/24, Shah Alam, 40460	+60167720618
 Transito - Bandar Saujana Putra	53378	31768	6	67	0	43 Jalan SP 5/5, Jenjarom, 42610	+60194819566
 Vinco Industrial Hardware	49937	8937	71	67	0	No. 15-GF, Jalan Dagang Mas 2, Puchong, 47130	+60380616990
 棋记饼家 Kee Kee Biscuit House	58185	7815	11	67	0	26 Jalan PP 2/3, Puchong, 47130	+60179338283
@@ -1568,7 +1568,7 @@ Mechaworks Venture Sdn Bhd	52553	34815	45	0	0	26 Jalan Balakong Jaya 4, Seri Kem
 NH Mobile Services	10143	6644	45	65	0	LOT 4021 LORONG HAJI SAID, JALAN KEBUN, Shah Alam, 42450	+60172493262
 Nasi Beriani Batu Pahat	62839	28908	16	65	0	31 Jln Pp 13/2, Puchong, 47130	+60137273566
 Ocean army restaurant虾兵蟹贝	1547	3458	95	65	0	Tanjung Dua Belas No1, JIn Flora 1/1,\nBandar Rimbayu, 42500, Selangor, Jenjarom	+60351314984
-Ocean army restaurant虾兵蟹贝	25372	27937	95	65	0	Tanjung Dua Belas No1, JIn Flora 1/1,\nBandar Rimbayu, 42500, Selangor, Jenjarom	+60351314984
+Ocean army restaurant虾兵蟹贝	25372	27937	95	0	0	Tanjung Dua Belas No1, JIn Flora 1/1,\nBandar Rimbayu, 42500, Selangor, Jenjarom	+60351314984
 Pjang Fresco Racing Team	48270	25337	210	65	0	68G BANDAR SAUJANA PUTRA, Jenjarom, 42610	+60123843506
 Proton e.MAS Quayside Mall - PKT AutoPro	29286	23113	61	65	0	GF(W) - 05-01, Sales Showroom, Quayside Mall, B1-09 (K17 To K20), Service Center, 25.7, Persiaran Freesia, Gamuda Kemuning, Jenjarom	+60109767068
 Solar Water Heater - MySolar Sales & Marketing Sdn Bhd	63072	27803	915	65	0	8 Jalan PP 15/3, Puchong, 47130	+601300888048
@@ -1577,7 +1577,7 @@ VPM Power Sdn Bhd	21504	8085	61	65	0	13, Jalan Anggerik Mokara 31/62, Shah Alam,
 Wall's Ice-Cream - WL Vision Delight Sdn Bhd	64585	27056	167	65	0	9 Jalan PP 14/5, Puchong, 47130	+60380523338
 Weldchem Marketing Sdn Bhd	65257	34146	71	65	0	INDUSTRIAL PARK, 35 JALAN PP 11/3 ALAM PERDANA, Jenjarom, 47130	+60383222200
 Zul Workshop	233	40301	136	65	0	Jln Merbah, Jenjarom, 42600	+60172647348
-Aman Niaga Lestari Resources	14045	10421	243	64	0	43 Jalan Tanjung Rhu 30/166, Shah Alam, 40460	+60351673347
+Aman Niaga Lestari Resources	14045	10421	243	0	0	43 Jalan Tanjung Rhu 30/166, Shah Alam, 40460	+60351673347
 Aris Burger Deaf	11468	32848	2	64	0	Jalan Aman Sinaran 9, Jenjarom, 42500	+601157357501
 Ayam Gepuk Berapi Jalan Kebun	3043	11247	152	64	0	Lot 7712, Jalan Kampung Batu 7, Shah Alam, 40460	+60176607468
 Bahagia Furniture Gallery - Banting Branch	8874	28259	6	64	0	No. 52 & 54, Jalan Besar, Taman Muhibbah, Banting, 42700	+601128144729
@@ -1610,14 +1610,14 @@ Yayasan Noor Manzil (Rumah Kebajikan Noor Manzil)	50335	1716	98	64	0	23, Jalan J
 homestay hafiz	56934	32347	70	64	0	BSP21, Jenjarom, 42610	+60186621215
 Archi Panel Sdn Bhd	25623	3763	654	63	0	33, Jalan Anggerik Mokara 31/51, Shah Alam, 40460	+60122875182
 Beng Ho Automart Car Accessories	14799	5719	45	63	0	7 Jalan Sungai Keranji Q 32/Q, Shah Alam, 40460	+60137798711
-Chill La	16884	498	28	63	0	13 Jalan Anggerik Doritis 31/165, Shah Alam, 40460	+60125569123
+Chill La	16884	498	28	0	0	13 Jalan Anggerik Doritis 31/165, Shah Alam, 40460	+60125569123
 D'Catz Cabin Cattery	17783	7416	142	63	0	Jalan Tanjung Resang 30/107, Shah Alam, 40460	+60169690636
 Fuschia Homeopathic Centre	49999	25735	188	63	0	SS 19, Jenjarom	+60166436022
 Itech Auto System	20542	705	318	63	0	9, Jalan Anggerik Doritis BB 31/Bb, Shah Alam, 40460	+60126102911
 L T Wong Law Chambers	26578	39464	342	63	0	No. 19, 1, Jalan Flora 2/2, Jenjarom, 42500	+60166572901
 MJ Car Wash Station	18346	12429	189	63	0	Lorong Bani, Shah Alam, 40400	+60137227083
 Macipion Global Construction Equipment	58953	1857	262	63	0	15 Jalan Prima 7/6, Puchong, 47150	+60123605731
-Messrs Ng, Zainurul, Seke & Khoo 黄,赞英,薛与邱律师事务所	58794	3497	342	63	0	3 Jalan Puteri 1/4, Puchong, 47100	+60386046580
+Messrs Ng, Zainurul, Seke & Khoo 黄,赞英,薛与邱律师事务所	58794	3497	342	0	0	3 Jalan Puteri 1/4, Puchong, 47100	+60386046580
 Muharani Furniture & deco	18044	8156	86	63	0	4 Jalan Tanjung Resang 30/36, Shah Alam, 40460	+60196600996
 Pusat Pengajian Al Mansoorah Taman Putra Perdana	64039	27908	287	63	0	3 Jalan PP 14/3, Puchong, 47130	
 QUBIZ TECH Academy - Kursus Membaiki Smartphone, Malaysia	46688	26026	596	63	0	1 Jalan SP 1/1, Jenjarom, 42610	+60176995066
@@ -1678,7 +1678,7 @@ Jaff Auto Parts Enterprise	55745	31274	87	61	0	9, Jalan SP 4/28, Jenjarom, 42610
 Jet Kertas Travels Sdn Bhd	9204	27952	8	61	0	12-1, Jalan Aman Tiara 5, Jenjarom, 42500	+60107774965
 JosTech Computer	802	4722	259	61	0	39-1, Jln Sg Rasau E 32/E, Shah Alam, 40460	+60103013889
 KWR Florist	45397	27963	73	61	0	No.37-1, Jalan Flora 2/1, Bandar Rimbayu, Jenjarom, 42500	+60178879188
-KWR Florist	26891	39622	73	61	0	No.37-1, Jalan Flora 2/1, Bandar Rimbayu, Jenjarom, 42500	+60178879188
+KWR Florist	26891	39622	73	0	0	No.37-1, Jalan Flora 2/1, Bandar Rimbayu, Jenjarom, 42500	+60178879188
 Kedai Gunting Rambut Aishah Hana	53942	31331	110	61	0	Jalan SP 5/5, Jenjarom, 42610	+60197567073
 LaundryBar Self Service Laundry	38730	1522	100	61	0	No. 7 Jalan Putra Permai, 10, 5, Subang Jaya, 47650	+60362799010
 Like Best Trading	65461	6131	360	61	0	No. 2A-2, Impiana 33, Jalan Putra Impiana, Puchong, 47100	+60380669763
@@ -1711,10 +1711,10 @@ End Lot Single Storey Taman Ikhlas, Jenjarum	8340	29012	243	60	0	Taman Ikhlas, j
 G3S	48759	33512	53	60	0	Jalan SP 5/5, Bandar Saujana Putra, Jenjarom, 42610	+60124777146
 JCH Engineering & Consultancy SDN BHD	65416	3711	233	60	0	12 Jalan TP 6, Puchong, 47150	+60178811328
 Jason Tan - New Property 0% Down Payment	14290	10428	485	60	0	30 Jalan Tanjung Rhu 30/1, Shah Alam, 40460	+60187744212
-Jason Tan - New Property 0% Down Payment	17197	12191	485	60	0	30 Jalan Tanjung Rhu 30/1, Shah Alam, 40460	+60187744212
+Jason Tan - New Property 0% Down Payment	17197	12191	485	0	0	30 Jalan Tanjung Rhu 30/1, Shah Alam, 40460	+60187744212
 Lady's Choice Malaysia	14586	5064	135	60	0	2 Jalan Sungai Keranji P 32/P, Shah Alam, 40460	+601800881315
 Maahad Tahfiz Al Aqsa	182	4784	50	60	0	44-1 & 46-1, Jln Sg Rasau E 32/E, Shah Alam, 40460	+601157582373
-Nafa Homestay	28296	7374	70	60	0	Seksyen 29 Shah Alam, 40460	+601126830988
+Nafa Homestay	28296	7374	70	0	0	Seksyen 29 Shah Alam, 40460	+601126830988
 Nora Damin Homestay	17590	12581	1	60	0	Damin, Jalan kebun, Lot 4151(131846, Jalan Bani, Shah Alam, 40460	+60122774935
 Prima Fishing	61934	469	374	60	0	Jalan Tpt 1, Puchong, 47150	+601128042435
 Pusat Komuniti Ikatan Muslimin Malaysia Kota Raja	15974	6254	146	60	0	13-1, Jln Tanjung Rhu 30/165, Shah Alam, 40460	+60103018756
@@ -1747,7 +1747,7 @@ LES Auto Service Centre	16309	6268	150	59	0	No. 9, Jln Tanjung Rhu 30/165, Shah 
 LaundryBar Self Service Laundry Kemuning Greenville	13823	5183	100	59	0	No. 18 (Ground Floor), Jalan Sungai Merbau L 32/L Kemuning Greenville, Shah Alam, 40460	+601300820018
 Madrasah Tahfiz Mahiratun Nisa	64392	29125	50	59	0	15 Jalan PP 14/8, Puchong, 47130	+60136135956
 Mat Rock Char Kuey Teow	48497	25598	74	59	0	Jln SP 1/1, Jenjarom, 41200	+60172717932
-Maxxun Engineering Sdn Bhd	24968	7404	601	59	0	NO. 33, JALAN INOVATIF 2/3, KIIP @ KUALA LANGAT, Shah Alam, 42700	
+Maxxun Engineering Sdn Bhd	24968	7404	601	0	0	NO. 33, JALAN INOVATIF 2/3, KIIP @ KUALA LANGAT, Shah Alam, 42700	
 Mokveld Malaysia Sdn. Bhd.	23910	5862	124	59	0	7, Jalan Anggerik Mokara 31/55, Shah Alam, 40460	+60351230000
 Night BarberShop	6729	10273	110	59	0	Jln Abdullah, Shah Alam, 40460	+60137303146
 Ninjaz Saujana Putra	47223	25971	53	59	0	25-G, Jln SP 1/1, Jenjarom, 42610	
@@ -1805,7 +1805,7 @@ MBrasserie MAHSA University	54437	35098	2	57	0	Jalan SP2, Bandar Saujana Putra, 
 Meenatchi Sundareswarar Temple	60842	5439	264	0	0	Puchong, 47100	
 Restoran AR	56479	31272	16	57	0	35, Jalan SP 4/29, Jenjarom, 42610	+60176769163
 Restoran NORDA Seafood 2 -Makanan Thai-	64665	27975	2	57	0	32a Jalan PP 14/1, Puchong, 47130	+60182475360
-Retro Oven	62663	26845	28	57	0	17 Jalan PP 13/8, Puchong, 47130	+60194550627
+Retro Oven	62663	26845	28	0	0	17 Jalan PP 13/8, Puchong, 47130	+60194550627
 Sakeenah Group Agency	62788	29974	45	57	0	9 Jalan PP 15/3, Puchong, 47130	+60383186334
 Samlube Manufacturing	21043	6418	124	57	0	No. 15, Jalan Anggerik Mokara 31/60, Shah Alam, 40460	+60351219957
 Smile Building material Sdn Bhd	51746	9771	545	57	0	2 Jalan Industri Mas 1, Puchong, 47130	+60162484779
@@ -1942,7 +1942,7 @@ Charles Jong Image Journey 查爾斯 形影旅程	64039	1723	45	52	0	Jln Tasik P
 Cheerdik Jalan Kebun	3555	21069	194	52	0	95 & 97, Jln Kebun Nenas 7A/KS8/, Klang, 41200	+60187611135
 DT Maju Auto	54180	32364	150	52	0	Jalan SP 5/3, Jenjarom, 42610	+60102929130
 Dapur Makan Lemak Manis	50539	37379	74	52	0	SP7/22, Bandar Saujana Putra, Jenjarom, 42610	+60129348978
-Gerai Nasi Budget	27562	968	16	52	0	4 Jalan Anggerik Vanda 31/166, Shah Alam, 40460	+60192461234
+Gerai Nasi Budget	27562	968	16	0	0	4 Jalan Anggerik Vanda 31/166, Shah Alam, 40460	+60192461234
 Gervasi Two Auto Services	7685	6172	150	52	0	jalan kebun barat, Shah Alam, 40460	+60193941246
 HH BSP homestay	53862	32343	1	52	0	40 Jalan SP 5/3, Jenjarom, 42610	+60166666163
 Kereta Sewa Saujana	52320	26705	107	52	0	18 Jalan SP 4/9, Jenjarom, 42610	+60198568528
@@ -1994,12 +1994,12 @@ Jeffcon Engineering Sdn Bhd	23995	4470	233	50	0	4, Jalan Anggerik Mokara 31/53, 
 Kejuruteraan Murah Rezeki	56052	30772	143	50	0	No.32, SP4/27, Jenjarom, 42610	+60189564070
 Kelab Memanah Tradisional Saujana Kembara - KMTSK BSP	54578	31872	606	50	0	2 Jalan SP 5/2, Jenjarom, 42610	+60183522871
 Ladang Ternakan Keluarga P.J	9403	13895	273	50	0	Lot 3776,Jalan bakri Kampung Jalan kebun, Shah Alam, 40460	+60165502610
-Lemon Optical	29115	24044	258	50	0	18g Jalan Satria 1, Telok Panglima Garang, 42500	+60148536566
+Lemon Optical	29115	24044	258	0	0	18g Jalan Satria 1, Telok Panglima Garang, 42500	+60148536566
 MY Aspiration Malaysia	40470	558	554	50	0	47 Jalan Putra Permai 10/3C, Subang Jaya, 47650	+60122929631
 Prestige Cabinet Doors & Aluminium Kitchen	50153	13131	604	50	0	22, Jalan Industri Mas 8, Puchong, 47130	+601119833888
 Restoran Kk Spicy Corner	19736	1025	60	50	0	Shah Alam	
 SK Yap Motorcycle	50887	9338	134	50	0	12, Jalan Dagang Mas 5, Puchong, 47100	+60380625407
-Starchamps Learning Academy	11417	32727	287	50	0	D-01-10,D-01-09, PLAZA SE RUANG JALAN ECO SANTUARI 8/3 ECO SANTUARI, Telok Panglima Garang, 42500	+60169252866
+Starchamps Learning Academy	11417	32727	287	0	0	D-01-10,D-01-09, PLAZA SE RUANG JALAN ECO SANTUARI 8/3 ECO SANTUARI, Telok Panglima Garang, 42500	+60169252866
 Summer Durian 夏季榴莲	23972	40718	55	50	0	3, Jalan Flora 1, Jenjarom, 42500	+601151015880
 Taska Sinar Ria Iqhwan	54209	30211	84	50	0	2A & 2B,JALAN SP 4/20 BANDAR SAUJANA PUTRA JENJAROM, 42610	+60172279943
 The Little Shop by Cik Da	9431	11525	239	50	0	3770-A3, Jalan Bakri Off, Batu 8, Jln Kebun Tambahan, Shah Alam, 40460	+601126383988

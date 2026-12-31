@@ -1,5 +1,5 @@
 7-Eleven	10984	5246	31	99	1	228, Jalan Serting Utama 4/3, Serting Ilir, 72120	+6064581190
-BASOH Laundrette Taman Serting Utama	11525	5364	283	99	1	238 Jalan Serting Utama 6, Serting Ilir, 72120	+60196818908
+BASOH Laundrette Taman Serting Utama	11525	5364	283	99	0	238 Jalan Serting Utama 6, Serting Ilir, 72120	+60196818908
 KFC	16782	61362	32	99	0	36, Jalan Seraya 1, Bahau, 72100	+6064552735
 Klinik Humaira	10086	2057	188	99	1	7, Jalan Perdana 1, Serting Ilir, 72120	+60196791387
 Kolej Komuniti Jempol, Negeri Sembilan	10632	39616	56	99	1	Taman Industri Mahsan, Serting Ilir, 72100	+6064540075
@@ -18,7 +18,7 @@ Hock Hin Retreading Tyres	15729	63392	104	96	1	No.48, 2, Jalan Margosa Maju Utam
 Masjid Tuanku Muhriz	12197	6777	36	96	0	Jalan Masjid, Serting Ilir, 72120	
 Pejabat Daerah Jempol	8880	3007	133	96	1	Jalan Gemilang, Serting Ilir	
 Restoran Tok Wan Nasi Ayam - Cawangan Serting	11218	5290	16	96	1	231 Jalan Serting Utama 6, Serting Ilir, 72120	
-BASOH Laundrette Taman Serting Utama	8214	3744	283	95	1	238 Jalan Serting Utama 6, Serting Ilir, 72120	+60196818908
+BASOH Laundrette Taman Serting Utama	8214	3744	283	0	0	238 Jalan Serting Utama 6, Serting Ilir, 72120	+60196818908
 Cermai Bagus Trading	13579	64467	71	95	1	No. 3064, Jalan Margosa Utama, Taman Margosa, Bahau, 72100	+6064541899
 Deluxe T Enterprise	11946	5306	156	95	1	NO 249, Jalan Serting Utama 6, Serting Ilir, 72120	+60103056262
 Klinik Kesihatan Bandar Seri Jempol	1575	1070	34	95	1	Serting Ilir, 72120	+6064581667
@@ -64,7 +64,7 @@ Balai Bomba Dan Penyelamat Seri Jempol	10092	88	326	89	1	Serting Ilir
 Giatmara Jempol	9773	7338	63	89	1	Serting Ilir, 72120	+6064581950
 Klinik Dr. Mohd Saiful	11377	4711	34	89	1	No.212, Jalan Serting Utama 5/1, Serting Ilir, 72120	+60199804969
 Ai Kids Bahau 菲阅教育	17083	64935	287	88	0	2 Jalan Ara 6, Bahau, 72100	+60126262378
-Bandar Seri Jempol, Negeri Sembilan, Malaysia	10501	4913	471	88	1	Bandar Seri Jempol, Serting Ilir, 72120	+60176208609
+Bandar Seri Jempol, Negeri Sembilan, Malaysia	10501	4913	471	0	0	Bandar Seri Jempol, Serting Ilir, 72120	+60176208609
 Kahoo Enterprise	5006	65510	144	88	1	14, Jalan Dato Besar, Bahau, 72100	+601111278312
 星加坡鸡饭 Nasi Ayam Singapura	6189	65350	147	88	1	56, Jalan Dato Lela, Bahau, 72100	+60123913899
 CMZ Tomyam	2833	65354	16	87	1	129, Jalan Kiara 1/2, Bahau, 72100	+60192084444
@@ -91,7 +91,7 @@ Nasi Kandar Heritage	18199	61580	2	84	0	No.815 Jalan rompin, Bahau, 72100	+60645
 Nur Plastic Outlet	12094	4549	360	84	1	189, Jalan Serting Utama 5, Serting Ilir, 72120	+60193962608
 One And One Electrical and Spare Parts Supply	11747	4495	241	84	1	Pusat Perniagaan Serting Utama, No. 181, Jalan Delima, Negeri Sembilan, Serting Ilir, 72120	+60104334567
 Pasar Tani Kekal Jempol	2218	5460	235	84	0	Pasar Tani Kekal Bandar Seri Jempoll, Bandar Seri Jempol, 72120, Negeri Sembilan, Malaysia, Serting Ilir	+6064981511
-Pasar Tani Kekal Jempol	11667	349	235	84	1	Pasar Tani Kekal Bandar Seri Jempoll, Bandar Seri Jempol, 72120, Negeri Sembilan, Malaysia, Serting Ilir	+6064981511
+Pasar Tani Kekal Jempol	11667	349	235	0	0	Pasar Tani Kekal Bandar Seri Jempoll, Bandar Seri Jempol, 72120, Negeri Sembilan, Malaysia, Serting Ilir	+6064981511
 Pejabat Pos Bandar Seri Jempol	10114	718	82	84	1	Serting Ilir	
 SteakCo	5683	65206	2	84	1	Jalan Zaaba, Bahau, 72100	+60173132911
 IOI Lounge Bahau	16560	61678	21	83	1	31 pusat perniagaan seraya, Bahau, 72100	+60197138908
@@ -102,14 +102,14 @@ Pejabat Felda Wilayah Raja Alias	9380	4130	133	82	1	Pejabat Felda Wilayah Raja A
 RDA Fashion	6639	65419	239	82	1	121, Jalan Mewah, Bahau, 72100	+60126530860
 Restoran Kojie Nasi Kukus Jempol	10917	4963	2	82	1	220, 3, Jalan Serting Utama 4, Serting Ilir, 72120	+60139402674
 SMK Bandar Baru Serting	12555	8045	102	82	0	Bandar Seri Jempol, Negeri Sembilan, Malaysia, Serting Ilir	+6064581849
-Ylj Cafe 饮两支	24575	52838	249	82	1	No 4, Jalan Ficus 1 Pusat Perniagaan Ficus, Bahau, 72100	+60106638699
+Ylj Cafe 饮两支	24575	52838	249	82	0	No 4, Jalan Ficus 1 Pusat Perniagaan Ficus, Bahau, 72100	+60106638699
 鑫富涞冷气餐馆	16099	64715	11	82	1	35 Jalan Ara 1, Bahau, 72100	+60168013638
 (毛氏)雲桃浪	5813	65087	20	81	1	Jalan Zaaba, Bahau, 72100	+60176999474
 As-Shafie Archers	11417	4449	606	81	1	3 Jalan Rajawali 3, Serting Ilir, 72120	+60196311152
 Cubix Kitchen	15951	62089	2	81	1	13, JALAN FICUS 1, Bahau, 72100	+60138491374
 E7E Shoppe	11338	5302	13	81	1	NO.235 PUSAT PERNIAGAAN JEMPOL, Serting Ilir, 72120	+601157527520
 Mitsubishi Motors Bahau Service Centre	16600	63931	150	81	1	Bahau, 72100	+6064543378
-medan selera 1001 kiara bahau	5927	65188	139	81	1	no 1, Medan Selera 1001 Kiara, Bahau	+60173797560
+medan selera 1001 kiara bahau	5927	65188	139	0	0	no 1, Medan Selera 1001 Kiara, Bahau	+60173797560
 马身众仙坛	13937	47899	257	81	0	257, Jalan Mahsan 2, Serting Ilir, 72100	
 CelcomDigi Express Lite Store Bandar Seri Jempol	12122	5222	288	80	0	No 252, Serting Utama 6, Taman Serting Utama, Bandar Seri Jempol, 72120 Negeri Sembilan	
 Ching Hooi Biker	12185	4183	134	80	1	314 Jalan Serting Utama 4/2, Serting Ilir, 72120	+60104358088
@@ -149,7 +149,7 @@ Restoran Tomyam A-Pakngah	12589	4848	16	77	0	321, Jalan Serting Utama 6, Bandar 
 Satay Norfadila Station	13215	9554	44	77	0	Jalan Gemas - Rompin - Ayer Hitam - Kemayan, Bandar Seri Jempol, 72120	
 Taman Serting Utama Bandar Seri Jempol	11235	4669	64	77	0	Taman Serting Utama, Serting Ilir, 72120	
 Tian Tat Trading	11758	5730	92	77	0	Jalan Serting Utama 7, Bandar Seri Jempol, 72120	
-Ylj Cafe 饮两支	16247	61612	249	77	1	No 4, Jalan Ficus 1 Pusat Perniagaan Ficus, Bahau, 72100	+60106638699
+Ylj Cafe 饮两支	16247	61612	249	0	0	No 4, Jalan Ficus 1 Pusat Perniagaan Ficus, Bahau, 72100	+60106638699
 Ana Tomyam	12401	5378	2	76	0	Jalan Serting Utama 6, Serting Ilir, 72120	
 Felda Serting, Negeri Sembilan.	9562	4220	64	76	0	Serting Ilir	
 Medan Selera Bandar Seri Jempol	10427	4271	2	76	1	Jalan Serting Utama 1, Serting Ilir, 72120	+60182463756
@@ -220,17 +220,17 @@ Ellyshaayu Healty n Beauty Body Massge	10075	4112	6	58	0	No 07 Bazar MDJL Bndr S
 MFK FruitShop	11491	4421	116	58	0	176 Jalan Serting Utama 5, Serting Ilir, 72120	+60163634001
 Restaurant iniyasuwai	6320	65301	2	58	0	156, Jalan Pasar, Bahau, 72100	+60174402876
 Rockarolla Performance Motorsport	10598	8029	150	58	0	No.4 Bengkel Mara Fasa 2, Serting Ilir, 72120	+60194150140
-Cepat Cetak N9	36272	25235	45	57	0	260 Jalan Serting Utama 6, Serting Ilir, 72120	+60136358645
+Cepat Cetak N9	36272	25235	45	0	0	260 Jalan Serting Utama 6, Serting Ilir, 72120	+60136358645
 Cepat Cetak N9	12550	5347	45	57	0	260 Jalan Serting Utama 6, Serting Ilir, 72120	+60136358645
 Restoran CR KHAN	11246	4453	2	57	0	172, Jalan Serting Utama 3/3, Serting Ilir, 72120	+60192086896
 Deluxe TEA TIME Corner	11923	5347	2	56	0	247 Jalan Serting Utama 6, Serting Ilir, 72120	+60166619532
 Jiksoo Jempol	12822	48111	12	56	0	Ground Floor, Lorong 1, Taman Sri Mahsan, 72100 Bahau, Negeri Sembilan, Serting Ilir	+60165763592
 taman matahari	13784	47691	64	0	0	Serting Ilir, 72100	
 Homestay Seri Jempol	10017	3346	1	55	0	Taman Serting Perdana, Serting Ilir, 72120	+60132714591
-NESS	16486	64297	6	55	0	18 Jalan Ara 3, Bahau, 72100	+60196533012
+NESS	16486	64297	6	0	0	18 Jalan Ara 3, Bahau, 72100	+60196533012
 喜庆 - 结婚一站式(马口Bahau)	5859	64738	45	55	0	8 Jalan Dato Besar, Bahau, 72100	+60143203203
 Homestay Jempol Hj Sahar	12094	5295	70	54	0	Taman Serting Utama, Serting Ilir, 72120	+60196630511
-Homestay Seri Jempol	7799	1805	1	54	0	Taman Serting Perdana, Serting Ilir, 72120	+60132714591
+Homestay Seri Jempol	7799	1805	1	0	0	Taman Serting Perdana, Serting Ilir, 72120	+60132714591
 Pejabat Pertanian Daerah Jempol	9876	1772	133	54	0	Kompleks Pentadbiran Daerah, Serting Ilir, 72120	+6064581020
 Sun shine station	2907	65462	304	54	0	120 Jalan Kiara 2/2, Bahau, 72100	+60173816536
 UNCLE 2 Kitchen - GEMAS	12316	53375	45	54	0	22 Jalan mewah 1 pusat perniagaan mewah, Serting Ilir	+601110636371

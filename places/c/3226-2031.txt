@@ -1,7 +1,7 @@
 7-Eleven	47098	9088	31	99	1	Taman Nusa Bayu, 8, Jalan Bayu 3/2, Iskandar Puteri, 79200	
 7-Eleven	44640	32487	31	99	0	Iskandar Puteri, 81550	+6075312013
 7-Eleven	63243	41710	31	99	0	No. 20, Ground Floor, Jln Eko Botani 3/3, Iskandar Puteri, 79100	
-D Elegance Express Nusajaya, Johor	36466	25625	1	99	1	1 Jalan Nusaria 10/6, Gelang Patah, 81550	+6075539951
+D Elegance Express Nusajaya, Johor	36466	25625	1	99	0	1 Jalan Nusaria 10/6, Gelang Patah, 81550	+6075539951
 Dekõri Premium Cafe - Eco Galleria	61440	39375	2	99	1	B0208 Blok B Eko Galleria, Jalan Eko Botani 3, Taman Eko Botani, Iskandar Puteri, 79100	+601156651966
 Domino's	36829	17170	47	99	0	No. 14, Jln Nusaria 1/J2, Taman Nusantara, 81550 Gelang Patah, Johor	+601300888333
 Eco Botanic City	60813	39483	92	99	1	Jalan Eko Botani 3, Iskandar Puteri, 79100	+6075715252
@@ -22,7 +22,7 @@ Khunya Thai Kitchen	61815	41569	3	99	1	49, Jalan Eko Botani 3/7, Iskandar Puteri
 Kii Sushi Eco Botanic	61593	40964	164	99	1	28A, Jalan Eko Botani 3/6, Iskandar Puteri, 79100	+60182292206
 Klinik NusaMedic	47001	38720	159	99	1	19, Jalan Nusa Puncak 1, Iskandar Puteri, 79200	+60163241910
 Kuu By Tea Garden	60962	40603	10	99	0	No 2, Jalan Eko Botani 3/6, Iskandar Puteri, 79100	+60164174237
-Light Dental Clinic	62128	39837	35	99	1	22, Jalan Eko Botani 3/2, Iskandar Puteri, 79100	+60132882495
+Light Dental Clinic	62128	39837	35	99	0	22, Jalan Eko Botani 3/2, Iskandar Puteri, 79100	+60132882495
 Mamu Junction Restaurant	63573	41193	44	99	1	2, Jln Eko Botani 3/3, Iskandar Puteri, 79100	+6075101751
 Mana Cafe	63545	65121	2	99	1	Lot 2 & 4, Block D3, Pusat Perdagangan Ion Medini, 3, Persiaran Medini Sentral 5, Iskandar Puteri, 79250	+60148175317
 Manzanita Patisserie & Boulangerie	63266	40979	28	99	1	1 Jalan Eco Botanik 3/4, Iskandar Puteri, 79100	+60197720754
@@ -70,7 +70,7 @@ Bazar Mydin Anjung Nusajaya	61252	52127	13	98	0	G, 25, Jln Ismail Sultan, Iskand
 Burger Bandit Eco Botanic	61297	41295	203	98	1	27, Jalan Eko Botani 3/7, Iskandar Puteri, 79100	+60183586779
 Caltex Malaysia	62173	43451	124	98	0	PTD 1999637, Jalan Kampung Lalang, EduCity Iskandar Malaysia, Iskandar Puteri, 79200	+60127729710
 Calvary City Church Gelang Patah	36539	17252	145	98	1	1, J/4, Persiaran Nusaria, Iskandar Puteri, 81550	+60167748093
-D Elegance Express Nusajaya, Johor	34748	15306	1	98	1	1 Jalan Nusaria 10/6, Gelang Patah, 81550	+6075539951
+D Elegance Express Nusajaya, Johor	34748	15306	1	0	0	1 Jalan Nusaria 10/6, Gelang Patah, 81550	+6075539951
 Darul Takzim Barbershop	34030	27945	110	98	1	27, Jalan Nusaria 4/7, Iskandar Puteri, 81550	+60137611121
 Dental Clinic Teoh	47547	29528	35	98	1	17(Tingkat bawah) &17A (Tingkat atas, Jalan Suria 4, Iskandar Puteri, 81550	+60182037874
 Dsny Lighting	36847	17026	358	98	1	12, Jln Nusaria 1 J/2, Iskandar Puteri, 81550	+60168870340
@@ -124,7 +124,7 @@ Crescendo Boutique Hotel	63567	18368	1	97	0	58 & 60, Jln Sentral 1, Iskandar Put
 Deq Na Tomyam	36375	25910	2	97	1	05-01, Jln Nusaria 11/5, Gelang Patah, 81550	
 Empire Park	32523	18876	27	97	1	Lingkaran Nusaria, Gelang Patah, 81550	+6072350333
 Encore Bar and Bistro	62026	41779	2	97	1	59, Jalan Eko Botani 3/7, Iskandar Puteri, 79100	+60143456123
-GP Auto Garage	34264	27646	150	97	1	6 Jalan Prima 3/3, Gelang Patah, 79200	+60197792717
+GP Auto Garage	34264	27646	150	97	0	6 Jalan Prima 3/3, Gelang Patah, 79200	+60197792717
 Hotel Orient	45300	32477	1	97	0	5, Jalan Medan Nusa Perintis 7, Iskandar Puteri, 81550	+6075312108
 InterAid Pharmacy	60882	19165	181	97	1	51, Jln Sentral 2, Iskandar Puteri, 79100	+6075950581
 Iskandar Puteri Core Data Centre	46967	43888	72	97	1	No. 2 Jalan Lingkaran Teknologi Perintis 1, Gelang Patah	
@@ -202,7 +202,7 @@ Gravity Fitness Sdn Bhd	61218	40741	49	95	1	no12a, Jalan Eko Botani 3/6, Iskanda
 Habitat Bistrot	65251	23110	2	95	1	16, Jalan Horizon Perdana 3, Iskandar Puteri, 79100	+60123187073
 Idaman 99 SDN BHD	35629	7184	135	95	1	Lot 263, Setia Eco Garden, Gelang Patah, 81550	+601140401999
 Kuching Taste Restaurant	35976	28709	2	95	1	29, Jalan Nusaria 3, Gelang Patah, 81550	
-Kujira Japanese Cuisine	63539	63648	2	95	1	4 Lebuh Medini Utara, Iskandar Puteri, 79250	+601156438312
+Kujira Japanese Cuisine	63539	63648	2	95	0	4 Lebuh Medini Utara, Iskandar Puteri, 79250	+601156438312
 Local Basic Sdn Bhd	48480	31860	236	95	1	No. 11, Jalan N.I.P 1/1, Iskandar Puteri, 79200	+6072773588
 Nasi Lemak Berapi Dan Bakso	34053	27954	267	95	1	31, Jalan Nusaria 4/7, Iskandar Puteri, 81550	+601140466178
 Nureeza Pinky Tomyam	37466	3012	20	95	1	No 16, Jalan Laman Setia, 2/22, Laman Setia Utama, Gelang Patah, 81500	+601169594461
@@ -232,8 +232,8 @@ A Cuts Studio & Spa	61286	37392	224	94	1	18 Jalan EKO Botani 2/26, Iskandar Pute
 Ah Ma Teochew Kuih	62697	40232	28	94	1	No.46, Jalan Eko Botani 3/2, Iskandar Puteri, 79100	+60177686199
 Aza Barbershop	35577	28932	110	94	1	36, Jalan Nusaria 3/4, Gelang Patah, 81550	+60177126784
 Bar Wang Rice	44783	32524	11	94	1	29, Jalan Medan Nusa Perintis 7, Iskandar Puteri, 81550	
-Beer Mad Eco Botanic JB	61815	33156	226	94	1	39 Jalan EKO Botani 1/7, Iskandar Puteri, 79200	+601113113083
-Beer Mad Eco Botanic JB	61599	41355	226	94	1	39 Jalan EKO Botani 1/7, Iskandar Puteri, 79200	+601113113083
+Beer Mad Eco Botanic JB	61815	33156	226	94	0	39 Jalan EKO Botani 1/7, Iskandar Puteri, 79200	+601113113083
+Beer Mad Eco Botanic JB	61599	41355	226	0	0	39 Jalan EKO Botani 1/7, Iskandar Puteri, 79200	+601113113083
 Bonfire Smoke & Grill	45289	31349	2	94	1	Opposite 29, Jalan Nusa Perintis 1/1, Iskandar Puteri, 81550	+601137243692
 Chong Music Studio 枫洋音乐教室	63192	41628	266	94	1	22A, Jln Eko Botani 3/3, Iskandar Puteri, 79100	+60127080167
 Chuan Kee Restaurant	37939	35029	2	94	1	Jalan Kacang Panjang, Kampung Melayu Dapur Arang, Iskandar Puteri, 81550	+6075103198
@@ -283,7 +283,7 @@ Cafe Saliha	58834	12772	2	93	1	Jalan Prisma 1, Iskandar Puteri, 81550	+601258377
 Chop Lee Cheong Hardware and Materials	36375	29311	71	93	1	8, 2, Jalan Nusaria 3/4, Gelang Patah, 81550	+60108816826
 Cynbolic Nail Bar	62037	39808	224	93	1	28, Jalan Eko Botani 3/2, Eco Botanic @ Eco World, Iskandar Puteri, Nusajaya, 79100	+6075226783
 D'tanjung TAUHU Sumedang.	35225	31001	74	93	1	Jalan Nusaria 4/7, Taman Nusantara, Gelang Patah, 81550	+601121114243
-Dongseoul Eco	61542	39865	20	93	1	3 jalan eko botani 3/5 79100, Iskandar Puteri, Johor, Malaysia	+6075104009
+Dongseoul Eco	61542	39865	20	0	0	3 jalan eko botani 3/5 79100, Iskandar Puteri, Johor, Malaysia	+6075104009
 Le Bonheur Music Studio 幸福之音.音乐教室	43833	33027	266	93	1	2 Persiaran Medini Sentral 6, Iskandar Puteri, 79250	+60127237572
 LionMas Gelang Patah	47388	28463	86	93	1	Jalan Suria 2, Iskandar Puteri, 81550	+60122021709
 Lucky Corner F&B	38206	1802	2	93	1	2A Jalan Laman Setia 2/20, Taman, Persiaran Laman Setia, Gelang Patah, 81550	+601169395822
@@ -406,13 +406,13 @@ Peng Auto Plus	36579	24912	87	90	1	11, Jalan Nusaria 11/1, Iskandar Puteri, 8155
 Peter Restaurant	64557	18335	28	90	1	84 Jalan Sentral 1, Iskandar Puteri, 79100	
 Polyclinic Healthcare & Surgery	31721	23944	525	90	1	1 Jalan Nusaria 4/14, Gelang Patah, 81550	
 Qdees Johor	62674	40242	84	90	1	22 Jalan EKO Botani 3/2, Iskandar Puteri, 79200	+60167253094
-RSD Tuning	40891	18559	150	90	1	25 Jalan Silc 2/8, Iskandar Puteri, 79200	+60105562283
+RSD Tuning	40891	18559	150	90	0	25 Jalan Silc 2/8, Iskandar Puteri, 79200	+60105562283
 Sin Hong Leong Tayar and Bateri	43958	32402	104	90	1	1, Medan Nusa Perintis 6, Iskandar Puteri, 81550	+6075313158
 Surau Ar-Raudhah Nusa Perintis 2	44794	35158	36	90	1	Iskandar Puteri, 81550	
 T&L Auto Services & Tyre	64216	17830	150	90	1	17, Jalan Sentral 25, Iskandar Puteri, 79100	+60139898129
 Tai Seng Hardware & Building Materials 大成五金建筑材料	41460	35276	71	90	0	Lot 3763, jln tanjung kupang, Gelang Patah, 81550	+60129194391
 Taman Dato Syed Mohd Idrus	43053	38239	27	90	1	Jalan Beremi, Gelang Patah, 81550	
-Taman Laman Setia	39429	2082	27	90	1	27 Jalan Laman Setia 2/18, Gelang Patah, 81550	
+Taman Laman Setia	39429	2082	27	90	0	27 Jalan Laman Setia 2/18, Gelang Patah, 81550	
 Tm-Vads Data Center	47394	43618	357	90	1	No 2,Lingkaran Teknologi Perintis 1,Taman Teknologi Nusajaya,Iskandar Puteri, Johor Bahru	
 Tyra Nabila Florist Gelang Patah	36437	17053	73	90	1	10, Jalan Nusaria 1 J/3, Iskandar Puteri, 79200	+601121816361
 Vervx Service Centre	32796	20599	150	90	1	47, Jalan Nusaria 7/1, Iskandar Puteri, 81550	+6075701587
@@ -430,8 +430,8 @@ Black Cabin Bistro	34053	21057	211	89	1	36, Jalan Nusaria 7/4, Iskandar Puteri, 
 Blue Zephyr Car Wash	65137	24068	404	89	1	11, Jalan Horizon Perdana 4, Iskandar Puteri, 79100	+60138906327
 CS Hardware & Engineering	59357	14939	71	89	1	Iskandar Puteri	+60187844977
 Charkuu Eco Botanic	62998	41945	28	89	1	36, Jalan eko botani 3/3, Taman, Persiaran Eko Botani, Iskandar Puteri, 79100	+601154020826
-Cheotnun Eco Botanic Korean Dessert Cafe	62299	36117	229	89	1	49 Jalan EKO Botani 2/20, Iskandar Puteri, 79200	
-Cheotnun Eco Botanic Korean Dessert Cafe	62185	41416	229	89	1	49 Jalan EKO Botani 2/20, Iskandar Puteri, 79200	
+Cheotnun Eco Botanic Korean Dessert Cafe	62299	36117	229	89	0	49 Jalan EKO Botani 2/20, Iskandar Puteri, 79200	
+Cheotnun Eco Botanic Korean Dessert Cafe	62185	41416	229	0	0	49 Jalan EKO Botani 2/20, Iskandar Puteri, 79200	
 Chow Ji Kopitiam	38837	1837	121	89	1	62A & 64A, Jln Laman Setia 2/20, Gelang Patah, 81550	
 Compass Wool Processors	37939	22861	434	89	1	3, Jalan Silc 1/5, Iskandar Puteri, 79200	+6075602888
 Hallo Empire	65484	17977	135	89	1	65a Jalan Sentral 25, Iskandar Puteri, 79100	+60102038070
@@ -480,8 +480,8 @@ Tak Guan Seng Fishing Spare Parts	38957	35215	299	88	1	66, Jalan Kacang Panjang,
 The Infinite Learning Lab	64407	57672	287	88	1	Versis, Persiaran Medini 2 SD 03-04 Versis Medini, Iskandar Puteri, 79250	+60127265904
 Trendy Toy Box (TTB) 潮玩集盒	61701	41190	356	88	0	38A Jalan Eko Botani 3/6, Taman, Persiaran Eko Botani, Iskandar Puteri, 79100	+60182288058
 Xin xin tyres & car service enterprise	43087	32672	150	88	1	38, Medan Nusa Perintis 5, Iskandar Puteri, 81550	+6075300335
-YAWS nanyang coffee 堯记咖啡	62651	33409	28	88	1	6 Jalan EKO Botani 1/6, Iskandar Puteri, 79200	+60126531419
-YAWS nanyang coffee 堯记咖啡	61195	40523	28	88	1	6 Jalan EKO Botani 1/6, Iskandar Puteri, 79200	+60126531419
+YAWS nanyang coffee 堯记咖啡	62651	33409	28	88	0	6 Jalan EKO Botani 1/6, Iskandar Puteri, 79200	+60126531419
+YAWS nanyang coffee 堯记咖啡	61195	40523	28	0	0	6 Jalan EKO Botani 1/6, Iskandar Puteri, 79200	+60126531419
 Z One Hair Solution	64796	18341	224	88	1	106, Jln Sentral 1, Iskandar Puteri, 79100	+60127376086
 好吃Buffet	64796	18358	429	88	1	94 Jalan Sentral 1, Iskandar Puteri, 79100	+60199765528
 宏福佛具神料店	64904	18062	135	88	1	41, Jalan Sentral 25, Iskandar Puteri, 81550	+60197979977
@@ -505,7 +505,7 @@ MIXUE Eco Botanic 蜜雪冰城	61206	39535	6	87	0	B0110, Eko Galleria Blok B,  J
 Muzi Confinement Centre	36135	11738	595	87	1	Level 6, Hotel Holmes GP, Gelang Patah, 81550	+60107690338
 Needs Coffee - Taman Nusantara	34104	27364	10	87	1	22, Jalan Nusaria 4/6, Iskandar Puteri, 81550	+60176909121
 Nusa Sentral	64318	19680	80	87	1	Nusa sentral, Iskandar Puteri, 79100	
-RSD Tuning	44413	12943	150	87	1	25 Jalan Silc 2/8, Iskandar Puteri, 79200	+60105562283
+RSD Tuning	44413	12943	150	0	0	25 Jalan Silc 2/8, Iskandar Puteri, 79200	+60105562283
 Skin Town setia Eco Garden	37842	1965	224	87	1	12b jalan laman setia 2 /20 setia Eco Garden 81550 Gelang patah	+60107086128
 Surau Rumah Iskandar Malaysia - SRIM	35771	11383	36	87	1	9 Jalan Prima Niaga 1, Gelang Patah, 81550	
 Taman Nusantara	43679	27293	27	87	0	Bandar Nusajaya, Gelang Patah, 81550	+60127471049
@@ -543,7 +543,7 @@ Daisy Cat Hotel	38798	7519	142	85	0	8 Jalan Bayu 2, Gelang Patah, 79200	+6018778
 Dfee Auto Care	61144	18198	404	85	1	24&26, Jalan Sentral 28, Taman Nusa Sentral, 79100 Iskandar Puteri, Johor Gelang Patah	+60184055939
 EZ Motor Care Enterprise	38872	24545	268	85	1	8, Jalan SILC 1/10, Iskandar Puteri, 81550	+60164606078
 Element Malaysia - Johor	51461	38470	233	85	1	18, Jalan Mega 1/5, Taman Perindustrian Nusa Cemerlang, Nusajaya, 79200	+6075096822
-GP Auto Garage	41130	7616	150	85	1	6 Jalan Prima 3/3, Gelang Patah, 79200	+60197792717
+GP Auto Garage	41130	7616	150	0	0	6 Jalan Prima 3/3, Gelang Patah, 79200	+60197792717
 Ibina Technology Sdn Bhd	64341	65159	6	85	0	C-02-08, Pusat Perdagangan Ion Akses, Persiaran Medini Sentral 6, Iskandar Puteri, 79250	+60198368515
 Intelmaha Shipping & Forwarding SDN BHD	40550	36308	547	85	1	NO.36, JALAN DENAI 3, TAMAN DENAI NUSANTARA, ISKANDAR PUTERI, 81550	+60127870747
 Iskandar International School	61605	18233	63	85	1	27 Jalan Sentral 2, Iskandar Puteri, 79100	
@@ -598,7 +598,7 @@ Sub Stadium Sultan Ibrahim	63197	9208	170	84	0	C-1-01, Sultan Ibrahim Stadium, I
 Tektino Malaysia	47394	15999	87	84	1	10, Jalan Silc 2/14 Kawasan Perindustrian Silc Iskandar Puteri, 79200	+60168002358
 Terminal Gelang Patah	40590	35229	388	84	0	Gelang Patah	
 Tuisyen Online Elitkids	33615	21295	287	84	1	40, Jalan Nusaria 6/18, Iskandar Puteri, 81550	+60187772769
-VTCA Johor Bahru Vocational Training Centre	63926	62820	56	84	1	10 Persiaran Medini Sentral 6, Iskandar Puteri, 79250	+60189164808
+VTCA Johor Bahru Vocational Training Centre	63926	62820	56	84	0	10 Persiaran Medini Sentral 6, Iskandar Puteri, 79250	+60189164808
 Visionary Preschool	64921	18367	106	84	1	112 & 112A, Jln Sentral 1, Iskandar Puteri, 79100	+60192541938
 Xpertgadget	48059	28928	53	84	0	41, Jalan Suria 2, Iskandar Puteri, 81550	+60129119652
 后港 Hougang Eco Botanic	62487	40102	11	84	0	22 Jalan EKO Botani 3/2, Iskandar Puteri, 79200	
@@ -632,7 +632,7 @@ Jl Motor Riding Sdn Bhd	43417	9305	134	82	1	37, Jln Bayu 1/2, Iskandar Puteri, 7
 Kenko Food Sdn Bhd	46239	25652	147	82	1	18 JALAN SILC 1/6, KAWASAN PERINDUSTRIAN SILC, NUSAJAYA, Gelang Patah, 79200	+6075095136
 Lazy Cloud Creation	63072	41810	225	82	1	30B, Jln Eko Botani 3/3, Iskandar Puteri, 79100	+60182599228
 Le Petit Prince Book Cafe 小王子书房	62862	42150	28	82	1	22 Jalan EKO Botani 3/2, Iskandar Puteri, 79200	+60125660617
-Ledang Heights, Beverly Hills	58231	58937	243	82	1	Nusajaya, Iskandar Puteri, 79250	+60167043087
+Ledang Heights, Beverly Hills	58231	58937	243	82	0	Nusajaya, Iskandar Puteri, 79250	+60167043087
 Lezzetli Kebab Gelang Patah	36317	25913	74	82	1	6, Jln Nusaria 11/5, Gelang Patah, 81550	+60108712485
 Sekolah Menengah Kebangsaan Nusajaya	35834	25435	50	82	1	Gelang Patah	
 Shekhinah PR	62623	40172	936	82	1	42b, Jalan Eko Botani 3/2, Iskandar Puteri, 79100	+6075099897
@@ -689,7 +689,7 @@ Jazz Tyre and Service Centre	47046	38272	72	80	1	Jalan Nusa Puncak 1, Iskandar P
 Jr Guppy Farm	40766	36961	390	80	1	12 jalan denai 3 Persiaran Denai 81550, 79100 Gelang patah	+601167679830
 KFC STADIUM JDT	63624	9033	32	80	1	LOT ZONE C 01-03 & C01-03A, SULTAN IBRAHIM STADIUM, 81120 GELANG PATAH, JOHOR DARUL TAKZIM.	
 Lifegate Baptist Mission Church	45414	34328	577	80	1	37, Jalan Nusa Perintis 10/4, Iskandar Puteri, 81550	+60162957391
-M100 Group	65280	24729	341	80	1	9 Jalan Horizon Perdana 4, Iskandar Puteri, 79100	+60126457100
+M100 Group	65280	24729	341	0	0	9 Jalan Horizon Perdana 4, Iskandar Puteri, 79100	+60126457100
 McCafé	65268	21634	10	80	0	Lot 155422, Jalan Nusa Sentral, Taman Nusa Sentral, 79100 Iskandar Putri, Johor	
 McCafé	36812	29046	10	80	0	Lot PTD 5604, Jalan Ulu Choh, Taman Nusantara, 81550 Gelang Patah	
 McCafé	60359	48510	10	80	0	Lot PTD 189218, Jalan Kampung Lalang, Educity, Iskandar Puteri, 79100 Johor Bahru, Johor	
@@ -716,7 +716,7 @@ Da Chang Hardware & Machinery Trading	44447	32857	71	79	1	36 & 38, Medan Nusa Pe
 Da Cheng Lok Lok Eco Botanic	63232	41665	2	79	1	22, Jln Eko Botani 3/3, Iskandar Puteri, 79100	+60167608261
 Danza Belleza Empire	33399	28822	443	79	1	No. 117-A Jalan Suria 2 , pusat kormesial suria 81550 Gelang Patah , Johor	+60108891731
 Dirgahayu Bundle	59306	15027	239	79	1	150, Jalan Sentral 28, Iskandar Puteri, 81550	+60192995195
-Eco Botanic, Iskandar Puteri, Johor	62390	35584	77	79	1	Jalan Eko Botanic, Eco Botonic, Iskandar Puteri, 79100	+60167010531
+Eco Botanic, Iskandar Puteri, Johor	62390	35584	77	79	0	Jalan Eko Botanic, Eco Botonic, Iskandar Puteri, 79100	+60167010531
 Ima Thani Johor Darul Takzim	59995	53143	8	79	1	Lot R31 A&B, Aras Bawah, Anjung Neighbourhood Center, Persiaran Ledang Height, Iskandar Puteri, 79250	+60167045031
 Johor Legoland Homestay (乐高度假民宿)	43974	27211	1	79	0	Jalan Persiaran Nusa Perdana, Iskandar Puteri, 81550	
 Klinik Pergigian Haiza	47416	28485	188	79	1	No 13, (Ground Floor, Jalan Suria 2, Iskandar Puteri, 81550	+60177132183
@@ -862,7 +862,7 @@ LEISURE FARM MALAYSIA	56485	64305	26	77	1	No. 8, Jalan Peranginan, D. Rimbunan, 
 Lapan Enam Car Window Film & Accessories	36169	24697	87	77	1	07-01, Jalan Nusaria 11/2, Iskandar Puteri, 79200	+60127362662
 Lekker Coffee Roasters	63340	63033	636	77	0	Persiaran Medini Sentral 5, Iskandar Puteri, 79250	
 Leong Kee 良記燒臘	61946	41005	425	77	0	40–54, Jalan Eko Botanic 3/6, Iskandar Puteri, 79200	
-Light Dental Clinic	60831	37248	35	77	0	22, Jalan Eko Botani 3/2, Iskandar Puteri, 79100	+6075102495
+Light Dental Clinic	60831	37248	35	0	0	22, Jalan Eko Botani 3/2, Iskandar Puteri, 79100	+6075102495
 Local House	63357	41372	121	77	0	10, Jalan Eko Botani 3/3, Persiaran Eko Botani, Gelang Patah, 79100	
 Lot 10 Kopitiam	37353	3169	44	77	0	10 jalan laman setia 2/22, Gelang patah, 81550	
 Lumaq Foodies	39913	37150	16	77	0	Jalan denai 2, Gelang Patah, 81550	
@@ -921,7 +921,7 @@ Q.lash Enterprise	61121	40676	403	77	0	10A, Jalan Eko Botani 3/6, Iskandar Puter
 Qiao Di Kopitiam @ Eco Botanic	62384	40471	2	77	0	41, Jalan Eko Botani 3/5, Taman Eko Botani, 79100 Iskandar Puteri, Johor Darul Ta'zim, Malaysia, Johor Bahru	
 Raffles American School	60034	51291	51	77	0	Jalan Raffles, Nusajaya, 79050	+6075102668
 Rakshita Restaurant	49072	36632	60	77	1	43, JALAN NIP 2/6, TAMAN PERINDUSTRIAN NUSAJAYA,BANDAR NUSAYA, Gelang Patah, 81550	+60197901228
-Residensi Ledang	57070	55770	300	77	0	Persiaran Puteri Ledang, Iskandar Puteri, 79250	
+Residensi Ledang	57070	55770	300	0	0	Persiaran Puteri Ledang, Iskandar Puteri, 79250	
 Restaurant Zulhakimi	44759	27637	3	77	0	2-42 Jalan Nusa Perintis 12, Gelang Patah, 81550	
 Restoran 7 Beradik	47223	28385	2	77	0	Jalan Suria 2, Gelang Patah, 81550	
 Restoran Al Barakah	63305	40681	973	77	0	Eko Botanik, Iskandar Puteri, 79100	
@@ -1006,7 +1006,7 @@ yoohoo coffee 有壶咖啡	47394	29790	28	77	0	83, Jalan Suria 3, Iskandar Puter
 娜姐烧串 SIS NA BBQ @ ECO	63243	41671	186	77	0	24, Jln Eko Botani 3/3, Taman Eko Botani, 79100 Iskandar Puteri, Johor Darul Ta'zim	
 寒舍 HANSHE	61895	41105	11	77	0	32 Jalan Eko Botani 3/6, Nusajaya, 79100	
 振林山老街	39640	35293	766	77	0	Jalan Kacang Buncis, Gelang Patah, 81550	
-林明楼 Gelang Patah	36181	26144	11	77	1	36 Jalan Nusaria 10/4, Gelang Patah, 81550	+60137593883
+林明楼 Gelang Patah	36181	26144	11	77	0	36 Jalan Nusaria 10/4, Gelang Patah, 81550	+60137593883
 皇后519鸡饭	47263	29630	117	77	0	31-35, Jalan Suria 1, Iskandar Puteri, 79200	
 糖水糕手 Tangshui Master	47297	29804	11	77	0	Jalan Suria 3, Pusat Komersial Suria, Iskandar Puteri, 79200	
 美香龙趸鱼炉 Bee Siang Fish Pot	62031	41141	11	77	0	40–54 Jalan Eko Botanic 3/6, Iskandar Puteri, 79200	
@@ -1057,8 +1057,8 @@ Just Yoga Eco Botanic	63317	41594	411	75	1	20B, Jln Eko Botani 3/3, Iskandar Put
 Kulai Yun Lai Bao Dian	35100	11372	11	75	0	Iskandar Puteri	
 Landseair Logistics Services	50665	39015	244	75	1	1, Jalan Mega 1/6, Iskandar Puteri, 79200	+60135255070
 MY Art Studio, Eco Botanic	60535	39296	46	75	1	No.15B, Jalan Eko Botani 3/5, Taman Eko Botani, Iskandar Puteri, 79100	+601163363905
-Malayan English Academy	34645	15926	427	75	1	19 Jalan Nusaria 10/5, Gelang Patah, 81550	+6075701911
-Malayan English Academy	36607	27936	427	75	1	19 Jalan Nusaria 10/5, Gelang Patah, 81550	+6075701911
+Malayan English Academy	34645	15926	427	75	0	19 Jalan Nusaria 10/5, Gelang Patah, 81550	+6075701911
+Malayan English Academy	36607	27936	427	0	0	19 Jalan Nusaria 10/5, Gelang Patah, 81550	+6075701911
 Nishinihon	40919	44680	262	0	0	1°26'02. 103°35'24., 6, Lorong 1, Iskandar Puteri, 81200	+6075101753
 Restoran GP 88	45431	32473	28	75	0	81550, 1-27, Jalan Medan Nusa Perintis 7, Iskandar Puteri	
 Room No. 3	61371	39441	224	75	1	B0519, Blok B, Eko Galleria, 3, Persiaran Eko Botani, Iskandar Puteri, 79100	+601127473757
@@ -1066,7 +1066,7 @@ Schenker Logistics	41608	23273	244	75	1	Lot 28, Jalan SiLC 2, Iskandar Puteri, 8
 Sekolah Kebangsaan Taman Nusantara	34372	16265	50	75	1	Jalan Ulu Choh, Gelang Patah	
 Seti Rohayah Kasmanai Enterprise	45425	9086	303	75	1	Lot 2759 Kg.Ulu Pulai Mukim Jeram Batu, Iskandar Puteri, 81550	+60167265136
 Spring Petals Flower Workshop	61678	39997	73	75	1	No.9A, Jalan Eko Botani 3/5, Iskandar Puteri, 79100	+601172527334
-Sribagan International School	59642	16281	63	75	0	Jalan Sentral 28, Iskandar Puteri, 79100	
+Sribagan International School	59642	16281	63	0	0	Jalan Sentral 28, Iskandar Puteri, 79100	
 THM Motors Services	35845	16995	134	75	1	No:30, Jalan Nusaria 1 J/3, Iskandar Puteri, 79200	+60127556913
 Taman Gunung Emas,ulu Tiram JB	56433	64302	226	75	0	Taman Gunung Emas,ulu Tiram JB, Iskandar Puteri	
 TechnipFMC NJ1	47183	31278	303	75	0	11, Jalan N.I.P 1/1 A, Iskandar Puteri, 79200	
@@ -1106,13 +1106,13 @@ YWG Gold Capital	43218	32308	279	74	1	35A, Medan Nusa Perintis 6, Iskandar Puter
 ZC Lightings 忠誠燈飾	34241	27047	358	74	0	15 Jalan Nusa Ria 4/3, Gelang Patah, 81550	+60165678564
 琴絃音乐学院	42593	32294	287	74	1	57A, Jalan Nusa Perintis 6, Iskandar Puteri, 79200	+60127544183
 美轩火锅 MeiXuan Hot Pot	59415	43239	2	74	0	B0209,B0210,B0211,\nBLOK B EKO GALLERIA \nJALAN EKO BOTANI 3 \nTAMAN EKO BOTANI, Iskandar Puteri, 79100	+601111067299
-ATG Motorsport	39884	13646	150	73	1	23 Jalan Nusa Ria 5/4, Gelang Patah, 81550	+60192069807
+ATG Motorsport	39884	13646	150	73	0	23 Jalan Nusa Ria 5/4, Gelang Patah, 81550	+60192069807
 Balai Polis Trafik Iskandar Puteri	65285	31654	48	73	1	Lebuh Kota Iskandar, Iskandar Putri Iskandar Putri, Iskandar Puteri, 79100	+6075101322
 Bonnie Hair Salon	44680	32498	111	73	1	31A, Jalan Medan Nusa Perintis 7, Iskandar Puteri, 79200	+60197101883
 Fantasy kk trading	43264	32680	53	73	1	28, Medan Nusa Perintis 5, Iskandar Puteri, 81550	+6075313133
 Game City	47604	30138	414	73	1	103A, Jalan Suria 2, Iskandar Puteri, 81550	+601131081988
 Homestay R&R Nusantara Legoland	34337	26120	70	73	1	No. 27, Jalan Nusaria 5/3, Iskandar Puteri, 81550	+60177000826
-Ima Thani Johor Darul Takzim	58532	12372	8	73	1	Lot R31 A&B, Aras Bawah, Anjung Neighbourhood Center, Persiaran Ledang Height, Iskandar Puteri, 79250	+60167045031
+Ima Thani Johor Darul Takzim	58532	12372	8	0	0	Lot R31 A&B, Aras Bawah, Anjung Neighbourhood Center, Persiaran Ledang Height, Iskandar Puteri, 79250	+60167045031
 Jardin Cafe	60689	53493	28	73	0	Jalan Bendahara, Iskandar Puteri, 79250	+60123843833
 MMD LiveMall	63499	18272	135	73	1	54, Jln Sentral 1, Iskandar Puteri, 81550	+60197580541
 Motion Strong Studio	36665	17380	534	73	0	3b Jalan Nusaria 8/1, Gelang Patah, 81550	
@@ -1128,13 +1128,13 @@ St. Thomas Church	35538	28830	679	73	1	5A, Jalan Nusaria 3/2, Iskandar Puteri, 8
 Tadika Curious Lion	63249	18306	106	73	1	46A, Jln Sentral 1, Iskandar Puteri, 79100	+60197666900
 Vorplex Group Sdn Bhd	48309	16568	124	73	1	No.7, Jalan SiLC 2/1, Iskandar Puteri, 79200	+60166668318
 华记海上度假屋	39355	24667	70	73	1	24 Jalan SILC 1/10, Iskandar Puteri, 79200	+60127401199
-ATG Motorsport	33837	25868	150	72	1	23 Jalan Nusa Ria 5/4, Gelang Patah, 81550	+60192069807
+ATG Motorsport	33837	25868	150	0	0	23 Jalan Nusa Ria 5/4, Gelang Patah, 81550	+60192069807
 Aspira LakeHomes	43833	56106	243	72	1	Jln Tasik Aspira 1, Iskandar Puteri, 81550	+6075104912
 CLY Bakery Ingredients	34463	27666	360	72	1	4&6, Jalan Nusaria 4/6, Iskandar Puteri, 81550	+60134683456
 Champions Golf, Malaysia	35669	22761	147	72	1	SENIBONG GOLF CLUB, KM 36, Mukim Tanjung Kupang, 81550 Gelang Patah, Johor.	
 Donna Donna Home Furnishing	34554	21494	86	0	0	7-Eleven-Bandar Amanjaya, 15 Jalan Melor 1/1, Sungai Petani, 08000	+601139173907
 EIK Engineering	43775	24774	124	72	1	No.10, Jln SILC 1/4, Iskandar Puteri, 79200	+6075319922
-Eco Botanic, Iskandar Puteri, Johor	62208	32452	77	72	0	Jalan Eko Botanic, Eco Botonic, Iskandar Puteri, 79100	+60167010531
+Eco Botanic, Iskandar Puteri, Johor	62208	32452	77	0	0	Jalan Eko Botanic, Eco Botonic, Iskandar Puteri, 79100	+60167010531
 Eco Izakaya	61934	40108	2	72	1	23, Jalan Eko Botani 3/5, Iskandar Puteri, 79100	+60172111137
 Franz Car Rental JB	49567	12403	107	72	0	11 Jalan Bayu 7/14, Iskandar Puteri, 79200	+601110790911
 GP Sentral	35677	11804	388	72	0	Iskandar Puteri	
@@ -1151,7 +1151,7 @@ MSS Auto Detailing	46523	38825	404	72	1	26, Jalan Nusa Puncak 1, Iskandar Puteri
 Medimeter	34241	21580	134	72	1	8, Jln Nusaria 6/11, Gelang Patah, 81550	+60107070706
 Meen Pitstop	31942	10257	139	72	0	Jalan Mini Stadium, Gelang Patah, 81550	+60137445231
 Muallaf Harmoni Johor	43838	9411	146	72	1	24, Jalan Bayu 1/1, Iskandar Puteri, 79250	+601160803548
-Natech Management	35486	16895	45	72	1	Unit 02-02, Level 2, No 3, Jalan Medini Utara 1, Gelang Patah, 79200	+60166787808
+Natech Management	35486	16895	45	72	0	Unit 02-02, Level 2, No 3, Jalan Medini Utara 1, Gelang Patah, 79200	+60166787808
 Nusa Sentral四季花园	63818	20622	80	72	0	2 Jalan Sentral 14, Iskandar Puteri, 79100	
 ONO Sport Academy	61695	18531	50	72	1	7, 7A & 7B, Jln Sentral 2, Iskandar Puteri, 79100	+601169239788
 PGM TECH	59300	14819	134	72	1	156, Jalan Sentral 28, Iskandar Puteri, 79100	+60123402664
@@ -1169,7 +1169,7 @@ Kampung Pulai Gelang Patah	24536	14294	64	71	0	Johor Bahru
 Karsten Lighting	64722	18336	358	71	1	104, Jln Sentral 1, Iskandar Puteri, 79100	+60178810363
 Kuil Sri Maha Mariaamman, Taman Nusantara	36204	21962	264	71	1	Gelang Patah	
 NUSA Medical Clinic	42786	31567	188	71	1	20 Medan Nusa Perintis 3, Iskandar Puteri, 79200	+6075319970
-Natech Management	48441	11029	45	71	1	Unit 02-02, Level 2, No 3, Jalan Medini Utara 1, Gelang Patah, 79200	+60166787808
+Natech Management	48441	11029	45	0	0	Unit 02-02, Level 2, No 3, Jalan Medini Utara 1, Gelang Patah, 79200	+60166787808
 ONLY U Mobile SDN BHD - Umobile Service Center Gelang Patah	37694	27651	156	71	0	10，Jalan Medan Nusa Perintis 3，Taman Nusa Perintis，81550 Gelang Patah，Johor., Iskandar Puteri	+601160523237
 Ocean In The City at Eco Galleria	61593	39515	271	71	1	Jalan Eko Botani 3, Iskandar Puteri, 79100	+60194884881
 Official Street Burger	41847	16284	203	71	1	32 Jalan Silc 2/11, Iskandar Puteri, 79200	+60167593994
@@ -1177,13 +1177,13 @@ Poliklinik Chu Gelang Patah	36806	25569	159	71	1	4 Jalan Nusaria 11/5, Gelang Pa
 SD Kopitiam 新时代早餐	59631	15791	121	71	1	114 Jalan Sentral 28, Iskandar Puteri, 79100	+60127308519
 Surau At-Taqwa	42894	56387	145	71	1	Aspira LakeHomes (Laman Tasik Aspira), Gerbang Nusajaya, Iskandar Puteri, 81550	
 Tadika Erat Muhibah - Chinese School	31834	24351	102	71	0	Jalan Nusaria 6, Gelang Patah	
-Tadika Erat Muhibah - Chinese School	36266	23424	102	71	0	Jalan Nusaria 6, Gelang Patah	
+Tadika Erat Muhibah - Chinese School	36266	23424	102	0	0	Jalan Nusaria 6, Gelang Patah	
 Tanah Perkuburan Islam Gelang Patah	37193	28343	307	71	0	4, Jalan Nusa Perintis 6, Iskandar Puteri, 81550	
 Taz Ching Restaurant	47154	28746	2	71	1	5, Jalan Suria 3, Iskandar Puteri, 81550	+60172890913
 The Lagom Clinique	59972	38814	525	71	1	A0516 Blok A, Eko Galleria, 3, Persiaran Eko Botani, Iskandar Puteri, 79100	+601155047286
 Well Hotel	65126	18393	1	71	1	"Jalan Sentral 28, Taman Nusa Sentral, 79100 Iskandar Puteri, Johor 110, 79100 Johor Bahru, Malaysia"	+6075950440
 鱼乐烤鱼 YuLe Grilled Fish	60592	39080	2	71	1	3,Eko Galleria,A0119,Block A,Persiaran Eko Botani,79100 Iskandar Puteri	+60137479889
-AN Art Home Studio	64523	57892	45	70	1	2 Persiaran Medini Sentral 6, Iskandar Puteri, 79250	+60127474100
+AN Art Home Studio	64523	57892	45	70	0	2 Persiaran Medini Sentral 6, Iskandar Puteri, 79250	+60127474100
 Aisy Learning Centre	36568	16985	232	70	1	4 Jalan Nusaria 1 J/3, Gelang Patah, 81550	+60177737568
 Aneela Tomyam	65433	18422	2	70	0	Jln Sentral Utama, Iskandar Puteri, 79100	
 Chang Master Durian 曾少爷榴莲 Anjung Neighbourhood Centre	60137	41219	116	70	1	Chang Master Durian House at Anjung Neighborhood Centre, Persiaran Ledang Heights, 79250 Iskandar Puteri, Johor	+60195588018
@@ -1227,7 +1227,7 @@ WCH Engineering & Trading Sdn Bhd	46239	25659	233	69	0	No.20, JALAN SILC 1/14, T
 Yl Beauty House	47269	29881	224	69	0	91A, Jalan Suria 3, Iskandar Puteri, 81550	+60173093153
 忝興美食坊 Heng Park Restaurant • Nusantara Gelang Patah	35287	16163	135	69	0	1 Jalan Nusaria 10/7, Gelang Patah, 81550	+60167606562
 忝興美食坊 Heng Park Restaurant • Nusantara Gelang Patah	36932	26584	135	69	0	24 Jalan Nusaria 11/4, Gelang Patah, 81550	+60167606562
-林明楼 Gelang Patah	34212	15821	11	69	0	36 Jalan Nusaria 10/4, Gelang Patah, 81550	+60137593883
+林明楼 Gelang Patah	34212	15821	11	0	0	36 Jalan Nusaria 10/4, Gelang Patah, 81550	+60137593883
 BFC Fried Chicken	48537	37824	60	68	0	Iskandar Puteri	
 Bangkit Sedap Sdn Bhd	42786	15955	138	68	0	10 Jalan Silc 2/13, Iskandar Puteri, 79200	+60107174374
 CREED Property Malaysia	65404	64786	243	68	0	C-02-15, Pusat Perdagangan Ion Akses, Persiaran Medini Sentral 6, Bandar Medini Iskandar,  79250 Iskandar Puteri Johor, Malaysia	+6072677300
@@ -1249,7 +1249,7 @@ Warisan Bonda Official	36164	24981	385	68	0	2 Jalan Nusaria 2/6, Gelang Patah, 8
 妙玄壇	59511	16039	257	68	0	106a, Jalan Sentral 28, Iskandar Puteri, 81550	+601155511196
 學而思补习学院- Gelang Patah	43929	31794	6	68	0	2 Medan Nusa Perintis 8, Iskandar Puteri, 79200	+60122766100
 老相好	60780	19924	2	68	0	83, Jalan Sentral 2, Taman Nusa Sentral, 79100, Iskandar Puteri, 81300	+601139677756
-Burger Leleh	35020	22446	203	67	0	No1,Jalan Nusaria 4/3,Taman Nusantara 81550 Gelang Patah Johor, Iskandar Puteri	+60187737509
+Burger Leleh	35020	22446	203	0	0	No1,Jalan Nusaria 4/3,Taman Nusantara 81550 Gelang Patah Johor, Iskandar Puteri	+60187737509
 Classypro Aluminium Kitchen Cabinets	31561	18773	86	67	0	3, Jalan Empire 2 Taman Perindustrian, Gelang Patah, 81550	+60168866001
 Educity Malaysia Accommodation	61838	40137	69	67	0	Residensi Eko Nest, Jalan Eko Botani 3/5, Taman Eko Botani, Nusajaya, Iskandar Puteri, 79100	+60149192018
 Han Patisserie	61849	41207	229	67	0	40B, Jalan Eko Botani 3/6, Iskandar Puteri, 79100	+60167069461
@@ -1298,7 +1298,7 @@ Amerit Education	45237	33335	56	64	0	47 Jalan Nusa Perintis 8/2, Iskandar Puteri
 Buddy_vapegelangpatah	36369	26217	286	64	0	03-02, Jln Nusaria 11/5, Iskandar Puteri, 81550	+601110633844
 CWQ Corporate Management Sdn Bhd	64705	57358	349	64	0	4 Lebuh Medini Utara, Iskandar Puteri, 79250	
 E Cube Childcare Centre (Nusa Sentral)	64250	17984	84	64	0	23, Jalan Sentral 25, Iskandar Puteri, 79100	+60163678228
-Farah Alias	47280	34430	6	64	0	27 Jalan Nusaria 2/6, Gelang Patah, 81550	+60167679933
+Farah Alias	47280	34430	6	0	0	27 Jalan Nusaria 2/6, Gelang Patah, 81550	+60167679933
 GP Gym	43201	31709	49	64	0	Medan Nusa Perintis 3, Iskandar Puteri, 81550	+60127581973
 GS Auto Accessories	62225	18383	407	64	0	4, Jln Sentral 1, Iskandar Puteri, 79100	+60173193515
 Ikigai Music Sanctuary	64495	57809	266	64	0	S-40-02 Pusat Komersil Visi Medini, 2, Persiaran Medini, Iskandar Puteri, 79250	+60146124102
@@ -1318,7 +1318,7 @@ Caring Pharmacy	43303	32316	181	63	0	29,Jalan, Medan Nusa Perintis 6, Iskandar P
 D Queenz Postnatal Care 安逸产后护理	59415	15918	657	63	0	112 Jalan Sentral 28, Iskandar Puteri, 79100	+60127118382
 D Selera Tok Janggut	42279	32619	16	63	0	45-59, Medan Nusa Perintis 6, Iskandar Puteri, 81550	+60102323973
 HM Cafe And Bakery	38667	10754	68	63	0	19 Jalan Prima Niaga 1, Gelang Patah, 81550	+6075095967
-HM Cafe And Bakery	35561	11428	68	63	0	19 Jalan Prima Niaga 1, Gelang Patah, 81550	+6075095967
+HM Cafe And Bakery	35561	11428	68	0	0	19 Jalan Prima Niaga 1, Gelang Patah, 81550	+6075095967
 ImRina Home Kitchen	32637	25331	44	63	0	2c Jalan Nusaria 4/11, Gelang Patah, 81550	+60179135351
 KFC	38013	12140	152	63	0	1 Jalan Nusantara 1/2, Gelang Patah, 81550	+6075539782
 Kambing Golek Johor	44606	34207	291	0	0	2 Jalan Besar 2, Johor Bahru, 81200	
@@ -1331,7 +1331,7 @@ Nasi Lemak Abang	33997	20819	2	63	0	36, Jalan Nusaria 7/4, Iskandar Puteri, 8155
 Premier Hytemp Sdn Bhd	47701	32522	262	63	0	8B, Jalan N.I.P 1/1, Iskandar Puteri, 79200	+6075321101
 Reno Hub	36079	11481	72	63	0	Jln, Iskandar Puteri, 81550	+60122533686
 Repsol Iskandar Puteri Exclusive Distributor- Yew Hing Auto Parts Sdn Bhd	46239	25630	124	63	0	15,Jalan Suria 1,Pusat Komersial Suria, 79200 Iskandar Puteri, Johor	+60173777173
-Straits Restaurant	10029	61956	2	63	0	Lot G-01, G-02, Jalan Persiaran Golf 5, Forest City Golf Resort, 81550 Gelang Patah, Johor, Malaysia, Johor Bahru, Malaysia	+601170286029
+Straits Restaurant	10029	61956	2	0	0	Lot G-01, G-02, Jalan Persiaran Golf 5, Forest City Golf Resort, 81550 Gelang Patah, Johor, Malaysia, Johor Bahru, Malaysia	+601170286029
 Tajau Innotech Sdn Bhd	36790	26176	279	63	0	14-02, Jln Nusaria 11/7, Iskandar Puteri, 79200	+60127646228
 The Ledang Urban Retreat	59065	53551	98	63	0	2, Jalan Bendahara, Iskandar Puteri, 79250	+60172821571
 Trans Guardian Resources (M) Sdn Bhd	60860	18968	270	63	0	45A, Jln Sentral 2, Iskandar Puteri, 79100	+60197348783
@@ -1344,7 +1344,7 @@ Elegance Auto Detailing	46233	53015	404	62	0	1 Jalan Iskandar Putri 1/3, Iskanda
 Gelang Patah Holy Word Church	44783	32901	804	62	0	26, Medan Nusa Perintis 8, Iskandar Puteri, 81550	+60167866284
 International Chickenport	63226	41668	32	62	0	22 Jalan EKO Botani 3/2, Iskandar Puteri, 79200	+601169780980
 Matin Therapy Center	38798	7519	188	62	0	8 Jalan Bayu 2, Gelang Patah, 79200	+60132270058
-Matin Therapy Center	50295	10317	188	62	0	8 Jalan Bayu 2, Gelang Patah, 79200	+60132270058
+Matin Therapy Center	50295	10317	188	0	0	8 Jalan Bayu 2, Gelang Patah, 79200	+60132270058
 Office Matters	62537	40620	402	62	0	51, Jalan Eko Botani 3/5 Taman Eko Botani Iskandar Puteri, 79100	+60197799282
 Ole-Ole Water Pond and Deco	43667	9413	129	62	0	30, Jalan Bayu 1/1, Iskandar Puteri, 79200	+60197708877
 Pusat Resdung Natrah	35595	33189	460	62	0	Jalan Berkat, Iskandar Puteri, 81550	+60173393996
@@ -1359,9 +1359,9 @@ Win plastic enterprise	61280	18287	135	62	0	20&22, Jalan Sentral 28, Iskandar Pu
 88 Eco Botanic 高科技电脑买卖维修 Eighty Eight Eco Botanic High Tech City	62520	40815	259	61	0	EcoNest Apartment, G10, Jalan Eko Botani 3/5, Taman Eko Botani, Iskandar Puteri, 79100	+60187604895
 916 Garage	40726	36585	274	61	0	24 jalan denai 3, Taman, Persiaran Denai Nusantara, Iskandar Puteri, 81550	+60165129855
 Agensi Soon Lee	44413	32831	270	61	0	40, Jalan Medan Nusa Perintis 8, Iskandar Puteri, 81550	+6075321328
-BrainWellness	63197	41692	287	61	0	1 Jalan Uda Utama 6, Johor Bahru, 81200	+60193593772
+BrainWellness	63197	41692	287	0	0	1 Jalan Uda Utama 6, Johor Bahru, 81200	+60193593772
 Coway Gelang Patah	42563	32305	135	61	0	Jalan Eko Botani 3/5, 79100 Gelang Patah, Johor, Iskandar Puteri	+601133508789
-Farah Alias	64466	57555	6	61	0	27 Jalan Nusaria 2/6, Gelang Patah, 81550	+60167679933
+Farah Alias	64466	57555	6	0	0	27 Jalan Nusaria 2/6, Gelang Patah, 81550	+60167679933
 Hazel Communication & Technology	32153	24257	45	61	0	28 Jalan Nusaria 4/14, Gelang Patah, 81550	+601127559343
 Killiney Kopitiam Gelang Patah	35322	11517	2	61	0	9 Jalan Prima Niaga 1, Gelang Patah, 81550	+6075095389
 Kk Super Mart	32318	25227	31	61	0	20 Jalan Nusaria 4/11, Gelang Patah, 81550	+60162281822
@@ -1433,7 +1433,7 @@ Silvador Sdn Bhd	49664	40646	72	58	0	No:1&3, Persiaran Mega, Iskandar Puteri, 81
 VIDA Residenz	35845	32400	6	58	0	JALAN MUAFAKAT, Iskandar Puteri, 81200	
 孔少海鲜馆	34560	16366	95	58	0	1 Jalan Nusaria 10/4, Gelang Patah, 81550	+60177174886
 许爷爷烘焙坊-Kohgrandpa bakery	38143	13827	138	58	0	8 jalan Prima 6/7 taman nusantara 81550 gelang patah, 79250	+60167183194
-777海鲜楼	44151	33074	2	57	0	2 Jalan Nusa Perintis 2/1, Iskandar Puteri, 79200	+60127661566
+777海鲜楼	44151	33074	2	0	0	2 Jalan Nusa Perintis 2/1, Iskandar Puteri, 79200	+60127661566
 CK South Coast Customs	36284	29307	150	57	0	8, Jalan Nusaria 3/4, Gelang Patah, 81550	+601126653114
 Daddy Auto Detailing	35259	11219	404	57	0	13 Jalan Prima Niaga 3, Gelang Patah, 81550	+60142475381
 Fortune On Living	41847	16284	86	57	0	32 Jalan Silc 2/11, Iskandar Puteri, 79200	+60126116707
@@ -1494,7 +1494,7 @@ Satay Sentap Ulu Pulai	33382	8754	147	55	0	D'Cabin, Jln Hj Ramli, Iskandar Puter
 TAJAU innotech SDN BHD	35105	15918	279	55	0	14 Jalan Nusaria 10/7, Gelang Patah, 81550	+60127646228
 TQ Beauty ( nail-eyelashes-wash hair-waxing)	43827	32421	214	55	0	7, Medan Nusa Perintis 6, Iskandar Puteri, 81550	+601121685568
 World Vision Gelang Patah	36255	29046	327	55	0	10 Jalan Nusaria 3/1, Gelang Patah, 81550	+6075099900
-Wowtrade Multiple SDN BHD	41847	13628	45	55	0	9 Jalan SILC 1/16, Iskandar Puteri, 79200	
+Wowtrade Multiple SDN BHD	41847	13628	45	0	0	9 Jalan SILC 1/16, Iskandar Puteri, 79200	
 同心缘素食餐馆	38991	1591	184	55	0	48A Jalan Laman Setia 2/20, Gelang Patah, 81550	+6075099915
 558 Gp Car Wash	39088	34775	404	54	0	Jalan Meranti, Gelang Patah, 81550	+60167731189
 Core-TeQ Asia Sdn Bhd	31362	26659	72	54	0	10 Jalan Nusantara 1/9, Gelang Patah, 81550	
@@ -1598,7 +1598,7 @@ TNB Iskandar Malaysia	59500	52141	72	0	0	Iskandar Puteri
 Toyota Medini Haqim	60188	51220	61	50	0	Lot R3, Anjung Neighbourhood Centre Persiaran Ledang Height, 79250 Iskandar Puteri, Johor Darul Ta'zim iskandar puteri	+60128617180
 versenzo furniture	52150	38930	86	50	0	Taman perindustrian, 24, Jalan Mega 1/5, Iskandar Puteri, 81550	+60127510764
 小团圆砂锅菜Small Reunion Restaurant	62304	41855	11	50	0	71, Jalan Eko Botani 3/7, Iskandar Puteri, 79100	+60187639521
-老铁马 Old Bike Coffee	32250	25749	10	50	0	34 Jalan Nusaria 4/10, Gelang Patah, 81550	+60127999101
+老铁马 Old Bike Coffee	32250	25749	10	0	0	34 Jalan Nusaria 4/10, Gelang Patah, 81550	+60127999101
 Season Bakery Nusantara	36698	25744	68	48	0	Jln Nusaria 11/7, Iskandar Puteri, 81550	+6075090073
 Surau Al Madani - SMK Medini	60501	43057	36	37	0	Surau Al-Madani, SMK Medini, Persiaran Kampus Educity, Iskandar Puteri, 79200	+601115037188
 Pasar Mini Madeena	38565	1707	31	33	0	42A, Jln Laman Setia 2/20, Gelang Patah, 81500	+60187826540

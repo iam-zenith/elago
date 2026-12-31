@@ -214,7 +214,7 @@ Klinik Kesihatan Ibu dan Anak Tanjung Lobang	49788	10201	34	92	0	Miri, 98000
 Kpg Luak Bay, Miri Sarawak	52195	27124	64	92	0	jalan luak bay,miri, 98000	
 Luak Bay Food Court	55481	24878	44	92	0	Miri, 98000	+6085419444
 ML Hair Salon	62083	58230	224	92	1	32 Lorong 4, Miri, 98000	+601135616036
-Miri Airport	59961	51064	66	92	1	Jalan Airport, Miri, 98000	+6085615204
+Miri Airport	59961	51064	66	0	0	Jalan Airport, Miri, 98000	+6085615204
 Miri Bay Resort Condominium Holiday Home	47718	13107	80	92	1	Miri, 98000	+60168720809
 Pangkalan Udara Wilayah Sarawak JBPM	61286	41872	133	92	1	Pangkalan Udara Wilayah Sarawak JBPM, Miri, 98000	+6085611414
 Peach Garden Restaurant	61047	27473	11	92	0	Miri, 98000	
@@ -260,7 +260,7 @@ Real Steel 4X4 Expert Carwash	64705	51254	404	90	0	Lot 2621, Block 5, Miri, 9800
 Restaurant Aseanika Catering	64101	34653	44	90	0	Miri	+6085325010
 TelangSio Bar & Karaoke	64847	61361	249	90	1	Lot 11224, Ground Floor, Block 5, Lambir Land District, Taman Jelita Commercial Square., Miri, 98000	+60108777592
 Union Mini Mart.	51932	53990	31	90	0	Jalan Taman Delight Utama, Jalan Airport, Miri, 98000	+60168770466
-VMG	54357	1452	110	90	1	Lot 2091 marina phase1, Miri, 98000	+60138306689
+VMG	54357	1452	110	0	0	Lot 2091 marina phase1, Miri, 98000	+60138306689
 Warung Big Mama	56935	46541	28	90	0	Warung Big Mama Survey Lot 14534 (Sublot 32) of Parent Lot 205 Block 5 Lambir Land District, Miri, 98000	+60105996633
 督清企业批发销售香烛神料 - 拿督公专卖店	53856	25717	360	90	1	Lot 8519, Jalan Luak Bay, Miri, 98000	+60194892993
 33茶室 Thirty three cafe	60808	27004	244	89	1	Lot 3007, Ground Floor, BLK.1,LLD,\n98000 Miri, Sarawak	
@@ -270,7 +270,7 @@ Esplande Luak	42598	53283	22	89	1	Esplanade Beach, 4397 Lorong Aru 8, Miri, 9800
 Galeri & Muzium Kek Lapis Sarawak Siti Payung	57708	45275	8	89	1	2nd Floor, Lot 14570, Awalk Commercial Centre, Jalan Miri Airport, 98000, Miri, Sarawak\n	+60168702385
 Honda Miri Sales - Ryan Lee	58914	7987	61	0	0	Lot 1772, Block, 10, Jalan Cahaya MCLD, Miri, 98000	+60195214134
 J&Y Nail Salon & Academy	57565	2315	214	89	1	1st,Lot, Center Point, 1400, Jalan Kubu, Miri, 98000	+60106600201
-KST Bakery Ingredients	50158	3440	68	89	1	Lot 1908 Ground Floor, Marina Square Phase,2, Miri, 98000	+6085320501
+KST Bakery Ingredients	50158	3440	68	0	0	Lot 1908 Ground Floor, Marina Square Phase,2, Miri, 98000	+6085320501
 Lot 89 Salad Chicken Rice	56001	22248	2	89	1	2426-2427, Jln Dynasty, Miri, 98000	
 MB Miri Rasmi	50357	1594	6	89	0	Miri City Council, Jalan Bandaraya, Marina Bay, 98000	+6085433501
 Mak Restaurant	56263	47711	2	89	0	Miri	+6085638555
@@ -303,7 +303,7 @@ Homelite Eco Park Condominium	59011	39604	70	88	1	EcoPark Condo, Miri, 98000	+60
 Kai Nguong	61746	28782	406	88	0	Kai Nguong Nursery (Sarawak) Sdn Bhd KM-5 Jalan Miri- Bintulu, 98000	+60198199139
 Korea Heritage Restaurant	53754	1654	177	88	1	Lot 2092, Ground Floor, Marina Square, phase 1, 98000 Miri, Sarawak.\n	+60138864959
 Kornia's Recipe	54209	2257	44	88	0	Lot 2108, Grd floor, Phase 1, Marina Square, Miri, 98000	+60146812354
-Kpg Luak Bay, Miri Sarawak	51860	32108	64	88	0	jalan luak bay,miri, 98000	
+Kpg Luak Bay, Miri Sarawak	51860	32108	64	0	0	jalan luak bay,miri, 98000	
 Liteview Garden	48890	49900	80	88	1	9846 Jalan ARU, Miri, 98000	
 Maldives Bar	55011	275	5	88	0	Lot 2008 Ground Floor Marina Bay Phase 1 Miri, Sarawak, 98000	+60137698366
 NTMC	57048	12654	281	88	1	LOT 1013 KING'S COMMERCIAL CENTRE JALAN MIRI, Jalan Airport, 98000	+6085422833
@@ -319,9 +319,9 @@ Taman Pantai Luak	42462	59859	64	88	0	7340, Lrg Midin 2A/1, Miri, 98000
 The Original Auto Spray and Detailing	62892	54804	491	88	0	LOT1806, LORONG10, JALAN KUCHING, INDUSTRIAL ESTATE, Miri, 98000	+60109676833
 Topdog Factory Muay Thai & MMA	64381	31898	317	88	1	2574 Jalan Riam Willow, Miri, 98000	+601131911283
 Yong Lung Holdings Sdn Bhd	56495	12994	227	88	1	Lot 1126 & 1127, 1st & 2nd Floor, Riam Commercial Centre, Riam Road, 98000, Miri	+6085433399
-烤时代	59175	955	226	88	1	LOT 888  JLN PERMAISURI WATERFRONT COMMERCIAL CENTRE Miri, Sarawak, 98000	
+烤时代	59175	955	226	88	0	LOT 888  JLN PERMAISURI WATERFRONT COMMERCIAL CENTRE Miri, Sarawak, 98000	
 758 Residence	57771	15973	1	87	1	Lot 758, Jln Hilltop Selatan 1, Miri, 98000	+60165252553
-Aromatic SPA Centre	50909	3167	23	87	1	LOT 1897 GROUND FLOOR, MARINA SQUARE 2, MARINA PARK CITY, Miri, 98000	+6085326969
+Aromatic SPA Centre	50909	3167	23	0	0	LOT 1897 GROUND FLOOR, MARINA SQUARE 2, MARINA PARK CITY, Miri, 98000	+6085326969
 Ban Lung Medical Co.	55449	13499	360	87	0	Lot 213, Ground floor, Bangunan S.S Chia, Jln Jade 1, Miri, 98000	+60128189870
 Best Autoworks Miri	54886	544	61	87	1	Lot 3008, Ground floor , Jalan Sepuloh , Krokop, Miri, 98000	+601110955835
 Fu Yen Air Cond	60751	26645	150	87	0	Miri	+6085435125
@@ -376,7 +376,7 @@ Golden Dragon Auto International Miri	57970	11520	1004	85	1	Lot 1044, 1KM, Jalan
 Hertz	58721	44216	189	85	1	JALAN LAPANGAN TERBANG, MIRI, 98000	+6085614740
 J.C Autopartsmiri	64318	55779	150	85	1	1763 Lorong 15, Miri, 98000	+60138333139
 Kopi Hainan Jalan Airport Miri	58026	1759	147	85	1	Lot 14511 Airport Commercial Centre, Jalan Airport, 98000 Miri, Sarawak	+60122044163
-Maldives Bar	53606	6336	5	85	1	Lot 2008 Ground Floor Marina Bay Phase 1 Miri, Sarawak, 98000	+60143458366
+Maldives Bar	53606	6336	5	0	0	Lot 2008 Ground Floor Marina Bay Phase 1 Miri, Sarawak, 98000	+60143458366
 SeDidik Mutiara Lembah Hijau	62367	22314	106	85	1	Jln Lembah Hijau, Miri, 98000	+6085622801
 Sin Siang Siang Cafe	65015	53413	2	85	0	Miri, 98000	+60168542549
 Sistem Home Concept	56746	12453	86	85	0	King's Commercial Centre, Lot 997-1002, Jalan Miri-Bintulu, 98000	+6085436298
@@ -473,8 +473,8 @@ Snail Garden Cafe Miri	61406	60800	226	79	0	Lot 10599, Taman Jelita Taman Tunku,
 Stesen Tv3 Miri	55199	16872	384	79	1	Miri	
 Sunpizz Malaysia	58641	465	604	79	0	1338 Jalan Miri Bintulu, 98000	
 TCC Trading Miri	65393	38058	360	79	0	Lot 7265, Lambir Land District, Jalan Bintulu - Miri, 98000	+60168509391
-The Canteen 89	56018	22467	28	79	1	taman delight lot6540,jalan airport\n, Miri, 98000	+60128777998
-The Canteen 89	51882	53766	28	79	1	taman delight lot6540,jalan airport\n, Miri, 98000	+60128777998
+The Canteen 89	56018	22467	28	79	0	taman delight lot6540,jalan airport\n, Miri, 98000	+60128777998
+The Canteen 89	51882	53766	28	0	0	taman delight lot6540,jalan airport\n, Miri, 98000	+60128777998
 The Eden	46062	45451	278	79	1	346 Jalan Bakam, Miri, 98000	+60163461516
 Tint Shop	55188	303	135	79	0	lot 2005, marina square,1, Miri, 98000	+60168686362
 AEON Credit Miri	58538	481	355	78	1	Centre Point, Lot 1265 & 1266, Ground Floor, Jalan Melayu, Miri, 98000	+6082268383
@@ -486,7 +486,7 @@ Homestay Miri Sarawak	60563	61174	1	78	0	10658 Lorong Sentosa 1B, Miri, 98000
 Kin's Cafe	64784	61733	28	78	0	Unnamed Road, 98000, Miri	
 Klinik Kesihatan Long Seridan	65450	56279	34	78	0	Taman Tunku, Miri, 98000	
 MYY Seed Landscape and Nursery	48344	19925	430	78	0	https://goo.gl/maps/EJEBaCjzeAyQiY9h7, Miri, 98000	+601163230100
-Pasar Tamu Kedayan	56479	47657	252	78	0	Centrepoint, Miri, 98000	
+Pasar Tamu Kedayan	56479	47657	252	0	0	Centrepoint, Miri, 98000	
 Pet Life Store	64637	51232	273	78	1	Lot 2618, Industrial Estate, Lorong 3, Jln Kuching, Miri, 98000	+60176938898
 Public Mutual	58214	1759	178	78	1	Jalan Kubu Centrepoint, Miri	
 Smart Talent Miri	55085	25456	106	78	1	4886 Jalan Friendship 4, Miri, 98000	+60169033990
@@ -494,7 +494,7 @@ Tadika Bandar Peranginan	42702	56246	132	78	0	Miri	+6085410541
 Taman Awam, Miri	55050	18190	27	78	0	Jalan Miri- Bintulu, 98000	
 Taman Jelita	54716	791	64	78	0	Miri	
 The Loft at Bintang	57480	4650	1	78	0	Jalan Dato Abang Indeh, Miri, 98000	
-Zurich Insurance M Berhad	57554	2446	243	78	1	Lot 1402 Centre Point 11 Jalan Kubu, Miri, 98000	+6085423655
+Zurich Insurance M Berhad	57554	2446	243	0	0	Lot 1402 Centre Point 11 Jalan Kubu, Miri, 98000	+6085423655
 aBui Dim Sum 肥仔点心	54266	435	121	78	0	Lot 2049 Ground Floor, Marina Square, Miri, 98000	+60135655889
 7-Eleven	59227	708	31	77	0	7 eleven, centrepoint miri, jalan melayu, 98000	
 7-Eleven	54545	938	31	77	0	Marina Parkcity, Miri, 98000	
@@ -506,7 +506,7 @@ Ang Roasted Marina	54391	195	2	77	0	Lot 2043, Marina Square Phase 1, Miri, 98000
 Angel Animal Clinic	53910	15095	282	77	0	Lot 163, Jalan Tanjung, 98000, Miri, Sarawak	+6085325821
 Aplus Car Wash	61166	27935	404	77	0	Lot 3030 Ground Floor, Morsjaya Commercial Center, Miri, 98000	+60175259198
 BROTHERS FOOD COURT 和鳳美食坊	65501	27425	117	77	0	Lot 8856-8857, Miri, 98000	
-Balance Studio.	56581	21507	584	77	0	Lot 1994 1st Floor, Marina Phase 2, Miri, 98000	+60102199342
+Balance Studio.	56581	21507	584	0	0	Lot 1994 1st Floor, Marina Phase 2, Miri, 98000	+60102199342
 Big Pharmacy Luak Bay	55461	24192	181	77	0	Lot 9995-9997, Ground Floor, Block 1, Jalan Luak Bay, Lambir Land District, Miri, 98000	
 Borneo Fresh Pork (Luak)	55517	24748	425	77	0	Ground Floor, Survey Lot 8534 of Parent Lot 3913 Block 1 Lambir Land District, Jalan Riam, Miri, 98000	
 Borneo Island Kopitiam	64398	60481	16	77	0	Taman Tunku, Miri, 98000	
@@ -663,7 +663,7 @@ Taman Tungku Miri	61741	59749	64	73	0	Miri
 3a Auto World	63863	36396	61	72	1	Lot 4071, Block 1, Lambir Land District 98000 Miri Sarawak	+601118506688
 68 Kopitiam	55950	22475	28	72	1	Jln Dynasty 1, Miri, 98000	+60196586886
 Ai-Cha Taman Tunku	64232	54020	167	72	1	GROUND FLOOR, COMMERCIAL CENTRE, LOT 6791, Jln Kuching, Miri, 98000	+60102406282
-Arrivall Hall - Miri International Airport	60211	40577	66	72	0	Airport Road, Miri, 98000	
+Arrivall Hall - Miri International Airport	60211	40577	66	0	0	Airport Road, Miri, 98000	
 BEM Bahasa Iban Taman Tunku	62367	58588	90	72	1	Lot 6785, 2nd Floor, Liberty Properties Shoplots, Taman Tunku, Miri, 98000	+60138682047
 Baby Boss Self Service Bar	54112	1530	581	72	0	Miri, 98000	
 Beeboo Boutique	64739	53612	25	72	1	Shoplot, Lot 2346. Block 5. Lambir Land District, Miri, 98000	+60132799776
@@ -729,7 +729,7 @@ Beverly Music Cafe	64273	52869	28	69	0	Exit Jalan Airport, Miri, 98000	+60168732
 Double Dynasty Sdn. Bhd	61667	52360	4	69	0	No. 1784, Jalan Kuching, Miri, 98000	+6085613318
 Elcarim	59221	38232	662	69	0	Kampung, Lot 7697, Jalan Sze Chuan 1, Lor Riam Jaya 3, Miri, 98000	+60123625230
 Infinity Cut Hair Salon	64543	53794	111	69	0	LOT 2371, LOCKUP SHOP, Jln Kuching, Miri, 98000	+60172483866
-Kwong Wai Siew Association Miri	55136	278	307	69	0	Lot 320, Rice Mill Road, Miri, 98000	+6085419195
+Kwong Wai Siew Association Miri	55136	278	307	0	0	Lot 320, Rice Mill Road, Miri, 98000	+6085419195
 MR PORK Fresh Mart | Miri	60495	27010	13	69	0	LOT 2995,MOSJAYA, Miri, 98000	+60168742822
 Shun Long Motor	65135	53654	134	69	0	Sarawak, Miri, Taman Tunku, Lot 2326,jln kuching, shophouse邮政编码:, 98000	+60109821963
 SugarBun	65353	53467	32	69	0	Miri, 98000	+6082422000
@@ -777,7 +777,7 @@ RC Vegetables and Fruits Supplier	48486	63937	360	66	0	Lot 1412 , GROUND FLOOR, 
 Roman Catholic Cemetery 1	56421	11925	307	66	1	1338, Bintulu - Miri Hwy, 98000	
 Rumah Spa & Cafe	53932	1323	96	66	0	1st Floor, Lot 2057, Marina Square, Miri, 98000	+601116002119
 S.K. Kampung Luak	51568	32621	40	66	0	Kampung Luak, Miri, 98000	+6085434759
-Vanguard Family Clinic	65501	50543	6	66	0	1 Jalan Kuching, Miri, 98000	+60199175887
+Vanguard Family Clinic	65501	50543	6	0	0	1 Jalan Kuching, Miri, 98000	+60199175887
 alphafa Cat Hotel & Services	44350	55865	142	66	0	Lot 7722, Block 5, Lambir Land District, Jln Sim Kheng Hong, Miri, 98000	+60162468892
 BEM Bukit Jagus	63436	63046	145	65	0	L/S 40/05 JALAN BUKIT JAGUS OFF JALAN MIRI, KAMPUNG BUKIT JAGUS, 98000	+601118974959
 CY WRAP	63470	35728	274	65	0	Airport,Mega E-Mart Commercial Centre, Lot 8815, Ground Floor 1, Jalan Miri, Miri Airport, 98000	+60168771487
@@ -841,9 +841,9 @@ ZYVA Restaurant	55625	13220	60	62	0	taman bumiko  traffic  light police office, 
 BS Borneo	64464	34666	226	61	0	Survey LOT 8850, 8851 & 8852 Block 1, KM 6, Miri-Bintulu Road LLD, 98000	+60125060019
 Bayshore Park	47428	25916	6	61	0	Jln Pantai Luak, Miri, 98000	+6085434099
 Edo Fernando Academy of Xhiwa-ryu Karate Athletics	65393	10543	317	61	0	2037 Lorong Cahaya 3A, Miri, 98000	+60104089009
-Golden Hill Memorial Park & AM2 Agency, Miri	59613	57	27	61	0	Lot 1363 & 1364, Jalan Hokkien, Miri, 98000	+60168794039
+Golden Hill Memorial Park & AM2 Agency, Miri	59613	57	27	0	0	Lot 1363 & 1364, Jalan Hokkien, Miri, 98000	+60168794039
 Gorgeousity Beauty&Lash Studio	62901	59211	23	61	0	Lot 2436 (previous lot 981),Floor 1 ,Jln taman tunku, Miri, 98000	+60145914313
-Ha-Shi SUSHI Japanese Restaurant	61132	64424	164	61	0	Lot 750,Ground Floor, Jalan Merpati 98000,Miri Sarawak.	+60133439390
+Ha-Shi SUSHI Japanese Restaurant	61132	64424	164	0	0	Lot 750,Ground Floor, Jalan Merpati 98000,Miri Sarawak.	+60133439390
 Maybank	51410	8573	512	61	0	Park City Shopping Centre Bintulu, Jalan Tun Ahmad Zabidi, Commercial Square, Miri, 97008	+601300886688
 New Castle Seafood Restaurant	47240	52057	2	61	0	Lot 1440 jalan aru 1 & jalan aru tengah, off, Jalan Bakam, Miri, 98000	+6085411455
 Pasar Nelayan Luak	49092	34620	13	61	0	Jln Caladium, Miri, 98000	
@@ -868,7 +868,7 @@ CCK Fresh Mart (Taman Tunku Branch)	64221	53374	13	59	0	98000Miri,, Jln Kuching	
 D&D Health Centre	57161	22637	109	59	0	Grand Park 1, Miri, 98000	+60172098384
 Family Kopitiam	62327	59031	2	59	0	9 Lorong 2, Miri, 98000	+60125419714
 LAPIS by Be’Bulak	57674	45868	68	59	0	Lot 14557, Level 1, Airport Commercial Centre, Jalan Airport, Miri, 98000	+60168957763
-Mitsubishi Sarawak Miri - Loon	64836	37206	383	59	0	Lot 1590 ＆1591，Eastwood Industrial Area ，Jalan Miri By Pass ，98000，MiriSarawak\n	+601153450622
+Mitsubishi Sarawak Miri - Loon	64836	37206	383	0	0	Lot 1590 ＆1591，Eastwood Industrial Area ，Jalan Miri By Pass ，98000，MiriSarawak\n	+601153450622
 Pihak Berkuasa Penerbangan Awam Malaysia Cawangan Miri	57895	47461	133	59	0	Jalan Airport, Miri, 98000	+6085614273
 Rumah Salai DAYAK	64864	61495	147	59	0	Permy, Taman Tunku & Taman Jelita., Miri, 98000	+60197286725
 SMK Lopeng Tengah Miri	61872	20415	50	59	0	Jalan Riam, Miri, 98000	
@@ -922,7 +922,7 @@ Gree aircond miri	61775	7965	5	55	0	lot 817,Jln Hillstone 3a/2,Hillstone Garden,
 Home Safe Malaysia Smart Safety Box & Smart Lock	57315	46894	86	55	0	Lot 4083 Block 6 Kuala\nBaram Land District, Miri, 98000	+60198586781
 Kuching Kolok Mee Cafe	64514	53320	2	55	0	Lot 968, S/Lot 2423 Ground Floor Taman Tunku Shoplot, Miri, 98000	+60192410889
 MIRIfm Talidio Kenyah	57088	7713	133	55	0	Jabatan Penyiaran Malaysia, RTM Miri, Jln Temenggung Datuk Oyong Lawai Jau	+6085423634
-NC AquaFarm	65353	27309	481	55	0	888 Jalan Riam, Miri, 98000	+60109286428
+NC AquaFarm	65353	27309	481	0	0	888 Jalan Riam, Miri, 98000	+60109286428
 NKF Bike & Kid's Store Miri	57355	32959	91	55	0	Address:Lot 3047, Morsjaya Commercial Centre,98000,Miri, Sarawak	+601118588788
 Stokis Zurietha MIRI	65450	56279	385	55	0	5449 Lorong Serian 3, Miri, 98000	+601125001522
 The Angus Restaurant	47189	13656	2	55	0	Block B, Jalan Tanjung Lobang, Miri, 98000	+60168878081
@@ -933,7 +933,7 @@ Burger Lah Cafe	57525	2408	203	54	0	Lot 1401,Jalan Kubu, Miri, 98000	+6016874096
 Canaan Cafe Wan	58723	1137	28	54	0	S/Lot 1252(22), Ground Floor, Centre Point, Jalan Melayu, Miri, 98000	+60138302632
 Dream Auto Boutiques & Accessories	62520	57804	87	54	0	31 Lorong 5, Miri, 98000	+60103039994
 King's Archery Sport Centre	59659	27763	42	54	0	Merdeka Mall, 4.05, 4th Floor, Jalan Miri-bintulu, 98000	+6085419500
-NKF Bike & Kid's Store Miri	60876	26832	91	54	0	Address:Lot 3047, Morsjaya Commercial Centre,98000,Miri, Sarawak	+601118588788
+NKF Bike & Kid's Store Miri	60876	26832	91	0	0	Address:Lot 3047, Morsjaya Commercial Centre,98000,Miri, Sarawak	+601118588788
 Nasi Lemak Nyaman	51302	30664	74	54	0	Jalan Kampung Luak 2, Miri, 98000	+60138801877
 Occupational Therapy & Paediatric Rehabilitation	58749	41576	466	54	0	Jalan Sze Chuan 2, Miri, 98000	+601129218398
 Orang Lamak Uu 1987	63937	53639	203	54	0	Lot 2894 Jalan Kuching Taman Tunku., Miri	+60198561502

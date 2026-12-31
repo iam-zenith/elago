@@ -5,7 +5,7 @@ Bimmers Autohaus	10558	2399	150	99	1	Bimmers Autohaus - Sungai Petani Selatan Lo
 Caltex Taman Sejati Indah	17732	1089	41	99	0	1 Jalan Permatang Gedung, Sungai Pasir, 08000	+6044311696
 Emerald Puteri Hotel	18224	1744	1	99	0	50, Jalan Permatang Gedong, Sungai Pasir, 08000	+6044315555
 Garden Land	17846	11534	10	99	1	251, Jalan kempas 1, Sungai Pasir, 08000	+60174752871
-Johan Best Sdn Bhd	10063	5251	150	99	1	161 Lorong Cendana 1, Sungai Pasir, 08000	+6044316233
+Johan Best Sdn Bhd	10063	5251	150	99	0	161 Lorong Cendana 1, Sungai Pasir, 08000	+6044316233
 KFC	9010	171	32	99	1	No A23, A26, Giant Hypermarket, Jalan Bakar Arang, Sungai Pasir, 08000	+6044314625
 KFC TAMAN SEJATI INDAH	18136	1344	32	99	1	Taman Sejati Grd & 1st Floor, Lot No. C 119, Lorong 10, Taman Sejati Indah, Sg Petani 08000 Kedah	
 Klinik Al-Biruni	17658	2777	34	99	1	No. 28 (Ground Floor, Jalan Permatang Gedung, Sungai Pasir, 08000	+60175458161
@@ -60,7 +60,7 @@ Genius Aulad	48690	7624	287	97	1	162, Jln Perdana 9/11, Sungai Pasir, 08000	+601
 Good Vibes Fitness Studio	9079	17415	49	97	1	No 10A, Tingkat, 1, Jln Padang Temusu, Pinang Tunggal, 08000	+60124121644
 Hawa Lavender Clinic	21361	24425	188	97	1	7, Jln Seraya Emas, Pinang Tunggal, 08000	+601156467153
 Hock Chuan Hwa Trading	18392	1370	181	97	1	Jalan Indah 2, Sungai Pasir, 08000	+60194104927
-Johan Best Sdn Bhd	30782	4364	150	97	1	161 Lorong Cendana 1, Sungai Pasir, 08000	+6044316233
+Johan Best Sdn Bhd	30782	4364	150	0	0	161 Lorong Cendana 1, Sungai Pasir, 08000	+6044316233
 Klinik Haiwan Sejati	17595	6274	282	97	1	A26, Jalan Penaga 1, Sungai Pasir, 08000	+60194402468
 Proton Apeg Solution Sg Petani (Sales)	19046	1093	189	0	0	C25&C26, Lorong 8, Sungai Petani, 08000	+6044311924
 Restoran Nasi Kandar Darul Aman	41420	4381	2	97	1	Perdana, 1-G, Jln Pusat Perniagaan, Sungai Pasir, 08000	+60122204056
@@ -121,12 +121,12 @@ Klinik Dr Arifah	8982	17962	159	94	1	No.19 Taman Temusu Jalan, Sungai Pasir, 080
 Klinik Pergigian Sophea	18511	1833	35	94	1	C-73 Tingkat Bawah, Lorong 9, Taman Sejati Indah, 08000 Sungai Petani, Kedah.	+60176677804
 Klinik Wira	19256	1637	159	94	1	113-103, Lorong 12, Sungai Pasir, 08000	+6044314262
 Ling Seang Trd	9693	178	53	94	1	PS1 Kiost Vivo (Depan EntranceTF) TF Value Mart Jalan Bakar Arang Sungai Petani Kedah, Sungai Pasir, 08000	+60195140188
-Maktok Ikan Bakar SP	17937	4609	2	94	1	51 Jalan Sejati, Sungai Petani, 08000	+60194410950
+Maktok Ikan Bakar SP	17937	4609	2	0	0	51 Jalan Sejati, Sungai Petani, 08000	+60194410950
 Poliklinik Dr Akram	18489	8529	159	94	0	POLIKLINIK DR AKRAM 24 JAM, 11, JLN 1, Sungai Pasir, 08000	+60195400738
 Port Nasik Lemak	19649	2299	2	94	1	C-188, Lorong 12, Sungai Pasir, 08000	+60135968476
 Pusat Jagaan G	56302	5142	314	94	1	308, Jalan Bandar Puteri Jaya 3a/3a, Sungai Petani, 08000	+60194212400
 Restoran Kari Bawal Sembilang	8197	20253	16	94	0	236 F, Pinang Tunggal, 08000	+60125850677
-Restoran Tea Garden 茶园饮食中心	18142	963	44	94	1	27 Lorong 8, Sungai Pasir, 08000	+60174176162
+Restoran Tea Garden 茶园饮食中心	18142	963	44	94	0	27 Lorong 8, Sungai Pasir, 08000	+60174176162
 SK Bertam Perdana	6841	63927	50	94	0	Kepala Batas, 13200	+6045741644
 Sekolah Jenis Kebangsaan Kalaimagal	12316	8069	50	94	0	Jalan Lencong Timur, Kampung Rendang Padang Temusu, Sungai Pasir, 08000	+6044310910
 Sjkc Lin Khay Sri Astana	43656	17307	40	94	1	Pinang Tunggal	
@@ -180,7 +180,7 @@ Teratak Anjung Puteri Sungai Petani	58777	6546	1	92	1	No 343, Jalan BPJ 3A/5, Ba
 Venis Car Bodykit	23437	732	150	92	1	Lot 21896, Jalan perusahaan, Sungai Pasir, 08000	+60124200789
 Yayasan Abu Bakar	7037	24272	30	92	1	Lot 1702, Kampung Pokok Asam, Jalan Pinang Tunggal, 08600 Tikam Batu, Sungai Petani, Kedah.	+6044380080
 小学补习安亲班 - Astana	44014	10791	433	92	1	1526A Lorong Astana 51/5, Pinang Tunggal, 08000	+60174631833
-檀香(公主城分园)托儿所,安亲班	29445	1852	106	92	1	No. 821, Jalan BPJ 3/16, Bandar Puteri Jaya, Kedah, 08000 Sungai Petani	+601110388945
+檀香(公主城分园)托儿所,安亲班	29445	1852	106	0	0	No. 821, Jalan BPJ 3/16, Bandar Puteri Jaya, Kedah, 08000 Sungai Petani	+601110388945
 Bandi Special Char Kuey Teow Daun Pisang	10758	8127	2	91	1	Lot 1, Jalan Lencong Timur, Sungai Pasir, 08000	+60103561831
 Gerai Pak Su & Mak Su	17954	3591	2	91	1	Taman Sejati, Sungai Pasir, 08000	
 Kampung Baru, Tasek Gelugor	44942	63853	64	91	0	Tasek Gelugor	
@@ -351,8 +351,8 @@ WKS Auto Air Cond	8925	15919	150	83	1	5, Jalan Kristal 1, Sungai Pasir, 08000	+6
 Wonder Garden Baby House	55210	2223	386	83	1	115, Jalan BPJ 1/1, Sungai Petani, 08000	+60124980019
 Arab Kitchen Sungai Petani	10103	5631	95	82	1	Padang Temusu, Sungai Petani, 08000	+60149004100
 Bandar Puteri Jaya Sungai Petani	50904	5884	64	82	0	Sungai Petani	
-CW Best Auto Car Accessories And Tinted Shop	63192	9244	105	82	1	CW BEST AUTO@ BPJ\nTKT BAWAH 116, JALAN BPJ 1 /1, BANDAR PUTERI JAYA, 08000 SUNGAI PETANI, KEDAH.	+60124325167
-CW Best Auto Car Accessories And Tinted Shop	61388	11386	105	82	1	CW BEST AUTO@ BPJ\nTKT BAWAH 116, JALAN BPJ 1 /1, BANDAR PUTERI JAYA, 08000 SUNGAI PETANI, KEDAH.	+60124325167
+CW Best Auto Car Accessories And Tinted Shop	63192	9244	105	82	0	CW BEST AUTO@ BPJ\nTKT BAWAH 116, JALAN BPJ 1 /1, BANDAR PUTERI JAYA, 08000 SUNGAI PETANI, KEDAH.	+60124325167
+CW Best Auto Car Accessories And Tinted Shop	61388	11386	105	0	0	CW BEST AUTO@ BPJ\nTKT BAWAH 116, JALAN BPJ 1 /1, BANDAR PUTERI JAYA, 08000 SUNGAI PETANI, KEDAH.	+60124325167
 CY PT Car Accessories	9688	10632	135	82	1	7, Jalan Meranti 1, Sungai Pasir, 08000	+60174916473
 Caltex Malaysia	64927	62720	124	82	0	Lot 480, Depan Sekolah Rendah Kebangsaan Guar Lobak, Padang Serai	+6044852193
 Gerai Depan Shell - Nasi Tomato, Pek Nga, Roti Jala, Roti Canai	17880	6499	121	82	0	Sungai Pasir	
@@ -394,7 +394,7 @@ Soncin Automobile Sdn Bhd	9330	12100	61	80	0	Lot 37 Bt 40 Padang Temusu, Sungai 
 Tadika Fitrah An-Nahdan	45243	5733	106	80	1	364, Lengkok Perdana 8/4, Sungai Pasir, 08000	+60175923355
 Taman Kristal	7196	14627	64	80	0	Jalan Kristal 5/1, Sungai Pasir, 08000	
 Taman Merbau, Tikam Batu	1968	24728	64	80	0	32 Jalan Merbau 2, Pekula, 08000	
-Taman Semarak, Sungai Petani, Kedah Darul Aman.	756	454	64	80	0	Taman semarak, Sungai Pasir, 08000	+60174774787
+Taman Semarak, Sungai Petani, Kedah Darul Aman.	756	454	64	0	0	Taman semarak, Sungai Pasir, 08000	+60174774787
 薪鸿运饮食中心	33251	513	10	80	1	1 Lorong Teja 1, Sungai Pasir, 08000	+60195594975
 Bandar Seri Astana Fasa E,Sg Petani	62009	18683	64	79	0	Sungai Petani	
 Butik Pengantin Anuar Taman Sejati Sungai Petani	17584	5380	302	79	1	2 Jalan Penaga 1, Sungai Pasir, 08000	+60125223736
@@ -417,7 +417,7 @@ Ali Roti Canai Kari Kambing	9773	11703	2	78	1	No 4 gerai hadapan taman desa mera
 Bandar Puteri Jaya, Sungai Petani	46341	5909	64	78	0	Sungai Petani	
 Barbara Barbershop	17606	6078	111	78	1	A21, Jalan Penaga 1, Sungai Pasir, 08000	+601126546702
 Dinamik Fhin Jaya Sdn Bhd	30947	8028	6	78	0	Lot 19818 Susur Lencongan Timur Kanan, Sungai Pasir, 08000	+60104042010
-Gedung Biskut & Kerepek Sungai Petani	15695	23999	110	78	1	4 Lorong 4, Sungai Petani, 08000	+60126616775
+Gedung Biskut & Kerepek Sungai Petani	15695	23999	110	0	0	4 Lorong 4, Sungai Petani, 08000	+60126616775
 Kampung Terat Batu	59801	50844	64	78	0		
 Kg Matang Gedong	21350	8077	64	78	0	Sungai Pasir	
 Nanostix Sg Petani	33689	101	286	78	0	369 Lorong Angsana 1, Sungai Pasir, 08000	+60132615071
@@ -428,7 +428,7 @@ SP Berkat Agro Sdn Bhd	22431	17895	131	78	0	SP BERKAT AGRO SDN BHD (1318141-V) L
 Sungai pasir	10268	14338	64	78	0	Sungai Pasir, 08000	
 Surau An-Nur Taman Seraya	24041	24764	36	78	1	Pinang Tunggal, 08000	
 Surau Ibnu Sina	59062	9223	36	78	1	Bandar Puteri Jaya, Sungai Petani	
-Taman Sri Astana	48480	9636	243	78	0	Taman Sri Astana, Pinang Tunggal, 08000	
+Taman Sri Astana	48480	9636	243	0	0	Taman Sri Astana, Pinang Tunggal, 08000	
 Taman Sri Gedong	18494	8416	64	78	0	Sungai Pasir	
 Taman cendana	32329	6653	281	78	1	C48, Susun Kanan Cendana 1, Sungai Pasir, 08000	
 Taman cendana	31288	4899	281	78	1	A27, Lorong Cendana 1, Sungai Pasir, 08000	
@@ -554,7 +554,7 @@ Aman Setia Group	18107	2588	77	74	1	3 Jalan Permatang Gedung, Sungai Pasir, 0800
 BPJ Afiza Bakery	55324	1846	68	74	1	108, Tingkat Bawah, Jalan BPJ 1/1, Sungai Petani, 08000	+60197005666
 Bhai Rasta Corner	53783	4303	2	74	1	B40, LAMAN NIAGA, Sungai Petani, 08000	+60175012896
 Continental Bright Star Auto Service	54977	2754	104	74	1	TINGKAT 1,NO:123C,JALAN BPJ 1, 1, SEKSYEN 1, Sungai Petani, 08000	+60165578297
-D'pinggiran Cottage - Homestay Pinggiran Bertam, Kepala Batas	18113	51931	70	74	1	1 Lorong Pinggiran Bertam 4, Kepala Batas, 13200	+601155055178
+D'pinggiran Cottage - Homestay Pinggiran Bertam, Kepala Batas	18113	51931	70	74	0	1 Lorong Pinggiran Bertam 4, Kepala Batas, 13200	+601155055178
 Hulubalang Corner	13169	57659	203	74	0	3 Lorong Dahlia 3, Kepala Batas, 13200	
 Intercity Technology	55438	1729	53	74	1	103G, Jalan Bandar Puteri Jaya 1/1, Sungai Petani, 08000	+60165536550
 Isuzu Sungai Petani 3S Centre	10228	6030	61	74	1	Lot 92994, Mukim, Sungai Pasir, 08000	+60194356018
@@ -623,7 +623,7 @@ MIQ Residence	19188	1702	80	71	1	107 Jalan Indah 2, Sungai Pasir, 08000	+6012484
 Mitek Steel(M)SDN BHD	25093	1520	71	71	0	40 Jalan Sutera Idaman 6/4, Sungai Petani, 08000	+60128318123
 Nasi Arab Jalanan	18039	1103	2	71	0	Tepi Jalan Berhadapan Caltex Taman Sejati, Sungai Pasir, 08000	
 Sufa Sdn Bhd	31868	5355	72	71	0	Perindustrian cendana 2, Sungai Pasir	
-Taman Sejati Indah, Sungai Petani	24575	4239	64	71	0	AS Music, Taman Sejati Indah, Sungai Petani, Kedah, Sungai Pasir, 08000	+60163262199
+Taman Sejati Indah, Sungai Petani	24575	4239	64	0	0	AS Music, Taman Sejati Indah, Sungai Petani, Kedah, Sungai Pasir, 08000	+60163262199
 Taman Sri Gedung	18915	9960	64	71	0	Sungai Pasir	+60174664288
 kg pokok asam,Pinang Tunggal	8954	27853	64	71	0	Pinang Tunggal	
 taman sri astana,sg petani	41489	11879	64	71	0	Pinang Tunggal	
@@ -654,7 +654,7 @@ Betterware Plastic Houseware Malaysia	41733	61341	632	69	0	No. 2675, MK 12, Jala
 D'Angan Homestay	16446	27516	1	69	0	Lot 226, Plot 4, Pinang Tunggal, 08000	+60196234084
 JT ELITE Enterprise	8413	19976	61	69	0	PT 96442 Padang Temusu, \n08000 Sungai Petani, \nKedah, Pinang Tunggal	+60107903998
 Modern Nature	26993	49407	101	69	0	Lot No.894, Mukim 3, Pinang Tunggal, Kepala Batas,, Pulau Pinang, Seberang Perai, 13200	+60132030696
-Red Camel Transit Bertam - Islamic Multi Intelligence	6457	62521	50	69	0	17 Jalan Bertam, Kepala Batas, 13200	+60126185277
+Red Camel Transit Bertam - Islamic Multi Intelligence	6457	62521	50	0	0	17 Jalan Bertam, Kepala Batas, 13200	+60126185277
 Restoran Xin Yuan	19075	1376	44	69	0	C-46, Jalan Indah 2, Sungai Pasir, 08000	+60103665909
 Subur Teknologi (M) Sdn Bhd	17556	9782	262	69	0	443 Lorong Kempas 1/1, Pinang Tunggal, 08000	+601132933451
 Taska Arrazzaq	13812	7806	278	69	0	91A, Jalan Palma 1, Sungai Pasir, 08000	+60135098587
@@ -662,7 +662,7 @@ Atta Nasi Kandaq	18875	4544	147	68	0	D, 106, Lrg 15, Sungai Pasir, 08000	+601832
 Bengkel Roti dan Kek	52355	8646	68	68	0	912 Jalan Bdr Puteri Jaya 2/21, Sungai Petani, 08000	+601162498419
 Bondey Pisang Goreng Ranggup	19962	17757	2	68	0	1838, Lorong Kempas 7/5, Pinang Tunggal, 08000	+601115042020
 Cuci Kusyen Kereta Kepala Batas	4869	61093	45	68	0	96 Jalan Panglima 1, Kepala Batas, 13200	+60164494462
-DMC aiskrim goreng	8885	18213	152	68	0	No 28, Taman Temusu, Padang Temusu, Sungai Pasir, 08000	+601139485782
+DMC aiskrim goreng	8885	18213	152	0	0	No 28, Taman Temusu, Padang Temusu, Sungai Pasir, 08000	+601139485782
 Georgetown Pharmacy	18084	2291	181	68	0	No. C63, Ground floor, Jalan Permatang Gedong, Sungai Pasir, 08000	+60179934908
 Kampung Lembah Raja	43394	50276	64	68	0	Tasek Gelugor, 13200	
 Kebun and Kolam Mandi Azmaia	56427	53062	101	68	0	NO 40A Setor Benih Pokok ,Kg Ekor Kucing, Kampung Sentosa, 09400	+60102905180
@@ -673,7 +673,7 @@ Smart Caliph Kids Centre	55750	8918	106	68	0	295, Jalan Bandar Puteri Jaya 3/5, 
 Station 99 - Pasta Manja	5944	61566	32	68	0	3 Lorong Panglima 22, Kepala Batas, 13200	+60124274548
 Surau Bertam Eco Residence	6474	61274	98	68	0	7 Lorong Bentara 5, Kepala Batas, 13200	+60174705074
 Tadika and Transit Graduan Junior	7998	62468	106	68	0	2, Lorong Shahbandar 10, Kepala Batas, 13200	+60185766763
-Aiisar Frozen Cafe	28995	64107	31	67	0	GM-08, Pasar Awam Kepala Batas, Permatang Manggis, 13100	+60125962461
+Aiisar Frozen Cafe	28995	64107	31	0	0	GM-08, Pasar Awam Kepala Batas, Permatang Manggis, 13100	+60125962461
 BPJ Aquatic & Pet Shop	55216	1272	273	67	0	152, 1/2, Jalan Bandar Puteri Jaya 1/2, Sungai Petani, 08000	+60123502293
 Dessert kek bahulu Mami Diela	18420	985	68	67	0	GROUND FLR, C11, Lorong 8, Sungai Pasir, 08000	+60194004069
 Focus Education Sg. Petani	17709	2046	554	67	0	12 Jalan Permatang Gedung, Sungai Pasir, 08000	+6044313880
@@ -688,7 +688,7 @@ On Stage Academy	17282	2978	443	67	0	334, Lorong 7, Sungai Pasir, 08000	+6016467
 Pasar Ikan Sri Astana	42502	19165	62	67	0	Sg Petani, Pinang Tunggal	
 Pusat Memandu Pandu Cekal	34495	7824	296	67	0	Lot 986, 1064 & 1141, Serokam, Mukim, Sungai Pasir, 08000	+6044253800
 Qing Car Service & Tyres	28933	663	150	67	0	61 Lorong Teja 1, Sungai Pasir, 08000	+60164148286
-Qing Car Service & Tyres	33894	1074	150	67	0	61 Lorong Teja 1, Sungai Pasir, 08000	+60164148286
+Qing Car Service & Tyres	33894	1074	150	0	0	61 Lorong Teja 1, Sungai Pasir, 08000	+60164148286
 Sungai Petani Than Hsiang Jing Yuan (双溪大年檀香净苑)	56394	5553	257	67	0	Jalan BPJ 3/15 Bandar Puteri Jaya, Sungai Petani, 08000	+6044221184
 Surau Al-Ikhwan BSA	40578	18009	36	67	0	Sungai Petani	
 Surau Salman Al Farisi	53396	2787	36	67	0	Sungai Petani, 08000	
@@ -819,7 +819,7 @@ Aqiqah Qurban - UkhuwahFillah	6206	60884	72	57	0	3 Lorong Panglima 18, Kepala Ba
 Beets Vege Cafe	34554	1066	184	57	0	Lorong Teja 10, Sungai Pasir, 08000	+60125330526
 Homestay Al-Raudhah	7668	62959	69	57	0	67 Lorong Shahbandar 1, Kepala Batas, 13200	+60135814998
 Homestay Pinang Tunggal	14774	31872	70	57	0	F53 D , Kampung Permatang Berangan, Sungai Petani, 08000	+60194522274
-Jom Pi Labuh Banting	47843	65431	42	57	0	7705 Jeti Nelayan Labuh Banting, Tasek Gelugor, 13310	+60107646070
+Jom Pi Labuh Banting	47843	65431	42	0	0	7705 Jeti Nelayan Labuh Banting, Tasek Gelugor, 13310	+60107646070
 Kafa Surau As-Syakirin	65228	60371	102	57	0	Taman Mahsuri, Padang Serai	
 Kias Auto	25384	9979	150	57	0	2/1, No25A, Jalan Cendana, Taman, Jalan Seri Cendana, Sungai Pasir, 08000	+60177252576
 Masjid Asy-Syahidin	57946	49883	36	0	0		
@@ -836,7 +836,7 @@ Homestay Tmn Permai 276	14267	14376	1	56	0	276, lorong 9c, taman permai. Pdg tem
 Pegasus Space Creative Interior Design	18670	1568	187	56	0	1 Jalan Jati 1, Sungai Petani, 08000	+60134778155
 Rezky Perabot Terpakai	8885	16087	86	56	0	10, Jalan Kristal 1, Sungai Pasir, 08000	+601137131512
 Rotary Club of Bandar Sungai Petani	20951	981	146	56	0	Park Avenue Hotel, E-1, Jalan Indah 2, Sungai Pasir, 08000	+601156201677
-SSFC Fried Chicken	13601	52514	152	56	0	Jalan Paya Keladi, Kepala Batas, 13200	+601127386551
+SSFC Fried Chicken	13601	52514	152	0	0	Jalan Paya Keladi, Kepala Batas, 13200	+601127386551
 Terminal Bas Sungai Petani	10297	5822	4	0	0	Sungai Pasir	
 Balai Polis Komuniti Taman Sejati Indah	18125	2670	48	55	0	48, Jalan Permatang Gedong, Sungai Pasir, 08000	+6044310570
 BengkelRoti-CikguIzah	58521	10576	68	55	0	835 Lorong Harmoni 1, Pinang Tunggal, 08000	+60194454098
@@ -897,7 +897,7 @@ Sivasakthi Temple	18010	8532	264	0	0	Sg Petani, Sungai Pasir
 Tas Tech	32887	4634	53	52	0	16 Susun Kanan Cendana 1, Sungai Pasir, 08000	+601176001901
 Teatics 番茶	17618	2936	242	52	0	30 Jalan Permatang Gedung, Sungai Pasir, 08000	+60124310803
 吉打双溪大年富贵山庄 【富贵集团 Nirvana Asia】服务总监 Amanda Goh	31015	13424	483	52	0	Lot 683，Kampung Serukam，Mukim Pinang Tunggal, Sungai Pasir, 08000	+601130502570
-吉打双溪大年富贵山庄 【富贵集团 Nirvana Asia】服务总监 Amanda Goh	33735	12387	483	52	0	Lot 683，Kampung Serukam，Mukim Pinang Tunggal, Sungai Pasir, 08000	+601130502570
+吉打双溪大年富贵山庄 【富贵集团 Nirvana Asia】服务总监 Amanda Goh	33735	12387	483	0	0	Lot 683，Kampung Serukam，Mukim Pinang Tunggal, Sungai Pasir, 08000	+601130502570
 富贵集团北马区	34759	11900	483	52	0	Lot.683,Kampung Serukam,Mukim Pinang Tunggal, Sungai Petani, 08000	+601123282238
 Akademi Al Quran Tasneem	54800	2259	287	51	0	130, Jalan Bandar Puteri Jaya 1/2, Sungai Petani, 08000	+60133738141
 Albas Food Industries	1308	3645	124	51	0	7A, 851, Jalan Semarak 1, Sungai Pasir, 08000	+601111236731

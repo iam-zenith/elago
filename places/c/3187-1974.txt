@@ -234,7 +234,7 @@ Bilik Mesyuarat Utama Jabatan Kebajikan Masyarakat Negeri Perlis	62873	38880	133
 BlackBall Kangar	62657	40712	229	90	1	36, Jalan Jubli Perak, Utan Aji, 01000	+60173101003
 Bukit Kaya Cookies	63784	42035	68	90	1	16, Lrg Helang, Utan Aji, 01000	+60135856910
 Chok Dee Mookata	62850	40475	2	90	1	No60, Jalan Jublee Perak,01000, 01000, Utan Aji	+60125655492
-Faculty of Civil Engineering & Technology	57912	40640	56	90	1	Faculty of Civil Engineering & Technology, Universiti Malaysia Perlis, Jejawi, 02600	+6049414123
+Faculty of Civil Engineering & Technology	57912	40640	56	90	0	Faculty of Civil Engineering & Technology, Universiti Malaysia Perlis, Jejawi, 02600	+6049414123
 Geprek Pedas Berapi	62094	33140	152	90	1	Km 1, Jln Abi Tok Hashim, Kangar, 01000	+60184085373
 I Care Tyre	57064	56358	104	90	1	1 & 3, Jalan Satu, Seriab, 01000	+6049764606
 Kolej Kediaman Tun Ghafar Baba UniMAP	19638	59582	287	90	1	Jalan Bukit Kubu, Kuala Perlis, 02000	
@@ -272,8 +272,8 @@ Tadika Cerdas Minda Bestari	62828	34111	106	89	1	1, Jalan Bentara Tiga, Kechor, 
 Taman Bintong Aman	52224	32391	64	89	0	Jalan Kurong Batang, Wang Bintong, 01000	
 Taman Jaya Diri	58384	44371	243	89	1	Jalan Kangar - Alor Setar, 01000	
 Taman Seberang Jaya, Kuala Perlis	21140	57287	64	89	0	4 Jalan Seberang Jaya 6, Kuala Perlis, 02000	
-The White Houze	51387	30429	0	89	1	Jalan Teluk Jambu - Wang Ulu, Wang Bintong, 01000	+601120500477
-The White Houze	45835	28019	0	89	1	Jalan Teluk Jambu - Wang Ulu, Wang Bintong, 01000	+601120500477
+The White Houze	51387	30429	0	89	0	Jalan Teluk Jambu - Wang Ulu, Wang Bintong, 01000	+601120500477
+The White Houze	45835	28019	0	0	0	Jalan Teluk Jambu - Wang Ulu, Wang Bintong, 01000	+601120500477
 Tok Mek Budget Station	53594	37003	2	89	1	77a, Jalan Raja Syed Saffi, Wang Bintong, 01000	+60194144599
 Unit X-ray	62105	36188	188	89	1	Jalan Dato Wan Ahmad, Kangar	
 Blackwood Coffee & Chocolate	63607	39577	10	88	1	Hadapan Majlis Perbandaran, Kangar, 01000	+60105677579
@@ -325,8 +325,8 @@ Cuckoo Perlis	63118	36434	45	86	0	9.6M . Cuckoo Perlis Agent, Kangar, 02000	+601
 Fitness At Ku	63897	41169	49	86	1	1st & 2nd Floor,Dewan Tokong Sayur(Opp.Maybank),Jalan Bukit Lagi, Kangar, 01000	+6049760557
 Jabatan Bedah Mulut & Maksilofasial (Htf)	62401	36474	35	86	1	Kangar, 01000	+6049763333
 Jabatan Pendidikan Negeri Perlis	64432	37202	287	86	1	Jalan Tun Abdul Razak, Kangar, 01000	+6049737777
-Kedai Afiyat Kangar	53544	36936	395	86	1	No. 1a, jalan raja syed saffi, Wang Bintong, 01000	+60195424990
-Kedai Afiyat Kangar	45965	36789	395	86	1	No. 1a, jalan raja syed saffi, Wang Bintong, 01000	+60195424990
+Kedai Afiyat Kangar	53544	36936	395	86	0	No. 1a, jalan raja syed saffi, Wang Bintong, 01000	+60195424990
+Kedai Afiyat Kangar	45965	36789	395	0	0	No. 1a, jalan raja syed saffi, Wang Bintong, 01000	+60195424990
 Kg Wang Besar, Kangar, Perlis	36420	35760	64	86	0	Perlis	
 Kolej Kediaman Tun Fatimah UniMAP	43781	34977	80	86	1	Wang Ulu, Wang Bintong, 01000	
 Kompleks PAS Perlis	65171	30429	287	86	1	Jalan Sekolah Derma, Kechor, 01000	+6047710001
@@ -340,7 +340,7 @@ RedOne Kangar	64250	40525	156	86	1	Kangar, 01000	+601156779377
 Restoran Abang Janggut	56314	55032	2	86	1	Seriab, 01000	+6044227899
 SK Seberang Ramai	17936	59276	50	86	1	SK Seberang Ramai, Jalan Kampung Wai, Kuala Perlis, 02000	+6049853110
 Sharkz Stickers, Car Tint & Accessories	42877	49330	87	86	1	Lot 1555, Jalan Dato Ali Ahmad, Kangar, 01000	+60195055039
-Smart World Management	24957	62631	307	86	1	No 14, Taman Semarak II, Jalan Bukit Kubu, Kuala Perlis, 02000	+60134777400
+Smart World Management	24957	62631	307	0	0	No 14, Taman Semarak II, Jalan Bukit Kubu, Kuala Perlis, 02000	+60134777400
 Stesen Bas Ekspres Kangar	63397	41128	388	86	1	Jalan Bukit Lagi, Kangar, 01000	
 Taman Bunga Raya	55614	33583	64	86	0	4, Jln Bunga Raya 3, Wang Bintong, 01000	+60124606777
 iCOM Mobile Solutions	62145	40017	53	86	1	200 A & B, Jalan Jubli Perak, Kangar, 01000	+60122277333
@@ -352,8 +352,8 @@ CCU Hospital Tuanku Fauziah	62270	35944	275	85	1	Kangar
 Cawangan Trafik Ibu Pejabat Polis Daerah Kangar	64262	39124	48	85	0	Kangar, 01000	
 Digi Store Express Kangar	64347	40358	156	85	1	No24, Jalan Seruling, Kangar, 01000	+60164165930
 Doddy Auto Service Sdn. Bhd.	56763	57467	150	85	1	20, Jalan Pertiwi, Seriab, 01000	+6049778700
-Dorayakee Bundle Kangar Jaya	58094	38452	239	85	1	27 Jalan Emas Jaya, Kangar, 01000	+60184713770
-Dorayakee Bundle Kangar Jaya	57668	49884	239	85	1	27 Jalan Emas Jaya, Kangar, 01000	+60184713770
+Dorayakee Bundle Kangar Jaya	58094	38452	239	85	0	27 Jalan Emas Jaya, Kangar, 01000	+60184713770
+Dorayakee Bundle Kangar Jaya	57668	49884	239	0	0	27 Jalan Emas Jaya, Kangar, 01000	+60184713770
 Everybodys Coffee House	62890	57584	2	85	1	No 2, Gerai Cenderawasih, Seriab, 01000	+601111942697
 Family Kopitiam (家香茶室)	60632	40722	2	85	1	288, Jalan Kangar, Tingkat Bawah, 01000	+60174875918
 Inapan Desa Permai Homestay	42268	36228	70	85	1	Mukim Wang Bintong, Kampung Jarak, Bintong, 01000	+60194116213
@@ -418,8 +418,8 @@ Kopi Meta - 29A Cafe	53697	14745	6	82	0	No 29A Jalan Kurung Batang, Padang Pauh,
 Kun Car Aircon car workshop	56530	57957	61	82	1	Seriab, 01000	+60124569611
 MR DIY	64705	39782	135	82	1	2C, LOT. NO. 2,2A, 2B, 4, 4A, Jalan Raja Syed Alwi, Kangar, 01000	+60389611338
 Nasi Lemak Taman Jeliti	54578	35995	2	82	0	Taman Jeliti,Bintong, Wang Bintong, 01000	
-Nisah Nursery	51433	55091	298	82	1	No 17, Jalan Masjid, Kg Alor Tok Terang, Seriab, 01000	+60174898434
-Nisah Nursery	46751	48570	298	82	1	No 17, Jalan Masjid, Kg Alor Tok Terang, Seriab, 01000	+60174898434
+Nisah Nursery	51433	55091	298	82	0	No 17, Jalan Masjid, Kg Alor Tok Terang, Seriab, 01000	+60174898434
+Nisah Nursery	46751	48570	298	0	0	No 17, Jalan Masjid, Kg Alor Tok Terang, Seriab, 01000	+60174898434
 Nuri Pharmacy	54505	61442	181	82	1	NO22 GROUND FLOOR, JALAN KANGAR JAYA 4, KANGAR JAYA, Seriab, 01000	+601155872636
 Palestinian Shawarma	58038	45286	2	82	1	Kangar, 01000	+60189075388
 Pejabat Perbendaharaan Negeri Perlis	62936	38821	133	82	1	Tingkat Bawah, Bangunan Jam Besar, Kompleks Kerajaan Negeri, Kangar, 01000	+6049702256
@@ -430,11 +430,11 @@ Taman Aman, Jalan Raja Muda, Kangar	55387	30783	27	82	1	bintong, Wang Bintong	+6
 Taman Desa Putera, Jalan Padang Katung, Kangar	57941	33145	27	82	1	Kangar	+60194507048
 Taman Mas Muda, Bintong	51404	30559	64	82	0	Wang Bintong	
 Taman Seri Idaman 2, Bintong Kangar, Perlis	53242	34510	64	82	0	Jalan Idaman, Taman Sri Idaman, Wang Bintong	
-Unit Fisioterapi Pusat Kesihatan UniMAP	60694	39713	188	82	1	pusat kesihatan universiti, kampus alam university malaysia perlis, Jejawi, 02600	+601112273244
-Unit Fisioterapi Pusat Kesihatan UniMAP	57833	50532	188	82	1	pusat kesihatan universiti, kampus alam university malaysia perlis, Jejawi, 02600	+601112273244
+Unit Fisioterapi Pusat Kesihatan UniMAP	60694	39713	188	82	0	pusat kesihatan universiti, kampus alam university malaysia perlis, Jejawi, 02600	+601112273244
+Unit Fisioterapi Pusat Kesihatan UniMAP	57833	50532	188	0	0	pusat kesihatan universiti, kampus alam university malaysia perlis, Jejawi, 02600	+601112273244
 鼎升神料佛具中心	64426	44609	6	82	0	No11,Jalan Serindit, Taman Mutiara,01000,,Kanggar Perlis, Kangar	+60124941653
 CGS UniMAP	56126	58644	63	81	1	CGS, Seriab, 01000	+6049798333
-Cikby Corner	54664	7345	28	81	1	Dewan KRT Kampung Nesam, Kangar, 01000	+60194642600
+Cikby Corner	54664	7345	28	0	0	Dewan KRT Kampung Nesam, Kangar, 01000	+60194642600
 Hanimlicious Bakery and Cafe	59568	31372	28	81	1	75b, Jalan Raja Muda, Kechor, 01000	+601124145094
 Jabatan Pendaftaran Pertubuhan Perlis	61815	59267	133	81	1	Aras 1 Komplex KDN, Persiaran Wawasan, Perlis, Seriab, 01000	+6049778290
 Kampung Jarak	44816	36776	101	81	0	no 32 jln zain kg jarak, Wang Bintong, 01000	
@@ -656,7 +656,7 @@ Sek Keb Bintong	45943	36012	50	76	0	Jalan Raja Syed Saffi, Wang Bintong
 Sinar Mentari Kangar	59556	37069	98	76	1	Jalan Padang Katong, Kangar, 01000	+6049779280
 Smart Tint Window Film Shop	56792	57216	157	76	1	10, Jalan Pertiwi, Seriab, 01000	+60174630017
 Taman Bidara 10 Kuala Perlis	21833	64459	64	76	0	Kuala Perlis	
-Taman Sri Bahagia	61514	27875	64	76	0	Jalan Raja Syed Alwi, Utan Aji, 01000	
+Taman Sri Bahagia	61514	27875	64	0	0	Jalan Raja Syed Alwi, Utan Aji, 01000	
 Unifi Kangar	63169	41020	156	76	1	Jalan Bukit Lagi, Kangar, 01000	+60103524498
 Unit Kawalan Vektor Pejabat Kesihatan Kangar	61667	32895	133	76	0	Jalan Hospital, Kangar	
 Wad Pedriatik@Kanak-kanak Hospital Tuanku Fauziah Kangar.	61707	36843	275	76	1	Kangar	
@@ -674,7 +674,7 @@ Kangar Office Automation & Photographic Sdn Bhd	62771	41043	45	75	0	Jalan Jublee
 Lanna Spa Bauty Saloon	64187	41206	110	75	1	No. 9, Tingkat Satu, Bangunan PKNPS, Jalan Bukit Lagi, 01000, Kangar, Perlis	+60125005198
 Pejabat Menteri Besar Perlis	60916	38584	133	75	1	Pejabat Menteri Besar Perlis, Kompleks Seri Putra, Seriab, 01000	+6049708614
 Syarikat Air Perlis Sdn. Bhd.	64859	40119	408	75	0	3 Jalan Raja Syed Alwi, Utan Aji, 01000	+6049779300
-The SomSom Soup House HQ	24320	63792	409	75	0	ETANAIM KITCHEN KUALA PERLIS \nTerus Teritip, Lot 634, Jalan Bukit Kubu, 02000 Kuala Perlis, Perlis (jalan menuju ke IKBN berhadapan TAMAN SEMARAK)	+60164264586
+The SomSom Soup House HQ	24320	63792	409	0	0	ETANAIM KITCHEN KUALA PERLIS \nTerus Teritip, Lot 634, Jalan Bukit Kubu, 02000 Kuala Perlis, Perlis (jalan menuju ke IKBN berhadapan TAMAN SEMARAK)	+60164264586
 Warisan Ambo tomyam & seafood	56359	58234	2	75	1	51 Jalan Lintasan Kangar, Seriab, 01000	+60102084214
 Warung Cik B	57276	46905	16	75	1	7A, Jalan Dato Ali, Seriab, 01000	+60195228800
 Warung Seri Pangau	42808	49390	44	75	1	34, Jalan Dato Ali Kampung Panggau, Jalan Dato Ali, Kangar, 01000	+601111226149
@@ -685,9 +685,9 @@ Eziget Sport	64552	38202	372	74	1	Jalan Satu, Kangar, 01000	+60124311149
 Jabatan Kebudayaan dan Kesenian Negara Perlis	65069	58122	133	74	1	Kompleks JKKN, Persiaran Wawasan, Seriab, 01000	+6049793600
 Kang Store	64386	38696	289	74	1	No. 5, Jalan Indera Kayangan, Kangar, 01000	+60124197342
 Kangar Waterfont	62179	39123	129	74	0	Pasar Borong, Snacking Time, Kg. Bakau, Jalan Kangar, 01000	
-Kelas Al-Quran & Solat - Perlis	55580	31209	287	74	1	4 Jalan Mas Muda, Wang Bintong, 01000	+60195518407
-Kelas Al-Quran & Solat - Perlis	52036	31191	287	74	1	4 Jalan Mas Muda, Wang Bintong, 01000	+60195518407
-MamiMu Beg Bundle	63408	26397	239	74	0	2 Jalan Satu, Wang Bintong, 01000	+60182150688
+Kelas Al-Quran & Solat - Perlis	55580	31209	287	74	0	4 Jalan Mas Muda, Wang Bintong, 01000	+60195518407
+Kelas Al-Quran & Solat - Perlis	52036	31191	287	0	0	4 Jalan Mas Muda, Wang Bintong, 01000	+60195518407
+MamiMu Beg Bundle	63408	26397	239	0	0	2 Jalan Satu, Wang Bintong, 01000	+60182150688
 Masjid Nurul Iman Kariah KRG Batang	55420	4400	36	74	1	Kurong Batang	
 Nasi Kandaq Melayu	56302	55878	74	74	1	Hadapan tabung haji, Jalan Kangar - Alor Setar, Seriab, 01000	+601110568382
 Perpustakaan Desa Teluk Jambu Perlis	53503	21802	133	74	0	Dewan Orang Ramai Kampung Teluk Jambu,Bintong,01000, Wang Bintong	+6049760734
@@ -747,8 +747,8 @@ Coway Perlis	65387	37476	12	71	1	25 Jalan Kelab Indera Kayangan, Kangar, 01000	+
 Cuckoo Kuala Perlis	25491	65158	12	71	1	2191, Kuala Perlis, 01000	+601158637646
 D'Qlate Port	58339	44909	28	71	1	41-15, Jalan Mutiara, Kangar, 01000	+60139223279
 Gerai Teh Ais Adam @pasar terapung perlis	55250	40451	2	71	0	Kompleks JPS Perlis Pengkalan Asam, Wang Bintong, 01000	+60107703977
-Indah Water Konsortium Sdn. Bhd. @ Jalan Raja Syed Saffi	49459	41248	243	71	1	Loji Rawatan Berpusat Kangar, Jalan Raja Syed Saffi, Wang Bintong, 01000	+6049778828
-Indah Water Konsortium Sdn. Bhd. @ Jalan Raja Syed Saffi	46620	36940	243	71	1	Loji Rawatan Berpusat Kangar, Jalan Raja Syed Saffi, Wang Bintong, 01000	+6049778828
+Indah Water Konsortium Sdn. Bhd. @ Jalan Raja Syed Saffi	49459	41248	243	71	0	Loji Rawatan Berpusat Kangar, Jalan Raja Syed Saffi, Wang Bintong, 01000	+6049778828
+Indah Water Konsortium Sdn. Bhd. @ Jalan Raja Syed Saffi	46620	36940	243	0	0	Loji Rawatan Berpusat Kangar, Jalan Raja Syed Saffi, Wang Bintong, 01000	+6049778828
 Jabatan Perhilitan Perlis	62412	59407	133	71	0	Persiaran Wawasan, Seriab, 01000	
 Kampung Wang Ulu	41227	27082	64	71	0	Wang Bintong	
 Kg Jawa, Seriab	58720	60605	64	71	0	Seriab	
@@ -790,7 +790,7 @@ Zunion Enterprise Sdn. Bhd.	56581	53898	71	70	1	LOT 443, Jalan Kangar - Alor Set
 BB Hanim Kuey Teow Sup Thai	24462	65226	2	69	0	Jaya, 45, Jalan Sarawak, Kuala Perlis, 02000	+60175686579
 Homestay Bunga Padi (Persiaran Makanan Bintong)	54050	35473	70	69	0	68, Lorong Jeliti 3, Jalan Bunga Padi, Wang Bintong, 01000	+601110774341
 Jabatan Insolvensi Malaysia	63726	40921	133	69	0	Bangunan Kwsp, Tingkat 7, Jalan Bukit Lagi, Kangar, 01000	+6049782111
-Nur Homestay Perlis	64381	37284	1	69	0	BATU 8, KAMPUNG PADANG MALAU, JALAN KAKI BUKIT, BESERI, Kangar, 01000	+60194497008
+Nur Homestay Perlis	64381	37284	1	0	0	BATU 8, KAMPUNG PADANG MALAU, JALAN KAKI BUKIT, BESERI, Kangar, 01000	+60194497008
 Shen Hing Motor	61991	40192	134	69	0	130, Jalan Jubli Perak, Utan Aji, 01000	+60175284188
 Sheng Eik Motor	44156	36939	417	69	0	354, Taman Jarak Bintong Perlis\n, Wang Bintong	+60175256098
 TM Unifi Kangar	63886	45056	12	69	0	Jalan Market Kangar 01000 Kangar Perlis	+601162077595
@@ -843,7 +843,7 @@ Onexox Kangar Perlis - Mobile Mini Centre 0108668016	56092	36181	72	66	0	22 Jala
 PS Organic Health Station	64881	41419	304	66	0	18, Lorong Meranti Bukit,Off Jalan Bukit Lagi, Kangar, 01000	+60124101541
 Taman Bunga Kertas	64159	58099	129	66	0	Seriab	
 Thaitec Malaysia	56331	58466	61	66	0	59 Jalan Lintasan Kangar, Seriab, 01000	+60164748957
-perniagaan kim seng heng	60330	41598	189	66	0	322, Taman Mutiara, Kangar, 01000	+60174779533
+perniagaan kim seng heng	60330	41598	189	0	0	322, Taman Mutiara, Kangar, 01000	+60174779533
 sumayamariti fashion	58367	33209	239	66	0	TAMAN DESA PUTRA, Sena, 01000	+60195450067
 suntech stationery trading	62202	40115	194	66	0	No,65&67, Jalan Jubli Perak, Kangar, 01000	+601158836930
 AMIR Burger Kopitiam	50978	38503	203	65	0	11 Jalan Raja Syed Saffi, Wang Bintong, 01000	+60194508175
@@ -908,7 +908,7 @@ Pusat Tuisyen Perintis Aspirasi - 飞跃补习中心	37882	29149	287	61	0	No. 21
 Restaurant Idaman Ayu Ceria	59568	42687	2	61	0	Restoran Idaman Ayu Ceria2, Seriab, 01000	+60174680332
 Rotary Club Of Perlis	64353	40810	146	61	0	Fitness@ku, Jalan Bukit Lagi, Kangar, 01000	+60133706719
 The Green Hill Perlis	46182	3829	0	61	0	Lot 20015, Jalan Sg. Batu Pahat, Kampung Syed Omar, Kangar, 01000	+60195579008
-Ad-Deen Toyibba Mart Perlis	56735	57185	13	60	0	No.12 Taman Pertiwi Indah Seriab, Utan Aji, 01000	+60189432375
+Ad-Deen Toyibba Mart Perlis	56735	57185	13	0	0	No.12 Taman Pertiwi Indah Seriab, Utan Aji, 01000	+60189432375
 Coccozbelly dance & yoga house	60307	41679	411	60	0	Jalan Pengkalan Asam, Kangar, 01000	+60175008166
 D'Ngulang Homestay	59079	39321	70	60	0	Lot 1955 Jalan Dato' Kayaman,02450 Kangar Perlis	+60125671659
 Friendly Restaurant	64182	40360	95	60	0	6.,Jalan Selampit, Kangar, 01000	+6049762589
@@ -940,7 +940,7 @@ Gulai Panas D'claypot	64796	39961	44	58	0	4g Jalan Raja Syed Alwi, Utan Aji, 010
 HW Automotive Enterprise Electric Service	56832	57328	150	58	0	No. 3, Jalan Pertiwi, Taman Pertiwi Seriap, 01000, Kangar, Perlis, Malaysia, 3, Jalan Pertiwi, Seriab	+60174717311
 Jane Hair Studio	56815	57686	111	58	0	31, 1st floor, Jalan Pertiwi, Seriab, 01000	+60175951399
 Kuah Rojak Utaqha	62691	25487	6	58	0	1 Jalan Bukit Kayangan Dua, Kechor, 01000	+60175763269
-My Suki Grill & Steamboat	63379	39429	2	58	0	Taman Gasing, Sena, 01000	+60195664838
+My Suki Grill & Steamboat	63379	39429	2	0	0	Taman Gasing, Sena, 01000	+60195664838
 Perabot Kos Bintong	58715	37592	86	58	0	15A, 15B, Taman Emas Jaya, Jalan Raja Syed Saffi, Wang Bintong, 01000	+6049774115
 Pusat Perhiasan Kereta HE	56092	56383	87	58	0	Jalan Satu, Seriab, 01000	+60174038564
 Ratna Corner Kangar	64523	38627	95	58	0	Ratna Corner , Jalan Barrack, Kangar, 01000	+601112514484
@@ -953,7 +953,7 @@ Khai Service Center	65353	43098	150	57	0	No 6,Wisma Perkumpulan Perempuan,Jalan 
 Kredit Komuniti Perlis Kedah	64995	36886	279	57	0	No.20 , Jalan Penjara, Kangar, 01000 Perlis	+60142354869
 Nails Story	44117	36125	214	57	0	Lorong 4 Taman Seri Bintong Maju, Wang Bintong, 01000	+60165687762
 P99 Gadget and Toys	55608	61567	356	57	0	19, Jalan Kangar Jaya 1, Seriab, 01000	+60142555595
-Pasar Terapung JPS Perlis	62555	36263	42	57	0	Kompleks JPS Perlis, Pengkalam Asam, Kangar, 01000	
+Pasar Terapung JPS Perlis	62555	36263	42	0	0	Kompleks JPS Perlis, Pengkalam Asam, Kangar, 01000	
 REZA IMX As Jaya Motorsport	22687	63989	383	57	0	2a Jalan Balau 1, Kuala Perlis, 02000	+60174376896
 She Florist	52912	61558	73	57	0	16, Jalan Kangar Jaya 13, Seriab, 01000	+60125140708
 Sri Jarak Homestay	44094	35625	1	57	0	22 Jalan Wang Ulu, Wang Bintong, 01000	+60149000988
@@ -985,7 +985,7 @@ Pasti As Solehin 1 & 2	57611	48207	106	55	0	Jalan Kangar - Alor Setar, 01000	+60
 Pemadam	64039	39141	98	55	0	Pejabat Pemadam Negeri Perlis, Jalan Hospital, 01000 Kangar, Perlis	+6049764836
 Realme	62543	40623	53	55	0	200 A & B, JALAN JUBLI PERAK, 01000 KANGAR PERLIS	+6047711971
 Sjk(C)Choon Siew	22453	65160	56	55	0	NO.1LORONG CHOON SIEW, Kuala Perlis	+60128039262
-Teraju Tiga Empire	47650	52301	227	55	0	Jalan Kampung Tebuk, 02700 Simpang Empat, Perlis, Malaysia	+60135101838
+Teraju Tiga Empire	47650	52301	227	0	0	Jalan Kampung Tebuk, 02700 Simpang Empat, Perlis, Malaysia	+60135101838
 Uncle Rem Waffle	64921	40406	74	55	0	8, Jalan Seruling, Kangar, 01000	+60133334043
 ZR Photography Studio	53042	61603	45	55	0	9, Jalan Kangar Jaya 13, Seriab, 01000	+601159254040
 Zaz Mutiara Enterprise	63334	42762	106	55	0	6 Jalan Bukit Kaya, Utan Aji, 01000	+60126532441

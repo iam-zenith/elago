@@ -77,7 +77,7 @@ Toomas Steamboat & Grill Kaki Gunung Jerai n Niesa Homestay	61451	28734	429	92	1
 Agrobank Guar Chempedak	61240	15832	178	91	1	318, Jalan Yan, Sala Besar, 06900	+6044687281
 Aizackiera Art	11588	39847	222	91	1	no 6, kompleks niaga baru, Merbok - Yan Kechil Rd, 06900	+60194810651
 Blast Coffee	52781	20831	10	91	1	Blast Coffee, Yan, 06900	+60149123213
-Durian Pak Tuan Jerai Geopark	61690	38341	167	91	1	KAKI GUNUNG JERAI, Gurun, 08300	+60175657820
+Durian Pak Tuan Jerai Geopark	61690	38341	167	91	0	KAKI GUNUNG JERAI, Gurun, 08300	+60175657820
 ET telecommunication guar chempedak	64933	16934	156	91	1	99a jalan raya guar chempedak 08800 kedah, Sala Besar	+60124898854
 Gerai Makan Siti	9176	43843	409	91	1	Yan, 06900	+60167702691
 Kompleks Pasar Tani FAMA Guar Chempedak	58806	16715	133	91	0	K146, Sala Besar, 06900	
@@ -118,7 +118,7 @@ Sek Keb Langkasuka	2724	61872	287	89	1	K1, Taman Persisiran Sungai, Yan, 06900	+
 Sri Zulida Homestay	2565	47999	1	89	1	Yan, 06900	+60194544050
 KG Setol Yan	13607	60497	64	88	0	Yan Kedah	
 Masjid Jamek Sedaka	9716	6314	36	88	1	Sungai Daun	
-SM Langkasuka Guar Chempedak,Kedah	64705	15734	261	88	1	Sekolah Menengah Langkasuka Guar Chempedak, Sala Besar, 08800	+60194112420
+SM Langkasuka Guar Chempedak,Kedah	64705	15734	261	88	0	Sekolah Menengah Langkasuka Guar Chempedak, Sala Besar, 08800	+60194112420
 Starthabaq Coffee	64096	14652	10	88	1	No 4 , Jalan Yan, Sala Besar, 08800	+60124545385
 Surau Syeikh Abdullah Al-Qumairi	48548	60860	36	88	0	126, Jln Regency Jerai Hill Resort, Yan, 08300	
 Taman Chempedak Indah	58390	1909	64	88	0	Jalan Utama Alor Setar-Sungai Petani, Sala Besar, 08800	+606195065220
@@ -129,7 +129,7 @@ Akar Dani Homestay & Roomstay	60939	6030	93	87	0	18 Jalan Ibrahim, Sungai Petani
 Kilang Giant	51785	20496	91	87	1	Yan, 06900	+60125655889
 MSR Motor & Aksesori	11713	38130	268	87	1	no 1, taman mahsuri, sungai limau dalam, 06900 yan, kedah, Sala Besar	+60182280700
 Madrasah Addiniyah Al-Yusufiyyah	51734	31808	90	87	1	Madrasah Addiniyah Al-Yusufiyyah, Jalan Lubuk Kawah, Teroi, Yan, 06900	
-Pejabat Kesihatan Pergigian Daerah Yan	63032	17889	35	87	1	Pejabat Kesihatan Pergigian Daerah Yan, Sala Besar, 08800	+6044682341
+Pejabat Kesihatan Pergigian Daerah Yan	63032	17889	35	87	0	Pejabat Kesihatan Pergigian Daerah Yan, Sala Besar, 08800	+6044682341
 SRITI Tahfiz Ibnu Abbas	7930	5512	287	87	1	Jalan Sedaka, Kampung Ulu Sedaka, 06900	+60193130039
 Dilla carwash	62134	10439	274	86	1	Batu 19, 06900 Guar Chempedak, Sala Besar	+60125900369
 Homestay Harmoni Kampung Perigi	18437	50096	70	86	1	Lot 1491 Lorong Dara Mandi/Bukit Tumbuh, Yan Besar, 06900	+60194548668
@@ -177,7 +177,7 @@ Pejabat Zakat Daerah Yan	55558	18254	133	82	1	8, Jalan Delima 1, Yan, 08800	+601
 Warung D' Santai Guar Chempedak	64233	15468	44	82	1	NO 7, Warung D' Santai, ARKED MDY, Sala Besar, 08800	+601131717547
 Guar LKT Motors & Skyzu Water Purifier	64358	18288	134	81	1	18 Jalan Guar Chempedak, Sala Besar, 08800	+601110139745
 Kuil Sri Rudra Maha Kaliamman	65012	14811	264	81	1	Sala Besar	
-Mee Udang Kuala Sungai Udang Yan Kedah	2025	48115	44	81	1	Kuala Sungai Udang, Yan, 06900	+60124879331
+Mee Udang Kuala Sungai Udang Yan Kedah	2025	48115	44	0	0	Kuala Sungai Udang, Yan, 06900	+60124879331
 Petronas Yan	2388	58039	41	81	0	Lot 125, Petronas Jalan Yan, 06900	+60125057410
 Pusat Latihan HPAIC Malaysia	10939	58068	482	81	0	Jalan Yan, 06900	
 Sekolah Kebangsaan Teroi	46415	22489	50	81	0	Yan, 06900	+6044686359
@@ -201,7 +201,7 @@ Pasar Mini - RNS Mart	59147	3655	31	79	1	Batu 18, Ayer Puteh, 08800	+60179045707
 Surau Kampung Perigi	18704	50168	36	79	1	Jln Lubuk Gajah, Yan Besar, 06900	+6044332824
 Unit Kecemasan Dan Trauma Hospital Yan	9915	43188	248	79	1	Hospital, Yan	
 Warung Strawberry Cik Haza Sungai Petani	62384	38349	109	79	0	jalan Lencongan Barat Sungai Layar, Yan, 08000	+60136109337
-Yan Huat Star Autoparts	55392	18471	6	79	0	No 2,Taman Delima, Sala Besar, 08800	+601111499538
+Yan Huat Star Autoparts	55392	18471	6	0	0	No 2,Taman Delima, Sala Besar, 08800	+601111499538
 Chalet Syafi	50149	37442	1	78	0	syafi chalet, Guar Chempedak, 08100	+60134254518
 Kampung Perigi, Yan, Kedah	17197	50019	64	78	0	Yan	
 Pekan Yan Besar, Yan, Kedah.	221	61300	64	78	0	Yan	
@@ -242,7 +242,7 @@ Kuarters Hospital Yan,Kedah	11030	44553	275	76	1	Yan
 Lorong Selamat Guar Chempedak	63391	17889	64	76	0	Gurun, Sala Besar	
 Nasi Apollo Guaq Kak Na Catering	65450	17827	2	76	1	Kedah, Gurun, Jalan Utama Alor Setar-Sungai Petani, Sala Besar, 08300	+60134268550
 Pekan Senayan	11013	39995	64	76	0	ungai, Yan, 06900	
-Warung Strawberry Cik Haza Sungai Petani	8169	46409	109	76	0	jalan Lencongan Barat Sungai Layar, Yan, 08000	+60136109337
+Warung Strawberry Cik Haza Sungai Petani	8169	46409	109	0	0	jalan Lencongan Barat Sungai Layar, Yan, 08000	+60136109337
 Bilik Mayat Hospital Yan	11349	44271	275	75	1	Yan	
 Guar Cempedak, Yan, Kedah	63436	17595	80	75	1	taman dahlia guar chempedak, Sala Besar, 08800	+60124975847
 Kampung Sedaka Tengah	14478	6071	98	75	0	Jalan Sedaka-Batu 17 Sedaka, Sungai Daun, 06900	
@@ -321,7 +321,7 @@ Stor azlan perabot terpakai	59301	4008	86	68	0	BATU 18 GUAR CHEMPEDAK, Sala Besa
 Asma Coffee & Western Premium	61513	7072	2	67	0	2 Jalan Raya Gurun, 08300	+6044684550
 Farmasi Assyifa	11463	32565	181	67	0	7A, Jalan 1, Yan, 06900	+601158952628
 Ilies Lodge	12589	62154	1	67	0	1 Jalan Titi Hayun, Yan, 06900	+60182634469
-Kedah Jerai Homestay	9665	43633	1	67	0	11 Jalan Guar Chempedak, Sala Besar, 08800	+60195592513
+Kedah Jerai Homestay	9665	43633	1	0	0	11 Jalan Guar Chempedak, Sala Besar, 08800	+60195592513
 Kilang Beras Bernas Guar Chempedak	56433	17467	243	67	0	Yan, 06900	
 Cendol Warisan Sri Perigi	8868	46219	16	66	0	Jalan Yan Kecil, 06900	
 Farmasi Muhibbah Yan	11560	33800	181	66	0	No. 3, Kompleks Niaga Yan Kechil, 06900	+60195731289
@@ -344,7 +344,7 @@ Pasar Mini Teroi	47553	22045	13	64	0	K146, Yan, 06900	+60147450899
 Thara Seafood Restaurant	1308	60832	95	64	0	10, Merbok - Yan Kechil Rd, 06900	+601128435361
 CEN Cendol Pulut Jeniang	60615	14778	16	63	0	47, Jalan Guar Utama 5, Sala Besar, 06900	+60135334878
 D'Zaman Wedding & Spa	11389	42170	23	63	0	No 7 Gerai MDY, Yan, 06900	+60194236521
-D'Zaman Wedding & Spa	8948	45720	23	63	0	No 7 Gerai MDY, Yan, 06900	+60194236521
+D'Zaman Wedding & Spa	8948	45720	23	0	0	No 7 Gerai MDY, Yan, 06900	+60194236521
 Easylink Multi Enterprise	11445	33804	786	63	0	Jalan Yan 1/1, 06900	+60124710540
 Pemborong Mainan Murah	58544	2535	356	63	0	17 Jalan Jerai Bayu 3, Gurun, 08300	+60197671041
 Susu Kambing Segar & Rumah Malai Farmstay	45397	28145	80	63	0	Lot 6068, Jalan Kampung Sungai Malai, Teroi, 06900	+60193536664

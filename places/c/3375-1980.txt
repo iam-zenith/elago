@@ -42,7 +42,7 @@ Klinik Pergigian Ranau	29992	9341	35	96	1	Klinik pergigian Ranau Sabah wdt 27, 8
 Pasar Besar Ranau	25401	10583	252	96	0	Pasar Ikan, Jalan Kembar Pekan, Ranau, 89308	+60134588839
 Perodua Service Centre Ranau	35328	1160	150	96	0	Jln Ranau - Sandakan, 89308	+6088879373
 SMK Cawangan Kundasang Ranau Sabah	20275	15927	102	96	0	Ranau, 89308	
-Tempayan Cafe Ranau	24655	16376	28	96	1	Kiaburi Plaza, Ranau, 89300	+60169341143
+Tempayan Cafe Ranau	24655	16376	28	96	0	Kiaburi Plaza, Ranau, 89300	+60169341143
 Agro Bank	24109	9391	178	95	0	Lot 6, Blok D, Ranau, 89300	+6088876105
 Alpha Inn	25178	9046	1	95	1	Lot No. 8, Block B, First Floor, Jalan Taman, Ranau, 89300	+6088875599
 Geo Motor & Machinery	24689	16352	136	95	1	Kiaburi Plaza, Ranau, 89300	+6088877999
@@ -62,7 +62,7 @@ ED Bridal	24075	9320	412	94	1	Blok D, Lot 7, Kedai Sedco, Ranau, 89307	+60888771
 Menggatal Ngiu Chap	24900	16272	409	94	1	Block A, Lot No 1, Ground Floor, Ranau, 89300	
 Perabot Liang Ranau Sdn Bhd	33200	6438	86	94	1	Jalan Libang Marakau, Ranau, 89308	+6088876995
 Taman Ranau Jaya	28342	12247	64	94	0	Taman Ranau Jaya, Jalan Lingkudau, Jalan Paka Dua, 89308	
-Tempayan Cafe Ranau	21452	20716	28	94	0	Kiaburi Plaza, Ranau, 89300	+60169341143
+Tempayan Cafe Ranau	21452	20716	28	0	0	Kiaburi Plaza, Ranau, 89300	+60169341143
 sunny’s kitchen Ikan Panggang Ranau	28057	8977	95	94	1	hakka food court, Jalan Ranau Tambunan, 89300	+601114191611
 99 Speedmart 24620 Ranau Town	26157	9550	31	93	1	Ground Floor Lot 6 & 7, Ranau Plaza, 2, Jalan Kembar Pekan, 89308	+60333626863
 JKR ranau	25457	8256	307	93	1	Ranau	+6088875611
@@ -77,7 +77,7 @@ SK Pekan Dua Ranau	21918	13078	40	92	1	Ranau, 89308	+6088876629
 Slagon Homestay	33677	29152	1	92	1	jalan matan, Ranau, 89300	+60198628781
 mahkamah daerah Ranau	23255	11094	133	92	1	Ranau, 89308	
 CCY Fresh Store	23733	10509	304	91	1	Block G, Lot 4, Ranau, 89308	
-Fairy Garden Resort	23932	9140	1	91	1	KU-125936,Kg.Kalanggaan,Jalan Kundasang, 89308 Kundasang, Sabah, Malaysia, Ranau, 89300	+6088889688
+Fairy Garden Resort	23932	9140	1	0	0	KU-125936,Kg.Kalanggaan,Jalan Kundasang, 89308 Kundasang, Sabah, Malaysia, Ranau, 89300	+6088889688
 Ibu Pejabat Polis Daerah Ranau	22937	9881	63	91	0	P/S 26 Ranau Sabah, 89307	
 Kiaburi Suite	25952	15728	1	91	1	Ranau, 89300	+60198314627
 Petron Station Ranau	23352	8968	41	91	0	Ranau, 89308	+6088875160
@@ -149,8 +149,8 @@ Golf View Inn Ranau	21964	19889	1	81	0	Jalan Ranau Taman Pasir Putih, 89308
 Kedai Kopi D'Kobujang	24525	9044	2	81	1	Block C Bangunan Sedco, Ranau, 89308	+6088878055
 Kg Kibbas ,Ranau	1831	15325	64	81	0	Ranau	+6088875235
 Kg Sinarut Lama, Ranau	39480	9708	64	81	0	Ranau	
-Nick's Hair & Beauty Training Centre	17726	17888	224	81	1	Wisma TSK, Ranau, 89309	+60107992545
-Nick's Hair & Beauty Training Centre	21805	11151	224	81	1	Wisma TSK, Ranau, 89309	+60107992545
+Nick's Hair & Beauty Training Centre	17726	17888	224	81	0	Wisma TSK, Ranau, 89309	+60107992545
+Nick's Hair & Beauty Training Centre	21805	11151	224	0	0	Wisma TSK, Ranau, 89309	+60107992545
 Pasar Tani Ranau, Sabah.	29166	6615	235	81	1	Ranau	
 Restoran D'Nur	27318	12419	2	81	1	jln. paka, Jln Lingkudau, Ranau, 89308	+60135495783
 SK Kituntul	38337	28668	40	81	1	Jalan Lingkudau Lama Kituntul, Ranau, 89308	+6088875372
@@ -170,8 +170,8 @@ Taman Pasir Putih	20912	20319	27	79	0	Jalan Ranau-Tambunan, 89300
 The Roadside Cafe Steamboat & Grill	26134	9449	226	79	1	1st Floor, lot 5  Ranau Plaza, 89308	+60166648901
 Barait Inn Ranau	24666	11759	1	78	1	Block A, 3rd Floor, Koisaan Point Selatan, Ranau, 89300	+60162665144
 Dewan Solat Masjid Pekan Ranau.	26584	11314	90	78	1	Ranau	
-Madrasah Madinatul Al Baqiyatush Shalihat	21845	25888	287	78	1	Taman Saujana Kinabalu , Lorong Saujana 12, Ranau, 89300	+60168214225
-Madrasah Madinatul Al Baqiyatush Shalihat	25355	25764	287	78	1	Taman Saujana Kinabalu , Lorong Saujana 12, Ranau, 89300	+60168214225
+Madrasah Madinatul Al Baqiyatush Shalihat	21845	25888	287	78	0	Taman Saujana Kinabalu , Lorong Saujana 12, Ranau, 89300	+60168214225
+Madrasah Madinatul Al Baqiyatush Shalihat	25355	25764	287	0	0	Taman Saujana Kinabalu , Lorong Saujana 12, Ranau, 89300	+60168214225
 SK Marakau	46933	15677	40	78	1	Jalan Marakau Muruk, Ranau, 89308	+6088875175
 7-Eleven	25662	9094	31	77	0	LOT 5 Jalan Lintas, Ranau, 89250	
 99 Speedmart	39953	11512	31	77	0	Jalan Marakau, Ranau, 89300	
@@ -245,8 +245,8 @@ Kg Sinarut Baru Ranau	36579	356	64	75	0	Ranau
 Kien Hong Shopping Centre	24598	9763	135	75	1	lot 3&4, Block J, Jalan Persiaran, Ranau, 89308	+60102317880
 Pertubuhan Peladang Kawasan Kinabalu	23545	9502	133	75	1	Peti Surat 400, Sabah, Ranau, 89308	+6088878350
 Surau Nur Iman IPD Ranau Sabah	23119	10016	63	75	1	Ranau	
-DC enterprise	22192	10731	407	74	1	Lot 3,Batu 1 jln ranau-tamparuli Kg Kimbarangan,ranau sabah, 89308	+60168801665
-DC enterprise	25503	11975	407	74	1	Lot 3,Batu 1 jln ranau-tamparuli Kg Kimbarangan,ranau sabah, 89308	+60168801665
+DC enterprise	22192	10731	407	74	0	Lot 3,Batu 1 jln ranau-tamparuli Kg Kimbarangan,ranau sabah, 89308	+60168801665
+DC enterprise	25503	11975	407	0	0	Lot 3,Batu 1 jln ranau-tamparuli Kg Kimbarangan,ranau sabah, 89308	+60168801665
 D’star Corner	27852	9034	11	74	0	Lot 16-17, Ranau, 89300	
 Kompleks Pentadbiran Kerajaan Persekutuan Daerah Ranau	23466	11555	133	74	0	Jalan Kibarambang, Ranau, 89308	
 Masjid Ranau	26697	11736	36	74	1	Ranau Airport , Pekan, 89308	+60198230156
@@ -279,10 +279,10 @@ Ibu Pejabat Polis Daerah Tumpat	23205	9757	48	70	0	Balai Polis, Ranau, 16200	+60
 Pejabat Penerangan Ranau	23341	10976	6	70	0	Pejabat Penerangan Daerah Ranau ,Tingkat 1, Kompleks Pentadbiran Persekutuan, 89308	
 Pemborong Kalabatu	26925	15161	45	70	0	Lot No 14, Kiaburi Plaza, Ranau, 89309	+60135323325
 Pusat Tuisyen Pragmatik	24997	16415	287	70	1	Lot No. 30, Bangunan Kiaburi plaza, kg, Jalan Kiaburi, Jalan Ranau Tambunan, 89300	+60148697279
-Kibbas Junction	1570	14838	867	69	0	Bt4, Kampung Kibbas, Ranau, Sabah, 89300	+60148462293
+Kibbas Junction	1570	14838	867	0	0	Bt4, Kampung Kibbas, Ranau, Sabah, 89300	+60148462293
 P and S Auto Parts and Car Accessories	22789	8840	61	69	0	Ranau, 89300	+60167601876
 Restaurant Firdaus	23757	10658	2	69	0	No. 10,Jalan Meru, Ranau, 41050	+60333922418
-Sabindo Hotel Ranau	25224	10154	1	69	0	SABINDO HOTEL RANAU, KG LASING, KM-2,JALAN RANAU SANDAKAN., 89308	+601158639919
+Sabindo Hotel Ranau	25224	10154	1	0	0	SABINDO HOTEL RANAU, KG LASING, KM-2,JALAN RANAU SANDAKAN., 89308	+601158639919
 Friendly Pet Shop Ranau	24143	9128	273	68	0	Jalan Ranau, 89308	+60128787379
 Pejabat Tenaga Kerja Ranau	23364	11123	133	68	0	Pejabat Tenaga Kerja, Kompleks Pentadbiran Kerajaan Persekutuan, Tingkat 2, Ranau, 89308	+6088877617
 Petron Pekan Ranau	33934	9164	41	68	0	Ranau	
@@ -308,7 +308,7 @@ Taska Nur Khalifah	30799	12711	106	65	0	taska nur khalifah kg lingkudau, Jln Lin
 Terminal Teksi Ranau	24786	9308	4	65	0	Gerai (kios) gerai no, 3, Ranau, 89307	+60148518851
 Ting Brother Motor	33047	6214	268	65	0	Jalan Libang Marakau, Ranau, 89308	+60178955855
 Bee Auto Detailing - Ranau Sabah	39309	24816	274	64	0	XM8H+62C Taman Dahlia, Ranau, Sabah, 89308	+60134898396
-Gereja Bethel Malaysia Mawar Saron Ranau	21703	11149	90	64	0	Wisma Hidayat, Ranau, 89308	
+Gereja Bethel Malaysia Mawar Saron Ranau	21703	11149	90	0	0	Wisma Hidayat, Ranau, 89308	
 Nadine Homestay	22294	21399	1	64	0	Jalan Ranau Tambunan, 89308	+60350378296
 SK. Lipasu, Ranau	23079	9834	63	64	0	KM 4, Jalan Ranau-Tamparuli, 89308	+6088885101
 Yei Seng (Mobile Phone)	24666	9619	53	64	0	Block C, Lot 2, Jalan Pekan, Ranau, 89307	+60138772277

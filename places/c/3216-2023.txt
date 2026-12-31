@@ -55,7 +55,7 @@ Bandar Universiti Pagoh 巴莪大学城	53401	36151	56	88	1	KM25,JALAN PAGOH,PAG
 Haji Muhammad Yassin Mosque	55199	46100	36	88	1	20662, Persiaran Cendekiawan, Muar, 84600	+60147244903
 Nuridah Tomyam	43184	49446	3	88	1	75, Jln Pagoh Jaya 1, 84300	
 Ten Toes Preschool Pagoh	41267	41821	106	88	1	56, Jln Jaya 2/16, Pagoh, 84500	+60173770966
-Bamboo Research Centre	55865	35644	518	87	1	Universiti Tun Hussein Onn Malaysia, Edu Hub Pagoh, 84600	
+Bamboo Research Centre	55865	35644	518	87	0	Universiti Tun Hussein Onn Malaysia, Edu Hub Pagoh, 84600	
 Kopi Saigon Pagoh	52793	34916	10	87	1	Pusat Perniagaan Presint Sarjana, 3, Jalan Sarjana 1, Pagoh, 84500	+60177837378
 Kulliyyah of Sustainable Tourism and Contemporary Languages	53020	35911	56	87	1	International Islamic University Malaysia, Pagoh	+6069742601
 Little Caliphs Kindergarten Pagoh Jaya	44725	46542	106	87	1	NO. 1 ATAS, JALAN JAYA 1/5A, TAMAN PAGOH JAYA, 84600 PAGOH	+60192409500
@@ -65,7 +65,7 @@ Pusat Pengajian Diploma UTHM	55538	36279	63	87	1	Hab Pendidikan Tinggi, Pagoh, 8
 Sekolah Kebangsaan Panchor,muar,johor.	37278	17309	50	87	1	Panchor	
 Asam Pedas Panchor	42376	18003	16	86	1	LOT 49, 20, JALAN TAN CHOY, Pagoh, 84500	+60127141316
 Hab Pendidikan, Bandar Universiti Pagoh.	56035	41638	56	86	0	1 Jalan Panchor Jaya, Sri Gading, 83300	
-Hab Pendidikan, Bandar Universiti Pagoh.	55483	36123	56	86	0	1 Jalan Panchor Jaya, Sri Gading, 83300	
+Hab Pendidikan, Bandar Universiti Pagoh.	55483	36123	56	0	0	1 Jalan Panchor Jaya, Sri Gading, 83300	
 Kg Jawa Panchor Muar Johor	38246	26404	64	86	0	panchor, Grisek	
 Kg Jawa Panchor Muar Johor	37592	23808	64	86	0	panchor, Grisek	
 Kompleks Penghulu Mukim Jorak	44162	18901	133	85	1	T/L JPPG 39/A Jalan Panchor Panchor, Pagoh, 84500	+6072909022
@@ -82,7 +82,7 @@ Getta Coffee - Pagoh Jaya	43725	49290	10	83	1	53, Jln Pagoh Jaya 1, 84600	+60164
 Kampung Brohol Panchor	52457	12453	64	83	0	No 21 Kg Brohol Panchor, Gerisek	
 Kogap Sport Centre	43514	43205	246	83	1	Dewan Badminton KOGAP, Jalan Sengkang, Pagoh	+60182564467
 Kompleks Seri Pekembar Pagoh	61098	45322	387	83	1	Pagoh	+60197360118
-Pagoh Sharefac Library	42934	44980	137	83	1	SPK Hab Pendidikan Tinggi Pagoh, Bahagian Pembangunan, Kementerian Pengajian Tinggi, KM 1, Jln Panchor	+60127662865
+Pagoh Sharefac Library	42934	44980	137	0	0	SPK Hab Pendidikan Tinggi Pagoh, Bahagian Pembangunan, Kementerian Pengajian Tinggi, KM 1, Jln Panchor	+60127662865
 Sime Darby Property - Pavillion Bandar Universiti Pagoh	58407	47514	77	83	1	Pagoh	
 Yi Success Furniture Trading	25901	33098	86	83	1	21 Jalan Jorak, Bukit Pasir, 84300	+60169246618
 Musolla A8 Kolej Kediaman Kampus Pagoh	53799	38034	36	82	1	Pagoh, 84500	
@@ -90,8 +90,8 @@ Pagoh Education Hub, Pagoh	55432	36118	56	82	0	Jalan Panchor, Pagoh
 Plaza Tol Pagoh	55449	48965	8	82	1	Mukim	+60189070410
 SK Kota Raja Panchor	44595	19243	40	82	0	Pagoh, 84500	+6069737536
 班卒河畔	42006	17924	2	82	1	JALAN PANCHOR, MUAR, JOHOR., Pagoh, 84500	+6069736270
-Bamboo Research Centre	31800	36381	518	81	1	Universiti Tun Hussein Onn Malaysia, Edu Hub Pagoh, 84600	
-Bamboo Research Centre	44089	48389	518	81	0	Universiti Tun Hussein Onn Malaysia, Edu Hub Pagoh, 84600	
+Bamboo Research Centre	31800	36381	518	0	0	Universiti Tun Hussein Onn Malaysia, Edu Hub Pagoh, 84600	
+Bamboo Research Centre	44089	48389	518	0	0	Universiti Tun Hussein Onn Malaysia, Edu Hub Pagoh, 84600	
 Huo Cheng Restaurant - 火城餐室	44936	46304	2	81	1	5, Jln Jaya 1/5B, Pagoh, 84300	+60166640339
 Mekar Group of Companies	52013	34239	45	81	1	no 32, jalan sarjana 2, pusat perniagaan presint sarjana, Pagoh, 84600	+601112291703
 Pasaraya L&L Best Mart	45118	46695	13	81	1	No 9, 11 & 13, Jalan Jaya 1/5, Pagoh, 84500	+60124899750
@@ -145,7 +145,7 @@ Kourtas Saj Loji Rawatan Air 2/3 Pancur Pagohjaya	40408	44377	243	73	0	Kourtas R
 Liyana Love's Kitchen (Restoran dan Katering)	45067	45965	291	73	1	16, Jln Jaya 1/5C, Pagoh, 84600	+601159591877
 吧莪再也南洲六殿城王府	46335	47597	90	73	1	20 Jalan Jaya 1/3, Pagoh, 84500	+60126163227
 Butik & D'spa Amira	44936	47950	23	72	0	1 Jalan Jaya 1/5, Pagoh, 84500	
-FAMA Daerah Muar	60028	34374	131	72	1	Pejabat FAMA Daerah Muar, Kompleks Bimbingan Usahawan Tani Pagoh, KM25 Jalan Pagoh - Muar, Pagoh, 84600	+6069736626
+FAMA Daerah Muar	60028	34374	131	72	0	Pejabat FAMA Daerah Muar, Kompleks Bimbingan Usahawan Tani Pagoh, KM25 Jalan Pagoh - Muar, Pagoh, 84600	+6069736626
 Kg Masyarakat Jasa	41147	50695	64	72	0	Pagoh	
 Pusat Sumber PTSN	53691	37969	287	72	1	Km 1 Jalan Panchor, Hab Pendidikan Tinggi Pagoh, Politeknik Tun Syed Nasir, 84600	+6069742288
 Tadika Taska Albaghdadi Bandar Universiti Pagoh	45181	46375	50	72	1	pagoh jaya, 84600	+60137884740

@@ -50,7 +50,7 @@ Shell	57918	35296	41	99	0	Tanjong Agas, Muar, 84000	+6069559292
 Shell	61190	52699	41	99	0	41 1 Jalan Khalidi, Muar, 84000	+6069512151
 Shell	56399	33874	41	99	0	Jalan Kesang, Muar, 84000	+6069514792
 Shumi Nail Bar	63237	54212	214	99	1	24, Lorong Haji Wan Ibrahim, Muar, 84000	+60105201681
-Tanjung Ketapang	50147	49024	27	99	1	Jalan Sultanah, Muar, 84000	
+Tanjung Ketapang	50147	49024	27	99	0	Jalan Sultanah, Muar, 84000	
 VNC Cafe	62196	49879	28	99	1	10-1, Jalan Ibrahim, Muar, 84000	+60129336123
 Wak Jos Ikan Bakar	59989	27528	95	99	0	1 Jalan Ayu, Muar, 84000	+60176030261
 Wetex Parade	64033	48070	92	99	0	69, Jalan Ali, Muar, 84000	+6069544848
@@ -130,7 +130,7 @@ Tukang Kunci Kiang Seng	63846	45942	71	97	0	35, Jalan Maharani, Muar, 80400, Joh
 麻坡中化中学华语辩论队	54857	52225	102	97	1	Jln Junid, Muar, 84000	+6069522632
 龙记肉骨茶	62503	51182	409	97	1	Malaysia, Johor, 麻坡211,jalan khalidi邮政编码, Muar, 84000	+6069526408
 7-Eleven	57440	59249	31	96	1	No 27, Ground Floor, Jalan Sulaiman Ninam Shah,, Jln Junid, Muar, 84000	
-Balai Polis Muar	62406	63967	48	96	1	Jalan Petri, Muar, 84000	+6069564868
+Balai Polis Muar	62406	63967	48	96	0	Jalan Petri, Muar, 84000	+6069564868
 Bata	65109	46955	289	96	1	Wetex Parade, Level 1 1-17 & 18, Jalan Ali, Muar, 84000	+6069516921
 CIMB Bank Muar	63869	48631	178	96	0	57-3 & 57-4, Jalan Sulaiman, Muar, 84000	+6069535399
 Fendy Fast Food - Burger, Roti john	60990	53751	74	96	1	Jln Abdul Rahman, Muar, 84000	+60123035372
@@ -159,8 +159,8 @@ The Coffee Bean & Tea Leaf	64016	47906	10	96	1	G01 & 02, Wetex Parade, No. 69 Ja
 Warung Roti Canai Sedap	57531	50251	16	96	1	Jalan Abdul Rahman, Muar, 84000	
 一品麻辣香锅	61610	54016	11	96	1	Jln Abdul Rahman, Muar, 84000	+601111283380
 福州包点及面专卖店 Kedai Makanan Fu Zhou(贪吃街)	65461	45929	329	96	1	25, Jalan Haji Abu, Muar, 84000	+60175381301
-美顺西果茶餐室	59739	47118	44	96	1	4，jalan petrie, Muar, 84000	+60167175923
-美顺西果茶餐室	62538	46725	44	96	1	4，jalan petrie, Muar, 84000	+60167175923
+美顺西果茶餐室	59739	47118	44	96	0	4，jalan petrie, Muar, 84000	+60167175923
+美顺西果茶餐室	62538	46725	44	0	0	4，jalan petrie, Muar, 84000	+60167175923
 Bank Islam Malaysia Berhad	65359	47708	512	95	1	Ground & Mezzanine Floor, No. 75-4 & 75-5, Jalan Arab, Muar, 84000	+6069528301
 Carrie Kerk Specialist Clinic	63635	47368	88	95	1	116, Jalan Meriam, Muar, 84000	+6069513431
 CelcomDigi Express Store Muar - Jln Meriam	64250	47282	288	95	1	No 158A Jalan Meriam 84000 Muar Johor	
@@ -188,7 +188,7 @@ klinik pergigian salmah	64643	46489	35	95	1	27, Jalan Sayang, Muar, 84000	+60695
 基督教麻坡恩典长老会	62691	21917	145	95	1	10, Jln Plaza 2, Muar, 84000	
 柔佛蔴坡五馬路斗母宮	64813	49192	90	95	1	Jalan Arab Chinese Temple, Parit Bakar, 84000	+601139920613
 Asam Pedas Kesang	40294	21443	44	94	0	asam pedas kesang, 84000	+601126376884
-Balai Polis Muar	61366	46956	48	94	1	Jalan Petri, Muar, 84000	+6069564868
+Balai Polis Muar	61366	46956	48	0	0	Jalan Petri, Muar, 84000	+6069564868
 Beriani Gam Pak Mail	62134	46877	44	94	1	11, Jalan Petrie, Muar, 84000	+6069595100
 Hotel Kingdom	64193	47263	1	94	1	Jalan Sisi, Muar, 84000	+60122712401
 IPS Software Sdn Bhd	55614	57592	426	94	1	No 100-1, Ground Floor, Jln Junid, Muar, 84000	+60169774567
@@ -231,7 +231,7 @@ Restoran Lembah Rasa	53333	8312	2	93	0	Jln Muar - Tangkak, Kesang, 84900	+601670
 Sjkc Pui Nan	52662	22942	40	93	1	Muar	
 THE STORE MUAR	64233	48486	13	93	1	WETEX PARADE, JALAN ALI, 84000 MUAR, JOHOR	
 Tanjung Emas Park	54693	45400	27	93	1	4, 5, Muar, 84000	
-Tanjung Ketapang	52133	46564	27	93	1	Jalan Sultanah, Muar, 84000	
+Tanjung Ketapang	52133	46564	27	0	0	Jalan Sultanah, Muar, 84000	
 Yue Fusion Cuisine	63863	49077	292	93	0	No 1, Jalan Ibrahim, Muar, 84000	+60126213169
 satay dhuha	61508	46663	121	93	1	Muar, 84000	+60147760661
 平亚眼镜公司 Kedai Cermin Mata Peng Ah	64773	48006	258	93	1	60 Jalan Sisi, Muar, 84000	+60126233417
@@ -315,7 +315,7 @@ Care clinic 关怀诊疗所	58447	60111	188	0	0	5 Jalan Pandamaran, Pelabuhan Kl
 Gadget Runner Muar	62526	49157	53	89	1	Bangunan Koperasi Guru Agama Johor, Jalan Othman, Muar, 84000	+601132376197
 HS 777 Car Wash	63294	47453	404	89	1	3, Tingkat, No. 134, Bilik, 1, Jalan Meriam, Muar, 84000	+60146364275
 KTC Accountant Institute Muar Branch	62333	46996	355	89	1	1 Jalan Sulaiman, Muar, 84000	+6069533185
-LS Car Accessories And Tinted Service Centre	61701	53911	280	89	1	383 Jalan Abdul Rahman, Muar, 84000	+60126451642
+LS Car Accessories And Tinted Service Centre	61701	53911	280	0	0	383 Jalan Abdul Rahman, Muar, 84000	+60126451642
 Masjid At-Taqwa	33342	8506	36	89	0	Kesang, 84000	
 Muar Hardware	62759	55309	71	89	1	120, Jln Abdul Rahman, Muar, 84000	+6069100111
 Petronas	60455	22983	41	89	0	Pintasan Muar, 84000	+60173288717
@@ -394,8 +394,8 @@ Terminal Feri Muar - Dumai Indonesia	64585	45325	8	86	1	Muar
 The Regis Hair Studio	63527	56471	111	86	1	18, tkt bawah Jln. Perdana, 15, Jln Abdul Rahman, Muar, 84000	+6069515888
 Thursday's Burger	58248	36730	74	86	1	Jalan Sri Tanjung Indah 4, Muar, 84000	+601127207256
 Uptown Maharani Muar	63630	46562	602	86	0	Jalan Sisi, Muar, 84000	+601127880174
-金禧門小食	64801	65277	10	86	1	Jalan Khalidi, Muar, 84000	
-金禧門小食	59375	54557	10	86	1	Jalan Khalidi, Muar, 84000	
+金禧門小食	64801	65277	10	86	0	Jalan Khalidi, Muar, 84000	
+金禧門小食	59375	54557	10	0	0	Jalan Khalidi, Muar, 84000	
 7-Eleven	61069	53710	31	85	1	No 41-17 (GF, Jln Abdul Rahman, Muar, 84000	+6069533428
 Akoda Resources	61513	37095	72	85	1	K53, Jalan Perindustrian 3, Muar, 84000	+60109338550
 GIATMARA Prima Ledang	64796	39809	287	85	1	Lot PTD 4570, Kawasan Perindustrian Tanjung Agas, Johor, Muar, 84000	+6069535004
@@ -411,7 +411,7 @@ New Soul Thai Muar	64842	45807	2	85	1	20 Jalan Haji Abu, Muar, 84000	+6017331892
 Pejabat Majlis Agama Islam Johor Daerah Muar	58379	47093	90	85	1	Jalan Petrie, Muar, 84000	+6069534263
 Pos System Solution	55546	57422	637	85	1	1st Floor, No.100-1, Jalan Junid, Muar, 84000	+60126789998
 Putu Piring Maharani	53174	32986	147	85	1	3 Jalan Rajawali 1, Muar, 84000	+60136206778
-Qzone Ycs Sdn Bhd	65303	46832	430	85	1	33-2(2nd LEVER) & 33-3(2nd LEVEL) Jalan Ali, 84000 Muar, Johor	+6069104277
+Qzone Ycs Sdn Bhd	65303	46832	430	0	0	33-2(2nd LEVER) & 33-3(2nd LEVEL) Jalan Ali, 84000 Muar, Johor	+6069104277
 Restoran Intan Asam Pedas	58436	36452	2	85	1	1-21, Jalan Kesang, Muar, 84000	+60126482500
 Restoran Papa Kim	64176	47297	10	85	1	62 Jalan Sisi, Muar, 84000	
 Ria Money Transfer	65388	45312	26	85	1	No. 122, Jalan Abdullah, Muar, 84000	+601800882077
@@ -490,14 +490,14 @@ Syarikat S.A. Kader	63459	46365	338	82	1	3, Jalan Sisi, Muar, 84000	+60122834484
 Sykt Hiap Hoe Heng Trading Sdn Bhd-Muar	64654	47409	268	82	1	66 Jalan Ali, Muar, 84000	+6069534888
 Warung Barikht Razak Bandung	52486	11592	44	82	1	Warung barikht lorong mokmin, 129, Jln Muar - Tangkak, Kesang, 84400	+60166420690
 meebandungabubakarhanipah1930	54698	45993	2	82	1	No9 , Medan Selera Tanjung Emas, Muar, 84000	+60122590046
-古灵殿	53287	54523	90	82	1	PEKAN RAWANG,SG SENDOK,JALAN PANTAI LAYANG, Sungai Mati, 84400	+60127579579
+古灵殿	53287	54523	90	0	0	PEKAN RAWANG,SG SENDOK,JALAN PANTAI LAYANG, Sungai Mati, 84400	+60127579579
 川鄉重庆火锅馆 (麻坡)	59966	54346	11	82	1	36-4 & 36-5, Jalan Khalidi, Muar, 84000	+60176115899
 醉仙阁Muar	55580	57807	226	82	0	Lorong Kenangan ,Jalan Junid, Muar	
 Angkatan Pertahanan Awam Malaysia	52491	50276	133	81	1	JKR 205, Jalan Timbalan, Muar, 84000	+6069523688
 Crystal Industrial Integrated	63596	38768	262	81	1	K49, Jalan Perindustrian 10, Muar, 84000	+6069542628
 EZ Barbershop	64682	49434	110	81	1	JTA 2, Jalan Sulaiman, Muar, 84000	+60197455006
-Golden Life Upholstery Sdn Bhd	59710	877	86	81	1	LOT 3646 BANGUNAN HONG SENG AUTO SPARE PARTS SUPPLIER SDN BHD, Muar, 84400	+60126784470
-Golden Life Upholstery Sdn Bhd	54818	30646	86	81	1	LOT 3646 BANGUNAN HONG SENG AUTO SPARE PARTS SUPPLIER SDN BHD, Muar, 84400	+60126784470
+Golden Life Upholstery Sdn Bhd	59710	877	86	81	0	LOT 3646 BANGUNAN HONG SENG AUTO SPARE PARTS SUPPLIER SDN BHD, Muar, 84400	+60126784470
+Golden Life Upholstery Sdn Bhd	54818	30646	86	0	0	LOT 3646 BANGUNAN HONG SENG AUTO SPARE PARTS SUPPLIER SDN BHD, Muar, 84400	+60126784470
 K L Broadway Sdn. Bhd.	60472	38799	124	81	1	PTD 7517, Jln Perindustrian, Muar, 84000	+6069513633
 Laundry Express	58453	37328	100	81	0	24, Jln Sri Tanjung Indah Utama, Muar, 84000	
 Organic Kitchen	60091	53598	2	81	1	13, Jalan Khalidi, Muar, 84000	+6069543999
@@ -580,7 +580,7 @@ Abo Heidar Herbs	62588	46256	350	77	0	G-13, Kompleks Pekan Rabu Maharani, Muar, 
 AkaidoMalaysia	59232	24693	71	77	1	15 Jalan Sierra 2, Muar, 84000	+60103686833
 Alivila	53890	53294	113	77	0	No.15-3, Jalan Junid, Muar, 84000	+60126794789
 Asrama Anak2 Yatim Islam Muar	58953	47362	232	77	0	Jalan Petri, Muar	
-Auto Today Sdn Bhd	61480	52701	383	77	1	2 Jalan Sri Temenggong 1, Muar, 84000	+60126601313
+Auto Today Sdn Bhd	61480	52701	383	0	0	2 Jalan Sri Temenggong 1, Muar, 84000	+60126601313
 Ayu Café	61679	46708	28	77	0	Muar Traders Hotel, 16 Jalan Petrie, 84000	
 Bakerhouse Confectionery	63994	47992	68	77	1	G17, Jalan Ali, Muar, 84000	+6069544426
 Ban Guan Heng Engineering Hardware Co	65331	47033	441	77	1	No. 22 Jalan Ali, Muar, 84000	+6069522375
@@ -705,8 +705,8 @@ Warung Rakyat	61798	51824	16	76	0	1 TINGKAT, 43, 2, Jalan Khalidi, Muar, 84000
 小明啫啫煲 Xiao Ming Zhe Zhe Pot	60239	62995	28	76	1	3 Jalan Warisan, Muar, 84000	+60127615757
 柔佛州雷州会馆	64580	47779	98	76	0	46, Jalan Sisi, Muar, 84000	
 潮小碗 • 小碗菜 • Ys Chao Mini Bowl	60404	62965	11	76	1	9 Jalan Warisan 3, Muar, 84000	+60167713169
-麻坡金枝路玉封玄聖宫	63698	46718	90	76	0	Lorong Kim Kee, Muar, 84300	
-Bread Zone	63425	55526	2	75	1	1 Jalan Bakri, Muar, 84000	+60142757839
+麻坡金枝路玉封玄聖宫	63698	46718	90	0	0	Lorong Kim Kee, Muar, 84300	
+Bread Zone	63425	55526	2	0	0	1 Jalan Bakri, Muar, 84000	+60142757839
 Destiny Academy	60649	61972	287	75	1	No.5, Jalan Warisan, Jalan Junid, Taman Warisan, Johor, Jalan Warisan, Taman Warisan, Muar, 84000	+6069534395
 D’Impian Agro Farm	59574	59718	8	75	1	229 Jalan Muar, 84000	+60187939749
 Gedong Fesyen	64267	47455	323	75	1	61-1, Jalan Sisi, Muar, 84000	+6069527740
@@ -782,8 +782,8 @@ Jeti Tanjung Emas	53953	44884	27	72	0	Jalan Petri, Muar, 84000
 Majlis Sukan Daerah Muar	61047	46866	331	72	1	Bangunan Istana Tanjung, Jalan Petri, Muar	+60126020402
 Masjid Tjg Emas, Muar..	58470	46862	36	72	1	Muar	
 Mom and Baby Your Baby Store Trading	56922	58726	386	72	1	No. 1, Jalan Sulaiman Ninam Shah, Muar, 84000	+60176060148
-Restoran Cobek Ayam Gepuk	58311	36450	2	72	1	FC05, Medan Selera Econsave Bakri, Muar, 84000	+60197792761
-Restoran Cobek Ayam Gepuk	63243	48741	2	72	1	FC05, Medan Selera Econsave Bakri, Muar, 84000	+60197792761
+Restoran Cobek Ayam Gepuk	58311	36450	2	72	0	FC05, Medan Selera Econsave Bakri, Muar, 84000	+60197792761
+Restoran Cobek Ayam Gepuk	63243	48741	2	0	0	FC05, Medan Selera Econsave Bakri, Muar, 84000	+60197792761
 Taman Karang Indah	38087	11903	64	72	0	Jalan Kesang, 84000	
 Tmn Sri Gading	52843	30147	64	72	0	Muar	
 南行宫	59176	24522	90	72	1	27, Muar, 84000	+60176881110
@@ -881,7 +881,7 @@ Hana Mulan Beauty Spa	59972	59996	111	66	0	Lot Kedai No.4, Taman Bahagia, \nJala
 Herb Poetry 本草序 - 廖艾琦中醫診所	57065	58737	188	66	0	7a Jalan Sulaiman Ninam Shah, Muar, 84000	+60126022110
 Hotel Riwa Muar	64887	46647	1	66	0	No 2, LORONG SAYANG, Muar, 84000	+601155537711
 Muar Marina Bay	59750	47118	211	66	0	Kompleks Marina Bay, Jalan Petri, Tanjung Emas, Muar, 84000	+6069538677
-Muar Marina Bay	54972	45642	211	66	0	Kompleks Marina Bay, Jalan Petri, Tanjung Emas, Muar, 84000	+6069538677
+Muar Marina Bay	54972	45642	211	0	0	Kompleks Marina Bay, Jalan Petri, Tanjung Emas, Muar, 84000	+6069538677
 Naelofar Hijab Muar	63226	46371	25	66	0	19, Jalan Maharani, Muar, 84000	+601126657903
 Sekolah Agama Parit Kadi Muar Johor	51649	50172	40	66	0	Jalan Sultan Ibrahim, Muar, 84000	
 Tabika Perpaduan Taman Khalidi Baru	57088	55302	106	66	0	Jalan Hang Tuah, Muar, 84000	+60197907941
@@ -904,7 +904,7 @@ Surau Kampung Kenangan Seri Tanjung	58868	38222	232	65	0	Muar
 Wak Man Ikan Bakar/ Asam Pedas Medan Ikan Bakar Sabak Awor Gerai No 10	60933	29245	95	65	0	Jalan Ismail,Muar,Johor, 84000	+601117534116
 Warong Napi and Aishah	53168	33240	16	65	0	TANJUNG AGAS, Jalan Rajawali 7, Muar, 84900	+60183259203
 Wonderful Machinery	59215	24598	136	65	0	No. 21 & 23, Jln Sierra 2, Muar, 84000	+60126319266
-原梦心 Northstar Academy	61190	49555	50	65	0	29 Jalan Mohamadiah, Muar, 84000	+60147380436
+原梦心 Northstar Academy	61190	49555	50	0	0	29 Jalan Mohamadiah, Muar, 84000	+60147380436
 麻坡聖德壇	60211	24241	90	65	0	2 Jalan Sierra, Muar, 84000	+60176502990
 Al Ikhsan	63857	47904	372	64	0	92 & 94, Jalan Ali, Muar, 84000	+60127884374
 Baharom Homestay	56871	35964	70	64	0	91-18A, 91-18B, 91-19 & 91-20, Muar, 84000	+60173967879
@@ -953,7 +953,7 @@ Nlh&Ckk Perfection Homestay	61462	57297	1	62	0	52 Jalan Perdana, Muar, 84000	+60
 PETRONAS Tanjung Agas	64267	37597	41	62	0	Jalan Perindustrian, Muar	+6079517491
 Rumah Makan Miah	65433	64220	2	62	0	8, Jalan Cempaka Sari 1/4, Muar, 84000	+60172556206
 Sikh Temple Muar	61462	51239	90	62	0	Jalan Mohamadiah, Muar, 84000	
-WooBi Design	28421	3894	45	62	0	Woobi Design, No.27, Bazar MARA Muar, Jalan Abdullah, 84000	+60127366993
+WooBi Design	28421	3894	45	0	0	Woobi Design, No.27, Bazar MARA Muar, Jalan Abdullah, 84000	+60127366993
 小屋家庭式饭粥	65461	45985	28	62	0	27, Jalan Haji Abu, Muar, 84000	+60192791833
 Alam Mayang Muar	59278	47088	225	61	0	No 2, Jalan Petri, Taman Sri Tanjung, Muar, 84000	+60162042953
 AnakM. Muar	64107	46954	211	61	0	31, JALAN MAHARANI, Muar, 84000	+60143696057
@@ -1123,7 +1123,7 @@ Sejati Nursery	64722	65166	6	52	0	6 Jalan Merbau, Muar, 84000	+60126667077
 VIVO Malaysia Super Vivo It	62970	47461	53	52	0	no 63, 3, Jalan Ali, Muar, 84000	+60177748273
 Vesta Mobix	32973	6733	53	52	0	7 Jalan Putra 3, Kesang, 84000	+601153802129
 Yeo Hock Thye & Co	61559	48349	342	52	0	No 201-A,1st,Floor.Jalan Merliam, Muar, 84000	+6069529007
-Yeo Hock Thye & Co	61405	53974	342	52	0	No 201-A,1st,Floor.Jalan Merliam, Muar, 84000	+6069529007
+Yeo Hock Thye & Co	61405	53974	342	0	0	No 201-A,1st,Floor.Jalan Merliam, Muar, 84000	+6069529007
 31 Penambang Station Nasi Lemak	60035	39873	2	51	0	Jalan Kesang, Muar, 84000	+60194776457
 888飲食坊	63499	48140	10	51	0	Lot 2678 Jalan Sulaimam, Muar, 84000	+60176173651
 Balai Polis Parit Bunga	51700	23496	48	0	0	Muar	

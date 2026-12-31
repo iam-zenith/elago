@@ -40,8 +40,8 @@ Taman Langat Jaya	9528	55795	64	94	0	1, Jalan Berjaya 1, Banting, 42700
 Bengkel Kayu Olak Lempit (MHS Kraft Enterprise)	57929	51593	86	93	1	LOT 2672, JALAN HJ. WAHAB, Banting, 42700	+601133163445
 Kuala Langat Syariah Lower Court	11212	41770	307	93	1	Persiaran, Jalan Sultan Abdul Aziz Shah, Banting, 42700	+60331872421
 Pos Malaysia Banting	5910	58758	82	93	1	Jalan Stadium Telok Datok 郵區編號:, Banting, 42700	+60331803248
-Qur Qur Resources	5717	3742	135	93	1	3037 Jalan Yusof 1, Jenjarom, 42600	+601129003030
-Qur Qur Resources	13790	7217	135	93	1	3037 Jalan Yusof 1, Jenjarom, 42600	+601129003030
+Qur Qur Resources	5717	3742	135	93	0	3037 Jalan Yusof 1, Jenjarom, 42600	+601129003030
+Qur Qur Resources	13790	7217	135	0	0	3037 Jalan Yusof 1, Jenjarom, 42600	+601129003030
 SK Olak Lempit, Banting	4016	57623	40	93	1	Sekolah Kebangsaan Olak Lempit, Banting, 42700	+60331491381
 Zetcom Business and Sports Centre	62958	48345	72	93	0	Jalan Camar 1, Banting, 42700	+60331493393
 万津南海观音放生亭	2093	49411	30	93	1	Jalan Telok Bunut, Banting	
@@ -81,7 +81,7 @@ Pulau Kempas Orang Asli Community Cultural Centre	60876	22364	98	86	1	Kampung Or
 Garage Boutique 149	27107	10226	25	85	1	Jalan Enggang, Jenjarom, 42700	+60172737047
 Klinik Pakar Kanak-kanak S.M. Selvakumar	13033	57632	159	85	1	6, Jalan Emas 2, Banting, 42700	+60331870932
 Makmal Veterinar Zon Tengah, Jabatan Perkhidmatan Veterinar	1325	51919	133	85	1	Jalan Nilai-Banting	
-仁嘉隆益群幼儿园	14409	11813	106	85	1	Lot 6305,Taman Seri Jarom,42600 Jenjarom.	+60331914586
+仁嘉隆益群幼儿园	14409	11813	106	0	0	Lot 6305,Taman Seri Jarom,42600 Jenjarom.	+60331914586
 A Force Machinery Parts Sdn Bhd	13858	56145	262	84	1	No12,Jalan MJ48,Taman Manggis Jaya, Banting, 42700	+601139883699
 Kedai Wak Ajis	16264	51946	16	84	1	Jln Rambutan, Banting, 42700	+601169694897
 Klinik Desa Kg. Jenjarom	8220	7726	34	84	1	Jenjarom, 42600	
@@ -153,9 +153,9 @@ Taman Desa Idaman	51398	44926	243	77	0	16, Jalan Idaman 5, 1, Jalan Kemat, Banti
 Taman Muhibbah, Banting	301	57565	64	77	0	Banting	
 Wellness Hub Telok Datok	2719	59902	49	77	0	Jalan Pegawai, Banting, 42700	
 AJ's Barbershop	57315	49983	110	76	0	Lot 2638, Jalan Damai, Banting, 42700	+60142388742
-CTMAI Fruits Nursery & Garden	56200	49668	298	76	0	PT 10736, Lorong Darussyifa, Batu 41, Kg Olak Lempit, Banting, 42700	+60173745880
+CTMAI Fruits Nursery & Garden	56200	49668	298	0	0	PT 10736, Lorong Darussyifa, Batu 41, Kg Olak Lempit, Banting, 42700	+60173745880
 Kedai TORI KARIM	38838	49791	30	76	0	41 Jalan Gate, Banting, 42700	
-Kedai TORI KARIM	48935	49426	30	76	0	41 Jalan Gate, Banting, 42700	
+Kedai TORI KARIM	48935	49426	30	0	0	41 Jalan Gate, Banting, 42700	
 Kg Sungai Kelambu Banting Selangor	10809	57593	127	76	0	Banting	
 Pasar malam Olak Lempit	60193	47700	13	76	0	Olak Lempit, Banting	
 Restoran Bismillah Maju	16133	55906	2	76	1	52, Jalan Emas 7, Banting, 42700	+60122527355
@@ -197,7 +197,7 @@ EL IceCream - Aiskrim katering	45021	58491	167	71	0	31 Jalan Suria 1A/9, Banting
 Jabatan Kerja Raya Daerah Kuala Langat	20826	54109	133	71	1	B18, Taman Sri Manggis, Banting, 42700	+60331871025
 Little Caliphs Sungai Manggis	12959	57663	106	71	1	2A, 2B & 4A, Jalan Emas 2, Banting, 42700	+60192106122
 Ndy Wood & Steel	5268	6743	6	71	0	52 Jalan Amanah, Jenjarom, 42600	+60182268733
-Sk (Asli) Bukit Cheding	45471	393	137	71	1	Jalan Busut Baru, Banting, 42700	
+Sk (Asli) Bukit Cheding	45471	393	137	0	0	Jalan Busut Baru, Banting, 42700	
 來福長壽店Lai Hock Casket&Funeral Service	16287	56320	483	71	1	44 Jalan Emas 8, Banting, 42700	+60193608788
 龍成参茸海味药行	5154	58774	304	0	0	40 Jalan Indah 2/1, Seri Kembangan, 43300	+60103667129
 Jueh Wood & Steel Enterprise	12202	3384	430	70	0	2245 Jalan Masjid, Jenjarom, 42600	+601120895250

@@ -85,13 +85,13 @@ Dibuk Cargo Services	15041	3556	4	90	1	Terminal Feri Kuala Perlis, 02000	+601335
 Dira Klinik Kereta - Car Service Centre	55779	298	150	90	1	4 Jalan Alor Setar-Kangar, Seriab, 01000	+60174219295
 Jabatan Perikanan Negeri Perlis	19859	3516	133	90	1	LOT 636, JALAN, Kuala Perlis, 02000	+6049851007
 Kereta Sewa Perlis Apix	60530	40070	107	90	1	Jalan kangar-alor star, Simpang Empat, 02700	+60144004229
-KolaKola	23046	17102	95	90	1	Lot 68 , Persiaran Pantai , Kuala Perlis, 02000	+60174260433
+KolaKola	23046	17102	95	90	0	Lot 68 , Persiaran Pantai , Kuala Perlis, 02000	+60174260433
 Lynda Ikan Bakar	15400	4911	95	90	1	Kuala Perlis	+60174053886
 Restoran Nelayan	19069	941	95	90	1	02000 Kuala Perlis, Perlis	+60199711442
-Smart World Management	23341	137	307	90	1	No 14, Taman Semarak II, Jalan Bukit Kubu, Kuala Perlis, 02000	+60134777400
+Smart World Management	23341	137	307	90	0	No 14, Taman Semarak II, Jalan Bukit Kubu, Kuala Perlis, 02000	+60134777400
 Kampung Tok Kaya, Kayang, Perlis	40015	18405	64	89	0	Kampung Tok Kaya kayang, Kuala Perlis	+60123456789
 Kampung Tok Kaya, Kayang, Perlis	49152	5575	64	89	0	Kampung Tok Kaya kayang, Kuala Perlis	+60123456789
-KolaKola	32398	12622	95	89	1	Lot 68 , Persiaran Pantai , Kuala Perlis, 02000	+60174260433
+KolaKola	32398	12622	95	0	0	Lot 68 , Persiaran Pantai , Kuala Perlis, 02000	+60174260433
 Komalaut	17300	6409	95	89	0	Kampong Kuala, Kuala Perlis, 02000	+60102406049
 Pasaraya Simpang Jaya	61798	42103	13	89	1	2885, BATAS LINTANG, Simpang Empat, 02700	+6049805532
 Pejabat Pos Simpang Empat	61075	45550	82	89	1	Syed Kassim, JKR 1576, Jalan Besar, Simpang Empat, 02700	+601300300300
@@ -110,9 +110,9 @@ Kg Sg Bugis ,perlis	54619	35562	64	87	0	Kg Sg Bugis, Perlis
 Klinik Kesihatan Simpang Empat, Perlis	62862	49612	34	87	1	Klinik Kesihatan Simpang Empat	
 Mai Cuba Cafe 3	19182	5080	28	87	1	Kuala, Kuala Perlis, 02000	+60175927854
 Nana Resort	21788	7423	70	87	1	Kuala Perlis	+60164400887
-Ombak Seafood	26248	25128	2	87	1	LOT 13, KOMA LAUT 2, 02000 KUALA PERLIS	+601116668131
-Ombak Seafood	19524	1705	2	87	1	LOT 13, KOMA LAUT 2, 02000 KUALA PERLIS	+601116668131
-Ombak Seafood	22163	14407	2	87	1	LOT 13, KOMA LAUT 2, 02000 KUALA PERLIS	+601116668131
+Ombak Seafood	26248	25128	2	87	0	LOT 13, KOMA LAUT 2, 02000 KUALA PERLIS	+601116668131
+Ombak Seafood	19524	1705	2	0	0	LOT 13, KOMA LAUT 2, 02000 KUALA PERLIS	+601116668131
+Ombak Seafood	22163	14407	2	0	0	LOT 13, KOMA LAUT 2, 02000 KUALA PERLIS	+601116668131
 SC Motel	21800	4959	1	87	1	20, Jalan Besar, Kuala Perlis, 02000	+6049851270
 Chop Kean Hin	61861	45878	299	86	1	49, Pekan Simpang Empat, 02700	+60124277396
 Halal Park Kuala Perlis	24587	9647	135	86	1	No.5&6,Halal Park Mara,Kawasan I ndustri, Kuala Perlis, 02000	
@@ -155,7 +155,7 @@ Tham Motel and Restoran	19370	2226	1	82	1	36, Jalan Miri, Taman Sentosa, Kuala P
 Kg Sungai Berembang Perlis	36454	34108	64	81	0		
 Kg Sungai Berembang Perlis	31584	33186	64	81	0		
 Sk Kayang	53094	5291	50	81	1	81, Kampung Titi Serong, Seriab, 01000	+6049764357
-Sk. Sungai Baru	42820	50572	50	81	1	Jalan Sungai Baru, Simpang Empat, 02700	+6049805137
+Sk. Sungai Baru	42820	50572	50	81	0	Jalan Sungai Baru, Simpang Empat, 02700	+6049805137
 Surau Ibnu Khaldun	28182	5076	36	81	1	Taman Semarak, Kuala Perlis, 02000	
 Yong Homestay	20980	8502	70	81	1	6, Jalan Senangin, Kuala, Kuala Perlis, 02000	+60172942337
 D'Kola Ikan Bakar	27153	4263	2	80	1	Jalan Bukit Kubu, Kuala Perlis, 02000	+60174495752
@@ -229,7 +229,7 @@ Kurong Tengar	26270	26151	307	76	0	Kuala Perlis, 02000	+60134518170
 Pasar Malam Simpang Empat	61599	47569	196	76	1	R7, Simpang Empat, 02700	
 Pasaraya Kola	18693	3346	135	76	1	119 & 121, Jalan Siakap Satu, Kuala Perlis, 02000	+601136081318
 Perlis Power Plant	36271	46910	437	76	1	Kampung Sungai Berembang, 02000	+6049806035
-The SomSom Soup House HQ	27391	5232	409	76	1	ETANAIM KITCHEN KUALA PERLIS \nTerus Teritip, Lot 634, Jalan Bukit Kubu, 02000 Kuala Perlis, Perlis (jalan menuju ke IKBN berhadapan TAMAN SEMARAK)	+60164264586
+The SomSom Soup House HQ	27391	5232	409	76	0	ETANAIM KITCHEN KUALA PERLIS \nTerus Teritip, Lot 634, Jalan Bukit Kubu, 02000 Kuala Perlis, Perlis (jalan menuju ke IKBN berhadapan TAMAN SEMARAK)	+60164264586
 World Smart	27050	4928	4	76	1	No 12 lot taman semarak 2 jalan bukit kubu kuala perlis, 02000	+60124777800
 ESR Motor	56115	962	417	75	1	no 8 plaza mara, Seriab, 01000	+60124981897
 Kampung Behor Lateh, Kayang, Perlis	56314	13166	64	75	0	Kayang	
@@ -309,7 +309,7 @@ Pasar Awam Kuala Perlis	20832	11	13	67	0	Kuala Perlis
 Perniagaan Perabut Ko	21071	882	86	67	0	78, Jalan Sarawak, Kuala Perlis, 02000	+6049855445
 TY Holidays	16281	3142	8	67	0	No. 41, Persiaran Putra Timur 1 Kompleks Jeti Baru, Kuala Perlis, 02000	+60194182617
 Warung Mak Long Gayah	34565	22875	74	67	0	Lorong Jenahak, Kg. Kurung Tengar, Kuala Perlis, 02000	+60174715224
-Cik Eira IKAN BAKAR	14831	4059	2	66	0	LOT 5, KONTENA KOMA LAUT, JALAN JETI KUALA PERLIS, 02000	+60174581833
+Cik Eira IKAN BAKAR	14831	4059	2	0	0	LOT 5, KONTENA KOMA LAUT, JALAN JETI KUALA PERLIS, 02000	+60174581833
 Eighty Nine Car Wash Seriab	56092	869	274	66	0	seriab, jalan gua sami, 01000	+60195137326
 AMZ Catering Murah	52872	62903	291	65	0	KAMPUNG, NO 46, JALAN, Simpang Empat, 02700	+60164493567
 Aisy Foodies	19501	2063	28	65	0	Jalan Sarawak, Kuala Perlis, 02000	+601173160534
@@ -321,7 +321,7 @@ Tadika Tom & Mary	22573	4899	106	65	0	49, Lorong 2, Kuala Perlis, 02000	+6016490
 Anjung Pinang Seafood - SM11	22124	2775	95	64	0	SM11, Berhadapan Hotel Putra Brasama, Kuala Perlis, 02000	+60174245236
 Jitheng Enterprise	19376	1707	31	64	0	8b, Jalan Sarawak, Kuala Perlis, 02000	+60176995246
 Lizamat ikan bakar kola	14831	4059	95	64	0	lot 6 komalaut, Kuala Perlis, 02000	+60125324806
-Lizamat ikan bakar kola	17220	6127	95	64	0	lot 6 komalaut, Kuala Perlis, 02000	+60125324806
+Lizamat ikan bakar kola	17220	6127	95	0	0	lot 6 komalaut, Kuala Perlis, 02000	+60125324806
 Pos Malaysia Kuala Perlis	19853	3805	82	64	0	Pekan Kuala Perlis, 02000	+6049854242
 rohani ikan bakar	16657	6605	267	64	0	Lot SM 6, Persiaran Putra Timur, Kuala Perlis, 02000	+60174346685
 Fareha Stokis	53373	4800	310	63	0	15 E, Depan Sekolah Kebangsaan Kayang, Jalan Kuala Perlis, 01000	+60196942223

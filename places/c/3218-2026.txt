@@ -8,8 +8,8 @@ SK Peserai	55642	62499	50	98	1	KM 4, Jln Peserai, Batu Pahat, 83000	+6074138159
 SK Seri Tanjong	57867	16769	50	98	1	KAMPUNG Selulun Tongkang Pechah Batu Pahat, 83500	+6074152446
 Tadika Al-Baghdadi	42001	60504	106	98	1	5, 4A, Jln Peserai, Batu Pahat, 83000	+60177200747
 Asam Pedas Pantai Kak Yati	47154	60599	2	97	1	Lorong Haji Wahid, Batu Pahat, 83000	+60137887947
-Biostar Resources	61189	55313	101	97	1	27A,Kampung Bintang,Mukim 3 Peserai, Batu Pahat, 83000	+60127361992
-Biostar Resources	46131	53587	101	97	1	27A,Kampung Bintang,Mukim 3 Peserai, Batu Pahat, 83000	+60127361992
+Biostar Resources	61189	55313	101	97	0	27A,Kampung Bintang,Mukim 3 Peserai, Batu Pahat, 83000	+60127361992
+Biostar Resources	46131	53587	101	0	0	27A,Kampung Bintang,Mukim 3 Peserai, Batu Pahat, 83000	+60127361992
 SMK Dato' Onn	41858	59972	102	97	1	SMK Dato' Onn, Batu Pahat, 83020	+6074138453
 Sri Peserai Homestay	47007	60805	1	97	1	6 Jalan Peserai Jaya, Batu Pahat, 83000	+601116373234
 Fit Zone	15638	119	49	96	1	99A, Jalan Sri Sulong, Parit Sulong, 83500	+6583827751
@@ -25,7 +25,7 @@ Masjid Jamek Simpang Lima, Batu Pahat	41858	60273	90	95	1	Batu Pahat
 Pasar Tani Jumaat Taman Industri Sri Sulong	17254	2846	135	95	1	Jalan Sri Sulong 1, Parit Sulong, 83000	
 Warong Wak Misai	54670	62645	16	95	1	Jln Peserai, Batu Pahat, 83000	+60177207879
 Han's Coffee	56206	62315	10	94	1	Lorong Sekolah Kebangsaan Peserai Batu 2, Batu Pahat, 83000	+60124445053
-IBBNU RAHIM Global Sdn Bhd	63852	58617	135	94	1	24a Jalan Dedaru, Batu Pahat, 83000	+60177403400
+IBBNU RAHIM Global Sdn Bhd	63852	58617	135	0	0	24a Jalan Dedaru, Batu Pahat, 83000	+60177403400
 Masjid Jamek Simpang Lima	39492	60300	36	94	1	Jalan Muar, Simpang Lima, Batu Pahat, 83020	+601159962234
 Sugeh Rasa D'House	4573	56472	2	94	0	Jln Parit Haji Bajuri, Batu Pahat, 83000	+60197612214
 Warung Pak Jabit	65337	44358	44	94	1	Jalan Kampung Parit Gantong, Batu Pahat, 83000	
@@ -38,8 +38,8 @@ Peserai Batu Pahat	62384	63436	80	92	1	Jalan Peserai, Batu Pahat
 Sekolah Menengah Kebangsaan Dato Onn	41466	59924	50	92	0	Jalan Bakau Condong, Batu Pahat, 83000	
 Super One Stockmart	61587	57544	13	92	1	Lot 729, Lorong Bintang, Mukim Peserai, Batu Pahat, 83000	+6074139000
 Tadika Mutiara Ghufran	41790	63756	106	92	1	Parit Lintang Kajang Laut, Batu Pahat, 83000	+60177846165
-Klinik Sri Sulong	13357	4918	34	91	1	50 Jalan Sri Sulong 1, Parit Sulong, 83500	
-Klinik Sri Sulong	17191	2698	34	91	1	50 Jalan Sri Sulong 1, Parit Sulong, 83500	
+Klinik Sri Sulong	13357	4918	34	91	0	50 Jalan Sri Sulong 1, Parit Sulong, 83500	
+Klinik Sri Sulong	17191	2698	34	0	0	50 Jalan Sri Sulong 1, Parit Sulong, 83500	
 Surau An Nur	29178	15306	36	91	1	Simpang Kiri, 83500	
 Warisan Satay Simpang Lima	39458	57843	16	91	1	Batu Pahat, 83000	+60123890420
 Jom ngeteh Tmn Emas Suria	57764	61687	10	90	1	Lorong Emas Suria, Batu Pahat, 83000	+60197299551
@@ -60,11 +60,11 @@ Masjid Jamek Batu Putih Laut	33382	30516	36	88	0	Kampung Batu Puteh, Batu Pahat,
 11 Yard Cafe	54186	62653	28	87	1	Jln Peserai, Batu Pahat, 83000	+60166060057
 1995 Corner	54266	63012	44	87	1	Lorong Haji Md Jidi, Batu Pahat, 83000	+60106691173
 Taman Seri Sulong	36226	42224	77	87	1	Seri Sulong, Jalan Simpang Lima/Parit Sulong, Batu Pahat, 83500	+6072830173
-Tyreplus - Sin Chu Hin Sdn Bhd- Parit Sulong Branch	36226	42224	150	87	0	LOT 602, Jalan Simpang Lima, Batu Pahat, 83500	
+Tyreplus - Sin Chu Hin Sdn Bhd- Parit Sulong Branch	36226	42224	150	0	0	LOT 602, Jalan Simpang Lima, Batu Pahat, 83500	
 Jelita Solehah Butik	15434	3011	475	86	1	12 Jalan Sri Sulong 12, Parit Sulong, 83500	+60137181780
 Jie Corner	62669	54989	139	86	1	16 Lorong 3, Batu Pahat, 83000	+60127293771
 Klinik Desa Batu Puteh	34019	32894	295	86	0	Jalan Behor Temak Bagan, Batu Pahat, 83000	+6074545900
-OverHype	56308	63508	289	86	1	The Summit Batu Pahat, 88 Jalan Bakau Condong, 83000	+60187873153
+OverHype	56308	63508	289	0	0	The Summit Batu Pahat, 88 Jalan Bakau Condong, 83000	+60187873153
 SS teleshop	16531	1653	144	86	1	Parit Sulong, 83500	+60127046175
 Tahfiz Al-Quran Darul Tuba Batu Pahat	64489	56816	56	86	1	Kompleks Darul Falah, Lot 497, Jalan Parit Kota, Kg. Dalam, Batu Pahat, 83000	+6074138808
 Taman Industri Sri Sulong, Parit Sulong	15678	318	27	86	1	96 Jalan Sri Sulong 1, Parit Sulong, 83500	+6000000083500
@@ -133,7 +133,7 @@ Masjid Jamek Kampung Parit Ju	48270	8098	36	77	0	Kampung Parit Ju, Simpang Kiri,
 Masjid Kg Parit Abdul Rahman	39969	6202	90	77	1	Simpang Kiri	
 Momoyo	15752	349	167	77	0	100, Jalan Sri Sulong, Parit Sulong, 83500	
 Nasi Kerabu Tumis Taman Warisan	56985	61931	74	77	0	1–5 Jalan Warisan 1, Batu Pahat, 83000	
-NexusLED Green Technology Sdn. Bhd.	17453	6736	358	77	0	No.6, Jalan Sri Sulong Selatan, Taman Industri Sri Sulong, Parit Sulong, 83000	+6074102159
+NexusLED Green Technology Sdn. Bhd.	17453	6736	358	0	0	No.6, Jalan Sri Sulong Selatan, Taman Industri Sri Sulong, Parit Sulong, 83000	+6074102159
 Nz Car Wash	58265	61354	404	77	0	Jalan Peserai, Batu Pahat, 83000	
 Pak Alwee Asam Pedas	14478	59762	95	77	0	Parit Moin 1, Batu Pahat, 83000	
 Parit Haji Bajuri, Bagan, Batu Pahat. Johor.	5017	58378	64	77	0	Kampung Parit Haji Bajuri, Mukim 2 Bagan, Batu Pahat, 83600	+6007462951
@@ -155,7 +155,7 @@ Warung Mak Kam	63835	58407	2	76	1	Jln Peserai, Batu Pahat, 83000	+60177968243
 Warung PINK Sri Sulong	10910	6425	2	76	0	Gerai, 16, Jalan Sri Sulong, Parit Sulong, 83500	+601127620614
 Aisyaa Cafe Batu Pahat	63794	58362	28	75	1	Lot431, Jln Peserai, Batu Pahat, 83000	+60183504879
 Hospital putra batu pahat	1581	56015	275	75	1	Batu Pahat	
-Kampung Parit Kassim	61388	14275	64	75	0	Kampung Parit Kassim Mk 6, Batu Pahat, 83000	
+Kampung Parit Kassim	61388	14275	64	0	0	Kampung Parit Kassim Mk 6, Batu Pahat, 83000	
 Lian Huat Bakery Machinery Sdn. Bhd	37825	50555	68	75	0	Jalan Batu Putih,Kampung Peserai Kecil, Batu Pahat	
 Sekolah Rendah Tahfiz Al-Ma'arif	56297	62614	40	75	1	Bagan	+601126147976
 Kampung Mampan	37171	43633	64	74	0	Mukim 4 Simpang Lima, Batu Pahat, 83020	+60196004787
@@ -208,7 +208,7 @@ Kg Dalam Peserai Batu Pahat	53179	58077	64	70	0	Batu Pahat
 Masjid Ar Raudhah Peserai Batu Pahat	53253	62294	36	70	0	Lorong Masjid, Batu Pahat	
 Mee Racun Tulang Taman sri jaya viral	39725	60280	2	70	0	Jalan Batu Pahat-Muar, 83000	
 Parit Jabong, Batu Pahat, Johor	64500	14273	64	70	0	Kampung Parit Jabung, Batu Pahat, 83010	
-Parit Jabong, Batu Pahat, Johor	62515	4091	64	70	0	Kampung Parit Jabung, Batu Pahat, 83010	
+Parit Jabong, Batu Pahat, Johor	62515	4091	64	0	0	Kampung Parit Jabung, Batu Pahat, 83010	
 Sekolah Agama Mampan	35815	43491	52	70	1	Jalan Simpang Lima / Parit Sulong, Batu Pahat, 83000	+60137300501
 EB Packaging	13721	8699	124	69	0	26-30, Jalan Sri Sulong 19/A, Jalan Sri Sulong, Batu Pahat, 83020	+6074101188
 Nasi Lemak Pokok Nangka	51848	62122	2	69	0	Taman, Batu Pahat, 83000	+60187888697
@@ -222,7 +222,7 @@ Maahad Tahfiz AlQuran Darul Fathah	49521	55646	287	68	0	Jalan Parit Kota, Kampun
 Masjid Kampung Padang Sari	39054	23179	36	68	0	Home, Batu Pahat, 83000	
 NZ Sakura Auto Service	33917	31375	150	68	0	No 23-4, Jalan Batu Putih, Simpang Lima, Batu Pahat, 83020	+60137847067
 Squirrel Interstore (HQ)	16804	2878	86	68	0	104, Jalan Sri Sulong 1, Parit Sulong, 83500	+6074101558
-ULIKO	56951	56524	138	67	0	Lot 729, Lorong Bintang, Mukim Peserai, Batu Pahat, 83000	+6074138899
+ULIKO	56951	56524	138	0	0	Lot 729, Lorong Bintang, Mukim Peserai, Batu Pahat, 83000	+6074138899
 jenan hadramout restaurant	13186	3914	6	67	0	11 Jalan Sri Sulong 11, Parit Sulong, 83500	+601137761408
 健恆藝術工程有限公司	31112	28415	419	67	0	4106, Jalan Batu Puteh, Simpang Lima, Batu Pahat, 83020	+60127278920
 Abt Fresh Frozen -pt sulong	16753	2116	135	66	0	62 Jalan Sri Sulong 1, Parit Sulong, 83500	+601151021791
@@ -237,7 +237,7 @@ Taman Simpang Lima	37700	48948	64	65	0	Jalan 1, Batu Pahat, 83000
 AZ Homestay Batu Pahat	61735	63469	1	64	0	No 63D Lorong Arshad Ahmad, \nKampung Tambak Peserai, Batu Pahat, 83000	+60182016206
 Alto Furniture Trading Sdn. Bhd.	12003	5818	86	64	0	Jalan Sri Sulong Utama, Parit Sulong, 83500	+6074101991
 Et Hardware Trading S/B	35356	44522	430	64	0	NO. 88 KAMPUNG MAMPAN MK3, SIMPANG LIMA, 83020 BATU PAHAT, JOHOR, MALAYSIA.	+60174731112
-Surau As Sirot, Kg. Parit Besar	49350	61593	36	64	0	Kg. Parit Besar, Batu Pahat, 83000	+60197000276
+Surau As Sirot, Kg. Parit Besar	49350	61593	36	0	0	Kg. Parit Besar, Batu Pahat, 83000	+60197000276
 Juara Travel & Tours Sdn. Bhd. Cawangan Parit Sulong, Johor	12561	5252	59	63	0	Utama, 60A, Jalan Sri Sulong, Parit Sulong, 83500	+60186679887
 Mamasab Senai	39019	53063	68	63	0	3 Jalan Delima, Batu Pahat, 83000	+60107089419
 Taman Emas Suria	57360	61124	64	63	0	Lorong Emas Suria, Batu Pahat, 83000	
@@ -256,7 +256,7 @@ Polybuttons Industries	15166	3924	124	60	0	20, Jalan Susur Sri Sulong Utama, Par
 Azida Cafe	23387	16229	28	59	0	TL SD 22/12 KAMPUNG LAPIS SEPARAP, Batu Pahat, 83020	+60198002968
 Dol Katering	54106	62610	139	59	0	No 234, Batu 2, Jln Peserai, Batu Pahat, 83000	+601113303600
 Fadlina Frozen	59136	60756	32	59	0	5 Jalan Peserai Jaya, Batu Pahat, 83000	+60127058306
-Firdaus Catering & Canopy FSC	54334	63259	291	59	0	JALAN PESERAI 83000 BATU PAHAT	+60177546742
+Firdaus Catering & Canopy FSC	54334	63259	291	0	0	JALAN PESERAI 83000 BATU PAHAT	+60177546742
 Masenah Homestay	46427	10142	39	59	0	TL180, Jalan Parit Jalil, Batu Pahat, 83000	+60123553693
 Masjid Parit Hj Bajuri	39503	60264	36	0	0	Bagan	
 Manapbarbershop	51507	63196	110	58	0	Taman Peserai, Batu Pahat, 83000	+60177081804
@@ -267,12 +267,12 @@ Surau Al Mahmudah Taman Bendahara	51592	64707	36	58	0	Jalan Kampung Parit Lapis,
 Unit GST BP	60871	37124	133	58	0	Jalan Jerangan, Batu Pahat, 83000	+6074355444
 Hardware Tariq Bina	41813	2347	6	57	0	PSU 22, PTD 7146 SIMPANG 3, Simpang Kiri	+60163223724
 Inap Desa Peserai Kecil	37552	49278	1	57	0	No 1, Lot 2184, Jln Dr. Kamaruzaman, Kampung Peserai Kecil, Simpang Lima, Batu Pahat, 83010	+60193379850
-Lian Huat Machinery Sdn Bhd	37552	49278	262	57	0	1 Jalan Peserai, Batu Pahat, 83000	+60167723063
+Lian Huat Machinery Sdn Bhd	37552	49278	262	0	0	1 Jalan Peserai, Batu Pahat, 83000	+60167723063
 Restoran Hanif Seafood	61115	61105	16	57	0	Lorong Haji Atan, Batu Pahat, 83000	+60137537523
 Sekolah Kebangsaan Seri Separap	10234	11973	40	57	0	SD15,Kampung separaP,83000,Batu Pahat,Johor Darul Takzim darul	
 亚音港本地海鲜 Sungai Ayam Fish Market Enterprise	63601	60980	95	57	0	3 Jalan Sungai Kelambu, Batu Pahat, 83000	+60177180305
 BP Bundle	37768	50412	239	56	0	T/L 41, Jalan Simpang 5 / Parit Sulong, Kampung Peserai Kecil., Batu Pahat, 83000	+60197271792
-JOM SEDUT Coconut Shake	64466	57742	147	56	0	no 13, Gerai medan selera benteng Peserai, jalan Peserai, 83000 batu pahat \n, johor	+60167769165
+JOM SEDUT Coconut Shake	64466	57742	147	0	0	no 13, Gerai medan selera benteng Peserai, jalan Peserai, 83000 batu pahat \n, johor	+60167769165
 Kampung Dalam Peserai	52991	57280	64	56	0	8b, Kampung Dalam, Batu Pahat, 83000	
 Lontong Simpang 5 Warisan Wak Kisut	39509	57947	28	56	0	Jalan Simpang Lima / Parit Sulong, Batu Pahat, 83000	+60177335405
 Mee Bandung Mak Idah Odeon	51871	62502	45	56	0	3 Jalan Serai Wangi, Batu Pahat, 83000	+60127239796

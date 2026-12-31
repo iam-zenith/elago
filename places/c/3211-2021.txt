@@ -28,7 +28,7 @@ Hock Lai Hardware	22477	57571	71	97	0	2, Jalan Krubong Indah 11, 75250	+60126658
 Idaman Villa	49373	48015	1	97	1	No 1 & 3, Jalan DI 14, Taman Desa Idaman, Durian Tunggal, 76100	+60122118246
 Kedai Makanan Dan Minuman Kam Seng	659	46360	399	97	1	RM14-1, Jalan Rembia Hub Utama, 78000	+60122811438
 Klinik Impian	37689	51970	159	97	1	90, Jalan ST Permai 3, Durian Tunggal, 76100	+6062300896
-Klinik Pergigian Darussalam Durian Tunggal Melaka	44441	51094	35	97	1	DT 4,  JALAN PUSAT PERNIAGAAN DURIAN TUNGGAL ,\nPUSAT PERNIAGAAN DURIAN TUNGGAL, 76100	+60139919100
+Klinik Pergigian Darussalam Durian Tunggal Melaka	44441	51094	35	97	0	DT 4,  JALAN PUSAT PERNIAGAAN DURIAN TUNGGAL ,\nPUSAT PERNIAGAAN DURIAN TUNGGAL, 76100	+60139919100
 Maulana Al Maju Nasi Kandar	25941	52759	2	97	1	Taman Satu Krubong, 75260	+60169556099
 Nirvana Melaka Memorial Park 富贵山荘 马六甲	54647	37695	483	97	1	Jalan Terbong, 76100 Selandar, Melaka, Durian Tunggal	+60199130013
 Poliklinik Jeggan	47348	46679	669	97	1	DT 685, Lorong Desa 2, Durian Tunggal, 76100	+601131317912
@@ -37,7 +37,7 @@ Warung Sri Tualang	34082	56997	2	97	1	3, Jalan Belatok Mas 11, Durian Tunggal, 7
 Hang Jebat Stadium	11519	62082	277	96	0	Persiaran Kompleks Sukan Hang Jebat, Krubong, 76450	+6063333333
 Jin Seng Auto Accessories	22453	56629	280	96	1	7, Jalan KJ 1, Krubong, 75260	+60162179943
 Klinik Desa Krubong	25975	56285	34	96	1	Jalan Krubong, 75260	+6063340940
-Klinik Pergigian Darussalam Durian Tunggal Melaka	49914	49952	35	96	1	DT 4,  JALAN PUSAT PERNIAGAAN DURIAN TUNGGAL ,\nPUSAT PERNIAGAAN DURIAN TUNGGAL, 76100	+60139919100
+Klinik Pergigian Darussalam Durian Tunggal Melaka	49914	49952	35	0	0	DT 4,  JALAN PUSAT PERNIAGAAN DURIAN TUNGGAL ,\nPUSAT PERNIAGAAN DURIAN TUNGGAL, 76100	+60139919100
 Masjid Cina Negeri Melaka	9909	56960	36	96	0	Jalan Solok Hilir, Paya Rumput, Krubong, 75260	+60102207082
 PETRONAS RnR Ayer Keroh	21413	6098	41	96	1	Lot 565, Lebuhraya Ayer Keroh, Melaka Pindah, 78000	+60103640634
 Starbucks Ayer Keroh	21577	6529	28	96	0	RSA Northbound, AKHNB CL4, Melaka Pindah, 78000	
@@ -78,7 +78,7 @@ Sup Cangkul	20508	16097	2	93	1	Jalan Alor Gajah Lama, 76100	+60182241214
 Taman Krubong Indah Melaka	23005	57971	27	93	1	2, Jalan Ki 1, Krubong, 75260	+60104338768
 Warung Pak Karim (sup mantap)	22386	16455	2	93	1	Jalan Alor Gajah Lama, 76100	+601139655121
 ZENIA Coffee & Roastery House	31476	39083	10	93	0	KAMPUNG HULU, Durian Tunggal, 75200	+60196945473
-ZENIA Coffee & Roastery House	32756	45192	10	93	0	KAMPUNG HULU, Durian Tunggal, 75200	+60196945473
+ZENIA Coffee & Roastery House	32756	45192	10	0	0	KAMPUNG HULU, Durian Tunggal, 75200	+60196945473
 mata kasih optik	48987	44310	258	93	1	DT 962 PEKAN, Durian Tunggal, 76100	+60197147004
 Ace Vision Center	46557	46746	258	92	1	Dt560, Lorong Idaman 1, Durian Tunggal, 76100	+601131778768
 D'Ozil Warong	46432	46418	16	92	1	Jln Durian Tunggal, 76100	+60142272994
@@ -96,7 +96,7 @@ Capati Durian Tunggal	49095	45045	2	91	1	Jln Durian Tunggal, 76100	+60126352050
 D'Q Putra Homestay Melaka	35350	59822	1	91	1	Jalan Kasawari 2C, Durian Tunggal, 76100	+601159978366
 Etito Barbershop	47484	46870	110	91	1	No 689, Lorong Desa 2, Durian Tunggal, 76100	+60166945956
 Impiana chalet	1143	43117	1	91	1	impiana chalet, Sungai Baru Tengah, 78300	+60122505388
-K Grocer	26902	51315	13	91	1	3 Jalan Takh 3, Ayer Keroh, 75450	+6062818579
+K Grocer	26902	51315	13	91	0	3 Jalan Takh 3, Ayer Keroh, 75450	+6062818579
 Klinik Pergigian Uni Dental	26180	49515	35	91	1	157 Jalan Satu Krubong, Taman Satu Krubong, 75260	+601137222163
 Little Caliphs Krubong perdana Melaka	23369	33089	50	91	1	1 Jalan KP 3, Krubong, 78000	+60129204035
 MIXUE Gangsa Jaya	48998	44585	167	91	1	39 Jalan Durian Tunggal, 76100	
@@ -113,7 +113,7 @@ Choong Hoe Trading	37404	51911	13	90	1	No. 66,68,70,72,74,76,78,80, Jalan ST Per
 Dapur Salai Mak Iti	49362	44280	16	90	1	Dt982, Durian Tunggal, 76100	+60189584475
 Eurostar Tractors Sdn Bhd	16878	61855	243	90	1	Krubong	+6063377555
 Farmasi Durian Tunggal	48975	44459	181	90	1	DT966 PEKAN, Durian Tunggal, 76100	+6065533061
-K Grocer	23403	58768	13	90	1	3 Jalan Takh 3, Ayer Keroh, 75450	+6062818579
+K Grocer	23403	58768	13	0	0	3 Jalan Takh 3, Ayer Keroh, 75450	+6062818579
 Kem PLKN Taman Rekreasi Ayer Keroh	60524	63545	375	0	0	11 Jalan TP 7B, Sungai Udang, 75400	+601116856195
 Nasi Ayam Singapore	18249	64360	1024	90	1	Jalan PK 1, Taman Perindustrian Krubong, 75260	+6047714199
 Taman Sri Tuah	25099	19577	77	90	1	Jalan Alor Gajah Lama, 76100	
@@ -135,7 +135,7 @@ B&B Transport Sdn Bhd	21401	59917	236	88	1	Lot 8332 Jalan pk44 , Kawasan Perindu
 Bobby Motor	6194	340	134	88	1	NO111, JALAN INDAH 1, Melaka Pindah, 78000	+6065560243
 Bubble Laundry	47331	46656	100	88	1	684, Lorong Desa 2, Durian Tunggal, 76100	+6065531122
 D'Pisang Paradise House of Kuih Muih	335	34902	68	88	1	RM1329 Jalan Rembia Perkasa 8, Taman Rembia Perkasa, 78000	+60193173864
-Dapur Salai Mak Iti	46188	46994	45	88	1	GERAI no 14 Pasar Menggong, Kelemak, 78000	+60189584475
+Dapur Salai Mak Iti	46188	46994	45	88	0	GERAI no 14 Pasar Menggong, Kelemak, 78000	+60189584475
 Homestay Teratak Idaman	50284	49812	70	88	1	Jalan DI 21 Taman Desa Idaman Durian Tunggal, 76100	+60134034021
 Jebat Paintball Arena	13192	59066	465	88	1	Krubong	+60126066030
 Kg Parit Melana, Ulu Seraja	41313	18066	64	88	0	Parit Melana	
@@ -169,8 +169,8 @@ Kimberly Bake House	47655	46525	135	86	1	Lorong Desa 2, Durian Tunggal, 76100
 Paya Homestay Melaka	745	49027	70	86	1	76 Jalan PRI 14 Taman Paya Rumput Indah Alor Gajah, 76450	+60199816610
 Pejabat Pos Durian Tunggal	47280	45999	82	86	1	JKR 3085A-B, Jalan Besar, Durian Tunggal, 76100	+601300300300
 Taman Kasawari	34679	61338	77	86	1	2b Lorong 1 Jalan SW 3, Batu Berendam, 76100	
-West Coach Builder Parts & Acc	18836	56962	25	86	1	3 Jalan PK 8B-1, Krubong, 75260	+60166666644
-West Coach Builder Parts & Acc	16583	60432	25	86	1	3 Jalan PK 8B-1, Krubong, 75260	+60166666644
+West Coach Builder Parts & Acc	18836	56962	25	86	0	3 Jalan PK 8B-1, Krubong, 75260	+60166666644
+West Coach Builder Parts & Acc	16583	60432	25	0	0	3 Jalan PK 8B-1, Krubong, 75260	+60166666644
 七七喝酒	49436	32514	226	86	1	No 13 Air Semubok, Alor Gajah, 76100	
 Caltex krubong	23506	56120	41	85	0	Lot 23344, Jalan Pantai Belimbing, Krubong, 75260	+601300131300
 Izzly Baby Food Taman Krubong Jaya Melaka	15132	61373	744	85	1	Bilik A, No 39, Jalan KJ 72, Taman Krubong Jaya, Melaka, 75260	+60163261689
@@ -237,8 +237,8 @@ Vape Express Krubong	23102	55922	92	81	1	47, Jalan KJ 1, Krubong, 75260	+6014975
 Aril Barbershop	26129	52444	110	80	1	53-1, Taman Satu Krubong, 75260	+601156985811
 D Hana Global Spa Muslimah - Dr Azimuth Centre	64557	61107	23	80	0	21 Jalan TKL 4, Melaka, 75200	+60194444822
 D'Villa Impian Homestay	33052	41590	70	80	1	Jalan Bunga Raya, Durian Tunggal, 76100	+60173811636
-Daphne Yan Beauty House	24814	16642	23	80	1	1124 2nd Floor, Taman Jaya Kelemak, 78000 Alor Gajah, Melaka, Sungai Petai	+60196624808
-Durian Viral Krubong	22875	56529	116	80	1	Durian Viral Krubong, Batu Berendam, 75260	+60162259106
+Daphne Yan Beauty House	24814	16642	23	0	0	1124 2nd Floor, Taman Jaya Kelemak, 78000 Alor Gajah, Melaka, Sungai Petai	+60196624808
+Durian Viral Krubong	22875	56529	116	80	0	Durian Viral Krubong, Batu Berendam, 75260	+60162259106
 FamilyMart	23529	56332	31	80	0	A portion of Lot PT 12724 Mukim Krubong, Melaka Tengah, 75260 Melaka	
 FamilyMart	47934	45868	31	80	0	DT 975, Pekan Durian Tunggal, 76100 Durian Tunggal, Melaka	
 Jabatan Perhutanan Melaka	61565	33754	133	80	0	Ayer Keroh, 75450	+6062316095
@@ -476,7 +476,7 @@ Jabatan Kewangan dan Perbendaharaan Negeri Melaka	16616	56624	6	67	0	Aras 2, 3, 
 Kuih Bakar Berempah	1234	58766	74	67	0	No. 842 Batu 7 1/2 , Jalan Kampung Paya Rumput, 76450	+60173676055
 LTK	63277	33249	101	67	0	Batu 11 1/2, Durian Tunggal, 76100	+6065531130
 Masjid Durian Tunggal	48531	44448	36	67	0	Km. 16, Durian Tunggal, 76100	
-Niana Homestay Murah Melaka	16059	58144	1	67	0	19 Jalan Krubong Jaya 9, 75260	+60107650062
+Niana Homestay Murah Melaka	16059	58144	1	0	0	19 Jalan Krubong Jaya 9, 75260	+60107650062
 Old Time Sengkuang Melaka	22300	55586	74	67	0	Jalan KJ35, Taman Krubong Jaya, Melaka, 75260	+601110386768
 Pusat Tuisyen Berfokus	35601	64265	287	67	0	Jln Niaga Enggang 1, Durian Tunggal, 76100	+601115469792
 Restoran Kolok vs Laksa Sarawak	51091	47730	2	67	0	61 Jalan Gangsa Idaman 1, Durian Tunggal, 76100	+60132677967
@@ -503,7 +503,7 @@ Kedai aircond one krubong melaka	25963	49321	45	65	0	No 305, Jalan Satu Krubong,
 Naqiah Property Melaka	26276	49656	243	0	0	Ooi Dental Taman Lagenda, 37 Jalan Lagenda 1, Melaka, 75400	+60172533565
 Sup Anak Bedah	18141	64170	28	65	0	3 Jalan PK 3, Krubong, 75260	+601116338993
 V&V Villa Homestay Melaka	49544	43775	1	65	0	DT 6，JALAN NURI 1，TAMAN NURI, Durian Tunggal, 76100	+601110939559
-Warung Seri Pelikat	28046	23680	2	65	0	37Jalan Melaka Kampung Beringin, Alor Gajah, 78000	+60104271586
+Warung Seri Pelikat	28046	23680	2	0	0	37Jalan Melaka Kampung Beringin, Alor Gajah, 78000	+60104271586
 Znrina Homestay	2087	50082	1	65	0	14, Jalan Pri 4, Paya Rumput, 76450	+601112397379
 Homestay Maisara	36761	36101	70	64	0	BB205, Jalan Belimbing Setia 6 Durian Tunggal, 76100	+60122933869
 Kim Hup Motor	18284	64485	268	64	0	16, Jalan Pk 1, Krubong, 75250	+6063352491
@@ -568,7 +568,7 @@ Adellia Homestay	49282	47280	1	56	0	6, JALAN DESA IDAMAN 12 TAMAN DESA IDAMAN DU
 Al-baghdadi Childcare Centre-ACC Durian Tunggal	34145	61714	50	56	0	3946 Jalan Angsa Mas 1, Durian Tunggal, 76100	+60129798356
 Alsa Industries Service (M) Sdn Bhd.	27659	65470	124	56	0	1, Jalan IAN 4, Taman, Jln Industri Angkasa Nuri, Durian Tunggal, 76100	+6063329077
 Kangen Water Store Melaka	16059	58144	45	56	0	9 Jalan KJ 72, Krubong, 75260	+60133887971
-Kangen Water Store Melaka	15166	62066	45	56	0	9 Jalan KJ 72, Krubong, 75260	+60133887971
+Kangen Water Store Melaka	15166	62066	45	0	0	9 Jalan KJ 72, Krubong, 75260	+60133887971
 Kedai Makan Sebelah Petronas	46472	46410	16	0	0	Durian Tunggal, 76100	
 Kereta Sewa Melaka	38172	32883	153	56	0	NO BBB123, Jalan Vista Belimbing 6, Taman Vista, 76100	+60134756469
 Muslim Homestay Manjaria	20082	51246	70	56	0	17, Jalan KJ 24, Krubong, 75260	+60133939610

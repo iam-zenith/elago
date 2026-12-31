@@ -74,8 +74,8 @@ Masjid Lama Port Dickson	12993	16462	36	98	1	Jalan Lama, Kampung Bahasa Kapor, P
 MyKori Dessert Cafe	18170	20067	28	98	1	1-G-07, Persiaran Waterfront, Port Dickson, 71000	+60133131419
 Nasi Lemak Depan Kubur	56991	62058	121	98	1	Mulyo Hotel, 3 Jalan Pantai, Si Rusa, 71050	+60122575493
 PD Great Western Food	17760	18350	2	98	1	11-G, Jalan Waterfront 1, Port Dickson, 71000	+60136214530
-PD Seaview Paradise Lagoon Apartment	33769	22493	1	98	1	Badan Pengurusan Bersama Paradise Lagoon Apartment, 2 Jalan Pantai, Port Dickson, 71000	+60183917680
-PD Seaview Paradise Lagoon Apartment	37768	27246	1	98	1	Badan Pengurusan Bersama Paradise Lagoon Apartment, 2 Jalan Pantai, Port Dickson, 71000	+60183917680
+PD Seaview Paradise Lagoon Apartment	33769	22493	1	98	0	Badan Pengurusan Bersama Paradise Lagoon Apartment, 2 Jalan Pantai, Port Dickson, 71000	+60183917680
+PD Seaview Paradise Lagoon Apartment	37768	27246	1	0	0	Badan Pengurusan Bersama Paradise Lagoon Apartment, 2 Jalan Pantai, Port Dickson, 71000	+60183917680
 Pak Lang Kopitiam	13454	19403	10	98	0	Port Dickson, 71000	+60172349718
 Paradise Lagoon Apartments	33346	21973	1	98	0	D-L1-6, Paradise Lagoon, Batu 2, Jalan Pantai, Port Dickson, 71000	+60122348638
 Pejabat Daerah dan Tanah Port Dickson	24206	17899	307	98	1	Pejabat Daerah dan Tanah Port Dickson Batu 1, Jalan Pantai, 71009, Port Dickson, Negeri Sembilan, 71000	+6066471555
@@ -284,7 +284,7 @@ Sahira Satay	58925	54062	16	90	1	23A Jalan Coral 2, Si Rusa, 71050	+60102102145
 Sushi King	18033	17887	164	90	1	G-2, Regina Mall, Bandar, Jalan Pantai, Port Dickson, 71000	+60356225339
 Tmn Pd Utama	38035	24815	64	90	0	Jalan Anggerik 7, Si Rusa	
 Twenty Eight Sales And Supply	18181	19169	53	90	1	no 3, Persiaran Waterfront, Port Dickson, 71000	+60164773490
-W.T.S Bandar Baru Sunggala	62054	50904	32	90	1	3 Lorong Anggerik 1, Si Rusa, 71050	+60129219366
+W.T.S Bandar Baru Sunggala	62054	50904	32	90	0	3 Lorong Anggerik 1, Si Rusa, 71050	+60129219366
 Wanna Salon	20827	16533	224	90	1	kedai masjid jamik PD, 1005, Port Dickson, 71000	+60173433699
 Warung D' Capati Corner	61917	48713	147	90	1	6366, Persiaran Anggerik, Si Rusa, 71050	+60192714786
 Waterfront Port Dickson	17936	19409	22	90	1	Port Dickson	+60163116048
@@ -293,8 +293,8 @@ Benteng Malam	13505	19417	16	89	1	Port Dickson, 71000	+60176343725
 D'Terapung	15690	7509	2	89	1	Jalan Seremban, Taman Tun Dr Ismail, Port Dickson, 71000	+60172217017
 Kampung Baru Sirusa , Port Dickson	55022	28538	64	89	0	Si Rusa	
 Kampung Baru Sirusa , Port Dickson	65007	25050	64	89	0	Si Rusa	
-Klinik Doktor Elektrik	48633	24237	437	89	1	3 Jalan Pantai, Si Rusa, 71050	
-Klinik Doktor Elektrik	57315	63536	437	89	1	3 Jalan Pantai, Si Rusa, 71050	
+Klinik Doktor Elektrik	48633	24237	437	89	0	3 Jalan Pantai, Si Rusa, 71050	
+Klinik Doktor Elektrik	57315	63536	437	0	0	3 Jalan Pantai, Si Rusa, 71050	
 Mari Mari Home Bakery Ingredients Shop	18255	18729	68	89	1	13 Jalan Waterfront 2 PD Waterfront, Port Dickson, 71000	+60132228858
 Marina Crescent Condominium	52184	54534	1	89	1	5 1/2 Mile, Jalan Pantai, Si Rusa, 71050	+60173515657
 Masjid Kariah Depot RAMD Kem Pusasda Port Dickson	49572	39179	36	89	0	Si Rusa	
@@ -313,7 +313,7 @@ Temasek Retreats	32369	20426	17	89	1	475, Jalan Pantai, Port Dickson, 71000	+601
 Tokwan Samurai HQ	13767	17569	139	89	1	63 Jalan Bandar, Port Dickson, 71000	+60126090595
 Total Dynamic Engineering Sdn. Bhd.	21140	2548	233	89	1	1 Jalan Seremban, Port Dickson, 71000	+6066516878
 Uncle Sam Tomyam & Seafood Corner	19251	1534	95	89	1	3a, Jalan Kg Paya, Port Dickson, 71000	+60183615324
-W.T.S Bandar Baru Sunggala	62031	47703	32	89	1	3 Lorong Anggerik 1, Si Rusa, 71050	+60129219366
+W.T.S Bandar Baru Sunggala	62031	47703	32	0	0	3 Lorong Anggerik 1, Si Rusa, 71050	+60129219366
 Wan Loong Chinese Temple	60643	56217	11	89	1	Port Dickson	
 Aman Safi Homestay	56581	33415	70	88	1	N8, Si Rusa, 71050	+60193143993
 Balai Polis Port Dickson	12606	17622	48	88	1	Port Dickson	
@@ -402,7 +402,7 @@ PD Seafront Holiday Apartment	33490	21812	70	84	1	317, Jalan Pantai, Port Dickso
 Pejabat Agama Islam Port Dickson Baru	27579	17044	133	84	1	2.524646,101.813942, Port Dickson, 71000	+6066461403
 Pernama Port Dickson	53623	48736	135	84	0	Si Rusa	
 Pidi Resort	56502	61864	1	84	0	: P.D Perdana Condo Resort, Tanjung Lembah, 71050 Port Dickson, Negeri Sembilan, Si Rusa	+60196691933
-Pidi Resort	60848	56329	1	84	0	: P.D Perdana Condo Resort, Tanjung Lembah, 71050 Port Dickson, Negeri Sembilan, Si Rusa	+60196691933
+Pidi Resort	60848	56329	1	0	0	: P.D Perdana Condo Resort, Tanjung Lembah, 71050 Port Dickson, Negeri Sembilan, Si Rusa	+60196691933
 Pusat Tayar and Servis Kereta PD Sunggala Gateway	58891	54877	104	84	1	Gateway Sunggala Gateway, 12, Jalan PDS 4, Si Rusa, 71050	+60126568262
 Taras Tomyam	46694	39054	3	84	0	Lot 662, Jalan Pantai Batu 4, Si Rusa, 71050	+60192503697
 2 Kor Armor Diraja Port Dickson	65364	34619	132	83	1	Kampung Baru	
@@ -416,7 +416,7 @@ EJia Kopitiam · Port Dickson	16804	10286	11	83	1	No 20, Lot 13384 Ground Floor 
 Homestay at Port Dickson	64756	40128	70	83	1	141, Jalan Sunggala Hartamas, Si Rusa, 71050	+60143589502
 IZALI Homestays	40123	23182	17	83	1	739, Jalan Anggerik 10, Si Rusa, 71000	+60123631067
 PD Satay	13232	18487	44	83	1	Port Dickson, 71000	+60123435795
-Pidi Resort	53964	54947	1	83	1	: P.D Perdana Condo Resort, Tanjung Lembah, 71050 Port Dickson, Negeri Sembilan, Si Rusa	+60196691933
+Pidi Resort	53964	54947	1	0	0	: P.D Perdana Condo Resort, Tanjung Lembah, 71050 Port Dickson, Negeri Sembilan, Si Rusa	+60196691933
 Rauf Corner & Catering	14085	18508	44	83	0	No 745 Bangunan Umno Jalan Baharu, Port Dickson, 71000	+60182220558
 Surau Al Hijrah Bandar Sunggala	62213	47291	36	83	1	Jalan Anggerik 3, Si Rusa, 71050	
 Taman Intan duyung	47166	24897	64	83	0	275, Jalan Intan Duyung 6, Port Dickson, 71050	
@@ -550,7 +550,7 @@ Hospital Port Dickson	58339	52330	275	77	0	KM 11 Jalan Pantai, Port Dickson, 710
 IKAN BAKAR BERAPI BATU OMPEK	45391	38071	95	77	1	Jalan Pantai, Kampung Si Rusa, Port Dickson, 71050	+60182611702
 KAiDZ Restaurant	37120	26789	2	77	1	73, Jalan Pantai, Si Rusa, 71000	+60127075077
 Kak Gayah Nasi Campur	48862	42034	117	77	0	NO. 6, MEDAN SELERA MPPD SRI BAYU, Si Rusa, 71050	+60136175445
-Kampung Bagan Pinang Dalam	49299	30051	64	77	0	71300, Port Dickson	
+Kampung Bagan Pinang Dalam	49299	30051	64	0	0	71300, Port Dickson	
 Kedai Kek Wonder Bakery	58408	53441	68	77	1	No 6, Lot 2029, Taman Si Rusa Jaya Teluk Kemang, 71050	+6066479232
 Kedai Kopi Tian Xiang Cheng Ipoh White Coffee	21970	12002	399	77	0	39, Jalan Pasar, Taman Port Dickson, 71010	
 Kelab Askar Wataniah Politeknik Port Dickson	57491	63858	50	77	1	12 Jalan Pantai, Si Rusa, 71050	
@@ -762,12 +762,12 @@ AFS Empayar Enterprise	46068	25539	129	69	0	14 Jalan Pinang 12, Port Dickson, 71
 CALTEX Ristiqa PD Service	19347	16531	41	69	0	Batu 3/4, Jalan Pantai, Port Dickson, 71000	+6066471332
 ISUN Dialysis Centre	25682	16562	381	69	0	Lot 532 / 30 Batu 1 1, 2, Jalan Pantai, Port Dickson, 71000	+6066475599
 Keedsflix Preschool Port Dickson	15234	18799	50	69	0	52 Jalan Mahajaya, Port Dickson, 71000	+601155879699
-MumMyra Bakery	16696	4065	68	69	0	Lot 4150,jalan kerapu 1 taman desa permai kg paya port dickson, 71000	+60126477275
+MumMyra Bakery	16696	4065	68	0	0	Lot 4150,jalan kerapu 1 taman desa permai kg paya port dickson, 71000	+60126477275
 Port Dickson Muslim Homestay	61263	47385	70	69	0	290, Lorong Anggerik 7, Si Rusa, 71050	+60196696459
 Red Bricks Homestay	63124	33882	70	69	0	Jalan Bahrudin, Si Rusa, 71050	+60122569298
 Rozy Frozen and Bakery	44907	34621	186	69	0	Jalan Pantai Batu 4, Si Rusa, 71050	+60182660302
 SK Magic Port Dickson HQ	15764	18150	12	69	0	1 Jalan Bandar, Port Dickson, 71000	+60134404258
-SK Magic Port Dickson HQ	54374	15217	12	69	0	1 Jalan Bandar, Port Dickson, 71000	+60134404258
+SK Magic Port Dickson HQ	54374	15217	12	0	0	1 Jalan Bandar, Port Dickson, 71000	+60134404258
 Tadika Tunas Anggerik Pre School Since 1990	63277	48018	106	69	0	686, Jalan Lingkungan Anggerik 1, Si Rusa, 71050	+60106593391
 Tealive	18750	19711	28	69	0	Persiaran Waterfront, Port Dickson, 71000	
 Arked MARA Port Dickson	14409	17405	272	68	1	Jalan Bandar, Port Dickson, 71000	+6066471051
@@ -781,7 +781,7 @@ Muzium Pd	52855	38103	29	68	0	museum near Port Dickson Negeri Sembilan, Si Rusa,
 PD Coconut Shake	58504	60016	229	68	0	Batu 2 Jalan Seremban, Si Rusa, 71000	+60186651422
 PD Fishing Tackle and Sport	13955	16625	559	68	0	No. 9, Jalan Lama, Port Dickson, 71000	+6066462072
 Pasar Mini 99 Speedmart	16019	16068	31	68	0	Port Dickson	
-Restaurant 123	18517	7760	2	68	0	1 Jalan Seremban, Port Dickson, 71000	+60133909159
+Restaurant 123	18517	7760	2	0	0	1 Jalan Seremban, Port Dickson, 71000	+60133909159
 Restoran Ummi Seafood	16167	4985	16	68	0	Persiaran Kurau 5, Port Dickson, 71000	+60176763867
 SK Magic Port Dickson	13676	18075	12	68	0	49 Jalan Raja Aman Shah, Port Dickson, 71000	+601160985494
 Taman Mekar	15775	13644	64	68	0	Port Dickson, 71000	
@@ -910,7 +910,7 @@ Sri Tanjong Restoran Ikan Bakar and Seafood	18966	396	2	59	0	5500, Jalan Bakar S
 Studio Prima Inland Sea Resort	33615	19284	330	59	0	Batu 13, Jalan Pantai, Port Dickson, 71250	+60136830268
 Villa Sumayyah Homestay	45903	25069	1	59	0	2 Jalan Pinang 12, Port Dickson, 71050	+60136721094
 Asam Pedas Melaka Claypot	45901	37032	16	58	0	Si Rusa	
-Bekam Ibnu Bakar	21231	16932	281	58	0	1033 Jalan Dato Haji Abdul Samad, Port Dickson, 71000	+60133077678
+Bekam Ibnu Bakar	21231	16932	281	0	0	1033 Jalan Dato Haji Abdul Samad, Port Dickson, 71000	+60133077678
 Bekam Ibnu Bakar	43525	26476	281	58	0	1033 Jalan Dato Haji Abdul Samad, Port Dickson, 71000	+60133077678
 D' Oasis Restaurant	18873	18918	13	58	0	13 Jalan Pantai, Port Dickson, 71000	+6066625323
 Higher Tech Fabricator	14091	18572	72	58	0	Jalan Baharu, Port Dickson, 71000	+6066463514
@@ -930,7 +930,7 @@ Coway Port Dickson	17925	20094	12	57	0	2 Persiaran Waterfront, Port Dickson, 710
 Coway Port Dickson Authorized Agent - Norfa	15132	7671	12	0	0	TESCO LUKUT, NO.35, JALAN PRIMA 1, LUKUT PRIMA, 71010 PORT DICKSON, NEGERI SEMBILAN	+601161640566
 Devouge Home’s Homestay	64910	40528	70	57	0	175, Jln SH 12, Si Rusa, 71050	+60193978964
 Energy Machine Garage	23990	3155	601	57	0	Jalan bt3 pd utama, Port Dickson	+60176867335
-Energy Machine Garage	38337	23469	601	57	0	Jalan bt3 pd utama, Port Dickson	+60176867335
+Energy Machine Garage	38337	23469	601	0	0	Jalan bt3 pd utama, Port Dickson	+60176867335
 Homestay Awwiz Port Dickson	48810	33534	1	57	0	866 Lorong Diana, Si Rusa, 71050	+60126659694
 PD Dessertbliss Cake house	15593	18196	68	57	0	Gerai Mppd, 23, Jalan Mahajaya, Port Dickson, 71000	+60142420816
 Restoran Rezeky Tomyam	18585	12107	95	57	0	Lot 1175 jalan bypass, Port Dickson, 71000	+60182695161

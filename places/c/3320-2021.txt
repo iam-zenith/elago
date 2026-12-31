@@ -220,7 +220,7 @@ Yalin Coffee Shop	23000	60804	10	98	1	No. 22, G/F, Jln Kampung Nyabor, Sibu, 960
 满口福咖啡餐厅	38001	39436	10	98	1	1 Lorong Apollo 2, Sibu, 96000	
 美味餐馆	23057	60213	2	98	1	Sibu, 96000	+6084336050
 诗巫万香生肉面	23654	48454	11	98	1	1 Jalan Nibong, Sibu, 96000	+60168799912
-诚恩猪肉店 Ting Eng Fresh Mart	43338	31473	116	98	1	15 Lorong Ulu Sungai Merah 31, Sibu, 96000	+60168889674
+诚恩猪肉店 Ting Eng Fresh Mart	43338	31473	116	98	0	15 Lorong Ulu Sungai Merah 31, Sibu, 96000	+60168889674
 马来西亚卫理公会圣道堂	32301	58650	90	98	1	79 Jalan Tong Sang, Sibu, 96000	+6084330703
 316 Kopitiam at Sibu	23091	57752	44	97	1	2 Lorong Sepetir 1, Sibu, 96000	+6084334594
 ACE Bar	17384	60157	5	97	1	GROUND FLOOR, NO. 49, LORONG 51, Jalan Lau King Howe, Sibu, 96000	+60193550601
@@ -394,7 +394,7 @@ Kinho Goldsmith Sdn. Bhd.	24035	62623	206	95	1	68, Jalan Market, Sibu, 96000	+60
 Kintrac Tyres - Am - Sdn. Bhd.	22652	52043	104	95	1	LOT 3585, SUBLOT 40, G/F, NO.44, JALAN WONG KING HUO, Sibu, 96000	+601110838285
 Klinik Kesihatan Jalan Oya, Sibu	28803	53662	188	95	0	Jalan Oya, Sibu, 96000	+60138169608
 Methodist Theological School	22192	52056	52	95	1	51, Jalan Tun Abang Haji Openg, Sibu, 96000	+6084321409
-Miles 5 Cafe 【5哩香茶坊】	64813	49350	28	95	1	40 Lorong Permai Jaya 1, Sibu, 96000	+60187889626
+Miles 5 Cafe 【5哩香茶坊】	64813	49350	28	95	0	40 Lorong Permai Jaya 1, Sibu, 96000	+60187889626
 Mitsu Shabu Shabu	25264	61794	11	95	1	2, Jln Foochow, Sibu, 96000	+6084339466
 Navy's BA	34315	52103	5	95	1	No.14, Block, 3, Jalan Dr. Wong Soon Kai, Sibu, 96000	+60109821688
 OFFday CAFE	37916	50384	28	95	0	7 Lorong Pahlawan 7A, Sibu, 96000	+60138220009
@@ -434,7 +434,7 @@ You Dental Clinic 优牙齿科	37990	41064	35	95	1	Jalan Deshon, Sibu, 96000	+60
 亮亮饮食店 | Leong Leong Cafe	29878	48909	28	95	1	21 Lorong Rejang Park 3, Sibu, 96000	+60149613395
 成功茶室	32506	57088	242	95	1	Cheng gong cafe,No. 30,G/F,Pusat Tanahwang, Sibu, 96000	
 福粥吧(Foochow BAR)	17220	60026	429	95	1	No 67 Jalan Lau King Howe 96000 Sibu Sarawak	+60108168228
-诚恩猪肉店 Ting Eng Fresh Mart	40408	28216	116	95	1	15 Lorong Ulu Sungai Merah 31, Sibu, 96000	+60168889674
+诚恩猪肉店 Ting Eng Fresh Mart	40408	28216	116	0	0	15 Lorong Ulu Sungai Merah 31, Sibu, 96000	+60168889674
 57 Fruit Stall	21726	58397	55	94	1	Ground Floor, No.57, Jalan Tuanku Osman, Sibu, 96000	+60138350057
 91 Ideal Auto Detailing	20064	55771	404	94	1	42, Lor Tun Abang Haji Openg 1, Sibu, 96000	+60177838685
 Akademi Memandu Suria Sibu	51968	48156	296	94	1	NO.23, Jln Deshon Timur, Sibu, 96000	+6084327995
@@ -632,8 +632,8 @@ rantau panjang jaya	50932	11005	80	92	1	11g, Lorong Rantau Panjang Jaya 5A2, Sib
 东升阁	32693	56547	10	92	1	Sibu	+60146947852
 光安小学	30583	38480	40	92	1	10 Lorong Kwong Ann, Sibu, 96000	
 刘氏中医诊疗所	33706	58688	188	92	1	1 Lorong Wong King Huo 1B, Sibu, 96000	+6084319799
-吉帝茶餐室	34918	42461	2	92	1	82， Taman Seduan 8， Pusat Pedada, Sibu, 96000	+60128086502
-吉帝茶餐室	35134	46152	2	92	1	82， Taman Seduan 8， Pusat Pedada, Sibu, 96000	+60128086502
+吉帝茶餐室	34918	42461	2	92	0	82， Taman Seduan 8， Pusat Pedada, Sibu, 96000	+60128086502
+吉帝茶餐室	35134	46152	2	0	0	82， Taman Seduan 8， Pusat Pedada, Sibu, 96000	+60128086502
 圣心华校	28882	48118	40	92	1	3 Lorong Rejang Park 3, Sibu, 96000	+6084322416
 惠娟城Angelnny Beauty & Make Up Academy Sdn.Bhd.	24126	50873	224	92	1	2b Jalan Kawi, Sibu, 96000	+6084335515
 惠娟城Angelnny Beauty & Make Up Academy Sdn.Bhd.	26299	51192	224	92	1	2b Jalan Kawi, Sibu, 96000	+6084335515
@@ -772,8 +772,8 @@ casamea2022	50238	51454	6	90	0	4 Lorong Unggas 1A, Sibu, 96000	+601164640636
 美好茶室	25662	64642	242	90	0	大手町7-32, Sibu	
 联得猪肉市场 LiengTeck Pork Shop	26060	65185	45	90	1	15 Jalan Long Bridge, Sibu, 96000	+60178875131
 萬里生肉面	33490	60360	177	90	1	Lorong Wong King Huo 5, Sibu, 96000	+60105006608
-詩巫康華骨傷推拿針灸內科中心	16048	49215	188	90	1	113 Jalan Kampung Hilir, Sibu, 96000	+601110961504
-詩巫康華骨傷推拿針灸內科中心	22459	60123	188	90	1	113 Jalan Kampung Hilir, Sibu, 96000	+601110961504
+詩巫康華骨傷推拿針灸內科中心	16048	49215	188	90	0	113 Jalan Kampung Hilir, Sibu, 96000	+601110961504
+詩巫康華骨傷推拿針灸內科中心	22459	60123	188	0	0	113 Jalan Kampung Hilir, Sibu, 96000	+601110961504
 隆昇 Long Seng Car Accessories	49902	51176	105	90	1	4 Jalan Unggas, Sibu, 96000	+60109766551
 香兴茶室 Sieng Hin Cafe	21691	58652	2	90	1	45, Jalan Tuanku Osman, Sibu, 96000	+6084313943
 Agro Bank	18961	58793	178	89	1	Agro bank, jln kpg dato sibu, 96000	+601114037907
@@ -822,7 +822,7 @@ Sg. Antu Food Stalls	25338	39075	10	0	0	1 Jalan Sg 1/1, Batu Caves, 68100
 Sibu International Nursery School - Apollo	39230	39126	278	89	1	15A Jalan Apollo Timur, Sibu, 96000	+60137045133
 Tai Dee Nursery and Landscaping	57224	50575	73	89	1	1km, Jalan Tunku Abdul Rahman, Sibu, 96000	+60168889776
 Thai Advocates	34474	59803	272	89	1	1st Floor, 20, Jalan Wong King Huo, Sibu, 96000	+601161598668
-Twin corner	22602	44357	121	89	1	9 Jalan Kampung Datu Baru, Sibu, 96000	+60168859254
+Twin corner	22602	44357	121	0	0	9 Jalan Kampung Datu Baru, Sibu, 96000	+60168859254
 UNT Auto Air-Cond Sales & Services	25997	62468	87	89	1	No. 3B, Pedada Road, Sibu, 96000	+60168880103
 Uncle Cheng Fish Noodle	29530	59013	147	89	1	none, Sibu, 96000	+60128050660
 Wisma Sanyan, Phase 2	19364	60580	135	89	1	Jalan Bujang Suntong, Sibu, 96000	
@@ -992,8 +992,8 @@ Amm Dek Motors Sdn. Bhd.	21834	63031	383	86	1	No. 1, Island Road, Sarawak, 5, Ja
 Bilik Kuliah CIDB Cawangan Sibu	17430	60809	133	86	1	Lorong Lau King Howe 1, Sibu	
 Bunga Kantan	51194	49901	28	86	1	Sibu, 96000	+60198680885
 Chicken Claypot House	37239	64293	11	86	1	Sublot 5-01 & 6-01 Ground Floor, 6-02 First Floor, Lot 4647 Block 7, Sibu, 96000	+60164601601
-Daesim Furnishing Fabrics Sdn Bhd	52115	50215	86	86	1	16 Lorong Tunku Abdul Rahman 2, Sibu, 96000	+6084215993
-Daesim Furnishing Fabrics Sdn Bhd	48833	49776	86	86	1	16 Lorong Tunku Abdul Rahman 2, Sibu, 96000	+6084215993
+Daesim Furnishing Fabrics Sdn Bhd	52115	50215	86	86	0	16 Lorong Tunku Abdul Rahman 2, Sibu, 96000	+6084215993
+Daesim Furnishing Fabrics Sdn Bhd	48833	49776	86	0	0	16 Lorong Tunku Abdul Rahman 2, Sibu, 96000	+6084215993
 De Malibu	17077	60494	2	86	1	60, Lorong Lau King Howe 1, Sibu, 96000	+60133517171
 Dewan Suarah Sibu	26049	46363	331	86	1	Jalan Suarah, Sibu, 96000	+6084338771
 Downtown Burger and Meatball Cheese Black Pepper	17550	45868	74	86	1	Sibu, 96000	+60146387450
@@ -1004,12 +1004,12 @@ Fortune Printing and Cake Accessories	22846	57883	68	86	1	12 & 14, Ground Floor,
 GT Automotive Store	39372	51888	61	86	1	13 G/F, Lorong Pahlawan 9, Sibu, 96000	+601118682727
 Hock Chiong Lung Co.	23864	64296	233	86	1	No. 16, Ground Floor, Jalan Khoo Peng Loong, Sibu, 96000	+60162235812
 Jabatan Bantuan Guaman Cawangan Sibu	21577	62894	345	86	1	Tingkat 10 , Wisma Vasty, Lot No 445, Blok 5, No. 15, Sibu, 96000	+1084343978
-Jack Empire bodywork & bodyspray Sibu	23825	42944	491	86	1	Lorong tuah 5\n, Sibu, 96000	+60168740016
+Jack Empire bodywork & bodyspray Sibu	23825	42944	491	86	0	Lorong tuah 5\n, Sibu, 96000	+60168740016
 Jrhair&Beautyzone	30401	60769	224	86	1	17B Lorong 5 Tong Sang, Sibu, 96000	+60168580834
 KIM Hairworks Salon	38951	49564	111	86	1	No. Pusat Jaya Li Hua, 2, Lorong Pahlawan 7e, Sibu, 96000	+60128897197
 Kafeteria Kv Sibu	44162	43495	287	86	1	kantin kolej vokasional sibu, Jalan Deshon, 96000	+60163540989
 Kampong Nyabor Kopitiam	26413	39529	16	86	1	Kampung Nyabor, Sibu	+60168900547
-Kampung Bahagia Jaya, Teku, Sibu, Sarawak	43446	6349	64	86	0	Kampung Bahagia Jaya, Sibu, 96000	
+Kampung Bahagia Jaya, Teku, Sibu, Sarawak	43446	6349	64	0	0	Kampung Bahagia Jaya, Sibu, 96000	
 Kedai Hijau	15900	56309	74	86	1	No.102, Sibu, 96000	+60145750928
 Khai Soon Paints Marketing Sdn Bhd - Sibu	25474	61658	71	86	1	2 Jalan Foochow, Sibu, 96000	+6084334452
 Kheng Nam Cafe	38815	50786	28	86	1	Lorong Pahlawan 7B3, Sibu, 96000	
@@ -1076,7 +1076,7 @@ I - Summer Cellular	37188	46544	288	85	1	NO 1 T/B, B, Lorong Pedada 20, Sibu, 96
 IQI Realty Sdn Bnd	32193	46504	485	85	1	No.8, 1st Floor, Lot 9, Sibu, 96000	+601800222155
 Innoquest Pathology (Sibu)	23449	58745	389	85	1	No.10-12, Ground Floor, Jalan Bako, 96000 Sibu	+6084338681
 Island Club Sibu	32722	31081	98	85	1	Jln Teng Chin Hua, Sibu, 96000	+6084334014
-Jack Empire bodywork & bodyspray Sibu	39407	51865	491	85	1	Lorong tuah 5\n, Sibu, 96000	+60168740016
+Jack Empire bodywork & bodyspray Sibu	39407	51865	491	0	0	Lorong tuah 5\n, Sibu, 96000	+60168740016
 Kaki Borneo Refleksologi	32949	59909	188	85	1	lorong 3b, Jalan Wong King Huo, Sibu, 96000	+60168010365
 Kenyalang Cafe	23017	58607	10	85	1	Jalan Keranji, Sibu, 96000	+60172065655
 Kimarie Hair and Beauty Salon	23557	62132	224	85	1	No. 19C, LBH High, Sarawak, Sibu, 96000	+60198577222
@@ -1199,7 +1199,7 @@ Pang5 Barbershop	15854	56330	110	83	1	3B, Jln Kampung Hilir, Sibu, 96000	+601125
 Rinta Cafe	25787	39725	2	83	1	Jalan Tapang Timur, Sibu, 96000	+60122490865
 Royal Crown Car accessories	49908	51178	280	83	1	4 Jalan Unggas, Sibu, 96000	+60109693922
 SIBU chon (pinoy美食)	34110	50039	425	83	1	28a, Jln Muhibbah, Sibu, 96000	+60165768111
-SIBUfm	26259	40791	626	83	1	Jalan Tun Abang Hj.openg, Sibu, 96000	+6084330737
+SIBUfm	26259	40791	626	83	0	Jalan Tun Abang Hj.openg, Sibu, 96000	+6084330737
 STU Sibu Division	33848	58700	98	83	1	Wong King Huo,Medan Mall,Sibu., 96000	+6084348220
 Siong Mee Seafood and Coffee Shop	26402	64750	11	83	0	Jln Long Bridge, Sibu, 96000	
 SugarBun	28433	61184	32	83	1	10 & 11, Ground Floor, Pusat Pedada, Jalan Pedada, Sibu, 96000	+6084311770
@@ -1221,7 +1221,7 @@ pasar sentral sibu (tingkat II)	23790	63240	410	83	0	Sibu
 Ah Boy Motor	19911	59126	134	82	1	2G Jalan Kampung Datu, Sibu, 96000	+60108956507
 Ah Xian Hair Salon	23563	62327	111	82	1	Sibu, 96000	+60146818199
 AmHome Flooring	32546	56352	338	82	1	No. 13, Ground Floor, Pusat Tanahwang, Jalan Dr. Wong Soon Kai, Sibu, 96000	+6084364343
-Blind Professional Massage Center	29132	59414	23	82	1	41 Lorong Salim 5B1, Sibu, 96000	+60109679819
+Blind Professional Massage Center	29132	59414	23	82	0	41 Lorong Salim 5B1, Sibu, 96000	+60109679819
 Blue Sapphire Bar and Cafe	26584	22164	28	82	1	unicity sungai merah, Blue sapphire bar&cafe, lot 1658, Jln Wawasan, Sibu, 96000	+60128465914
 Cake Times	23312	60297	68	82	1	6, Persiaran Brooke, Sibu, 96000	+60168724432
 Continental Hiep Hing Tyre Retreading	26874	64891	61	82	1	3-A, LANANG, Sibu, 96007	+6084375196
@@ -1237,8 +1237,8 @@ Huong Seng Motor Trading	18414	19862	61	82	1	16, Lor Ding Lik Kong 39, Sibu, 960
 INA	36693	50570	214	82	1	no 8 1st floor, 6, Jalan Pahlawan, Sibu, 96000	+60198061197
 Jabatan Laut Malaysia ,sibu	16127	25824	133	82	1	Sibu	+6082484159
 Kpj Sibu Specialist Medical Centre	50403	50183	275	82	0	Jalan Tunku Abdul Rahman, Sibu	
-Kukki Furniture-Sibu Terminal Wharf lama	22249	63286	86	82	1	8 Jalan Chew Geok Lin, Sibu, 96000	+601165059398
-Kukki Furniture-Sibu Terminal Wharf lama	18079	61623	86	82	1	8 Jalan Chew Geok Lin, Sibu, 96000	+601165059398
+Kukki Furniture-Sibu Terminal Wharf lama	22249	63286	86	82	0	8 Jalan Chew Geok Lin, Sibu, 96000	+601165059398
+Kukki Furniture-Sibu Terminal Wharf lama	18079	61623	86	0	0	8 Jalan Chew Geok Lin, Sibu, 96000	+601165059398
 LK Mobile Repair and Services	22761	62100	53	82	1	28, Jalan Cross, Sibu, 96000	+60109301995
 Laudato Si' Canteen	26168	63492	10	82	0	Jalan Bukit Assek, Sibu, 96000	
 Lot 10 Cafe	21936	60435	28	82	1	Jalan Sanyan, Sibu, 96000	+60183301122
@@ -1268,14 +1268,14 @@ World de Beaute	40573	40623	224	82	1	13B Lorong Ling Kai Cheng 2, Sibu, 96000	+6
 Yum Yum Cafe	29474	59069	72	82	1	9, Lorong Chew Siik Hiong 1, Sibu, 96000	+60198198875
 亲善容容美食摊	25690	40027	494	82	1	lot 2830,pusat pedada, Sibu, 96000	+60168835730
 旺昇茶餐厅	55301	30337	11	82	0	17 Jalan Pedada, Sibu, 96000	
-旺昇茶餐厅	36767	45551	11	82	0	17 Jalan Pedada, Sibu, 96000	
+旺昇茶餐厅	36767	45551	11	0	0	17 Jalan Pedada, Sibu, 96000	
 永祥餐馆	28723	64746	2	82	1	52, Jln Chengal, Sibu, 96000	+601110589282
 賓客来茶室	28740	60954	2	82	1	NO19, Jalan Mahsuri, Sibu, 96000	+601110621168
 金株饮食中心	25110	45823	10	82	1	Sibu	+60168673720
 锡安公园	30737	51715	27	82	0	12 Jalan Merdeka, Sibu, 96000	
 陈记茶餐厅	21544	59790	2	82	1	马来西亚砂拉越诗巫 Pekan Sibu, Jln Kampung Nyabor, Lot 744 & 745, Block 4, Sibu Town District邮政编码:, 96000	+60165530696
-AVON Kampung Dato	16235	53581	96	81	1	18f Lorong Kampung Nangka 4, Sibu, 96000	+60128577511
-AVON Kampung Dato	22834	42618	96	81	1	18f Lorong Kampung Nangka 4, Sibu, 96000	+60128577511
+AVON Kampung Dato	16235	53581	96	81	0	18f Lorong Kampung Nangka 4, Sibu, 96000	+60128577511
+AVON Kampung Dato	22834	42618	96	0	0	18f Lorong Kampung Nangka 4, Sibu, 96000	+60128577511
 Bibi Unisex Hair Saloon	24917	63389	111	81	1	Sibu, 96000	+60198896979
 Charisma Group	24262	63647	270	81	1	Level 5, UTC Sibu, Jalan Mission, 96000	+60128220225
 City-Link Express	30327	35827	6	81	0	Lorong Wong Ting Hock 2, Sibu, 96000	+6084330669
@@ -1362,7 +1362,7 @@ PIZZA HUT RESTAURANT WISMA SANYAN	25088	63496	47	80	0	Lot No.1.14 Level 1 Wisma 
 Perumahan Kastam Sibu	17726	46754	64	80	0	8, Jalan Ria, Sibu, 96000	
 Pusat Temuduga SPA Sibu	37273	46151	133	80	1	Sibu	+6084342346
 SEBD Electrical (布律克电器)	17311	23745	71	80	1	NO 89, LANE 31 JALAN DING LIK KONG, Sibu, 96000	+6084315506
-SIBUfm	22590	44542	626	80	1	Jalan Tun Abang Hj.openg, Sibu, 96000	+6084330737
+SIBUfm	22590	44542	626	0	0	Jalan Tun Abang Hj.openg, Sibu, 96000	+6084330737
 SMOWA	38485	38369	23	80	1	Sibu, 96000	
 San Len Tyre Retreading	22215	58831	87	80	1	Sibu, 96008	+6084338605
 Sekolah Kebangsaan Bandaran Sibu No 3	20690	43856	50	80	1	D/A, Pejabat Pelajaran Gabungan Sibu, Jln Jasmin/KDB1, 96000	+6084332512
@@ -1377,8 +1377,8 @@ V-Agromart TONG SANG	29121	61338	13	80	0	Sibu	+6084310742
 VA Eyelash & Beauty Salon	29974	59773	224	80	0	22 Jalan Pedada, Sibu, 96000	
 Wan Li Sheng Rou Mee	32802	60282	2	80	1	Lorong Wong King Huo 15, Sibu, 96000	+60109630306
 Wan Siang Corner	34446	59945	32	80	0	Jalan Wong King Huo, Sibu, 96000	
-Zhen Hua Hung Trading Sdn.bhd.	26897	53759	135	80	1	2 Jalan Oya, Sibu, 96000	+60167738931
-Zhen Hua Hung Trading Sdn.bhd.	44361	51589	135	80	1	2 Jalan Oya, Sibu, 96000	+60167738931
+Zhen Hua Hung Trading Sdn.bhd.	26897	53759	135	80	0	2 Jalan Oya, Sibu, 96000	+60167738931
+Zhen Hua Hung Trading Sdn.bhd.	44361	51589	135	0	0	2 Jalan Oya, Sibu, 96000	+60167738931
 亲善美食园	36534	46177	147	80	1	Sibu	+60168163553
 煌家茶室 Huang Jia Cafe	30441	60652	242	80	0	Jalan Tong Sang, Sibu, 96000	
 福记茶楼 Hock Kee Corner	29889	20656	2	80	1	1 Lorong Wawasan 8C, Sibu, 96000	+60168559779
@@ -1407,13 +1407,13 @@ Jabatan Tanah & Survei Sibu / Land & Survey Department	20099	58026	331	79	1	Jala
 Kampung Baru, Sibu Sarawak.	16162	53230	64	79	0	Sibu	
 Kedai Kopi Cinta Sayang	22453	62932	44	79	1	Jalan Market, Pekan Sibu, 96000 Sibu	+60168965981
 MRC JSP Ulu Sungai Merah	43070	31345	50	79	1	NO.19, 1ST FLOOR, Jalan Ulu Sg Merah, Sibu, 96000	+60168590863
-Maxis Centre Sibu	37313	46142	384	79	1	1 Lorong Pahlawan 1, Sibu, 96000	+601800821123
+Maxis Centre Sibu	37313	46142	384	79	0	1 Lorong Pahlawan 1, Sibu, 96000	+601800821123
 Ming Hing Motor	25947	64279	134	79	1	Jalan Lanang, Sibu, 96000	+6084332979
 Ngieng Brothers Trading Co.	39230	40800	135	79	1	10, Jalan Ling Kai Cheng, Sibu, 96000	+60198188586
 Nom Nom Way	17641	60317	6	79	0	Jalan Lau king Howe, Sibu, 96000	+601168386889
 SJK (C) Dung Sang	41221	49339	40	79	1	D/A, Pejabat Pelajaran Gabungan Sibu, Lorong Diong Kik 18, 96000	+6084338255
 SJK (C) Kiang Hin	56525	13301	40	79	0	20, Lor Rantau Panjang 8, Sibu, 96000	
-SK Bawang Assan Sibu	43907	42632	50	79	1	SK BAWANG ASSAN, D/A  PPD SIBU, 96000	
+SK Bawang Assan Sibu	43907	42632	50	0	0	SK BAWANG ASSAN, D/A  PPD SIBU, 96000	
 SRC Food Court	18608	50644	44	79	0	14, Jln Perpaduan, Sibu, 96000	+601115255055
 Sentiasa Travel Services	23119	60459	8	79	1	No. 2A Ground Floor, Brooke Dr, Sibu, 96000	+60138027688
 Sibu Benevolent Society Nursing Home	32557	29558	314	79	1	299, Jln Teng Chin Hua, Sibu, 96000	+6084311936
@@ -1721,7 +1721,7 @@ Sura Korean BBQ	36938	50115	177	76	0	10, Lor Pahlawan 7A4, Sibu, 96000
 Ta Kiong Sibu	22397	59197	13	76	1	42, Jalan Tuanku Osman, Sibu, 96000	+6084317318
 Vivo Centre	49658	50419	53	76	1	Ep 18 & 19 Star Mega Mall Jalan Tunku Abdul Rahman Sibu Sarawak MY 96000, Jalan Tunku Abdul Rahman	+601161603423
 kampung hilir,sibu	15843	49445	64	76	0	Surau Darul Ma Wa Kpg. Hilir, 3 Jalan Kampung Baharu, Sibu, 96000	
-kampung hilir,sibu	15934	55829	64	76	0	Surau Darul Ma Wa Kpg. Hilir, 3 Jalan Kampung Baharu, Sibu, 96000	
+kampung hilir,sibu	15934	55829	64	0	0	Surau Darul Ma Wa Kpg. Hilir, 3 Jalan Kampung Baharu, Sibu, 96000	
 kampung sawai,sibu.sarawak.	21373	60989	64	76	0	Sibu	+60198589800
 有口福海鲜餐馆 Kou Full Cafe	28859	59214	2	76	1	13 Jalan Chew Siik Hiong, Sibu, 96000	+601112045598
 酸小七酸菜鱼Sibu Medan Hotel	35458	61103	2	76	0	3 Lorong Wong King Huo 21, Sibu, 96000	+60103768198
@@ -1750,7 +1750,7 @@ Markas 9 Bgd.	20172	56711	132	75	0	Jln Fong Ming, Sibu, 96000
 Master Butcher Co.	34742	18562	425	75	1	19 Lorong Indah Timur 3, Sibu, 96000	+60165894711
 Nottie Pet	21822	56522	142	75	1	No.34, 1st Floor, Jln Intan, Sibu, 96000	+601153575220
 Pepper Inn	37865	32372	1	75	1	3 Lorong Ulu Sungai Merah 21B, Sibu, 96000	+601167488929
-Perumahan Rantau Panjang, Teku,sibu	51825	12170	203	75	0	Lrg Rantau Panjang Jaya 3c, Perumahan Rantau Panjang, Teku, Sibu	
+Perumahan Rantau Panjang, Teku,sibu	51825	12170	203	0	0	Lrg Rantau Panjang Jaya 3c, Perumahan Rantau Panjang, Teku, Sibu	
 Primula Gemilang SDN BHD	24450	21083	450	75	1	1 Lorong Wawasan 20L, Sibu, 96000	+6084250539
 SHIRLYstudio	22539	61480	111	75	1	Jalan Wong Nai Siong, Sibu, 96000	+601153237757
 Sak Soon Travel Agencies	25235	54621	8	75	1	Persiaran Brooke, Sibu, 96000	+6084319833
@@ -1766,8 +1766,8 @@ Xiu Long Confectionery	22505	62723	68	75	1	Jalan Tukang Besi, Sibu, 96000	+60162
 Yong Choo Kui Shipyard	12896	49591	201	75	1	Yong Dong Tuo Road, Jln Sungai Maaw, Sibu, 96000	+6084323997
 Yuan Xing Cafe	24610	64284	147	75	1	No.65, Tingkat Bawah, Jalan Mission, Sibu, 96000	+60168980932
 兴福茶室	22237	60723	242	75	1	Ground Floor, Raminway, Sibu, Lot 786, Sibu Town District, Sarawak., 96000	+60198597315
-卫理公会幸福堂 Bahagia Methodist Church - SCAC	44714	18104	90	75	1	Lot 5638, Kampung Bahagia Jaya, Jalan Teku, Sibu, 96000	
-卫理公会幸福堂 Bahagia Methodist Church - SCAC	40089	8245	90	75	1	Lot 5638, Kampung Bahagia Jaya, Jalan Teku, Sibu, 96000	
+卫理公会幸福堂 Bahagia Methodist Church - SCAC	44714	18104	90	75	0	Lot 5638, Kampung Bahagia Jaya, Jalan Teku, Sibu, 96000	
+卫理公会幸福堂 Bahagia Methodist Church - SCAC	40089	8245	90	0	0	Lot 5638, Kampung Bahagia Jaya, Jalan Teku, Sibu, 96000	
 大家來2 Restoran Sri Meranti	27756	60238	2	75	1	15 Jalan Hardin, Sibu, 96000	+60109739199
 家园茶室	28911	60435	242	75	0	Jalan Mahsuri, Jalan Pedada, Sibu	
 西康石胆油&Minyak Batu	28927	35916	181	75	1	35A/B,JALAN TAPAH SG.MERAH INDUSTRIAL ESTATE., Sibu, 96000	+60198898618
@@ -1838,7 +1838,7 @@ Central Cafe	24223	61876	10	73	0	Jalan Central, Sibu, 96000
 Chumbaka Sibu	23705	48556	287	73	1	mi, 827.82, Jln Nibong, Sibu, 96000	+60193506199
 Coffee90s	26333	65070	10	73	1	11, Jln Long Bridge, Sibu, 96000	+601158849169
 Glow Pharmacy	34883	40014	181	73	0	Jalan Deshon, Sibu, 96000	
-Glow Pharmacy	37745	40900	181	73	0	Jalan Deshon, Sibu, 96000	
+Glow Pharmacy	37745	40900	181	0	0	Jalan Deshon, Sibu, 96000	
 Grace Cafe	25389	45889	10	73	1	Jln Dewan Suarah, Sibu, 96000	+60168782863
 Hock Sing Cafe	51131	8901	147	73	1	21, Lrg Rantau Panjang Jaya, Sibu, 96000	+60189839270
 Homestar Electrical Company	36363	45383	144	73	1	38, G/F, Pusat Pedada, Jalan Dr. Wong Soon Kai, Sibu, 96000	+6084335552
@@ -1885,8 +1885,8 @@ Ung Tong Bakery and Cafe	36425	44889	68	73	1	No. 84, Pusat Pedada, Jalan Pedada,
 Vegas Karaoke And Pub	18841	60498	21	73	1	Jalan Kampung Datu, Sibu, 96000	+601112060246
 Wan Xi Lou Cafe	27778	60264	10	73	0	Lorong Mahsuri 2, Sibu, 96000	
 Wang Wang Lai Cafe	23842	61871	10	73	0	18, Jalan Central, Sibu, 96000	
-与你有约西餐	29883	48702	2	73	1	与你有约西餐016-522 6610https://maps.app.goo.gl/b1E1bY34ZyE7uYLW8, Sibu, 96000	+60165226610
-与你有约西餐	38485	48473	2	73	1	与你有约西餐016-522 6610https://maps.app.goo.gl/b1E1bY34ZyE7uYLW8, Sibu, 96000	+60165226610
+与你有约西餐	29883	48702	2	73	0	与你有约西餐016-522 6610https://maps.app.goo.gl/b1E1bY34ZyE7uYLW8, Sibu, 96000	+60165226610
+与你有约西餐	38485	48473	2	0	0	与你有约西餐016-522 6610https://maps.app.goo.gl/b1E1bY34ZyE7uYLW8, Sibu, 96000	+60165226610
 何妈妈 Rejang park Lane 2	29178	47191	80	73	1	55 Lorong Rejang Park 6, Sibu, 96000	+60128825677
 卫理报	21657	62698	702	73	1	12 Jalan Pulau, Sibu, 96000	+60138346988
 桃源茶室	24063	62651	10	73	1	68, Jalan Market, Sibu, 96000	+601120881066
@@ -1933,7 +1933,7 @@ Thumb's Up Sports centre	24075	63670	277	72	1	Level 8, UTC 1 Sibu Central Market
 Top 1 Body & Spray Service	32233	63305	150	72	0	3B, Jalan Jongkong, Sibu, 96000	+60138238985
 Vogue Boutique	25605	61506	310	72	1	2 Jalan Foochow, Sibu, 96000	+60128883309
 Wan Nan Mini Farm	43719	6564	574	72	0	16 Lorong Teku 15, Sibu, 96000	+60105262935
-Wan Nan Mini Farm	43440	9954	574	72	0	16 Lorong Teku 15, Sibu, 96000	+60105262935
+Wan Nan Mini Farm	43440	9954	574	0	0	16 Lorong Teku 15, Sibu, 96000	+60105262935
 Xiao Lao Ban Noodle小老板面馆	34469	53627	10	72	1	No 30, Jalan Dr. Wong Soon Kai, Sibu, 96000	+60128772852
 小小福星 Hock Sing Cafe	51529	9232	28	72	0	20B Jalan Rantau Panjang Jaya, Sibu, 96000	
 猪大爷猪脚	34526	54484	11	72	1	NO.31 , GROUND FLOOR JALAN LAU KING HOWE 96000 SIBU SARAWAK , MALAYSIA	+60195270133
@@ -2004,8 +2004,8 @@ You Him Trading 友兴贸易有限公司	29969	30313	116	71	1	31a Lorong Ding Li
 甘榜外婆家 Kampung Grandma	34571	60715	28	71	1	35B Lorong Wong King Huo 13, Sibu, 96000	+60162293469
 詩巫伯特利靈糧堂 Bethel Bread of Life Christian Church Sibu	38587	47089	804	71	1	22 Lorong Sena 8, Sibu, 96000	+60165152018
 阿清鸡饭屋	43167	32536	147	71	0	13A Lorong Ulu Sungai Merah 14B, Sibu, 96000	
-01:10 One Ten Karaoke formerly known as Bebendai Karaoke	21162	63127	199	70	1	52 Jalan Tuanku Osman, Sibu, 96000	+60172317019
-01:10 One Ten Karaoke formerly known as Bebendai Karaoke	21629	58765	199	70	1	52 Jalan Tuanku Osman, Sibu, 96000	+60172317019
+01:10 One Ten Karaoke formerly known as Bebendai Karaoke	21162	63127	199	70	0	52 Jalan Tuanku Osman, Sibu, 96000	+60172317019
+01:10 One Ten Karaoke formerly known as Bebendai Karaoke	21629	58765	199	0	0	52 Jalan Tuanku Osman, Sibu, 96000	+60172317019
 99 Bubble Car Wash	22345	59357	274	70	1	No.17C, Ground Floor, Kai Peng Road, Sibu, 96000	+60104051105
 Agent Coway Sibu	24541	61588	12	0	0	Coway sibu byFirazakaria Sibu Central Branch, Lot 645, 646 & 647, Block 6, Jalan Kampong Nyabor, 96000 Sibu, Sarawak	+601126331138
 Ah Chiong Cafe	24115	62860	28	70	0	Jalan Bengkel, Sibu, 96000	
@@ -2016,7 +2016,7 @@ Blessed Beauty Therapy Centre	30794	36355	224	70	1	Lor Wong Ting Hock 1, Sibu, 9
 Blue & White	21532	61215	73	70	1	3.09 Sanyan Road, Sibu, 96000	+60138473454
 Bujangdara Canai	21902	60664	121	70	1	12, Jalan Sanyan, Sibu, 96000	+60173737976
 Chang Sheng Motorcycle Service	38701	48972	268	70	0	No. 64, Lor Pahlawan 7A4, Sibu, 96000	+60138201552
-Cni Service Centre	32011	57004	135	70	0	Jalan Pedada, Sibu, 96000	
+Cni Service Centre	32011	57004	135	0	0	Jalan Pedada, Sibu, 96000	
 Edico Utama Sdn. Bhd.	29463	31305	135	70	1	Lorong Ding Lik Kong 2, Sibu, 96000	+6084326868
 Hup Seng Furniture Showroom-Wkh	35112	59196	46	70	1	8, Jalan Wong King Huo, Sibu, 96000	+60198556731
 Ice Education	36346	45387	6	70	0	41 Lorong Taman Seduan 8, Sibu, 96000	+6084328650
@@ -2091,7 +2091,7 @@ luciepilatesstudio	37040	44760	584	69	0	No 80, second floor, Jalan Pedada, Pusat
 sibu aman crystal centre 2	35748	65088	147	69	0	2 Lorong Aman 7A, Sibu, 96000	+60178917778
 诗井小馆	22072	63394	45	69	0	8 Jalan Chew Geok Lin, Sibu, 96000	+601135036189
 3Q MRC Toddlers Sena Sibu	39253	47424	50	68	0	3A Lorong Sena 7, Sibu, 96000	+601126110326
-3Q MRC Toddlers Sena Sibu	35697	48655	50	68	0	3A Lorong Sena 7, Sibu, 96000	+601126110326
+3Q MRC Toddlers Sena Sibu	35697	48655	50	0	0	3A Lorong Sena 7, Sibu, 96000	+601126110326
 727 Automobile Center	41568	29166	486	68	0	12a, Lor Ulu Sg Merah 33A, Sibu, 96000	+60128813435
 AADK Daerah Sibu	20445	51333	133	68	0	Agensi Antidadah Kebangsaan Daerah Sibu, 1 Jalan Fong Ming, 96000	+6084325811
 Ah Lung Hair Saloon	21436	61163	111	68	0	Wisma Sanyan, Shoplot 4,24,Level 4, No,1 Jalan Sanyan, 96000, Sibu, Sarawak	+6084344137
@@ -2392,7 +2392,7 @@ City Goldsmith	22875	62600	206	61	0	18, Jalan Cross, Sibu, 96000	+6084343775
 De's Hair Salon	38803	49791	111	61	0	41, Lorong Pahlawan 7, Sibu, 96000	+60146998886
 Gribbles Pathology International	21987	60356	389	61	0	Jalan Sanyan, Sibu, 96000	+6084342027
 Grill & Co	30981	59936	226	61	0	31 Jalan Tong Sang, Sibu, 96000	+60109839307
-Habib Seafood	16372	48334	95	61	0	Simpang 3, Sibu, 96000	+60168080830
+Habib Seafood	16372	48334	95	0	0	Simpang 3, Sibu, 96000	+60168080830
 Jabatan Pertanian Bahagian Sibu	19342	50029	133	61	0	Jalan Perpaduan, Sibu, 96000	+6084333771
 Kainon Malaysia	30526	59370	135	61	0	30 Jalan Pedada, Sibu, 96000	+60198894787
 Kb telecommunications	37756	64355	53	61	0	Lorong wong king huo Sibu, 96000	+601112419791
@@ -2405,7 +2405,7 @@ ML Educational Services	22676	59876	72	61	0	1, No 7, st Floor, Drive, 1, Jln Bin
 Mahagamy Consultancy and Advisory	17914	60879	482	61	0	No. 26, 1st Floor, Lorong Lau King Howe 1, Sibu, 96000	+60138092191
 Maker Space Station	38860	49459	603	61	0	2 Lorong Pahlawan 7E, Sibu, 96000	+601165398685
 Memory Lab	39970	40029	6	61	0	4B Lorong Ling Kai Cheng 6, Sibu, 96000	+6084250886
-Memory Lab	43241	30500	6	61	0	4B Lorong Ling Kai Cheng 6, Sibu, 96000	+6084250886
+Memory Lab	43241	30500	6	0	0	4B Lorong Ling Kai Cheng 6, Sibu, 96000	+6084250886
 Mobil Products- Timur Lube Sibu Branch	29337	31514	150	61	0	8 Lorong Ding Lik Kong 2, Sibu, 96000	+60162880399
 Pahlawan Resources Sdn. Bhd.	38468	50402	244	61	0	12 Lorong Pahlawan 7E, Sibu, 96000	+60198861588
 Pejabat Pendidikan Daerah Kecil Selangau	36977	34286	72	61	0	Pejabat Pelajaran Daerah Kecil Selangau, Blok 15, Lot 363, Sibu, 96000	+6084891126
@@ -2465,7 +2465,7 @@ The Practical School of English	29081	59320	427	60	0	10 Lorong Chew Siik Hiong 5
 TheNext Barber Salon	23626	62850	224	60	0	No 45 channel road, Sibu, 96000	+60163649799
 Thien Sing Sdn. Bhd	31072	37822	61	60	0	6 Lorong Kwong Ann Crescent 1A, Sibu, 96000	+60198860066
 U Mobile Centre Sibu	51729	35391	156	60	0	Lorong Ulu Sungai Merah 1, Sibu	+60183643533
-WTK Realty Sdn Bhd	21378	54256	243	60	0	Bangunan Hung Ann ,No.1, Jalan Bujang Suntong, Sibu, 96000	+60168665902
+WTK Realty Sdn Bhd	21378	54256	243	0	0	Bangunan Hung Ann ,No.1, Jalan Bujang Suntong, Sibu, 96000	+60168665902
 优一补习中心	25696	45559	102	60	0	Jalan Tun Abang Haji Openg, No. 22A, Taman Damai, Sibu, 96000	+601110154330
 欢聚阁 Gather Pavilion	23825	55029	147	60	0	21 Lorong Tun Abang Haji Openg 2, Sibu, 96000	+60168050508
 米蒸香Fast Food Cafe	38866	47148	2	60	0	5 Jalan Sena, Sibu, 96000	+60168627000
@@ -2534,7 +2534,7 @@ POS System SIBU	17487	58512	135	58	0	3 Jalan Kampung Datu, Sibu, 96000	+60168763
 Pejabat Kebajikan Masyarakat Bahagian Sibu	19427	57298	6	58	0	ARAS 3, KOMPLEKS ISLAM SARAWAK (SIBU), JALAN AWANG RAMLI AMIT, 96000	+6084330675
 Pejabat Kemajuan Masyarakat Persekutuan	32517	37240	133	58	0	Tingkat 8, Wisma Persekutuan, Persiaran Brooke, Pejabat KEMAS Daerah Sibu, 96000, Sibu, Sarawak	+6084324584
 Piosa Coffee Bar	26737	53581	10	58	0	3 Jalan Oya, Sibu, 96000	+6084332270
-Piosa Coffee Bar	39976	53290	10	58	0	3 Jalan Oya, Sibu, 96000	+6084332270
+Piosa Coffee Bar	39976	53290	10	0	0	3 Jalan Oya, Sibu, 96000	+6084332270
 Sekolah Tuisyen Asia	38883	50126	50	58	0	7d, 1st Floor, No 2, Jalan Pahlawan, Sibu, 96000	+60177962859
 Seven Star Tiger Temple	54072	11912	145	58	0	Jalan Trusan, Sibu, 96000	
 Sibu Shipyard Association	31135	35890	419	58	0	15 Lorong Sungai Merah 2C, Sibu, 96000	+6084326959
@@ -2549,7 +2549,7 @@ mdm.Q Dumplings Sibu	26328	65465	147	58	0	NO.29, GROUND FLOOR, JALAN CHENGAL, Si
 one tel enterprise	23585	62313	53	58	0	22,Ground Floor, Jalan Central, Sibu, 96000	+6084322228
 湾盛香 Bay Rich Cafe	35538	64141	177	58	0	9 Lorong Wong King Huo 19, Sibu, 96000	+60168603209
 诗巫中华总商会青商团	24661	63121	146	58	0	Jalan Chambers, Sibu, 96000	+60168898713
-诗巫卫理公会北教区锡安堂少年团契	23318	49753	90	58	0	Merdeka Road, Sibu, 96000	+6084336903
+诗巫卫理公会北教区锡安堂少年团契	23318	49753	90	0	0	Merdeka Road, Sibu, 96000	+6084336903
 诗巫咸鱼批发商	28160	29365	419	58	0	28 Jalan Getah, Sibu, 96000	+60146817533
 9Zouk Karaoke&Lounge	35259	50395	199	57	0	Lot 2660 &2661,TKT. Bawah,Jalan Pedada, Sibu, 96000	+60168789177
 Art.Play Studio	48401	50156	225	57	0	14 Lorong Tunku Abdul Rahman 2, Sibu, 96000	+60138865856
@@ -2569,7 +2569,7 @@ J beauty shop - cosmetic&skincare	38582	54052	224	57	0	ground floor, hin hua pou
 Jona's Boutique	38536	49090	135	57	0	Lorong Sena 8, Sibu, 96000	+601112807654
 KIM LEE Aquatics Sibu	30947	44137	173	57	0	39A Jalan AU Yong, Sibu, 96000	+60168090608
 Kanada Wholesale Sdn. Bhd.	30856	54663	360	57	0	10 Lorong Oya 10, Sibu, 96000	+6084322481
-Kanada Wholesale Sdn. Bhd.	23438	64055	360	57	0	10 Lorong Oya 10, Sibu, 96000	+6084322481
+Kanada Wholesale Sdn. Bhd.	23438	64055	360	0	0	10 Lorong Oya 10, Sibu, 96000	+6084322481
 Kompia Ayumz Sibu	16048	49215	385	57	0	113 Jalan Kampung Hilir, Sibu, 96000	+60198486900
 Lin Yen Beauty Studio	33962	52983	23	57	0	jalan doktor wong soon kai, Pekan Sibu, 96000 Sibu, Sarawak	+60162738168
 Ly Lighting Trading Co	32324	60656	105	57	0	19 Lorong Wong King Huo 5, Sibu, 96000	+60107984440
@@ -2596,7 +2596,7 @@ Ah Lung Hairdressing School	21515	61043	224	56	0	Shoplot 4, 02, Level 4, Wisma S
 Amm Dek Sg Merah	47672	53365	268	56	0	No 58 JLN Sungai Merah, Sibu, 96000	+601110523629
 Apollo Hardware Trading	38098	40953	71	56	0	No.85 G/F, Jalan Deshon, Sibu, 96000	+60105991100
 Barco Snooker	44214	18089	308	56	0	Jln Teku, Sibu, 96000	+6084322525
-CC Mobile	11514	55880	105	56	0	No.24,Ground Floor,Jalan Wawasan 9A, Sibu, 96000	+60169218958
+CC Mobile	11514	55880	105	0	0	No.24,Ground Floor,Jalan Wawasan 9A, Sibu, 96000	+60169218958
 Coway Sibu	23187	63345	135	56	0	Jln Channel, Sibu, 96000	+60162543168
 Dewan Pemuda PAS Kawasan Sibu	23370	44154	243	56	0	15B Jalan Bandong, Sibu, 96000	+60194536663
 Dragon Car Snow Wash Service Centre	26077	45637	404	56	0	38, Jalan Tun Abg Haji Openg, Sibu, 96000	+60172222377
@@ -2630,7 +2630,7 @@ We Nails and Beauty Studio	29212	59019	214	56	0	Lorong Chew Siik Hiong 1a, Sibu,
 歡聚阁烧腊	21668	54290	2	56	0	32 Jalan Tun Abang Haji Openg, Sibu, 96000	+60168050508
 龍門客棧Dragon Gate Cafe	25725	22678	2	56	0	LOT 1598，S/L 40 NO.33 Ground Floor,Lorong Wawasan 9C, Sibu, 96000	+601115107272
 3qmrcjuniorgenius	26988	49290	287	55	0	3A Jalan Engkabang, Sibu, 96000	+60168647406
-9Zouk Karaoke&Lounge	30571	59752	199	55	0	Lot 2660 &2661,TKT. Bawah,Jalan Pedada, Sibu, 96000	+60168789177
+9Zouk Karaoke&Lounge	30571	59752	199	0	0	Lot 2660 &2661,TKT. Bawah,Jalan Pedada, Sibu, 96000	+60168789177
 AK Hair Saloon	29923	62312	110	55	0	4D Lorong Bukit Assek 6, Sibu, 96000	+60165893780
 Afternee	28695	59484	229	55	0	6, Lorong Chew Siik Hiong 1a, Sibu, 96000	+60189198443
 Ah San Cafe	32460	33023	2	55	0	Lorong Sungai Merah 2C, Sibu, 96000	+601119378189
@@ -2772,7 +2772,7 @@ Independent Council Of Natives	38246	34462	98	52	0	13 Lorong Ulu Sungai Merah 8D
 JK Studio	29127	48357	424	52	0	No.20, 2/F, Lorong Teng Chin Hua 1, Sibu, 96000	+60138112969
 JLi Academy	38297	50567	254	52	0	1st floor, 9, Lorong Pahlawan 7B, Sibu, 96000	+60138072883
 Jkkk Rh. Amie Anak Entiri	44361	51589	98	52	0	1 Jalan Oya, Sibu, 96000	+60143726869
-Joy Baking	31084	36573	68	52	0	13A Jalan Berjaya, Sibu, 96000	+60109685160
+Joy Baking	31084	36573	68	0	0	13A Jalan Berjaya, Sibu, 96000	+60109685160
 Kelly Beauty Studio	37142	49774	224	52	0	2 Lorong Pahlawan 7A, Sibu, 96000	+60142098000
 Khen Nam Coffee Shop 瓊南茶室	24558	64108	10	52	0	Jalan Mission, Sibu, 96000	+60104321340
 Lancome Paris Sibu WIsma Sanyan	21497	60994	96	52	0	1, Jalan Sanyan, Sibu, 96000	+6084328636

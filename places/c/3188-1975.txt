@@ -32,7 +32,7 @@ Kak Ina Mee Udang Ketam	7816	3724	2	84	1	20, R159, Utan Aji, 01000	+60195971463
 Saad capal	38467	41606	45	84	1	82 B, Kangar, 02700	+60137191192
 Kampung Surau, Utan Aji	7697	9777	243	83	1	Kangar, Utan Aji	
 Lot 1000 Roomstay	9449	28909	1	83	1	02700, Kampung Lat 1000c, Simpang Empat, 01000	+601152069770
-Madrasah Al Abidin Fida 3	57133	36	36	83	1	Kampung Fida 3, Arau, 02600	+60162207025
+Madrasah Al Abidin Fida 3	57133	36	36	83	0	Kampung Fida 3, Arau, 02600	+60162207025
 Masjid Jamek Pekan Kodiang	63908	39744	90	83	1	Kodiang	
 Popis Station	44503	61804	10	83	1	Batu 5, Jalan Kodiang-Sanglang, 06100	+60173629644
 Masjid Kg Long Boh	21487	9768	36	82	1	Arau	
@@ -52,7 +52,7 @@ Masjid Ibnu Taimiyyah	38024	14675	36	78	1	Kurong Anai
 Masjid Sentua, Utan Aji	796	4297	36	78	1	Utan Aji	
 Saad Capal	33143	25140	239	78	1	82 B, Kampung Chemumar Tengah, Simpang Empat, 02700	+60137191192
 Dewan Sekolah Kebangsaan Tambun Tulang	16162	26995	50	77	1	Kurong Anai	
-Madrasah Al Abidin Fida 3	46011	15183	36	77	1	Kampung Fida 3, Arau, 02600	+60162207025
+Madrasah Al Abidin Fida 3	46011	15183	36	0	0	Kampung Fida 3, Arau, 02600	+60162207025
 Masjid Al Makmur	14313	56285	36	77	1	522, Jalan Bongor Kudong, Simpang Empat, 02700	
 Kampung Binjai Utan Aji	290	7745	64	76	0	Jalan Ujong Batu, Simpang Empat, 01000	
 Kg. Telok, Arau, Perlis	43093	415	64	76	0	Arau	
@@ -87,7 +87,7 @@ Auntie Station Cafe	33205	18451	28	70	0	No 1, Jalan Cempak Putih 1, Taman Cempak
 Kampung Sematang Serdang Simpang Empat	34343	45599	64	70	0	Perlis	
 Kg Bongor Kudong, Simpang Empat, Perlis	7521	60654	64	70	0	Kangar	
 Masjid Kampung Surau	8101	8109	36	69	0	Utan Aji	
-Fix Your Laptop	50756	31239	259	68	0	Fix Your Laptop , A4 , Tingkat 1, Kompleks Tok Arau, 02600	+60134242786
+Fix Your Laptop	50756	31239	259	0	0	Fix Your Laptop , A4 , Tingkat 1, Kompleks Tok Arau, 02600	+60134242786
 Pakda'S Farm	23409	27978	490	68	0	Batu 3, Jalan Tengku Budriah, Simpang Empat, 02700	+60129726372
 Musolla Al Muhsinin	33706	26139	40	67	0	Jalan Chemumar, Perlis, 02700	+601165734822
 Pandu Puteri Tunas S.K. Simpang Empat, Ps	14187	43796	146	67	0	Sekolah Kebangsaan Simpang Empat, 02700	
@@ -95,7 +95,7 @@ Sekolah Kebangsaan Raja Perempuan Budriah, Chemumar - Rasmi	33706	26139	50	67	0	
 Kedai Makan Semerah Padi	59386	44959	2	66	0	Pida 5 jalan sanglang 06100 kodiang, Pering	+60129452419
 Tanah Perkuburan Islam Kampung Surau Utan Aji	7532	7640	36	66	0	Kampung Surau, Utan Aji, 01000	
 KPDN Perlis	7907	11171	133	65	0	Lot 20066, Tanjung Gorah, Mukim Sena, 01000	+6049795000
-Tanah Perkuburan Islam Kampung Surau Utan Aji	7998	10736	36	65	0	Kampung Surau, Utan Aji, 01000	
+Tanah Perkuburan Islam Kampung Surau Utan Aji	7998	10736	36	0	0	Kampung Surau, Utan Aji, 01000	
 Warung Kak Ayu Serdang	25310	50681	50	65	0	No 99 Kampung Serdang Belakang Sekolah, Simpang Empat, 02700	+60134203779
 Banana Racing	35310	20268	150	64	0	20, Jalan Cempaka Putih Dua Belas, Kurong Anai, 02600	+601111937991
 Saga Bonna Cafe	34099	27051	2	64	0	Kg Mua Jalan Chemumar 02700 Simpang Empat,Perlis	+60183795024
@@ -105,7 +105,7 @@ Arabisto	34821	18903	2	63	0	Tambun Tulang, 11, Jalan Cempaka Putih Tujuh, Kurong
 Masjid Nurul Yaqin	38075	54839	36	62	0	Kampung Chantek Bangun	
 Masjid Sematang Serdang	32631	44125	36	62	0	Perlis	
 Warung Bajet Kampung	20974	52645	2	62	0	Jalan Bongor Kudong, Simpang Ampat, 02700	+601126517405
-Aisy Homestay	19467	43801	70	61	0	988  KAMPUNG TEBOK, Perlis, 02700	
+Aisy Homestay	19467	43801	70	0	0	988  KAMPUNG TEBOK, Perlis, 02700	
 Jass Auto Spray	37785	14422	491	61	0	R153, Kurong Anai, 02600	+60174621972
 Kg Jawi Endol	2730	62146	64	61	0	Simpang Empat, 02700	+60142991063
 MASJID NURUL YAQIN (Kg. Chantek Bangun)	25042	59650	36	61	0	125 A, Jalan Tok Pulau, Simpang Ampat, 02700	

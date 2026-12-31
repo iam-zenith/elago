@@ -24,7 +24,7 @@ Klinik Komputer Simpang	51091	2230	380	97	1	654 Jalan Taman Kota Jaya, Jebong, 3
 Kopitiam Batu 2 Setengah Simpang	58760	3123	2	97	1	Pengkalan Aor, 34700	+60165638493
 Pos Malaysia Simpang	54232	7331	82	97	1	JKR 107, Jalan Kuala Kangsar, Jebong, 34700	+6058471020
 Starmart Express,Simpang	52787	5284	4	97	1	10 Jalan Medan Simpang, Asam Kumbang, 34700	+60166877370
-Tadika Murni Setia (母女幼儿园)	58914	2492	50	97	1	1 Lorong 2, Asam Kumbang, 34700	+60125075257
+Tadika Murni Setia (母女幼儿园)	58914	2492	50	0	0	1 Lorong 2, Asam Kumbang, 34700	+60125075257
 Masjid Al-Islah	65286	2074	36	96	0	Jalan Simpang, Pengkalan Aor, 34000	+60388864000
 Balai Penghulu Matang	29035	7863	307	95	1	Matang, 34750	+6058477991
 Edaran Tan Chong Motor	50745	1679	61	95	1	Lots 1494 and 1495,Taman Kota Jaya, Jalan Kampung Dew, 34700 Simpang, Jebong	+6058483516
@@ -69,7 +69,7 @@ Pasar Matang	29536	9728	623	90	1	Kampung, Sungai Limau
 Pejabat Pos Changkat Jering	63357	28418	82	90	1	JKR 214, Jln Besar, Changkat Jering, 34850	+601300300300
 Poliklinik Dr Azhar Dan Rakan Rakan	65200	30574	159	90	1	No. 45, Jalan Changkat Utama, Changkat Jering, 34850	+6058553969
 SK Bendang Siam -	51057	2113	40	90	1	Jalan Trong, Changkat Jering, 34850	+6058554968
-Taman Kota Jaya Simpang Taiping	48196	1120	64	90	0	taman perumahan, Jebong, 34700	+60175557870
+Taman Kota Jaya Simpang Taiping	48196	1120	64	0	0	taman perumahan, Jebong, 34700	+60175557870
 Tmn Simpang, Taiping	53213	3668	64	90	0	Jebong	
 明添海产	23455	7744	95	90	1	42 Jalan Matang, Sungai Limau, 34750	+60105637225
 Decent Hair Inn	62822	525	111	89	1	No.13,Tingkat 1, Lorong Jaya 1,Taman Aor Jaya, Pengkalan Aor, 34700	+60177199060
@@ -137,7 +137,7 @@ WR best tyre	62833	504	150	84	1	19, Lorong Jaya 1, Pengkalan Aor, 34700	+6016564
 福靈宫	61786	7153	257	84	0	1, Taman Ria, Pengkalan Aor, 34000	
 Abirami Bridal	52787	3986	412	83	0	35b Susur Simpang, Jebong, 34700	+60165402656
 Kampung Matang Gelugur	34195	29138	127	83	0	Jalan Matang, 34750	
-Kampung Matang Gelugur	33638	40283	127	83	0	Jalan Matang, 34750	
+Kampung Matang Gelugur	33638	40283	127	0	0	Jalan Matang, 34750	
 Laksa Bunga Tulip	34025	31170	28	83	1	Jalan Matang, Taiping, 34750	+60125440524
 MD Kitchen	52638	4665	2	83	1	24, Medan Simpang, Asam Kumbang, 34700	+601116122524
 Masjid Al Hidayah	51638	1733	36	83	1	Jalan Kampung Dew, Jebong, 34700	+60135200340
@@ -175,7 +175,7 @@ Eng Wan Automobil	53140	6409	61	78	1	LOT 645, JALAN KUALA KANGSAR, Jebong, 34700
 Kg. Senduk	63488	40720	64	78	0	8 Jalan Satu, Changkat Jering, 34850	
 Kuala Sepetang Port Weld ECO	16190	8867	59	78	0	152A,Tepi Sungai,34650 Kuala Sepetang,Taiping,Perak., Jebong	+601129558118
 Ladang Pokok Buah Tin Taiping	62287	23984	413	78	0	5 Jalan Changkat Satu, Changkat Jering, 34850	+601153309525
-Sabk Maahad Al Maarif Al Islamiah	64978	49097	52	78	0	Batu 9,Jalan Trong, Pengkalan Aor, 34850	
+Sabk Maahad Al Maarif Al Islamiah	64978	49097	52	0	0	Batu 9,Jalan Trong, Pengkalan Aor, 34850	
 Simpang, Taiping Perak	58009	11897	64	78	0	Pengkalan Aor	
 Sin Hoe Hardware	50920	1724	71	78	1	482, Taman Kota Jaya, Jebong, 34700	+60124269165
 Surau Taman Menteri	63379	24741	36	78	0	1467, Taman Menteri, Changkat Jering, 34850	
@@ -244,7 +244,7 @@ Pekan Simpang	51381	1032	135	75	0	No 6 Gerai Rakyat Simpang Kg. Dew, Jebong, 340
 Asma Tomyam	53356	5849	16	74	1	Plot 150, Jalan Kuala Kangsar Simpang 34700 Taiping Perak, Jebong	+60136181274
 Benden Production Sdn Bhd	55154	9257	86	74	1	Lot 1286, Jalan Kuala Kangsar, Pengkalan Aor, 34700	+6058479898
 Chop Seng Weng Kee 新榮記塑膠陶瓷行	51422	1227	45	74	0	5 Regat Simpang, Asam Kumbang, 34700	
-Hometown Bawal Panas	60774	20442	2	74	0	Batu 6, Changkat Jering, 34850	+60175730258
+Hometown Bawal Panas	60774	20442	2	0	0	Batu 6, Changkat Jering, 34850	+60175730258
 Kampung Simpang Baru	55602	7690	64	74	0	Jebong	
 Pasar Batu Kurau	53737	2663	331	74	1	jalan besar,pekan batu kurau	
 Restoran Rezeki Maju	52172	3210	60	74	0	9, Lorong Kiara, Asam Kumbang, 34700	
@@ -283,8 +283,8 @@ Taman Menteri Changkat Jering	63687	24734	64	71	0	Taman Menteri, Changkat Jering
 Tian Car Air-Cond & Auto Accessories	62822	471	87	71	1	15, 17, Lorong Jaya 1, Pengkalan Aor, 34700	+6058477192
 Top Plus Car Audio Accessories	60279	17824	87	71	0	Lot 1333,Tingkat Bawah,Jalan Kuala Kangsar,34700 Simpang,Perak., Changkat Jering	+60125123130
 Universal pro gym	63044	480	49	71	1	NO 4A 5A KEDAI DESA 2 TINGKAT JALAN TAMAN KAYA , TAMAN KAYA , 34000 TAIPING, Pengkalan Aor	+601132098535
-南海忠宫善佛堂【太平马登】	28501	10229	90	71	1	18 Jalan Matang, Sungai Limau, 34750	+60197269211
-南海忠宫善佛堂【太平马登】	31402	16836	90	71	1	18 Jalan Matang, Sungai Limau, 34750	+60197269211
+南海忠宫善佛堂【太平马登】	28501	10229	90	71	0	18 Jalan Matang, Sungai Limau, 34750	+60197269211
+南海忠宫善佛堂【太平马登】	31402	16836	90	0	0	18 Jalan Matang, Sungai Limau, 34750	+60197269211
 Farmasi Medan Simpang	52735	4948	181	70	1	16, Medan Simpang, Asam Kumbang, 34700	+6058482020
 Foxcave Computer Systems	65103	31214	426	70	1	3A, Jalan Changkat Maju, Changkat Jering, 34850	+601152145777
 TEOH AUTO Car Wrapping Taiping	55262	4976	150	70	1	Lot 8102, Lorong Jaya 1, Batu 2 1/2 Jalan Simpang, Jebong, 34000	+60185897148
@@ -334,12 +334,12 @@ TPG Percaya Used Car	61940	590	61	63	0	lot 5234,jalan perusahaan batu 2 1/2, Pen
 Koon Seng Huat Hardware and Timber Trading	59715	2829	71	62	0	MY Perak Taiping Jalan Simpang Lot 185a, Off Jalan, Taman Teratai, Pengkalan Aor, 34000	+6058474382
 Kopitiam Kota Jaya	49368	872	2	62	0	554 Jalan Taman Kota Jaya, Jebong, 34700	+60167274724
 Mind Development Center Darul Ridzuan	58356	13440	287	62	0	7, Lorong Damai 1, Pengkalan Aor, 34000	+6058470905
-太平福州会馆	56280	5407	6	62	0	196-198, Jalan Chung Thye Ping\n, Taiping	+6058073358
+太平福州会馆	56280	5407	6	0	0	196-198, Jalan Chung Thye Ping\n, Taiping	+6058073358
 124面档	56781	7091	2	61	0	125, Jalan Kampung Simpang Makmur, Pengkalan Aor, 34700	+6058473287
 Black cabin ice cool	53094	4793	2	61	0	No 36, Black cabin ice cool, Medan Simpang, Asam Kumbang, 34700	+60102406614
 Comfort Rubber Gloves	41779	10019	236	61	0	821 Jalan Matang-Simpang, Sungai Limau, 34750	+6058472777
 GM Tech Taiping	63140	751	274	61	0	No.14 & 16 lorong jaya 4, taman aor jaya, Pengkalan Aor, 34000	+60182479790
-Pusat Sumber SMK Pengkalan Aur	63277	34919	50	61	0	Changkat Jering, Taiping, 34000	
+Pusat Sumber SMK Pengkalan Aur	63277	34919	50	0	0	Changkat Jering, Taiping, 34000	
 S.M.K. Simpang	47883	8307	102	61	0	Sekolah Madrasah Tarbiyyah Islamiah, Jebong, 34700	
 Spirit Garage	62770	721	150	61	0	30 Lorong 2S, Pengkalan Aor, 34000	+60165626016
 TY Pasaraya Taiping	55983	4145	594	61	0	LOT 5821, JALAN SIMPANG, TAMAN SIMPANG MAKMUR, Jebong, 34700	+60129669702
@@ -350,12 +350,12 @@ Kb Auto Parts	51626	3311	87	60	0	687, Jalan Taman Kota Jaya, Jebong, 34700	+6058
 Kedai Kopi Batu 7 Changkat Jering	64125	32893	2	60	0	Jalan Pak Su Alias Batu 7 Jalan Baru Changkat Jering, 34850	+60195122400
 Mee Corner	49715	2326	16	60	0	Jalan Taman Kota Jaya, Jebong, 34700	+60135230290
 Syarikat Elektrik Siang	61275	1386	135	60	0	Susur Simpang, No 9, Jalan Simpang Batu, Pengkalan Aor, 34000	+60124938410
-DD Cold Chain Simpang Perak	47872	9022	138	59	0	6651 Jalan  Stesyen ,34600 Kamunting, Taiping	+60125238167
+DD Cold Chain Simpang Perak	47872	9022	138	0	0	6651 Jalan  Stesyen ,34600 Kamunting, Taiping	+60125238167
 KEDAI KOPI BATU 7 Jalan Baru Changkat Jering	65394	30081	10	59	0	7 Jalan Satu, Changkat Jering, 34850	+60195122400
 Kedai Makan Dhiviyas	50158	2133	60	59	0	No 32 & 33A, Jalan Kota Jaya, Taman Kota Jaya, Simpang Simpang, Jebong, 34700	+60175700527
 Pasar Malam Simpang	50500	2261	196	59	0	576-554, Jalan Taman Kota Jaya, Jebong, 34700	
 Pusat Tuisyen InSaN WaRiSaN	61878	22304	433	59	0	LOT 1317C RUMAH KEDAI  TINGKAT ATAS BATU 6 KAMPUNG MANGGIS, Changkat Jering, 34700	+60165289166
-Zikri Street Burger	53703	2691	2	59	0	Taman Kami D Berdepan Barber Shop, Taiping, 34000	+60107931211
+Zikri Street Burger	53703	2691	2	0	0	Taman Kami D Berdepan Barber Shop, Taiping, 34000	+60107931211
 ISUZU Saw My Pickup	56291	3935	61	58	0	25 Regat Simpang, Asam Kumbang, 34700	+60125029079
 Nissan Malaysia	62708	1614	61	58	0	Lot 1494-1495, Taman Kota Jaya, Pengkalan Aor	+6058483515
 Repair Handphone Taiping	50841	2175	135	58	0	642 Jalan Taman Kota Jaya, Jebong, 34700	+60195431600
@@ -376,7 +376,7 @@ Surau Al-Ma'ruf, Taman Mawar	48662	4545	232	56	0	Surau Al-Maaruf , Taman Mawar, 
 Taiping Cozy Homestay	57719	1800	70	56	0	101, Lorong Ru, Asam Kumbang, 34700	+60164306111
 Xpress Point	55187	8993	41	56	0	No. 87, Jalan Kuala Kangsar, Simpang, Pengkalan Aor, 34700	+6058481633
 Zulfa Auto taiping	62964	10663	189	56	0	no 6, titi gajah, changkat ibol, changkat jering, Taiping, 34850	+60195525198
-ISUZU Saw My Pickup	51831	1160	61	55	0	25 Regat Simpang, Asam Kumbang, 34700	+60125029079
+ISUZU Saw My Pickup	51831	1160	61	0	0	25 Regat Simpang, Asam Kumbang, 34700	+60125029079
 LS Machinery & Parts Enterprise	58179	13746	262	55	0	Lot 1330, Jalan Kuala Kangsar Off Jalan 1, Pengkalan Aor, 34700	+60135206283
 Ong Car Wash & Wax	57685	6210	274	55	0	2 Jalan Taman Simpang Baru, Pengkalan Aor, 34700	+60174711935
 Shan Shan Hair Studio	57264	7095	111	55	0	160, Lorong 9, Pengkalan Aor, 34700	+60103845418
@@ -396,7 +396,7 @@ Klinik Harmoni	52548	5585	188	53	0	37,Susur Simpang,Simpang,34000 Taiping,Perak 
 Restoran Haji Tomyam Asli	48525	33424	2	0	0	Lot28675A Kg.Dato' Seri Kamaruddin Tambahan,Seri manjung 32040 perak, Sitiawan	+60165352970
 Uktech Automation Enterprise	52480	5589	262	53	0	37a Jalan Medan Simpang, Asam Kumbang, 34700	+60169797306
 Uktech Automation Enterprise	55068	10528	262	53	0	37A,SUSUR SIMPANG,JALAN KAMPUNG DEW, Asam Kumbang, 34700	+60169797306
-粉红佳人花世界 Pink Lady Florists' World	57082	8338	73	53	0	NO33,LORONG JAYA 2,TAMAN AOR JAYA TAIPING PERAK., Pengkalan Aor, 34000	+6058492166
+粉红佳人花世界 Pink Lady Florists' World	57082	8338	73	0	0	NO33,LORONG JAYA 2,TAMAN AOR JAYA TAIPING PERAK., Pengkalan Aor, 34000	+6058492166
 De Amicitia Spa	64500	30950	224	52	0	N0 3 tingkat bawah, Jalan Changkat 1, Changkat Jering, 34850	+601162279236
 IQ Quran	64745	30606	287	52	0	No. 45, Aras 1, Jalan Changkat Utama, Changkat Jering, 34850	+601120584094
 Lee Fish Garden And Pet Center	55124	5780	53	52	0	2 Jalan Taman Simpang Baru, Pengkalan Aor, 34700	+60165580082

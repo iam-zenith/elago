@@ -16,7 +16,7 @@ Warung Kak Ani	64620	12056	16	98	1	Kampung Kweng Hitam Jalan Machang-Kuala Krai,
 Caltex Tepi Sungai Machang	15906	3510	41	97	0	Lot 5447, Tepi Sungai, Jln Machang, Kusial, 17500	+6099503555
 Dapur Safiya	64421	13844	2	97	1	Kedai Taman Sri Intan, Jalan SI/1, Jalan Kweng Hitam, Machang, 18500	+60129592146
 Dewan Rimbun Machang	50927	9614	72	97	1	Machang, Kelantan, Malaysia, 18500	+60179663638
-Klinik Medicure WLY Tanah Merah	15718	5663	34	97	1	klinik medicure wly kompleks perniagaan humaira, Tanah Merah, 17500	+601113088484
+Klinik Medicure WLY Tanah Merah	15718	5663	34	0	0	klinik medicure wly kompleks perniagaan humaira, Tanah Merah, 17500	+601113088484
 Masjid Kampung Paloh Rawa	21435	30288	36	97	1	Pangkal Meleret	
 Pok Dee Murtabak Machang	64460	10709	55	97	1	Machang, 18500	+60199592824
 SK Pangkal Meleret	46552	25505	50	97	1	KG, Machang, 18500	+6099775421
@@ -46,10 +46,10 @@ Bahari Honda	14136	9018	61	93	1	Lot 6133 Taman Kota Harmoni, Kusial, 17500	+6019
 Masjid Iktikaf al-Kauthar	12429	3471	36	93	1	2856, Jln Machang, Kusial, 17500	+60199713171
 Osis Berkat Resources, Kg Pangkal Petai, Machang, Kelantan	62594	45400	27	93	1	Lot 2383, Hulu Sat, 18500	+60199119550
 Qadira Hotel	13687	10589	1	93	1	Jln Cempaka Merah, Kusial, 17500	+6099550450
-SMU A Al-Hasaniah	46284	61646	40	93	1	SMU (A) Al-Hasaniah, Kampung Pangkal Jenereh, Panyit, 18500	+601110626383
-SMU A Al-Hasaniah	45181	52224	40	93	1	SMU (A) Al-Hasaniah, Kampung Pangkal Jenereh, Panyit, 18500	+601110626383
-Sekolah Kebangsaan Kelaweh	22044	7176	50	93	1	Jalan Tanah Merah MAchang, 18500	+6099775261
-Sekolah Kebangsaan Kelaweh	60449	13870	50	93	1	Jalan Tanah Merah MAchang, 18500	+6099775261
+SMU A Al-Hasaniah	46284	61646	40	93	0	SMU (A) Al-Hasaniah, Kampung Pangkal Jenereh, Panyit, 18500	+601110626383
+SMU A Al-Hasaniah	45181	52224	40	0	0	SMU (A) Al-Hasaniah, Kampung Pangkal Jenereh, Panyit, 18500	+601110626383
+Sekolah Kebangsaan Kelaweh	22044	7176	50	93	0	Jalan Tanah Merah MAchang, 18500	+6099775261
+Sekolah Kebangsaan Kelaweh	60449	13870	50	0	0	Jalan Tanah Merah MAchang, 18500	+6099775261
 Tegoh Aman Trading	64591	21468	71	93	1	A161, Jalan Kuala Krai, Machang, 18500	+6099751882
 Abc & Colek Perut Kedai Hijau	43929	13720	2	92	1	Kampung Hutan Kuin, Pangkal Meleret, 18500	+60146602880
 Klinik Kesihatan Temangan Machang Kelantan	19512	55955	133	92	1	klinik kesihatan, Temangan	
@@ -87,7 +87,7 @@ Taman Kota Harmoni	12338	9860	27	87	1	17500, Lorong SL 7, Kusial
 Taman Sri Medan, Machang.	59938	11503	27	87	1	Taman Sri Medan, Machang, 18500	
 JKR Lembaga Kemajuan Kelantan Selatan	14569	7414	133	86	1	Kusial	+6099558513
 Masjid Mukim Pemanak Kemuning	65234	17476	36	86	1	Daerah Ulu Sat, Machang, 18500	+601125767583
-Polish dan wax Kito	45801	58980	274	86	1	A AZ ENTERPRISE ,LOT 161 ,KAMPUNG PANGKAL CHUIT,18500 ,MACHANG , KELANTAN, Panyit	+60189122088
+Polish dan wax Kito	45801	58980	274	0	0	A AZ ENTERPRISE ,LOT 161 ,KAMPUNG PANGKAL CHUIT,18500 ,MACHANG , KELANTAN, Panyit	+60189122088
 Raudhatul Childcare Centre	62509	48461	50	86	1	Machang	+60189100884
 Hong Sun Battery and Motor	51524	9152	144	85	1	3 & 4, Kg Hutan Kuin, Highway, Machang, 18500	+60199123465
 Komaju Productif & Hardware	10928	4975	441	85	1	Tepi Gate Kereta Api, Tanah Merah, 17500	+6099556499
@@ -269,12 +269,12 @@ Selera Ayam Kampung Tepi Sungai	16566	1055	152	62	0	Rizab KTM, Jalan Tepi Sungai
 Aiman Budget Inn	13857	9503	1	61	0	Jln Cempaka Merah, Kusial, 17500	+60139269641
 Cuckoo Machang	63220	21920	12	61	0	2191, Machang, 16800	+601158637646
 Nasi Kerabu Che Mek	62907	50007	2	61	0	Lebuhraya Kota Bharu - Gua Musang, Machang, 18500	+60193487709
-A AZ Enterprise	24917	57094	156	60	0	lot 161 , kmpung pangkal chuit, Panyit, 18500	+6099752131
+A AZ Enterprise	24917	57094	156	0	0	lot 161 , kmpung pangkal chuit, Panyit, 18500	+6099752131
 A AZ Enterprise	45795	59067	156	60	0	lot 161 , kmpung pangkal chuit, Panyit, 18500	+6099752131
 Enap Machang	64847	19158	1	60	0	1949, Lorong GiatMara, Machang, 18500	+60103516249
 Impian Cafe & Catering	65012	20533	291	60	0	Lot 4425 lebuhraya machang kota bharu, 18500	+60179663638
 Itech Station Tanah Merah - Smartphone Repair	13396	10461	53	60	0	PT 4930, Tingkat 1, Kusial, 17500	+60148558001
-Masjid Mukim Pangkal Meleret	34707	15031	36	59	0	Kampung Pangkal Meleret, Machang, 18500	+60136365951
+Masjid Mukim Pangkal Meleret	34707	15031	36	0	0	Kampung Pangkal Meleret, Machang, 18500	+60136365951
 The Bench Studio	64296	20217	228	59	0	Lot 1096-A, Terminal Bas Ekspress Jalan Besar Bandar, Machang, 18500	+60146401266
 GZ Guest House	11582	8898	1	58	0	Lorong Pasir Kota, Kusial, 15100	+60199113697
 Gee Garden	64164	883	298	58	0	No 1 lot 4220 Batu 25, Machang, 18500	+60149229200

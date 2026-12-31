@@ -334,7 +334,7 @@ Restoran Al Yusof	37176	2731	60	93	0	Bandar Seri Coalfields Jalan Kuala Selangor
 Restoran Nasi Kukus Utara	50529	15981	2	93	1	Depan penjara sg buloh, Rawang, 48020	+60192080540
 Selera Ikan Singgang & Ikan Bakar	58987	27093	95	93	0	Sungai Buloh, 47000	
 Splashtastik Hillpark	30196	35101	428	93	1	20, Jalan Hillpark Niaga 9/2, Puncak Alam, 42300	+60179231010
-Sri Maha Mariamman Temple Bukit Subang	64199	60872	264	93	1	Persiaran Metafasa, Shah Alam, 40160	+60196888558
+Sri Maha Mariamman Temple Bukit Subang	64199	60872	264	93	0	Persiaran Metafasa, Shah Alam, 40160	+60196888558
 Sungai Buloh Country Resort	40488	35938	1	93	1	Ijok	+60193457401
 Sungai Buloh Country Resort	38468	37101	1	93	1	Ijok	+60193457401
 Sungai Buloh Country Resort - Saujana Utama	49510	34295	1	93	1	Ijok	+60193598298
@@ -343,11 +343,11 @@ Tom Yam Seafood Sri Saujana	55711	28661	3	93	0	Saujana Utama, Sungai Buloh, 4700
 Top 5 Detergent Factory	20150	6122	124	93	1	21 Jalan Tiaj 1/3, Puncak Alam, 42300	+60360388172
 Ubestari International Denai Alam	62236	64442	40	93	1	16 Jalan Elektron U16/47, Shah Alam, 40160	+60126023411
 Urban Fry	22158	17552	177	93	1	Lot 5, Ruang Niaga Eco Grandeur, Persiaran Mokhtar Dahari, Ijok, 42300	+60362439926
-WRCT Trading Sdn.Bhd.	21367	25667	104	93	1	No.25, Jalan Hillpark 11/3, Pusat Perdagangan Hillpark, Puncak Alam, 42300	+60192220900
+WRCT Trading Sdn.Bhd.	21367	25667	104	93	0	No.25, Jalan Hillpark 11/3, Pusat Perdagangan Hillpark, Puncak Alam, 42300	+60192220900
 ANotomotive Workshop	20940	28174	150	92	1	Pusat Perdagangan Hillpark, No1, Jalan Hillpark 11/9, Puncak Alam, 42300	+60148184871
 Adeque's Kitchen	2190	11472	2	92	1	16 Jalan Niaga Bestari 3, Puncak Alam, 42300	+60174192259
-Akademi Kenegaraan Malaysia Negeri Selangor	23813	58863	133	92	1	D/A Pusat Latihan Kenegaraan Meru, Kampung Bukit Cerakah, Jalan Paip Meru, Shah Alam, 40150	+60333921922
-Akademi Kenegaraan Malaysia Negeri Selangor	32585	63381	133	92	1	D/A Pusat Latihan Kenegaraan Meru, Kampung Bukit Cerakah, Jalan Paip Meru, Shah Alam, 40150	+60333921922
+Akademi Kenegaraan Malaysia Negeri Selangor	23813	58863	133	92	0	D/A Pusat Latihan Kenegaraan Meru, Kampung Bukit Cerakah, Jalan Paip Meru, Shah Alam, 40150	+60333921922
+Akademi Kenegaraan Malaysia Negeri Selangor	32585	63381	133	0	0	D/A Pusat Latihan Kenegaraan Meru, Kampung Bukit Cerakah, Jalan Paip Meru, Shah Alam, 40150	+60333921922
 Apon Auto Garage	40538	33621	150	92	1	19, Jalan Dahlia 1, Ijok, 47000	+60194135057
 Ayutthaya Boat Noodles	5375	60661	3	92	1	33, Jalan Bahagia, Kapar, 42200	+60123304118
 Bask Bear Coffee	45135	36702	28	92	0	55-G, Jalan Bidara 10, Ijok, 47000	+60122898581
@@ -375,7 +375,7 @@ PAPA D.I.Y Puncak Alam	19808	13604	356	92	0	ECO GRANDEUR, 13, Jalan Eco Grandeur
 Pasaraya Segifresh	44003	35658	13	92	1	jln bidara 2 saujana utama, Ijok, 47000	
 Pejabat Jualan GLOMAC	44692	35599	92	92	1	Persiaran Saujana 4, Ijok, 47000	
 Perodua Body & Paint Alam Jaya	17630	4995	150	92	1	3 Jalan Tiaj 2/4, Puncak Alam, 42300	+60192298001
-Pssgm Relur Tujuh Legacy Academy	62026	38283	127	92	1	1464 Jalan Gajah 13, Sungai Buloh, 40160	+60132086956
+Pssgm Relur Tujuh Legacy Academy	62026	38283	127	92	0	1464 Jalan Gajah 13, Sungai Buloh, 40160	+60132086956
 Pusat Fisioterapi UiTM Puncak Alam	15849	39578	284	92	1	2,3,4, UiTM Cawangan Selangor, Kampus, Pusat Fisioterapi FSK UiTM, Tingkat 3, Bangunan FSK, Puncak Alam, 42300	+60332584564
 Pusat Tuisyen Qodir Algebra	45090	34314	433	92	1	2 Jalan Bidara 6/1, Ijok, 47000	+60193222878
 Restoran Resipi Keluarga, Saujana Utama	46005	36039	60	92	1	86g Jalan Bidara 6/3, Ijok, 47000	+60360384725
@@ -422,8 +422,8 @@ SPBT SRA Puncak Alam	551	16897	50	91	1	Jalan Gugusan Alam 7/1, Seksyen 7, Puncak
 Safyra Salon	43730	36353	224	91	1	35G, Jalan Bidara 9/3, Ijok, 47000	+601110620906
 Share Music Music Academy and Entertainment	23552	17061	457	91	1	Lot 37, RUANG NIAGA ECO GRANDEUR, Persiaran Mokhtar Dahari, Ijok, 42300	+60163909163
 Shirozly Fresh Mart	16838	7360	31	91	1	No. 77g, Jalan Ppaj 3/1, Puncak Alam, 42300	+601137595778
-Speckypanda Optometry Eco Grandeur	20337	12941	327	91	1	9 Jalan ECO Grandeur 1/8, Puncak Alam, 42300	+60133048281
-Speckypanda Optometry Eco Grandeur	14307	14801	327	91	1	9 Jalan ECO Grandeur 1/8, Puncak Alam, 42300	+60133048281
+Speckypanda Optometry Eco Grandeur	20337	12941	327	91	0	9 Jalan ECO Grandeur 1/8, Puncak Alam, 42300	+60133048281
+Speckypanda Optometry Eco Grandeur	14307	14801	327	0	0	9 Jalan ECO Grandeur 1/8, Puncak Alam, 42300	+60133048281
 Subang Ventures Sdn Bhd	15917	3023	419	91	1	13 Jalan Tiaj 2/6, Puncak Alam, 42300	+60127093348
 Surau Al-Mustaqim	41949	30402	36	91	1	Jalan Lili 1, Ijok, 47000	
 TWT Hardware Sdn. Bhd. .puncak alam	16998	813	71	91	1	2, Jalan Tiaj 2/7, Puncak Alam, 42300	+60360386868
@@ -499,7 +499,7 @@ Speed Bikers	50705	16126	72	89	1	Lot 272 B3 KM20, Jln Kuala Selangor, Rawang, 47
 Taman Industri Alam Jaya, Puncak Alam	15871	2058	236	89	1	Alam Perdana, Puncak Alam, 42300	+60187873529
 Taman Seri Pristana	33428	32555	77	89	1	Ijok	
 Tanah Perkuburan Islam Raudhatul 'Aliyah Saujana Utama - RASU	38798	40969	90	89	0	Biro Khairat Kematian & Pengurusan Tanah Perkuburan Islam Raudatul 'Aliyah (RASU), D/A Masjid Saujana Utama. Jalan Kemboja 2, Taman Saujana Utama 2, Ijok	+60199604224
-Tanah Perkuburan Islam Raudhatul 'Aliyah Saujana Utama - RASU	40476	28176	90	89	0	Biro Khairat Kematian & Pengurusan Tanah Perkuburan Islam Raudatul 'Aliyah (RASU), D/A Masjid Saujana Utama. Jalan Kemboja 2, Taman Saujana Utama 2, Ijok	+60199604224
+Tanah Perkuburan Islam Raudhatul 'Aliyah Saujana Utama - RASU	40476	28176	90	0	0	Biro Khairat Kematian & Pengurusan Tanah Perkuburan Islam Raudatul 'Aliyah (RASU), D/A Masjid Saujana Utama. Jalan Kemboja 2, Taman Saujana Utama 2, Ijok	+60199604224
 Taska Pelangi DC	45795	13410	84	89	1	No. 19, Jalan DC 3/9, Desa Coalfields, Sungai Buloh	+60162159802
 The Foodie Palace Hillpark	22362	27382	267	89	1	N0 36, JALAN HILLPARK 11/7 ,  PUSAT PERDANGANGAN HILLPARK, Puncak Alam	+601124175008
 Triple A Satay BSC	37245	2904	2	89	1	Bandar Seri Coalfields, Jalan BSC 2B/2, Ijok, 47000	+60109105880
@@ -604,7 +604,7 @@ SRITI Saujana Utama	44629	35402	52	86	1	24F, Su Mall, Jalan Bidara 8, Ijok, 4700
 Samudera Catering BSC	37239	299	291	86	1	BSC, 26, Jln BSC 1A/4, Ijok, 47000	+60178004088
 Samudera Catering Bsc	36084	7616	2	86	1	Bandar Seri Coalfields, Ijok, 47000	+60178004088
 Super Saigon	62509	51985	2	86	1	GF-73A, Elmina Lakeside Mall, Sungai Buloh, 40160	+60383092065
-Tanah Perkuburan Islam Raudhatul 'Aliyah Saujana Utama - RASU	46756	35717	90	86	0	Biro Khairat Kematian & Pengurusan Tanah Perkuburan Islam Raudatul 'Aliyah (RASU), D/A Masjid Saujana Utama. Jalan Kemboja 2, Taman Saujana Utama 2, Ijok	+60199604224
+Tanah Perkuburan Islam Raudhatul 'Aliyah Saujana Utama - RASU	46756	35717	90	0	0	Biro Khairat Kematian & Pengurusan Tanah Perkuburan Islam Raudatul 'Aliyah (RASU), D/A Masjid Saujana Utama. Jalan Kemboja 2, Taman Saujana Utama 2, Ijok	+60199604224
 Yett Yrv Specialist	64841	38204	109	86	1	Sungai Buloh	+60173135739
 rainbow_readers	61104	64149	106	86	1	1 Jalan Elektron U16/52 A, Shah Alam, 40160	+601111884503
 Baeleaf Animals & Pets	4988	7601	273	85	1	31-01, Jalan Puncak Alam Jaya 15, Bandar Puncak Alam, 42300	+60199993644
@@ -615,7 +615,7 @@ Cyber Tuition Saujana Utama	45414	34334	63	85	1	01-02, Level 2, Jalan Bidara 6/2
 Excel Kids Bandar Hillpark	21128	28371	106	85	1	6 Jalan Hillpark 11/9, Puncak Alam, 42300	+60146318491
 Faculty of Hotel and Tourism Management	16401	38036	56	85	1	Universiti Teknologi MARA, UiTM) Kampus, Puncak Alam, 42300	+60332587615
 Famous Coconut Shake	45061	35156	74	85	1	Jalan Bidara 8, Ijok, 47000	+60126929721
-Hannan Cawan Manis	5364	7702	28	85	1	Puncak Bestari, 42300 Bandar Puncak Alam, Selangor	+60173186693
+Hannan Cawan Manis	5364	7702	28	0	0	Puncak Bestari, 42300 Bandar Puncak Alam, Selangor	+60173186693
 Hasya Vietnam Roll	2267	10856	6	85	0	20, Jalan Niaga Bestari 5, Bandar Puncak Alam, 42300	+60104009707
 IQOS Partner - Pods & Tobacco Puncak Alam	6616	6427	339	85	1	Jalan Puncak Alam Jaya 13, 10 – 1, Bandar Puncak Alam, 42300	+60192767201
 Kedai SyaQist	2838	11881	338	85	0	9 Jalan Niaga Bestari 2, Puncak Alam, 42300	+60129441946
@@ -627,7 +627,7 @@ Masterskills Tvet College	37706	4521	287	85	1	28-1, Ijok, 47000	+60123648116
 Mudah Optical Store	40	4355	258	85	0	23g,jalan astana c13/c,pusat niaga astana alam,seksyen 13, Puncak Alam, 42300	+601110847723
 Nadimrsb - Your Home Stylist	20855	7824	187	85	1	75, jalan tiaj 1/2, Jalan Persiaran Puncak Alam 6, 42300	+60176234693
 OCBC Bank	16344	8039	178	85	1	Alam Jaya, Puncak Alam, 41000	+60333758828
-Ohana Garage	21424	27688	104	85	0	LOT 2400F, Lorong Bakawali Bt 17 Kuang,Rawang, Sungai Buloh, 48050	+60132699297
+Ohana Garage	21424	27688	104	0	0	LOT 2400F, Lorong Bakawali Bt 17 Kuang,Rawang, Sungai Buloh, 48050	+60132699297
 PA Motoworld	19319	13849	268	85	1	43 Jalan ECO Grandeur 1/9, Puncak Alam, 42300	+60358711998
 Petronas AutoExpert	21942	29161	150	85	1	NO 3A, Hillpark, 1, JALAN HILLPARK 11/11A, Puncak Alam, 42300	+60126658954
 Popiah Station Puncak Alam	2167	11477	44	85	1	Puncak Alam	+60105493400
@@ -825,7 +825,7 @@ Restoran Planet Tomyam	767	15386	3	79	0	22, Lorong Naluri Sukma A8/A, Puncak Ala
 Rumah Perlindungan Safiyyah	15405	7848	960	79	1	20 Jalan Ppaj 2/7, Puncak Alam, 42300	+60360382089
 SRI Wardatul Imtiyaaz Bandar Seri Coalfields	35919	2524	6	79	0	Parcelhub Bandar Seri Coalfields, 60 Jalan BSC 2B/2, Ijok, 47000	+60193481060
 Samsung Lotus's Puncak Alam	1820	9938	53	79	0	Lot G17, Lotus’s Puncak Alam 1, Jalan Niaga Bestari 9, Persiaran Puncak Bestari 2, 42300	+60133904134
-Sekolah Kebangsaan Bukit Cerakah	7042	34032	535	79	1	Jalan 7, Puncak Alam	
+Sekolah Kebangsaan Bukit Cerakah	7042	34032	535	0	0	Jalan 7, Puncak Alam	
 Sekolah Rendah Islam Integrasi Darul Ulum	35970	32262	52	79	1	Pristana Business Center, 26A, Jln SP 11/2, Ijok, 47000	+60196131410
 Seven J Garage Garage	15007	6941	150	79	1	98, Jalan Ppaj 1/1, Puncak Alam, 42300	+60166944532
 Surau Al Fatiha, Blok Jasmin Warnasari	836	417	127	79	1	Lorong Cakera Purnama 12/10, Puncak Alam, 42300	
@@ -838,7 +838,7 @@ BSC Central Park	41828	6186	27	78	0	Jln Kuala Selangor, Ijok, 47000
 Cherakah Inn	26857	54836	17	78	0	jalan sentosa, Shah Alam, 45800	+601151441845
 Chin Chun Hardware	15325	8542	71	78	0	Lot 2A, Jalan Ppaj 2/8, Puncak Alam, 42300	+60360388225
 Dapur Labu Labi	16429	7101	2	78	1	9 Jalan Ppaj 2/2, Puncak Alam, 42300	+60143377895
-Elmina Pavillion	60746	25249	27	78	1	Elmina Pavilion, Persiaran Eserina, Elmina East, Sek U16, Shah Alam, 40160	
+Elmina Pavillion	60746	25249	27	78	0	Elmina Pavilion, Persiaran Eserina, Elmina East, Sek U16, Shah Alam, 40160	
 Flextreme Fitness Gym	2082	11066	49	78	0	5 Jalan Niaga Bestari 5, Puncak Alam, 42300	
 Giant Mini Denai Alam	65018	64916	13	78	0	55G, Jln Elektron U16/D, Shah Alam, 40150	+60377239393
 Gunung Besout Synergy	210	15472	354	78	1	No 5A, Tingkat 1 Lorong Naluri Sukma B 8/B Seksyen 8, Puncak Alam, 42300	+601162627434
@@ -859,7 +859,7 @@ Taman Rekreasi Bandar Seri Coalfield	39168	5495	27	78	0	2PLY Sungai Buloh, 12 Ja
 The Bike Artisans Elmina	26589	52866	92	78	0	GF-81 Elmina Lakeside Mall,Persiaran Astoria,Seksyen U15, Shah Alam, 40170	+60386799099
 Vet For You Klinik Haiwan dan Surgeri	45209	34673	282	78	0	9, Jalan Bidara 7/1, Ijok, 47000	+60196895848
 ZYQ Engineering - ZYQ homes	44543	35168	227	78	1	41 Jalan Bidara 8, Ijok, 47000	+60360383261
-Zizi Express Services	7208	60491	244	78	1	10 Jalan Meranti Bunga 7, Kapar, 41050	+60333920704
+Zizi Express Services	7208	60491	244	78	0	10 Jalan Meranti Bunga 7, Kapar, 41050	+60333920704
 #PortKita Puncak Alam	22323	27885	16	77	1	No 48 Jalan Hillpark 11/8, Bandar Hillpark, 42300	+601114203329
 7 Eleven (Bandar Hillpark)	29178	27697	31	77	0	Jalan Mapel 7/1, Puncak Alam, 42300	
 7-Eleven	955	15465	31	77	0	Lorong Naluri Sukma A 8/A, Puncak Alam, 42300	+60333936404
@@ -974,7 +974,7 @@ Glomac Management Office	43690	37685	485	77	0	Persiaran E1/1, Bandar Saujana Uta
 Goodnite Outlet Puncak Alam Furniture Shop	15979	7352	86	77	1	1, Jalan Ppaj 2/5, Puncak Alam, 42300	+60127666147
 Gtr Burger.	29360	27745	74	77	0	Jalan Mapel 7/1, Saujana Utama, 47000	
 Haji Anwar Bistro	37310	5666	16	77	0	31, Jalan BSC 2C/4, Sungai Buloh, 47000	
-Hasya Closa	2264	10888	2	77	1	5 Jalan Alam Suria 16/1, Puncak Alam, 45800	+60104009707
+Hasya Closa	2264	10888	2	0	0	5 Jalan Alam Suria 16/1, Puncak Alam, 45800	+60104009707
 HeyBya Mini Studio	6980	3689	127	77	0	Astana Alam 3, Puncak Alam, 42300	
 Hock Kee Kopitiam 福气安康 (Coalfield Retail Park)	36101	4200	2	77	0	Lot GF-51 & 52, No 1, Coalfields Retail Park, Lengkok BSC 2/3 Presint 2 Bandar Seri Coalfields, Sungai Buloh, 47000	
 Hooga @Coalfields Retail Park	39218	1842	151	77	0	Jalan BSC 1A/7, Sungai Buloh, 47000	
@@ -1151,11 +1151,11 @@ Selongkar	22095	15973	239	77	0	Jalan Eco Grandeur 1/3B, Bandar Puncak Alam, 4230
 Seri Pristana	36278	28617	300	77	0	Sp 2/2, Sungai Buloh, 47000	
 Serious Talk Steamboat & Grill	21395	25671	2	77	0	30, Jalan Hillpark 11/2, Bandar Puncak Alam, 42300	
 Seteshen@118	22561	17522	139	77	0	No. 11, Grandeur Labs at Eco Grandeur, Puncak Alam, 42300	
-Shell	22072	18192	122	77	0	JALAN PERSIARAN PUNCAK ALAM 6, 42300	+60122755505
+Shell	22072	18192	122	0	0	JALAN PERSIARAN PUNCAK ALAM 6, 42300	+60122755505
 Skechers	36375	4759	289	77	0	Jalan BSC 2C/3, Sungai Buloh, 47000	
 Soi 55 Thai Kitchen (Bandar Hillpark)	22431	29518	3	77	0	Jalan Hillpark 11/11A, Puncak Alam, 42300	
 Sport Arena 66 Palam	11446	6987	265	77	0	Jalan Persiaran Puncak Alam 6, Bandar Puncak Alam, 42300	
-Sri Maha Mariamman Temple, Bukit Subang	61883	52501	347	77	0	Persiaran Metafasa, Shah Alam, 40160	
+Sri Maha Mariamman Temple, Bukit Subang	61883	52501	347	0	0	Persiaran Metafasa, Shah Alam, 40160	
 Star Grocer	37870	25966	13	77	0	1–19 Jalan Saujana Perdana 10, Bandar Puncak Alam, 47000	
 Staz Electrical	5213	6751	262	77	0	NO 22, 1, Jalan Puncak Alam Jaya 13, 42300	+60169979869
 Staz Electrical 2	5205	6563	449	77	0	22 Jalan Puncak Alam Jaya 13, 42300	+60331328398
@@ -1172,8 +1172,8 @@ TMG Mart	36687	6207	31	77	0	Bandar Seri Coalfields, Sungai Buloh, 47000
 TMG mart (Bandar Hillpark)	31817	28584	31	77	0	Jalan Pinang 4/1, Puncak Alam, 42300	
 Taffy Gelato	62487	51720	215	77	0	Elmina Lakeside Mall, Shah Alam, 40160	
 Taska Titian Kasih	40402	32910	106	77	1	Jalan Cemara 1, Sungai Buluh	+60176863839
-Taste of Shaasta	17362	14532	60	77	1	38, Ruang Niaga Eco Grandeur, Persiaran Mokhtar Dahari, Ijok, 42300	+60162523092
-Taste of Shaasta	22379	17516	60	77	1	38, Ruang Niaga Eco Grandeur, Persiaran Mokhtar Dahari, Ijok, 42300	+60162523092
+Taste of Shaasta	17362	14532	60	77	0	38, Ruang Niaga Eco Grandeur, Persiaran Mokhtar Dahari, Ijok, 42300	+60162523092
+Taste of Shaasta	22379	17516	60	0	0	38, Ruang Niaga Eco Grandeur, Persiaran Mokhtar Dahari, Ijok, 42300	+60162523092
 Tealive	62566	51408	58	77	0	GF-17, Elmina Lakeside Mall, Shah Alam, 40160	
 Tealive	63032	59042	58	77	0	CT0481, Shah Alam, 47000	
 Teck Li Tyre & Car Service	45952	35653	404	77	0	Saujana Utama, Sungai Buloh, 47000	
@@ -1343,8 +1343,8 @@ Hijabis Salon Saujana Utama	45283	34749	111	72	1	Hijabis salon, 14-1, Jalan Bida
 IDIN KlinikMobile Puncak Alam	14074	14898	53	72	1	6 Jalan ECO Grandeur 13/1E, Puncak Alam, 42300	+60126004518
 JYID Travel & Tours Sdn. Bhd.	44709	35110	8	72	1	43-1, Jalan Bidara 8, Ijok, 47000	+60126434838
 KG Bukit Cherakah Jaya, Meru Klang	20246	54088	413	72	0	Kg Bukit Cherakat Jaya, Seksyen U15, Shah Alam, 40170	
-KG Bukit Cherakah Jaya, Meru Klang	25287	51075	413	72	0	Kg Bukit Cherakat Jaya, Seksyen U15, Shah Alam, 40170	
-KG Bukit Cherakah Jaya, Meru Klang	22528	56456	413	72	0	Kg Bukit Cherakat Jaya, Seksyen U15, Shah Alam, 40170	
+KG Bukit Cherakah Jaya, Meru Klang	25287	51075	413	0	0	Kg Bukit Cherakat Jaya, Seksyen U15, Shah Alam, 40170	
+KG Bukit Cherakah Jaya, Meru Klang	22528	56456	413	0	0	Kg Bukit Cherakat Jaya, Seksyen U15, Shah Alam, 40170	
 Lagenda Armada Sdn. Bhd.	1473	12089	77	72	1	12A, Jalan Niaga Bestari 8, Puncak Alam, 42300	+60333926540
 Little Pumkin Childcare Centre	21606	25802	84	72	1	31 Jalan Hillpark 11/3, Puncak Alam, 42300	+60105335506
 MUHASA DEVELOPMENT Sdn Bhd	20201	13105	227	72	1	No. 31-1ST, Jalan Eco Grandeur 1/8, Puncak Alam, 42300	+60169316813
@@ -1398,8 +1398,8 @@ Wesley Methodist School	42006	2366	51	71	0	Bandar Seri Coalfields, Persiaran Har
 YFY Engineering Sdn Bhd	29849	35370	233	71	1	21 Jalan Hillpark 11/3, Puncak Alam, 42300	+60360397654
 Ayam Gunting Uncle Chot	22112	21143	152	70	1	Gerai 01 Jalan Bidara 9\nSaujana Utama 3, Ijok, 47000	+60183290498
 Ayam Kremes Champion-AKC	20787	25966	2	70	1	10 Jalan Hillpark 11/2, Puncak Alam, 42300	+601136716671
-Dapo Kecik	16713	14569	147	70	1	Seksyen 19, Ijok	+60132367783
-Dapo Kecik	31442	21824	147	70	1	Seksyen 19, Ijok	+60132367783
+Dapo Kecik	16713	14569	147	70	0	Seksyen 19, Ijok	+60132367783
+Dapo Kecik	31442	21824	147	0	0	Seksyen 19, Ijok	+60132367783
 Dewan Saujana Utama	39274	32587	6	70	0	Ijok	
 Fahrenheit Vision	45510	36571	258	70	1	No. 22 Ground Floor, Ijok, 47000	+60360382553
 Food jungtion	41773	36704	147	70	1	No 9 Tapak Penjaja Zon B, Ijok, 47000	+60162404812
@@ -1468,7 +1468,7 @@ Faculty of Pharmacy	16457	36614	826	68	0	Universiti Teknologi MARA, Puncak Alam 
 Fuji Bakery Supplies Sdn. Bhd	16418	5613	68	68	0	No. 41, Jalan Tiaj 2/1, Taman Industri Alam Jaya, Puncak Alam, 42300	+60360383320
 Gpc selangor	40516	33539	2	68	0	17 Jalan Dahlia 1, Ijok, 47000	+60193050036
 Hawari Law	20229	12963	243	68	0	37 Jalan ECO Grandeur 12/1E, Puncak Alam, 42300	+60197738531
-Homestay Makngah Laman Haris	17726	15648	1	68	0	1 Jalan ECO Grandeur 1/9, Puncak Alam, 42300	+60104011499
+Homestay Makngah Laman Haris	17726	15648	1	0	0	1 Jalan ECO Grandeur 1/9, Puncak Alam, 42300	+60104011499
 Kedai pakaian seragam sekolah & sulaman	14882	8883	239	68	0	18G Jalan Ppaj 1/1, Puncak Alam, 42300	+60360381013
 Klinik Pergigian Gentle Dental Care	13567	14980	576	68	0	1 Jalan ECO Grandeur 13/1F, Puncak Alam, 42300	+60327840832
 Le Sucre Baking Studio	37057	35019	68	68	0	1, Jln Bukit Saujana 2, Ijok, 47000	+60126268966
@@ -1476,7 +1476,7 @@ MKH Sense Hillpark Sales Gallery	22402	25830	77	68	0	No. 57, Pusat Perdagangan H
 Maahad Tahfiz Sulaimaniyyah As Syafie Meru	3049	58458	287	68	0	Lot 4026, Jln Rebung, Kapar, 42200	+601129533453
 Maha Karuna Buddhist Society 马来西亚宏慈佛教会	59397	29708	98	68	0	Maha Karuna Vihara 宏慈寺  No.12 (Lot 87295), Persiaran Shorea, Elmina, Seksyen U17, Sungai Buloh, 40160	+60132881423
 Rumah Ngaji Hillpark	6269	7101	50	68	0	3 Jalan Hillpark 11/3, Puncak Alam, 42300	+60196060236
-Rumah Ngaji Hillpark	20741	25982	50	68	0	3 Jalan Hillpark 11/3, Puncak Alam, 42300	+60196060236
+Rumah Ngaji Hillpark	20741	25982	50	0	0	3 Jalan Hillpark 11/3, Puncak Alam, 42300	+60196060236
 Sekolah Rendah Islam Sinar Mawaddah	1154	7494	50	68	0	Puncak Alam	+60175856358
 Slumbean Bean Bags	841	2586	86	68	0	Pusat Niaga Astana Alam, 41, Jalan Astana E 13/E, Puncak Alam, 42300	+60173208890
 Tadika Al Baghdadi Playtime Centre	5449	7382	50	68	0	29 Jalan Puncak Alam Jaya 15, 42300	+60173180285
@@ -1500,7 +1500,7 @@ Sweet Date Aiskrim Katering Sungai Buloh	41147	23150	167	67	0	Jln Saujana Perdan
 Tuisyen di Sg. Buloh	53287	19878	287	67	0	Akademi Gading Jalan Kuala Selangor, Sungai Plong, Sungai Buloh, 47000	+60193630725
 taska my little home	1234	2282	106	67	0	Jalan Astana E 13/E, Puncak Alam, 45010	+60163551039
 AC Academic Office UiTM SHAH ALAM	6667	33422	56	66	0	Aras 1, Fakulti Perakaunan, UiTM Kampus Puncak Alam, UiTM, 42300	
-AC Academic Office UiTM SHAH ALAM	22693	38760	56	66	0	Aras 1, Fakulti Perakaunan, UiTM Kampus Puncak Alam, UiTM, 42300	
+AC Academic Office UiTM SHAH ALAM	22693	38760	56	0	0	Aras 1, Fakulti Perakaunan, UiTM Kampus Puncak Alam, UiTM, 42300	
 Adruja SPA & Postnatal Care	64750	65072	23	66	0	35 Jalan Elektron D U16/D, Shah Alam, 40160	+601165531688
 Ang Brothers Motor	44145	36989	268	66	0	No 11 G, Jalan Bidara 10, Ijok, 47000	+60192128789
 D'Hati Homestay & Events	63152	25555	1	66	0	Lot 2404 Lorong 3 Kg Merbau Sempak Tambahan, Sungai Buloh, 40160	+60192410311
@@ -1514,7 +1514,7 @@ Kilang Besi Choong Len	18494	5863	262	66	0	6, Jalan Tiaj 2/3, Puncak Alam, 42300
 Klinik Kaunseling Assyafi	45966	35200	188	66	0	58 Jalan Bidara 6/3, Ijok, 47000	+60133734033
 Kolam Pancing Afprow 1	32273	34634	129	66	0	Taman Seri Alam, PT 1915, 3, Jalan Seri Alam 14, Puncak Alam, 47000	+60169336486
 Maxprenta	37734	32271	222	66	0	G-2-57 PRISTANA BUSINESS CENTRE, Jalan SP 11/3, Ijok, 47000	+60143289669
-Pasar Malam Batu 8	7714	63345	16	66	0	Batu 8 1/2, Jalan Meru Tambahan, Kapar, 42200	
+Pasar Malam Batu 8	7714	63345	16	0	0	Batu 8 1/2, Jalan Meru Tambahan, Kapar, 42200	
 Qmas Trading	48242	15294	135	66	0	1 Jalan DC 4/1, Ijok, 47000	+60166661449
 Restoran Kolam Pancing Khabib	26219	57274	2	66	0	kolam pancing khabib kampung, Lot 336 jalan nikmat, Jln Bukit Cerakah, Shah Alam, 40170	+60133476797
 Roadtax Kami	42450	37285	270	66	0	No. 11-A Ground Floor, Lorong Elmina 2, Ijok, 47000	+60137668103
@@ -1659,7 +1659,7 @@ Farmasi Green Life	17026	7317	181	60	0	Pusat Perdagangan Alam Jaya, No. 21G, Jal
 Fr Burger Rangup	43309	34074	32	60	0	No 2, wisma ibc tour, 3, Jalan Bidara 6/1, Ijok, 47000	+60137777146
 Giga Motor Sdn Bhd	14364	15473	268	60	0	33 Jalan ECO Grandeur 13/1G, Puncak Alam, 42300	+60376154092
 KK Super Mart	375	3937	31	60	0	Astana Alam 2 Pangsapuri Blok Cinta, 21, Jalan Astana D 13/D, Puncak Alam, 42300	+60162281822
-KLANG Frozen Sri Pristana	37825	32505	55	60	0	3 Jalan SP 11 A, Sungai Buloh, 47000	+60122633577
+KLANG Frozen Sri Pristana	37825	32505	55	0	0	3 Jalan SP 11 A, Sungai Buloh, 47000	+60122633577
 Kin Foong Auto Parts	41853	37139	87	60	0	14, Lorong Elmina 3, Ijok, 47000	+60196215788
 Kopi Ais Mamu Ikat Tepi	41671	35876	10	60	0	Persiaran Saujana 3, Ijok, 47000	+60126554402
 Laundrybar Mega Store	1911	11601	100	60	0	No 24, Jalan Niaga Bestari 3, Puncak Alam, 42300	+601300820018
@@ -1671,7 +1671,7 @@ NADIMRSB-Your Home Stylist	15365	8124	227	60	0	20 Jalan Ppaj 2/7, Puncak Alam, 4
 Nasi Lemak 7 Rasa	42228	36489	2	60	0	Persiaran Saujana 3, Ijok, 47000	+60123387287
 Ngicah	6827	62918	2	60	0	Jalan Sekolah, Bukit Kapar, 42200	+60126343145
 Pusat Dobi & Cucian Kering Oasis Laundry Service	40163	5271	306	60	0	8 Jalan BSC 2A/7, Ijok, 47000	+60176188400
-Pusat Dobi & Cucian Kering Oasis Laundry Service	47303	13194	306	60	0	8 Jalan BSC 2A/7, Ijok, 47000	+60176188400
+Pusat Dobi & Cucian Kering Oasis Laundry Service	47303	13194	306	0	0	8 Jalan BSC 2A/7, Ijok, 47000	+60176188400
 Realme KIPMall Desa Coalfields	47007	11088	6	60	0	LG-025 KIP MALL DESACOALDFIELDS, Ijok	+60173228488
 Restoran Aryanna BSC	35293	3014	2	60	0	79, Jalan BSC 2B/1, Ijok, 48020	+60195998005
 SAE Malaysia SDN BHD	44003	35580	318	0	0	12 Jalan BU 2/1, Petaling Jaya, 47800	+60360387080
@@ -1694,7 +1694,7 @@ DC Tomyam Seafood	46921	12540	3	59	0	Jalan DC 4/1, Ijok, 47000	+601126710585
 De and Dini Homestay	17169	7618	70	59	0	Sentrovue A, Jalan Ppaj 5, Puncak Alam, 42300	+601121700238
 Denai Alam Jasmine	65382	65420	6	59	0	41 Jalan Elektron E U16/E, Shah Alam, 40160	+60105077770
 Farmasi TV	15536	8281	181	59	0	8 Jalan Ppaj 2/7, Puncak Alam, 42300	+60193043638
-Farmasi TV	18307	41921	181	59	0	8 Jalan Ppaj 2/7, Puncak Alam, 42300	+60193043638
+Farmasi TV	18307	41921	181	0	0	8 Jalan Ppaj 2/7, Puncak Alam, 42300	+60193043638
 Hijabis Salon	1655	11020	224	59	0	25A, Jalan Niaga Bestari 6, Puncak Alam, 42300	+601133149418
 J and R Garage	32955	60601	87	59	0	A-G, Desa Tropika, 18, Jalan U15/8, Shah Alam, 40170	+60122775534
 Kafa integrasi Puncak Alam Fasa 1	6827	27594	50	59	0	SEK AGAMA RAKYAT KAFA INTEGRASI PUNCAK ALAM 1, D/A : PERSIARAN PUNCAK ALAM 3, SEKSYEN 2, FASA 1, 42300 BANDAR PUNCAK ALAM, SELANGOR DARUL EHSAN.	+60333920657
@@ -1724,7 +1724,7 @@ JJT Concept Store - PPF • Wrap • Coating • Detailing	22118	29374	61	58	0	5
 Kafe koloni	44248	35754	2	58	0	11G, Su Mall, Jalan Bidara 8, Ijok, 47000	+60108981707
 Khairul & Nur Lorry Transport Enterprise	40510	28155	4	58	0	53 Jalan Seri Pagi 6, Ijok, 47000	+601110997753
 Klinik M165 - Pusat Rawatan Islam Bathamim Sg Buloh	53509	19980	98	58	0	Batu 20 kg. merbau indah, Sungai Buloh, 40160	+60142399365
-Klinik M165 - Pusat Rawatan Islam Bathamim Sg Buloh	64483	31393	98	58	0	Batu 20 kg. merbau indah, Sungai Buloh, 40160	+60142399365
+Klinik M165 - Pusat Rawatan Islam Bathamim Sg Buloh	64483	31393	98	0	0	Batu 20 kg. merbau indah, Sungai Buloh, 40160	+60142399365
 Kursus Bahasa Inggeris & Matematik	34093	33319	6	58	0	11 Jalan SP 2/1, Ijok, 47000	+60195781379
 Lina Instruments	48418	36059	619	58	0	jalan cengal 2, Ijok, 47000	+601133596347
 MY Frozen Seafood	15622	8145	311	58	0	No.9, 2/7, Puncak Alam, 42300	+60123753563
@@ -1770,7 +1770,7 @@ Surau Ar-Raudhah Eristana	34463	27346	36	0	0	Ijok, 47000
 TRC Bun Denai Alam	65143	65420	68	57	0	44 Jalan Elektron E U16/E, Shah Alam, 40160	+60192038009
 Taman Industri Alam Jaya	16851	3324	27	57	1	Puncak Alam	
 VKK Greenlife Garden	21162	54954	450	57	0	Lot7836,Jalan Besar,Kampung Bukit Cherakah,Seksyen U9, Shah Alam, 40150	+60143247236
-Wisma bakery jalan jambu	15655	21995	6	57	0	Jalan Jambu merah 4/ku10 taman meru permai  Kampung Bukit Kapar, 42200 Klang, Selangor	+60126588391
+Wisma bakery jalan jambu	15655	21995	6	0	0	Jalan Jambu merah 4/ku10 taman meru permai  Kampung Bukit Kapar, 42200 Klang, Selangor	+60126588391
 pasar pagi Sabtu Saujana Utama	35674	28248	28	57	0	Persiaran Saujana 4, Ijok	
 鲜客来Xian Ke Lai Fresh Seafood	16622	7404	55	57	0	19, 2, Jalan Ppaj 2, Puncak Alam, 42300	+60192210524
 Amani Thai Food	42364	34577	2	56	0	62 Jalan Anggerik 1, Ijok, 47000	+601129531629
@@ -1792,7 +1792,7 @@ Pejabat Pengurusan Kolej Angsana	19689	37059	72	0	0	Puncak Alam
 Pemborong Sayur, Buah2an & Daging Segar D Puncak	6070	7105	116	56	0	16 Jalan Puncak Alam Jaya 14, 42300	+601151205236
 Pusat Tuisyen Legasi Genius	35390	32561	287	56	0	No C, 2-25, Jln SP 11/2, Ijok, 47000	+60142312859
 Queen Cosmetics HQ	15661	7684	23	56	0	22 Jalan Ppaj 2/5, Puncak Alam, 42300	+60148059416
-S.K.Pasar Mini	35014	63744	135	56	0	2 Jalan Hillpark 11/8, Puncak Alam, 42300	+60127326844
+S.K.Pasar Mini	35014	63744	135	0	0	2 Jalan Hillpark 11/8, Puncak Alam, 42300	+60127326844
 SI Gondrong Bundle	47029	11577	6	56	0	26g Jalan DC 4/5, Ijok, 47000	+60178983799
 Servis Welding Ej Metalworks	6303	55409	233	56	0	Lot 12793(A) , Jalan Bukit Cherakah, Kampung bukit Cherakah, 42200, Klang	+601127626375
 Surau Jamaitul	5364	45047	36	0	0	Shah Alam	
@@ -1804,7 +1804,7 @@ Yusmanida Cars	34964	32681	61	56	0	Lot 28808,Persiara E1/1, Seri Pristana, Ijok,
 AE Digital Printing	43673	35334	475	55	0	45, Jalan Saujana Perdana 8, Ijok, 47000	+601159565860
 AKUS STEEL Enterprise	8129	61951	86	55	0	LOT 6441B, JALAN BUKIT CERAKAH, KG BUKIT KAPAR, 42200	+60143330981
 Ahmad’s Western Kampung	7611	34712	2	55	0	Ahmad's Western, Jln Bukit Cerakah, Puncak Alam, 42300	+60108218295
-Amani Thai Food	45187	36180	2	55	0	62 Jalan Anggerik 1, Ijok, 47000	+601129531629
+Amani Thai Food	45187	36180	2	0	0	62 Jalan Anggerik 1, Ijok, 47000	+601129531629
 Andy Low MOTOR Online Dealer	43730	36461	268	55	0	41g Jalan Bidara 9/3, Ijok, 47000	
 Ara Auto Aircond (Ara Global Legacy Venture SA0406831-D)	46261	36943	150	55	0	No 45 jalan jati Taman, 45, jalan jati Taman, Ijok, 47000	+60176099507
 Asilah AM & Co	18647	12705	272	55	0	Eco Grandeur, 05-1, Jalan Eco Grandeur 1/9, Puncak Alam, 42300	+60360383342
@@ -1927,7 +1927,7 @@ Puncak Alam Bakery	5677	28617	68	52	0	No 107, 2, 42200, Jalan 11, Puncak Alam, 4
 Rafa gadjet	45209	36120	53	52	0	17F, Su Mall, Ijok, 47000	+601137298845
 Seniman Kitchen	7327	25152	13	52	0	12 Lorong Mahkota Impian 2/22A, Puncak Alam, 45010	+60122604460
 Surau Glomac Saujana Utama	38695	38871	145	0	0	Ijok	
-Tisha's Frozen Food MA10	46256	17110	32	52	0	32 Jalan Kuala Selangor, Sungai Buloh, 40160	+601158516550
+Tisha's Frozen Food MA10	46256	17110	32	0	0	32 Jalan Kuala Selangor, Sungai Buloh, 40160	+601158516550
 Trisew	5631	7767	239	52	0	Jaya, PUSAT PERDAGANGAN, Jln Puncak Alam Jaya 16, 42300	+60133188169
 Walkie Talkie - Saudagar Alif	45482	34383	144	52	0	1 Jalan Bidara 6/2, Ijok, 47000	+601118876468
 Winhome Kitchen & Bath	22112	27164	6	52	0	30, Jln Hillpark 11/7, Puncak Alam, 42300	+60163625103

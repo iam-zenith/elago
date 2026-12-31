@@ -13,7 +13,7 @@ Apeg Warranty	10689	61734	340	99	1	B-0-3, MKH AVENUE, JALAN AVENUE 1A, KAJANG, 4
 Aristo Sports Arena	10805	57561	49	99	0	Kajang, 43000	+60122036676
 Ayam Penyet AP	12020	62272	44	99	1	Metro Point Complex, Jalan Jelok 6, Kajang, 43000	+60387371787
 BEB Stone Oven	4466	40382	47	99	0	Lot 686, Batu 13, Persiaran Sekamat, Dalam, Cheras, 43000	+60172743560
-BLT Restaurant	16281	63071	60	99	1	12 Jalan Bukit Mewah 9/10C, Kajang, 43000	+60387411325
+BLT Restaurant	16281	63071	60	99	0	12 Jalan Bukit Mewah 9/10C, Kajang, 43000	+60387411325
 BMC Mall	7400	14539	92	99	0	Jalan Temenggung 21/9, Cheras, 43200	+60390114077
 Backroom Chiro Kajang	6354	56654	550	99	1	G-01, Kompleks Ostia Kajang, Jalan Cheras Batu 14 1/2, 43000	+60387341299
 Balai Bomba dan Penyelamat Kajang	12334	63769	326	99	0	Jalan Bukit Mewah, Kajang, 43000	+60387364444
@@ -191,7 +191,7 @@ iCare Dental Clinic	8414	16161	35	99	1	70, Jln Temenggung 17/9, Cheras, 43200	+6
 湘聚楼川湘味道	8601	17241	11	99	1	19 Jalan Temenggung 5/9, Cheras, 43200	+60195579331
 鄭皇廷大酒家 ZHENG Palace	7145	14533	11	99	1	F08, Level 1, BMC Mall, Cheras, 43200	+60390117383
 飽飽肉骨茶 • Bao Bao Bak Kut Teh	8778	17218	2	99	1	No.17, Jalan Temenggung 11/9, Cheras, 43200	+60127387872
-鸡公碗糖水 Chicken Bowl Dessert	6110	57079	229	99	1	No 9 ,Taman Selamat ,Batu 14,Jalan Cheras, Kajang, 43000	+60387418777
+鸡公碗糖水 Chicken Bowl Dessert	6110	57079	229	99	0	No 9 ,Taman Selamat ,Batu 14,Jalan Cheras, Kajang, 43000	+60387418777
 1 Hotel Mahkota Cheras	2315	17079	1	98	1	31, Jalan Panglima, Cheras, 43200	+60390115283
 22土土	10575	24279	225	98	1	19 Jalan Sungai Long 1/12, Kajang, 43000	+60179011893
 666 荼餐室	11861	25596	11	98	1	Jalan Sl1 / 3 NO 20, Kajang, 43000	
@@ -224,7 +224,7 @@ Happy Hour Bistro	8215	15071	28	98	1	21-1,Jalan Temenggung 23/9,Bandar Mahkota C
 Happy Paws Animal Medical Centre	3089	62254	282	98	0	16 Jalan Cendana 1, Kajang, 43000	+60387399884
 Holy Family Kajang	10194	64219	348	98	1	11 Jalan Gereja, Kajang Selangor Darul Ehsan 43000 Malaysia	+60387387404
 Hotel Bintang	9188	61419	1	98	0	43a, Jalan Raja Haroun, Kajang, 43000	+60387337662
-Ikan Bakar Asam Boi	20502	49349	2	98	1	17 Jalan Prima Saujana 2/D, Kajang, 43000	+60182121545
+Ikan Bakar Asam Boi	20502	49349	2	98	0	17 Jalan Prima Saujana 2/D, Kajang, 43000	+60182121545
 Impian Makmur	10814	40272	77	98	1	Taman Impian Makmur, Saujana Impian, Kajang, 43000	
 Jaya D Curry House	16458	61833	60	98	1	7-1, Jln Pusat Perniagaan 1, Kajang, 43000	+60162079146
 K Star Kajang	10046	62233	249	98	1	37A, Jln Tun Abdul Aziz, Kajang, 43000	+60387332325
@@ -426,7 +426,7 @@ Walter Barbershop	20582	49646	110	97	1	C-10-GB, Jalan Prima Saujana 2/B, Kajang,
 17sattisorru	10041	63293	32	96	1	Sheng Xing 6363 Food Court, Kajang Prima, 43000	+60146085779
 Ah Ma's Sarawak Kampua Mee	11110	26415	399	96	1	61, Jalan SL 1/4, Kajang, 43200	+60390550466
 Al Two Auto Parts Trading	8453	17618	87	96	1	10-1&10-2, 10G, Jalan Temenggung 3/9, Cheras, 43200	+60390116922
-Apit Satay Restaurant	5074	30936	2	96	1	9 Jalan Mahkota Residence 2, Cheras, 43200	+601121915457
+Apit Satay Restaurant	5074	30936	2	96	0	9 Jalan Mahkota Residence 2, Cheras, 43200	+601121915457
 Aquatic Paradise Sdn. Bhd. HQ Kajang	10308	52868	390	96	1	Lot 1898, Jalan Sungai Kantan, Kajang, 43000	+601165369199
 Ascara Residence Playground	16406	26963	27	96	1	14 Jalan Sungai Long 14/2, Kajang, 43000	
 Balai Polis Sg Long	10245	24482	48	96	1	3 Jalan SL 1/4, Kajang, 43000	+60390198222
@@ -580,7 +580,7 @@ Melia Seasons Restaurant 帝豪鱼翅大酒家	18607	63936	11	95	0	13 Jalan Nila
 Mobile infinite	9062	62351	53	95	1	58, Jln Tun Abdul Aziz, Kajang, 43000	+60125856876
 New Life Restoration Centre Chinese (KAJANG)	11058	61788	145	95	1	B-3A-9, MKH Avenue, Jln Ave 1A, Kajang, 43000	+60175882295
 Ninjaz Kajang	10165	61617	53	95	1	No. 59 & 60, Jalan Raja Haroun, Kajang, 43000	+60387417995
-Osaka Teppanyaki	9369	30245	10	95	1	20 Jalan SL 1/2, Kajang, 43000	+60147134239
+Osaka Teppanyaki	9369	30245	10	95	0	20 Jalan SL 1/2, Kajang, 43000	+60147134239
 PETRONAS Station	19581	49732	41	95	0	Lot 17892 Sublot A, Taman Prima Saujana, Kajang, 43000	+60387331273
 Parkson Grand	8510	62377	239	95	0	Plaza Metro Kajang, No. G to 2nd Floor, Jalan Tun Abdul Aziz, Section 7, 43300	+60387344225
 Perabot Matahari Kajang	21982	64831	86	95	1	Lot 1357, Jalan Semenyih, Kajang, 43000	+60124519366
@@ -694,7 +694,7 @@ New Tech Marketing	8698	62410	259	94	1	170-171 Level 3, Jln Tun Abdul Aziz, Kaja
 New Zealand Cake House	9950	62051	68	94	1	19, Jln Tun Abdul Aziz, Kajang, 43000	+60387372349
 Nippon Sushi @ Prima Saujana	20906	50619	175	94	1	Kajang, 43000	+60387413555
 Ong Huat Electrical Service Centre	15843	63574	354	94	1	No. 30, Jalan Bukit Mewah, Taman Bukit Mewah, Kajang, 43000	+60387363907
-Osaka Teppanyaki	12242	25897	10	94	1	20 Jalan SL 1/2, Kajang, 43000	+60147134239
+Osaka Teppanyaki	12242	25897	10	0	0	20 Jalan SL 1/2, Kajang, 43000	+60147134239
 PETRONAS -Taman Rakan	5136	28981	41	94	0	Jalan Sungai Long, Cheras, 43200	+601300888181
 PSB Technology	8823	61360	222	94	1	38g Jalan Raja Haroun, Kajang, 43000	+60183167734
 Penang Town	9340	61119	2	94	1	42 Jalan Tun Abdul Aziz, Kajang, 43000	+60198283298
@@ -722,7 +722,7 @@ Taman Sinar Mahkota, Fasa 2	4676	15474	77	94	1	Persiaran Mahkota Cheras 1, 43200
 Techniqu Hair Studio Cheras Mahkota	8914	14296	111	94	1	1c, Jalan Temenggung 27/9, Cheras, 43200	+60163336612
 Techniqu Hair Studio by HC	6860	16403	224	94	1	6 Jalan Temenggung 17/9, Cheras, 43200	+60163336612
 The Chicken Rice Shop	6456	52162	152	94	1	Ground Floor, Tesco, Kajang, 43000	+60387340818
-The OBGYN SPA	10598	53454	224	94	1	2 Jalan Ecohill 2/1, Semenyih, 43500	+601126104272
+The OBGYN SPA	10598	53454	224	0	0	2 Jalan Ecohill 2/1, Semenyih, 43500	+601126104272
 Tomyam ML Classic	14836	62313	3	94	1	Jalan Semenyih, Kajang, 43000	+601162299097
 Tupperware Brands	8527	15207	38	94	1	No 23, Jalan Temenggung 21/9, Seksyen 9, Bandar Mahkota Cheras, 43200	+60390763215
 UTAR Mary KUOK Pick Hoo Library	12691	26229	137	94	1	Kajang, 43200	+60390860288
@@ -994,7 +994,7 @@ Bismi Garage	20770	49514	87	90	1	A-23-GA, Jalan Prima Saujana 2/B, Kajang, 43000
 Brainy Bunch Saujana Impian Kajang	13983	43772	106	90	1	No.61 Jalam Impian Gemilang 1/5, Kajang, 43000	+60162291304
 Brands Outlet	6633	52606	239	90	1	F02, First Floor, Tesco Kajang, Lot PT 37280 & PT 11196, Mukim, 43000	+60387332942
 CIMB Bank	12219	62257	178	90	0	No. 17, Jalan Jelok 6, Kajang, 43000	+60387374282
-Carsome Nicole	8055	15408	383	90	0	Azza Exclusive Shaftsbury Putrajaya, 2 Jalan Alamanda, 62000	+60176648688
+Carsome Nicole	8055	15408	383	0	0	Azza Exclusive Shaftsbury Putrajaya, 2 Jalan Alamanda, 62000	+60176648688
 Clean Fix Mahkota Cheras	8607	14265	45	90	1	11G, Jalan Temenggung 27/9, Cheras, 43200	+60390116655
 D'Malaya Kopitiam	7799	15801	2	90	1	43 Jalan Temenggung 19/9, Cheras, 43200	+60132377773
 El Rahah Kajang	31129	62659	224	90	1	9 Jalan Kajang Perdana 3/1, 43000	+60387419016
@@ -1041,7 +1041,7 @@ Taman Kantan Permai, Kajang	22943	41532	64	90	0	No.1551 Jalan Tkp 26,Taman Kanta
 Taman Vista Mutiara	19974	29802	77	90	1	Taman Vista Mutiara, Jln Vista Mutiara 1, Kajang, 43000	+60178995428
 Tuah Fruit Valley	19763	49002	135	90	1	D-19-GA, Jalan Prima Saujana 2/F, Kajang, 43000	+60176802665
 Warung Pakcu	16958	61569	2	90	1	3 Jalan 1, Kajang, 43000	+60129718595
-ZEN aircond services	20918	49405	150	90	0	No.29, Jalan 1/3,  seksyen 1, bandar teknologi, Kajang, 43500	+60108415771
+ZEN aircond services	20918	49405	150	0	0	No.29, Jalan 1/3,  seksyen 1, bandar teknologi, Kajang, 43500	+60108415771
 娘惹冰室 Nyonya Kopitiam Sg. Chua	904	63144	2	90	1	9 Jalan Sungai Chua, Kajang, 43000	+60125004233
 杏雨中医 XingYu TCM	20821	15139	188	90	1	10g Jalan SL 11/9, Kajang, 43000	+60106576438
 淨食•Eat Clean	7793	16898	121	90	1	Cheras	+60102681013
@@ -1127,7 +1127,7 @@ Bdr Sg Long,Kajang	19848	15330	80	88	1	Sg long, Kajang	+6060163961795
 Bhai Biryani Kajang	17743	64376	139	88	1	36 Jalan Semenyih, Kajang, 43000	+60123061949
 Concept Holidays Sdn. Bhd.	6837	61384	8	88	1	No. 24, Jalan Mendaling, Kajang, 43000	+60387373723
 Copper Mansion Sg Long Hill	45630	14470	72	88	0	Monkeys Canopy, Lot 683, Jalan Persiaran Bukit Enggang, Sungai Long Hill, Cheras, Selangor, 43200	
-Cycle Advance	16287	63027	134	88	1	8 Jalan Bukit Mewah 9/10C, Kajang, 43000	+60194093229
+Cycle Advance	16287	63027	134	88	0	8 Jalan Bukit Mewah 9/10C, Kajang, 43000	+60194093229
 Desa Ros	12970	54579	64	88	0	5, Jalan 5 Taman Kajang Baru, 43000	
 Entertop Sdn Bhd	7936	17234	509	88	1	37-2, Jalan Temenggung 9/9, Cheras, 43200	+60390103982
 Fastex Auto	27631	57711	150	88	1	5G, Jln TTDI Grove 7/1, Kajang, 43000	+601110678845
@@ -1137,7 +1137,7 @@ Good Taste Delight Lok Lok Truck	8174	17727	11	88	1	53, Jalan Temenggung 9/9, Ch
 Happy Restaurant	11861	62880	2	88	1	A30, Jalan Changkat, Kajang, 43000	+601121039020
 Harry Gym Muay Thai Kajang	12265	62841	195	88	1	I Landscape PLT, Jalan Changkat, Kajang, 43000	+60182227696
 Hot and Rolls	12242	62135	2	88	1	LOT GL-5,GROUND FLOOR, METRO POINT COMPLEX, Jalan Jelok 8, Kajang, 43000	+60358889189
-Ikan Bakar Asam Boi	31067	61442	2	88	1	17 Jalan Prima Saujana 2/D, Kajang, 43000	+60182121545
+Ikan Bakar Asam Boi	31067	61442	2	0	0	17 Jalan Prima Saujana 2/D, Kajang, 43000	+60182121545
 Impian Patisserie	11070	44275	28	88	1	2A, Jalan Impian Murni 1/4, Kajang, 43000	+60382104457
 Ivory Residence	25668	46177	6	88	0	Jalan Mutiara 2, Kajang, 43000	+60162591919
 Jom Johan Trading and Services	21657	52101	462	88	1	No. 58, Jalan Prima Saujana 1/1A, Taman Prima Saujana, Selangor, Kajang, 43000	+60123867558
@@ -1154,8 +1154,8 @@ Lesong Mart Prima Saujana, Kajang	21060	51003	31	88	1	35 Jalan Prima Saujana 2/B
 Line Clear Express - Bandar Mahkota Cheras Station	8635	18051	244	88	1	28 Jalan Temenggung 1/9, Cheras, 43200	+60126399316
 Maxmym Bundle Warehouse	19985	47480	239	88	1	9, Jalan Jenaris 2b, Kajang, 43000	+60162622702
 Mr Repair	20019	49496	541	88	1	No. G-6-GB, Jalan Prima Saujana 2/D Seksyen 2, Taman, Kajang, 43000	+60178882982
-My Nail Century	15416	18350	224	88	1	15 Jalan Sungai Long 1/10, Kajang, 43000	+601110670353
-My Nail Century	11343	24787	224	88	1	15 Jalan Sungai Long 1/10, Kajang, 43000	+601110670353
+My Nail Century	15416	18350	224	88	0	15 Jalan Sungai Long 1/10, Kajang, 43000	+601110670353
+My Nail Century	11343	24787	224	0	0	15 Jalan Sungai Long 1/10, Kajang, 43000	+601110670353
 Nasi Berlauk Kak Yati	26026	57951	16	88	1	56-1, Jalan TTDI Grove 1/2, Kajang, 43000	+601129929500
 Nasi Lemak Pak Brahim	18596	47177	2	88	1	11, Jalan Jenaris 1, Kajang, 43000	+60387369919
 Omni Physio & Rehab Center	27966	58108	284	88	1	No23-G, Jalan TTDI 7/1, Kajang, 43000	+601162225004
@@ -1175,7 +1175,7 @@ Sungai Long Chapel	5392	27713	145	88	1	16-1, Chundi Business Point Jalan, 18, Ba
 Surau Al-Hidayah	4732	13067	36	88	0	Cheras, 43200	
 Sydney Nail Art & Beauty Studio	7691	15716	214	88	1	38A-1 ,Jalan Temenggung 19/9 ,Bandar MahkotaCheras 43200 Cheras selangor Cheras	+60163110814
 Tadika Dzul Iman	27528	57673	106	88	1	No. 1, 1, Jln TTDI Grove 7/1, Kajang, 43000	+60126625609
-Taman Desa Bunga Raya Kajang	4278	62723	27	88	1	Taman Desa Bunga Raya, Kajang, 43000	
+Taman Desa Bunga Raya Kajang	4278	62723	27	0	0	Taman Desa Bunga Raya, Kajang, 43000	
 Taman Sri Kajang	6497	63122	64	88	0	Kajang	
 Tanjak	25366	63391	225	88	1	42 Jalan T. S. J. 19, Kajang, 43000	+60186642568
 The Kids Playground & Party	7412	14796	27	88	1	Jalan Temenggung 21/9, Bandar Mahkota Cheras, 43200	+60390111828
@@ -1213,7 +1213,7 @@ Islam	19836	47746	56	87	1	Kajang, 43000	+60192098639
 Jubin Cantik	17914	47554	6	87	0	2 Jalan Jenaris, Kajang, 43000	+60387442312
 KWB Auto Service Sdn Bhd	21014	49241	104	87	1	41 Jalan Prima Saujana 2/3, Kajang, 43000	+60102190571
 Kafa Integrasi Hidayatul Iman	18244	55791	287	87	1	lot 8009, Jalan Maju Satu/6, Kajang, 43000	+60387376737
-Klinik Pergigian Denticare Kajang Prima	9688	58407	35	87	1	15 Jalan KP 3/2, Kajang, 43000	+60105575126
+Klinik Pergigian Denticare Kajang Prima	9688	58407	35	87	0	15 Jalan KP 3/2, Kajang, 43000	+60105575126
 Kopitiam Yat Yeh Heng	3821	62219	2	87	0	Jln 1, Kajang, 43000	+60122460010
 MCS GARAGE	876	45630	150	87	1	10, Jalan Mesra Niaga, Kajang, 43000	+60194856044
 MIRZA AUTO Garage	20923	47200	150	87	1	32 Jalan Jenaris C, Kajang, 43000	+60125334147
@@ -1248,7 +1248,7 @@ XP3 Cafe & Lounge	3436	17665	21	87	1	17, Jalan Mahkota Residence 1, Cheras, 4320
 一德Yi De Learning Centre	10290	15054	6	87	0	22a Jalan Dayang 15/8, Cheras, 43200	+60166065667
 品香肉骨茶	17242	14333	11	87	1	17 Jalan SL 17/12, Kajang, 43000	+60122177273
 富贵山莊,Nirvana Memorial Park@Semenyih	64870	27816	27	87	1	Semenyih	
-尚滋味 Shang-Deli	10046	61561	11	87	1	31 Jalan 5/3, Semenyih, 43500	+60165259917
+尚滋味 Shang-Deli	10046	61561	11	0	0	31 Jalan 5/3, Semenyih, 43500	+60165259917
 美华海鲜饭店	22345	64417	11	87	1	41 Jalan Restu 1, Kajang, 43000	+60182651631
 翔记点心	7003	16244	360	87	1	110-G, BLOCK M JALAN DATARAN CHERAS 6 BALAKONG 43200 CHERAS SELANGOR\n\n\n	+60182904534
 迎佛行老明	8544	17659	257	87	1	18, Jalan Temenggung 3/9, Cheras, 43200	+60125684864
@@ -1267,8 +1267,8 @@ Ck Fishing Sdn Bhd	6497	14773	299	86	1	Persiaran Mahkota Cheras 1, 43200	+603901
 Clavier Music Studio	9682	17011	266	86	1	20-1, Jalan Temenggung 15/9, Cheras, 43200	+60173821868
 CleanPro Express Saujana Impian	11941	45658	100	86	1	Saujana Impian, Kajang, 43000	+601800225588
 Connect World Gadget	8880	62003	53	86	1	NO 4, Jln Tun Abdul Aziz, Kajang, 43000	+60162211766
-Dewan Banquet Laman Anggerik	6593	54050	302	86	1	5 Jalan 3/3A, Bandar Baru Bangi, 43650	+60133222315
-Dining bike cafe	19780	51942	28	86	1	15 Jalan Prima Saujana 2/F, Kajang, 43000	+601121008432
+Dewan Banquet Laman Anggerik	6593	54050	302	0	0	5 Jalan 3/3A, Bandar Baru Bangi, 43650	+60133222315
+Dining bike cafe	19780	51942	28	86	0	15 Jalan Prima Saujana 2/F, Kajang, 43000	+601121008432
 Explore Training Centre	20821	50734	482	86	1	2-2-2, Jalan Prima Saujana 2/1, Kajang, 43000	+60142901613
 FGA CYC English	6377	14827	90	86	1	Cheras	
 FGA Kajang	20389	48203	90	86	1	Jalan TKS 1, Taman Kajang Sentral, 43000	+60122686162
@@ -1281,7 +1281,7 @@ Jeuji Korean BBQ	31965	13548	177	86	1	Lot 683, Jalan Persiaran Sg Long Hill, Hul
 KK Super Mart	12322	61890	31	86	0	No. G3A, Metropoint Complex, Jalan Jelok Ria 8, Kajang, 43000	+60163308196
 Lesong Mart Kajang	10632	53381	31	86	1	17g Jalan Bunga Kantan 1, Kajang, 43000	+601111606043
 Library @ Yuhua	9210	58727	137	86	1	13 Jalan Metro Avenue 1, Kajang, 43000	
-LongChen Toast House Kajang	9369	59433	28	86	0	G-5, HILLPARK RESIDENCE, JALAN 1/2, Semenyih, 43500	+601115051787
+LongChen Toast House Kajang	9369	59433	28	0	0	G-5, HILLPARK RESIDENCE, JALAN 1/2, Semenyih, 43500	+601115051787
 Maahad Tahfiz Quran Anawiyah	733	4128	52	86	1	62 Kg Melaka Batu 9 Jalan Ulu Langat 43200, Cheras	+60127855494
 Masterskill Physiotherapy and Rehabilitation Center	7856	16244	466	86	1	Section 9, No.32A, Jln Temenggung 17/9, Cheras, 43200	+60390768226
 Motosing	1689	62921	268	86	0	No.4, Jalan Kota 1 Tmn Kota, Kajang, 43000	+60387348771
@@ -1334,7 +1334,7 @@ Desa Budiman Bandar Sg Long	26197	11729	64	85	0	desa budiman bandar sg long, Hul
 Develle Design	21418	20384	991	85	1	3-1, Jalan SL 1/10, Bandar Sungai Long, Kajang, Selangor, 43000	+60123309607
 Digievo | Digital Marketing & Creative Agency Malaysia	9124	62716	410	85	1	No. 7-3F, Lot 90, Kajang Waterfront, Jalan S10/4, Bandar Kajang, 43000	+60338318236
 Din Automobile	11025	52275	87	85	1	Lot 1898, Jalan Sungai Kantan, Kajang, 43000	+60387370850
-Dining bike cafe	19740	49084	28	85	1	15 Jalan Prima Saujana 2/F, Kajang, 43000	+601121008432
+Dining bike cafe	19740	49084	28	0	0	15 Jalan Prima Saujana 2/F, Kajang, 43000	+601121008432
 EP Paper and Stationery	20314	49579	194	85	1	F-11-GB, Jalan Prima Saujana 2/C, Kajang, 43000	+60387338299
 EVA Monkeys Canopy	53896	17240	1222	85	0	Monkeys Canopy, Lot 683, Persiaran Sungai Long Hill, 43200	+60109085818
 Gloria Jeans Coffees Metro Point Complex	12538	61904	6	85	0	43000, 4-5, Jalan Jelok 6, Kajang	+60387350065
@@ -1345,7 +1345,7 @@ Ipoh Prawn and Chicken Hor Fun	8538	15677	74	85	1	70, Jalan Temenggung 19/9, Che
 JOMRENTPRO	6439	10429	993	85	1	19, Jalan Penghulu 14/3 Bandar Mahkota Cheras, 43200, cheras Selangor	+60124001668
 JozsBike	11104	26486	91	85	1	Jalan SL 1/4, Kajang, 43000	+60122894662
 KK Hotel Kajang	7503	58418	1	85	0	Tbckajang Plaza Citra, 5 Jalan Citra, 43000	+60387368308
-Kajang Việt Food & Café 加影越南美食與咖啡館	11747	62936	2	85	1	16 Jalan Bukit Mewah 26, Kajang, 43000	+601155068148
+Kajang Việt Food & Café 加影越南美食與咖啡館	11747	62936	2	0	0	16 Jalan Bukit Mewah 26, Kajang, 43000	+601155068148
 Kajang-Bangi	5660	62615	23	85	1	Jalan Kajang Bangi, 43500	+60129999999
 Kim Foong Hardware and Timber Trading Sdn Bhd	12174	15289	441	85	1	Jalan Permaisuri, Mukim Of Cheras, 43200	+60109013018
 Kiow Jie Hakka Yong Taufu 嬌姊客家釀豆腐	8368	17394	6	85	0	9 Jalan Temenggung 5/9, Cheras, 43200	+60163359666
@@ -1376,7 +1376,7 @@ Pirouette Music and Dance Studio	24063	65495	443	85	1	Second Floor, NO 21-2 & 22
 PlayHouz	8453	62292	414	85	1	F90, 1st Floor, Plaza Metro Kajang, Jalan Tun Abdul Aziz, 43000	+60189196269
 Proton J Brother Auto 3S TTDI Kajang Service Center	28922	58861	150	85	1	PT 33059, Persiaran Jelok Impian, Kajang, 43000	+60387416664
 Pusat Tuisyen Arif Dinamik	20434	44820	287	85	1	16-1, Jalan Prima Saujana 1/1a, Kajang, 43000	+60176709005
-RM One Fresh Frozen Food Supply	9710	25180	517	85	0	175 Jalan Pudu, Bandar Kuala Lumpur, 55100	+60102537587
+RM One Fresh Frozen Food Supply	9710	25180	517	0	0	175 Jalan Pudu, Bandar Kuala Lumpur, 55100	+60102537587
 Restoran NK	26726	58660	16	85	1	16-1, Jalan TTDI Grove 1/2, Kajang, 43000	+60387407844
 Ria Money Transfer	7958	61544	119	85	1	15, Jalan Besar, Kajang, 43000	+601800882077
 Roni Time 潜水吧	8459	15796	147	85	1	69g Jalan Temenggung 19/9, Cheras, 43200	+60102567663
@@ -1493,7 +1493,7 @@ isetel.my	26396	57814	270	84	1	18 Jalan TTDI Groove 1/1, Kajang, 43000	+60173213
 ALPRO Pharmacy	6940	15421	181	83	1	3-G, Jalan Temenggung 21/9, Cheras, 43200	+601123428559
 Alam Sinar Cleaning and Facility Service	37091	53468	72	83	1	Wisma AlamSinar A-G-1, 3, Jalan Goodview 15, Kajang, 43000	+60122143001
 Alloy Kitchen	30572	62112	86	83	1	No 23A, 1, Jln Kajang Perdana 3/1, 43000	+60387336828
-Apit Satay Restaurant	5028	17402	2	83	1	9 Jalan Mahkota Residence 2, Cheras, 43200	+601121915457
+Apit Satay Restaurant	5028	17402	2	0	0	9 Jalan Mahkota Residence 2, Cheras, 43200	+601121915457
 Bamma	15911	63488	535	83	1	24, Jalan Bukit Mewah 9, Kajang, 43000	+60382106725
 Bandar Sungai Long Greenview	19490	26731	64	83	0	Kajang	
 Blue Zone Kopitiam-Sg Long	11030	24473	2	83	0	21 Jalan Sungai Long 1/11, Kajang, 43000	
@@ -1535,7 +1535,7 @@ ND Orchid Salon & Spa Muslimah	20764	49559	224	83	1	B-21-GA, Jalan Prima Saujana
 Nineteen Optic	21219	50077	258	83	1	TamanMY Selangor Kajang Taman Prima Suajana A-G-5,Jalan Prima Saujana 2/1A Seksyen 2, 43000	+60162171919
 Nurins Optometry	233	44724	258	83	1	18 Jalan Mesra Niaga, Kajang, 43000	+601162553030
 Orange Leisure Sdn Bhd	37763	53144	8	83	1	C-1, 19, Jalan Goodview 16, Kajang, 43000	+60387342168
-Packing Stuff	17624	47292	135	83	1	24 Jalan Jenaris C, Kajang, 43000	+60387330831
+Packing Stuff	17624	47292	135	83	0	24 Jalan Jenaris C, Kajang, 43000	+60387330831
 Playground @ Stadium Kajang	6974	60276	398	83	1	Jalan Stadium kajang town	
 Plaza Citra, Jalan Citra	7503	58476	23	83	1	Plaza Citra, Kajang	+60387405441
 Pusat Pendidikan Muallaf	10581	60453	90	83	0	Jalan Low Ti Kok, Kajang, 43000	
@@ -1543,7 +1543,7 @@ Pusat Tuisyen Arif Dinamik	27568	43223	433	83	1	No 16-1 , Jalan Puncak Saujana 1
 Pusat Tuisyen Mekar	8431	15675	56	83	1	68-1, Jalan Temenggung 19/9, Cheras, 43200	+60390802607
 RBG Car Services Sdn. Bhd	19319	47441	150	83	1	3 Jalan Jenaris A, Kajang, 43000	+60192848309
 Raycool Window Film Specialist - Tint Coating PPF	6206	56943	157	0	0	1 Jalan Bukit UBI 2, Kuantan, 25200	+601128264851
-Redzhuan Bateriku Pitstop Kajang	18625	47416	646	83	1	1 Jalan Jenaris, Kajang, 43000	+60193009517
+Redzhuan Bateriku Pitstop Kajang	18625	47416	646	83	0	1 Jalan Jenaris, Kajang, 43000	+60193009517
 Restoran Abang	6388	57310	16	83	1	NO. 1, BATU 14, Jalan Cheras, Kajang, 43000	+601123528856
 Restoran Lienda	12123	12070	2	83	1	21, Jalan Dayang 58/8, Cheras, 43200	+60163280327
 Rojak Ayam Sungai Kantan	8874	53978	2	83	1	7332, Jalan Tan Sri Abdul Aziz, Kajang, 43000	+60122487570
@@ -1599,7 +1599,7 @@ Mr & Mrs Cat Hotel	20582	16849	142	82	1	25 Jalan SL 11/1, Kajang, 43000	+6012288
 My Wedding Studio	5193	17340	45	82	1	Mahkota Cheras, 13-2, Jalan Mahkota Residence 2, 43200	+60172991668
 NOVA Education - Kajang	2076	63876	50	82	1	21 Jalan Sri Kota 2, Kajang, 43000	+60124788988
 Nusantara Craft Academy	30816	62477	287	82	1	No 15, 1, Jln Kajang Perdana 3/1, 43000	+60169033009
-Packing Stuff	20781	47241	135	82	1	24 Jalan Jenaris C, Kajang, 43000	+60387330831
+Packing Stuff	20781	47241	135	0	0	24 Jalan Jenaris C, Kajang, 43000	+60387330831
 Pangsapuri Perdana Impian	28745	61049	6	82	0	Jalan Kajang Perdana, 43000	+60173770806
 Perniagaan Barang-Barang Logam Megah	16793	63099	71	82	1	9 Jalan Bukit Mewah 11, Kajang, 43000	+601139064510
 Popo Mama Noodle House	10063	62881	399	82	1	145H, Jalan Bukit, Kajang, 43000	+60122458806
@@ -1657,7 +1657,7 @@ LYL International Karting Circuit	51266	16979	37	81	0	Lot 683, Jalan Persiaran B
 Little Tots Excel	6679	53146	106	81	1	Block C, No. 13-2, Tingkat 1 Impian Walk, Jalan Impian Mahkota 1, Kajang, 43000	+60198047108
 Lubuk Naga	4909	10936	1009	81	0	Jalan Hutan. Atas Bukit.., Cheras	
 Masjid Taman Rakan	4531	29381	36	81	0	Cheras, Batu 11, 43200	+60387393884
-Messrs. Dzulkarnain, Nadiah, Adlina & Co.	11201	45269	593	81	1	3 Jalan Impian Indah 1, Kajang, 43000	+60143455858
+Messrs. Dzulkarnain, Nadiah, Adlina & Co.	11201	45269	593	81	0	3 Jalan Impian Indah 1, Kajang, 43000	+60143455858
 Mforce Smartshop Kajang	12668	60405	268	81	1	37, Jalan Sentosa Villa 1/1, Kajang, 43000	+60387331191
 Mitech Solutions	20184	49191	259	81	1	G - 16, 1B, Jalan Prima Saujana 2/D, Kajang, 43000	+60122163731
 Mr. Paint Shop	9227	61130	135	81	1	Jalan Dato Nazir, Kajang, 43000	+60108822798
@@ -1763,18 +1763,18 @@ Yc coconut shake	9255	16475	74	80	1	25 Jalan Temenggung 13/9, Cheras, 43200	+601
 Yc coconut shake	8169	18355	74	80	1	25 Jalan Temenggung 13/9, Cheras, 43200	+601159571613
 YeeYoShi Boardgame	11508	26416	559	80	1	42A-2, Jalan SL 1/3, Kajang, 43000	+60164276836
 Zhai Hong Golden Chicken Rice 潮州滑鸡饭(金鸡饭)	8356	14552	11	80	1	2A-G, Jalan Temenggung 29/9, Cheras, 43200	+601111459948
-何金梅跌打骨科中药护理 - Ho Kim Moy Chinese Herb - Cheras	12043	17303	284	80	1	Jalan permaisuri 6/6, Cheras, 43200	+60189661595
+何金梅跌打骨科中药护理 - Ho Kim Moy Chinese Herb - Cheras	12043	17303	284	80	0	Jalan permaisuri 6/6, Cheras, 43200	+60189661595
 十一哩大碗公板面	7776	16306	74	80	1	42A Jalan Temenggung 17/9, Cheras, 43200	+60143688696
 善爱残障儿童老人协会	9085	8845	30	80	1	1 Jalan Pahlawan 16/3, Cheras, 43200	+60165588578
 露天大炒 Restoran Lou Tian	19154	61423	44	80	1	Jln 1, Kajang, 43000	+60179891380
 7 Lotus Vegetarian Restaurant	11952	25254	184	79	0	6, Jalan SL 1/3, Kajang, 43000	
 99 Speed Mart	20343	58050	13	79	1	No. 3A & 5, Jalan Damai Mewah 1A, Taman Damai Mewah, Kajang, 43000	+60387341094
-A Home Automation Sdn Bhd	27261	58436	318	79	1	No E-39-GA Jalan Prima Saujana 2/D Prima Saujana 43000 Kajang Malaysia	+60126018778
+A Home Automation Sdn Bhd	27261	58436	318	79	0	No E-39-GA Jalan Prima Saujana 2/D Prima Saujana 43000 Kajang Malaysia	+60126018778
 AI Car Wash & Detailing	11116	26486	404	79	1	63, Jalan SL 1/4, Kajang, 43000	+601163392723
 Al Rajhi Bank Kajang	9426	61138	512	79	0	Jalan Semenyih, Bandar Kajang, 43000	+6095173750
 Allmart	15922	27953	13	79	1	7 Jalan Sungai Long 14/3, Kajang, 43000	+60386900851
 Anggun Interior Collections	21498	51883	241	79	1	53A, Jalan Prima Saujana 1/1A, Kajang, 43000	+60133606048
-Big Rose Caterers	4448	28909	291	79	1	1 Jalan Com Industrial Park, Cheras, 43200	+60389645454
+Big Rose Caterers	4448	28909	291	0	0	1 Jalan Com Industrial Park, Cheras, 43200	+60389645454
 Celcom Axiata	688	63160	144	79	1	1, Jalan Sungai Chua, Taman Sri Saga, Kajang, 43000	+60387373019
 Cheras Vista	10086	7515	243	79	1	1B, Jalan Vista 3, Cheras, 43200	+60122798277
 Chē House	7378	16181	229	79	1	28g Jalan Temenggung 17/9, Cheras, 43200	+60390119817
@@ -1797,7 +1797,7 @@ Lim Seong Hai Lighting Sdn Bhd	31345	62898	358	79	1	1-G, Jln Kajang Perdana 3/1,
 Loanbuddy Credit KL	0	29491	279	79	0	15 Jalan Medan Tuanku, Bandar Kuala Lumpur, 50300	+60322028880
 Logam Diy HongSheng	20565	46488	71	79	1	1 Jalan Jenaris, Kajang, 43000	+60129809218
 MKH Berhad	10109	61200	77	79	1	G-03, Ground Floor, Wisma MKH, Jalan Semenyih, Kajang, 43000	+60387372323
-Messrs. Dzulkarnain, Nadiah, Adlina & Co.	5893	54366	593	79	1	3 Jalan Impian Indah 1, Kajang, 43000	+60143455858
+Messrs. Dzulkarnain, Nadiah, Adlina & Co.	5893	54366	593	0	0	3 Jalan Impian Indah 1, Kajang, 43000	+60143455858
 Nail by U	12191	62201	214	79	1	F23 A FIRST FLOOR, Metro Point Complex, Kajang, 43000	+60146666527
 Nasi Kandar JR Ehsan	8925	61990	2	79	1	5, Jln Tun Abdul Aziz, Kajang, 43000	+60147377262
 Persatuan Penganut Sri Katpaga Vinayagar Thevastanam Kajang	15154	62584	264	79	1	Jalan Bukit Mewah 10, Kajang, 43000	+60164226013
@@ -1893,7 +1893,7 @@ Zava Production Sdn. Bhd.	27733	57948	424	78	1	17-2, Jln TTDI Grove 7/1, Kajang,
 99 Speedmart	11917	25631	31	77	0	Bandar Sungai Long, Kajang, 43000	+60332917699
 99 Speedmart	13055	28815	31	77	0	Persiaran Bukit Sungai Long 1, Kajang, 43000	
 99 speedmart taman rakan	5404	32350	31	77	0	Jalan rakan 12/1, Kajang, 43000	
-A Home Automation Sdn Bhd	23705	58788	318	77	1	No E-39-GA Jalan Prima Saujana 2/D Prima Saujana 43000 Kajang Malaysia	+60126018778
+A Home Automation Sdn Bhd	23705	58788	318	0	0	No E-39-GA Jalan Prima Saujana 2/D Prima Saujana 43000 Kajang Malaysia	+60126018778
 ADIDAS STORE	9983	61098	289	77	0	LG Floor Plaza Metro Kajang, 43000	
 AEON Mahkota Cheras Shopping Centre	7367	14950	92	77	1	Jalan Temenggung 21/9, Persiaran Mahkota Cheras 1, 43200	+60390803579
 AH burger @ prima saujana	25930	47501	203	77	0	Jalan Persiaran seksyen 3, Kajang, 43000	
@@ -1917,7 +1917,7 @@ Anggugu Lactation & Sewing Craft Centre	7696	17356	113	77	0	C-63-2, The Pulse, J
 Anjung Cafe & Restaurant	9267	61184	16	77	1	34 Jalan Semenyih, Kajang, 43000	+60387396593
 Apple Language Centre	24701	65458	56	77	1	No. 6, 6-1, 6-2, Jalan Damai Mewah 1, Taman Damai Mewah, Kajang, 43000	+60387332824
 AquaNano Puncak Saujana Kajang	17504	44470	100	77	0	16 Jalan Puncak Saujana 2/1, Kajang, 43000	+601155092955
-AquaNano Puncak Saujana Kajang	20525	44804	100	77	1	16 Jalan Puncak Saujana 2/1, Kajang, 43000	+601155092955
+AquaNano Puncak Saujana Kajang	20525	44804	100	0	0	16 Jalan Puncak Saujana 2/1, Kajang, 43000	+601155092955
 Armani Avani	4812	17673	520	77	0	Jalan Mahkota Garden, Cheras, 43200	
 Armani Residence Sungai Long	10712	32270	123	77	0	Jalan Bukit Suria, Bandar Sungai Long, Kajang, 43000	+60162354695
 Aster Residence	24706	24946	123	77	0	2RR6+GG, Kajang, 43200	
@@ -2066,7 +2066,7 @@ Jaya Grocer	7713	14341	13	77	0	Jalan Temenggung 21/9, Bandar Mahkota Cheras, 432
 Jin Xuan Hong Kong 锦选香港点心 Mahkota Cheras	6781	16337	11	77	0	2 Jalan Temenggung 17/9, Cheras, 43200	
 JoJoTM Little Kitchen	8317	14719	399	77	0	Jalan Temenggung 29/9, Kajang, 43000	
 Joe's Construction	28802	63397	26	77	0	No.15, Jalan Kajang Perdana 11, 43000	+60102847230
-KPJ Kajang Specialist Hospital	19712	45804	275	77	0	Jalan Cheras Kajang, 43000	
+KPJ Kajang Specialist Hospital	19712	45804	275	0	0	Jalan Cheras Kajang, 43000	
 KW Digital Communication	12202	61756	53	77	1	HPB02/03 SECOND FLOOR, Jalan Jelok 8, Kajang, 43000	+60162259538
 Kafe 303	10837	62199	16	77	0	16 Jalan Jelok 3, Kajang, 43000	
 Kajang Perdana	33820	62912	300	77	0	Jalan 2/18, Kajang, 43000	
@@ -2159,11 +2159,11 @@ Nine Percent Full•sion	8635	14266	28	77	0	No.16, Ground Floor, Cheras, 43200
 Nutrition Pro Cheras	3624	16027	304	77	0	G19 suria court, bandar mahkota cheras, 43200	+60390112019
 OCS Lifestyle Bdr Mahkota Cheras	8174	15879	135	77	1	59 Jalan Temenggung 19/9, Cheras, 43200	+60182882937
 Oasis 1 Condominium, Mutiara Height	28808	46231	123	77	0	Oasis 1, Kajang, 43000	
-Octagon Petroleum Institution	19944	49508	243	77	1	1b Jalan Prima Saujana 2/D, Kajang, 43000	+60387330951
+Octagon Petroleum Institution	19944	49508	243	77	0	1b Jalan Prima Saujana 2/D, Kajang, 43000	+60387330951
 Odda KL	31334	62816	239	77	1	No 6, 1, Jln Kajang Perdana 3/1, 43000	+60182982331
 OmmaSon Prima Saujana	20428	48721	177	77	0	42 Jalan Prima Saujana 2e, Kajang, 43000	
 Ondo	8988	16046	68	77	0	38, Jalan Temenggung 13/9, Cheras, 43200	
-One Car Automotive Parts Sdn Bhd	18955	60426	87	77	0	22a Jalan 7/7A, Bandar Baru Bangi, 43650	
+One Car Automotive Parts Sdn Bhd	18955	60426	87	0	0	22a Jalan 7/7A, Bandar Baru Bangi, 43650	
 Opal Residence	26407	45956	123	77	0	Jalan Mutiara 2, Kajang, 43000	
 Optixworld Eyecare Centre Kajang	12157	62212	327	77	1	Lot G32 Metro Point Complex Jalan Semenyih, 43000, Kajang	+60387404622
 Ori Thai Tomyam	29628	61018	3	77	0	Taman Kajang Perdana, 43000	
@@ -2184,7 +2184,7 @@ Perpustakaan Komuniti Bandar Mahkota Cheras	7696	14744	63	77	0	Bandar Mahkota Ch
 Persimpangan Saujana Impian	9437	43680	68	77	0	Persiaran Impian Perdana, Kajang, 43000	
 Pesuruhjaya Sumpah (Ram Yogan Sivam)	8470	61900	342	77	0	47-D (Tingkat 1), Jalan Sulaiman, Kajang, 43000	
 Pet Diy	31004	62930	273	77	0	No. 43 Jalan Kajang Perdana 3/2, 43000	
-Petron Hulu Langat	2719	3221	122	77	0	No 2 Jalan Hulu Langat, Cheras, 43200	+60376285115
+Petron Hulu Langat	2719	3221	122	0	0	No 2 Jalan Hulu Langat, Cheras, 43200	+60376285115
 Pilates Collective Mahkota Cheras	8265	15364	584	77	0	57 Lorong Temenggung 21/9, Cheras, 43200	
 Pinggir	8476	55077	28	77	1	75 Jalan Sungai Kantan, Kajang, 43000	+60102364857
 Pink Cake House	23028	44481	442	77	0	jalan prima saujana 2c, Kajang, 43000	
@@ -2389,7 +2389,7 @@ Geektronium Toys and Hobbies	9107	58194	356	76	1	1 Jalan 1, Kajang, 43000	+60163
 Gemilang Auto Parts by Am AutoHub	7856	58746	61	76	1	69225, Jalan Timur, Bandar Kajang, 43000	+60176457420
 Golden Life Wellness Centre	9107	58124	188	76	0	LOT-90-3A-2F,Bangunan Lot 90,2nd Floor,Jalan S10/4, Bandar Kajang, 43000	+60129930499
 Guardian Health and Beauty	9449	57544	181	76	0	Gaint Superstore Prima Saujana, 8 Jalan Prima Saujana 2/G, Kajang, 43000	+60387333857
-Hapkido & Taekwondo - KMA Academy	7953	18074	317	76	1	2 Jalan Temenggung 1/9, Cheras, 43200	+60122528802
+Hapkido & Taekwondo - KMA Academy	7953	18074	317	76	0	2 Jalan Temenggung 1/9, Cheras, 43200	+60122528802
 Hardworks Garage	660	45531	150	76	1	9, Jalan Mesra Niaga, Kajang, 43000	+60163745011
 Honda Show Room, Sungai Long	1314	30061	61	76	0	Jalan Sungai Long, Kajang	
 I-Gen Resources	10586	24518	440	76	1	No. 9, Jalan SL 1/12, Kajang, 43000	+60390198655
@@ -2413,7 +2413,7 @@ Pekan Kajang	9515	61861	64	76	0	Kajang
 Perpustakaan Pekan Semenyih	8163	60090	137	76	1	Jalan Besar, Semenyih, Selangor Darul Ehsan, Kajang, 43500	+60387231343
 Pet's Kingdom	12003	25298	273	76	1	No 8, Jalan SL 1/3, Kajang, 43200	+60126919996
 Professor Uniform	6667	52568	239	76	1	Tesco Hypermarket Saujana Impian, Lot 19, Ground Floor, Jalan Cheras, Kajang, 43000	+60387335586
-Proton Metro Point	9182	58784	61	76	1	Metro Point Mall, Kajang, 43000	+60163335699
+Proton Metro Point	9182	58784	61	76	0	Metro Point Mall, Kajang, 43000	+60163335699
 Pusat Tuisyen Faiza Jaya Bandar Kajang	12566	60053	56	76	1	29 Jalan Sentosa Villa 1/1, Kajang, 43000	+60192817880
 Restoran Al Shifan's	11389	43558	2	76	1	29, 1/5, Jalan Impian Murni, Kajang, 43000	+60166980075
 Restoran Fei Wong	8863	17553	2	76	1	1, Jalan Temenggung 11/9, Cheras, Bandar Mahkota, 43200	+60126134738
@@ -2448,7 +2448,7 @@ purelife organic	9039	65466	13	0	0	28 Jalan Kenari 3, Rasah, 70100	+60123836279
 Apexchange	8345	62300	355	75	1	Ground Floor, G43, Plaza Metro Kajang, Jalan Tun Abdul Aziz, 43300 Kajang, Selangor, 43000	+60387396522
 Back in Time Restaurant 老地方饭店	8021	15876	44	75	1	53G, Jalan Temenggung 19/9, Cheras, 43200	+60390119461
 Bandar Mahkota Cheras Seksyen 6	13744	15515	64	75	0	Kajang	
-Bisik Tepi & Co.	21014	49256	45	75	1	Lot A8, Bangi Streetmall, Jalan Gerbang Wawasan 1, Bandar Baru Bangi Seksyen 15, 43650 Bangi, Selangor	+60162346313
+Bisik Tepi & Co.	21014	49256	45	0	0	Lot A8, Bangi Streetmall, Jalan Gerbang Wawasan 1, Bandar Baru Bangi Seksyen 15, 43650 Bangi, Selangor	+60162346313
 Blue Zone Cafe	11536	25459	2	75	0	No 21-GF, Jalan SL 1/4, Kajang, 43000	
 Bumiautomotorsport	10370	44352	268	75	0	16 Jalan Impian Makmur 1/1, Kajang, 43000	
 Carle Motor Workshop Overhaul Engine Specialist	5148	31837	150	75	1	3, Jalan Rakan 12/1, Cheras, 43000	+60199837896
@@ -2476,8 +2476,8 @@ Mr K Cut and Play Salon	9420	61520	224	75	1	46, Jalan Raja Haroun, Kajang, 43000
 Mr. Gergaji Hardware	10097	41572	71	75	1	No.7, Jalan Impian Makmur 3/B, Kajang, 43000	+60162152075
 NEUC Registrar's Office 新纪元大学学院注册处	10501	64690	56	75	1	5 Jalan Bukit, Kajang, 43000	+6087406392
 Nagarajoo Seafood Enterprise	12595	62442	62	75	1	13 Jalan Jeloh 3, Kajang, 43000	+601116680185
-Nasi Timbel	9597	53694	44	75	1	Lot 17850 Jalan melati 2, Kampung Sungai Kantan, Kajang, 43000	+60193621003
-Nasi Timbel	17413	52936	44	75	1	Lot 17850 Jalan melati 2, Kampung Sungai Kantan, Kajang, 43000	+60193621003
+Nasi Timbel	9597	53694	44	75	0	Lot 17850 Jalan melati 2, Kampung Sungai Kantan, Kajang, 43000	+60193621003
+Nasi Timbel	17413	52936	44	0	0	Lot 17850 Jalan melati 2, Kampung Sungai Kantan, Kajang, 43000	+60193621003
 Oasis Kids Care Centre	9716	13402	106	75	1	114-116, Jalan Dayang 8/8, Cheras, 43200	+60165185669
 Parking Bawah Mrt Stadium Kajang	7338	58847	24	75	1	Parking Free Bawah MRT Stadium, Kajang, 43000	
 Pasar Mini 99 Speedmart	20838	44995	31	75	1	Kajang	
@@ -2485,7 +2485,7 @@ Pejabat Pengarah Penjara Negeri Selangor	23017	52572	133	75	1	Pejabat Pengarah P
 Perodua Suhana Kajang	16372	55283	61	75	1	jalan sungai sekamat kajang, 43000	
 Perpustakaan Mini	7754	14673	137	75	1	Cheras, 43200	+60390740273
 Petronas	20673	63145	41	75	1	Kajang	
-Proton Metro Point	12589	62388	61	75	1	Metro Point Mall, Kajang, 43000	+60163335699
+Proton Metro Point	12589	62388	61	0	0	Metro Point Mall, Kajang, 43000	+60163335699
 Proton e.Mas Cheras - Jenicca Wong	2969	16917	61	75	0	Lot 4523D, Batu 1/2 , Jln Cheras, Taman Sri Bahtera, Kuala Lumpur, 56100	+60124291398
 Pusat Jagaan Kanak-Kanak Sri Murni	5057	37344	98	75	1	Jalan 9, Cheras, 43000	+60192701712
 Pusat Tuisyen Aspirasi	11173	24540	433	75	1	22A-1, Jalan Sungai Long 1/11, Kajang, 43000	+60390109196
@@ -2560,7 +2560,7 @@ Rycca Painting Class	11457	25708	535	74	1	31-2, Jalan SL 1/4, Kajang, 43000	+601
 SW Destiny Sdn Bhd	7031	16260	45	74	1	20-2, Jln Temenggung 17/9, Cheras, 43200	+601126011413
 Seng Cars Spa & Tint	7913	25599	274	74	1	Unnamed Road, Cheras, 43200	+60178778839
 SungaiLong Seksyen 2	11053	24988	77	74	0	2 Jalan Sungai Long 1/11, Kajang, 43000	
-SungaiLong Seksyen 2	13272	26857	77	74	0	2 Jalan Sungai Long 1/11, Kajang, 43000	
+SungaiLong Seksyen 2	13272	26857	77	0	0	2 Jalan Sungai Long 1/11, Kajang, 43000	
 TTDI Grove 3/1A Ellenia	24672	57888	80	74	0	17, Jalan TTDI Grove 3/1A, Kajang, 43000	
 Tanah Perkuburan Islam Masjid Jamek Pekan Kajang	11053	55483	36	74	1	Kajang, 43000	
 Tapak Pasar Malam Taman Jenaris	19239	47779	27	74	0	Kajang	
@@ -2587,7 +2587,7 @@ Elewsmart	27841	58010	31	73	0	23 Jalan TTDI Grove 7/1, Kajang, 43000	+6038925703
 Emr 国际 Nlp 培训学院	12333	59415	554	73	1	Tutti Fruity Taman Sentosa Kajang, 35 Jalan Sentosa Villa 1/1, 43000	+60193452255
 Esbollywoodbeauty	19285	58500	224	73	1	49 Jalan 1, Kajang, 43000	+60189744897
 Farmasi Nextage	20929	44977	181	73	1	3, Jalan Puncak Saujana 1/1A, Kajang, 43000	+60382107399
-Ftr Wood Slab	11270	64787	86	73	1	3a Jalan 1, Kajang, 43000	+60123456406
+Ftr Wood Slab	11270	64787	86	0	0	3a Jalan 1, Kajang, 43000	+60123456406
 Gadget Boy at Sate Kajang Hj Samuri	6957	60477	6	73	0	bangunan dato nazir,lot 1 tingkat bawah,jalan kelab,43000 kajang selangor	+601123405692
 Gardeen Nursery Kajang	2782	52708	73	73	1	Lot 1305, Batu 13 3/4, Kajang, 43000	+601164949793
 Hyper Park By Monkeys Canopy	1519	28549	109	73	1	Persiaran Sungai Long Hill, Cheras, 43200	+60102512298
@@ -2617,7 +2617,7 @@ Serene Aesthetics	12105	62036	224	73	1	Lot F22A, Level 1, Metro Point Complex, J
 Stadium Nasional Bukit Jalil, Bukit Jalil	8840	62241	109	73	1	Kajang	
 Surau Attaqwa Taman Kajang Baru Sg Jelok	20252	57688	36	73	1	Jalan Kajang Baru 2	
 Taman Saujana Emas	17049	52077	64	73	0	No 12, Jalan Saujana Emas 1, Kajang, 43000	
-Tropicana Heights	5820	63015	77	73	1	Jalan Kajang 2, 43000	+601128030224
+Tropicana Heights	5820	63015	77	0	0	Jalan Kajang 2, 43000	+601128030224
 V Point Printing Sdn Bhd	8442	61511	222	73	1	24, Jalan Sulaiman, Kajang, 43000	+60169288282
 Vitality Plus Nutrition Club	8994	17674	730	73	1	39-1, Jalan Temenggung 3/9, Cheras, 43200	+601153645565
 Xiang Ding Dang Children's Day Care and Tutorship Center	20724	19601	433	73	1	Jalan SL 6/7, Kajang, 43000	+601111421419
@@ -2675,13 +2675,13 @@ NINE CAFE	9182	18087	648	72	1	22 Jalan Temenggung 1/9, Cheras, 43200	+6012612998
 Nasi Lemak Ummi	22425	57776	16	72	1	Jalan Sungai Jelok, Kajang, 43000	+60165967472
 Nesta Barber	8983	15590	110	72	1	52, Jalan Temenggung 13/9, Cheras, 43200	+60327096792
 Nytrex Global Sources	2372	18196	135	72	1	10-1, Jalan Mahkota Residence 3, Cheras, 43200	+60390111828
-Octagon Petroleum Institution	30913	60363	243	72	1	1b Jalan Prima Saujana 2/D, Kajang, 43000	+60387330951
+Octagon Petroleum Institution	30913	60363	243	0	0	1b Jalan Prima Saujana 2/D, Kajang, 43000	+60387330951
 Pajak Gadai Semua Utama	15678	62377	361	72	1	No 15, Jalan Bukit Mewah 10a, Kajang, 43000	+60147389969
 Pathlab Mahkota Cheras	8385	16165	389	72	1	66, Jalan Temenggung 17/9, Seksyen 9 Bandar Mahkota Cheras, Batu 9 Cheras, 43200	+60390740208
 Perwanis Unity Child Care Centre	10842	46877	278	72	0	A 5-0-1, Pangsapuri Makmur A, Saujana Impian, Kajang, 43000	+60123340443
 Poliklinik Zul & Rakan-rakan	8329	61165	159	72	0	10, Jalan Sulaiman, Kajang, 43000	+60387366775
 Prestige Hair Salon&florist Bloom	8209	14591	111	72	1	9G, GROUND FLOOR, Jalan Temenggung 29/9, Cheras, 43200	+60122919229
-Pusat Aksesori & Hawa Dingin Kereta C.S. Low	4961	62144	150	72	1	69 Jalan Sri Reko, Kajang, 43000	+60387375105
+Pusat Aksesori & Hawa Dingin Kereta C.S. Low	4961	62144	150	72	0	69 Jalan Sri Reko, Kajang, 43000	+60387375105
 Pusat Jagaan Taman Eden	12748	56413	314	72	0	Lot 2286, Jln 5, Kajang, 43000	+60125135278
 Pusat Tuisyen Minda Interaktif	10575	39728	287	72	1	20 Jalan Impian Makmur, Kajang, 43000	+60137451179
 Puteri Nasi Lemak	22510	48712	121	72	0	Jalan Prima Saujana, Kajang, 43000	
@@ -2698,7 +2698,7 @@ Surau Sg Sikamat	5893	37137	36	72	1	Kajang
 Taman Prima Saujana 1/3B	22488	48615	64	72	0	9 Jalan Prima Saujana 1/1A, Kajang, 43000	+60222
 Taman Puncak Saujana	22653	44506	64	72	0	149, Jalan Puncak Saujana 3/1E, Kajang, 43000	
 Taman Suria	6627	33844	64	72	0	13, Jalan Suria 6, Cheras, 43000	
-Teratak Nanding	22289	62112	127	72	1	4 Jalan 2, Cheras, 43200	+60143393846
+Teratak Nanding	22289	62112	127	0	0	4 Jalan 2, Cheras, 43200	+60143393846
 The Artspace	7713	16887	424	72	1	21, Jalan Temenggung 9/9, Cheras, 43200	+60127097128
 Totoo Music Dance & Art Centre	3760	5357	40	72	1	9 Jalan Hulu Langat Jaya 2/3, Cheras, 43200	+60122572220
 VW Motor Enterprise.	2224	65108	134	72	0	8 Jalan Sungai Chua, Kajang, 43000	+60176866182
@@ -2746,7 +2746,7 @@ Nasi Kerabu GOLOK PakDo	1882	63174	44	71	0	1 Jalan Sri Kota 1, Kajang, 43000	+60
 Nasi Lemak Lakemba	9141	59117	16	71	1	27 Jalan Metro Avenue 1, Kajang, 43000	+60126263347
 Nippon Paint Malaysia	7930	61666	135	71	1	14 Jalan Besar, Kajang, 43000	+60390212875
 OTM Land	27528	57676	301	71	1	No 1, 2, Jln TTDI Grove 7/1, Kajang, 43000	+60145056059
-Oldscarspray	39	64627	189	71	1	NO45 JLN 2/10 TAMAN KAJANG UTAMA, 43000	+60125205770
+Oldscarspray	39	64627	189	71	0	NO45 JLN 2/10 TAMAN KAJANG UTAMA, 43000	+60125205770
 Padang Bola Jenaris	19763	46428	277	71	0	5 Jalan Jenaris, Kajang, 43000	
 Paediatric Ward Kajang Hospital	11639	60721	275	71	0	Kajang	
 Pakopi1969 Cheras Mahkota	8886	16166	74	71	1	Jalan Temenggung 7/9, Bandar Mahkota Cheras, 43200	+601162528008
@@ -2798,8 +2798,8 @@ Dream Party Supply	7213	61599	205	70	1	No.787 Sungai Chua \n, Kajang, 43000	+601
 Elegantladies KL	3475	17707	188	70	1	1 Jalan Mahkota Residence 2, Cheras, 43200	+60390112670
 Fat Cat Pro Sound Studio	9119	16033	362	70	1	Seksyen 9, Jalan Temenggung 13/9, Cheras, 43200	+60102555433
 G&T Kajang	10006	61558	53	70	1	54 Jalan Raja Haroun, Kajang, 43000	+60387308992
-GS Steamboat	30811	62797	139	70	1	1 Jalan Kajang Perdana 1, 43000	+60194608353
-GS Steamboat	28979	60538	139	70	1	1 Jalan Kajang Perdana 1, 43000	+60194608353
+GS Steamboat	30811	62797	139	70	0	1 Jalan Kajang Perdana 1, 43000	+60194608353
+GS Steamboat	28979	60538	139	0	0	1 Jalan Kajang Perdana 1, 43000	+60194608353
 Guidance Musical Equipment & Learning Centre	8812	17509	266	70	1	1 Jalan Temenggung 11/9, Cheras, 43200	+60182097903
 HMA Engineering Sdn. Bhd.	19814	49122	233	70	1	19 Jalan Prima Saujana 2/F, Kajang, 43000	+60387349588
 HSL Metro Point Kajang	12345	62129	2	70	1	Lot S17 - S21, 2nd Floor, Metro Point Complex, Kajang, 43000	+60387366895
@@ -2837,7 +2837,7 @@ Taska Sinaran	17237	48957	40	70	1	1, Jalan Prima Saujana 4/10, Taman Prima Sauja
 Umobile Lotus’s Kajang	27926	61950	156	70	1	18 Jalan Kajang Perdana 7, 43000	+601111999308
 新记广东烧腊饭面专卖店	950	63107	11	70	1	Jalan Berjaya 10,Taman Berjaya,sungai chua,43000 Kajang,Selangor.	+60193029893
 Ain MJ Salon Muslimah Kajang	204	44780	224	69	0	15-2 Jalan Mesra Niaga , Taman Mesra bt 13, Kajang, 43000	+60182224897
-Atfal Imtiaz Child Care Centre	20798	44582	287	69	0	1 Jalan Puncak Saujana 2/1, Kajang, 43000	+60199567493
+Atfal Imtiaz Child Care Centre	20798	44582	287	0	0	1 Jalan Puncak Saujana 2/1, Kajang, 43000	+60199567493
 Buaian Berendoi Aqiqah Pelamin Cukur Jambul Pakej Akikah Stazurin 2023/2024	16474	57828	72	69	0	3a Jalan Saga Emas, Kajang, 43000	+60176704262
 CS Deepsea Seafood Grocery	16685	17315	62	0	0	Hotel The Trillium, 3 Jalan Tasik Utama 4, Petaling, 57000	+601140085322
 Daily Nail.	8254	14591	214	69	0	5, Jalan Temenggung 29/9, Cheras, 43200	+60146386726
@@ -2895,8 +2895,8 @@ Fresh Leader	28080	58282	360	68	0	31 Jalan TTDI Grove 7/1, Kajang, 43000	+601622
 Infinite Beauty Aesthetic	8265	16112	23	68	0	62-G, Jln Temenggung 17/9, Cheras, 43200	+60164333138
 Johan Speaking Academy Kajang	9273	58511	287	68	0	Jalan Metro Avenue 1, Kajang, 43000	+60166216161
 KAOG Powerhouse	9505	58360	90	68	0	Jalan Metro Avenue, Kajang, 43000	+60387361890
-Kenny Rogers Roasters @ AEON Cheras Selatan	20849	15083	152	68	0	Lot G-35, Ground Floor AEON Cheras Selatan Shopping Centre, Lebuh Tun Hussein Onn, 43200	+60390742282
-Kenny Rogers Roasters @ AEON Cheras Selatan	20673	18134	152	68	0	Lot G-35, Ground Floor AEON Cheras Selatan Shopping Centre, Lebuh Tun Hussein Onn, 43200	+60390742282
+Kenny Rogers Roasters @ AEON Cheras Selatan	20849	15083	152	0	0	Lot G-35, Ground Floor AEON Cheras Selatan Shopping Centre, Lebuh Tun Hussein Onn, 43200	+60390742282
+Kenny Rogers Roasters @ AEON Cheras Selatan	20673	18134	152	0	0	Lot G-35, Ground Floor AEON Cheras Selatan Shopping Centre, Lebuh Tun Hussein Onn, 43200	+60390742282
 Kim Foong Hardware and Timber Trading	12105	11400	441	68	0	No.5, Jalan Dayang 58/8, Cheras, 43200	+60162277823
 Klinik Dr. Lo	978	63123	616	68	0	11, Jalan Saga, Jalan Sungai Chua, Kajang, 43000	+60182213623
 Little Tots Excel	11099	47524	287	68	0	No. 22, Jalan Impian Makmur 3/A, Saujana Impian, Kajang, 43000	+60387407108
@@ -2920,7 +2920,7 @@ WI ME Hair Salon	8829	14260	224	68	0	Unnamed Road, Cheras, 43200	+60390110384
 Warung Hayla	22237	57609	44	68	0	2 Jalan Indah 5, Kajang, 43000	+60134225406
 Xcel Solutions Sdn Bhd	21020	50059	45	68	0	1a Jalan Prima Saujana 2/F, Kajang, 43000	
 Zhulian Kajang Agensi	20513	49644	96	68	0	12a Jalan Prima Saujana 2/B, Kajang, 43000	+60387379878
-何金梅跌打骨科中药护理 - Ho Kim Moy Chinese Herb - Cheras	5632	17022	284	68	0	Jalan permaisuri 6/6, Cheras, 43200	+60189661595
+何金梅跌打骨科中药护理 - Ho Kim Moy Chinese Herb - Cheras	5632	17022	284	0	0	Jalan permaisuri 6/6, Cheras, 43200	+60189661595
 呀吃萬基跌打	6945	15808	281	68	0	Seksyen 9, No.6-G, Jalan Temenggung 19/9, Cheras, 43200	+60193045511
 天天吃饭馆	8743	17002	2	68	0	23 Jalan Temenggung 11/9, Cheras, 43200	+60176296063
 广式烟火 Sg. Long Kajang	17271	14049	2	68	0	16 Jalan SL 17/12, Kajang, 43000	+60163222951
@@ -2928,7 +2928,7 @@ Zhulian Kajang Agensi	20513	49644	96	68	0	12a Jalan Prima Saujana 2/B, Kajang, 4
 99 Speedmart Taman Bukit Mewah	15940	62509	31	67	0	No: 31 & 33, Jalan Bukit Mewah 10a, Kajang, 43000	+60333626863
 Bekamkini Healing Centre	11764	35052	188	67	0	672-E4, Jalan Kasih 3, Cheras, 43000	+60193909495
 Bond Satay	21105	55064	74	67	0	Jalan TSJ 18 Taman Sri Jelok, Kajang, 43000	+60192165629
-Bond Satay	27084	60950	74	67	0	Jalan TSJ 18 Taman Sri Jelok, Kajang, 43000	+60192165629
+Bond Satay	27084	60950	74	0	0	Jalan TSJ 18 Taman Sri Jelok, Kajang, 43000	+60192165629
 Buffet Ramadhan Budget Kajang	8533	62624	429	67	0	PLAZA METRO KAJANG, 43000	+60165098532
 Bunga Inai cosmetic studio	10205	53319	73	67	0	3 Jalan Bunga Kantan 1, Kajang, 43000	+60179045530
 DHL Express Malaysia	6513	56581	244	67	0	1 Jalan Cheras, Kajang, 43000	+60382112755
@@ -2985,15 +2985,15 @@ FIT3 Mancave	20104	47470	98	66	0	13, Jalan Jenaris 2b, Kajang, 43000	+6010343229
 Farmasi Damai Kajang	17191	63570	188	66	0	31 Jalan Bukit Mewah 13, Kajang, 43000	+60172888111
 GT Mahkota Cheras	8596	15813	144	66	0	49-G, Jalan Temenggung 11/9, Cheras, 43200	+60390111395
 Guardian Malaysia	9449	57544	135	66	0	GIANT SUPERSTORE PRIMA SAUJANA, S02 PUSAT BANDAR BARU, KAJANG PRIMA SAUJANA, 43000	+60387333857
-HALO Car Paint by LENC Paints	4687	27591	6	66	0	No 33,Jalan BA/3, Kawasan Perusahaan Bukit Angkat, Kajang, 43000	+60387350138
+HALO Car Paint by LENC Paints	4687	27591	6	0	0	No 33,Jalan BA/3, Kawasan Perusahaan Bukit Angkat, Kajang, 43000	+60387350138
 Hibiscus Urban Villa	9563	29588	80	66	0	11, Jalan Bukit Suria 4, Kajang, 43000	+60122027770
 Infinity Malaysia	9381	13398	280	66	0	G-03,Suria Court,Jalan Laksamana, Cheras, 43200	+60175555708
-JWIDE	6405	60657	189	66	0	1 Jalan SC 1, Kajang, 43000	+60162136066
+JWIDE	6405	60657	189	0	0	1 Jalan SC 1, Kajang, 43000	+60162136066
 Juzcare Pharmacy Prima Saujana	21049	49709	181	66	0	No. D-G-20, Jalan Prima Saujana 2/A, Kajang, 43000	+60387385353
 Klinik Pakar O and G Dr. Haizal KPMC	7998	59078	34	66	0	No 36 A-C, Jalan Dato Seri P.Alagendra 2, Kajang, 43000	+60387398981
 Ktmotorsport	18637	63958	423	66	0	11g Jalan Nilam 1, Kajang, 43000	+60195295150
 Live Market - 福州妹	17	2856	241	66	0	LIVE MARKET No.82 Jalan Masjaya 1 , Kawasan Perusahaan Mas Jaya, Cheras	+60172887876
-Maahad Rimaj	19330	58582	287	66	0	7a Jalan 7, Kajang, 43000	+60389125507
+Maahad Rimaj	19330	58582	287	0	0	7a Jalan 7, Kajang, 43000	+60389125507
 Manjaku Kajang	9119	62000	386	66	0	8, Jln Tun Abdul Aziz, Kajang, 43000	+60127916893
 Medixcell Sdn Bhd	13187	26232	188	66	0	5th Floor, Putra Specialist Hospital, Persiaran Sungai Long 1, Bandar Sungai Long, Kajang, 43000	+60143633200
 OK Coffee Shop	19808	15307	10	66	0	48 Jalan Sungai Long 11/9, Kajang, 43000	+60175864228
@@ -3056,7 +3056,7 @@ Sarang-Gil	28791	46531	177	65	0	121 Jalan Mutiara 6, Kajang, 43000	+60189185795
 Sha Lavender Floral	18540	61240	73	65	0	31 Jalan 1, Kajang, 43000	+60166596895
 Sri siva jada muniswarar alayam kajang	7623	62658	264	65	0	No 79, lorong sungai pekan, Kajang, 43000	+60109091251
 Sunlight Auto Service Sdn Bhd	2053	18080	150	65	0	1 Jalan SP 6/1, Cheras, 43200	+60390801122
-Super Seven	28791	61101	6	65	0	9 Jalan Melur 2, Kajang, 43000	+601111226363
+Super Seven	28791	61101	6	0	0	9 Jalan Melur 2, Kajang, 43000	+601111226363
 Surau Ibnu Sina Hospital Kajang	12008	60588	36	65	0	Kajang	
 Taska Al Hannah Taman Rakan	21008	54722	106	65	0	14 Jalan Berlian 14, Kajang, 43000	+60192166198
 The CLI Music Studio	20866	16760	266	65	0	15 Jalan SL 11/1, Kajang, 43000	+60148826115
@@ -3064,7 +3064,7 @@ Top Form Auto Service	9659	17356	150	65	0	8g, Jalan Temenggung 15/9, Cheras, 432
 Tub Tub Pet Hotel & Grocer	12043	14835	273	65	0	7, Jln Dayang 1/8, Cheras, 43200	+60125371026
 WH Hardware	7145	16610	71	65	0	6 Jalan Temenggung 7/9, Cheras, 43200	+60162833388
 Warung Azmi	7850	59564	108	65	0	22 Jalan Cheras, Kajang, 43000	+60183633058
-Warung Azmi	25099	39191	108	65	0	22 Jalan Cheras, Kajang, 43000	+60183633058
+Warung Azmi	25099	39191	108	0	0	22 Jalan Cheras, Kajang, 43000	+60183633058
 Yeezs Nail Studio	6889	16319	214	65	0	16, Jalan Temenggung 25/9, Cheras, 43200	+60166655794
 朝陵集團 Cl Group	4249	26426	483	65	0	19 Jalan Seri Sungai Long 12, Kajang, 43000	+60390118864
 7speed Service Centre	30628	60644	150	64	0	22, Jln Kajang Perdana 2/3, 43000	+60183838091
@@ -3143,19 +3143,19 @@ BDS Warisan Sdn. Bhd.	29434	61445	438	63	0	59 Jalan Kajang Perdana 3A, 43000	+60
 Bahagian Hasil, Majlis Perbandaran Kajang	12680	58883	331	63	0	Menara MPKJ, Kajang	
 Boss Rocket	7947	44680	130	63	0	2a Jalan Impian Makmur 2/1, Kajang, 43000	+60127730761
 Cen-D Herbs Store	29468	58413	225	63	0	1 Jalan TTDI Groove 1/2, Kajang, 43000	
-Cen-D Herbs Store	26077	58112	225	63	0	1 Jalan TTDI Groove 1/2, Kajang, 43000	
+Cen-D Herbs Store	26077	58112	225	0	0	1 Jalan TTDI Groove 1/2, Kajang, 43000	
 Chong Zheng Chinese Physician and Acupunture	7577	11100	281	63	0	G11 Suria Court, Cheras	+60133505083
 Color Clef Music Centre	15456	62273	266	63	0	3A, Jalan Bukit Mewah 10A, Taman Bukit Mewah, 43000 Kajang, Selangor, Jalan Semenyih	+601123294138
 Continental Tyre Malaysia	7901	25722	87	63	0	11 Jalan Cheras, Kajang, 43000	+60390104888
 D&J Trading Enterprise	7486	17197	222	63	0	36 36, Jalan Temenggung 7/9, Cheras, 43200	+60129880301
-De'garage cafe	29468	58413	28	63	0	1 Jalan TTDI Groove 1/2, Kajang, 43000	+601128482648
+De'garage cafe	29468	58413	28	0	0	1 Jalan TTDI Groove 1/2, Kajang, 43000	+601128482648
 DeCuve	7839	17260	224	63	0	35 Jalan Temenggung 9/9, Cheras, 43200	+60187666612
 Emas Sri Pinang	12270	62243	228	63	0	Metropoint Complex, No. G-05, Jalan Jelok 8, Kajang, 43000	+60387365076
 Enjoy English Learning Studio	2633	17730	287	63	0	15-2, Jalan Mahkota Residence 1, Cheras, 43200	+601110728148
 Feelingirlshop.	8482	16164	49	63	0	70 Jalan Temenggung 17/9, Cheras, 43200	+60163667715
 Fitnessium	30623	61006	49	63	0	No. 16-1, Jalan Kajang Perdana 2/2, Kajang Perdana, 43000	+60387412391
 Hair World Hair Salon	10109	62155	110	63	0	No. 35, Jalan Tun Abdul Aziz, Kajang, 43000	+60387407381
-Hing Yun Elektrik Power Steering Rack & Motor Repair	9676	21420	150	63	0	47g Jalan SL 11/7, Kajang, 43000	+60164974698
+Hing Yun Elektrik Power Steering Rack & Motor Repair	9676	21420	150	0	0	47g Jalan SL 11/7, Kajang, 43000	+60164974698
 Hk Supports (M) Sdn Bhd	2719	18111	45	63	0	NO14G & NO14F, Jalan Mahkota Residence 3, Cheras, 43200	+60192812460
 Hu Dea Hair & Beauty	8049	17503	111	63	0	No. 45, Ground Floor, Jalan Temenggung 9/9, Cheras, 43200	+60390115350
 JF Auto Spa	20309	64879	404	63	0	25,Jalan Zamrud 1, Batu 16, Jalan Semenyih, Kajang, 43000	+60126822342
@@ -3188,7 +3188,7 @@ Wong Fei Hong Baptist Temple	500	62992	257	63	0	Sg.Chua, Kajang, 46000
 Yoga Within	20929	51179	411	63	0	35-36, 2nd Floor, Jalan Prima Saujana 1/1A, Kajang, 43000	+60122279987
 ZAME Collections	20621	48976	434	63	0	21a Jalan Jelok 6, Kajang, 43000	+601135401946
 团圆鱼生 Reunion YeeSang	19911	12592	44	63	0	16 Jalan SL 1/2, Kajang, 43000	+60127062916
-团圆鱼生 Reunion YeeSang	12231	25750	44	63	0	16 Jalan SL 1/2, Kajang, 43000	+60127062916
+团圆鱼生 Reunion YeeSang	12231	25750	44	0	0	16 Jalan SL 1/2, Kajang, 43000	+60127062916
 好学乐	3185	17611	84	63	0	51-3 Jalan Residence 1, Bandar Mahkota Cheras, 43200	+60102617328
 锦记中国传统瓦煲香鸡饭	54635	14325	152	0	0	Jalan Bunga Tanjung 7, Taman Muda, Ampang, 56100 Kuala Lumpur.	+601135183889
 Alisan Master Men Shop	9182	62283	323	62	0	T168, Third Floor, Plaza Metro Kajang, Jln Tun Abdul Aziz, 43000	+601112279267
@@ -3309,7 +3309,7 @@ Tempahan, Alteration, Pukal.	15900	56447	337	61	0	43 Jalan Kajang Mulia 3, 43000
 Tham Motor Trading	8766	58089	61	61	0	Lot 3, Jalan Timur, Kajang, 43000	+60387369879
 Y&S cafe	11320	45641	28	61	0	2.9187510, 101.6837450, Kajang, 62675	+60192121055
 YSK Freshmart	11742	26641	13	61	0	62, Jalan SL 1/3, Kajang, 43000	+60390767242
-Yayasan Koreksional Malaysia	24377	54983	98	61	0	Kompleks Penjara Kajang, Bukit Wira, 43000	+60387328000
+Yayasan Koreksional Malaysia	24377	54983	98	0	0	Kompleks Penjara Kajang, Bukit Wira, 43000	+60387328000
 专业采耳 Professional ear cleaning	7816	17083	6	61	0	31 Jalan Temenggung 9/9, Cheras, 43200	+60167888366
 啖啖肉Dd Meat - 和牛专卖店	9642	17953	538	61	0	62a Jalan Temenggung 1/9, Cheras, 43200	+60162608882
 菜根香素食馆	7702	16158	184	61	0	16 Jalan Saleng, Cheras, 43200	+6075985805
@@ -3329,7 +3329,7 @@ Capy Nail Studio	9642	17491	214	60	0	Jalan Temenggung 3/9, Cheras, 43200	+601020
 Car Leather & Interior Beauty Service Carzac	2741	17632	8	60	0	Lot 11536, Persiaran Ehsan 1 Taman Impian Ehsan, Balakong Seri Kembangan, Cheras, 43200	+60182768589
 Cendol Azroy	375	41826	2	60	0	19 Jalan Delima 15, Kajang, 43000	+60196931978
 Coway Cheras	7361	12481	359	60	0	23 Jalan Inang 3/9, Cheras, 43200	+60189578104
-Damai Physio and Rehab Centre	13169	64473	188	60	0	31a Jalan Bukit Mewah 1, Kajang, 43000	+60387393551
+Damai Physio and Rehab Centre	13169	64473	188	0	0	31a Jalan Bukit Mewah 1, Kajang, 43000	+60387393551
 Early Childhood Education, NEUC	13527	64750	56	60	0	10 Jalan Bukit Indah, Kajang, 43000	+60387392770
 El Husna salon terapi muslimah	19018	43790	224	60	0	Puncak SAUJANA 1/1A, Kajang, 43000	+60127375780
 Excel Filter Sdn Bhd	20024	47352	45	60	0	13 Jalan 9, Kajang, 43000	+60162212803
@@ -3381,13 +3381,13 @@ ZSM Mabrur Travel & Tours	24245	57640	8	60	0	No. 2A-2, Kajang, 43000	+6038751748
 Zuki Catering	31249	62734	412	60	0	1 Jalan Kajang Perdana 3/1, 43000	+60192666559
 myKiwi Daycare & Tuition	17174	57311	278	60	0	2, Jalan Saga Emas 5, Kajang, 43000	+60179326978
 元和醫齋	19507	58044	6	60	0	76 Jalan 2, Kajang, 43000	+60163289203
-凌記魚丸粉 Leng Noodle House	7600	16200	74	60	0	79 Lorong CP 3/24, Cheras, 43200	+60103383188
+凌記魚丸粉 Leng Noodle House	7600	16200	74	0	0	79 Lorong CP 3/24, Cheras, 43200	+60103383188
 炉鼎记皇冠城店	9745	16669	11	60	0	32 Jalan Temenggung 15/9, Cheras, 43200	+60166738873
 阿嬷 Recipe	8379	15825	11	60	0	69 Jalan Temenggung 19/9, Cheras, 43200	+60390117081
 88 Cafe and Restaurant	2645	17782	44	59	0	1, Jalan Mahkota Residence 3, Cheras, 43200	+60176975604
 A Nail Space	8646	15516	214	59	0	59-1, Jalan Temenggung 11/9, Cheras, 43200	+601128516742
 Ads On Marketing Sdn Bhd	8191	15057	320	59	0	19-2 & 21-2, Jalan Temenggung 23/9, Cheras, 43200	+60183289499
-Agensi Bandar Teknologi	9369	59433	270	59	0	No 1-6 Jalan 1/2 Hillpark Residence , Bandar Teknologi, Semenyih, 43500	+60122782789
+Agensi Bandar Teknologi	9369	59433	270	0	0	No 1-6 Jalan 1/2 Hillpark Residence , Bandar Teknologi, Semenyih, 43500	+60122782789
 Angel's Of Beauty	7549	15931	224	59	0	33 Jalan Temenggung 19/9, Cheras, 43200	+60126768703
 Artistic World Studio	8994	14160	46	59	0	No15-1, Jalan Temenggung 27/9, Cheras, 43200	+601139798915
 CY Oldest Designs Hardware - Kajang	6712	54416	71	59	0	38, Jalan 1/20, Taman Kajang Utama, 43000	+60387378491
@@ -3400,7 +3400,7 @@ Delourva Malaysia	14489	16767	360	59	0	Jalan Permaisuri 1/6, Cheras, 43200	+6018
 Deluxe Kitchen Holdings - M Sdn Bhd	32324	63845	419	59	0	20 Jalan Kajang Perdana 3, 43000	+60387332408
 EA Commercial Sdn Bhd / Edaran Auto Enterprise-Mavis	13442	16535	150	59	0	5 Jalan Taman Suntex, Cheras, 43200	+60102256694
 Eco Organic Choice	10768	24306	184	59	0	No 22, Jalan SL 1/12, Bandar Sungai Long, 43200, Kajang, Selangor, 43000	+60390104303
-FyProsound	20821	57843	129	59	0	jalan 1/9 taman kajang utama\n	+60126869438
+FyProsound	20821	57843	129	0	0	jalan 1/9 taman kajang utama\n	+60126869438
 GATE G KTV	8163	17658	249	59	0	9 Jalan 8, Cheras (Kuala Lumpur), 56000	+60391081181
 GMW Learning Labs	26851	58729	482	59	0	Jalan TTDI Grove 1/2, Kajang, 43000	+60126149279
 Garsa Kitchen Bangi	4693	60628	170	59	0	Bangi Square , Jalan reko, Kajang, 43000	+60195146141
@@ -3447,7 +3447,7 @@ Artsense Studio - Sungai Long	10768	24635	287	58	0	8, Jalan SL 1/12, Kajang, 430
 Autopit Agency	16429	61440	270	58	0	8 Jalan Pusat Perniagaan 2, Kajang, 43000	+601157716788
 BOM Productions	7708	16790	362	58	0	19-2, Jalan Temenggung 9/9, Cheras, 43200	+60182344808
 Berliner By Mce	20627	15169	126	58	0	18 Jalan SL 11/9, Kajang, 43000	+60108998589
-Bundle Selek-Kajang	27181	58475	239	58	0	No 66-1 TTDI GROVE KAJANG SEBELAH DOMINOS PIZZA, 43000	+60122858927
+Bundle Selek-Kajang	27181	58475	239	0	0	No 66-1 TTDI GROVE KAJANG SEBELAH DOMINOS PIZZA, 43000	+60122858927
 CSD Solutions	20656	49723	72	58	0	D-22A, 1A, Jalan Prima Saujana 2/B, Kajang, 43000	+60147241204
 Domino's Sungai Chua	6411	60660	47	58	0	22 Jalan Pasir Emas 2, Kajang, 43000	+601300888333
 E&E Garage	8260	44356	150	58	0	17, Jalan Impian Murni 2/5, Kajang, 43000	+601126127085
@@ -3492,7 +3492,7 @@ pasar mlm desa jenaris	24399	47618	245	0	0	Kajang
 兄弟辣汤	8533	15776	2	58	0	70 Jalan Temenggung 19/9, Cheras, 43200	+60173451614
 富景美食 Fu Jin Restoran	12265	26275	2	0	0	Jalan 10,Kampumg Baru,Semenyih, Kajang, 43500	+60182035688
 铭慧教育补习学院 Pusat Tuisyen Wawasan Jasa	8795	14288	40	58	0	9 Jalan Temenggung 6/7, Cheras, 43200	+60183890899
-铭慧教育补习学院 Pusat Tuisyen Wawasan Jasa	8174	18753	40	58	0	9 Jalan Temenggung 6/7, Cheras, 43200	+60183890899
+铭慧教育补习学院 Pusat Tuisyen Wawasan Jasa	8174	18753	40	0	0	9 Jalan Temenggung 6/7, Cheras, 43200	+60183890899
 AA Custom Designs & Artworks	31607	60866	225	57	0	55, Jalan Kajang Perdana 2/5, 43000	+601127756765
 AK Furniture Industries	19683	47905	86	57	0	9 Jalan Jenaris 2A,Taman Perindustrian Sri Jenaris, Kajang, 43000	+60123184103
 Alstonia Residence - SHR	1746	29790	243	57	0	Alstonia Residence @ Bandar Sungai Long, Jalan Sungai Long, Bandar Sungai Long, 43200 Cheras 9 Miles, Selangor, Kajang	+60168882593
@@ -3578,7 +3578,7 @@ Darul Tawakkal	26026	11857	281	56	0	Jalan DB 6/3, Hulu Langat, 43100	+6019960018
 Eat Play Dream	7116	16534	730	56	0	10-1, 10-1, Jalan Temenggung 7/9, Cheras, 43200	+60175112225
 Eco Gadget Store	15866	15012	144	56	0	NO. 67-1, JALAN SETIA UTAMA AT U13/AT, SETIA ALAM SEKSYEN U13, Kajang	+60189185678
 Ee Holistics	7429	61446	525	56	0	7, Jalan Tengah, Kajang, 43000	+60109331981
-El Faruefi Hq	29628	61143	310	56	0	19 Jalan KP 1/1, Kajang, 43000	+601111380840
+El Faruefi Hq	29628	61143	310	0	0	19 Jalan KP 1/1, Kajang, 43000	+601111380840
 Figureline Beauty Shop	11235	25083	224	56	0	3-1, Jalan 1/10, Kajang, 43000	+60382104174
 Fitness Kingdom	20900	50602	49	56	0	Jalan Prima Saujana 2/1, Kajang, 43000	+60197883757
 GS2 Hair Care	9301	17262	111	56	0	7, Jalan Temenggung 13/9, Cheras, 43200	+601111767877
@@ -3629,7 +3629,7 @@ YY Home Bakery and Foods	5518	31910	68	56	0	38, Jalan Rakan 12, Cheras, 43200	+6
 Yogurt King Mahkota Cheras	8988	17665	659	56	0	41 Jalan Temenggung 3/9, Cheras, 43200	+60123818798
 مدرسة اويآ الليبية بماليزيا	5085	61201	50	56	0	Winnie plaza Jalan Sungai Chua, Taman Seri Kota, Kajang, 43000	+60387398633
 拉曼大學雙溪龍校區華文學會 UTAR Sg Long Chinese Language Society CLS	5939	27460	56	56	0	9 Jalan SL 9, Kajang, 43000	
-拉曼大學雙溪龍校區華文學會 UTAR Sg Long Chinese Language Society CLS	12856	25478	56	56	0	9 Jalan SL 9, Kajang, 43000	
+拉曼大學雙溪龍校區華文學會 UTAR Sg Long Chinese Language Society CLS	12856	25478	56	0	0	9 Jalan SL 9, Kajang, 43000	
 李清海鐵打醫館 LEE CHENG HAI Tuina Theraphy	11246	61931	6	56	0	58 Jalan 1, Kajang, 43000	+60123713534
 满馨月子中心 NS Confinement Care Centre	9648	13137	511	56	0	115 Jalan Dayang 22/8, Cheras, 43200	
 野菜屋 Yasaiya Mini Market	7628	16664	13	56	0	13 Jalan Temenggung 9/9, Cheras, 43200	+60166634217
@@ -3796,13 +3796,13 @@ tp autoworld	15712	62389	61	54	0	Jalan Bukit Mewah 10a, Kajang, 43000	+601268535
 人文艺术空间 HumanArt	7509	15724	45	0	0	L19-22, Mutiara Central Cheras, Jalan Desa Aman 1, Cheras Business Center, 56100	+60143437296
 Acme Education (Mahkota Branch)	9062	18085	287	53	0	Mahkota Cheras, Jalan Temenggung 1/9, 43200	+60126502400
 Aerodyint	46068	59391	189	0	0	11 Jalan Balakong Jaya 2, Seri Kembangan, 43300	+60102972278
-Apple Miraj	6274	52417	53	53	0	Plaza Metro Kajang, 4 Jalan Gereja, 43000	+601133830662
+Apple Miraj	6274	52417	53	0	0	Plaza Metro Kajang, 4 Jalan Gereja, 43000	+601133830662
 Ar-Rahnu X'Change TTDI Grove	23739	56491	45	53	0	Jalan TTDI Grove 6/1B, Kajang, 43000	+60387414664
 Bandar baru bangi	10581	49315	64	0	0	sungai kantan, Kajang	+601129337886
 Bebe Royale Shoppe	3931	16812	135	53	0	2 Jalan Panglima, Cheras, 43200	+60390110009
 Body Equipment	8681	62225	239	53	0	F80,1st Floor, Jln Tun Abdul Aziz, Kajang, 43000	+60126350323
 Broccoli Florist Shop	9693	17112	73	53	0	20-G, Jalan Temenggung 15/9, Cheras, 43200	+601113250276
-CCPitStop 西北站	4459	26370	44	53	0	9 Dataran Perniagaan Cheras, Selangor, 43200	+60189448987
+CCPitStop 西北站	4459	26370	44	0	0	9 Dataran Perniagaan Cheras, Selangor, 43200	+60189448987
 Cosway Metro Point Kajang	12532	62209	188	53	0	8 Jalan Metro Avenue, Kajang, 43000	+60387374108
 Diela keropok lekor	21322	43633	13	53	0	4 Jalan TKP 1, Kajang, 43000	+60129874081
 Durian 666	7151	16939	116	53	0	30-1, Jalan Temenggung 7/9, Cheras, 43200	+60169873077
@@ -3833,9 +3833,9 @@ MOC Styling HOUSE	8851	14319	6	53	0	1b Jalan Temenggung 21/9, Cheras, 43200	+601
 Mahabbah Travel and Tours Sdn. Bhd.	6497	61449	8	53	0	7 Jalan Raja Muda Abdul Aziz, Bandar Kuala Lumpur, 50300	+60166222774
 Mahkota New Club	9431	15634	5	53	0	LOT 1F-01A, 1ST FLOOR, MAHKOTA SENTRAL, Jalan Temenggung 21/9, Cheras, 43200	+60147881211
 Mama's Kitchen	159	34404	2	53	0	2 Jalan Cuepacs 5, Cheras, 43200	+60196659391
-Max and zach's Western Food Corner Kajang	21196	49211	13	53	0	2 Jalan Seksyen 1/4, Kajang, 43000	+60172893126
+Max and zach's Western Food Corner Kajang	21196	49211	13	0	0	2 Jalan Seksyen 1/4, Kajang, 43000	+60172893126
 MeeT	11787	63058	135	53	0	MeeT (Juda Universe Sdn Bhd), 3A-20, MKH Boulevard, Jalan Changkat, Bandar Kajang, 43000	+60198288837
-Mercado's Seafood	9107	21636	135	53	0	3 Jalan Kidamai 2/1, Kajang, 43000	+60173643936
+Mercado's Seafood	9107	21636	135	0	0	3 Jalan Kidamai 2/1, Kajang, 43000	+60173643936
 Mesin Oxygen Dr Arras - Arrakasta Mo	21714	51996	188	53	0	58 Jalan Prima Saujana 1/1A, Kajang, 43000	+60133747243
 Namplawan Piau HQ	26112	60899	229	53	0	Jalan 4/9q, Kajang, 43650	+60102427311
 NilamTuri House of Wedding	10501	57253	6	53	0	@ Memorica Bridal ... Seksyen 7, Bandar Baru Bangi, Kajang, 43000	
@@ -3932,7 +3932,7 @@ Xueda Tuition Daycare@Kajang Branch-YUHUA	9267	58549	287	52	0	Jalan Metro Avenue
 8 Days Hair Studio	11076	26315	110	51	0	13G, Jalan SL 1/4, Bandar Sungai Long, Kajang, 43000	+60392746808
 Blue Ecocare Car Saloon	22510	59905	404	51	0	5, Jalan Sentosa 2, Taman Sentosa, Kajang, 43000	+601135503293
 Casemix Solutions	11212	63085	438	51	0	Lot 1-15, MKH Boulevard, Jalan Changkat, Kajang, 43000	+60387350074
-Chung Chen Sun Art Sdn Bhd 锺正山艺术中心 -1314169-D	5148	30850	6	51	0	13 Jalan Rakan 12, Cheras, 43200	+17135155768
+Chung Chen Sun Art Sdn Bhd 锺正山艺术中心 -1314169-D	5148	30850	6	0	0	13 Jalan Rakan 12, Cheras, 43200	+17135155768
 Dermique Cheras - Love Beauty Dermal Physiological	8180	14655	224	51	0	1 Jalan Temenggung 21/9, Cheras, 43200	+60163311772
 Ecobuild Hardware	8533	15210	71	51	0	11 Jalan Temenggung 21/9, Cheras, 43200	+60390743511
 Excel Learning Space	20838	49632	287	51	0	A-23, 1A, Jalan Prima Saujana 2/A, Kajang, 43000	+60102101343
@@ -3963,7 +3963,7 @@ The Chef Western Food	1234	3431	125	51	0	D'pallet Place,  Jalan Hulu Langat, Che
 Video2U Productions	27358	57661	424	51	0	Jln TTDI Grove 7/1, Kajang, 43000	+60126718424
 Wafa Jaya Sdn Bhd	21305	15157	301	51	0	No. 2, 1D, Jalan SL 11/7, Kajang, 43000	+60390192497
 Widya Shoppe	9898	61575	619	51	0	53, Jalan Raja Haroun, Kajang, 43000	+60106628521
-i-Inter Kidz E-Learning Centre	9563	58634	63	51	0	2 Jalan Metro Avenue 2, Kajang, 43000	+60387406296
+i-Inter Kidz E-Learning Centre	9563	58634	63	0	0	2 Jalan Metro Avenue 2, Kajang, 43000	+60387406296
 Alai Balai Jenaris	20491	45814	2	50	0	Jalan Jenaris 5, Kajang, 43000	+60195000468
 Ayza's Kari Kepala Ikan	9608	59088	2	50	0	30, Jalan Metro Avenue 2, Kajang, 43000	+60387417929
 Be Lash	6007	62918	224	50	0	22, Jln 2 Taman Desa Bunga Raya, Kajang, 43000	+60178399850
@@ -4003,7 +4003,7 @@ Romantika Kajang	12691	62011	187	50	0	S03-s07, Second Floor, Metro Point Complex
 Sanus Wellness.Tech	11946	45269	71	50	0	8, Jalan Impian Perdana 1, Kajang, 43000	+60195389822
 Sekolah Menengah Kebangsaan Victoria, Kuala Lumpur	16486	45639	261	0	0	Kajang	
 Si Fu Zai TCM and Acupuncture	1308	63210	391	50	0	Jalan Saga, Kajang, 43000	+60387400528
-Tomyam Abadi	4471	54427	3	50	0	6743, Jalan Cheras, Kajang, 43000	+60182809848
+Tomyam Abadi	4471	54427	3	0	0	6743, Jalan Cheras, Kajang, 43000	+60182809848
 U Happy Clothes Laundry And Dry Cleaning	8988	15967	283	50	0	42A Jalan Temenggung 19/9, Cheras, 43200	+60122140173
 USDM Racing	27750	57847	87	50	0	15, Jln TTDI Grove 7/1, Kajang, 43000	+60196577890
 WJ Glass and Aluminium Trading	30424	60957	227	50	0	13, Jalan Kajang Perdana 2/2, 43000	+60122594321

@@ -36,7 +36,7 @@ SMK Tengku Intan Zaharah	45425	6214	261	96	1	Jalan Intan, Sura, 23000	+609848183
 Ulek Beach Resort	57622	16168	0	96	1	ULEK BEACH RESORT, Jalan Pantai Sura, 23000	+6098481100
 Bestari Beach Homestay	54056	9834	1	95	1	No.1 - F4 PT16259, TAMAN SELASIH PERDANA, Sura, 23000	+60145234185
 Bridgestone Auto Maju Workshop	29775	19035	150	95	1	Lot 11749, Kawasan Perindustrian Batu, 7, Jalan Paka, Sura, 23000	+6098453803
-Ideealmart Dungun - HQ	38143	4351	135	95	1	PT 14143, SURA GATE COMMERCIAL CENTRE, SURA JETI, 23000	+601176228275
+Ideealmart Dungun - HQ	38143	4351	135	0	0	PT 14143, SURA GATE COMMERCIAL CENTRE, SURA JETI, 23000	+601176228275
 Klinik Desa Sura	49009	5251	34	95	1	Jalan Kubur, Kampung Sura Tengah Dungun, 23000	+6098454067
 Perodua Dungun	46603	12760	61	95	1	Lot 8417 Batu 50 Jalan Paka, Sura, 23000	+6098423535
 Sabacraft And Lodge	51404	1700	17	95	1	Lot 12366, Jalan Masjid Lama, Sura, 23000	+60388733710
@@ -59,7 +59,7 @@ Klinik Fatihah	46733	7807	34	93	1	Taman Gemilang Harmoni Sura, No 6, Tingkat Baw
 Manta Pool	60967	23327	217	93	1	Kelab Golf Desa Dungun, Sura, 23000	+6098485588
 Masjid Sura, Dungun	48554	6927	36	93	1	Sura, 23000	
 Pusat Sukan Politeknik Sultan Mizan Zainal Abidin	31624	23884	42	93	0	Km 08, Sura, 23000	
-Sek Keb Sura Dungun (SKSD)	48122	5427	50	93	1	Jalan Sekolah Kebangsaan Sura, 23000	
+Sek Keb Sura Dungun (SKSD)	48122	5427	50	0	0	Jalan Sekolah Kebangsaan Sura, 23000	
 Sekolah Kebangsaan Kg Nyior	40305	59168	40	93	1	Kampung Nyior, Paka, Kuala Paka, 23100	
 Soon Huat Seng Brothers Dungun	46398	10561	268	93	1	Lot 3398, Sura, 23000	+60183998599
 Taman Tasik Tanjung Sura	58350	24723	27	93	0	Sura, 23000	
@@ -76,7 +76,7 @@ Kampung Nyior, Paka	41927	57958	64	91	0	Kg.nyior, Kuala Paka	+6098276209
 Klinik Desa Kampung Nyior	41488	63135	295	91	1	Jalan Paka, Kampung Nyior Dungun, Kuala Paka, 23000	+6098200665
 Kotok Akko Empire	40550	7855	2	91	1	Lot 1597, Sura, 23000	+60199124620
 Tanjong Jara Resort	61439	24787	1	91	1	Sura, 23000	+6098451100
-Zul Turbo Garage	52707	15615	150	91	1	LOT 4814 TAMAN SRI TANJUNG, Sura, 23000	+60184651007
+Zul Turbo Garage	52707	15615	150	91	0	LOT 4814 TAMAN SRI TANJUNG, Sura, 23000	+60184651007
 Dewan Besar, PSMZA	32181	22396	331	90	1	Km 8, Sura, 23000	
 Falken Kedai Service Tayar	45664	15684	61	90	1	Batu 50, Sura, 23000	
 Homestay Madmeh	53902	12216	70	90	1	No. 11506 & 11507, Jalan Pantai Sura, 23000	+60199517641
@@ -125,7 +125,7 @@ Promenade Homestay	57230	15497	70	85	1	PT 11706, Jalan Pantai Sura, 23000	+60189
 Pusat Hidayah Unit Hal Ehwal Islam Uitm Terengganu	60734	28214	36	85	1	Sura	+6098400400
 SMK Sura	53122	9281	102	85	1	SMK Sura, 23000	+6098484798
 Sekolah Kebangsaan Batu 7	29091	22114	40	85	0	Jalan Paka, Sura, 23000	+6098443522
-Tanjong Jara Resort	45118	10726	0	85	1	Batu 8, Off Jalan Dungun, Terengganu, 23000	+6098451100
+Tanjong Jara Resort	45118	10726	0	0	0	Batu 8, Off Jalan Dungun, Terengganu, 23000	+6098451100
 V Auto Tint Studio	46916	9811	157	85	1	V Auto Tint Studio, PT5918 Taman Bukit Bauk, Batu 5, Jalan Paka, 23000 Kuala Dungun, Terengganu, Sura	
 3FM - Kedai Serbaneka	31311	22150	31	84	0	lot 8037A, batu tujuh, Jalan Paka, Sura, 23000	
 Carrepublica - Servis Kereta Cepat - Maxoil Dungun	40305	6886	624	84	0	LOT 3668, JLN STESEN TEKSI, (BELAKANG CIMB), KG PAK SABAH, Kuala Dungun, 23000	
@@ -168,7 +168,7 @@ Nur Sobah Cafe	30964	50362	28	81	0	Jalan Kemaman - Dungun, 23100	+60132071967
 Sura Dinamik Enterprise	48873	7617	227	81	1	Lot 5956, Jalan Masjid Baru, Sura, 23000	+6098455286
 Cabin tailor	49891	10242	239	80	1	736, Sura, 23000	+601156642171
 Kedai Dalam Kampung	57349	17058	16	80	1	Kampung Raja Sura Hujung, 23000	+601114970903
-Kg. Balai Besar Dungun	38206	426	64	80	0	dungun, Sura, 23000	
+Kg. Balai Besar Dungun	38206	426	64	0	0	dungun, Sura, 23000	
 Kg. Batu 7, Dungun, Terengganu	31465	21631	64	80	0	Sura	
 MKR Aircond Service	38468	58201	150	80	1	6551 JALAN BESAR KAMPUNG NYIOR, Kuala Paka, 23100	+60163767242
 Masjid Lama Kampung Sura	50286	1732	36	80	0	Jalan Kenanga, Sura, 23000	
@@ -241,7 +241,7 @@ Print Express (Hq) Dungun	47228	11420	222	71	1	Jalan Lapangan Terbang, Sura, 230
 Sekolah Kebangsaan Sura	48252	5028	50	71	0	Jalan Sekolah Sura, 23000	+6098481000
 Sekolah Rendah Tebing Tembah	51598	65475	40	71	1	Kuala Paka	
 Taman Sri Dungun	45459	11182	64	71	0	Sura, 23000	
-Zul Turbo Garage	57594	23322	150	71	0	LOT 4814 TAMAN SRI TANJUNG, Sura, 23000	
+Zul Turbo Garage	57594	23322	150	0	0	LOT 4814 TAMAN SRI TANJUNG, Sura, 23000	
 Balai Raya JKKK Kg Alor Tempoyak	42297	9304	243	70	0	Jalan Gong Pasir - Kg Balai Besar, Sura, 23000	
 Homestay Solehah	50483	4362	70	70	1	No 41 Taman Sura Jetty 2, Jalan Masjid Lama, Jalan Kenanga, 23000	+60139326751
 Kiosk GB Sentral	42711	60939	135	70	0	No 22, Kampung Nyior, Kuala Paka, 23000	+60139180806
@@ -287,7 +287,7 @@ Af Osman Motor	37416	21311	268	64	0	Lot 5312 tingkat bawah Batu 6, Sura, 23000	+
 DD Corner	41562	11171	2	64	0	Lot 12703 taman nurkasih, Sura, 23000	+60129427690
 Dungun Yong Tau Fu	39504	4790	2	64	0	L3609 Jalan Balai Besar, Taman Gemilang Balai Besar, 23000 Dungun Terengganu, Sura	+60139940547
 Taman Bandar Teluk Gadung	64584	30800	27	64	0	Sura Hujung, 23000	
-Watsons	44675	10838	188	64	0	47 Lorong 15, Sura, 23000	+6098445091
+Watsons	44675	10838	188	0	0	47 Lorong 15, Sura, 23000	+6098445091
 Wisma Ting Mee	24126	33299	77	64	0	Tingkat 1, Wisma Ting Mee, Commercial Centre Sri Putera, Lot 74056, Jalan Paka, Kuala Paka, 23100	+6098271331
 PG&D Enterprise	45238	17025	104	63	0	14898, Jalan Paka, Sura, 23000	+60139050745
 katzparadise boutique&spa	46170	15197	23	63	0	50, Jalan Paka, Sura, 23000	+60199481958
@@ -298,7 +298,7 @@ Surau al-Mustafa Panchor Kg.Nyior	34792	26355	90	62	0	Dungun	+60139237397
 fnk_paradiseguesthouse	54584	12239	1	62	0	Taman Promenade , Sura Hujung, 23000	+60166377654
 DR Cermin Dungun	43360	20135	392	61	0	PT 10368, Tingkat Bawah, Dr.Cermin Sdn Bhd, Kg Batu 5, Sura, 23000	+60169203981
 Dive Buddy Homestay	40749	8328	1	61	0	Lot 4224A,Jalan Balai Besar,Kg Alor Tempoyak, Sura	+60137274030
-Dive Buddy Homestay	58174	17211	1	61	0	Lot 4224A,Jalan Balai Besar,Kg Alor Tempoyak, Sura	+60137274030
+Dive Buddy Homestay	58174	17211	1	0	0	Lot 4224A,Jalan Balai Besar,Kg Alor Tempoyak, Sura	+60137274030
 JDM Enterprise Water Transfer Printing	46114	17945	560	61	0	1369B, Jalan Taman Bersekutu, Sura, 23000	+60104424010
 JKA PSMZA	33541	23932	50	61	0	Politeknik Sultan Mizan Zainal Abidin, KM08 Jalan Paka, Sura, 23000	+6098400800
 Sri Rasa Santai (One Piece)	53316	5938	95	61	0	Jalan Pantai, Jalan Pantai, Jalan Pantai Sura, 23000	+60179152646
@@ -336,7 +336,7 @@ Kedai Kecik	43810	13548	55	56	0	Lot 1503, Jalan Alor Tempoyak, Sura, 23000	+6018
 Kotak Makan KVG	45675	15888	2	56	0	pt 11879 taman desa haji idris,paka 50, Sura, 23000	+601125544359
 Nasi Kukus Tepi Petronas	46404	12588	139	0	0	Sura	
 Amanah Ikhtiar Malaysia	46819	8407	48	55	0	Jalan Besar Paka, Sura, 23100	+6098423113
-Dive Buddy Homestay	43929	16202	1	55	0	Lot 4224A,Jalan Balai Besar,Kg Alor Tempoyak, Sura	+60137274030
+Dive Buddy Homestay	43929	16202	1	0	0	Lot 4224A,Jalan Balai Besar,Kg Alor Tempoyak, Sura	+60137274030
 Kakton gulai kawah	63931	30527	2	55	0	Kakton Gulai Kawah Gerai No.2, Sura, 23000	+60142193809
 Mama Corner	31544	21764	276	55	0	L17,Mama Corner,Hadapan Politeknik Sultan Mizan Zainal Abidin, batu 7, Jalan Paka, Sura, 23000	+601110589920
 Masjid Lama Tebing Tembah	34792	26355	90	0	0	Dungun	

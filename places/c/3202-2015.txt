@@ -46,7 +46,7 @@ The Store @ Banting	57673	63680	13	99	0	Lot 1256, Jalan Besar, 5, Banting, 42700
 仁嘉隆萬壽宮	52525	19830	257	99	1	Lot 5623, Jalan Sungai Buaya, Jenjarom, 42600	+60162285623
 北海天海鲜冷气酒家 Seri Langat Seafood Restaurant	20303	5951	95	99	1	1 Jalan Aman 1, Telok Panglima Garang, 42500	+60331226787
 大福屋日式料理	18818	12303	164	99	1	19 Jalan Pandan 13, Telok Panglima Garang, 42500	+601116682599
-ATKC Ewarehouse	41215	61760	71	98	1	PT 2740, Jalan Sultan Abdul Samad, Banting, 42700	+60331818870
+ATKC Ewarehouse	41215	61760	71	98	0	PT 2740, Jalan Sultan Abdul Samad, Banting, 42700	+60331818870
 Aeon Credit Services Banting	54642	64559	178	98	1	Banting, 42700	+60331802282
 Ashley Nails and Academy	55211	65273	214	98	1	221D, First Floor, Jalan Bunga Pekan, Banting, 42700	+60169658252
 Fika Book and Kitchen	54687	65359	28	98	1	245A, Jalan Bunga Pekan, Banting, 42700	+60107682687
@@ -252,7 +252,7 @@ OUM Banting	56160	18512	56	91	1	2 Jalan Rambai 2, Jenjarom, 42600	+60172121944
 Panglima ASR Holdings	57327	14801	243	91	1	29, Jalan 3/2, Jenjarom, 42600	+60163100085
 Pasar Tani Taman Rambai Indah,Jenjarum	50107	10800	252	91	1	taman rambai indah, Jenjarom, 42600	+601123199262
 Petron Gasul-Chop Guan Heng Sdn Bhd	50517	12718	124	91	0	15 Lorong 1, Jenjarom, 42600	+60102555805
-Petron Gasul-Chop Guan Heng Sdn Bhd	51057	17642	124	91	0	15 Lorong 1, Jenjarom, 42600	+60102555805
+Petron Gasul-Chop Guan Heng Sdn Bhd	51057	17642	124	0	0	15 Lorong 1, Jenjarom, 42600	+60102555805
 Rose Coffeehaus	31533	36478	10	91	1	Lot 345-C, Jalan Sungai Buaya, Bandar, 42700	+60108199030
 Surau Muzir (Surau Solat Jumaat)	64910	5929	145	91	1	Jln Haji Damansor 2, Jenjarom, 42600	
 Surya Yoga Jenjarom	53874	17427	411	91	0	S-2, 1, Jalan Sungai Buaya, Jenjarom, 42600	+60123266178
@@ -281,7 +281,7 @@ MI'MO 十三月	55768	65091	28	90	1	207 Jalan Bunga Pekan, Banting, 42700	+60166
 Madrasah Hadis Darsa HQ	4619	33568	52	90	1	Lot 30 & Lot 5057 Jalan Air Tawar, Kg Bandar, Banting, 42700	+60143825735
 My Honda Promosi	33660	4432	61	0	0	177 Jalan Klang Lama, Kuala Lumpur, 58000	+60194148070
 Nafih Bistro Restaurant	23728	60333	60	90	1	Jalan BB 1/7, Banting, 42700	
-PMG Medical Clinic -Banting	53526	64767	188	90	1	290 Jalan Sultan Abdul Samad, Banting, 42700	+601116273966
+PMG Medical Clinic -Banting	53526	64767	188	90	0	290 Jalan Sultan Abdul Samad, Banting, 42700	+601116273966
 Poliklinik Sunli	49783	10825	159	90	1	56, Jalan Rambai 2, Jenjarom, 42600	+60331911239
 Prudential BSN Takaful	57697	64490	270	90	1	126, Jalan Bunga Pekan, Banting, 42700	+60192317276
 Restaurant Yen Yen 燕燕餐馆	10592	53240	11	90	1	Jugra, 42700	+60192779198
@@ -307,7 +307,7 @@ Genpact Kaisa Development Center	51877	19804	98	89	1	9(Tkt1, Jalan Jambu Mawar 3
 HZ Autowork Garage	56775	17140	150	89	1	22, Jalan 2/5, Jenjarom, 42600	+601155566632
 Hotel Happy Inn	23722	60040	1	89	0	58A, Jalan BB 1/2, Taman Banting Baru, Pekan Banting, 42700	+60350378296
 JR Eyecare Optometry	52059	19633	327	89	1	9, Jalan Jambu Mawar 3, Jenjarom, 42600	+60169329900
-PMG Medical Clinic -Banting	59517	63262	188	89	1	290 Jalan Sultan Abdul Samad, Banting, 42700	+601116273966
+PMG Medical Clinic -Banting	59517	63262	188	0	0	290 Jalan Sultan Abdul Samad, Banting, 42700	+601116273966
 Proton Edaran Fektri Banting	60364	64962	61	89	1	3S, PROTON EDARAN BANTING, 1, Jalan Suasa, 42700	+60173460393
 Pulau Carey	24962	3371	95	89	1	West pulau carey, Telok Panglima Garang, 42500	+606303814876
 Q-Dees	56604	17711	106	89	1	3, Jln 2/4, Jenjarom, 42600	+60179330324
@@ -317,7 +317,7 @@ Romeos Studio Barbershop Banting	54363	64476	110	89	1	358 Jalan Sultan Abdul Sam
 SRITI Imtiaz	23461	60623	287	89	1	No. 1A, 3A, 5A, Jalan BB 1/5, Banting, 42700	+60331202822
 Super Cut Unisex Hair Saloon	56149	65009	111	89	1	No. 201, Tingkat Bawah, Jalan Bunga Pekan, Banting, 42700	+60193496789
 THC Badminton Hall	62395	60282	277	89	1	5, Jalan Kampung, Taman Muhibbah, Banting, 42700	+60133985985
-Tadika Kemas Taman Sri Putra	47706	64030	261	89	1	Jalan Semilang 1, Banting	
+Tadika Kemas Taman Sri Putra	47706	64030	261	89	0	Jalan Semilang 1, Banting	
 The Mix Beauty Studio	44982	64145	224	89	1	105, Jln Toman 1, Banting, 42700	+601151687613
 U N Eye Optic	56496	64803	258	89	1	174, Jalan Bunga Pekan, Banting, 42700	+60331816998
 仁嘉隆手工蔬菜板面	51689	16435	44	89	1	100 Lorong 3, Jenjarom, 42600	+60163894706
@@ -399,7 +399,7 @@ Uni Klinik Jenjarom - Ultrasound / Xray	57531	14856	88	86	1	51G, Jalan 3/2, Tama
 双溪嘉隆乡管会活动中心	53208	23427	98	86	1	Jalan Permata 7 Taman Yayasan, Jenjarom	
 夜来香火锅	52377	18874	11	86	1	65-B, PKNS, Jalan Telok Ward, Sungai Jarom, 42600, Kuala Langat, Selangor, Jenjarom	+60331911048
 陈添来面食店	51951	20287	494	86	1	30 Jalan Ria 2, Jenjarom, 42600	+60103601778
-88 Ang Ang 洪洪中餐厅	57776	61721	74	85	1	6 Jalan Kemboja 12, Banting, 42700	+60166603432
+88 Ang Ang 洪洪中餐厅	57776	61721	74	85	0	6 Jalan Kemboja 12, Banting, 42700	+60166603432
 ABC Red Bean Ice	52565	20190	147	85	1	A3 Lot, 5623, Jalan Sungai Buaya, Jenjarom, 42600	+60125603664
 Coway Banting - Agent Mila	52423	65274	12	0	0	416 Jalan Sultan Abdul Samad, Banting, 42700	+60176671819
 Europe Plasterboard Sdn Bhd	24854	9150	45	85	1	Lot 334, Gm 2922, Jalan Pulau Carey, Telok Panglima Garang, 42500	+60175622933
@@ -419,7 +419,7 @@ Masjid Sultan Abdul Samad	17225	61059	36	85	0	Banting
 Pasaraya MU Banting	57025	63987	239	85	1	242, Jalan Sultan Abdul Samad, Banting, 42700	+60331809955
 Pejabat Pos Jenjarom	53891	17197	82	85	0	B340, Jenjarom, 42600	+601300300300
 Restoran Sin Kim Leng	52138	20078	11	85	1	78-A, Jalan Intan 2, Jenjarom, 42600	+601115153932
-SK Asli Bukit Cheding	56360	55323	40	85	1	Jalan Busut Baru, Banting, 42700	+60331916158
+SK Asli Bukit Cheding	56360	55323	40	85	0	Jalan Busut Baru, Banting, 42700	+60331916158
 Sin Kim Lee Manufacturer | Oil Palm Harvesting Tools Malaysia	49362	10338	1028	85	1	Lot 4601B, Batu 13 Jalan Klang Banting, Sungai Rambai, Jenjarom, 42600	+601111660200
 Smart Motor World Sdn Bhd	52924	15573	383	85	1	122, Jalan Klang Banting, Jenjarom, 42600	+60193131389
 Sri Sithi Vinayagar Alayam Banting	56348	62257	264	85	1	1 Jalan Beringin, Banting, 42700	
@@ -439,7 +439,7 @@ Gerai Selera Nasi Ayam & Kambing Bakar	25064	39183	152	84	1	Bandar, 42700	+60133
 Kg Chodoi Banting	9466	45103	64	84	0	pekan chodoi, Bandar	
 Long Time No C Restaurant.	55540	57268	95	84	1	Long Time No C Restaurant, Lot 325, Jalan Kampung Pulau, Banting, 42700	+60166176601
 MAG Autospa汽车美容	57509	62959	6	84	0	Tepi plaza banting sentral(jalan beringin 3), 42700	+60196011851
-MAG Autospa汽车美容	59391	59107	6	84	0	Tepi plaza banting sentral(jalan beringin 3), 42700	+60196011851
+MAG Autospa汽车美容	59391	59107	6	0	0	Tepi plaza banting sentral(jalan beringin 3), 42700	+60196011851
 Perniagaan Ekzos Hup Huat	32102	3372	87	84	1	3, Jalan Pertiwi, Telok Panglima Garang, 42600	+60162036810
 Petron Jenjarom	50545	12635	41	84	0	13, Jalan Rambai 3, Jenjarom, 42600	+60331914186
 Restoran Rashid Seafood	47621	65343	2	84	1	Banting, 42700	+601116114246
@@ -471,7 +471,7 @@ Burger Pak Jabit@Safwa Bistro	57264	16455	147	82	1	41,Jalan 3/1 Taman Sri Jaroma
 C & K Eyewear	58208	64583	258	82	1	Block C, Perniagaan Uptown, G-09, Jalan Bunga Pekan 9, Banting, 42700	+60176597398
 Dewan Kuliah Utama Politeknik Banting	29781	54792	387	82	1	Jalan Sultan Abdul Samad, Bandar	
 Eng Hua Bah Kut Teh	34810	4068	11	82	1	Teluk Panglima Garang, Telok Panglima Garang	+60192151179
-Eu N Yu Agency 优越工作坊	55568	17121	320	82	1	6 Jalan Ria 2, Jenjarom, 42600	+601110882600
+Eu N Yu Agency 优越工作坊	55568	17121	320	82	0	6 Jalan Ria 2, Jenjarom, 42600	+601110882600
 Hotel Intan Jugra	47513	64596	1	82	1	77, Jalan Mulia, Banting, 42700	+60162613735
 Kg Sawah, Banting	22658	25337	27	82	1	Bandar	+60176487688
 Kg Sg Buaya, Banting	22351	31794	64	82	0	Bandar	
@@ -506,7 +506,7 @@ Rasna Corner Karaoke	6946	63276	249	81	1	Jalan Benteng Simpang Raba, Banting
 Taman Sri Sawah	23910	25397	129	81	0	Taman Seri Sawah, Kampung Sawah, Bandar, 42700	
 万津炒果条	57656	60929	2	81	0	Jln Telok Bunut, Banting, 42700	
 天外天海鲜冷气大酒家 Day & Day Seafood Restaurant	52013	19670	11	81	0	9 Jalan Jambu Mawar 3, Jenjarom, 42600	
-幸福缘素食xingfuyuan	53606	17660	11	81	1	16 Jalan Ria 2, Jenjarom, 42600	+60126195285
+幸福缘素食xingfuyuan	53606	17660	11	81	0	16 Jalan Ria 2, Jenjarom, 42600	+60126195285
 眉娘	55404	65448	6	81	0	109c Jalan Bunga Pekan 2, Banting, 42700	+60162406848
 红巴士咖啡厅	50426	21041	10	81	1	11 Jalan Melati 1, Jenjarom, 42600	+60320114822
 馬來西亞佛光山 Fo Guang Shan Malaysia	48748	22623	98	81	1	Pt 2297 Jalan Sungai Buaya Kuala Langat Jenjarom Selangor, 42600	+60331911533
@@ -532,13 +532,13 @@ Pasar Ekonomi Econsave Jenjarom 1	51211	20273	13	80	0	No. 11 & 15G, Jalan Bacang
 Pejabat Perikanan Daerah Kuala Langat	52713	65015	133	80	1	436, Jalan Jugra, Banting, 42700	+60331877510
 Petronas Sungai Rambai	49550	10721	8	80	0	9 Jalan Rambai, Jenjarom, 42600	
 SMS Banting	14933	53514	50	80	0	Jalan Sultan Suleiman Shah Jugra, 42700 Banting, Selangor Darul Ehsan	
-SMS Banting	15991	50553	50	80	0	Jalan Sultan Suleiman Shah Jugra, 42700 Banting, Selangor Darul Ehsan	
+SMS Banting	15991	50553	50	0	0	Jalan Sultan Suleiman Shah Jugra, 42700 Banting, Selangor Darul Ehsan	
 Sangkaya	61155	62929	167	80	1	56 & 58, Jalan Sultan Abdul Samad, Banting, 42700	+60331804811
 Secret Recipe Jenjarom	56786	18229	32	80	1	No.21 (Ground Floor, Jalan 2/1, Jenjarom, 42600	+60331911481
 Taman Chodoi Bestari	14563	41498	77	80	0	3 Jalan Banting, 42700	
 Taman Sejahtera	53504	14629	64	80	0	langsat 2, Jenjarom, 42600	+60146227961
 Warina Banting Baru Restaurant	22613	60832	16	80	1	19, Jalan BB 1/6, Banting, 42700	+60132819914
-幸福缘素食xingfuyuan	50739	21974	11	80	1	16 Jalan Ria 2, Jenjarom, 42600	+60126195285
+幸福缘素食xingfuyuan	50739	21974	11	0	0	16 Jalan Ria 2, Jenjarom, 42600	+60126195285
 幸福面包坊	51939	19706	121	80	1	7 Jalan Jambu Mawar 3, Jenjarom, 42600	+60169718250
 新万津酒家	56377	61729	2	80	1	95 Jalan Delima, Banting, 42700	+60331840915
 欢喜就好餐馆 Restaurant Riang Ria roast chicken	46574	29768	11	80	1	Jalan Kampung Jenjarom, 42600	+60162807505
@@ -571,7 +571,7 @@ Bekam Rudaini Spa Banting Baru	22243	60499	23	78	1	3 Jalan BB 1/4, Banting, 4270
 Burger Extra Chodoi	11503	41732	203	78	0	Pekan, Lot 129, Jalan Chodoi, Bandar, 42700	+601132377391
 Char Kuey Teow Jalan Ubi	15484	43557	10	78	0	Lot 15707, Jalan Sultan Suleiman Shah, Bandar, 42700	+60173403892
 Ching Hin Timber Trading	48611	602	441	78	1	Lot 8889, Batu 13, Jenjarom, 42600	+60176688567
-Eu N Yu Agency 优越工作坊	51626	20638	320	78	1	6 Jalan Ria 2, Jenjarom, 42600	+601110882600
+Eu N Yu Agency 优越工作坊	51626	20638	320	0	0	6 Jalan Ria 2, Jenjarom, 42600	+601110882600
 Fukumiya Restaurant	24365	4093	11	78	1	7 Jalan Amal 13, Telok Panglima Garang, 42500	+60195880905
 KG Bandar, Banting, Selangor	14705	39852	471	78	0	jalan istana kg bandar, Banting, 42700	+60192405467
 Kg Sungai Buaya, Banting	14654	41542	64	78	0	Bandar	
@@ -677,7 +677,7 @@ Courts	57156	64033	259	76	0	No. 179 & 181, Jalan Sultan Abdul Samad, Banting, 42
 Ellys Cafe	49635	10611	2	76	0	No. 56, Selangor, 2, Jalan Sungai Rambai, Jenjarom, 42600	
 Fo Guang Shan Dong Zen Temple	48943	22537	257	76	0	Pt 2297, Jalan Sungai Buaya, Jenjarom, 42600	+60331911533
 Jenjarom 仁嘉隆	61297	24736	257	76	0	Jalan Sungai Buaya, Jenjarom, Banting, Selangor, 42600	
-KG Bandar, Banting, Selangor	11258	28141	471	76	1	jalan istana kg bandar, Banting, 42700	+60192405467
+KG Bandar, Banting, Selangor	11258	28141	471	0	0	jalan istana kg bandar, Banting, 42700	+60192405467
 Kelengkapan Umrah, Haji dan Ibadah, Telekung Awleeya	57873	64783	135	76	1	1-05, Jalan Bunga Pekan 9, Banting, 42700	+60107977769
 LT Bakery Ingredients	57565	17931	13	76	1	1, Jln 1/3, Jenjarom, 42600	+60126089844
 Little Caliphs Jenjarom	57344	16582	106	76	1	No 49, 1 & 51-1, Jalan 3/1, Jenjarom, 42600	+60105398936
@@ -704,7 +704,7 @@ Key And Phone Enterprise	59523	64044	144	75	1	16 Jalan Bunga Pekan, Banting, 427
 Mr. Absorber Banting	47701	65369	87	75	1	9, Jalan Keli 2, Banting, 42700	+60134672414
 MyMydin	53264	15115	31	75	1	No.38, 40, 42 & 46,Jalan Langsat 5,Taman Sejahtera, Jalan Langsat, Jenjarom, 42600	+60331912006
 Onking Chain Store	56035	18335	144	75	1	No. 18 & 20, Jalan 2/2, Taman Sri Jaromas, D.E, Jenjarom, 42600	+60162615059
-Pusat Bekalan Bakeri Izdihar Nabihan	55990	64782	68	75	1	194 Jalan Bunga Pekan, Banting, 42700	+60331802275
+Pusat Bekalan Bakeri Izdihar Nabihan	55990	64782	68	75	0	194 Jalan Bunga Pekan, Banting, 42700	+60331802275
 Radhicornar & ராடிகோனர்	24149	4357	16	75	0	Jalan Bandar Lama, Telok Panglima Garang, 42500	
 Restoran Alif Laila	61018	62943	60	75	1	9, Jalan Cendana, Banting, 42700	+60122928141
 Seri Langat Palm Oil Mill	64130	26513	243	75	1	Batu 15, Jln Klang Banting, Jenjarom, 42600	+60331913304
@@ -771,7 +771,7 @@ Buckland Future Academy	49737	22750	427	72	0	S-7-2, Jalan Sungai Buaya, Sungai J
 Eco Shop	47360	65236	13	72	0	1st Flr, 2 (Grd&1st&2nd), 6 (1st Flr), 8, Jln Toman 1, Banting, 42700	+6072830123
 Fong Xing Fruits Trading 沣盛生果土产贸易	60051	63946	116	72	0	NO. 56, Jalan Besar Bidor, Banting, 35500	
 Jenjarom Mee Rojak	54186	23025	399	72	0	81, Jln Intan 7, Jenjarom, 42600	+60193547793
-Jenjarom 仁嘉隆	51461	20140	257	72	0	Jalan Sungai Buaya, Jenjarom, Banting, Selangor, 42600	
+Jenjarom 仁嘉隆	51461	20140	257	0	0	Jalan Sungai Buaya, Jenjarom, Banting, Selangor, 42600	
 K.K Ceiling Sdn. Bhd.	50881	12059	45	72	1	2 Jalan Rambai, Jenjarom, 42600	+60331916605
 Kedai Aquarium and Burung Pertama	53413	64761	273	72	1	402, Jalan Jugra, 42700 Banting	+60166598898
 Kedai Hardware Eng Seng	55102	17957	71	72	1	4, Lorong 1, Jenjarom, 42600	+60331913241
@@ -882,7 +882,7 @@ Ooi and Koay Dental Clinic	61633	64016	35	67	0	23, Jalan Cemerlang 4, Banting, 4
 Petronas	49510	10436	41	67	0	Jalan Rambai 9, Taman Rambai Indah, Jenjarom, 42600	
 Pusat Optik Solar	58385	64358	258	67	0	98, Jalan Bunga Pekan, Banting, 42700	+60331817657
 Roy.bundlestore	46176	5897	239	67	0	Lot 1169, Jalan Melor Bt8 Kampung Sijangkang, Telok Panglima Garang, 42500	+60172105453
-Roy.bundlestore	63692	27562	239	67	0	Lot 1169, Jalan Melor Bt8 Kampung Sijangkang, Telok Panglima Garang, 42500	+60172105453
+Roy.bundlestore	63692	27562	239	0	0	Lot 1169, Jalan Melor Bt8 Kampung Sijangkang, Telok Panglima Garang, 42500	+60172105453
 SOPHIA Jenjarom	57008	16949	224	67	0	38, Jalan 2/5, Jenjarom, 42600	+60193811558
 Sales Advisor Fendi Proton Banting	61036	64123	61	0	0	EON Banting, No. 1 Jalan Suasa, 42700	+60132642556
 UPSH Kolej Komuniti Kuala Langat	15991	50553	56	67	0	Kolej Komuniti Kuala Langat, Jalan Sultan Suleiman Shah, Bandar, 42700	
@@ -902,7 +902,7 @@ Pusat Tuisyen Pintar Arif 子赫	50813	21755	433	66	0	10, Jln Permata 2, Jenjaro
 Raptor Car Audio and Accessories	56968	16875	280	66	0	23, Jalan 2/5, Jenjarom, 42600	+60169968902
 Seng Heng Refrigerator & Air-conditioner Works	58015	64406	135	66	0	88, Jalan bunga pekan, Banting, 42700	+60331871826
 仁嘉隆三祖廟	51546	15757	145	66	0	288, Lorong 18, Jenjarom, 42600	+60168886190
-兴鸡饭	52866	15222	6	66	0	222 Jalan klang banting Jenjarom Selangor, 42600	+601139062282
+兴鸡饭	52866	15222	6	0	0	222 Jalan klang banting Jenjarom Selangor, 42600	+601139062282
 成记海鲜(粥)饭店	49761	22758	95	66	0	lot 253,A9 jalan sungai buaya, Jenjarom, 42600	+60163444282
 阿婆海产,药材	55813	22093	45	66	0	3 Jalan Intan 4, Jenjarom, 42600	+60129693791
 Bahagia Furniture	61297	62908	86	65	0	52 & No. 54, Jalan Sultan Abdul Samad, Banting, 42700	+60168228801
@@ -1025,7 +1025,7 @@ Charm of Palm Homestay Jenjarom	64807	5989	70	58	0	No 30, Lot 3607 Jalan Hj Dama
 Chip Huat Excavator Works (001033695-X)	21287	6181	131	58	0	Lot 4881A,Jalan Bandar Lama, Jalan Pulau Carey, Telok Panglima Garang, 42500	+60108345917
 Dynamic Appu Autoparts Trading	56735	17005	150	58	0	Jalan 2/5, Jenjarom, 42600	+60163962906
 Emmamie Creative	22801	60534	6	58	0	22 Jalan BB 1/4, Banting, 42700	+60179699661
-Emmamie Creative	23716	63395	6	58	0	22 Jalan BB 1/4, Banting, 42700	+60179699661
+Emmamie Creative	23716	63395	6	0	0	22 Jalan BB 1/4, Banting, 42700	+60179699661
 GeekFix Jenjarom - Smartphone Repair Shop	57025	18006	380	58	0	29-1, Jalan 2/1, Jenjarom, 42600	+60187773780
 Loving Pets Shop	54363	65313	273	58	0	8-G-B, JALAN BUNGA PEKEN, Banting, 42700	+60105422621
 Onexox Jenjarom	57713	16354	156	58	0	No.1, Jalan Utama 2, Taman Seri Jaromas, 42600 Jenjarom, Selangor, Malaysia	+60143682628
@@ -1113,7 +1113,7 @@ Tada Hair Room	51416	21086	224	54	0	16a Jalan Intan 40, Jenjarom, 42600	+6012667
 Teduh	35817	35404	2	54	0	Lot 376, Kampung Sungai Buaya Ujong Banting, Bandar, 42700	+60182749935
 Yong Hwa Enterprise	48224	64910	71	54	0	51, Jalan Mulia, Banting, 42700	+60126709812
 Yong Sheng Auto Parts Supply	55501	17719	135	54	0	37A, Jalan Ria, Jenjarom, 42600	+60331917686
-传奇补习中心	20906	61792	287	54	0	30 Jalan Bunga Pekan 4, Banting, 42700	+60162682822
+传奇补习中心	20906	61792	287	0	0	30 Jalan Bunga Pekan 4, Banting, 42700	+60162682822
 芋師傅美食坊	54482	23310	147	54	0	53 Jalan Intan 40, Jenjarom, 42600	+60187663118
 3B Laser Tech	55358	65052	144	53	0	228A, Jalan Bunga Pekan, Banting, 42700	+60331874258
 Aluminiumkitchencabinetbudget	63072	12074	301	53	0	19 Jalan Abu Masmo 1/12, Jenjarom, 42600	+60102201733

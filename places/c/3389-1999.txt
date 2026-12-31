@@ -175,7 +175,7 @@ Taman Nordin Tawau	25042	34236	27	98	1	Jalan Kuhara, miles 2, Tawau, 91000	+6014
 Tawau Physiotherapy Centre 斗湖物理治疗中心	40300	36704	284	98	1	TB3000, Leeka Light Industril, Jalan Kabota, Tawau, 91000	+6089911729
 The Pantry by October	40504	34070	10	98	1	TB17376, Ground Floor, Lot 4, Kubota Square, Jalan Kubota, Jalan Kubota Square, Tawau, 91000	+6089763050
 UMW Toyota Service Centre	17293	39791	87	98	0	Tawau, 91000	+6089772131
-W&Z Cafe	17897	1393	2	98	1	Tawau, 91000	+6089712044
+W&Z Cafe	17897	1393	2	98	0	Tawau, 91000	+6089712044
 Warung Gado-gado Muhibbah Square	23329	9962	2	98	1	Tawau, 91000	+60109855293
 Watsons	21930	42721	181	98	0	TB239 Ground Floor, Block 41 Fajar Complex, Jalan Merdeka 2, Tawau, 91000	+6089760106
 Yan Steamboat	40886	36918	2	98	1	7096 First Floor, Taman Bintang Bintang Garden Commercial Center, Mile 3, Apas Rd, Tawau, 91000	+60137300027
@@ -306,7 +306,7 @@ Sekolah Menengah Kebangsaan Jambatan Putih	47883	19795	261	96	0	Peti Surat 60917
 Sk Pasir Putih,Tawau	585	8187	50	96	1	Tawau	+6089769715
 Swan Cake House	40544	37486	68	96	0	TB7088, Batu 3, Jalan Apas, Tawau, 91000	+6089913807
 Taski An-Nur	19245	38890	106	96	1	1458, Taman Kee Kian, Tawau, 91000	+6089778404
-Tawau Cocoa	10160	26749	10	96	1	Teck Guan Cocoa Village, Quion Hill, Miles 15, Balung Apas, Tawau, 91000	+60168269579
+Tawau Cocoa	10160	26749	10	96	0	Teck Guan Cocoa Village, Quion Hill, Miles 15, Balung Apas, Tawau, 91000	+60168269579
 Tawau Diesel Service	41096	38668	150	96	1	Yeong Ji Light Industrial Estate, 1241, KM5, Jalan Apas, Tawau, 91000	+6089911013
 Voo & Lo Advocates & Solicitors	39367	34029	342	96	1	No. 27-1, Lot E4, First Floor, Block E, Jalan Chong Thien Vun, Jalan Kubota Sentral, Tawau, 91000	+6089705221
 W and L Restaurant	23068	42185	32	96	1	Tawau, 91000	+60128152992
@@ -319,7 +319,7 @@ Zero Healthcare Tawau	40766	34487	360	96	1	Blok A, TB 15581, Lot 36, Tkt Bwh, Ja
 斗湖德教会紫辰阁	19421	37285	257	96	1	No 3412, Jalan Salleh, P.O.Box No 914,91008 Tawau	+6089774166
 斗湖莲湖雷藏寺 TBS Lean Fu Temple	31834	28170	257	96	1	TB4163, Lorong Jambu, Tawau, 91000	+60197081891
 真佛宗 馬來西亞 斗湖『蓮湖雷藏寺』	32887	20840	6	96	0	3 Jalan Sin Onn, Tawau, 91000	+6089751891
-真佛宗 馬來西亞 斗湖『蓮湖雷藏寺』	31755	28271	6	96	0	3 Jalan Sin Onn, Tawau, 91000	+6089751891
+真佛宗 馬來西亞 斗湖『蓮湖雷藏寺』	31755	28271	6	0	0	3 Jalan Sin Onn, Tawau, 91000	+6089751891
 老友記生肉麵	47764	33767	44	96	1	Megah Jaya, Tawau, 91000	+60195844346
 Acteasan	41562	34098	242	95	1	No. 93-0 , Lot T2, Block T, Ground Floor, Lorong Kubota Sentral, off Jalan Chong Thien Vun, Tawau, 91000	+60168351698
 Affin Bank Tawau	21919	42177	178	95	0	TB281,282, Town Extension II, 283, Jalan Haji Karim, Tawau, 91000	+60382302222
@@ -427,7 +427,7 @@ Super Ceramic Tiles Sabah	27243	37711	86	94	1	Jalan Apas TB 2320, Batu 1, Tawau,
 Taman Eastern	35248	20635	298	94	1	Jalan Sin Onn, Tawau	
 Taman Victoria	24166	11352	27	94	1	Tawau, 91000	+60108933738
 Tawau Citi Cafe	19415	41944	28	94	1	TB 1101, Jalan Abaca, Tawau, 91000	+6089757588
-Tawau Cocoa	23341	38485	10	94	1	Teck Guan Cocoa Village, Quion Hill, Miles 15, Balung Apas, Tawau, 91000	+60168269579
+Tawau Cocoa	23341	38485	10	0	0	Teck Guan Cocoa Village, Quion Hill, Miles 15, Balung Apas, Tawau, 91000	+60168269579
 The Vape Daddy	22266	42223	286	94	1	TB 285 GF BLOCK 30, Complex Fajar, Jalan Haji Karim, Tawau, 91000	+60195769897
 Tukang Emas Siang Lung	18147	43329	228	94	1	No. TB954, Jalan Stephen Tan, Sabah, Tawau, 91000	+601116390037
 Ucmas Tawau	22983	37383	56	94	1	8 Jalan Datuk Chong Thein Vun, Tawau, 91000	+6089750668
@@ -441,7 +441,7 @@ YF Cemerlang Tayar Bateri	26720	21586	104	94	1	LOT 15-16, Taman Kuhara Industri 
 新安生肉面挡	32614	21884	74	94	1	Gerai 1 & 2, Pasar Sin On, Jalan Sin On, Tawau, 91000	
 1 Homeware	22681	40861	86	93	1	Fajar, Jln Bantu, Tawau, 91000	+6089751608
 AZ World Laundry	21122	42149	100	93	1	Tawau, 91000	+60105516750
-Ace Badminton Centre	32950	20859	109	93	1	3 Jalan Sin Onn, Tawau, 91000	+60168259192
+Ace Badminton Centre	32950	20859	109	93	0	3 Jalan Sin Onn, Tawau, 91000	+60168259192
 Aisa Bakery & Cafe	16434	42126	68	93	1	TB187 Ground Floor, Jalan Bakau, Tawau, 91000	+60103553563
 Asgardian Sdn Bhd Tawau	38087	31625	535	93	1	900, Institute of Science & Management, Level 6, Mile 3, Jalan Chong Thien Vun, Tawau, 91000	+601121815670
 Ayam Penyet Granada	16361	41455	108	93	1	14943, Jalan Abaca, Tawau, 91000	+6089754510
@@ -504,14 +504,14 @@ Xuper TV APK v7.8.1	32887	20840	109	93	0	3 Jalan Sin Onn, Tawau, 91000	+60168259
 兴利茶室	31795	28307	242	93	1	TB 14894, Lot 4, Ground Floor, Taman Jambu, Batu 3, Jalan Sin On, Tawau, 91000	
 1st Floor,Wisma Tai & Tai,Tai &Tai (Tawau) Sdn Bhd	20189	43592	241	92	1	Jalan Dunlop, Tawau, 91000	+6089772666
 ABC Gadget	26407	35989	53	92	1	Lot G53, Ground Floor, Eastern Plaza, Tawau, 91000	+601125773703
-Ace Badminton Centre	28017	29188	265	92	1	3 Jalan Sin Onn, Tawau, 91000	+60168259192
+Ace Badminton Centre	28017	29188	265	0	0	3 Jalan Sin Onn, Tawau, 91000	+60168259192
 Angeline Co-working Space	36317	32039	98	92	1	7879 Taman, Lor Cynthia, Tawau, 91000	+60178166862
 Asiah Unisex Saloon	18113	42947	111	92	1	Tb 4269, Jalan Dominic, Tawau, 91000	+60128649183
 Bling Car Showroom	35521	17028	274	92	1	Jalan Sin Onn, Tawau, 91000	+60109350773
 Borneo Garden	31914	22659	129	92	1	Jalan Sin Onn, Tawau, 91000	+60143015909
 Bro n Sis Coffee Story	27648	38406	28	92	1	T2@Apas, No.25 [LOT40, Tawau, 91000	+60169304656
 Classic Carwash	18346	39393	404	92	1	30, Lorong Benet 2, Tawau, 91000	+6089752081
-Darul Falah Tawau	8334	12290	146	92	1	Sekolah Rendah & Menengah Agama Islam Darul Falah, Kampung Tanjung Batu Darat, Jalan Utara Baru, Peti Surat 1070, 91008, Tawau, Sabah, Malaysia, 91000	+60108852464
+Darul Falah Tawau	8334	12290	146	92	0	Sekolah Rendah & Menengah Agama Islam Darul Falah, Kampung Tanjung Batu Darat, Jalan Utara Baru, Peti Surat 1070, 91008, Tawau, Sabah, Malaysia, 91000	+60108852464
 Dinamik Club	18545	37511	2	92	1	Jalan Salleh, Tawau, 91000	+6089753636
 Dino land	22328	41806	73	92	1	F5, no.228, Tacoln Commercial Complex, Tawau, 91000	+60122179116
 Emas Perdana	18688	44041	206	92	1	25, Jalan Dunlop, Tawau, 91000	+60198836090
@@ -591,7 +591,7 @@ Pizza Hut	25093	37654	47	91	1	Ground Floor of Shoplot No. C2 & C3, 1 Arena, Pusa
 Pkg Tawau	22209	18553	554	91	1	Jalan James Power, Tawau, 91007	
 RHA Sweetcake	21839	40901	229	91	1	Lot 10, 1st Floor, Blok B, Bandaran Baru, TB 4604, Jln Bantu, Tawau, 91000	+60133558373
 Restaurant maju ria	17874	2651	2	91	1	Tawau, 91000	+6089711786
-Ria Heights Homestay Tawau	13567	8724	70	91	1	Ria Heights, 4 Lorong Wawasan 1, Tawau, 91000	+60138506777
+Ria Heights Homestay Tawau	13567	8724	70	0	0	Ria Heights, 4 Lorong Wawasan 1, Tawau, 91000	+60138506777
 Ryna Collections	18107	43745	310	91	1	85, Jalan Chester, Tawau, 91000	+60142070138
 SK Kukusan	22641	18710	40	91	1	Jalan James Power, Tawau, 91000	+6089711914
 SK Ranggu Tawau	20406	18633	40	91	1	peti surat 842, Tawau, 91008	+6089925493
@@ -624,7 +624,7 @@ Aliran Ribu Sdn. Bhd.	39776	38264	71	90	1	Mile 2, TB 2101, Ground Floor, Hua Dat
 Aqidah Catering Services	11975	15358	291	90	1	Tawau, 91000	+6089757786
 Bank Muamalat Tawau	39964	34405	178	90	1	Lot 69 & 70 Ground & First Floor Kubota Square Jalan Kubota Tawau Sabah Tawau, Sabah Tawau, 91000	+60326005500
 D'Cyma Corner	24416	30882	28	90	1	Pusat Komersial Gaya, Jalan Guru, Tawau, 91000	+6089705660
-Darul Falah Tawau	18102	3931	146	90	1	Sekolah Rendah & Menengah Agama Islam Darul Falah, Kampung Tanjung Batu Darat, Jalan Utara Baru, Peti Surat 1070, 91008, Tawau, Sabah, Malaysia, 91000	+60108852464
+Darul Falah Tawau	18102	3931	146	0	0	Sekolah Rendah & Menengah Agama Islam Darul Falah, Kampung Tanjung Batu Darat, Jalan Utara Baru, Peti Surat 1070, 91008, Tawau, Sabah, Malaysia, 91000	+60108852464
 De Golden Hands Barbershop and Cafe	20400	44808	110	90	1	Jalan Chen Fook, Tawau, 91000	+601116651124
 Dewan Masyarakat Tawau	17061	42333	232	90	1	Jln Wing Lok, Tawau	
 GPdM Eben-Heazer Tawau Malaysia	29497	36393	676	90	1	Lorong Haji Assah 3, Batu 1 1/2 Jalan Apas, Tawau, 91000	+60107615257
@@ -652,8 +652,8 @@ Paradise Cafe	22203	42713	2	90	0	FAJAR,NEAR KFC FAJAR, Tawau, 91000	+60111989178
 Paradise Cafe	17829	44988	2	90	1	FAJAR,NEAR KFC FAJAR, Tawau, 91000	+601119891786
 Pasar Semarak	17721	2970	13	90	0	Tawau, 91000	
 Proton Edar Tawau	15837	43501	61	90	0	GROUND FLOOR, H&C BUILDING, 1229, Jalan Dunlop, Tawau, 91000	+60166028982
-Quranis Tawau	48770	33827	482	90	1	Taman Fortuna, Tawau, 91000	
-Quranis Tawau	23182	22021	482	90	1	Taman Fortuna, Tawau, 91000	
+Quranis Tawau	48770	33827	482	90	0	Taman Fortuna, Tawau, 91000	
+Quranis Tawau	23182	22021	482	0	0	Taman Fortuna, Tawau, 91000	
 Rastamas Trading	16754	44601	13	90	1	Tawau, 91000	+6089913235
 Restoran Hameed Firdaus	19729	44245	2	90	0	No. 375, Bandar, Tawau, 91000	+6089768786
 Restoran soto ibu2	26140	44468	2	90	0	Ba Zhong Commercial Center, Pusat Perniagaan Bha Zhong, 91000 Tawau, Sabah, Malaysia	+60165836668
@@ -721,7 +721,7 @@ Taman Emas	27920	29883	64	89	0	Jalan Sin on, Tawau, 91000	+60127868843
 The Star Laundry	17988	1171	100	89	1	Tawau, 91000	+60168307072
 U.n.i Klinik Tawau	16816	42588	88	89	1	Jln Belian, Tawau, 91000	+60198820779
 WB Auto Parts & Service Centre	37228	40058	87	89	1	17 Jalan Pantai, Tawau, 91000	+60198538897
-Wang Maju Motor Tawau	25833	43904	268	89	1	TB 4618-4619, Block B, Ba, Zhong Commercial Centre, Jalan Tawau Lama, 91000	+6089750060
+Wang Maju Motor Tawau	25833	43904	268	89	0	TB 4618-4619, Block B, Ba, Zhong Commercial Centre, Jalan Tawau Lama, 91000	+6089750060
 kj barbershop	20542	42891	110	89	1	TB241, Jalan Masjid, Tawau, 91000	+60168188438
 友利肉骨茶	32995	21085	11	89	1	Tawau, 91000	+60165861993
 威家寶麵家铺子	39474	33958	11	89	1	TB 11, Lot C1, Kubota Sentral, Jalan Chong Thien Vun, Tawau	
@@ -822,8 +822,8 @@ Soon Hing Radiator Exhaust Pipe Service	39287	38314	150	87	1	No. 2094, Hwa Dat I
 Surau Al-Iman	47752	34494	36	87	1	Tawau, 91000	+601151821128
 Svok Mart	39082	34387	31	87	1	39-0 Block G Lorong kubota sentral 4, Jalan Chong Thien Vun, Tawau, 91000	+60168358817
 TMpoint Tawau	22698	42884	156	87	0	TB 307, Blok 35, Kompleks Fajar, Jalan Perbandaran, Tawau, 91000	+601110001000
-TONO CYCLE	47747	33775	972	87	1	GF 10246, lot 71/72, Taman Megah Jaya Batu 3½, Jalan Apas, 91000, Tawau	+60136059279
-TONO CYCLE	54510	35275	972	87	0	GF 10246, lot 71/72, Taman Megah Jaya Batu 3½, Jalan Apas, 91000, Tawau	+60136059279
+TONO CYCLE	47747	33775	972	87	0	GF 10246, lot 71/72, Taman Megah Jaya Batu 3½, Jalan Apas, 91000, Tawau	+60136059279
+TONO CYCLE	54510	35275	972	0	0	GF 10246, lot 71/72, Taman Megah Jaya Batu 3½, Jalan Apas, 91000, Tawau	+60136059279
 Taman Cynthia	36237	31476	64	87	0	Lor Cynthia 1, Tawau, 91000	
 Taman Da Hua 4	34997	36068	64	87	0	14082, Lorong Hua Li 1, Tawau, 91000	
 Taman Kinabutan	62561	31897	77	87	1	Kediaman OKK Kee Jamal 5832 Taman Kinabutan, KM, 9, Jalan Apas, Tawau, 91000	+601129922689
@@ -873,7 +873,7 @@ Tanah Perkuburan Islam Jalan Utara	16008	33850	307	86	1	km 1.5, Jalan Utara, Taw
 Taska Jack & Jill Montessori House	26538	23077	106	86	1	3667 Jalan Cempaka, Tawau, 91000	+60168395655
 The Tiffin	38781	34384	28	86	1	TB 34, Lot G1, Ground Floor Kubota Sentral, Jalan Chong Thien Vun, Tawau, 91000	+60123454220
 Upgrade Garage	34815	38647	150	86	1	NO.816 Jalan Apas Batu 2.5, Tawau, 91009	+60128401555
-Wang Maju Motor Tawau	30862	44103	268	86	1	TB 4618-4619, Block B, Ba, Zhong Commercial Centre, Jalan Tawau Lama, 91000	+6089750060
+Wang Maju Motor Tawau	30862	44103	268	0	0	TB 4618-4619, Block B, Ba, Zhong Commercial Centre, Jalan Tawau Lama, 91000	+6089750060
 山东锅贴	28154	17294	74	86	1	TB 8152, Taman Dataran Saujana, Jalan Air Panas, Tawau, 91000	+60198082906
 辣公辣婆	39093	33965	28	86	1	7 Jalan Apas, Tawau, 91000	
 Airworld Travel & Tours Tawau	25287	39772	81	85	1	No. TB 1721, Miles 1 1/2, Jalan Kuhara, Tawau, 91000	+6089752787
@@ -931,7 +931,7 @@ Taman Melody	48958	37866	64	85	0	Lrg Melody, Tawau, 91000
 Taman Semarak	24279	3538	27	85	1	Unnamed Rd, Tawau, 91000	+60198319722
 Taman Semarak Megah	26009	4995	64	85	0	Tawau, 91000	
 Tanjung batu tengah tawau	12674	26067	135	85	1	Jalan Tanjung Batu Tengah, Tawau, 91000	
-Taska Superkids Tawau	37262	12015	84	85	1	Tb 6881, Taman Setia, Jalan Chong Thien Vun, Tawau, 91000	+60168262781
+Taska Superkids Tawau	37262	12015	84	0	0	Tb 6881, Taman Setia, Jalan Chong Thien Vun, Tawau, 91000	+60168262781
 Tmn Hua Tai	13948	18363	243	85	1	Tmn Hua Tai, Tawau	
 V.fit Lifestyle Herbalife Nutrition Club	40430	34146	49	85	1	15609, 2nd Floor, Lot 38 Kubota Square, Jln Kubota Blvd, Tawau, 91000	+60168261104
 W&T CAFE sup tulang mabless	22232	41725	2	85	1	Container Square Fajar,228 Tacoln commercial complex, Tawau, 91000	+6076795846
@@ -971,7 +971,7 @@ Nail Garden	26339	26491	224	84	1	Lot 5B. 1st Floor, Kompleks sg. Tajong Km5, sg 
 Nasi Kuning Malam Pick Yard	22420	32349	74	84	1	Lorong Pick Yard 5, Taman Pick Yard, Tawau, 91000	+60128350963
 Nurs Moden Unisex Saloon	18232	43556	110	84	1	No. TB69, BA, Jalan Chester, Tawau, 91000	+60138529996
 Ogawa	43935	33552	96	84	1	G16, KM 5 1, 2, Jalan Chong Thien Vun, Tawau, 91000	+601125254350
-Pakopi Taman Semarak Tawau	17840	3749	10	84	1	CKS SUPERMARKET TAWAU - N, 91000	+60168048286
+Pakopi Taman Semarak Tawau	17840	3749	10	84	0	CKS SUPERMARKET TAWAU - N, 91000	+60168048286
 Pasar Mini Kopemas	15951	12189	31	84	1	Jalan Utara Baru, Tawau, 91000	+60198622622
 Pelabuhan Tawau	14158	43221	147	84	1	Jalan Dunlop, Tawau, 91000	+60145688040
 SENJA CAFE TAwau_RSC	24069	8786	2	84	1	Bazhong, Tawau, 91000	+60165847349
@@ -989,7 +989,7 @@ Yamyam Padu	28603	14897	147	84	1	Jalan Bantu, Tawau, 91000	+60107899947
 Zanbestbarber	20468	43473	110	84	1	Jalan dunlop Ta, Tawau, 91000	+60168051866
 二姑靓苏多 Soto Ayam	22453	41874	11	84	1	Tawau, 91000	+6089757966
 千いざかや 千居酒屋	37888	32508	781	84	0	TB 2537, Taman Tawau, Jalan Chong Thien Vun, 91000	
-千いざかや 千居酒屋	35191	31490	781	84	0	TB 2537, Taman Tawau, Jalan Chong Thien Vun, 91000	
+千いざかや 千居酒屋	35191	31490	781	0	0	TB 2537, Taman Tawau, Jalan Chong Thien Vun, 91000	
 Amanah Saham Nasional Berhad	20189	41809	512	83	1	TB 4287 & 4280, Tingkat Bawah & Satu Town Ext II, Jalan Masjid, Tawau, 91000	+6089779389
 Atsb Hino Showroom	20958	24668	383	83	0	788 Jalan Jen Loong 1, Tawau, 91000	
 BCCM TANJUNG CHURCH(Basel English Worship)	35930	27271	145	83	0	Dewan Basel, Jalan Bunga Raya, Tawau, 91026	+6089767276
@@ -1116,7 +1116,7 @@ Lunatico Hair Studio	39577	34007	111	81	1	Tb13-0, Lot c3, Jalan Chong thien vun,
 MAF MOTOR	22323	41609	150	81	1	FAJAR COMMERCIAL TACOLN COMPLEX, Tawau, 91000	+60146055722
 Maf Cuci Kereta	18494	38617	404	81	1	TL 10751043, Jalan Dominic, Tawau, 91000	+60146055722
 Memey N'Don Jewelry	19581	44671	228	81	1	TB392 (RIGHT HALF) GROUND FLOOR BLOCK D, BANDAR, Tawau, 91000	+60168925054
-Pakopi Taman Semarak Tawau	17522	44318	10	81	1	CKS SUPERMARKET TAWAU - N, 91000	+60168048286
+Pakopi Taman Semarak Tawau	17522	44318	10	0	0	CKS SUPERMARKET TAWAU - N, 91000	+60168048286
 Pasti Nurul Ain	32347	39733	106	81	1	Jln Habib Abd Rahman, Batu 2, Jalan Apas, Tawau, 91000	+60107760673
 Pendidikan Awal Kanak-Kanak KV Tawau	30452	7360	50	81	1	Peti Surat 61156, Jalan Kuhara, 91021 Tawau, Sabah	+60149524219
 Popular Car Wash	18665	20699	274	81	1	7118, Jln Tengku Osman, Tawau, 91000	+6089753947
@@ -1135,7 +1135,7 @@ Tawau Gowes	47786	34618	91	81	1	GROUND FLOOR TB10246 LOT 72, Tawau, 91000	+60115
 Tawau Nursing College	13061	40151	892	81	1	Tawau, 91000	+6089770378
 Tong and Son Radiator Enterprise	39412	38487	150	81	1	Tb2099, BANDAR WAH DAT INDUSTRIAL, Tawau, 91000	+60148587537
 Vrex Cafe	47348	33878	2	81	1	Unnamed Rd, Tawau, 91000	+6089757688
-W&Z Cafe	16185	41584	10	81	1	Tawau, 91000	+60128645027
+W&Z Cafe	16185	41584	10	0	0	Tawau, 91000	+60128645027
 Warung Idaman	39367	36934	121	81	1	Damai Court Station, Tawau, 91000	+60162257129
 Wawasan Accessoriesandaudio	23159	29568	87	81	1	TB4289 LOT 10 BLOK B GROUND FLOOR JALAN MASJID, Tawau, 91000	+60102584229
 Yusma Home	21327	2607	80	81	0	4819, Lorong Semarak 18, Tawau, 91000	
@@ -1261,7 +1261,7 @@ Jabatan Kastam Diraja Malaysia Tawau	11679	35507	133	78	1	P/S 105, Jalan Tanjung
 Jalan Tengku Osman	19398	21593	27	78	0	Jalan Tunku Osman, Tawau	
 KRI tawau	31306	30395	678	78	0	Jln sin onn, Tawau	
 Kampung Kurnia Jaya Batu 4	55210	42327	64	78	0	jalan apas tawau	
-Klinik Borneo	20661	42485	34	78	1	Jln Dunlop, Tawau, 91000	+6089774566
+Klinik Borneo	20661	42485	34	78	0	Jln Dunlop, Tawau, 91000	+6089774566
 Kuhara Tyre and Auto Parts	25247	38846	87	78	0	Mile 1 1/4, Jalan Kuhara, 91000, Tawau, Sabah	+60168327787
 Mr Sushi	32136	28285	164	78	1	1703, Jalan Sin Onn, Tawau, 91000	+60168203633
 Oasis Auto Detailer	40248	35331	274	78	1	TB 1900, Lot 2, Double Storey Shop Lot, Tanjung Batu, 91000 Tawau, Sabah.	+601125355121
@@ -1294,7 +1294,7 @@ Zurich Insurance Malaysia	25867	43318	270	78	1	TB 4618-4619, Block B, Ba Zhong C
 7-Eleven	43007	32894	31	77	1	3-A3-GF, 1 Arena, Pusat Komersil BDC, KM5, Jalan Chong Thien Vun, Tawau, 91000	
 7-Eleven	26248	26307	31	77	1	TB 17441, Ground Floor, Lot 1, Pusat Komersial Taipan, Mile 2, Jalan Kuhara, Tawau, 91000	
 99 Convenience Store	41039	37816	135	77	0	Taman Bintang, Tawau, 91000	
-AADK Daerah Tawau	28740	33506	133	77	1	7 Jalan Apas, Tawau, 91000	+6089768830
+AADK Daerah Tawau	28740	33506	133	77	0	7 Jalan Apas, Tawau, 91000	+6089768830
 AILIOS XYJ CAFE	39703	33947	28	77	0	B15-2, LOT C5, 2nd Floor, Kubota Sentral, Jalan Chong Then Vun 91000 tawau Sabah, 斗湖	
 ASTRO PARABOLA NJOI MYTV OKVISION SERVICE	59932	34222	354	77	0	Kg sk batu 4, Tawau, 91000	+60165600215
 Achmad Wholesale (T) Sdn Bhd	16992	11763	31	77	0	Lot 6 Block G, Taman Unipark, Tawau, 91000	+6089714634
@@ -1349,7 +1349,7 @@ Kedai Kopi Hing Lee 興利茶餐室	33866	31945	399	77	0	TB 4143, Taman Setia, J
 Kedai Kopi Loong Chuan 龍川茶室	33007	20598	11	77	1	TB 969, Taman Chuan Ann, Batu 3.5, Jalan Sin On, Tawau, 91000	+60168222331
 Kedai Roswad	11258	11875	31	77	0	Taman Ria, Tawau	
 Kem Askar Kukusan 7 Melayu	13016	22659	470	77	0	Jalan Utara Baru, 91000 Tawau, Sabah	
-Klinik Borneo	15496	43391	34	77	1	Jln Dunlop, Tawau, 91000	+6089774566
+Klinik Borneo	15496	43391	34	0	0	Jln Dunlop, Tawau, 91000	+6089774566
 Kolej Komuniti Tawau	44333	36595	56	77	0	Perdana Square Commercial Centre, Mile 3.5, Jalan Apas, Tawau, 91000	+6089913400
 Le Petit Amour	26464	30830	28	77	0	2150 Taman Wong Siew Khiun, Tawau, 91000	
 Ling's Fresh Supermarket	32107	33694	13	77	0	7 Jalan Apas, Tawau, 91000	
@@ -1436,7 +1436,7 @@ tWENtea	39378	33945	58	77	0	TB 8-0, Lot B2, Kubota Sentral, Jalan Chong Thien Vu
 鸿宾海鲜楼	42285	32837	11	77	0	20-B8-GF, 1 Arena, Pusat Komersil BDC, KM5, Jalan Chong Thien Vun, Tawau, 91000	
 Aman Palestin Cawangan Tawau	23193	43744	98	76	1	Wisma Persekutuan Tawau	+60195898363
 Aqidah Restaurant & Catering Services	54522	38823	2	76	1	Sime Darby Industrial Sdn Bhd, 3 Jalan Sin Onn, Tawau, 91000	+60137529786
-AutoPrime Detailer	28996	19114	274	76	1	Lot 17, Taman Perindustrian Prima Jaya, Batu 3.5, Jalan Air Panas, Tawau, 91000	+60168217899
+AutoPrime Detailer	28996	19114	274	76	0	Lot 17, Taman Perindustrian Prima Jaya, Batu 3.5, Jalan Air Panas, Tawau, 91000	+60168217899
 Bandar sabindo	20249	44659	64	76	0	jalan masjid, Tawau, 91000	+60138545331
 Bbkb-Kongsi 10	62458	10877	13	76	0	Kg Jawa Kongsi  10, Tawau, 91000	+60146549953
 Bornion Realty Tawau	22129	42656	243	76	1	Lot 9, Block 32, 2nd Floor, Fajar Complex, TB 4329, Jalan Merdeka, Tawau, 91000	+6089779824
@@ -1501,7 +1501,7 @@ Jabatan Pelabuhan Dan Dermaga	18431	43263	307	75	0	Jalan pelabuhan, Tawau, 91008
 Jalan Stephen Tan, Tawau Sabah	18039	43324	64	75	0	Tawau	
 KAFA Masjid Baiturrahman, Muhibbah Bal	23682	8846	50	75	1	Masjid Baiturrahman Bal Tawau	+60197004223
 Kampung Muhibbah Raya peringkat 1 91000 Tawau Sabah	20804	13696	64	75	0	B60, Peringkat 1, Tawau, 91000	
-Kg Tg Batu Darat	7856	13041	64	75	0	Shimayati Trading, Lorong Imam Wahab, Jalan Imam Galundang, Kampung Tanjung Batu Keramat, Tawau, 91000	+60167652303
+Kg Tg Batu Darat	7856	13041	64	0	0	Shimayati Trading, Lorong Imam Wahab, Jalan Imam Galundang, Kampung Tanjung Batu Keramat, Tawau, 91000	+60167652303
 Masjid Baiturrahman Batu 2 Apas tawau	34116	36129	36	75	1	Tawau	
 Match Point Badminton Hub	31897	28329	246	75	1	Ground Floor, TB 14895, Mile 3, Jalan Sin Onn, Tawau, 91000	+60128185796
 Meja Bola Nasib TAWAU	33604	40542	308	75	1	384 Jalan Apas, Tawau, 91000	+60135522495
@@ -1525,11 +1525,11 @@ Taman Mega Jaya	52946	35714	64	75	0	Tawau
 Taman Tikus	19643	45063	27	75	0	Jalan Chen Fook, Tawau, 91000	
 Taman ria 1	10984	13802	64	75	0	TB 3651, 1, Lorong Ria 2, Tawau, 91000	
 Terminal bus semporna-sandakan-lahad datu. Sabindo square	23273	43864	90	75	1	Tawau	
-Tg Superstore Utara	14802	10861	13	75	1	4 Jalan Utara, Tawau, 91000	+60166002425
+Tg Superstore Utara	14802	10861	13	75	0	4 Jalan Utara, Tawau, 91000	+60166002425
 高山面档(高山茶餐室)	34753	31550	11	75	1	Long Chance Cafe, 4141 Lorong Setia, Tawau, 91000	+60128013178
 ABANG Seafood	23734	44393	2	74	0	RESTORAN ABANG SEAFOOD TB 498 BANDAR SABINDO, Tawau, 91011	+60127597489
-Asrizah Exhaust Design & Performance	48515	38355	87	74	1	3 Jalan Apas, Tawau, 91000	+601136536153
-AutoPrime Detailer	28080	13371	274	74	0	Lot 17, Taman Perindustrian Prima Jaya, Batu 3.5, Jalan Air Panas, Tawau, 91000	+60168217899
+Asrizah Exhaust Design & Performance	48515	38355	87	74	0	3 Jalan Apas, Tawau, 91000	+601136536153
+AutoPrime Detailer	28080	13371	274	0	0	Lot 17, Taman Perindustrian Prima Jaya, Batu 3.5, Jalan Air Panas, Tawau, 91000	+60168217899
 Bonia	26407	35999	105	74	0	Ground Floor, Eastern Plaza, Jalan Kuhara, Tawau, 91000	
 CT Scan, Jabatan Pengimejan Diagnostik, Hospital Tawau	13954	39885	275	74	0	CT Scan, Jabatan Pengimejan Diagnostik, Hospital Tawau, 91007	
 CÀ PhÊ Haus	47866	33480	10	74	0	CÀ PHÊ HAUS, 4, TB 10779, TAMAN MEGAH JAYA, MILE 4, Jalan Apas, ROAD, 91000 Tawau, Sabah	+60168141524
@@ -1541,7 +1541,7 @@ Galaxy Store	43969	33520	53	74	1	G4, KM 5 1/2, Jalan Chong Thien Vun, Off Jalan 
 Gbbs Sabindo	22567	44570	415	74	0	City Garden Hotel, 454 Jalan Sarjana Abu Bakar, Tawau, 91000	
 Gerai Lelek Nasi Gondrong	19615	45071	16	74	1	Jalan Chen Fook, Tawau, 91000	+60105469570
 Haneesa Nasi Kuning	19296	43136	2	74	1	TB1194 JALA STEPHEN THAN, Tawau, 91000	+6089762424
-KSK Auto Parts & Service	47143	39333	150	74	1	Tb 12714, lot 22a, ground floor Jade industrial park, mile, 3.5, Jalan Apas, Tawau, 91000	+60138869610
+KSK Auto Parts & Service	47143	39333	150	0	0	Tb 12714, lot 22a, ground floor Jade industrial park, mile, 3.5, Jalan Apas, Tawau, 91000	+60138869610
 Kabota Driving Range	36739	21371	193	74	0	Jalan Timur, 91000 Tawau, Sabah, Malaysia	
 Kansem Sdn Bhd	26020	42960	38	74	1	1865 Jalan Tawau Lama, 91000	+6089774147
 Kedai Koh Liang Song	18130	43610	135	74	1	135, Jalan Chester, Tawau, 91007	+60187623328
@@ -1588,8 +1588,8 @@ Wee Maju Sdn Bhd	20184	38281	340	74	1	Tb999 Jalan Utara 91000 Tawau Tawau Sabah	
 Yun Fung Medical Hall	18597	43396	281	74	1	Ground Floor, TB143, Jln Stephen Tan, Tawau, 91000	+6089764040
 clc bambu kuning	42637	11922	287	74	1	batu 5, Jalan Sin Onn, Tawau, 91000	+60163374551
 99 Reflexology Centre	20348	42763	23	73	0	220, Jln Klinik, Tawau, 91000	
-Anjung Pendidikan Asnaf Tawau	31408	41601	98	73	1	Lot 10,Tingkat Bawah,Pusat Komersial Taipan, Tawau, 91000	+60165252017
-Anjung Pendidikan Asnaf Tawau	24587	30889	98	73	0	Lot 10,Tingkat Bawah,Pusat Komersial Taipan, Tawau, 91000	+60165252017
+Anjung Pendidikan Asnaf Tawau	31408	41601	98	73	0	Lot 10,Tingkat Bawah,Pusat Komersial Taipan, Tawau, 91000	+60165252017
+Anjung Pendidikan Asnaf Tawau	24587	30889	98	0	0	Lot 10,Tingkat Bawah,Pusat Komersial Taipan, Tawau, 91000	+60165252017
 Beras Corporation Sdn Bhd	44356	36666	243	73	0	Batu 3, Tawau	
 CNM Bookstore	35265	19946	194	73	1	17903G, Pusat Komersial Gaya, Jalan Guru, Tawau, 91000	+60109830808
 Celcom Store	40328	36681	156	73	1	TB3001 FLOOR LEEKA LIGHT INDUSTRIAL JALAN APAS, Jalan Kubota, Tawau, 91000	+60198833338
@@ -1603,7 +1603,7 @@ Gereja Holy Trinity Tawau	24558	38077	145	73	1	Tawau
 Hock Foh Hing Enterprise Sdn Bhd - Co.Reg No.198601006139/155300X	26589	37189	13	73	1	3511 Lorong Pertama, Tawau, 91000	+6089753312
 Hydroleaf Farm	49578	33649	454	73	1	20, Lorong Megah 9/4, Tawau, 91000	+601154262612
 Iklan Century	28580	37462	124	73	1	LOT 2, CL 105335984, TAMAN BERKELEY, BATU, 1, Jalan Apas, Tawau, 91000	+6089704630
-Jabatan Pelabuhan Dan Dermaga	13738	35829	307	73	0	Jalan pelabuhan, Tawau, 91008	
+Jabatan Pelabuhan Dan Dermaga	13738	35829	307	0	0	Jalan pelabuhan, Tawau, 91008	
 Kambing Golek Tawau	23602	40678	44	73	1	Jln St Patrick, Tawau, 91000	+60168269325
 Kg Tawau Lama	36306	39723	64	73	0	Tawau	
 Kilang Ais Batu Perikanan Tawau	46170	38731	124	73	1	TB3808BA, Jalan Apas, Taman, Tawau, 91000	+6089912537
@@ -1632,7 +1632,7 @@ Traffic Light Jln Sin On	25571	31734	6	73	0	Jalan Sin On, Tawau	+6089771571
 Unit Kesihatan Awam	13528	39137	133	73	0	Peti Surat 67, Tawau, 91007	
 Universal Chery Tawau	28734	37888	61	73	1	TB 4005 TAMAN BERKELEY, Jalan Apas, Tawau, 91000	+60168081590
 生肉面	21765	41665	2	73	1	Jalan Haji Karim, Tawau, 91000	+60178773135
-AADK Daerah Tawau	11849	35347	133	72	1	7 Jalan Apas, Tawau, 91000	+6089768830
+AADK Daerah Tawau	11849	35347	133	0	0	7 Jalan Apas, Tawau, 91000	+6089768830
 Ain Kitchen	17459	42937	16	72	1	Jln Stephen Tan, Tawau, 91000	+601127717302
 Aokam B Centre	25309	24140	50	72	0	Taman Lim Den Choi, Tawau	
 Asthma Bay Hospital Besar Tawau	14341	39320	275	72	0	Tawau	
@@ -1677,7 +1677,7 @@ Taman Bintang Bt3	41517	35742	64	72	0	Tawau
 Taman Kristal	50460	37490	64	72	0	Jalan Apas, Tawau, 91000	
 Taman Semarak	19495	1695	64	72	0	taman semarak, Tawau, 91000	
 Taman Semarak Megah, Tawau	31163	42685	64	72	0	Tawau	
-Tan & Nails	25798	43136	23	72	1	1homeware Fajar Grace Junction Jalan Bantu Fajar, Tawau	+60102180381
+Tan & Nails	25798	43136	23	72	0	1homeware Fajar Grace Junction Jalan Bantu Fajar, Tawau	+60102180381
 Tawau Electric & Lightings SDN BHD	42046	32831	354	72	1	8 Jalan Datuk Chong Thein Vun, Tawau, 91000	+6089704242
 Tawau Sports Complex	16622	8166	80	72	0	Kompleks Sukan Tawau, 91000	
 Team Kinetik	28580	41046	87	72	0	Bt 2 Jln Damai Tawau Sabah	
@@ -1725,7 +1725,7 @@ Sin Ban Hock Motor Showroom - Tawau	61696	16458	383	71	1	C44, Megah Industrial, 
 TRC	22260	41274	98	71	1	542, Jln Bantu, Tawau, 91000	+60198833399
 Tadika Methodist Tawau	38377	21588	40	71	1	Jalan Timur, Tawau, 91000	+6089711392
 Taman Semarak Jaya	24456	6314	64	71	0	Jln Semarak, Tawau, 91000	+60168241026
-Tan & Nails	22192	40739	23	71	1	1homeware Fajar Grace Junction Jalan Bantu Fajar, Tawau	+60102180381
+Tan & Nails	22192	40739	23	0	0	1homeware Fajar Grace Junction Jalan Bantu Fajar, Tawau	+60102180381
 Taska Baptis Tawau	26442	23455	52	71	0	Jalan Kuhara, Tawau, 91000	+60128182283
 Taska Sri Suria	20013	26729	106	71	1	No. 6873, Taman Indah Villa, Jalan Dr Yamamoto, Tawau, 91000	+6089749651
 Tmn Semarak Jaya Muhibbah Bal 3 Tawau	24160	6331	64	71	0	Taman Semarak, Tawau, 91000	
@@ -1771,11 +1771,11 @@ Syarikat Teck Loong Hardware	23859	39847	71	70	1	91000, TB 212 & 213, Jln. St Pa
 TJT Tyre & Auto Service Centre Sdn Bhd	40988	38898	104	70	1	7 Jalan Apas, Tawau, 91000	+60164190528
 Tadika Kanak-kanak Buddha	22652	39528	106	70	0	Tawau	
 Tapak Sabindo Plaza Parking Lot Tawau	22345	43688	6	70	0	Tawau	
-Tg Superstore Utara	24121	30940	13	70	1	4 Jalan Utara, Tawau, 91000	+60166002425
+Tg Superstore Utara	24121	30940	13	0	0	4 Jalan Utara, Tawau, 91000	+60166002425
 Tmn Semarak Tawau	19131	9535	64	70	0	Tawau	
 Tmn Semarak Tawau	21464	4178	64	70	0	Tawau	
 iVAPESHOP	15917	42287	286	70	1	ground floor, tb 170, Jln Belian, Tawau, 91000	+601135434003
-Asrizah Exhaust Design & Performance	40482	38177	87	69	0	3 Jalan Apas, Tawau, 91000	+601136536153
+Asrizah Exhaust Design & Performance	40482	38177	87	0	0	3 Jalan Apas, Tawau, 91000	+601136536153
 Bootik Kacamata	17254	45074	258	69	0	7 Jalan Kampung Jawa, Tawau, 91000	+60165502610
 Coto Makassar Tawau	28791	38404	2	69	0	Jalan Haji Ismail Juma, Tawau, 91000	+60168518240
 Cyther Stay	38985	34792	1	69	0	69, Jalan Kubota Sentral, Tawau, 91000	+60179907223
@@ -1883,7 +1883,7 @@ Lingkaran Setiajaya	31692	22838	360	66	0	Jalan Sin Onn, Tawau, 91000	+6089752668
 Majuin Gunners	45562	38241	951	66	0	bt3 sungai buaya kilang kicap mesing panasonic, Tawau, 91000	+60143275542
 Masjid Al Mukarramah	6633	16748	36	66	0	325, Jalan Tanjung Batu Laut, Tawau, 91000	
 New Ku Syn Khen Watch and Optical	28273	19967	135	66	0	Lot 6A Ground Floor KM 5, Pusat Kormersil Unijaya, TB 16006, Jalan Sungai Tajong, Tawau, 91000	+60109321789
-OT Gathering	28916	2107	28	66	0	OT Gathering ,Jalan Hot Spring, Tawau, 91000	+601157575206
+OT Gathering	28916	2107	28	0	0	OT Gathering ,Jalan Hot Spring, Tawau, 91000	+601157575206
 One Stop Superstore	21248	43178	13	66	0	Ground Floor, Block 27, TB265, Fajar Complex, Jalan Mahkamah, Tawau, 91000	
 PS Terminal Sdn. Bhd	7862	23792	303	66	0	Tawau, 91008	+6089776903
 Petronas	34428	31980	41	66	0	TB 4109, KM 4, Jalan Chong Thien Vun, Tawau, 91000	+6089767713
@@ -1952,8 +1952,8 @@ SKT Fuji Electrical Electronic Service	19097	43474	144	64	0	152, Jalan Chester, 
 SOG Eyewear	22237	42202	258	64	0	201, Jalan Haji Karim, Tawau, 91000	+6089778128
 Santy Yusof Bundle	19222	44289	475	64	0	17 Jalan Pantai, Tawau, 91000	+60178373521
 Sekolah Agama Rakyat Taman Semarak	21378	2589	36	64	0	Taman Semarak, Tawau, 91000	
-Serasi Sk Tanjung Batu Keramat, Tawau	19199	43739	307	64	0	SK TANJUNG BATU KERAMAT, Tawau, 91008	+6089765413
-Serasi Sk Tanjung Batu Keramat, Tawau	15018	28683	307	64	0	SK TANJUNG BATU KERAMAT, Tawau, 91008	+6089765413
+Serasi Sk Tanjung Batu Keramat, Tawau	19199	43739	307	0	0	SK TANJUNG BATU KERAMAT, Tawau, 91008	+6089765413
+Serasi Sk Tanjung Batu Keramat, Tawau	15018	28683	307	0	0	SK TANJUNG BATU KERAMAT, Tawau, 91008	+6089765413
 Signature Kitchen Tawau	22784	43959	86	64	0	TB581 Block F Ground Floor, Tawau	+6089757867
 Splendid Auto Parts and Repair Centre	40231	35234	150	64	0	Jalan El - Nysa, Tawau, 91000	+6089911387
 Taman Leeka	28803	30423	64	64	0	Taman Leeka, Jalan Sin Onn, Tawau, 91000	
@@ -1963,7 +1963,7 @@ The Signboard Advertising	34884	38271	124	64	0	TB3701, LOT 2B, BATU 2, Jalan Apa
 Yum Yum Cafe	26191	43472	2	64	0	TB4533 Tkt Bawah, Pusat Komersial Ba Zhong, Jalan Tawau Lama, 91000	+60143968120
 pasar rakyat tawau	20531	42741	310	64	0	Tawau	
 ᴍ.ᴋ ʜᴀɪʀ ʙᴇᴀᴜᴛʏ ꜱᴀʟᴏɴ	27892	34232	111	64	0	MK BEAUTY SALOON TB218 BANGUNAN DAUD WANG TAWAU,SABAH, 91000	+60168242299
-ᴍ.ᴋ ʜᴀɪʀ ʙᴇᴀᴜᴛʏ ꜱᴀʟᴏɴ	20594	43580	111	64	0	MK BEAUTY SALOON TB218 BANGUNAN DAUD WANG TAWAU,SABAH, 91000	+60168242299
+ᴍ.ᴋ ʜᴀɪʀ ʙᴇᴀᴜᴛʏ ꜱᴀʟᴏɴ	20594	43580	111	0	0	MK BEAUTY SALOON TB218 BANGUNAN DAUD WANG TAWAU,SABAH, 91000	+60168242299
 卢台长观世音菩萨心灵法门 Master Jun Hong Lu	26350	26431	90	64	0	Pusat Komersil Taipan, TB17455 & TB 17456 Mile 2.5, Tawau, 91000	+6089747014
 Astro Customer Service Centre	25434	43938	156	63	0	TB 4610, Ground Floor, Pusat Komersial Ba Zhong, Jalan Tawau Lama, 91000	+60395433838
 Bakso Jati	20650	44107	44	63	0	grace plaza, Lot 13B, Jalan Kee Abdullah, Tawau, 91000	+60149362996
@@ -1971,10 +1971,10 @@ Batu 2 lorong mat salleh	33746	39097	64	63	0	Lrg Mat Salleh, Tawau, 91000
 Brothers Motor	16088	41922	61	63	0	TB3652, 91017, Jalan Bakau, Tawau, 91000	+6089774794
 Burger Corner	36386	25760	203	63	0	Jalan Sin onn Tmn LCN, Tawau, 91000	+60178300949
 Butik Usrah	21600	42172	135	63	0	276 Jalan Hj Karim, Tawau, 91000	
-DELTA GYM	16349	42017	49	63	0	TAMAN MEGAH JAYA, Tawau, 91000	+601131209808
-Darros Food & Beverages	18346	21588	13	63	0	Grace Plaza, Tawau, 91000	+60109353843
+DELTA GYM	16349	42017	49	0	0	TAMAN MEGAH JAYA, Tawau, 91000	+601131209808
+Darros Food & Beverages	18346	21588	13	0	0	Grace Plaza, Tawau, 91000	+60109353843
 DnS Outlet	16230	42524	239	63	0	DnS Outlet, TB171, Jalan Belian, Tawau, 91000	+60198817830
-FamiliDzona	15695	1008	398	63	0	4 Jalan Utara, Tawau, 91000	+60198957275
+FamiliDzona	15695	1008	398	0	0	4 Jalan Utara, Tawau, 91000	+60198957275
 Kaximas Coldstorage Sdn.Bhd	38667	39155	31	63	0	Jalan Apas, Tawau	+6089764982
 Kedai Kopi Sin Lok	23625	44171	28	63	0	TB429, Block J, 1st Floor, Tawau, 91000	+60128282962
 Kedai Wong's Cushion	20189	42760	86	63	0	TB219, Jalan Masjid, Bandar Tawau, Sabah, 91000	+6089774071
@@ -2095,7 +2095,7 @@ Angel Homestay Tawau	49169	37668	70	59	0	Jalan Apas batu 3, Tawau, 91000	+601682
 Asrama Kompleks Sukan Tawau	16503	6741	69	0	0	Tawau, 91000	+6089752850
 Bliing Cottage	54595	35568	214	59	0	TB 12197, Batu 4, Jalan Apas, Tawau, 91000	+60149308359
 Bridging Rainbow Tawau	36328	29959	482	59	0	Jalan Chong Thien Vun, TB 2263, Lor Cynthia, Tawau, 91000	+60168268212
-Chiffonade_semarak	19530	18956	2	59	0	13 Jalan Kuhara, Tawau, 91000	+60135222878
+Chiffonade_semarak	19530	18956	2	0	0	13 Jalan Kuhara, Tawau, 91000	+60135222878
 Coway Tawau	21293	42920	12	59	0	267 Jalan Mahkamah, Tawau, 91000	+60182132987
 Coway Tawau	17726	44703	12	59	0	8 Jalan Datuk Chong Thein Vun, Tawau, 91000	+60169292872
 DQC Enterprise	54584	35448	301	59	0	TB12196, Ground Floor Megah Jaya 10, Tawau, 91000	+601162811880
@@ -2187,7 +2187,7 @@ Neela Spa and Boutique	22169	43888	224	57	0	SABINDO PLAZA, Jalan Kee Abdullah, T
 One Interior - Tawau	47377	33772	475	57	0	no 10753, lot 12, ground floor, Taman Megah jaya, Jalan Apas, Tawau, 91000	+60104646131
 Papa Dessert - Kubota Sentral	39361	34988	2	57	0	92, Kubota Sentral T1, Jalan Kubota Sentral, Tawau, 91000	+601116380633
 Perniagaan AWM (Twu) Sdn. Bhd.	38638	39849	360	57	0	Mile 2 3, New Hua Dat Light Industrial Estate, TB 10399 Lot No 10, 4, Jalan Apas, Tawau, 91000	+6089748764
-Pesuruhjaya Sumpah Tawau	24587	30889	48	57	0	LOT NO. 16, PUSAT KOMERSIAL TAIPAN, Tawau, 91000	+60194604969
+Pesuruhjaya Sumpah Tawau	24587	30889	48	0	0	LOT NO. 16, PUSAT KOMERSIAL TAIPAN, Tawau, 91000	+60194604969
 RS HOME	37836	32675	17	57	0	TB2537 TAMAN TAWAU, Jalan Chong Thien Vun, 91000	+60198318272
 SFJ Parfume	20008	39252	23	57	0	SFJ Parfume, TB 15616-1, 1st Floor, Lot 71, Block D, Kubota Square, Jalan Kubota, Tawau, 91000	+60146677632
 Sandwich Recipe	15655	42515	170	57	0	75, Jalan Habib Hussien, Tawau, 91000	+60138651555
@@ -2199,7 +2199,7 @@ Vape4all	40641	37185	286	57	0	Tb 7094, Ground Floor, Bintang Garden Commercial G
 YJ SHOP CO	22283	40947	239	57	0	YJNF , first floor Lot D4 , Block D, Kubota Central, Jln Chong Thein Vun, Tawau, 91000	+60128126881
 thevapekingdomtwu	22630	41897	286	57	0	lot 12, Ground floor, Block B, bandaran baru, jalan baru, Tawau	+60143731178
 Ariyoshi Cafe	21702	41531	28	56	0	585 Jalan Hj Karim, Tawau, 91000	+60109408948
-Ariyoshi Cafe	17487	43645	28	56	0	585 Jalan Hj Karim, Tawau, 91000	+60109408948
+Ariyoshi Cafe	17487	43645	28	0	0	585 Jalan Hj Karim, Tawau, 91000	+60109408948
 Chin Mirdin and Co	21702	41101	72	56	0	MPT 4208, Lot 29-32, 1st Floor, Block C, Bandaran Baru, P.O. Box 61576 91025 Tawau, Jalan Baru, 91000	+6089774810
 Comfy HomeStay	40408	34120	70	56	0	Kubota Square , Lorong Kubota 3 Tawau, Sabah, Malaysia, 91000	+60128161001
 Deya Orange Cafe	34884	38178	2	56	0	batu 2, Jalan Apas, Tawau, 91000	+60128393243
@@ -2271,7 +2271,7 @@ Steps and Groove Dance Studio	26276	26455	49	55	0	Pusat Komersial Taipan, TB 174
 Syarikat Kreah	13994	16055	45	55	0	No. 008, Hill Top, Jalan Utara Baru, Tawau, 91008	+6089771527
 T-Lot Kopitiam & Galeri	7076	21707	74	55	0	Taman Mosaic Tanjung Batu Laut, TB 2681, Tawau, 91000	+60107765482
 The Wingz	22101	40892	28	55	0	Taman Tawau Lama, 91000	+60128106760
-The Wingz	16423	42028	28	55	0	Taman Tawau Lama, 91000	+60128106760
+The Wingz	16423	42028	28	0	0	Taman Tawau Lama, 91000	+60128106760
 Transview Golf Tawau Sdn Bhd	36397	25761	1	55	0	Hot Spring, Jalan Sin Onn Tiku, Tawau, 91000	+60198698880
 Wisma Bumi	15478	43459	72	55	1	3564, Jalan Dunlop, Tawau, 91000	+6089762353
 Z Beauty Spa And Health	22027	40886	23	55	0	Lot T-A-06, Tingkat 4,  ZBeauty Spa and Health, Tawau, 91000	+60178957989
@@ -2287,7 +2287,7 @@ Car Town Auto Care	15650	41628	150	54	0	TB 999,Jalan utara,no.854,Lot1322, Tawau
 Carreta Trading	23085	43571	59	54	0	tb4416, first floor sabindo square, Tawau, 91000	+60138986083
 DS Rich Manufacturing Sdn Bhd	30162	22273	124	54	0	2.5, Jalan Apas, Tawau, 91000	+60127441122
 Htwo Accessories & Performance	35384	29182	87	54	0	Jalan cempaka, Tawau, 91000	+60198729857
-Htwo Accessories & Performance	28210	23092	87	54	0	Jalan cempaka, Tawau, 91000	+60198729857
+Htwo Accessories & Performance	28210	23092	87	0	0	Jalan cempaka, Tawau, 91000	+60198729857
 JPHS Property Management	16663	42623	243	54	0	3rd Floor, No 173, Jalan Belian, Tawau, 91007, Tawau, Sabah, 91000	+6089773898
 Jin Hua Coldstorage 金华	38519	32674	116	54	0	TB2542-2544, TAMAN TAWAU, JALAN CHONG THIEN VUN, 91000	+60163282542
 Kad Kahwin Tawau / Uniprintz	20497	44539	222	54	0	TB434 , Tingkat 1, Blok J, Jalan Habib Sheikh, Tawau, 91000	+6089704797
@@ -2308,7 +2308,7 @@ Syyinar Na'adhirah tawau	15934	43071	135	54	0	65 Jalan Chester, Tawau, 91000	+60
 Tawau Massage Jariemas	28683	16265	172	54	0	4592, Lorong 3, Tawau, 91000	+601110393859
 Trus Cemerlang Enterprise	47388	34232	262	54	0	Tb10161, Jalan Apas, Tawau, 91000	+60103878996
 Tukang Emas Foong Yi Pertama	18591	43991	206	54	0	Tb 37, Jalan Dunlop, Tawau, 91000	+6089771933
-Z Beauty Spa And Health	26015	38540	23	54	0	Lot T-A-06, Tingkat 4,  ZBeauty Spa and Health, Tawau, 91000	+60178957989
+Z Beauty Spa And Health	26015	38540	23	0	0	Lot T-A-06, Tingkat 4,  ZBeauty Spa and Health, Tawau, 91000	+60178957989
 巴色会斗湖堂青少年团	20229	39660	145	54	0	Jalan Masjid, Tawau, 91000	+6089772914
 馬來西亞沙巴斗湖藝術文化體育會	36869	33139	6	54	0	4267, Jalan Tawau Lama, 91000	+60146556006
 3cat @ Kubota Sentral	39088	33974	53	53	0	TB 21-0, Lot D4, Jalan Kubota, Tawau, 91000	+601170113228
@@ -2346,7 +2346,7 @@ Simfoni Homestay Tawau	25674	15501	1	53	0	Jalan muhibbah Raya., Tawau, 91000	+60
 Sri Stella	25958	16018	287	0	0	Tawau, 91000	
 Syarikat Letrik Mewah	18164	43699	144	53	0	87, Jalan Chester, Tawau, 91000	+6089768768
 Tonewow Prepaid That Pays	39776	32668	156	53	0	9 Jalan Kuhara, Tawau, 91000	+60104616596
-Tonewow Prepaid That Pays	16088	42087	156	53	0	9 Jalan Kuhara, Tawau, 91000	+60104616596
+Tonewow Prepaid That Pays	16088	42087	156	0	0	9 Jalan Kuhara, Tawau, 91000	+60104616596
 WSS Carwash	20337	39687	404	53	0	Jalan Masjid, Tawau, 91000	+60138626381
 老友记生肉面 Kopitiam Lao Yu Kee	46774	38404	2	53	0	TB 10783,Taman Megah Jaya,Mile 3.5,Apas Road,91000,Sabah., Tawau	+601135318818
 Al Nur Marketing Sdn Bhd	28080	13371	419	52	0	TB 11764,Lot 5,Taman Industri Warisan ATSB,Mile 3,Jalan Air Panas, Tawau, 91000	+6089712150
@@ -2366,16 +2366,16 @@ Pengedar Shaklee Tawau RichUp_Corp	26003	4971	395	52	0	Semarak Megah, C 21, LORO
 Realme	25804	36026	53	52	0	Tb. 15651, first floor, Lot 20, Kuhara point, Jalan Kuhara, 91000 Tawau, Sabah	+6089768778
 SNOW II - Semarak	17994	2386	28	52	0	Lot 2A Kompleks, Jalan Sungai Tajong, 91000, Tawau, Sabah\n	+60107668182
 Sekolah Agama Rakyat Integrasi Al-Mukarramah	7065	22429	40	0	0	Tawau	
-Sunlight Malaysia	40595	39711	135	52	0	7 Jalan Apas, Tawau, 91000	+601800881315
+Sunlight Malaysia	40595	39711	135	0	0	7 Jalan Apas, Tawau, 91000	+601800881315
 Super Shine Car Wash & Auto Detailing	31374	20477	404	52	0	TB 16095, MILE 3 1, 2, Jalan Sungai Tajong, Tawau, 91000	+60128213838
 Super Wash	45181	33009	100	52	0	16298, Jln Perdana Jaya, Tawau, 91000	+6089768987
 TDC C2joy Master Dealer Tawau Sabah	25588	43914	6	52	0	TB 4331 GROUND FLOOR COMPLEX FAJAR, JALAN HAJI KARIM 91000 Tawau Sabah	+60143572185
 Taif Travel Tour Sabah	30862	43631	8	52	0	17 Jalan Tawau Lama, 91000	+60109217300
-Taif Travel Tour Sabah	25753	43968	8	52	0	17 Jalan Tawau Lama, 91000	+60109217300
+Taif Travel Tour Sabah	25753	43968	8	0	0	17 Jalan Tawau Lama, 91000	+60109217300
 Tawau Car Rental	22573	37848	107	52	0	TB224,Ground Floor,Jalan Bunga, Tawau, 91000	+60168280380
 Tukang emas foong Yi b tb79	16332	43079	135	52	0	Tukang Emas Foong Yi B TB79, Jalan Chester, Tawau, 91000	+601118851933
 Win Tart	29571	19240	28	52	0	Lot23, Taman Perindustrian Prima Jaya, Jalan Air Panas, Tawau, 91000	+601126401175
-老友记生肉面 Kopitiam Lao Yu Kee	54510	35275	2	52	0	TB 10783,Taman Megah Jaya,Mile 3.5,Apas Road,91000,Sabah., Tawau	+601135318818
+老友记生肉面 Kopitiam Lao Yu Kee	54510	35275	2	0	0	TB 10783,Taman Megah Jaya,Mile 3.5,Apas Road,91000,Sabah., Tawau	+601135318818
 1st Floor	40305	34743	171	51	0	TB15586-1, 1st Floor, Block B, Lot 41, Kubota Square, Jalan Kubota, Tawau, 91000	+60168702600
 Angel Nail Studio	26737	35853	214	51	0	TB14449, Lot F-27 1st Floor, Eastern Plaza, Jalan Kuhara, Tawau, 91000	+60168265060
 Bro's Western	20952	44815	2	51	0	LORONG SABINDO, Jalan Chen Fook, Tawau, 91000	+601124298767

@@ -9,7 +9,7 @@ Institut Latihan Perindustrian Gebeng Kuantan	11201	55186	56	97	1	Gebeng, Sungai
 Klinik Navaa	17686	56168	34	97	1	B-2, Lorong Balok Makmur 1, 26100	+6095837788
 Kuantan Port 1	45681	54561	244	97	1	KM25, 435, Sungai Karang, 25720	+6095835572
 Perniagaan Mujur Mekar (Gebeng) Sdn Bhd	10125	46677	71	97	1	A-27, Jalan Gebeng 2/6,, Kawasan Perindustrian Gebeng, Pusat Perkhimatan Gebeng, Sungai Karang, 26080	+6095840345
-Polyplastics Asia Pacific Sdn Bhd	10342	37884	438	97	1	Lot 135, Gebeng Industrial Estate, Sungai Karang, 26080	+6095858200
+Polyplastics Asia Pacific Sdn Bhd	10342	37884	438	97	0	Lot 135, Gebeng Industrial Estate, Sungai Karang, 26080	+6095858200
 7-Eleven Seberang Balok	21128	62132	31	96	0	B32, Lorong Seberang Balok 1/8, 26080	
 AB Cendol	19956	57830	2	96	1	Jalan Balok Makmur 2, 26100	+60136146188
 Masjid Taman Balok Makmur - Official	18079	56768	90	96	1	MASJID TAMAN BALOK MAKMUR, 26100	+60132001356
@@ -18,7 +18,7 @@ Pasti Saidatina Aisyah	6001	60209	106	96	1	No 4, Lorong Balok Perdana 4/5, 26100
 Propane Dehydrogenation Plant	10296	37837	262	96	1	Kawasan Perindustrian Gebeng, Sungai Karang	+6095863439
 Caltex Malaysia	28563	6118	124	95	0	Lot 1556 KM 31 Jalan Kuantan-Kemaman, Sungai Ular, Sungai Karang, 26080	+6098273139
 Eastman Chemical Sdn. Bhd	9028	47349	124	95	1	Lot 118 & 119, Gebeng Industrial Estate, Sungai Karang, 26080	+6095839696
-Gebeng Industrial Area	9978	46464	72	95	1	Jalan Gebeng 2/6, Sungai Karang	
+Gebeng Industrial Area	9978	46464	72	95	0	Jalan Gebeng 2/6, Sungai Karang	
 Aiman Kitchen Seafood	26993	2743	95	94	1	3, 26080, Sungai Karang	
 Gebeng Station Cafe	32927	17109	2	94	1	Jalan Kuantan - kemaman, Kg Baru gebeng Gebeng, Sungai Karang, 26080	+60137812041
 King's Barbershop Balok	18044	65349	110	94	0	Balok	+60183635494
@@ -43,7 +43,7 @@ Petronas Taman Balok Makmur	17362	56174	41	90	0	Lot 4401, Taman Balok Makmur, Ge
 Surau As-Syakirin Balok Perdana Kuantan	7167	61886	98	90	0	Sungai Karang	
 CSA Chemicals Sdn Bhd	47900	45018	303	89	0	Lot 1863A, Wisma ChemStationAsia, Jalan Pelabuhan 3/3, Kuantan Port, 25050	+16095834024
 Green Garden Event Space	17709	65054	127	89	1	LOT 106986 JALAN BALOK SEJAHTERA TAMAN BALOK JAYA , 26100 KUANTAN, PAHANG	+60102407913
-Kampung Balok Pantai	7520	62134	22	89	1	15 Lorong Baluk Perdana 5/6, Balok, 26100	
+Kampung Balok Pantai	7520	62134	22	89	0	15 Lorong Baluk Perdana 5/6, Balok, 26100	
 Petronas Chemicals MTBE	16873	48710	303	89	1	Lot 111, Kawasan Industrial Gebeng, Pahang, Sungai Karang, 26080	+6095856700
 BASF PETRONAS Chemicals Sdn. Bhd	1530	42276	303	88	1	Gebeng, Sungai Karang	+6095687777
 Pasar Malam Balok Perdana	9187	58791	252	88	1	Balok Perdana, Gebeng	
@@ -53,7 +53,7 @@ Sna Energy M Sdn Bhd	9517	47194	45	88	1	13 Jalan Gebeng 2/8, Sungai Karang, 2608
 Swiss-Grand Beach Resort Kuantan	10404	49631	1	88	0	2656-2657 Mukim Sungai Karang, 26100	+6095488288
 Wasco Coatings Malaysia	35612	32976	26	88	1	Sub Lot 2, Kawasan Perindustrian Miel, Gebeng, KM 25 Jalan Kuantan-Kemaman, Kampung Gebeng, 25720	+6095838456
 Asturi Metal Builders Sdn Bhd	23426	51846	522	87	1	Lot 74-A Jalan Gebeng 1/6, Kuantan, Balok, 26080	+6095833888
-Caltex Kampung Sungai Ular	34190	17646	41	87	1	18a Lorong Sungai Ular Jaya 10, Sungai Karang, 26080	+6095821014
+Caltex Kampung Sungai Ular	34190	17646	41	0	0	18a Lorong Sungai Ular Jaya 10, Sungai Karang, 26080	+6095821014
 EC EXcel Wire Sdn,bhd Gebeng	18426	51079	233	87	1	Jalan Industri Gebeng, Balok	
 SN1 Motor	17584	57651	189	87	1	4 Jalan Balok Makmur 1, 26100	
 Sekolah Kebangsaan Balok Baru	16348	59267	50	87	0	Balok, 26100	+6095801311
@@ -73,8 +73,8 @@ Pelabuhan Kuantan	49004	51789	127	84	1	Sungai Karang	+60169305488
 Petikemas Engineering Sdn Bhd	20571	51433	45	84	1	Petikemas Engineering , Lot 1/6 , Kawasan Perindustrian Gebeng, Kuantan, 26080	+6095838384
 Taman Seberang Balok..	20679	64556	27	84	1	Balok	+60142635677
 Taman Seberang Balok..	18494	63529	27	84	1	Balok	+60142635677
-FS Specialist Kuantan Sdn Bhd	12304	59325	262	83	1	31 Lorong Baluk Perdana 1/10, Balok, 26100	+60193047098
-FS Specialist Kuantan Sdn Bhd	7145	62614	262	83	1	31 Lorong Baluk Perdana 1/10, Balok, 26100	+60193047098
+FS Specialist Kuantan Sdn Bhd	12304	59325	262	83	0	31 Lorong Baluk Perdana 1/10, Balok, 26100	+60193047098
+FS Specialist Kuantan Sdn Bhd	7145	62614	262	0	0	31 Lorong Baluk Perdana 1/10, Balok, 26100	+60193047098
 GardenHomestay Balok Perdana	6735	59823	1	83	1	Balok, 26100	+60139591436
 Knm Group Sdn Bhd	22823	50788	236	83	1	Balok	+6095838346
 Masjid al-Mustaghfirin	10307	8811	90	83	1	Sungai Karang	
@@ -101,7 +101,7 @@ cuma.cafe	8448	58684	28	80	1	1 Lorong Baluk Perdana 5/1, Balok, 26100	+601641332
 Bakticon Engineering Sdn Bhd	48958	56634	150	79	0	Lot 4262, Jalan Pelabuhan - Kuantan, Sungai Karang	+6095836898
 Bakticon Engineering Sdn Bhd	31726	53819	244	79	1	4262, Jalan Kuantan, Balok, 26080	+6095837898
 Fauzan Homestay	32427	14216	70	79	1	8, Lorong Sungai Ular Damai 2, Sungai Karang, 26080	+60163202628
-Gebeng Industrial Area	13914	52968	72	79	1	Jalan Gebeng 2/6, Sungai Karang	
+Gebeng Industrial Area	13914	52968	72	0	0	Jalan Gebeng 2/6, Sungai Karang	
 Gerai Buah - Buahan Matchus	17652	56381	74	79	0	No 27 Lot Gerai, Balok	
 Pondok Polis Kawasan Perindustrian Gebeng	9431	46940	48	79	0	Jalan Gebeng 2/8, Sungai Karang, 26100	+6095519999
 Taman Sg Ular Jaya	35452	17296	27	79	0	14 Lorong Sungai Ular Jaya 10, Sungai Karang, 26080	
@@ -153,7 +153,7 @@ Taman Perumahan Balok Makmur	18585	57889	64	76	0	Balok
 Kuantan Port, Tg Gelang	51029	55319	6	75	0	Wisma KPC, KM 25 Tanjung Gelang, PO Box 199, Sungai Karang, 26100	+6095863888
 Masjid AMSAS	10188	9086	36	75	1	Unnamed Road, 26100, Sungai Karang	
 New Deep Water Terminal	37689	51407	8	75	0	Gebeng	
-Polyplastics Asia Pacific Sdn Bhd	13579	31602	438	75	1	Lot 135, Gebeng Industrial Estate, Sungai Karang, 26080	+6095858200
+Polyplastics Asia Pacific Sdn Bhd	13579	31602	438	0	0	Lot 135, Gebeng Industrial Estate, Sungai Karang, 26080	+6095858200
 Balok Makmur	18477	60185	80	74	0	No 24, Lrg Balok Makmur 36, 26100	
 Balok Perdana Workshop	8994	58809	150	74	1	Lorong Baluk Perdana 3/4, Balok, 26100	+60179986205
 Paras Saksama Sdn. Bhd.	16969	36563	41	74	1	No. A5,, Jalan Gebeng 3/2, Kuantan, 26080	+6095836387
@@ -166,7 +166,7 @@ Boccard (M) Sdn Bhd	6542	45530	243	72	0	Lot 47, Sungai Karang
 Eastman Chemical	17430	42418	303	72	1	118 & 119, Jalan Gebeng 2/4, Gebeng Industrial Estate, Sungai Karang, 26080	+6095856100
 Fgv Transport Services Sdn Bhd Depoh Kuantan	7577	58166	4	72	1	68 Jalan Gebeng 1/24, Sungai Karang, 26100	+6095838235
 Gas Malaysia	23563	49709	303	72	1	Lot 104, Jalan Gebeng 1/6, Balok, 26080	+6095836340
-NIOSH Wilayah Pantai Timur (Kuantan)	19649	61485	63	72	1	111 Lorong Seberang Balok 104, 26080	+6095807028
+NIOSH Wilayah Pantai Timur (Kuantan)	19649	61485	63	72	0	111 Lorong Seberang Balok 104, 26080	+6095807028
 Pelabuhan Kuantan	8004	61791	307	72	0	Jalan Kuantan - Kemaman, Sungai Karang	
 Perumahan Seberang Balok,Balok Kuantan	18420	62011	64	72	0	Balok	
 Petrosystems Sdn Bhd	17293	37222	72	72	0	A1, Gebeng Industrial Area	
@@ -174,7 +174,7 @@ Taman Seberang Balok, Seberang Balok Kuantan.	22789	60191	64	72	0	2 Lorong Seber
 Aishah Selera Timur	9785	58290	2	71	1	31 Lorong Baluk Perdana 3/4, Balok, 26100	+60179691692
 Bandar Kuantan	33410	15751	64	71	0	Sungai Karang	
 Che Nah Station	22243	61303	2	71	0	19, Jln Kuantan - Kemaman, Balok, 26080	+60179672964
-NIOSH Wilayah Pantai Timur (Kuantan)	22755	60295	63	71	1	111 Lorong Seberang Balok 104, 26080	+6095807028
+NIOSH Wilayah Pantai Timur (Kuantan)	22755	60295	63	0	0	111 Lorong Seberang Balok 104, 26080	+6095807028
 PDB Kuantan Fuel	50409	46338	72	71	1	Jalan Pelabuhan 3/5, Kuantan, 26080	+6095833801
 Pasar mini SBN	19154	64029	31	71	1	Balok	
 Petronas Chemical Group (MTBE Gebeng)	17027	48246	124	71	1	Petronas Chemicals MTBE, Sungai Karang	
@@ -192,7 +192,7 @@ Lembaga Pelabuhan Kuantan	44771	54280	243	69	0	Tanjung Gelang, Peti Surat 161,Pa
 R.M Leopad Sdn Bhd	10052	46708	6	69	0	29 Jalan Gebeng 2/6, Sungai Karang, 26100	+6095801350
 Tanjung Gelang Installation (Shell)	47655	42016	243	69	0	Shell Installation Tanjung Gelang, Kuantan	
 SGS Malaysia - Kuantan (A1 Gebeng)	9301	47001	72	68	0	A1, Jalan Gebeng 2/6, Sungai Karang, 26080	+6095835053
-Sar Kafa Al-Khairiah Balok Baru	17299	58244	287	68	0	Penghujung Lorong 9, Balok Baru 26100 Kuantan	+60109218164
+Sar Kafa Al-Khairiah Balok Baru	17299	58244	287	0	0	Penghujung Lorong 9, Balok Baru 26100 Kuantan	+60109218164
 nanostix_sbrg.balok_kuantan	17607	57576	286	68	0	2 Jalan Balok Makmur 1, 26100	
 Masjid Perumahan T.L.D.M.	10450	61119	90	67	0	Balok	
 PapaMama Homestay Cherating	32779	14491	70	67	0	Jln Kuantan - Kemaman, Sungai Karang, 26060	+60199996030
@@ -219,7 +219,7 @@ Kedai Nasi Ayam Pak Hassan	35015	21013	44	63	0	5, batu 20, Sungai Karang, 26080	
 PChem Supply & Services	23119	60849	477	63	0	A13 & A15, Lorong Seberang Balok 5/1, Jln Kuantan - Kemaman, 26100	+6095838350
 PETRONAS Chemicals Mtbe Sdn. Bhd.	22141	47726	41	63	0	Lot 111/112, Gebeng Industrial Estate, Balok, 26080	+6095359700
 Pasar malam balok makmur	18102	56984	252	63	0	Jalan Pintasan Kuantan, Balok, 26100	
-Pasar malam balok makmur	6536	63052	252	63	0	Jalan Pintasan Kuantan, Balok, 26100	
+Pasar malam balok makmur	6536	63052	252	0	0	Jalan Pintasan Kuantan, Balok, 26100	
 Ri Rizq Sdn Bhd	6354	58959	233	63	0	2 Jalan Gebeng 1/24, Sungai Karang, 26080	+6095807746
 SM Homestay	18574	59056	1	63	0	49a Lorong Baluk Makmur 34, Balok, 26100	+60172229624
 Stesen Komunikasi TLDM Padang Hangus	28483	33795	132	63	0	Kampung Gebeng, 26100	
@@ -232,10 +232,10 @@ Homestay D'Gebeng	11093	60032	70	62	0	4 Lorong Baluk Perdana 1/5, Balok, 26100	+
 Kedai Makan Moklong Tomyam	10006	59275	2	62	0	G1,G2, MEDAN SELERA & PELBAGAI, Balok, 26080	+60104015256
 Petronas bandar al-Muktafi Bilal Shah	11195	49164	41	62	0	Sungai Karang	
 Restaurant Sai Buri	5011	58869	2	62	0	29 Jalan Gebeng 1/27, Sungai Karang, 26080	+60145113188
-Basf Petronas Chemicals	8368	47844	303	61	0	BASF PETRONAS Chemicals Sdn. Bhd., Jalan Gebeng 2/1, Kawasan Perindustrian Gebeng, 26080 Kuantan, Malaysia, Sungai Karang	+60376121088
+Basf Petronas Chemicals	8368	47844	303	0	0	BASF PETRONAS Chemicals Sdn. Bhd., Jalan Gebeng 2/1, Kawasan Perindustrian Gebeng, 26080 Kuantan, Malaysia, Sungai Karang	+60376121088
 Homestay by Swiss Garden Resort Residence Kuantan	33109	54265	1	61	0	Unit S2-6-17, Level 6, Block 2, Swiss Garden Residence, Kampung Sungai Karang	+60199827952
 Madrasah Huffaz Al-Munirah-MHAM	21162	62143	50	61	0	LOT 703C JALAN KEMAMAN, SUNGAI KARANG DARAT, Balok, 26100	+60189009968
-Seaview TimurBay Kuantan	17254	64869	70	61	0	TB11-3A, Timurbay Seafront Residence, Jln Kuantan-Kemaman, Sg Karang, Sungai Karang, 26100	+60122353570
+Seaview TimurBay Kuantan	17254	64869	70	0	0	TB11-3A, Timurbay Seafront Residence, Jln Kuantan-Kemaman, Sg Karang, Sungai Karang, 26100	+60122353570
 Sebarau Tech Engineering & Services (M) Sdn. Bhd.	10000	53595	45	61	0	Jalan Gebeng 1/2, Kuantan, 26080	+6095836478
 Sinaran Safware Sdn Bhd	9443	46532	262	61	0	b8, Jalan Gebeng 2/7, Sungai Karang, 26100	+6095837589
 Yayna Homestay Balok	20861	64465	70	61	0	Lorong Seberang Balok 3/5, 26080	+60199986834
@@ -271,7 +271,7 @@ Kuantan, Gebeng - Niefaris GuestHouse	38633	27057	1	55	0	11 Lorong Sungai Ular P
 Warung Tieza	19791	63716	121	55	0	3 1926, Jln Kuantan - Kemaman, Balok, 26100	+60109293219
 Akma & Ilyas Resources	17663	56415	222	54	0	B10, Lorong 1, Taman Balok Makmur, 26100	+60176671030
 Arul electrical enterprise	26493	2033	45	54	0	20 a kampung sungai ular, Sungai Karang, 26080	+60139322650
-Arul electrical enterprise	15064	52800	45	54	0	20 a kampung sungai ular, Sungai Karang, 26080	+60139322650
+Arul electrical enterprise	15064	52800	45	0	0	20 a kampung sungai ular, Sungai Karang, 26080	+60139322650
 Repair Handphone Balok +60129171384	9158	58681	6	54	0	G47 Medan selera dan pelbagai,\nTaman balok perdana ,\nJalan kuantan by pass\n26100 kuantan ,Pahang	
 SAZ sparepart balok perdana	9187	58734	150	54	0	48 Lorong Baluk Perdana 3/4, Balok, 26100	+601157725150
 Taman balok fajar	17754	65326	64	54	0	12, Lorong Seberang Balok 1, 1, Taman balok fajar, 26080	

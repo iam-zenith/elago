@@ -8,14 +8,14 @@ SMK Simpang Bekoh	22146	9563	254	96	0	Smk Simpang Bekoh, Chabau, 77100	+60652360
 Living Nature Sdn Bhd	65126	57297	72	95	1	Tangkak, 84900	+6069783111
 SJK Pay Hsien	3436	64532	40	95	1	Sjk (c) Pay Hsien, Chin Chin, 77000	+6065247044
 Smartwood Industries	65234	57314	821	95	1	1168,Batu 19, Tangkah, 84900	+60172451606
-Taman Sri Chinchin8,jasin	870	64761	27	95	1	Taman Sri Chinchin8, Chin Chin	
+Taman Sri Chinchin8,jasin	870	64761	27	95	0	Taman Sri Chinchin8, Chin Chin	
 Kem Tasik Biru	4500	63052	1	94	0	kg Tebat,Jalan lombong Chin Chin, 77000	+60122252945
 Masjid Jamek Kampung Payamas	52690	65527	36	94	0	Tangkak, 84900	
 Klinik Kesihatan Simpang Bekoh	23218	10390	295	93	0	Simpang Bekoh, Chabau, 77100	+6065236033
 Caltex Tangkak	62805	60800	41	91	1	No. 212, Jalan Payamas, Tangkak, 84900	
 Little Caliphs Gemas	13300	40960	106	91	0	No 3, Jalan Mewah 1, Pusat Perniagaan Mewah, Gemas	+60106598000
 Masjid An-Nuur KMJ	62594	65156	36	91	1	Johor Matriculation College, Tangkak, 84900	
-Warisan Homestay Kampung Chinchin	4107	63021	70	91	1	Warisan Homestay Kampung Chinchin, Melaka, 77000	+60122718390
+Warisan Homestay Kampung Chinchin	4107	63021	70	91	0	Warisan Homestay Kampung Chinchin, Melaka, 77000	+60122718390
 Namah Timber & Hardware Sdn Bhd, 南马木业五金有限公司	56109	65084	71	90	1	Lot 1977, Batu 18 1/4, Jalan Muar, Tangkak, 84900	+6069782370
 Masjid Al Junid Kampung Chin Chin	2298	60534	36	88	1	Chin Chin, 77000	
 Sri Sakthi Ashram Malaysia	39959	48851	90	88	1	Lot 113, 84900	+6069789769
@@ -32,10 +32,10 @@ Gelanggang Futsal Majlis Daerah Tangkak	17880	59191	458	82	1	Jln Sialang, Tangka
 Haqa Group Cendolan	63317	60360	74	82	1	1 Jalan Payamas, Tangkak, 84900	+60142757811
 Kg. Chohong Jasin Melaka	16878	56920	64	82	0	Kampong Chohong, Tangkak	+6065246001
 Mydin Jasin	21982	9379	92	81	1	Chabau	+6065210834
-Dapur Inas Catering	21964	62178	147	80	1	Mlo 3627,jalan sialang\n, Tangkak, 84900	+601135429694
+Dapur Inas Catering	21964	62178	147	0	0	Mlo 3627,jalan sialang\n, Tangkak, 84900	+601135429694
 Kolej Matirkulasi Johor	63334	60461	137	80	1	Pusat Sumber Zaaba, Jalan Payamas, Ledang, Johor, 84900	
-Taman Sri Chinchin8,jasin	887	53255	27	79	0	Taman Sri Chinchin8, Chin Chin	
-ZE Garage Auto Detailing	4130	63044	87	78	0	PLOT 11&12 Jalan IKS Air Panas 3, Jasin, 77200	+601125632193
+Taman Sri Chinchin8,jasin	887	53255	27	0	0	Taman Sri Chinchin8, Chin Chin	
+ZE Garage Auto Detailing	4130	63044	87	0	0	PLOT 11&12 Jalan IKS Air Panas 3, Jasin, 77200	+601125632193
 Jaya Motor | Chin Chin	4380	63147	268	77	1	J 3837 Jalan Chin-Chin, 77000	+6065292435
 KSK Auto Trading	62936	60574	61	77	0	No 8, Jalan Payamas, Taman Industri Payamas, Tangkak, Ledang, 84900	+60122269262
 Kg ChinChin Jasin, Melaka	2531	61306	64	77	0	Chin Chin	
@@ -58,7 +58,7 @@ Masjid Chinchin Jasih	2258	60367	90	72	1	Chin Chin
 Sekolah Kebangsaan Chohong	17350	57078	50	72	1	Tangkah	
 Masjid KG Chabau.	20047	19128	36	71	1	Kampong Chabau	
 Surau Kampung Rumpai Chenderah	6792	57597	36	71	1	Surau, Chin Chin, 77000	
-Kampung Chin Chin Jasin Melaka	4533	63370	471	70	0	Batu 22 1/4 Kampung Chinchin Jasin Melaka, Chin Chin, 77000	
+Kampung Chin Chin Jasin Melaka	4533	63370	471	0	0	Batu 22 1/4 Kampung Chinchin Jasin Melaka, Chin Chin, 77000	
 Masjid Al-Hidayah Kampung Chabau	20098	19208	90	70	1	Kampong Chabau	
 Anjung Bonda Homestay	23074	15365	127	69	0	Ja 5475, Chabau	+10166695239
 Sekolah Kebangsaan Chabau	20110	19454	50	69	0	Kampung Chabau, Jasin, 77100	+6065236686
@@ -71,7 +71,7 @@ Homestay anakku sayang	63243	60401	70	65	0	3 Jalan Muar-Segamat, Tangkak, 84900	
 Suasa Kreatif	64995	57216	6	64	0	No. 1168, Batu 19, Jalan Segamat, Tangkah, 84900	
 Thom Shem Electronic Sales and Services	62981	60587	72	63	0	No. 16, Jalan Payamas, Taman Payamas, Tangkak, 84900	+6069782515
 Gelanggang Squash, Kolej Matrikulasi Johor	62447	64493	63	62	0	Tangkak	
-Nasi Lemak Ikan Bakar	23927	11266	211	62	0	JA 956 Lot 112, Jln Simpang Bekoh 1, Jasin, 77100	+60183231082
+Nasi Lemak Ikan Bakar	23927	11266	211	0	0	JA 956 Lot 112, Jln Simpang Bekoh 1, Jasin, 77100	+60183231082
 Restaurant payamas	63283	60402	2	61	0	9, Jalan Payamas, Tangkak, 84900	+60192406484
 SK Paya Mas - SkyMas	55329	65342	50	61	0	Tangkak	+6069787621
 Koperasi Chabau Melaka Berhad	23398	10722	31	60	0	1528, M15, Chabau, 77100	+60126813986

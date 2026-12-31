@@ -16,7 +16,7 @@ Baiduri Kitchen	58401	12074	3	98	1	Geliga, Cukai	+60129780095
 KPS Dentalcare - Klinik Pergigian Syarifah Geliga, Kemaman	54960	17732	35	98	0	K-3110, Jln Kuantan - Kemaman, Taman Geliga Sakti, Cukai, 24000	+60198834161
 Laguna IKAN BAKAR	58914	6765	95	98	1	195, Jalan Kuantan, Cukai	+60134519529
 SMK Geliga	57451	1816	102	98	1	Kampung Geliga, Kemaman, Cukai, 24000	+6098681440
-Sekolah Menengah Agama Al-Falah	47410	9722	50	98	0	SMA AL-FALAH KEMAMAN, Cukai, 24000	+6098591515
+Sekolah Menengah Agama Al-Falah	47410	9722	50	0	0	SMA AL-FALAH KEMAMAN, Cukai, 24000	+6098591515
 Taman Banggol Indah	40732	21952	27	98	1	Taman Banggol Indah, Banggul, 24000	
 Taman banggol permai	47070	17265	77	98	1	297, Jln BP 1/8, Banggul, 24000	
 The MikiGen Kidz Play and Learning	53680	16133	106	98	1	Lot 1053, Taman Desa Sri Geliga 2, Cukai, 24000	+60199837166
@@ -28,7 +28,7 @@ MR. DIY	37842	16103	38	97	1	LOT NO. 182 (G & 1ST), 183 (G, 1ST & 2ND) & 184 (G, 
 Matt Acca Ikan Bakar Petai	57258	961	2	97	0	lot 1382, jln geliga kg geliga besar, Cukai, 24000	+60145298010
 Mutiara Restaurant	35805	57213	429	97	1	Jalan CM 3, Sungai Karang, 26080	+6095819133
 Nasi Goreng Udang Petai Kemaman	57258	961	2	97	0	lot 1382 jalan geliga besar kampung geliga besar, Cukai, 24000	+60145298010
-Nasi Goreng Udang Petai Kemaman	56251	6643	2	97	1	lot 1382 jalan geliga besar kampung geliga besar, Cukai, 24000	+60145298010
+Nasi Goreng Udang Petai Kemaman	56251	6643	2	0	0	lot 1382 jalan geliga besar kampung geliga besar, Cukai, 24000	+60145298010
 Cherating Eastana Beach Resort	28427	65202	1	96	1	Lot 1/772 Pantai Cherating, Sungai Karang, 26080	+6095819378
 Maznah Guest House	25376	64837	1	96	0	Kampung Lama, Sungai Karang, 26080	+6095819307
 Restoran Asam Pedas Selera Kampung	56343	14610	16	96	1	PT 11622, Jln Kuantan - Kemaman, Cukai, 24000	
@@ -69,13 +69,13 @@ Club Med Cherating	36220	57231	0	92	0	Hvom 29th miles Jalan Kuantan -Kemaman Pah
 Gerai D'Bira Bukit Geliga	55301	5657	2	92	0	Cukai, 24000	
 Grand Auto Service	55375	17523	150	92	1	K205, Banggul, 24000	+60199725805
 HNK Residence	55039	17840	1	92	1	K2111 Tingkat Atas Tmn Geliga Sakti Jln Ktn - Kmn Geliga Besar, Banggul, 24000	+6098686818
-Homestay Mzr Kemaman	53452	20099	1	92	1	lot 16222, Geliga pantai, Banggul, 24000	+60199882335
+Homestay Mzr Kemaman	53452	20099	1	92	0	lot 16222, Geliga pantai, Banggul, 24000	+60199882335
 Kmn outboard centre	42871	21979	150	92	1	1330, Lorong Paya Berenjut 10, Banggul, 24000	+60166922861
 Masjid Kampung Paya Berenjut	44275	22056	36	92	1	1087, Lorong Paya Berenjut 11, Banggul, 24000	
 Santhai Cafe	53907	22794	3	92	1	24000, Taman Perumahan Perwaja, PT 12140 Corner Lot,Ground Floor,Bangunan Kedai 3 Tingkat, Banggul	+60192552526
 Akademi Al-Quran Al-Labeeb	47410	9722	50	91	0	No 48 1st floor,Jalan Putra A/2,Taman Bandar Putra,Kg Mak Lagam, Banggul, 24000	+60132174839
 Bahtera Ayah Man	49987	24521	16	91	1	Jalan Kuantan-Kemaman, Banggul	
-Homestay Mzr Kemaman	59255	10367	1	91	1	lot 16222, Geliga pantai, Banggul, 24000	+60199882335
+Homestay Mzr Kemaman	59255	10367	1	0	0	lot 16222, Geliga pantai, Banggul, 24000	+60199882335
 Matrix Maintenance Sdn. Bhd.	52280	3964	124	91	1	PT 15746, Kawasan Perindustrian Jakar 3, Kemaman, 24000, Cukai, Terengganu	+6098681880
 Pantai Chendor	52582	21318	22	91	1	Cendor, Sungai Karang	+60179517276
 Paradise Cafe	29240	65066	10	91	1	826 Residence Inn Mukim Sg Karang,Cherating, Sungai Karang, 26080	+6095819333
@@ -86,7 +86,7 @@ Cahaya Mesra Seafood	58180	10622	3	90	1	Fasa 3, Cukai, 24000	+60126694537
 Club Med Zen Pool	35578	63252	217	90	0	Unnamed Road, Kampung Kubang Ikan, 26080	
 Keropok Lekor Nurmiza	48929	25088	2	90	1	Sungai Karang, 24000	+60193678785
 Kilang Keropok Araf Ori Kemaman Terengganu	45755	22364	360	90	0	PT 12154, Jln Banggol Permai, Kg Paya Berenjut, Banggul, 24000	+60179610006
-Kilang Keropok Araf Ori Kemaman Terengganu	49157	20432	360	90	1	PT 12154, Jln Banggol Permai, Kg Paya Berenjut, Banggul, 24000	+60179610006
+Kilang Keropok Araf Ori Kemaman Terengganu	49157	20432	360	0	0	PT 12154, Jln Banggol Permai, Kg Paya Berenjut, Banggul, 24000	+60179610006
 Pusat Tuisyen Pintar An Nur	37216	16661	287	90	1	Tingkat 1, Kg. Mak Lagam, 20 & 21, Jalan Putra A/2, Banggul, 24000	+60169357314
 SAZ Marine & Engineering	38046	29057	309	90	1	Lot 24895,Jalan Kuantan-Kemaman,Kampung Kubang Ikan,Cherating 26080 Kuantan Pahang., Sungai Karang	+60199895707
 Surau Flat Fikri Cukai Kemaman	54487	8002	36	90	1	7, Jalan Flat Desa Fikri, Cukai, 24000	
@@ -153,20 +153,20 @@ Kampung chendor	37938	27892	564	84	1	jalan kuantan kemaman, Sungai Karang, 26080
 Keropok Cap Bubu	51592	24008	230	84	0	Jln Kuantan - Kemaman, Banggul, 26080	
 Klinik rabiah	57776	13055	159	84	1	K200, Taman Baiduri Geliga Besar, Cukai, 24000	+6098683684
 Langsir & Decor	54869	17824	187	84	1	K3111, Taman Geliga Sakti, Jalan Kemaman-Kuantan, Banggul, 24000	+60199175488
-Madrasah Syeikh Abdul Malik - MASIK	43383	26399	50	84	1	LOT2314, JALAN KUANTAN-KEMAMAN, CHENDOR, Sungai Karang, 26080	+6098681049
+Madrasah Syeikh Abdul Malik - MASIK	43383	26399	50	0	0	LOT2314, JALAN KUANTAN-KEMAMAN, CHENDOR, Sungai Karang, 26080	+6098681049
 Perpustakaan Desa Masjid Geliga	57190	7177	137	84	0	Masjid Besar Geliga, Cukai	
 Restaurant Ridzuan Wong	58732	10199	16	84	1	3, gerai ,pantai teluk mak nik, Cukai, 24000	+60148423911
 Tan Chong Sevice Centre Kemaman	53031	9556	61	84	1	Cukai	+6098683568
 DD Plastic Sdn Bhd	53259	4249	124	83	1	Lot PT 10014, Cukai, 24000	+6098681102
-Hvac Experts Sdn Bhd	53247	9350	143	83	1	LOT NO 9434, LJ YARD E-1, KAWASAN PERINDUSTRIAN TELUK KALONG, Cukai, 24000	+6098632601
-Hvac Experts Sdn Bhd	53424	5386	143	83	1	LOT NO 9434, LJ YARD E-1, KAWASAN PERINDUSTRIAN TELUK KALONG, Cukai, 24000	+6098632601
+Hvac Experts Sdn Bhd	53247	9350	143	83	0	LOT NO 9434, LJ YARD E-1, KAWASAN PERINDUSTRIAN TELUK KALONG, Cukai, 24000	+6098632601
+Hvac Experts Sdn Bhd	53424	5386	143	0	0	LOT NO 9434, LJ YARD E-1, KAWASAN PERINDUSTRIAN TELUK KALONG, Cukai, 24000	+6098632601
 Kedai Keropok Cap Gasing	55164	18805	28	83	1	Near simpang berenjut, Banggul	+6098683818
 Keropok Lekor Syuhada	51080	24320	2	83	0	Keropok Lekor Syuhada, Kampung Chendor Sempadan, Banggul, 26200	+60134442457
 Klinik Azmi Sdn Bhd	54920	17693	34	83	0	K - 3109, Geliga Besar, Banggul, 24000	+6098683736
 Lepak Station	56092	6485	74	83	1	Dataran Masjid Geliga, Cukai, 24000	+60139454547
 Mesra.Dobi Laundry Service	54857	18023	100	83	1	Lot 2114, Taman Geliga Sakti, Terengganu, Banggul, 24000	+60137352176
-Sucree Dnadh	40670	21370	2	83	1	Lot 1587, Jalan Paya Berenjut, Banggul, 24000	+60145179490
-Sucree Dnadh	53657	18813	2	83	1	Lot 1587, Jalan Paya Berenjut, Banggul, 24000	+60145179490
+Sucree Dnadh	40670	21370	2	83	0	Lot 1587, Jalan Paya Berenjut, Banggul, 24000	+60145179490
+Sucree Dnadh	53657	18813	2	0	0	Lot 1587, Jalan Paya Berenjut, Banggul, 24000	+60145179490
 Warung Rohayu	42899	22646	44	83	1	1273, Lorong Paya Berenjut 1/1, Banggul, 24000	+60105713536
 Keropok Cap Tenggiri	59090	8963	2	82	1	Cukai, 24000	+60129542089
 PC CAR SPA	51495	3258	404	82	1	LOT PT 16535, Cukai, 24000	+601129999115
@@ -229,13 +229,13 @@ Megi Ketam Bistro	55062	5544	95	76	1	No. 1 Gerai Pelbagai Geliga,, Geliga, Cukai
 Testex	51103	5464	233	76	1	Lot 15668, Kawasan Perindustrian Jakar 3, Terengganu, Cukai, 24000	+6098684873
 Wahida Homestay	48122	16856	1	76	1	No 465, Jalan BP 2/6, Banggul, 24000	+601129099672
 Warong Awang Ikan Bakar	31436	53724	16	76	1	Cherating Jalan Kemaman, Kampung Chendor, Sungai Karang, 26080	+6099648421
-ANZ Engineering Sdn. Bhd.	47246	10000	233	75	1	7191 ANZ YARD, JALAN MAK LAGAM, Banggul, 24000	+60129388100
-ANZ Engineering Sdn. Bhd.	51086	8243	233	75	1	7191 ANZ YARD, JALAN MAK LAGAM, Banggul, 24000	+60129388100
+ANZ Engineering Sdn. Bhd.	47246	10000	233	75	0	7191 ANZ YARD, JALAN MAK LAGAM, Banggul, 24000	+60129388100
+ANZ Engineering Sdn. Bhd.	51086	8243	233	0	0	7191 ANZ YARD, JALAN MAK LAGAM, Banggul, 24000	+60129388100
 Kampung Mak Lagam	44265	11713	64	75	0	Jalan Mak Lagam Harmoni, Banggul, 24000	
 Kg Pasir Minal	58948	9298	64	75	0	Cukai	
 Petron Geliga kemaman	57821	13142	41	75	0	Petron Geliga ,Lot 4648 Taman Baiduri, Cukai, 24000	+6098686810
 Pintu Gerbang Kemaman - Kuantan	55461	17229	6	75	0	Taman Perwaja, Banggul, 24000	+60109084141
-Pintu Gerbang Kemaman - Kuantan	53561	23019	6	75	0	Taman Perwaja, Banggul, 24000	+60109084141
+Pintu Gerbang Kemaman - Kuantan	53561	23019	6	0	0	Taman Perwaja, Banggul, 24000	+60109084141
 Selera Al-Badru	49627	24620	2	75	0	14A, Banggul, 26080	+60164631044
 Shikin Perodua	54009	5131	189	75	0	PERODUA KEMAMAN, Cukai, 24000	+60199870464
 Taman Fikri, Kemaman	50409	13166	64	75	0	Cukai	
@@ -326,7 +326,7 @@ Tahfiz Darul Mahabbah	59738	11997	90	62	0	Jalan Pantai teluk mak nik, Cukai, 240
 restorantepisungai	31334	56538	2	62	0	Restoran TepiSungai, Jalan Kuantan-Kemaman, Cherating, Sungai Karang, 26080	+601175210352
 Asrizan Brainwork Ent.	48929	17747	188	61	0	No 5 Jalan GS 1/5 Taman Geliga Saujana, Cukai, 24000	
 Farimi Homestay Kuala Kemaman Beach View	54807	14454	70	61	0	1439 Kg Kuala Kemaman, Cukai, 24000	+60139488944
-Farimi Homestay Kuala Kemaman Beach View	47331	21226	70	61	0	1439 Kg Kuala Kemaman, Cukai, 24000	+60139488944
+Farimi Homestay Kuala Kemaman Beach View	47331	21226	70	0	0	1439 Kg Kuala Kemaman, Cukai, 24000	+60139488944
 Mubin Brothers Pembekal Bahan Keropok	59016	10046	26	61	0	Lot 5561, 1, Jalan Geliga, Cukai, 24000	+60103107761
 Coway Kemaman	42297	24271	6	60	0	Lorong Paya Berenjut 11, Kampung Paya Berenjut, 24000 Chukai, Terengganu, Banggul	+60196133594
 Fahmi Hot Blenz	50960	2685	28	60	0	Jalan GCA 1, Cukai, 24000	+601126005152
@@ -345,7 +345,7 @@ Gulapong cafe	55705	15862	28	58	0	Jalan Besar Kuantan-Kemaman, Cukai, 24000	+601
 Maahad Tahfiz Al-Quran As Syakirin	52495	24801	52	58	0	Banggul, 24000	+60148349972
 Pro Act Engineering Sdn Bhd	20269	3899	233	58	0	2 Jalan Jakar, Cukai, 24000	+60179682113
 Raiaz Homestay	57514	24734	70	58	0	27, Lorong Chendor Perdana 3/5, Sungai Karang, 26080	+601116250652
-Yong Tau Foo Kemaman "melekat"	41852	18126	2	58	0	Jalan JPJ Mak Chili Kemaman\n\n, Cukai, 24000	+60194668028
+Yong Tau Foo Kemaman "melekat"	41852	18126	2	0	0	Jalan JPJ Mak Chili Kemaman\n\n, Cukai, 24000	+60194668028
 Akademi Al Quran ABS Al Firdaus	54835	18049	287	57	0	841, Jln Kuantan - Kemaman, Banggul, 24000	+60133371829
 Anna's Place	24939	64958	28	57	0	depan matahari hut, pantai cherating, no 8b jalan kemaman, Jalan Kampung Cherating Lama, Sungai Karang, 26080	+601112985711
 CarloRino	47410	9714	135	57	0	Lot 31, Ground Floor, Mesra Mall, Lot 6490, Jalan Kemaman/ Dungun, 24200 Kemasik, Kemaman Terengganu., Banggul	+6098642513
@@ -366,7 +366,7 @@ PTET Malaysia	32239	39541	603	56	0	Lot 10573, Kg Baru Chendor, Jalan Kuantan Kem
 SRC Global Resources	32944	192	287	56	0	Jalan Kemboja,Bandar Seri Bandi, Kemaman, 24000	+6098676079
 Simba homestay kemaman	54630	22178	70	56	0	AD-1 TAMAN PERWAJA, Banggul, 24000	+601120630769
 Taski Abim Al-Hidayah	57873	13543	106	56	0	Taman Baiduri, Cukai, 24000	+6098582222
-Koindah Mart - Pembekal Daging Frozen	48838	21051	6	55	0	Jalan Banggol Permai Kg Paya Berenjut, Banggul, 24000	+60139821272
+Koindah Mart - Pembekal Daging Frozen	48838	21051	6	0	0	Jalan Banggol Permai Kg Paya Berenjut, Banggul, 24000	+60139821272
 Mini Nursery A. Zack	40300	24604	298	55	0	Lot 1250, Sungai Karang, 24000	+60138424095
 Na-Dya Homestay	38650	27357	1	55	0	No 13, Perumahan Chendur Makmur, PT24091, Lorong Chendur Makmur 17, Sungai Karang, 26080	+60199170155
 Pasar Malam Selasa berenjut	47598	21843	252	0	0	Banggul	
@@ -379,7 +379,7 @@ Anjur Ekar Sdn.Bhd	52013	4775	303	54	0	Lot No Pt15650, Kilang Pmint Kawasan Peri
 GPMS Royale	56900	17642	554	54	0	No.1, Lot 2384, Taman Anggerik, Banggul, 24000	+60199173280
 Hashim Engineering	51575	4889	71	54	0	Lot 15661, Kilang PMINT, Kawasan Perindustrian Jakar 3, Cukai, 24000	+6098683135
 Pejabat Belia dan Sukan Kemaman	47917	9577	133	54	0	Jalan Mak Lagam, Banggul, 24000	+6098683030
-Refurbished Furniture Kemaman	58026	986	6	54	0	LOT 52608 TAPAK MEDAN SELERA KOPERASI MASJID GELIGA\n, Cukai	+601114227281
+Refurbished Furniture Kemaman	58026	986	6	0	0	LOT 52608 TAPAK MEDAN SELERA KOPERASI MASJID GELIGA\n, Cukai	+601114227281
 TNB SPJB Kemaman	54721	6937	210	0	0	Cukai	
 Baiduri Residence Kemaman	57349	13452	1	53	0	Taman Baiduri, Cukai, 24000	+60136945402
 Dakwah Unlimited Center	56434	15142	98	53	0	PT 11631, Tingkat 1, Persiaran Taman Pertama, Cukai, 24000	+60145479450
@@ -395,7 +395,7 @@ Matahari Holiday Huts	24960	65179	1	51	0	Sungai Karang, 26080	+60179247465
 Nufia Corner Medan selera Kemaman Trg	56280	6172	385	0	0	Nufia Corner Medan Selera Geliga, Cukai, 24000	+60179243564
 De' Dapur BenAisy	50955	5473	2	50	0	PT18751 Kawasan Industry Jakar3, Cukai, 24000	+60166716517
 Geliga Hotgrill	56536	6496	2	50	0	Jalan Masjid Geliga, Cukai, 24000	+60139229910
-Koindah Mart - Pembekal Daging Frozen	49271	17920	6	50	0	Jalan Banggol Permai Kg Paya Berenjut, Banggul, 24000	+60139821272
+Koindah Mart - Pembekal Daging Frozen	49271	17920	6	0	0	Jalan Banggol Permai Kg Paya Berenjut, Banggul, 24000	+60139821272
 Pejabat Tapak Pembinaan Masjid Kampung Mak Lagam	44065	11546	227	50	0	Jalan Mak Lagam Harmoni, Banggul, 24000	
 Perabot Terpakai Kemaman	37569	16336	86	50	0	no 106,107, 108, Jalan Putra A/4, Banggul, 24000	+60104016079
 Desa Rehat Cherating	25184	64673	64	0	0	Sungai Karang	+6095819351

@@ -45,7 +45,7 @@ SK Saints Thomas	65040	21651	40	89	1	Balok
 Usrah Terminal Autoservice	65222	41063	150	89	1	Lot 4583 Mukim Sg Karang, Jln Ktn-Kmn, Balok, 26100	+60199318588
 關丹雲夢山	29070	30173	257	89	1	Kampung Alor Batu, Kuantan, 26310	+60139419966
 Kotasas New Green TownShip Kuantan	3498	60053	77	88	1	KotaSAS,Kuantan,Pahang, 25200	+60139813963
-MiMi's Guest House Kuantan	59112	31380	1	88	1	19 Lorong Sungai Karang Darat 112, Balok, 26100	+60139993995
+MiMi's Guest House Kuantan	59112	31380	1	88	0	19 Lorong Sungai Karang Darat 112, Balok, 26100	+60139993995
 Sekolah Menengah Islam Al-Irsyad Balok	61616	40951	50	88	1	Lot 16/1224, Kampung Chengal Lempong, Kuantan, 26100	
 MJ Prima Muslim	46222	42687	106	87	1	No 15, Lorong 1/12, Bandar Damansara Kuantan, 26100	+601123806076
 Masjid Alor Batu	26003	25586	90	87	1	Kampung Alor Batu Jabor, Sungai Karang, 26150	
@@ -57,12 +57,12 @@ Taman Idaman Bayu, Balok, Kuantan	65450	22950	27	86	1	18 Lorong Chengal Lempong 
 Tmn Psj Sungai Karang Damai	63647	43315	64	86	0	Balok	
 MR DIY	47041	52594	38	85	1	LOT 11215, PSJ DAMANSARA, JALAN KUANTAN BYPASS, 26100	+60389611338
 Maahad Tahfiz Al-Quran Pengkalan Damar Sg.Karang Kuantan Pahang	65029	39292	52	85	1	Maahad Tahfiz al-Quran Pengkalan Damar Sungai Karang Kuantan Pahang ( MTAPD ), Balok	+601110137887
-MiMi's Guest House Kuantan	61383	33828	1	85	0	19 Lorong Sungai Karang Darat 112, Balok, 26100	+60139993995
+MiMi's Guest House Kuantan	61383	33828	1	0	0	19 Lorong Sungai Karang Darat 112, Balok, 26100	+60139993995
 Plaza Tol Jabor	24445	12909	8	85	1	East Coast Expressway	
 SHAS guesthouse at Swiss Garden Residence & Resort	46950	53753	80	85	1	Jalan Kuantan - Kemaman,  Mukim Sg.  Karang Pantai, Balok, 26100	+60129871274
 Surau Idaman Bayu	64648	23498	36	85	1	18, Lorong Chengal Lempong Baru 23, Balok, 26100	
 Timur Garden House KUANTAN	63653	38761	17	85	1	52, Lorong Sungai Karang Jaya 9, Balok, 26100	+60107698242
-Hana Homestay Sg Karang Pantai	65143	38977	70	84	1	11 Lorong Sungai Karang Jaya 1, Balok, 26100	+601125614798
+Hana Homestay Sg Karang Pantai	65143	38977	70	84	0	11 Lorong Sungai Karang Jaya 1, Balok, 26100	+601125614798
 Masjid Muamalat As Shariff	47462	35861	36	84	1	Kuantan, 26100	
 Taska Seri Damansara	47831	43421	106	84	1	17, Lorong BDK 1/16, Beserah, 25990	+601137545156
 MR.DIY	3737	60237	38	83	0	Ground & First Floor, Jalan KS 1/13 Kotasas, Jalan Sultan Ahmad Shah, Kuantan, 25200	+60389611338
@@ -80,8 +80,8 @@ ADENA BEACH Resort	61383	33828	1	80	0	LOT 1260 MUKIM SG KARANG, Balok, 26100	+60
 CMi Damansara Hall	49038	44291	72	80	1	19 Lorong BDK 1/8, Kuantan, 26100	+60169606478
 Damansara Hills 1	46717	45237	77	80	0	Damansara Hills 1, Beserah	
 Masjid Muamalat Assharif Damansara Kuantan	48184	35667	90	80	0	Masjid Muamalat Assharif, Bandar Damansara Kuantan, Sungai Karang, 26100	
-Taman Kristal,Sg. Karang,Kuantan.	55745	33193	27	80	1	2 Lorong Sungai Karang Maju 7, Balok, 26000	+601119327285
-Taman Kristal,Sg. Karang,Kuantan.	57941	31474	27	80	1	2 Lorong Sungai Karang Maju 7, Balok, 26000	+601119327285
+Taman Kristal,Sg. Karang,Kuantan.	55745	33193	27	80	0	2 Lorong Sungai Karang Maju 7, Balok, 26000	+601119327285
+Taman Kristal,Sg. Karang,Kuantan.	57941	31474	27	0	0	2 Lorong Sungai Karang Maju 7, Balok, 26000	+601119327285
 Depoh Alam Flora	60540	21346	129	79	0	Jalan Kuantan-kemaman, Balok	
 A1 Maju KotaSAS	4437	59980	16	77	0	Jalan KS 1/12, Kuantan, 25200	
 ASPA Cottage & Country Homes	47405	2559	300	77	0	Desa Aspa Taman Cottage, Kuantan, 26100	
@@ -118,11 +118,11 @@ Kampung Pandan DUA	46984	54493	64	75	0	Jalan Kuantan By Pass
 Taman Kg Padang Perdana	37359	65414	64	75	0	Kuantan	
 Timurbay By Fifth'd Studio	48048	50220	78	75	0	B-7-7 TIMURBAY SEAFRONT RESIDENCE,Kampung Sungai karang pantai,Jalan Kuantan-kemaman, 26080	
 Agro Tani Hakim	31630	39238	70	74	0	Lot 469, Kampung Bukit Rambutan, Kemaman, 24000	+601116021033
-IKEA Kuantan PS Sg.karang Darat Kuantan	65319	40756	6	74	0	No 3/34 KAMPUNG SUNGAI KARANG DARAT, Balok, 26100	+60163279282
+IKEA Kuantan PS Sg.karang Darat Kuantan	65319	40756	6	0	0	No 3/34 KAMPUNG SUNGAI KARANG DARAT, Balok, 26100	+60163279282
 Restoran Firdaus	47280	53132	16	74	0	Bersebelahan Taman Dato Abdul Rashid Salleh, Kuantan, 26100	
 Kampung Cengal Lempung, 26100 Balok, Pahang	65200	19417	471	73	0	25 Jalan Chengal Lempong 3, Balok, 26100	
 Kg. Gelugor	64807	56571	64	73	0	Beserah	
-JR Kuantan Care Centre	35629	64381	506	72	1	Lot 16120, Lrg IM 21/16, Politeknik Sultan Haji Ahmad Shah(POLISAS), Kuantan, 25200	+60164099623
+JR Kuantan Care Centre	35629	64381	506	72	0	Lot 16120, Lrg IM 21/16, Politeknik Sultan Haji Ahmad Shah(POLISAS), Kuantan, 25200	+60164099623
 Pasar Malam Taman Dato Abdul Rashid Salleh	46922	55604	196	72	0	Taman Dato Rashid, Kuantan, 26100	
 Bengkel Am Blade Azman Mohd	64756	26762	234	71	0	Lot 8996, Paya Empang, Lorong Tanjung Pisang, Balok, 26100	
 E Western & Tom Yam	55090	34983	2	71	0	1 Jalan Lengkok, Kuantan, 25150	+601114899580
@@ -152,7 +152,7 @@ Restoran ismail	63061	20763	2	63	0	61 Jalan Chengal Lempong 1, Balok, 26100	+601
 Roti Canai Abam Lori	48019	35164	385	63	0	42, Lorong BDK 2/31, Kuantan, 26100	+601115357275
 Yong Li Machineries & Construction Sdn. Bhd.	57087	31429	227	63	0	Lot 1179, KM199 Jalan Kuantan By-Pass, Sungai Karang, Balok,Kuantan,Pahang, 26100	+60192247803
 AVY Garage	58453	30786	6	0	0	2 Lorong Alor Akar 26, Kuantan, 25250	+601119321277
-Durian Crepe Pahang	65200	41081	385	62	0	TR-13A Timur Bay Shoplot Timur Bay Seafront Residence, Kampung Sungai Karang Pantai, 26100 Kuantan, Pahang, Balok	+60194479477
+Durian Crepe Pahang	65200	41081	385	0	0	TR-13A Timur Bay Shoplot Timur Bay Seafront Residence, Kampung Sungai Karang Pantai, 26100 Kuantan, Pahang, Balok	+60194479477
 FH Suite, Swiss-Garden Resort Residences Kuantan	65029	8297	1	62	0	Jalan Kuantan-Kemaman, Mukim Sungai Karang, 26100	+60173000235
 KPK Design Industry	47946	50924	86	62	0	Lot 975 B, jalan satelit beserah kuantan, 26100	+601116840440
 Unifi Kotasas Kuantan	2099	57241	156	62	0	Jalan Kota SAS, 25200 Kuantan, Pahang	+60178786424
@@ -163,7 +163,7 @@ AHM Homestay	1336	55332	70	60	0	NO 20 JALAN K/S 5, 21, Jalan Kota SAS, Kuantan, 
 Masjid Balok . 26100 Kuantan Pahang	64711	20693	826	60	0	Balok	
 Muslim Kreatif Playschool Damansara Kuantan	45016	52240	106	60	0	39, Lorong PSJ Damansara 2, Kuantan, 26100	+60129225749
 Onexox Sungai Karang, Kuantan	63800	41982	156	60	0	2 Lorong SKD 6, Balok, 26100	+60129682053
-TimurBay Seaview Studio	62947	42451	70	60	0	TB-5-13, Timur Bay Seafront Residence, Beserah, Balok, 26100	+60192112112
+TimurBay Seaview Studio	62947	42451	70	0	0	TB-5-13, Timur Bay Seafront Residence, Beserah, Balok, 26100	+60192112112
 Mc Ecah Restaurant	4306	59784	2	59	0	Jalan Kota SAS, Kuantan, 25200	+6095730788
 Taman Desa ASPA	47439	2446	64	59	0	Jalan Desa Aspa, Sungai Karang, 26100	
 Kotasas Sarah	3419	60445	77	58	0	Bangunan Tanah Makmur, KotaSAS Avenue, Persiaran KotaSAS, Kota Sultan Ahmad Shah, Kuantan, 25200	+60148291343

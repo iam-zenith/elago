@@ -88,7 +88,7 @@ ALPRO Pharmacy Rawang	46927	10960	181	98	1	27, Jalan Bandar Rawang 2, 48000	+601
 AmBank Group	48150	17580	178	98	0	19 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60360916837
 Anggun City	17254	14655	92	98	1	1 Jalan Anggun 1A, Rawang, 48000	+60182062525
 Balai Polis Rawang	46980	14295	48	98	0	11 Jalan Bandar Rawang 1, 48000	+60360916222
-Ban Seng Lee Industries Sdn Bhd	28194	20938	449	98	1	Lot 4220 Persimpangan Jalan Batu Arang, Rawang, 48000	+60360919148
+Ban Seng Lee Industries Sdn Bhd	28194	20938	449	98	0	Lot 4220 Persimpangan Jalan Batu Arang, Rawang, 48000	+60360919148
 Bank Muamalat Rawang	47194	11734	328	98	0	No. 9 & 11, Persiaran Rawang 1, 48000	+60326005500
 Careclinics Wong Singh Country Homes	10695	7187	159	98	1	4 & 5, Jalan Desa 1/1, Rawang, 48000	+60360916513
 Cherlin Coffee	62975	24497	10	98	1	2, Jalan Setia Rawang 5, 48000	+60103306360
@@ -126,7 +126,7 @@ Rawang Integrated Industrial Park	36835	20546	72	98	1	3209, Rawang, 48000	+60360
 Rawang Memorial Park Sdn Bhd	47536	2870	483	98	1	Taman Perindustrian Hiijau, 18, Jalan Perindustrian Hijau 4, Rawang, 48000	+60193323770
 Restoran R. Cheng Fei Zhou Yee Wantan Mee	47172	20813	11	98	1	No. E, 13, Jalan Lks 5, Rawang, 48000	+601111996619
 Restoran Rahim	57844	27849	2	98	1	19, Jalan Mawar 1, Rawang, 48000	+60123669519
-Rimbun Dahan	33228	56251	18	98	1	Rimbun Dahan, Km. 27 Jalan Kuang, 48050	+60173103769
+Rimbun Dahan	33228	56251	18	0	0	Rimbun Dahan, Km. 27 Jalan Kuang, 48050	+60173103769
 SJK Kota Emerald	26510	10967	50	98	0	Lingkaran Bukit Emerald, Rawang, 48000	+60360912386
 SMK Seri Kundang	5250	61852	50	98	1	No. 1, Kampung Melayu Sri Kundang, Rawang, 48020	+60360342395
 Sakura Tree Hotel	35857	21871	1	98	1	35-1, Jalan Industri 1/4, Rawang, 48000	+60183592288
@@ -175,8 +175,8 @@ Kelab Muay Thai Gomo	8749	10317	49	97	1	27, Jalan Pusat Bch 1/1, Rawang, 48000	+
 Keng Kee Restaurant • Templer	63555	25823	11	97	1	5, Jln Setia Rawang 1, 48000	+60162281948
 Kian Wah Coffee Shop	47837	17645	2	97	1	99 Speedmart 2774 BG Komersial Sentral, 27 Jalan BG 2, Rawang, 48000	
 Klinik Pergigian Lavish Dental	49606	11598	35	97	1	33, Jalan Bandar Rawang 16, 48000	+60123535097
-Knewton Global Schools Rawang	18005	14935	50	97	1	PT3882, Jalan Anggun Perdana, Rawang, 48000	+60122434771
-Knewton Global Schools Rawang	20650	16154	50	97	1	PT3882, Jalan Anggun Perdana, Rawang, 48000	+60122434771
+Knewton Global Schools Rawang	18005	14935	50	97	0	PT3882, Jalan Anggun Perdana, Rawang, 48000	+60122434771
+Knewton Global Schools Rawang	20650	16154	50	0	0	PT3882, Jalan Anggun Perdana, Rawang, 48000	+60122434771
 Kopitiam K	57833	24193	2	97	1	Lot 42, Rumah Kedai, Kampung Melayu Batu 16, Rawang, 48000	
 LK Edu Anggun City Rawang	17629	14563	287	97	1	71-3, Jln Anggun City 3, Rawang, 48000	+60172230027
 Little Master Bandar Country Homes	9722	10144	287	97	1	Rawang, 48000	+60173200128
@@ -221,7 +221,7 @@ ZUS Coffee	61690	25662	28	97	1	A13A-G, Jalan Reef 1/1, Rawang, 48000	+6012816134
 llaollao	16816	56870	167	97	1	Lot I-GF-02, Ground Floor, Gardens Square, Rawang, 48050	
 【女姐经济炒粉面食店】	58168	24022	121	97	1	No.25, Gerai MPS, Blok C, Jalan Rawang, 48000	+60126652826
 万挠活佛坛	53987	22806	90	97	0	19 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60108137979
-万挠活佛坛	60854	23428	90	97	0	19 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60108137979
+万挠活佛坛	60854	23428	90	0	0	19 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60108137979
 亚菁非洲鱼云吞面	47177	20780	11	97	1	13 Jalan LKS 5, Rawang, 48000	+601111996619
 慈揚佛堂	46501	6811	257	97	1	Jln Sri Hijau 5, 13 A, Rawang, 48000	+60167131331
 慈揚佛堂	46045	3877	90	97	1	8 Jalan Sri Hijau 5, Rawang, 48000	
@@ -476,8 +476,8 @@ Az Zayyan Mart Sri Kundang	8561	62513	92	92	1	Az Zayyan Halal Mart, Kedai No. 7,
 Beauty Hair Care House	48776	11067	224	92	1	Ground Floor, 83, Jalan Bandar Rawang 1, 48000	+60360927800
 Big Apple Donuts & Coffee	16292	16171	126	92	0	Lot G51, Level G, Aeon Rawang, Persiaran Anggun, 48000	+60162135805
 Blackjack Acupuncture TCM Centre	64466	26515	391	92	1	42a, Jln Setia Rawang 1, 48000	+60102194043
-Cabin Carwash	21788	22583	274	92	1	Marrybrown Kemaris Avenue, 8 Jalan Batu Arang, Rawang, 48000	+60163207997
-Cabin Carwash	32648	20118	274	92	1	Marrybrown Kemaris Avenue, 8 Jalan Batu Arang, Rawang, 48000	+60163207997
+Cabin Carwash	21788	22583	274	92	0	Marrybrown Kemaris Avenue, 8 Jalan Batu Arang, Rawang, 48000	+60163207997
+Cabin Carwash	32648	20118	274	0	0	Marrybrown Kemaris Avenue, 8 Jalan Batu Arang, Rawang, 48000	+60163207997
 De Abang Rawang	48338	17502	139	92	1	No.3 , Seri Selera MPS, Rawang	
 Diakonia Christian Church	14500	16952	145	92	1	77, Jalan Bayu Permai 5, Rawang, 48000	+60360918150
 Eduwis Maisons	13609	15478	106	92	0	3A & 5, Jalan Maisons 1, Rawang, 48000	+60168294153
@@ -499,8 +499,8 @@ Mines Vision Optic	47519	11614	327	92	1	No. 23, Jalan Bandar Rawang 1, 48000	+60
 Mohanan Madhavan	10143	8050	159	92	1	42 Jalan Desa 1/1, Rawang, 48000	+60360924145
 Monin Asia KL Sdn Bhd	39714	22389	124	92	1	Jalan Industri 3/4, Rawang, 48000	+60360990999
 Ms Qardh	46824	11121	279	92	1	21b Jalan Bandar Rawang 2, 48000	+60126616216
-Nuar Garage Autopart	52007	3610	189	92	1	41 Jalan 4/12, Rawang, 48000	
-Nuar Garage Autopart	55375	24964	189	92	1	41 Jalan 4/12, Rawang, 48000	
+Nuar Garage Autopart	52007	3610	189	92	0	41 Jalan 4/12, Rawang, 48000	
+Nuar Garage Autopart	55375	24964	189	0	0	41 Jalan 4/12, Rawang, 48000	
 Polykelinik Rawang	46267	12261	88	92	1	26, Jalan Maxwell, Rawang, 48000	+60360916511
 Pusat Tuisyen Villa Dream Recreation Centre	16611	4000	287	92	1	17-1, Jalan Desa 9/2, Rawang, 48000	+60194005439
 Resort Taman Eko Rimba Komanwel Rawang	53691	22689	1	92	1	23 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60122761609
@@ -561,8 +561,8 @@ Rawang Music & Dance	46381	14046	266	91	1	6-1 & 6-2, Jalan Bandar Rawang 12, 480
 Restoran Dewan Corner Two	3623	2705	2	91	1	22-G, Jalan SR 4/1F, Rawang, 48000	+60166603406
 Restoran Ipoh Road Hakka Yong Tau Fu	64710	26701	11	91	1	54, Jln Setia Rawang 1, 48000	+60360927885
 Restoran Lemak Berlada • Rawang	63499	25775	108	91	1	9, Jln Setia Rawang 1, 48000	+60123191639
-Rich One Gerbang Juta	22340	20945	32	91	1	8 Jalan Bandar Rawang 8, 48000	+60360943098
-SK KUANG	33462	48610	50	91	1	KM28, Kuang, 48050	+60360383780
+Rich One Gerbang Juta	22340	20945	32	91	0	8 Jalan Bandar Rawang 8, 48000	+60360943098
+SK KUANG	33462	48610	50	0	0	KM28, Kuang, 48050	+60360383780
 SMK Tun Perak	53657	27966	102	91	1	17, Jalan TP 17, Rawang, 48000	+60360909116
 Scientex Park Rawang	20400	17558	80	91	1	Jalan Scientex Rawang, 48000	
 Smart Reader Kids Rawang Town	47314	11691	106	91	1	19A, Jalan Bandar Rawang 1, 48000	+60360933757
@@ -586,11 +586,11 @@ Balai Polis Kuang	30162	60445	48	90	0	Sungai Buloh
 Bro's Barbershop	61280	25550	110	90	1	A22, Jalan Reef 1/1, Rawang, 48000	+60125009981
 Durgai Amman Temple	28228	33199	264	90	1	Rawang	
 Fields of Gold Rawang	20178	8456	77	90	1	Persiaran Anggung, Rawang, 48000	+60321799133
-Happy Kids Indoor Playground-Lotus’s Rawang	58994	24607	27	90	1	Lotus’s Rawang, 48000	+601110744010
-Happy Kids Indoor Playground-Lotus’s Rawang	62611	26944	27	90	0	Lotus’s Rawang, 48000	+601110744010
+Happy Kids Indoor Playground-Lotus’s Rawang	58994	24607	27	90	0	Lotus’s Rawang, 48000	+601110744010
+Happy Kids Indoor Playground-Lotus’s Rawang	62611	26944	27	0	0	Lotus’s Rawang, 48000	+601110744010
 Hokkien Lao Pork Noodles	48008	17444	399	90	1	12, Jalan Batu 18, Rawang, 48000	+60165225625
 INNBar 壹霸 Rawang	16651	15204	5	90	1	Mynews.Com JUSCO Anggun Rawang, 1 Persiaran Anggun, 48000	+60126699791
-JCW Technology Rawang Walk	46854	11719	53	90	1	Lot 7,Rawang Walk,seksyen 7,48000 rawang,selangor	+60122228013
+JCW Technology Rawang Walk	46854	11719	53	0	0	Lot 7,Rawang Walk,seksyen 7,48000 rawang,selangor	+60122228013
 Joo Lee Import & Export Co.Sdn Bhd	36460	27212	55	90	1	90 Jalan Industri 3/5, Rawang, 48000	+60122641636
 Klinik Utama 24 Jam Rawang	50693	23373	88	90	1	2 Jalan Bersatu 1, Rawang, 48000	+60163558806
 MP Brothers Enterprise	51410	21325	53	90	1	19, Jalan Bersatu 8, Rawang, 48000	+60143698023
@@ -605,8 +605,8 @@ Rawang Mariamman Devasthanam	56314	24249	90	90	1	Lot. 19472 , Jalan Ipoh, Batu 1
 Reed Schools	63675	25808	56	90	0	Lot 3472, Jalan Monorail, Kampung Sungai Choh, 48000 Rawang, Selangor	+60173332606
 Restoran Ali	62151	26126	2	90	1	B1-G, Jln Reef 1/2, Rawang, 48000	+601111227000
 Restoran Santai Pantai Timur	61928	26211	16	90	1	C5-G, Jln Reef 1/2, Rawang, 48000	+601129034708
-Rich One Gerbang Juta	48435	14022	32	90	1	8 Jalan Bandar Rawang 8, 48000	+60360943098
-Sri Krishna Paramathma Temple	38490	12679	90	90	1	Jalan Kuala Garing, Kuala Garing, Rawang, 48000	+60326989188
+Rich One Gerbang Juta	48435	14022	32	0	0	8 Jalan Bandar Rawang 8, 48000	+60360943098
+Sri Krishna Paramathma Temple	38490	12679	90	90	0	Jalan Kuala Garing, Kuala Garing, Rawang, 48000	+60326989188
 Sushi Kinzan	17294	14221	164	90	0	1 Jalan Anggun 3C, Rawang, 48000	+60176926998
 THE Thai Table @ Anggun City Rawang	16537	14718	2	90	1	16-1 (Ground Floor, Anggun City, Pusat Komersial, Jalan Anggun City 1, Rawang, 48000	+60178280338
 Taman Bukit Rawang Jaya Block F	52775	1451	64	90	0	Flat Rawang Jaya, 13, Jalan Bukit Rawang, 48200	+60122415401
@@ -703,10 +703,10 @@ Maxxim Rainforest Retreat	59119	12817	17	88	1	Jalan RP 5, Rawang, 48000	+6014977
 Padang House	17447	15062	2	88	1	125-1, Jalan Anggun City 1, Rawang, 48000	+60196691914
 Pangsapuri Taman Pelangi	28780	33742	6	88	0	Persiaran Rawang 1, 48000	
 Pejabat Kesihatan Pergigian Daerah Gombak	47780	12467	133	88	1	Pejabat Kesihatan Pergigian Daerah Gombak, Jalan Bukit Kelab, Rawang, 48000	+60360914128
-Perodua Rawang	47655	14737	61	88	1	Lot 5A, Jln Pintas Bandar Rawang, 48000	+60196683752
+Perodua Rawang	47655	14737	61	0	0	Lot 5A, Jln Pintas Bandar Rawang, 48000	+60196683752
 Physio Centre	46455	14040	284	88	1	No. 9-G, Jalan Bandar Rawang 12, 48000	+60360992812
 Poliklinik Keluarga	47012	11791	159	88	0	3, Ground Floor, Jalan Bandar Rawang 1, 48000	+60174476837
-Primaville , Rawang Perdana	59756	10767	77	88	1	3a Jalan RP 7/11, Rawang, 48000	
+Primaville , Rawang Perdana	59756	10767	77	88	0	3a Jalan RP 7/11, Rawang, 48000	
 Proton Car's Ira	63675	25891	61	88	1	Proton, 1 Jalan Setia Rawang 1, 48000	+60146640434
 Rawang Perdana	51649	19365	80	88	1	Jln.RP 5., Rawang, 48000	
 Restoran Dapur Dayang	60353	24846	16	88	1	Selayang, Jalan Rawang, 48000	+601110176065
@@ -731,7 +731,7 @@ kims.kitchenn_	13886	17226	28	88	1	17 Jalan BP 3, Rawang, 48000	+60143608180
 建春茶室	46040	12170	242	88	1	37 Jalan Maxwell, Rawang, 48000	
 180 Degrees Language Centre Rawang	16691	14606	427	87	1	NO 21-2, Jalan Anggun City 1 PST Komersial Anggun City, Taman Anggun, Rawang, 48000	+60126671443
 22美食中心	47752	17677	147	87	1	33 & 34, Jalan Bt 18/3, Rawang, 48000	+601152308889
-A+ Grocer	17566	14510	13	87	1	12 Jalan Anggun 1A, Rawang, 48000	+60360901188
+A+ Grocer	17566	14510	13	87	0	12 Jalan Anggun 1A, Rawang, 48000	+60360901188
 Anggun1@rawang	18836	17864	80	87	1	Jalan anggun 1j, Rawang	
 Arulmigu Sri Subramaniyar Alayam Batu16 Rawang Selangor	55449	25509	264	87	1	16 Jalan 4/5, Rawang, 48000	
 Ayam Penyek Dapur Sya Rajawali Apartment	14927	9508	2	87	1	01-18, Kasturi Block Rajawali, Apartment, Jalan Desa 5/4, Rawang, 48000	+60179866485
@@ -781,7 +781,7 @@ Zhuang Xin Car Number Plates Enterprise	46865	14930	124	87	1	1, Jalan Bandar Raw
 旺朝非洲鱼盐焗鸡 - 万挠	58014	24107	11	87	1	1 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60172092099
 珍珠坊	49134	7427	121	87	1	Rawang	+601130708122
 5755咖啡店	47149	17608	10	86	1	12 Unit Gerai  di kg dato Lee Kim Sai,Batu 18,rawang daerah gombak,majlis perbandaran selayang	+60129149007
-A+ Grocer	18027	17247	13	86	1	12 Jalan Anggun 1A, Rawang, 48000	+60360901188
+A+ Grocer	18027	17247	13	0	0	12 Jalan Anggun 1A, Rawang, 48000	+60360901188
 AJ Studio Kuang	26845	63723	791	86	1	85638-A1, Jalan Kuang, Rawang, 48050	+60133027043
 Aboh Salai - Pusat Bandar Country Homes	7970	10390	16	86	1	20-22, Jalan Pusat Bch 1c, Rawang, 48000	+60178007358
 Carola Kitchen	47149	14565	604	86	1	23, Jalan Bandar Rawang 11, 48000	+60126819029
@@ -794,8 +794,8 @@ DiGi	16594	16646	53	86	1	No. 27, Jalan Welman, Rawang, 48000
 EK Maju - Rawang Auto City	49111	20393	61	86	1	18 Jalan BG 1, Rawang, 48000	+60123099338
 Emerald WEST, Rawang Selangor	22402	8849	80	86	1	Rawang	+60169788503
 Est Brew Cafe	16583	14762	28	86	1	Pusat Komersial Anggun City, 15-2, Jalan Anggun City 1, Rawang, 48000	+60123991502
-Gamuda Aquacultre Farm	7526	38920	273	86	1	27 Jalan KJ 1C/1, Rawang, 48020	+60176270559
-Gamuda Aquacultre Farm	9580	42083	273	86	1	27 Jalan KJ 1C/1, Rawang, 48020	+60176270559
+Gamuda Aquacultre Farm	7526	38920	273	86	0	27 Jalan KJ 1C/1, Rawang, 48020	+60176270559
+Gamuda Aquacultre Farm	9580	42083	273	0	0	27 Jalan KJ 1C/1, Rawang, 48020	+60176270559
 Hentian Rawat & Rehat Kundang Barat, Highway Latar	13135	49997	147	86	1	Rawang	
 Hentian Rawat & Rehat Kundang Barat, Highway Latar	10240	52709	147	86	1	Rawang	
 Iceberg Fresh Mart	49140	9777	311	86	1	67, Jalan Bandar Rawang 7, 48000	+601131594134
@@ -803,7 +803,7 @@ KK Super Mart Rawang	9215	10428	31	86	0	21, Jalan Pusat Bch 1a, Rawang, 48000	+6
 KK Super Mart Rawang	45704	12208	31	86	0	Jln Welman, Rawang, 48000	+60102129308
 Klinik Patel and Kim	45744	12855	88	86	1	57, Jln Welman, Rawang, 48000	+60367334322
 Medic Deno Clinic	18886	18288	807	86	1	Feruni Retail Store FRS Rawang, 1 Persiaran Anggun, 48000	+601123118599
-Park Avenue	53520	22649	27	86	1	Blok 1B, 7 Jalan 2/15, Rawang, 48020	+60192874326
+Park Avenue	53520	22649	27	0	0	Blok 1B, 7 Jalan 2/15, Rawang, 48020	+60192874326
 Pasar Moden Bandar Country Home	10290	8487	16	86	1	Rawang	
 Pro Hardcore Gym	47053	14776	49	86	1	Second Floor, 7, Jalan Bandar Rawang 11, 48000	+60173444404
 REAL Kids	16947	15197	106	86	1	Nos. 96-2, 95-2, 94-2, 93-2, 92-2, 91, Pusat Commercial, 2, Jalan Anggun City 1, Rawang, 48000	+60360901569
@@ -821,7 +821,7 @@ The Singer Family KTV	47962	10716	249	86	1	B2, 2, Jalan Bandar Rawang 5, 48000	+
 Three Ocean Fish Pond & Trading sdn bhd	6288	9678	481	86	1	Lot 3249, Jalan Batu Arang, Rawang, 48000	+60128282385
 Win Lounge	16787	15282	5	86	1	NO 89-1,90-1,91, Pusat Komersial Anggun City, 1, Jalan Anggun City 1, Rawang, 48000	+60176182830
 Zam Barbershop	62646	25151	110	0	0	25 Jalan Seroja 1B, Serendah, 48300	+60147249030
-Zr Kitchen	9102	62652	203	86	1	ZR kitchen lorong setia 7, Rawang, 48050	+60122532236
+Zr Kitchen	9102	62652	203	86	0	ZR kitchen lorong setia 7, Rawang, 48050	+60122532236
 al-Ikhsan Sports	16913	15656	246	86	1	G18, Ground Floor, Aeon Jusco, Jalan Persiaran Anggun, Rawang, 48000	+60197639751
 Ana Sup Utara	54687	22709	44	85	1	No69, Blok F, Seri Selera MPS Bt16, Rawang, 48000	+601110219551
 Apocare Pharmacy	53412	22717	181	85	1	19, Jalan 1b, Rawang, 48000	+60360939688
@@ -923,12 +923,12 @@ RedSprings	24240	9264	417	84	1	3 Jalan Industri 3/2, Rawang, 48000	+60168081554
 Restoran Tahir Maju	58356	29965	16	84	1	34, Jalan Tun Teja 1, Rawang, 48000	+60166766607
 Surau Al Hikmah	50699	24477	36	84	1	20, Jalan 2, Rawang, 48000	
 TMpoint Authorised Dealer	46654	13178	156	84	0	Lot 21, Jalan Maxwell, Rawang, 48000	+60192911300
-Tai Hoe TCM Centre 泰和中医诊所	9892	7322	281	84	1	24-1, Jalan Desa 1/1, Rawang, 48000	+601126110714
+Tai Hoe TCM Centre 泰和中医诊所	9892	7322	281	84	0	24-1, Jalan Desa 1/1, Rawang, 48000	+601126110714
 UV Kool Tint Rawang	12151	15180	157	84	1	6 Jalan Batu Arang, Rawang, 48000	+60162623303
 Unit Forensik Hospital Selayang	33314	6243	275	84	1	Hospital, Rawang	
 甲洞光记烧鸭饭店	31800	21371	11	84	1	38 Jalan BJ 2, Rawang, 48000	+60196168628
-轰埠华文小学 SJKC Kuang	31385	62115	50	84	1	SJKC Kuang, Sungai Buloh, 48050	+60360372936
-轰埠华文小学 SJKC Kuang	38240	56482	50	84	1	SJKC Kuang, Sungai Buloh, 48050	+60360372936
+轰埠华文小学 SJKC Kuang	31385	62115	50	84	0	SJKC Kuang, Sungai Buloh, 48050	+60360372936
+轰埠华文小学 SJKC Kuang	38240	56482	50	0	0	SJKC Kuang, Sungai Buloh, 48050	+60360372936
 AP Motor Works	46791	2494	150	83	1	3°20'05. 101°34'35., 0, Jalan 9, Rawang, 48000	+60193507664
 Annusrah Rawang	50078	7873	281	83	1	2d, Bisnes Center 2, 1-13, Jalan Rawang Mutiara 3, 48000	+60132580066
 Ar Rahnu X'Change Rawang	46534	14853	361	83	1	24-G, Jalan Bandar Rawang 11, 48000	+60360918590
@@ -1004,8 +1004,8 @@ Mini Stadium Taman Kanching Rawang	58782	26657	277	82	1	Rawang
 Mr. Goo Hair Studio	50062	9110	224	82	1	2, 2E-2-2, Jalan Rawang Mutiara 3, 48000	+60133332478
 Power Five Machinery Sdn Bhd	58806	17152	360	82	1	Lot 29, Jalan RP 2, Rawang, 48000	+60360917711
 Ppki Smk Taman Desa 2	17823	4833	50	82	1	SMK Taman Desa 2, Jalan Desa Jaya, Bandar Country Homes, Rawang, 48000	+60360911775
-Prestar Steel Rawang	50551	17570	127	82	1	1 Jalan Welman, Rawang, 48000	
-Prestar Steel Rawang	53873	18196	127	82	1	1 Jalan Welman, Rawang, 48000	
+Prestar Steel Rawang	50551	17570	127	82	0	1 Jalan Welman, Rawang, 48000	
+Prestar Steel Rawang	53873	18196	127	0	0	1 Jalan Welman, Rawang, 48000	
 Proton Cars Asma	49846	21652	135	82	1	Rawang Selangor, Serendah	+60173857056
 RX Shield Pro Rawang - PPF, Coating, Tinted, Polishing & Auto Detailing	46557	14825	404	82	1	22G, Jalan Bandar Rawang 11, 48000	+60183886083
 Rawang Tractor Market Sdn Bhd	38149	20270	262	82	1	Rawang Tractor Market Sdn Bhd, 48000	+60193306998
@@ -1022,7 +1022,7 @@ Taman Rawang Tin	44327	15043	243	82	1	Jalan RT Utama, Rawang, 48000	+60149052651
 Taman Setia Jaya, Bt 16, Rawang	65006	28029	64	82	0	Taman Setia Jaya,Bt 16,Rawang	
 Taman velox, Rawang, Sel..	5734	16218	27	82	0	KM 50, KAMPUNG BUKIT DARAT, KUALA LINGGI, KUALA SUNGAI BARU, Rawang, 48000	
 Tasik Biru	18699	42744	13	82	1	Kundang, Rawang, 48050	+60133005625
-Tetuan Yusma & Associates	58618	24852	342	82	1	D13A-2, Tingkat 2 Jalan Reef 1/3 Pusat Perniagaan Reef, Rawang, 48000	+60360910503
+Tetuan Yusma & Associates	58618	24852	342	82	0	D13A-2, Tingkat 2 Jalan Reef 1/3 Pusat Perniagaan Reef, Rawang, 48000	+60360910503
 Trucknet Global Berhad	32335	29962	318	82	1	Wisma Trucknet, Lot 38, Persiaran Taman Industri Integrasi Rawang 1, Rawang Integrated Park, 48000	+60360922177
 V-Jay's Beauty and Hair Saloon	48185	11403	111	82	1	No. 57-1A, Jalan Bandar Rawang, Pusat Bandar Baru Rawang, 48000, Rawang, Selangor, Malaysia	+60193656254
 Vanto Auto Care Rawang	46637	13835	392	82	1	20, Jalan Bandar Rawang 12, 48000	+60164666727
@@ -1115,8 +1115,8 @@ SK Setia Maju Trading - Rawang	17254	19238	41	80	1	Rawang, 48000
 Sen Kuan Huat Motor (M) Sdn Bhd - Sales (Rawang)	46614	13985	61	80	1	No. 42, Jalan Bandar Rawang 12, Pusat Bandar Rawang, 48000 Rawang, Selangor., Malaysia	
 Serba Wangi Sdn Bhd	32705	29363	135	80	1	Rawang	+60360936620
 Skechers Aeon Rawang	17044	16143	289	80	1	1, Persiaran Anggun, Taman Anggun, Rawang, 48000	
-Soon Poh Hong Trading 顺宝行神料贸易	48076	10123	135	80	1	7 Jalan Bandar Rawang 2, 48000	+60163898859
-Soon Poh Hong Trading 顺宝行神料贸易	49072	7393	135	80	1	7 Jalan Bandar Rawang 2, 48000	+60163898859
+Soon Poh Hong Trading 顺宝行神料贸易	48076	10123	135	80	0	7 Jalan Bandar Rawang 2, 48000	+60163898859
+Soon Poh Hong Trading 顺宝行神料贸易	49072	7393	135	0	0	7 Jalan Bandar Rawang 2, 48000	+60163898859
 Stesen minyak Petronas	7640	25539	41	80	1	33 Jalan Desa Kundang 7, Rawang, 48020	
 Tadika Didikan Cemerlang	6514	14480	106	80	1	1-9, Jalan Velox 4, Rawang, 48000	+60126657645
 Taman Anggun, Anggun 2 Rawang	15632	13981	27	80	0	Rawang	
@@ -1180,8 +1180,8 @@ Hari-Hari Rawang	46267	10813	239	78	0	No. 18 & 20 (Ground & First Floor) & 22 (G
 Honda impian x Ang brothers motor sdn bhd	49788	11119	61	78	1	51-G, Jalan Bandar Rawang 16, 48000	+60199568789
 Instyle Unique Hair Saloon	9989	7098	224	78	0	17 Jalan Desa 1/1, Rawang, 48000	
 KUKOS production houz	9784	7238	68	78	1	17 Jalan Desa 1/1, Rawang, 48000	+60182159400
-Kia Rawang Red Cube	48884	4388	150	78	1	8 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60360928866
-Kia Rawang Red Cube	56496	23440	150	78	0	8 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60360928866
+Kia Rawang Red Cube	48884	4388	150	78	0	8 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60360928866
+Kia Rawang Red Cube	56496	23440	150	0	0	8 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60360928866
 Lian Sin Enterprise Sdn Bhd	12561	42031	233	78	1	9 Jalan KJ 1C/4, Rawang, 48020	+60173822702
 Little Abqari Junior Childcare Centre	16156	4900	278	78	1	No 30-G, Jalan Desa 9/7, Rawang, 48000	+60173082048
 MM Seafood IV	61525	25209	44	78	0	Kampung Melayu Batu 16, Rawang, 48000	
@@ -1273,7 +1273,7 @@ Dancomair Engineering	38064	25828	26	77	1	104, Jalan Industri 3/4, Rawang, 48000
 Daranee Tomyam	27733	60628	3	77	0	Jalan Ciku, Kuang, 48100	
 Delicious Bake Rawang	53401	22629	68	77	0	No. 9-G, Jalan 1B, Taman Jati, Rawang, 48000	
 Devi's Kitchen Rawang	38325	15417	184	77	0	27 Jalan GP Utama, Rawang, 48000	+60132233513
-Devi's Kitchen Rawang	35452	7076	184	77	1	27 Jalan GP Utama, Rawang, 48000	+60132233513
+Devi's Kitchen Rawang	35452	7076	184	0	0	27 Jalan GP Utama, Rawang, 48000	+60132233513
 Dewan Orkid	60524	23925	72	77	1	Lot 30767, Jalan Persiaran Masjid, Rawang, 48000	+60163233901
 Double Privilege Sdn Bhd	48742	9804	553	77	1	81, Jalan Bandar Rawang 2, Bandar Baru, 48000	+60360918877
 ESTablishment Brew	16326	14605	2	77	0	15-2, Jalan Anggun City 1, Pusat Komersial Anggun City, Rawang, 48000	+60177719926
@@ -1381,7 +1381,7 @@ Naza Kia Service Centre Rawang	48918	4240	61	77	0	Lot 605, Batu 20, Rawang, 4800
 Nelly Skin Care	49066	7020	400	77	0	No 43-1A & 1B, Rawang, 48000	+60360913264
 New Edge Safety Door	61679	25657	301	77	1	A15-G, Jln Reef 1/1, Rawang, 48000	
 New Rawang Hotel	46142	12496	1	77	1	No 105-A Jalan Maxwell, 48000	+60360913635
-Nik Motorsport	30566	59659	134	77	1	2306 Jalan Kuang, 48050	+60182354182
+Nik Motorsport	30566	59659	134	77	0	2306 Jalan Kuang, 48050	+60182354182
 Olive Mint Cafe	47439	12507	28	77	0	51 Jalan Bandar Baru 15, Rawang, 48000	+60193253084
 Onn Tat Auto Parts (M) Sdn Bhd	55779	23136	150	77	0	730 Batu 16 1/2, Kg. Baru Cina, Rawang, 48000	+60360917842
 Oscar Photo Co	10484	7047	366	77	0	Jalan Desa 1/1, Rawang, 48000	
@@ -1401,9 +1401,9 @@ Pizza Hut	20826	9993	47	77	1	Mog, 1 Persiaran Anggun, Rawang, 48000
 Plus Highway - Rawang Toll	25855	25195	6	77	0	Plaza Tol Rawang, Lebuhraya Utara-Selatan	
 Pos Malaysia	46501	13026	82	77	0	Rawang	+60360919555
 Poslaju Rawang	49908	7642	346	77	0	Jalan Rawang	
-Primaville, Rawang Perdana	61149	14290	300	77	0	3A, Jalan RP 7/11, Rawang, 48000	
+Primaville, Rawang Perdana	61149	14290	300	0	0	3A, Jalan RP 7/11, Rawang, 48000	
 Pusat Khidmat Rakyat Dun Rawang	6775	7838	72	77	0	11 Lorong 2, Rawang, 48000	
-Pusat Khidmat Rakyat Dun Rawang	49106	7645	72	77	0	11 Lorong 2, Rawang, 48000	
+Pusat Khidmat Rakyat Dun Rawang	49106	7645	72	0	0	11 Lorong 2, Rawang, 48000	
 Pusat Tuisyen Cikgu Ayoob	61257	25549	433	77	1	No 18-1&2, Jalan Reef 1/1, Rawang, 48000	+60162430840
 Q House 港灣茶餐廳	16417	14827	44	77	0	17-1 & 18-1, Jalan Anggun City 1, Pusat Komercial Anggun City, Rawang, 48000	
 RG The Chocolate House	17953	14832	28	77	1	Pusat Komersial Anggun City, 113A-1, Jalan Anggun City 3, Taman Anggun, Rawang, 48000	+60182119333
@@ -1464,7 +1464,7 @@ TTF Marketing Holdings Sdn Bhd	49305	26266	26	77	0	Lot 6 Jalan Perusahaan 1, PKN
 TXG Rawang	49208	9316	53	77	1	27, Jalan Rs 1, Rawang, 48000	+60123480936
 Tabika Kemas Bandar Country Homes	14762	9118	106	77	0	Jalan Desa Jaya, Rawang, 48000	
 Tai Ho Jiak	17994	14162	68	77	0	15–45 Jalan Anggun City 1, Rawang, 48000	
-Tai Hoe TCM Centre 泰和中医诊所	12691	1616	295	77	0	24-1 Jalan Desa 1/1, Rawang, 48000	
+Tai Hoe TCM Centre 泰和中医诊所	12691	1616	295	0	0	24-1 Jalan Desa 1/1, Rawang, 48000	
 Taman Perindustrian Hijau	47155	7972	529	77	0	Jalan 5/7 taman perindustrian hijau, Rawang, 48000	
 Taman Scientex Rawang Fasa 1	20229	17168	232	77	0	58, Rawang, 48000	
 Taman Sri Putra	33564	64817	300	77	0	Jalan S.P 23, Sungai Buloh, 47000	
@@ -1529,7 +1529,7 @@ Harraz Auto Garage	48031	19513	150	76	1	Lot 4711, Jalan Ipoh Batu 18, Rawang, 48
 HomeSpa Tmn Pelangi, Rawang	30998	31806	224	76	0	3 Jalan Pelangi 7, Rawang, 48000	+60179106805
 Ireland Bistro	48713	11064	2	76	0	Jalan Bandar Rawang 1, 48000	
 JJClick Hauz Of Lubricants	47553	18130	624	76	1	43 Jalan Batu 18/5, Rawang, 48000	+60183553288
-Kampung Koskan	60199	8791	64	76	0	Jalan Kk4, Serendah, 48010	
+Kampung Koskan	60199	8791	64	0	0	Jalan Kk4, Serendah, 48010	
 Kampung Sungai Serai	25133	41146	64	76	0	Kampong Sungai Serai, Rawang, 48050	
 Kampung Sungai Serai Kuang	25441	39275	64	76	0	4445, Jalan Kampung Sungai Serai, Rawang, 48050	
 Kedai Dobi Speed Queen Rawang	47331	12633	32	76	0	47 Jalan Bandar Rawang 1, 48000	
@@ -1550,7 +1550,7 @@ Roboz Hyperstore Rawang	54459	23094	53	76	1	B6-G, Jalan Rawang, Pusat Perniagaan
 SK SG CHOH Formal	32642	56257	40	76	1	Sekolah Kebangsaan Sungai Choh, Rawang, 48000	
 Skin Renew Aesthetics and Wellness at Aeon Rawang	16884	15807	224	76	1	AEON Rawang Anggun Shopping Center, Lot F03, No.1, Persiaran Anggun, Taman Anggun, Selangor, 48000	+60162279791
 Surau Al Hidayah	13135	16346	36	76	1	Jalan Bayu Permai 3, Rawang, 48000	
-Tetuan Yusma & Associates	61525	26362	342	76	1	D13A-2, Tingkat 2 Jalan Reef 1/3 Pusat Perniagaan Reef, Rawang, 48000	+60360910503
+Tetuan Yusma & Associates	61525	26362	342	0	0	D13A-2, Tingkat 2 Jalan Reef 1/3 Pusat Perniagaan Reef, Rawang, 48000	+60360910503
 Tomta Furniture Manufacturer	6570	36359	124	76	1	Lot 171 22, Jalan Kpk 1/1, Kawasan Perindustrian Kundang, Rawang, 48050	+60137952678
 富华	56962	23513	44	76	1	8 Lebuhraya Kuala Lumpur-Rawang, 48000	+60126137336
 瑞熙粮品 Ruixiliangpin	56627	6242	147	76	1	29 Jalan RP 13/2, Rawang, 48000	+60123238551
@@ -1591,8 +1591,8 @@ Tmn tun teja 釣魚場	58009	30471	64	75	0	Rawang
 Wedrink Emerald Central	25059	8719	167	75	0	1 Jalan KE 9/2, Rawang, 48000	+60172283112
 Wraphix Studio	3060	2968	274	75	1	13-G, Jalan SR 4/1D, Rawang, 48000	+60178656715
 Yard TNB Rawang	43184	15358	133	75	1	Rawang	
-聚食坊 JC Cuisine Cafe	6752	7667	68	75	1	Lot 539,Jalan Tungsten,48020 Batang Berjuntai, Bestari Jaya	+60103171366
-聚食坊 JC Cuisine Cafe	46733	13998	68	75	1	Lot 539,Jalan Tungsten,48020 Batang Berjuntai, Bestari Jaya	+60103171366
+聚食坊 JC Cuisine Cafe	6752	7667	68	75	0	Lot 539,Jalan Tungsten,48020 Batang Berjuntai, Bestari Jaya	+60103171366
+聚食坊 JC Cuisine Cafe	46733	13998	68	0	0	Lot 539,Jalan Tungsten,48020 Batang Berjuntai, Bestari Jaya	+60103171366
 1602 Life Beer	56405	19355	164	74	0	Trion Permai,Jalan Equine,Sri Kembangan, Rawang, 43300	+60164416886
 33 Food Kitchen	18118	15036	2	0	0	29 Jalan 11/62A, Batu, 52200	+60189666233
 Accer Tentage	56547	31425	72	74	1	1 Jalan Tun Teja 6, Rawang, 48000	+60196644258
@@ -1621,7 +1621,7 @@ Klinik Wong Singh	49658	20614	34	74	1	33, Jalan 1/4, Taman Perindustrian Intergr
 Leo's Pets Cremation and Memorial	31433	23052	483	74	0	5, Jalan Bj2, Rawang, 48000	+60179643020
 Lexel International School, Gamuda Gardens	20582	42556	50	74	1	Unit G-GF-01, Garden Square, Rawang, 48050	+60162458100
 Petzl Manufacturing Malaysia Sdn Bhd	59938	27755	91	74	1	Lot 1449, Rawang	+60360920900
-Raczon Sports	52468	24960	6	74	0	Lot G-13, Waterfront Village, Persiaran Gamuda Gardens 1, Waterfront Village, 48050 Rawang, Selangor	+601133050679
+Raczon Sports	52468	24960	6	0	0	Lot G-13, Waterfront Village, Persiaran Gamuda Gardens 1, Waterfront Village, 48050 Rawang, Selangor	+601133050679
 Repair Tv LCD LED Plasma Rawang	48867	10063	6	74	0	1 Jalan Bandar Rawang 7, 48000	+601159285978
 Rumah Makan Penyet Ibu Ita	48372	14322	108	74	1	21g, Rawang, 48000	+60192528124
 Saujana rawang	48509	7905	6	74	0	3c Lorong 2, Rawang, 48000	+60192002756
@@ -1677,8 +1677,8 @@ RST Auto Parts Sdn Bhd	49692	7713	87	73	1	2-1-2, Jalan Mutiara 1, Rawang, 48000	
 Revocool Tint Expert HQ	46899	14764	157	73	1	5, Jalan Bandar Rawang 11, 48000	+60145460536
 Ruby Water Enterprise	47729	14933	260	73	1	43, Jalan Bandar Rawang 9, 48000	+60360917850
 SK Bukit Rawang Jaya	51095	1498	40	73	0	Rawang, 48000	+60360935044
-Sim Printing Solutions - Rawang	49152	20430	222	73	1	16 Jalan BG 1, Rawang, 48000	+60173335442
-Sim Printing Solutions - Rawang	49515	11736	222	73	0	16 Jalan BG 1, Rawang, 48000	+60173335442
+Sim Printing Solutions - Rawang	49152	20430	222	73	0	16 Jalan BG 1, Rawang, 48000	+60173335442
+Sim Printing Solutions - Rawang	49515	11736	222	0	0	16 Jalan BG 1, Rawang, 48000	+60173335442
 Sour Little 7 酸小七 • Rawang | 酸菜鱼 • 万挠	18005	14812	11	73	1	1 Jalan Anggun 1C, Rawang, 48000	+60128277762
 Suki Hydraulics Sdn Bhd	6605	33770	262	73	1	3 Jalan KPK 4/3, Rawang, 48020	+601128826633
 Super Rawang 2	47695	14149	287	73	0	13 Jalan Bandar Rawang 1, 48000	+60127603500
@@ -1748,7 +1748,7 @@ Darwish Bakery	61160	25106	68	71	1	85, Jalan Besar, Rawang, 48000	+601159870475
 Eversendai Corporation Berhad	39548	24635	227	71	0	19956, Jalan Industri 3/6, Rawang, 48000	+60360912575
 Fantastic World Leisure Vacations	46302	14096	8	71	1	3-1, Jalan Bandar Rawang 12, 48000	+60360923499
 Gas Petronas Rawang - HKSB	33325	4879	135	71	0	56 Jalan Industri 2/2, Rawang, 48000	
-Gas Petronas Rawang - HKSB	29434	25629	135	71	1	56 Jalan Industri 2/2, Rawang, 48000	
+Gas Petronas Rawang - HKSB	29434	25629	135	0	0	56 Jalan Industri 2/2, Rawang, 48000	
 Hyundai Rawang	55404	23091	61	71	1	178A, Jalan Rawang, Batu 16, 48000	+60360933366
 IKA	39167	22092	889	71	1	6445 Jalan Industri 3/4, Rawang, 48000	+60360995666
 Infinity Art Learning Centre	46677	13887	287	71	1	NO:16, 1&2, Jalan Bandar Rawang 12, 48000	+60163554009
@@ -1781,7 +1781,7 @@ Rawang Pro-Furniture Movers	48395	17750	244	71	1	23 Jalan Batu 18/5, Rawang, 480
 Restoran Rawang Spice House	45852	13156	2	71	0	70, Jln Welman, Rawang, 48000	+60183707095
 Roadcare Rawang Office	35959	21811	243	71	0	Klinik NG Dan Singh Rawang Integrated Industrial Park, 21g Jalan 1/4, 48000	
 Sekolah Kebangsaan bandar baru Rawang..	25088	25524	40	71	1	Rawang	
-Sri Krishna Paramathma Temple	37296	9049	90	71	1	Jalan Kuala Garing, Kuala Garing, Rawang, 48000	+60326989188
+Sri Krishna Paramathma Temple	37296	9049	90	0	0	Jalan Kuala Garing, Kuala Garing, Rawang, 48000	+60326989188
 Success Tomyam	58214	27126	16	71	0	Taman Kancing Jaya, Rawang	
 Tadika Seri Nekad	31305	63682	620	71	1	5 Jalan SP 2A, Sungai Buloh, 47000	+60167113405
 Twinfish Snacks	5210	6810	192	71	1	Lot 1357, Jalan Pusat Serenti, Sg Bakau, Rawang, 48000	+60360932888
@@ -1802,7 +1802,7 @@ Chong Brother Workshop	49095	3541	150	70	1	D.E, No.1,2,3,PT 19353 , Jalan 1, Tam
 Coway Rawang - Trusted Agent Fira	48531	10362	430	0	0	Jalan rawang, bandar baru, 48000	+601126331138
 Desi Tandoor	64381	27291	251	70	1	61, Jln SJ 1, Rawang, 48000	+60122226800
 Digi Store Express Lite	45903	13063	53	70	1	12, Jln Welman, Rawang, 48000	+60162543624
-Gateway Structure Sdn Bhd	11315	8198	151	70	1	1 Jalan MR 1/3, Rawang, 48020	+60122262749
+Gateway Structure Sdn Bhd	11315	8198	151	0	0	1 Jalan MR 1/3, Rawang, 48020	+60122262749
 H & O Engineering Enterprise	31084	22850	419	70	1	No.23, jalan BJ7,taman perindustrian belmas johan, Rawang, 48000	+60172885238
 Hands On DIY	48207	17956	71	70	1	48, Jalan Lks Tengah, Rawang, 48000	+60193848090
 Hossana Garden	21327	41781	28	70	1	GS-LG-27, RESIDENSI GAIA, Rawang, 48050	+60123291038
@@ -1873,7 +1873,7 @@ Rawangboy Workshop	49413	7700	702	69	0	No. E10, Jalan Mutiara 2, Mutiara Busines
 Rezo	58538	25061	6	69	0	NO.129, LOT 24236 JALAN PERSIARAN PELANGI SATU, RAWANG INTEGRATED INDUSTRIAL PARK,\n48000 RAWANG, SELANGOR D.E., MALAYSIA	
 Rhinepro Window Film • Rawang	47894	14042	157	69	0	11, Jalan Bandar Rawang 9, 48000	+60166178236
 SMT World	46716	11421	156	69	0	No15, Jalan Bandar Rawang 2, 48000	+601111024742
-Simpol Wedding and Events	60666	31913	72	69	0	LOT 6160, KAMPUNG SUNGAI SAMAK OFF TAMAN TUN TEJA, 48000 RAWANG, SELANGOR	+60179226096
+Simpol Wedding and Events	60666	31913	72	0	0	LOT 6160, KAMPUNG SUNGAI SAMAK OFF TAMAN TUN TEJA, 48000 RAWANG, SELANGOR	+60179226096
 Sun Reliance Sdn. Bhd.	9641	19891	124	69	0	No. 83, 23, Jalan Velox 7, Rawang, 48000	+60125237501
 TTE Foodland	53981	22992	147	69	0	1, Jalan 1b, Rawang, 48000	+60122585565
 Tadika Era Gemilang Ceria	50045	26060	106	69	0	1, Jalan TP 3a, Rawang, 48000	+60360000000
@@ -1950,7 +1950,7 @@ Perniagaan BB Kim Wah	4978	40050	239	67	0	16, Jalan Kpk 2/2, Rawang, 48020	+6036
 Pondok Pengajian Turath Amanullah	36505	18486	6	67	0	1098 Jalan Kampung Sungai Choh, Serendah, 48000	+601157723320
 Ratina Needle & Threads	45749	13014	45	67	0	61 Jalan Welman, Rawang, 48000	+60127404158
 Restoran D'Perahu	47343	12449	3	67	0	55, Jalan Bandar Rawang 15, 48000	+60136068324
-Rezo	26675	29693	6	67	0	NO.129, LOT 24236 JALAN PERSIARAN PELANGI SATU, RAWANG INTEGRATED INDUSTRIAL PARK,\n48000 RAWANG, SELANGOR D.E., MALAYSIA	
+Rezo	26675	29693	6	0	0	NO.129, LOT 24236 JALAN PERSIARAN PELANGI SATU, RAWANG INTEGRATED INDUSTRIAL PARK,\n48000 RAWANG, SELANGOR D.E., MALAYSIA	
 SK Stationery Trading	8994	9163	50	67	0	8 , Jalan Pusat BCH 1/4 Bandar Country Homes Rawang, 48000	+601116449962
 Securiforce Sdn. Bhd.	29234	22292	45	67	0	No 7A, 7A-1, Jalan Indah 1/1, Rawang, 48000	+60360931125
 Surau as-siddiqin tmn kundang jaya	16628	4027	145	67	0	Rawang	
@@ -2013,7 +2013,7 @@ Mbs Asia Events	18978	3354	72	65	0	21, Jalan Desa 10/4, Rawang, 48000	+601257786
 Medan Selera Rawang Perdana	53461	19037	2	65	0	Jalan Rp, Rawang, 48000	
 Mega Rawang Sdn. Bhd.	53390	25025	45	65	0	Jalan 3, Rawang, 48000	+60360923911
 Mewah	39349	21469	360	65	0	Lot-PT 20820, Jalan Industri 3/4, Rawang, 48000	+60367333263
-Nusantara Cafe	59682	24390	28	65	0	Lot 524 Kampung Sentosa, Batang Kali, 44300	+60173550595
+Nusantara Cafe	59682	24390	28	0	0	Lot 524 Kampung Sentosa, Batang Kali, 44300	+60173550595
 One Piece Motor Enterprise	49316	6765	268	65	0	1-1-7, Jalan Mutiara 1, Rawang, 48000	+601126169109
 Petronas	61588	25262	41	65	0	Rawang, 48000	
 Profix Team	58288	29913	53	65	0	33A, Jalan Tun Teja 1, Rawang, 48000	+601163259009
@@ -2056,7 +2056,7 @@ Lik Seng Motor 立成摩哆 Kampung Baru , Kundang , Rawang.	1780	46667	134	64	0
 Medifeet Rawang	61246	26049	188	64	0	C15-G, Jln Reef 1/2, Rawang, 48000	+60360917132
 MyRawang	47507	11423	45	64	0	4 Jalan Bandar Rawang 3, 48000	
 PodVapor.R	33098	5886	286	64	0	1 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60104233450
-PodVapor.R	61166	25588	286	64	0	1 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60104233450
+PodVapor.R	61166	25588	286	0	0	1 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60104233450
 Pusat Pengajian Islamiyyah Darul Muttaqin	299	63542	98	64	0	Rawang	
 Quality Manufacturing M Sdn Bhd	4255	1541	138	64	0	33 Jalan SR 3/2B, Rawang, 48000	
 Relcotech Transformer Manufacturer Sdn Bhd	53185	23732	6	64	0	26 Jalan 1J, Rawang, 48000	+60360932886
@@ -2065,8 +2065,8 @@ Taman Bayu Lagenda, Rawang	16367	19637	64	64	0	Rawang, 48000
 Taman Kundang Jaya Fasa C	10751	41755	64	64	0	35, Jalan KJ 1c/2, Rawang, 48020	
 慧音聖堂 Pertubuhan Confucian hui yin	48224	8121	98	64	0	Lot 1535, Jalan Sri Hijau 11, Taman Sri Hijau, Rawang, 48000	+60360914372
 Coway Rawang	45277	37774	12	63	0	17 Jalan Bandar Rawang 2, 48000	+60164762614
-Coway Rawang	47689	14097	12	63	0	17 Jalan Bandar Rawang 2, 48000	+60164762614
-Coway Rawang	46927	11176	12	63	0	17 Jalan Bandar Rawang 2, 48000	+60164762614
+Coway Rawang	47689	14097	12	0	0	17 Jalan Bandar Rawang 2, 48000	+60164762614
+Coway Rawang	46927	11176	12	0	0	17 Jalan Bandar Rawang 2, 48000	+60164762614
 DIY Chemicals	31954	21207	303	63	0	30 Jalan BJ 2, Rawang, 48000	
 Daging Segar Mengamok Haza Farm	12726	15441	2	63	0	16A Jalan Batu Arang, Rawang, 48000	+60192886825
 Dura Wheels	47263	2889	262	63	0	15 Jalan Perindustrian Hijau 4, Rawang, 48000	+60105406281
@@ -2093,7 +2093,7 @@ Nice Me Hair Spa Rawang	16753	15314	224	63	0	Pusat Komersial Anggun City, 95-1, 
 No;85,jalan Bayu Permai 5, Taman Bayu Permai, 48000 Rawang	13522	17079	80	63	0	21 Jalan BP 25, Rawang, 48000	+60123695545
 Norcasa Trading Sdn Bhd	47263	1466	604	63	0	18 Jalan Perusahaan 3, Rawang, 48000	+60193158139
 Pasar Malam Anggun	16828	16483	196	63	0	Rawang, 48000	
-Pasar Malam Anggun	17135	13317	196	63	0	Rawang, 48000	
+Pasar Malam Anggun	17135	13317	196	0	0	Rawang, 48000	
 Pasar Malam, Kampung Baru Kundsng	545	43668	147	63	0	Kundang New Village, Rawang	
 Renew Roadtax By Abg Mie	27665	60657	270	63	0	Lot 1620-3A, Jalan Kuang Batu 20 Kuang, Sungai Buloh, 48050	+601110777842
 Restoran Dollah Place	45164	11407	60	63	0	Jalan Tokong, Rawang, 48000	+60367364281
@@ -2134,7 +2134,7 @@ Petcare Centre	8647	10414	282	62	0	1 Jalan Pusat BCH 1C, Rawang, 48000	+60367331
 Poliklinik Dr. Azhar and Rakan-Rakan	48918	7689	188	62	0	No. 2C-1-13, Jalan Rawang Mutiara 3, Rawang Mutiara Business Centre 2, 48000 Rawang, Selangor.	+60360922969
 Poly Teck Enterprise	48481	13415	87	62	0	32, Lot 2520, Batu 16, Jalan Ipoh, Rawang, 48000	+60360921151
 Prestar Storage System Sdn Bhd	56718	12050	419	62	0	3 Jalan RP 8/3, Rawang, 48000	+60360941354
-Prestar Storage System Sdn Bhd	56815	7277	419	62	0	3 Jalan RP 8/3, Rawang, 48000	+60360941354
+Prestar Storage System Sdn Bhd	56815	7277	419	0	0	3 Jalan RP 8/3, Rawang, 48000	+60360941354
 Pusat Rawatan Ikhtiar Sepohon Jadi	50096	8172	281	62	0	2C, 2, 2-11, Jalan Rawang Mutiara 3, 48000	+601123032804
 Rezeqi Kerepek	8572	9242	55	62	0	Taman Desa Mas, Bandar Country Homes., Rawang, 48000	+601120603376
 Say Song Enterprise Sdn. Bhd	53304	22164	71	62	0	251A, Jalan Rawang, 48000	+60360925108
@@ -2319,7 +2319,7 @@ BMF DAILY	61570	17665	232	57	0	Jalan RP5, Taman Rawang Perdana, 48000	+601054373
 Ber-Court Sports Centre	8743	62039	42	57	0	No. 3, Lot PT 1064, Batu 23, Simpang Jalan Kundang, Batu Arang, Kundang, Rawang, 48020	+60364232617
 Bgarage bengkel kereta Sungai Buloh	32978	56101	6	57	0	18 Jalan Kuala Selangor, Sungai Buloh, 40160	+60122661047
 Blue Hand Care 心田安亲	47622	11632	278	57	0	140 Lorong Hijau 3/1, Rawang, 48000	+60172863534
-Blue Hand Care 心田安亲	45089	6165	278	57	0	140 Lorong Hijau 3/1, Rawang, 48000	+60172863534
+Blue Hand Care 心田安亲	45089	6165	278	0	0	140 Lorong Hijau 3/1, Rawang, 48000	+60172863534
 Boy Satay Rawang	49083	10376	2	57	0	31, Jalan Bandar Rawang 7, 48000	+60173552812
 Butik Ikhwan BCH	15473	4786	310	57	0	35-G Jalan Desa 9/6, Bandar Country Homes, Rawang, 48000	+60136397011
 ChikinWing.my	58032	29711	32	57	0	Chikin Wing Rawang, Jalan tun teja 1, taman tun teja, 48000	+601156320167
@@ -2349,7 +2349,7 @@ Mozicat	61588	26077	142	57	0	B-11-G, Jalan Reef 1/2, Pusat Perniagaan Reef, Rawa
 Namax Sports	45772	12923	246	57	0	66, Jln Welman, Rawang, 48000	+60360929541
 Nisa Jaecoo	27391	9837	189	57	0	Omoda & Jaecoo Rawang 3s, 48000	+60129105572
 PV Garden	19359	40777	28	57	0	H-GF-01, GARDENS SQUARE, Rawang, 48050	+601160637319
-Pakej Kahwin Termasuk Dewan Kahwin	24058	24520	302	57	0	2 Jalan Batu Arang, Rawang, 48000	+60185712453
+Pakej Kahwin Termasuk Dewan Kahwin	24058	24520	302	0	0	2 Jalan Batu Arang, Rawang, 48000	+60185712453
 Peneram Warisan Kak Mah	3561	2288	74	57	0	Jalan SR 4/1F, Rawang, 48000	+60192240017
 Pusat Tuisyen Asas Jaguh	57150	29143	287	57	0	4-1, Jalan Tun Teja 1, Rawang, 48000	+60173296800
 Radiusite HQ	61729	26084	239	57	0	B-10-G, Jln Reef 1/2, Rawang, 48000	+60367331115
@@ -2371,7 +2371,7 @@ BOY SATAY Berapi KAWW	50852	15892	13	56	0	MM SEAFOOD RESTAURANT (RAWANG BRANCH) 
 Bake My Days Rawang	51080	24807	68	56	0	1 Jalan 2, Rawang, 48000	+60367333261
 Bake With Yen Rawang Town	47752	11392	13	56	0	17 Jalan Bandar Rawang 4, 48000	+60360915492
 Bathra Rll Radiator & Workshop	43827	10338	6	56	0	19 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60163421717
-Bathra Rll Radiator & Workshop	50232	28616	6	56	0	19 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60163421717
+Bathra Rll Radiator & Workshop	50232	28616	6	0	0	19 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60163421717
 Biskut Timbang Twist	50130	18462	68	56	0	13A Jalan Kemuning, Rawang, 48000	+60129171382
 Boston Tailor	39651	14769	475	56	0	7a Jalan Sri Rawang 8, 48000	+60192358276
 Ceramic formers sdn bhd.	6752	36274	124	56	0	kundung industrial areas, Jalan Kpk 1/1, Rawang, 48020	+60143733509
@@ -2437,7 +2437,7 @@ Fraser Agri Foods	13568	18429	311	55	0	NO.1,JALAN RAMIN,TAMAN PERINDUSTRIAN TEKN
 Gemok motorcycles tyre & service	47906	18250	134	55	0	19 Jalan Kuala Lumpur-Ipoh, Rawang, 48000	+60172170523
 Keng Part Auto Supplies	43702	6312	87	55	0	62, Lorong Satu, Green Park, Rawang, Selangor, Malaysia, 48000	+60162618917
 Kuang,Rawang.	8914	62457	8	55	0	53 Jalan Kundang, Rawang, 48050	+601123960438
-Kuang,Rawang.	1638	46818	8	55	0	53 Jalan Kundang, Rawang, 48050	+601123960438
+Kuang,Rawang.	1638	46818	8	0	0	53 Jalan Kundang, Rawang, 48050	+601123960438
 Kyoko unisex salon	42996	4246	224	55	0	wisma low kang, jalan besar serendah, serendah selangor., Rawang, 48200	+60192635245
 Leston Industrial Supplies Sdn Bhd	50096	8809	262	55	0	1 Jalan Rawang Mutiara 3, 48300	+60173707330
 MARDI Kundang	506	49322	72	55	0	Jln Kuang, Rawang, 48020	+60360342443
@@ -2486,7 +2486,7 @@ KL - KelantaN - KL	49663	4058	6	54	0	12 Jalan Bdrj D/1, Rawang, 48000	+601293530
 Kaedah Mokhdar	10660	1811	287	54	0	52, Jalan Desa 3/7, Rawang, 48000	+60122563024
 Kampung sungai dua tambahan	36249	18652	64	54	0	NO.36, Rawang, 48000	
 Klinik Najihah	9938	6996	34	54	0	19 Jalan Desa 1/10, Rawang, 48000	+60360931003
-Kundang Lakes Country Club	2144	56724	14	54	0	KM 28, Jalan Kundang, Rawang, 48020	+60360342725
+Kundang Lakes Country Club	2144	56724	14	0	0	KM 28, Jalan Kundang, Rawang, 48020	+60360342725
 Kytee herbals	49777	6598	23	54	0	3 Jalan Rawang Mutiara 3, 48300	+601158601647
 Liviano Furniture	35390	8295	151	54	0	No.1, Jalan Garing Utama, Rawang, 48000	+601121242314
 MB Galleria	50153	15363	86	54	0	Anggun, Pusat Komersial, 12-2, Jalan Anggun City 1, Taman, Anggun City, 48000 Rawang, Selangor	+60162432611
@@ -2510,7 +2510,7 @@ V Mobile Telecommunication	45869	13044	384	54	0	66 Jalan Welman, Rawang, 48000	+
 Wawa Proton 4S Centre	50551	20038	61	54	0	Fleet Parade 4S Centre, Lot 5441, Batu 17, Rawang, 48000	+60165449004
 Winnie Beauty Studio	56064	6010	224	54	0	1 Jalan RP 13/1, Rawang, 48000	+60169108058
 Wolfsburg Malaysia Vintage Restoration & Engineering	14182	6621	150	54	0	1-18, Apartment Impian, Bandar Country Homes, Rawang, 48000	+60122920285
-Wolfsburg Malaysia Vintage Restoration & Engineering	13215	16417	150	54	0	1-18, Apartment Impian, Bandar Country Homes, Rawang, 48000	+60122920285
+Wolfsburg Malaysia Vintage Restoration & Engineering	13215	16417	150	0	0	1-18, Apartment Impian, Bandar Country Homes, Rawang, 48000	+60122920285
 天命缘理 Destiny Way Venture M Sdn Bhd	51268	21121	6	54	0	No.73A, Denai Camelia 2, Tamansari Camelia, Rawang, 48000	
 米城 Rice City Grocery	9727	8667	517	54	0	Jalan Desa 1/1, Rawang, 48000	+60164474833
 美食天下	17663	14696	138	54	0	1 Jalan Anggun 1C, Rawang, 48000	+60127622990
@@ -2619,7 +2619,7 @@ ABY Green Matrix Hub Car Rental	18818	3334	107	51	0	25, Jalan Desa 10/4, Rawang,
 ASP Hydraulic Engineering	60160	18748	150	51	0	Jalan SMS 2, Rawang, 48000	+60173695905
 Az Zayyan Halal Mart	8191	62589	13	51	0	Kedai No. 7, Masjid Nurul Yaqin, Kundang, Kompleks Perniagaan, Rawang, 48050	+60197786081
 BeYD Training & Consultancy Sdn Bhd	9534	10785	482	51	0	No 2-22, Avia Plus, Jalan Desa Utama, Rawang, 48000	+60145400282
-Brian Low - LG Subscribe 《Anggun City, Rawang》	17317	15389	144	51	0	1 Jalan Persiaran Anggun, Rawang, 48000	+601112733967
+Brian Low - LG Subscribe 《Anggun City, Rawang》	17317	15389	144	0	0	1 Jalan Persiaran Anggun, Rawang, 48000	+601112733967
 FUZI DREAM	47018	690	6	51	0	4 Jalan Perusahaan 3/2, Rawang, 48000	+60132000221
 Golden Globe Printing Co.	48844	9065	222	51	0	64, Lorong Satu, Rawang, 48000	+60123540621
 I Tech Smart Computer	8470	9374	259	51	0	18, Jalan Pusat Bch 1/3, Rawang, 48000	+60169171161

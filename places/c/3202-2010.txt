@@ -4,8 +4,8 @@ KFC	33917	65254	32	99	0	Bandar Seri Coalfields, Caltex, Jln Kuala Selangor, Ijok
 Klinik Pergigian AuraSmile	30008	42278	35	99	1	First Floor, 39 1A, Jalan Hijau 5/1, Rawang, 48000	+60143625672
 Klinik Pergigian Dr. Ahmad	35032	39577	35	99	1	45 Jalan 7A/3, Rawang, 48020	+601116255877
 Masjid Jamek Batu Arang	33613	14871	36	99	0	Jalan Besar Batu Arang, 48100	+60193245366
-NURMI Veterinary Clinic	46386	42818	282	99	1	26 Jalan 5/1A, Rawang, 48020	+60105377050
-NURMI Veterinary Clinic	43474	46191	282	99	1	26 Jalan 5/1A, Rawang, 48020	+60105377050
+NURMI Veterinary Clinic	46386	42818	282	99	0	26 Jalan 5/1A, Rawang, 48020	+60105377050
+NURMI Veterinary Clinic	43474	46191	282	0	0	26 Jalan 5/1A, Rawang, 48020	+60105377050
 Pizza Hut Delivery	35168	40899	47	99	1	93, Jln 7A/3, Rawang, 48020	+601300882525
 Satay Pak Wan	34935	41003	16	99	1	TOWN MEDAN PUTERI, 88-G, Jalan 7a/2, Rawang, 48020	+60133401433
 Sekolah Menengah Kebangsaan Bandar Tasik Puteri	35521	38081	50	99	1	Bandar Tasik Puteri, Rawang, 48020	+60360342885
@@ -70,7 +70,7 @@ Loji SSP 3	6366	7511	5	93	1	Loji Pembersihan Air Bukit Badong Sg Selangor Fasa 3
 Meiji Garage	14307	25691	150	93	1	6, Jln Kota Puteri 5/2, Batu Arang, 48100	+60199816551
 Seniman Pauh Frozen	35510	40647	311	93	1	76-G-A, Jalan 7a/2, Rawang, 48020	+60172934066
 Tadika Tunas Pelita	38400	43781	106	93	1	No.64, Jalan 7/4, Rawang, 48020	+60192842610
-Ban Seng Lee Industries Sdn Bhd	60137	10581	449	92	1	Lot 4220 Persimpangan Jalan Batu Arang, Rawang, 48000	+60360919148
+Ban Seng Lee Industries Sdn Bhd	60137	10581	449	0	0	Lot 4220 Persimpangan Jalan Batu Arang, Rawang, 48000	+60360919148
 Dmc Vape Hub Bandar Tasik Puteri Rawang	35111	40821	286	92	1	N-G, 96, Jln 7A/3, Rawang, 48020	+60146744462
 Klinik Dr Najihah	29474	42748	34	92	1	Green Square Commercial Centre, Jalan Hijau 5/2, Rawang, 48020	+60360345455
 Melati pets	35367	39633	273	92	1	36, Jalan 7a/2, Rawang, 48000	+60172478274
@@ -102,7 +102,7 @@ PASTI Al-Ghazali	28547	42232	106	90	1	51 Jalan Hijau 6/5, Rawang, 48020	+6011206
 Restoran Aniq Corner	29166	42659	2	90	1	Rawang, 48020	+60360345047
 Sekolah Kebangsaan Bandar Tasik Puteri	37000	39146	102	90	1	Bandar Tasik Puteri, Selangor Darul Ehsan, Rawang, 48000	+60360342978
 Surau Al Falah Kota Puteri	5261	22865	36	90	1	Batu Arang	
-Taman Bukit Badong	5620	3451	27	90	1	Taman Bukit Badong, Ijok, 45600	
+Taman Bukit Badong	5620	3451	27	0	0	Taman Bukit Badong, Ijok, 45600	
 Warung Tranung Kite	21037	60887	16	90	1	48, Jalan AP 1C/26, Puncak Alam, 42300	+60193634009
 AY Soft Ice Cream	36317	44941	167	89	1	24 Jalan 7A/8, Rawang, 48020	+60123882758
 Aida Child Care Centre	29058	41390	84	89	1	No 1, Jalan Hijau 3/7, Rawang, 48020	+601111632656
@@ -172,8 +172,8 @@ Bilik Sewa Wanita Bndr Tasik Puteri - Rawang	35038	40144	69	83	1	67 Jalan 7A/3, 
 Box Depot Sdn Bhd	19808	50679	692	83	0	5a Jalan Titanium, Ijok, 48000	+60182363133
 City Motor Enterprise	29746	42307	134	83	1	25, Jalan Hijau 5/1, Rawang, 48000	+60173919328
 Flat Taman Alam Perdana	17174	59785	64	83	0	Jalan AP 2E/1, Puncak Alam, 42300	
-Gardens Homestay Bandar Tasik Puteri,Rawang	29212	41500	1	83	1	5 Jalan 3/7, Rawang, 48020	+60192233792
-Gardens Homestay Bandar Tasik Puteri,Rawang	57457	42733	1	83	1	5 Jalan 3/7, Rawang, 48020	+60192233792
+Gardens Homestay Bandar Tasik Puteri,Rawang	29212	41500	1	83	0	5 Jalan 3/7, Rawang, 48020	+60192233792
+Gardens Homestay Bandar Tasik Puteri,Rawang	57457	42733	1	0	0	5 Jalan 3/7, Rawang, 48020	+60192233792
 Khalifah Copier	29229	42725	28	83	1	Rawang	+60360345883
 Pop Meals @ Bandar Tasik Puteri	35453	40126	267	83	1	64-G-A, Jalan 7a/2, Rawang, 48020	+601154193392
 SRI Irsyadiyah, Bdr. Tasik Puteri, Rawang 0192721164	53868	44412	56	83	1	6 Jalan 3/16, Rawang, 48020	+60192721164
@@ -389,7 +389,7 @@ Seksyen 8 Kota Puteri	5017	22777	64	71	0	Batu Arang
 Tadika Tunas Minda, BTP, Rawang	33962	44888	102	71	1	8 Jalan Hijau 1/8, Rawang, 48020	+60133936166
 Villa Puteri Tasik Puteri Golf Club & Country Resort	37370	44406	0	71	0	Persiaran Puteri 3, Bandar Tasik Puteri, 48020 Rawang, Selangor, Malaysia	
 kopikad	20525	23862	10	71	1	E-20-2, Idaman Kota Puteri, Batu Arang, 48100	+601165565674
-Gateway Structure Sdn Bhd	61730	13925	151	70	1	1 Jalan MR 1/3, Rawang, 48020	+60122262749
+Gateway Structure Sdn Bhd	61730	13925	151	70	0	1 Jalan MR 1/3, Rawang, 48020	+60122262749
 HF Bottle & Packaging	62173	12949	124	70	1	M Residence, 7, Jalan MR 1/5, Rawang, 48000	+60164000993
 Happy Public Home Rescafe	34556	14634	10	70	0	Klinik Kesihatan, Jalan Ijok - Batu Arang, 45000	
 Putra Food Industries	11042	59647	124	70	1	8, Jln Eco Perindustrian 1/5D, Puncak Alam, 42300	+60376148980
@@ -411,7 +411,7 @@ Nancy Yoga Class	61627	13328	411	68	0	M Residence, 28-1 (1st Floor) , Jalan MR 1
 Genius Aulad Bandar Tasik Puteri, Rawang	34810	41615	106	67	0	Q-1-131, Block, Medan Puteri, Jalan 7A/4, Rawang, 48020	+60146444465
 Khatam KIDS Centre	17885	23358	56	67	0	18 Jalan Kota Puteri 5/18, Batu Arang, 48100	+601123256324
 Mah Sing Group	61860	12208	77	67	0	Jalan Bandar Tasik Puteri, Rawang, 48020	+60392120188
-Mah Sing Group	60813	14817	77	67	0	Jalan Bandar Tasik Puteri, Rawang, 48020	+60392120188
+Mah Sing Group	60813	14817	77	0	0	Jalan Bandar Tasik Puteri, Rawang, 48020	+60392120188
 Masjid Jamek Batu Arang Selangor	35669	14829	90	67	0	Jalan Stesen, Batu Arang, 48100	
 Mini Hub Mamasab Bandar Tasik Puteri	39321	39543	68	67	0	26 Jalan 8/3, Rawang, 48020	+60193787698
 Qaqi Cafe	38428	34114	28	67	0	L-G-09, STAR MARKET MALL, Rawang, 48020	+60196963122
@@ -529,7 +529,7 @@ Roti john ayden	35703	39292	2	55	0	Jalan Puteri 7, Rawang, 48020	+60174673191
 Ain's Treat	29991	43195	124	54	0	21-1-A, Jalan Hijau 5/3, Rawang, 48020	+60122648977
 Al Baghdadi Playtime Centre dan Taska Al-Quran Bandar Tasik Puteri	38809	39026	50	54	0	21 Jalan 8/4, Rawang, 48020	+60166044816
 Anjung Lestari	14410	63885	604	54	0	11 Jalan Tiaj 2/9, Puncak Alam, 42300	+60123700275
-Cuckoo Batu Arang	29673	18347	6	54	0	2191 Cuckoo Batu Arang, 45000	+601156725186
+Cuckoo Batu Arang	29673	18347	6	0	0	2191 Cuckoo Batu Arang, 45000	+601156725186
 Intelligent Evolution Engineering	34207	14706	440	54	0	Perkarangan Masjid Jamek, Dalam, 3, Jalan Stesen, Batu Arang, 48100	+60360342629
 Juno Rewards	35333	39309	452	54	0	20 Jalan 7A/2, Rawang, 48020	+60107667835
 Kedai Tayar Saujana Utama Sg buloh	61479	13761	150	0	0	6 Jalan Hillpark 11/7, Puncak Alam, 42300	+60183970257

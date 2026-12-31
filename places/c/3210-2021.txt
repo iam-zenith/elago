@@ -46,7 +46,7 @@ Warung Hijau Rojak Sotong	7452	13183	2	97	1	batu 19 3/4, Kampung Durian Daun, Ma
 龍泉茶餐室	59954	26303	242	97	1	SP25, JALAN PUSAT PERNIAGAAN REMBIA 16 PUSAT IKS REMBIA, Sungai Petai, 78000	+60146365150
 龍泉茶餐室	61428	26790	242	97	1	SP25, JALAN PUSAT PERNIAGAAN REMBIA 16 PUSAT IKS REMBIA, Sungai Petai, 78000	+60146365150
 7-Eleven	8186	61233	31	96	1	9, Jalan Kerambit 1, Sungai Udang, 76450	+6063512206
-Daphne Yan Beauty House	59693	5993	23	96	1	1124 2nd Floor, Taman Jaya Kelemak, 78000 Alor Gajah, Melaka, Sungai Petai	+60196624808
+Daphne Yan Beauty House	59693	5993	23	96	0	1124 2nd Floor, Taman Jaya Kelemak, 78000 Alor Gajah, Melaka, Sungai Petai	+60196624808
 Family Store Sungai Udang	2770	62929	135	96	1	12A, 14A, 2A, 4A, 6A, 8A, 10A, 16A, Jalan Dts 2, Sungai Udang, 76300	+6063572015
 Gk Car Audio Accessories&Air Conditioner	57019	4621	150	96	1	6504,Jalan Anggerik ,Taman Seri Kelemak,78000 Alor Gajah,Melaka	+60164451755
 Klinik Ihsan & Siti ,sungai udang	3071	58133	34	96	1	12 Jalan Kerambit 2, Sungai Udang, 76300	+6063500663
@@ -176,7 +176,7 @@ Sarung Semula	65023	6413	386	88	1	SP20-1, Jalan Sungai Petai Permai 2 Utama, 780
 Suntech Automotive Engineering and Services	28990	64223	45	88	1	No. 1, Jalan Nafiri 9, Tanjung Minyak, 75260	+60173756068
 Taman Bertam Impian	38571	59452	77	88	1	16 Jalan BI 12, Tanjung Minyak, 76450	+60999
 Taman Paya Rumput Perdana	60159	56666	64	88	0	PAYA RUMPUT, 76450	+60122161259
-Taman Paya Rumput Perdana	55750	51691	64	88	0	PAYA RUMPUT, 76450	+60122161259
+Taman Paya Rumput Perdana	55750	51691	64	0	0	PAYA RUMPUT, 76450	+60122161259
 Taman Seri Bertam Melaka	30270	54527	64	88	0	Jalan SB, Tanjung Minyak, 76450	
 Apartment Dimensi	40948	8967	314	87	1	Taman Dimensi, Kelemak	
 Ban Zen Motors - Alor Gajah	59631	6398	268	87	1	KM 1142, Taman Jaya Kelemak, Sungai Petai, 78000	+6065561195
@@ -204,10 +204,10 @@ Dapur Kak Nora	3424	57775	45	86	1	133 Jalan Terendak Heights 1, Sungai Baru Ulu,
 Juara Nursery	35800	7944	298	86	1	Batu 14, Jalan Melaka, Kelemak, 78000, Alor Gajah, Melaka	+6065566724
 Kampung Kelemak, Alor Gajah.	54954	909	64	86	0	Kelemak	
 Kampung Rumbia Alor Gajah Melaka	59875	33920	64	86	0	Rembia, 78000	
-Kampung Rumbia Alor Gajah Melaka	62179	35339	64	86	0	Rembia, 78000	
+Kampung Rumbia Alor Gajah Melaka	62179	35339	64	0	0	Rembia, 78000	
 Klinik Desa Lendu	32352	9869	133	86	0	Malacca City	
 Klinik Setia	42132	60499	34	86	1	48 Jalan Kejora 12, Tanjung Minyak, 76450	+6062885382
-Lesong Mart Sg Petai Alor Gajah	62998	34797	13	86	0	Jalan Sungai Petai Permai 2/Utama, Kelemak	+60136479788
+Lesong Mart Sg Petai Alor Gajah	62998	34797	13	0	0	Jalan Sungai Petai Permai 2/Utama, Kelemak	+60136479788
 Muzo Furnitures	64387	6240	86	86	1	SP 17, Jalan Sg. Petai Permai 1/Utama Taman Sg. Petai Permai Fasa 1, Sungai Petai, 78000	+60162829599
 Taman Paya Rumput Permai	63402	55250	27	86	1	Paya Rumput Permai, 76450	+6063161909
 UiTM Alor Gajah, Melaka	39065	6145	56	86	1	Jalan Alor Gajah / Masjid Tanah, Kelemak, 78000	+60132052365
@@ -240,14 +240,14 @@ Dewan Tertutup Taman Paya Rumput Perdana	55415	53114	72	83	1	2, Jalan Paya Rumpu
 Hijrah Seafood Restaurant.	39105	63179	2	83	1	70, Jln Kejora 2, Tanjung Minyak, 76450	+601111686736
 Institut Latihan Kesihatan AT Kem Terendak Melaka	995	61670	826	83	1	kem terendak, Sungai Udang, 76200	+6063573201
 Pasar Segar & Sejuk Beku Erol	31875	8016	235	83	1	Lendu, 78000	+60169008698
-Peugeot Melaka - Sing Kwung Premium Sdn Bhd	54965	50127	6	83	0	34 Jalan PB 1A, Bertam, 75250	+60176959340
+Peugeot Melaka - Sing Kwung Premium Sdn Bhd	54965	50127	6	0	0	34 Jalan PB 1A, Bertam, 75250	+60176959340
 SK Ganun	60916	5717	50	83	1	Jln Alor Gajah - Tampin, Sungai Petai, 78000	+6065548908
 Sharifah Homestay	45516	57953	69	83	1	24 Jalan BS 5, Tanjung Minyak, 76450	+60129122804
 Sri Maha Karumariamman PVC Estate	56547	54274	264	83	1	Jalan Paya Rumput Perdana, 76450	+60136161382
 Surau At Taqwa	58544	61962	36	83	1	Jalan P E 17, Paya Rumput, 76450	+6067645460
 Tadika & Taska Permata Firdausi	33359	20686	106	83	1	Jalan Anggerik 1,Taman Sri Bayu 2, Kelemak, 78000	+60126842449
 Tadika Al Farizqi	65439	6651	106	83	1	55, Jalan Sungai Petai Permai 2/3, 78000	+60176847915
-Tadika Dzul Iman Smart Khalifah Taman Paya Rumput Perdana 019 366 8596	54789	55529	50	83	1	Melaka Tengah, Paya Rumput, 76450	+60193668596
+Tadika Dzul Iman Smart Khalifah Taman Paya Rumput Perdana 019 366 8596	54789	55529	50	83	0	Melaka Tengah, Paya Rumput, 76450	+60193668596
 Taman Bertam Setia, Melaka	46256	55977	64	83	0	61 Jalan BS 12, Tanjung Minyak, 76450	
 emart24 Sungai Udang	6929	61285	31	83	0	No. 08, (Lot 4174), & No. 10, (Lot 4173) (Ground Floor) Jalan Kerambit 1A Bandar Baru Sungai Udang 76300 Sungai Udang Melaka Sungai Udang	
 Express Auto Service	2907	56350	45	82	1	SU 139, Jalan Jth 1, Sungai Baru Ulu, 76300	+601110950870
@@ -268,19 +268,19 @@ DJ Global Electronic Sdn Bhd	64238	6870	250	81	1	SP4 & SP5, JALAN 1 UTAMA, Sunga
 Kampung Lendu Dalam Alor Gajah Melaka	40072	29969	232	81	0	Batu 18 1/2 Kampung Lendu Dalam, 78000	
 Kedai Tayar Leong	59932	7132	61	81	1	Sungai Petai, 78000	+6065564688
 Taman Seri Lendu	33194	20530	64	81	0	Jalan Kenanga Utama, Lendu, 78000	
-馬六甲千嵗龍頭宫	44913	55836	90	81	1	Bt8,Jalan Yong Lian,Paya Rumput, 76450	+60126397571
+馬六甲千嵗龍頭宫	44913	55836	90	0	0	Bt8,Jalan Yong Lian,Paya Rumput, 76450	+60126397571
 馬六甲千嵗龍頭宫	64870	59175	90	81	1	Bt8,Jalan Yong Lian,Paya Rumput, 76450	+60126397571
 Econ2 Sungai Udang	7366	60723	13	80	0	No.29, Jalan Kerambit 3, Bandar Baru Sungai Udang, 76300	
 FamilyMart	8311	61149	31	80	0	No 5, Jalan Kerambit 1, Bandar Baru Sungai Udang, 76300 Melaka	
 Hotel O Coke Guest House	1547	62809	1	80	1	jalan TP 5, taman pahlawan, sungai udang, melaka, Masjid Tanah	
-Kafe Takoyaki Jalanan Sungai Udang Melaka	7054	60066	164	80	1	9 Jalan Bandar Baru Sungai Udang, 76300	+60149842604
+Kafe Takoyaki Jalanan Sungai Udang Melaka	7054	60066	164	80	0	9 Jalan Bandar Baru Sungai Udang, 76300	+60149842604
 Kampung Kelemak Dalam, Alor Gajah, Melaka	59380	2277	64	80	0	Kelemak	
 Kampung Kelemak Dalam, Alor Gajah, Melaka	56183	122	64	80	0	Kelemak	
 Klinik 1 Malaysia Sungai Udang	9250	60682	159	80	0	No 6-1 Bandar Baru, Jln Kerambit 4, Sungai Udang, 76300	
 Klinik Dr. Elis	64756	57996	34	80	1	No. 5, 5-1 Jalan PRB 1, Taman Paya Rumput Bahagia, Bandar Melaka, Melaka Tengah, 76450	+6063163746
 Myeg Sdn Bhd	61042	26387	279	80	1	Pusat perniagaan Rembia 1, Sungai Petai, 78000	
 SanShine Kids Boutique Melaka	41005	63484	386	80	1	27 Jalan Kejora 2, Tanjung Minyak, 75260	+601126764991
-Tadika Dzul Iman Smart Khalifah Taman Paya Rumput Perdana 019 366 8596	44788	56700	50	80	1	Melaka Tengah, Paya Rumput, 76450	+60193668596
+Tadika Dzul Iman Smart Khalifah Taman Paya Rumput Perdana 019 366 8596	44788	56700	50	0	0	Melaka Tengah, Paya Rumput, 76450	+60193668596
 Taman Bertam Setia,Melaka	46950	59746	64	80	0	Tanjung Minyak	
 Taman Seri Paya Rumput 2	62395	60493	64	80	0	26, Jalan SPR 2, Paya Rumput, 76450	+601115132764
 Warung Asam Pedas Kak Zai	65058	52238	2	80	1	Kampung, Warung Asam Pedas Kak Zai, Lot 329, Simpang masuk, Paya Rumput, 76450	+60167681591
@@ -370,12 +370,12 @@ Mesin Jahit & Alat Jahitan Melaka Karysma Sewing Machine	62970	61484	337	76	1	8 
 Rembia Nursery 文庙园艺中心	52479	1394	6	76	0	RM 7 Jalan Lendu Rembia 78000Alor gajah Melaka, Kelemak	+60166730044
 Surau Al Amin	36823	58400	36	76	1	Tanjung Minyak, 76450	
 Tanjong Minyak Perdana-Autherised Agent PosLaju(Collectco)	38746	64624	244	76	1	NO.2，JALAN INDUSTRI TMP 2，TAMAN PERINDUSTRIAN TANJONG MINYAK PERDANA，75260 MELAKA, Tanjung Minyak	+6063184319
-Teck Huat Granite Industries Sdn Bhd	36141	61311	225	76	1	No 6, Jalan Nobat 3, Taman Perindustrian Bukit Rambai, 75260 Melaka, Tanjung Minyak	+60129872131
+Teck Huat Granite Industries Sdn Bhd	36141	61311	225	76	0	No 6, Jalan Nobat 3, Taman Perindustrian Bukit Rambai, 75260 Melaka, Tanjung Minyak	+60129872131
 ZBZ Guitar Luthier	63021	63967	457	76	0	NO.8556-C KM12, KAMPUNG PAYA RUMPUT BATU 7 1/2, 76450	+60193751978
 7-Eleven	63727	35335	31	75	1	No. SP 1223, Rembia	
 Agartech Ventures	39043	35044	450	75	1	404, Jalan Bukit Hantu, Lendu, Alor Gajah, 78000	+60183125518
 Chicken Chop RM6.90 Bandar Baru Sungai Udang	8897	60629	211	75	0	BANK SIMPANAN NASIONAL-Bandar Baru Sungai Udang, 19 Jalan Kerambit 1, 76300	
-Csss Operating Theater Pantai Hospital Ayer Keroh Melaka	64409	62080	525	75	1	No. 2418-1, Km. 8, Lebuh Ayer Keroh, Melaka	+6062319999
+Csss Operating Theater Pantai Hospital Ayer Keroh Melaka	64409	62080	525	0	0	No. 2418-1, Km. 8, Lebuh Ayer Keroh, Melaka	+6062319999
 Fotostat Print Murah	39190	8505	222	75	1	SP 225, Jalan Dimensi 15, Sungai Petai, 78000	+60166215349
 Jassani Furniture & Carpets	39236	60856	86	75	0	PERDANA, 128-130, Jln Kejora 2, Tanjung Minyak, 75260	+60166112424
 Kampung Lendu	32693	13775	64	75	0	Lendu	
@@ -493,7 +493,7 @@ SK Magic Sungai Udang	8573	60248	12	68	0	Taman Indah, 76300 Sungai Udang, Melaka
 Surau Al Hidayah	52366	62644	36	68	0	Jln Air Supai, Paya Rumput, 76450	
 Teratak Qaseh Shahara	8920	60562	23	68	0	Jln Kerambit 4, Sungai Udang, 76300	+60133552411
 Zapa Spices	26891	60041	55	68	0	106 &, 106-1, Jalan Bertam Putra 1, Tanjung Minyak, 76450	+6063123577
-Bufet Sajian Warisan ISDA	65006	57372	2	67	0	12 Jalan TTC 2, Bertam, 75250	+60182880239
+Bufet Sajian Warisan ISDA	65006	57372	2	0	0	12 Jalan TTC 2, Bertam, 75250	+60182880239
 Desa Taming Sari Fasa 1	4010	62404	64	67	0	Jalan Sungai Udang Taman Desa Taming Sari, blok C, 76300	
 Keropok Lekor Bertam Melaka	36732	59745	13	67	0	68 Jalan BI 1, Tanjung Minyak, 76450	+60133791428
 Melaka World Solar Valley	61332	24928	133	67	1	Sungai Petai, 78000	
@@ -548,7 +548,7 @@ Pak Uda Corner UiTM A.G	39845	8562	2	63	0	231, Jalan Dimensi 1, Sungai Petai, 78
 Pc world alor gajah	59579	6242	144	63	0	1132, 1140, Jalan Tjk Utama, Sungai Petai, 78000	+6065561541
 Poultec Enterprise Sdn Bhd	47604	9689	413	63	0	SP109, Jalan Industri 3, Kawasan Industri Ringan Sungai Petai, Lendu, 78000	+60176146118
 SR Creative Print	39969	8597	222	63	0	No 233 Jalan Dimensi 1, Taman Dimensi, Sungai Petai, 78000	+60103400079
-Smk lubok china	60910	5717	102	63	0	smklc, Durian Tunggal, 78100	
+Smk lubok china	60910	5717	102	0	0	smklc, Durian Tunggal, 78100	
 Southern Gravity Bike Park	27909	7355	27	63	0	Jalan Lendu Masjid Tanah, 78300	+60167138793
 Stesen Satelit Bumi Melaka	22061	24533	233	63	0		
 Surau Pajak Kesang, Kg Durian Daun	8078	12754	36	63	0	Masjid Tanah	
@@ -559,7 +559,7 @@ Kedai Makanan dan Minuman Sin Lian Tai	62669	59873	2	62	0	14, Jalan Iks Paya Rum
 Kedai ekzos sungai udang mun keong	3476	57409	28	62	0	1 Jalan Terendak Heights 2, Sungai Baru Ulu, 78300	+60176378831
 Kolej Tun Kudu	37620	4216	80	62	0	Kelemak	
 Naura Homestay Melaka	63761	55156	1	62	0	18 Jalan Paya Rumput Permai 6, 76450	+60199111159
-Naura Homestay Melaka	64483	65529	1	62	0	18 Jalan Paya Rumput Permai 6, 76450	+60199111159
+Naura Homestay Melaka	64483	65529	1	0	0	18 Jalan Paya Rumput Permai 6, 76450	+60199111159
 Sawit Corner Masjid Tanah	1940	34144	44	62	0	Sungai Baru Ulu	
 Supreme tyre	60159	33996	860	62	0	jalan prb2, Rembia, 76450	+60109291788
 Tho'aam Lazeez	1632	62623	291	62	0	Gerai no 2 medan niaga, Sungai Udang, 76300	+601136605836
@@ -588,7 +588,7 @@ Noor Homestay	54636	933	70	60	0	Jalan Kg. Kelemak Dalam, 78000	+60186670405
 Ribat Sahah Al Asywaqq	61764	48854	90	60	0	145 Jalan Damai, Paya Rumput, Tangga Batu, 76450	+60192240201
 Taman sungai petai permai	56297	19574	23	60	0	2/4 jalan sungai petai permai, 78000	+60136039956
 Tasbeeh Fried Chicken	6445	61029	2	60	0	No 32, Jalan Kerambit 1A, Sungai Udang, 76300	+60129217444
-Coway Alor Gajah	59391	511	12	59	0	Jalan Besar Prima Alor Gajah, Sungai Petai, 78000	+60149344692
+Coway Alor Gajah	59391	511	12	0	0	Jalan Besar Prima Alor Gajah, Sungai Petai, 78000	+60149344692
 GBH Construction & Realty Sdn Bhd	39088	63297	227	59	0	68, Jln Kejora 2, Tanjung Minyak, 75260	+60166111733
 Hazin Bistro	3402	57902	2	59	0	Taman sri gemalan kuala sungai baru ,Melaka, Sungai Udang, 78200	+601127198454
 Homestay Lembah Hijau	56126	19400	1	59	0	Jalan Air Mentangor 1, km 21 , Kampung Sungai Petai, 78000	+60196493080
@@ -599,7 +599,7 @@ Sawanah WOW Melaka	58015	61197	304	59	0	20 Jalan Pe 19, Paya Rumput, 76450	+6013
 TNB Pmu Kelemak	59579	5840	243	0	0	Alor Gajah, Melaka, Sungai Petai	
 TNB Pmu Kelemak	61684	5017	243	0	0	Alor Gajah, Melaka, Sungai Petai	
 Teratak Srikandi Maternity Spa	60592	8514	605	59	0	37 Jalan Sungei Petai Bahagia 2, Sungai Petai, 78000	+60133450502
-Teratak Srikandi Maternity Spa	58732	24657	605	59	0	37 Jalan Sungei Petai Bahagia 2, Sungai Petai, 78000	+60133450502
+Teratak Srikandi Maternity Spa	58732	24657	605	0	0	37 Jalan Sungei Petai Bahagia 2, Sungai Petai, 78000	+60133450502
 Ultra Phone Garage	9711	61235	380	59	0	ECONSAVE, Jalan Kerambit 3, Sungai Udang, 76300	+60196919190
 Vape Vine Paya Rumput (VVPR)	63322	57350	286	59	0	Perdana, 19-B, Jln Anggerik 1, Paya Rumput, 76450	+601157738441
 Yeng Heli Enterprise	2645	60294	624	59	0	36, Jln Keris Emas 1, Sungai Udang, 76300	+60196562437
@@ -658,7 +658,7 @@ PJI UiTM Cawangan Melaka	52286	1282	56	54	0	KM 26, Jalan Lendu, Kelemak, 78000	+
 Posstore Melaka - Paya Rumput	64694	58088	244	54	0	9 Jalan PRB 1, Paya Rumput, 76450	+60176714213
 Proton Dynamic Lure	59681	7979	61	54	0	AG 9345, Sungai Petai, 78000	+6062321997
 SNZ Car Wash and Detailing	39048	63324	404	54	0	Perdana, 68, Jln Kejora 2, Tanjung Minyak, 75260	+60109409266
-Syedila Enterprise	2349	62498	419	54	0	7154 Jalan Seri Terendak 4, Sungai Udang, 75400	+60169205352
+Syedila Enterprise	2349	62498	419	0	0	7154 Jalan Seri Terendak 4, Sungai Udang, 75400	+60169205352
 Yung Motorsport	57355	54484	210	54	0	1 Jalan Ros 1, Paya Rumput, 76450	+60149603227
 ZZ Concept Store	65251	5685	417	54	0	Kedai Taman Sungai Petai Permai 2, 78000	+60126100109
 Allyn Kitchen	40590	63791	2	53	0	no94,jalan kejora 2, Tanjung Minyak, 76450	+60173413669

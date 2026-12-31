@@ -13,7 +13,7 @@ DienAgro Maju Enterprise	55358	45840	135	97	1	No 6, Kampung Parit Pelampong Geri
 Klinik Gersik	35379	51364	88	97	1	JG 3-7 (GROUND FLOOR), JALAN JG3, JALAN BESAR, Grisek, 84700	+6069727613
 SG Tan Furniture	40897	56559	86	97	1	142, Jalan Tambak, Grisek, 84700	+60146676939
 武吉甘密 天雲寺 烏髻觀音 金錢大爺伯 金錢二副公	392	43015	257	97	1	天雲寺 JALAN SENGKANG, Grisek, 84800	+60176029939
-Ban Guan Nursery	9506	47730	450	95	1	2353 Batu 16,Kampung Sungai Ekor,84800 Ledang Johor, Grisek	+60126168568
+Ban Guan Nursery	9506	47730	450	95	0	2353 Batu 16,Kampung Sungai Ekor,84800 Ledang Johor, Grisek	+60126168568
 Hong Wen Cafe	3134	51342	409	95	1	Pusat Perdagangan, 17, Jln Perdagangan 3, Grisek, 84800	+601110735707
 Kedai Ubat Yong Huat Hing	2497	51595	135	95	1	1, Jln Perdagangan 3, Grisek, 84800	+6069762308
 Kian Joo Marketing	1849	51135	71	95	1	2 Jalan Mulia 8, Grisek, 84800	+6069762899
@@ -21,7 +21,7 @@ LBeauty World Centre	2565	51977	96	95	1	14 Jalan Perdagangan 4, Grisek, 84800	+6
 No14 Jalan Mulia 1, Taman Mulia Bukit Gambir	1421	51617	35	95	1	14, Jln Mulia 1, Grisek, 84700	+6069766823
 Wak Shariff Satay House	3219	50838	108	95	1	82, Jln Perdagangan 1, Grisek, 84800	+60137158527
 实廊永兴烧米	2628	52149	329	95	1	26 Jalan Perdagangan 4, Pusat Perdagangan, Grisek, 84800	+60176406638
-Ban Guan Nursery	1820	51755	450	94	0	2353 Batu 16,Kampung Sungai Ekor,84800 Ledang Johor, Grisek	+60126168568
+Ban Guan Nursery	1820	51755	450	0	0	2353 Batu 16,Kampung Sungai Ekor,84800 Ledang Johor, Grisek	+60126168568
 Homestay Anjung Sawah	23233	40653	70	94	0	Kg sawah Ring, Grisek, 84800	+60136106939
 Jia Qian Professional Beauty Centre	2457	51306	224	94	1	49 tingkat, 1, Jln Perdagangan 1, Grisek, 84800	+60166228768
 Pasar Tani Kekal Bukit Gambir	677	51982	235	94	0	Pasar Tani Kekal, Jalan, Grisek, 84700	
@@ -47,7 +47,7 @@ Super Gym Centre	3771	52022	49	90	1	46, Jln Perdagangan 7, Grisek, 84700	+606976
 侯爷府	2969	43640	257	90	0	Jln Sengkang, Grisek, 84700	+60196872614
 顺记手工面馆	2691	52378	2	90	1	7 Jalan Perdagangan 4, Grisek, 84800	+601151450922
 Evergrow Mushroom Farm Sdn Bhd	3447	53207	101	89	1	Grisek	+60127522937
-GSP Nursery Sdn Bhd 魏松柏樹苗場有限公司	10723	47874	413	89	1	Lot 2369 Sr 16 Sungai Ekor, Grisek, 84800	+60176898959
+GSP Nursery Sdn Bhd 魏松柏樹苗場有限公司	10723	47874	413	0	0	Lot 2369 Sr 16 Sungai Ekor, Grisek, 84800	+60176898959
 Happy Unisex Saloon	3333	51252	110	89	1	No19, Jln Perdagangan 8, Grisek, 84800	+60147744338
 Nasi Ayam Gemas Pak Mus	1177	51493	44	89	1	16, Jln Mulia 1, Grisek, 84800	+60129782105
 SK Bukit Rahmat	62828	39931	50	89	1	Kampung Bukit Rahmat Gersik, Kundang Ulu, 84700	+6069727672
@@ -171,7 +171,7 @@ Bukit Gambir Sri Maha Mariamman Temple	2884	41529	264	67	0	Grisek, 84700	+601777
 Kampung parit pelampong	57799	42024	64	67	0	Gerisek, 84700	
 Sinmah Dev S/B	3669	37636	77	66	0	No 198, JALAN GAMBIR 15 , TAMAN GAMBIR PERDANA, Tangkak	+60102411874
 Homestay Sawah View	19478	44670	1	65	0	Lot 9335, TL SR 78 GERSIK, JALAN BESAR, Grisek, 84700	+60136888984
-Qalesya Homestay Bkt Gambir	1114	49415	1	65	0	261 Jalan Cempaka 1, Grisek, 84800	+60176616149
+Qalesya Homestay Bkt Gambir	1114	49415	1	0	0	261 Jalan Cempaka 1, Grisek, 84800	+60176616149
 翔和纸扎	5649	50612	360	65	0	Jln Perindustrian, Grisek, 84700	+60196555475
 Azhka Management And Resources Tangkak	33479	53147	222	64	0	3, Jalan Harmoni 1, Taman Harmoni Gerisek, Grisek, 84700	+60142470479
 Faisal Motorworks	3345	51254	150	64	0	45, Jln Perdagangan 3, Grisek, 84700	+60134318510
@@ -198,7 +198,7 @@ Perniagaan Nian Huat	1445	51572	449	58	0	12, Jln Mulia 1, Grisek, 84800	+6069761
 City Motor Service Centre	1820	51755	150	57	0	LOT 2391, JALAN SUNGAI EKOR 84800 BUKIT GAMBIR, Grisek	+6069761839
 Kasut Busyuk Bundle	2844	51149	289	57	0	63 Jalan Perdagangan 1, Grisek, 84800	+601128923224
 Rawatan Islam D Sufi Caw Bukit Gambir	4130	52432	281	57	0	Pusat Perdagangan, 6, Jalan Perdagangan 9, Grisek, 84800	+60134058734
-黄氏西药房	1439	51367	181	57	0	4 Jalan Gambir 1, Grisek, 84800	+6069761041
+黄氏西药房	1439	51367	181	0	0	4 Jalan Gambir 1, Grisek, 84800	+6069761041
 Butik Andaman Pengantin Remaja	3550	51087	412	56	0	41, Jln Perdagangan 3, Grisek, 84800	+60176376370
 Owan Kang Nursery	2247	54455	298	56	0	Jalan Sengkang, Grisek	+60122776029
 Prince Lubricants Johor	4113	50796	624	56	0	59 Jalan Perdagangan 3, Grisek, 84800	+60137682332

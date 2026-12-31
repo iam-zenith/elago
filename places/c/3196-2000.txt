@@ -21,7 +21,7 @@ Poliklinik Mokhtar	32716	23963	159	93	1	Jalan Besar, Kampung Gajah, 36800	+60563
 Sekolah Kebangsaan Dato' Sagor	38741	16280	254	92	1	Jalan Tanjung Tualang, Kampung Gajah, 36800	+6056311173
 Aidil Mart	4317	56078	13	90	1	NO 22, JALAN PADUKA FELCRA CHANGKAT LADA, Pasir Salak, 36800	+60133380320
 IADA Seberang Perak	35464	17742	133	90	1	Pejabat Pengarah IADA Seberang Perak, Km 1, Jalan Tanjung Tualang, Kampung Gajah, 36800	+6056311733
-Madrasah Tahfiz Zaman Ar Rahmah	14802	3254	52	90	1	Lot 97, Kampung Tanjung Bidara, Mukim Pulau Tiga, 36800	+60192867016
+Madrasah Tahfiz Zaman Ar Rahmah	14802	3254	52	90	0	Lot 97, Kampung Tanjung Bidara, Mukim Pulau Tiga, 36800	+60192867016
 Pejabat Felcra Seberang Perak	2833	54613	243	90	1	Pasir Salak	+6056551801
 Pulau Semarak	29371	25940	375	90	1	Pulau Semarak, Kampong Gajah, 36800	+60134785099
 Tmn Desa Kpmp,kg Gajah,perak	43400	17584	64	90	0	Tmn Desa Kpmp Kg Gajah, Kampung Gajah	
@@ -30,7 +30,7 @@ Kg Teluk,Kg Gajah.Perak	42450	30476	64	89	0	Kg Teluk, Teluk Intan
 SK Pulau Juar	56387	42473	40	89	0	No. 1, Kampung Pulau Juar, Kampung Gajah, 36800	+6056312040
 Tok Shah Western	6354	57449	2	89	1	Persiaran Lada 2, Pasir Salak, 36800	+60139286643
 Balai Polis Kampung Gajah	29968	22909	48	88	1	Jalan Besar, Kampung Gajah, 36800	+6056311152
-Madrasah Tahfiz Zaman Ar Rahmah	11070	5224	52	88	1	Lot 97, Kampung Tanjung Bidara, Mukim Pulau Tiga, 36800	+60192867016
+Madrasah Tahfiz Zaman Ar Rahmah	11070	5224	52	0	0	Lot 97, Kampung Tanjung Bidara, Mukim Pulau Tiga, 36800	+60192867016
 MRSM Pasir Salak	49612	8292	50	87	0	Jalan Tanjung Tualang, Kampung Gajah, 36800	+6056313349
 Nasi kandor barokah	3976	58412	2	87	1	Jalan Melati 4, Pasir Salak, 36800	
 PI KgGajah	23733	23840	232	87	1	Pusat Sebaran Maklumat Nasional Kg Gajah, Durian Pipit, 36800	
@@ -46,7 +46,7 @@ Insan Chalet	34514	27119	1	83	1	No 30, Kampung Gajah, 36800	+60194216988
 Orchid D'Village Homestay	32056	18479	70	83	1	Kampung Gajah, 36800	+60195705992
 PNA Technologies Sdn Bhd	33416	24407	124	83	1	Lot 4637 PT 3035 Kawasan Perusahaan Kg Gajah Kg Gajah, Kampung Gajah, 36800	+6056311119
 Puncak Bukit Tunggal, Kampung Gajah	38729	223	6	83	0	Pulau	
-WH Coffee Kampong Gajah	51223	5054	2	83	1	PNA Technologies Sdn Bhd Plant 2, Kampung Gajah	+60126916784
+WH Coffee Kampong Gajah	51223	5054	2	83	0	PNA Technologies Sdn Bhd Plant 2, Kampung Gajah	+60126916784
 Kampung pulau juar,kampung gajah,perak	59016	44390	64	82	0	Pasir Salak	
 Klinik MD ASRI	32478	23572	34	82	1	Lot 4040, Fasa IV, Bangunan PKNP, Kampung Gajah, 36800	+6056313217
 Nasi Kukus Ayam Berempah Aidil	6405	57311	2	82	1	Lebuh Paduka, Pasir Salak, 36800	+601111414201
@@ -93,7 +93,7 @@ Kg Selat Pulau, Pasir Salak, Kg Gajah	21270	33678	64	74	0	Pasir Salak
 Agrobank Kampung Gajah	32557	23629	178	73	1	No 3&4, Kampung Gajah, 36800	+6056311570
 Kampung Raja Kg Gajah Perak	46489	32499	64	73	0	Pasir Panjang	
 Masjid Ar Rahmaniah	36858	31957	36	73	0	Kampung Gajah, 36800	+60388864275
-WH Coffee Kampong Gajah	34025	24820	2	73	1	PNA Technologies Sdn Bhd Plant 2, Kampung Gajah	+60126916784
+WH Coffee Kampong Gajah	34025	24820	2	0	0	PNA Technologies Sdn Bhd Plant 2, Kampung Gajah	+60126916784
 Homestay IMZA - Taman Murni, Kampong Gajah	32346	18185	439	72	0	PT 2469, Lorong Murni 5, Kampung Gajah	
 Pusat Sumber Pembelajaran MRSM Pasir Salak	48218	8279	56	72	0	MAKTAB RENDAH SAINS MARA PASIR SALAK KM4,JALAN TANJUNG TUALANG, Kampung Gajah, 36800	
 Sarjana	45687	13262	50	72	1	Sekolah Menengah Raja Dr. Nazrin Shah, Jalan Tanjung Tualang, Kampung Gajah, 36800	+60109092368
@@ -103,8 +103,8 @@ Masjid Jamek Al Ansar,felcra Seberang Perak	2628	54642	36	71	1	Pasir Salak
 Pasar Basah Kampung Gajah	31624	22755	243	71	1	Kampung Gajah	
 Sk Seri Cempaka, Kg Gajah, Perak.	1456	61025	40	71	0	Jalan Cempaka, Changkat Lada, 36800, Kg Gajah, Pasir Salak	+6056553978
 Cetak Baju Kampong Gajah	31584	22103	463	70	1	No. 4A, Kedai Desa 1 Malaysia, Kampung Gajah, 36800	+60192803036
-Maahad Tahfiz Al-Quran An-Nur	17322	47473	287	70	1	Jalan Changkat Lada, Kampung Gajah, 36800	+60194226744
-Maahad Tahfiz Al-Quran An-Nur	2127	56221	287	70	1	Jalan Changkat Lada, Kampung Gajah, 36800	+60194226744
+Maahad Tahfiz Al-Quran An-Nur	17322	47473	287	70	0	Jalan Changkat Lada, Kampung Gajah, 36800	+60194226744
+Maahad Tahfiz Al-Quran An-Nur	2127	56221	287	0	0	Jalan Changkat Lada, Kampung Gajah, 36800	+60194226744
 Masjid Kampung Pasir Salak	36721	31982	90	70	1	Jalan Maharajalela, Pasir Salak, 36800	
 PKM KEMAS Kg. Gajah	29929	22445	133	70	1	109, Kampung Gajah	+60194311891
 MR RAZI garage	7537	57717	45	69	0	No 2, Lebuh Paduka, Pasir Salak, 36800	+601114295287
@@ -118,7 +118,7 @@ masjid jamek pulau juar, kg gajah	19939	32284	36	64	0	Pasir Salak
 Homestay Ngaso Bunian	47092	33915	70	62	0	Jalan Teluk Intan, Kampung Raja, Kampung Gajah, 36800	+60189535622
 Homestay Perak - Guest House Al Qayyum Kg Gajah	34281	22018	1	62	0	Taman Murni kampung Gajah,Perak, 36800	+60129303648
 Pasar Tani Changkat Lada	8732	60709	196	62	0	Changkat Lada, Pasir Salak, 36800	
-Pasar Tani Changkat Lada	2599	61538	196	62	0	Changkat Lada, Pasir Salak, 36800	
+Pasar Tani Changkat Lada	2599	61538	196	0	0	Changkat Lada, Pasir Salak, 36800	
 Jabatan Pendaftaran Negara	35732	18511	934	61	0	JKR 606, Kompleks Pentadbiran Daerah Kecil, Perak, Kampung Gajah, 36800	+6056311006
 Pasar minggu Changkat Lada	392	63961	72	61	0	Pasir Salak	
 Restoran Abd. Aziz	32346	23459	2	61	0	No 7 fasa 3,Bangunan pknp,pekan baru kmpg gajah,36800, Kampung Gajah	+60143093282

@@ -20,8 +20,8 @@ Sin Song Sdn Bhd	131	37862	262	98	1	5, Jln Melur 1, Segamat, 85000	+6079434380
 Siput Eat Junction	13539	44380	2	98	1	1, Jalan Jauhari, Segamat, 85020	+60162623389
 Warung Soto Wageh	1706	30988	16	98	1	Jalan Medoi, Segamat, 85000	+60127279224
 Yong Soon Tyres and Battery	23569	38570	104	98	1	57, Jln Putra, Segamat, 85000	+6079433255
-Hi Power Cushion & Auto Accessories	3140	39436	150	97	1	10 Jalan Genuang, Segamat, 85000	+601111522558
-Hi Power Cushion & Auto Accessories	5581	40608	150	97	1	10 Jalan Genuang, Segamat, 85000	+601111522558
+Hi Power Cushion & Auto Accessories	3140	39436	150	97	0	10 Jalan Genuang, Segamat, 85000	+601111522558
+Hi Power Cushion & Auto Accessories	5581	40608	150	0	0	10 Jalan Genuang, Segamat, 85000	+601111522558
 Pejabat Daerah Segamat	9421	41576	72	97	1	KM 5, KM 5, Jalan Genuang, Segamat, 85000	+6079435670
 Ramla Bistro	15746	37271	2	97	1	27, Jalan Putra 2/23, Segamat, 85000	+60172397621
 Rhema Community Church	10962	43271	145	97	1	27 & 28 Atas, Jalan Genuang Perdana, Segamat, 85000	+60127801137
@@ -64,7 +64,7 @@ Sekolah Agama segamat baru	13061	35478	52	95	1	Jalan Serikaya 12, Segamat, 85000
 Shell Eastern Garden	3305	39098	41	95	0	100, Jalan Taman Eastern, Segamat, 85000	+60137892809
 Tadika Ar-Raudhoh	14056	49418	40	95	1	12 Jalan Emas, Segamat, 85020	+60197541939
 Taman Desa	2036	39574	64	95	0	Segamat	
-Toyota Johor Desmond	30834	41452	61	95	1	153 Jalan Genuang, Segamat, 85020	+60177359730
+Toyota Johor Desmond	30834	41452	61	0	0	153 Jalan Genuang, Segamat, 85020	+60177359730
 Warung zam	3344	30394	2	95	1	Gerai, 1, Jalan Medoi, Segamat, 85000	+60177926007
 Happy Lifestyle Center	15894	36823	121	94	1	39, Jalan Putra 2/23, Segamat, 85000	+60127355802
 ISE Auto Services	27545	33854	150	94	1	No 7, jalan idaman 7, Segamat, 85000	+601136787224
@@ -197,7 +197,7 @@ Bukit Siput, Segamat	7366	47339	64	83	0	Segamat
 Flowers Segamat	7156	41735	73	83	1	JALAN GENUANG SEGAMAT JOHOR, 85000	+60162429939
 Hong Da Motorcycle Accessories	3863	39894	87	83	1	Jalan Genuang, Segamat, 85000	+60127655004
 Kampung Jawa, Segamat	5051	30249	64	83	0	Segamat Johor, 2 Jalan Susur Utama 2/1, 85000	+60166516161
-Kampung Jawa, Segamat	6212	34527	64	83	0	Segamat Johor, 2 Jalan Susur Utama 2/1, 85000	+60166516161
+Kampung Jawa, Segamat	6212	34527	64	0	0	Segamat Johor, 2 Jalan Susur Utama 2/1, 85000	+60166516161
 Mee Bandung Sejati	12214	51016	16	83	1	Segamat, 85000	+60127952177
 Tabika Kemas Kg. Padang Lalang	10126	21169	106	83	1	Jalan Medoi, Segamat, 85000	+60136848656
 Taman Sedeng Segamat johor	4556	41559	27	83	0	2 Jalan Sedeng, Segamat, 85000	
@@ -214,7 +214,7 @@ Segamat Country Club	3964	37618	98	82	1	1511, Jalan Genuang, Segamat, 85000	+607
 Dream Beauty Health Centre	14097	40949	224	81	1	Segamat, 85000	+60169379657
 Gan Office Automation	15274	40695	135	81	1	No. 36, Jalan Nagasari, Segamat, 85000	+6079433198
 Lx Auto Service Centre	16042	41487	150	81	1	9, Jalan Nagasari 1, Segamat, 85000	+601110663438
-M Studio	1905	40238	46	81	1	285-D, Jalan Ooyub, Kampung Abdullah, Segamat, 85000	+60127681707
+M Studio	1905	40238	46	0	0	285-D, Jalan Ooyub, Kampung Abdullah, Segamat, 85000	+60127681707
 Nakama Barbershop	18864	36223	110	81	1	No. 96, Jln Putra 1/44, Segamat, 85000	+60102021191
 Pasar Malam Bukit Siput ,segamat	14927	48096	196	81	1	Segamat	
 Sek Keb Kg Jawa Segamat	1758	31094	40	81	1	Segamat	+6074188568
@@ -223,7 +223,7 @@ Taman Genuang Perdana	10553	42667	27	81	1	28 Jalan Genuang Perdana, Segamat, 850
 7-Eleven	14921	47876	31	80	1	Jalan Permata 9, Segamat, 85000	+6079431926
 Bkt. Siput, Segamat	13539	47514	56	80	1	Segamat	+609431222
 CFC Logistics and Transport	26197	41089	4	80	1	Plo 34, Jalan Genuang, Segamat, 85000	+601110861628
-D-Kids Preschool Segamat Taman Tan Leng Ann	14842	42693	50	80	1	No.11, Jalan Kacang, Taman Tan Leng Ann, Segamat.	+60185708143
+D-Kids Preschool Segamat Taman Tan Leng Ann	14842	42693	50	80	0	No.11, Jalan Kacang, Taman Tan Leng Ann, Segamat.	+60185708143
 Dewan bersalin Hospital Segamat	20092	40755	275	80	0	Jalan Genuang, Segamat, 85000	
 FamilyMart	15553	41000	31	80	0	A portion of No. 1-1A, Jalan Nagasari, Bandar Segamat Baru, 85000 Segamat, Johor	
 Farmasi Segamat	11178	43312	181	80	1	34, Jalan Genuang Perdana, Segamat, 85000	+6079432949
@@ -236,7 +236,7 @@ Surau Kampung Sedeng	6912	42049	36	80	1	Jalan Genuang, Segamat, 85000	+607931844
 Taska Tunas Bukit Siput	13965	45201	106	80	1	Jalan Arif, Segamat, 85000	+6079433896
 五福休闲咖啡苑	15012	38130	211	80	0	10 Jalan Putra 2/23, Segamat, 85000	
 Balai Bomba Bandar Baru Segamat	24337	36808	326	79	1	Jalan Putra 1/17, Bandar Putra, Segamat, 85000	+6079435844
-D-Kids Preschool Segamat Taman Tan Leng Ann	11275	42746	50	79	1	No.11, Jalan Kacang, Taman Tan Leng Ann, Segamat.	+60185708143
+D-Kids Preschool Segamat Taman Tan Leng Ann	11275	42746	50	0	0	No.11, Jalan Kacang, Taman Tan Leng Ann, Segamat.	+60185708143
 Masjid Kg Jawa	136	31547	36	79	1	Segamat	
 Masjid Raudhatul Jannah, Kampung Padang Lalang	14205	23361	36	79	1	Segamat, 85000	
 Pusat Penjagaan Telinga Segamat	16838	33392	159	79	1	Jalan Kenawar Utama Bandar Putra, Segamat, 85000	+601188882330
@@ -300,7 +300,7 @@ Diang Restu Enterprise	14068	41723	440	76	1	31, Jalan Nagasari 18, Segamat, 8500
 G-Max Auto Service Centre	14569	41858	150	76	1	1 & 3, Jalan Nagasari 18, Segamat, 85000	+6079434678
 Hj. AHAMAD AgroFarm	19456	19231	101	76	1	No 58-D, Lorong Surau Batu Tiga, Kg Jawa, Segamat, 85000	+60129036729
 Hon Loeng Motors Sdn Bhd | Segamat	5984	40849	45	76	1	NO 16&17 Jalan Genuang, Segamat, 85000	+6079314460
-JCI Bandar Segamat	5046	40340	146	76	0	2 Jalan Genuang, Segamat, 85000	
+JCI Bandar Segamat	5046	40340	146	0	0	2 Jalan Genuang, Segamat, 85000	
 Kedai Makan Depan Masjid Kg Jawa	68	31959	121	76	1	Segamat, 85000	+60149386514
 LCT Advisory	13965	42676	341	76	1	22 Jalan Nagasari 20, Segamat, 85000	+60177085577
 No22 Taman Kenari,bukit Siput	4511	46351	27	76	0	22 Jalan Kenari, Segamat, 85000	
@@ -322,7 +322,7 @@ Ranhill SAJ Segamat	10581	39355	408	75	1	Batu 5, Jalan Kampung Genuang, 85000 Se
 Sekolah Agama Kampung Jawa Segamat	1126	31016	63	75	1	75, Jalan Toman, Segamat, 85000	+60137873263
 Shieng Hong Engineering Works	21640	41876	233	75	1	Plo 9, Jalan Genuang, Segamat, 85000	+6079431811
 Wad 10 Hospital Segamat	20075	41022	275	75	0	Segamat	
-麻坡路真空教复本堂	23973	33472	257	75	0	394, Kampung Lubok Batu 1, Jalan Muar, Segamat, 85000	
+麻坡路真空教复本堂	23973	33472	257	0	0	394, Kampung Lubok Batu 1, Jalan Muar, Segamat, 85000	
 BINGXUE - Jalan Genuang Perdana, Segamat	10280	43035	58	74	1	No 19 (Ground Floor, Jalan Genuang Perdana, Segamat, 85000	+601163300521
 Klinik Desa Kg Jawa	2793	30777	34	74	1	Segamat	
 Klinik Soon Bandar Putra Segamat	24843	38399	188	74	0	7 Jalan Putra 1/5, Segamat, 85000	
@@ -336,11 +336,11 @@ Durian port segamat	85	33727	135	73	0	22 Jalan Jelatek 3, Segamat, 85000	+601126
 Gerai Pak Akob Triple SSS	16053	40655	2	73	1	No. 7, Medan Selera MDS, Jalan Nagasari 14, Segamat, 85000	+60177547810
 Klinik Kesihatan Batu Anam	15172	37662	133	73	1	Segamat	
 Masjid Ioi	23125	39846	36	73	1	Bandar Ioi, Segamat	
-Medan Selera Kg. Tengah	927	7619	44	73	0	Kampung Tengah, 28 Jalan Sri Makmur 1, Segamat, 85000	
+Medan Selera Kg. Tengah	927	7619	44	0	0	Kampung Tengah, 28 Jalan Sri Makmur 1, Segamat, 85000	
 Restoran Al Mashur	24132	40028	2	73	0	21, Jalan Putra 1/2, Segamat, 85000	
 SK Segamat Baru	13630	35246	98	73	0	Johor, Segamat, 85000	
 昔加末菩提精舍	14933	47511	90	73	0	44 Jalan Sultan, Segamat, 85020	
-福兴来海鲜饭店	14103	41832	95	73	1	1 Jalan Nagasari, Segamat, 85000	+60127313562
+福兴来海鲜饭店	14103	41832	95	0	0	1 Jalan Nagasari, Segamat, 85000	+60127313562
 马来西亚柔佛昔加末令西东七爷殿—七殿大二爷伯	7219	33170	257	73	1	56 Jalan Sutera 10, Segamat, 85000	+60182388646
 Advance Cushion Trading	12197	50474	86	72	1	Jln Bukit Jaya, Segamat, 85000	+60197405535
 Ajiya Metal Industries	27164	41050	124	72	1	153, Jalan Genuang, Segamat, 85000	+6079434211
@@ -426,8 +426,8 @@ Cafe Hospital	15354	38546	275	65	0	Hospital Besar Segamat
 Cafe Hospital	19490	41079	275	65	0	Hospital Besar Segamat	
 Labis Pusat aksesori kereta&hawa dingin labis	4880	37056	189	65	0	7&8 jalan maju jaya taman maju jaya 85300 labis Johor, Segamat	+60177392806
 Lonpac Insurance	10518	43138	270	65	0	23, Jalan Genuang Perdana, Segamat, 85000	+6079436860
-M Queen Beauty Academy	1046	33891	224	65	0	1 Jalan Maryani, Segamat, 85000	+60127319149
-Nasi Ambeng Segamat	364	31600	11	65	0	No 27-A,Jalan Medoi, Kampung Jawa, Segamat, 85000	+60129036729
+M Queen Beauty Academy	1046	33891	224	0	0	1 Jalan Maryani, Segamat, 85000	+60127319149
+Nasi Ambeng Segamat	364	31600	11	0	0	No 27-A,Jalan Medoi, Kampung Jawa, Segamat, 85000	+60129036729
 Pang Clan Association Segamat Mandarin Toastmasters Club 昔加末彭氏联宗会讲演会	15280	40541	287	65	0	40, Jalan Nagasari, Segamat, 85000	+60127173397
 Tomyam AYA THAI	15240	49217	3	65	0	2 Jalan Akasia 2, Segamat, 85000	+60177380733
 囍臨門 Xi Lin Men	14962	42579	73	65	0	6 Jalan Nagasari, Segamat, 85000	
@@ -435,7 +435,7 @@ Biovision and Greenergy	50693	55769	124	64	0	PTD11811, JALAN LABIS, Segamat, 850
 Evershine Air	15064	41741	143	64	0	22, Jalan Nagasari, Segamat, 85000	+6079431857
 Kedai Basikal Check Point 5	15252	37527	91	64	0	42, Jalan Putra 2/23, Segamat, 85000	+60127689010
 Klinik Dr. Ishak & Surgeri	5757	27953	34	64	0	No. 24/25, Tingkat Atas, Aked MARA, Johor, Segamat, 85000	+6079120019
-Nesty Lovey 燕喜豆花	1171	59344	6	64	0	21, JALAN UTAMA 3/3, PUSAT KOMERSIAL SRI UTAMA, BANDAR UTAMA, Segamat, 85000	+6079312799
+Nesty Lovey 燕喜豆花	1171	59344	6	0	0	21, JALAN UTAMA 3/3, PUSAT KOMERSIAL SRI UTAMA, BANDAR UTAMA, Segamat, 85000	+6079312799
 Rizla Maju Motor	15252	51233	134	64	0	30, Jalan Bukit Indah, Taman Bukit Indah 2, Bukit Siput, Segamat, 85020	+601111461836
 SCH Industrial Gas Sdn Bhd	21856	42928	262	64	0	138 Jalan Kejuruteraan 5, Segamat, 85020	+60167157328
 嘉顺贸易 Chia Soon Trading	15849	39235	13	64	0	68 Jalan Nagasari 14, Segamat, 85000	+60127111811
@@ -448,7 +448,7 @@ Olive House	19125	36125	304	63	0	No 91, Jln Putra 1/44, Segamat, 85000	+60182810
 Pusat Pengajian Qiraati	15462	37053	287	63	0	No. 58, Tingkat Atas, Jalan Putra 2/23, Segamat, 85000	+60183663800
 Razak Pet Shop	15945	36907	273	63	0	43, Jalan Putra 2/23, Segamat, 85000	+60173232162
 SCC Guest Room	5290	40459	1	63	0	4 Jalan Genuang, Segamat, 85000	+601128834393
-SCH Industrial Gas Sdn Bhd	25451	40944	262	63	0	138 Jalan Kejuruteraan 5, Segamat, 85020	+60167157328
+SCH Industrial Gas Sdn Bhd	25451	40944	262	0	0	138 Jalan Kejuruteraan 5, Segamat, 85020	+60167157328
 Sunblossom Homestay	36266	14134	504	63	0	42, Jln Bunga Raya, Sungai Segamat, 85000	+60177660660
 TAR UMT Johor CPE	50892	62147	6	63	0	Jalan Segamat/Labis, 85000	+6079270801
 Taasha Physiotherapy Specialist Centre	11827	46701	284	63	0	21A, Jalan Sultan, Segamat, 85020	+601131602461
@@ -498,7 +498,7 @@ SAJ Segamat	10888	39235	2	59	0	Jalan Genuang, Segamat, 85000	+6079432100
 Taman Kurnia	16122	47779	64	0	0	Segamat, 85020	
 Thai Bangkok Restaurant	16014	36670	3	59	0	Jalan Putra 2/23, Segamat, 85000	+60127231861
 Wisma Elley	24923	40080	45	59	0	23 Jalan Putra 1/2, Segamat, 85000	+6079437767
-昔加末佛教會	1740	40164	90	59	0	No 1, Segamat, 85020	+60146571988
+昔加末佛教會	1740	40164	90	0	0	No 1, Segamat, 85020	+60146571988
 AA Headlamp Coating & Carwash	15900	39108	404	58	0	NO 72 DN, Jalan Nagasari 14, Segamat, 85000	+60199762058
 Big Business Sdn Bhd	25657	39886	273	58	0	47, Jalan Putra 1/2, Segamat, 85000	+601111116288
 Coway Segamat	13710	43521	12	58	0	23 Jalan Nagasari, Segamat, 85000	+60105565639
@@ -508,7 +508,7 @@ KSTAN Automation Enterprise	15393	40026	135	58	0	50 Jalan Nagasari, Segamat, 850
 Kedai Sambal HITAM FZE	8067	50474	32	58	0	2 Jalan Kenanga 2, Segamat, 85000	+60199797346
 Perfume Bandung segamat	15712	36426	96	58	0	84, Jalan Putra 2/23, Segamat, 85000	+60162389420
 Program Penyelenggaraan Bangunan KK Segamat	16953	37085	56	58	0	24 Jalan Putra 2/11, Segamat, 85000	+6079431633
-Program Penyelenggaraan Bangunan KK Segamat	26999	39712	56	58	0	24 Jalan Putra 2/11, Segamat, 85000	+6079431633
+Program Penyelenggaraan Bangunan KK Segamat	26999	39712	56	0	0	24 Jalan Putra 2/11, Segamat, 85000	+6079431633
 Restoran Nasi Lemak Telur Dangdut	24536	39232	121	58	0	No. 26DN, Jalan Putra 1/4, Segamat, 85020	+60162075292
 SNOW CAR WASH Centre	20127	35848	274	58	0	69 Jalan Putra 1/44, Segamat, 85000	+60197637436
 Segamat Mini Airport	6138	37491	66	0	0	Segamat	
@@ -528,7 +528,7 @@ Pasaraya Borong Bumimas	15240	48614	13	56	0	Jalan Maju 1, Segamat, 85000	+607943
 Pusat Homeopathy Utama	24342	39280	188	56	0	No. 51, Jalan Putra 1/3, Bandar Putra, Segamat, 85000	+60137613931
 Segamat Jackson Fire Equipment Trading	14023	41158	440	56	0	29, Jalan Nagasari 17, Segamat, 85000	+601155508026
 Surau Paya Lenga	25281	32838	36	56	0	Kampung Paya Lenga, Segamat, 85000	
-Tint-Shop	6178	40857	392	56	0	7, Gerai MDSU,Jalan Syed Abdul Kadir, Kampong Abdullah, Segamat, 85000	+6079314790
+Tint-Shop	6178	40857	392	0	0	7, Gerai MDSU,Jalan Syed Abdul Kadir, Kampong Abdullah, Segamat, 85000	+6079314790
 iQaL Salon	25674	38345	224	56	0	17 Jalan Putra 1/5, Segamat, 85000	+60196024445
 崇兴饭店	24689	39774	2	56	0	6 Jalan Putra 1/4, Segamat, 85000	+60127651608
 昔加末建筑公会	14068	41723	98	56	0	33, Jalan Nagasari 18, Segamat, 85000	+60168001721
@@ -564,7 +564,7 @@ UO Superstore	14763	46321	92	53	0	1Segamat Shopping Complex, Jalan Kolam Air, 85
 ABC and AIS KEPAL Bukit Siput,	13619	45857	2	52	0	5, Jalan Tan Siew Fun, Segamat, 85000	+60187752464
 Apollo Tyres Johor	61366	62308	87	0	0	2 Jalan Wawasan 19/1, Sri Gading, 83000	
 Cendol Ori Santan Sawit	15126	39322	135	52	0	Jalan Nagasari 15A, Segamat, 85000	+60163859320
-Eighty8 Padang's	24837	36379	385	52	0	5 Jalan Putra, Segamat, 85000	+60137304930
+Eighty8 Padang's	24837	36379	385	0	0	5 Jalan Putra, Segamat, 85000	+60137304930
 Faizal Welding Workshop	4186	29509	189	52	0	jln tasek kg jawa, Segamat, 85000	+60177269326
 GS Mobile Shop	10495	42613	53	52	0	17 Jalan Genuang Perdana, Segamat, 85000	+60127866788
 Mafaz Printing	18506	36426	72	52	0	108, Jln Putra 1/44, Segamat, 85000	+601156789846
@@ -582,7 +582,7 @@ Proton Segamat Shima Es Team Auto	27050	40704	61	50	0	PLO 161 , JALAN KEJURUTERA
 Syarikat Majujaya General Agency	16615	40528	270	50	1	No. 13, 1st Floor, Jalan Nagasari 8, Segamat, 85000	+6079432835
 Zhulian	15678	41107	316	50	0	No. 1, Tingkat 3, Jalan Nagasari 14, Bandar Segamat Baru, 85000	+6079437168
 Jalan Nagasari 3, Segamat Baru, Segamat	14933	42713	64	46	0	3 Jalan Nagasari, Segamat, 85000	+60105383035
-Jalan Nagasari 3, Segamat Baru, Segamat	17470	40233	64	46	0	3 Jalan Nagasari, Segamat, 85000	+60105383035
+Jalan Nagasari 3, Segamat Baru, Segamat	17470	40233	64	0	0	3 Jalan Nagasari, Segamat, 85000	+60105383035
 昔加末万灵殿	32483	43393	257	45	0	Jalan Kejuruteraan 1, Segamat, 85000	+60125227265
 Jalan Putra 2/6, Bandar Putra, 85000 Segamat, Johor	18261	35013	64	0	0	Segamat	
 Jalan Putra 2/6, Bandar Putra, 85000 Segamat, Johor	26254	34665	64	0	0	Segamat	

@@ -49,12 +49,12 @@ Aleesa Roomstay pasir putih	8664	28798	80	92	1	Lot 912, Kampung Gelam, Pasir Put
 Balai Bomba Dan Penyelamat Pasir Puteh	1274	32481	326	92	0	Jalan Pasir Puteh Ke Kota Bharu, 16800	+6097867444
 Chop Gim Seng	12424	32065	268	92	1	Lot F6 Tingkat 1, Bangunan Arked Mara, Jalan Madrasah, Pasir Puteh, 16800	+60139669989
 D Gate Kedai Makan Ikan Tomang	33001	20052	139	92	1	D145, Pasir Puteh, 16800	+60179685391
-Klinik Safwa Padang Pak Amat	7372	31756	295	92	1	Klinik Safwa Padang Pak Amat, Lot Pt 4773 , Padang Pak Amat, Padang Pat Amat, 16800	+601125820811
+Klinik Safwa Padang Pak Amat	7372	31756	295	0	0	Klinik Safwa Padang Pak Amat, Lot Pt 4773 , Padang Pak Amat, Padang Pat Amat, 16800	+601125820811
 Nur Medichemie Pharmacy	12686	32078	181	92	1	Lot 253 Seksyen 1, Jalan Tg. Rahim , Pasir Puteh, 16800	+6097862339
 Tuisyen PTMA	8914	32703	287	92	1	Pasaraya Econjaya Pasir Puteh, PT 626, Seksyen 1 Jalan Nara Belakang, 16800	+60179724579
 Zulharmi Cafe	1166	40130	2	92	1	Lot 2690 Jalan Tok Janggut, Pasir Puteh, 16800	+60192949463
 Hello Cafe	7873	36338	28	91	1	PT 2989-GF, Bandar Baru Pasir Puteh, 16800	+60139049193
-Klinik Safwa Padang Pak Amat	5153	33889	295	91	1	Klinik Safwa Padang Pak Amat, Lot Pt 4773 , Padang Pak Amat, Padang Pat Amat, 16800	+601125820811
+Klinik Safwa Padang Pak Amat	5153	33889	295	0	0	Klinik Safwa Padang Pak Amat, Lot Pt 4773 , Padang Pak Amat, Padang Pat Amat, 16800	+601125820811
 Masjid Al-Ghaffaar Pulau Lima	41836	45002	90	91	1	Kampung Pulau Lima., Bukit Awang	
 S and Z Guesthouse	1655	33274	1	91	1	No. 74, Cabang 3, Jalan Kamil, Pasir Puteh, 16800	+60129662773
 Ar-Rahn Pasir Puteh	11377	32912	361	90	1	Pasir Puteh, 16800	+6097867786
@@ -82,7 +82,7 @@ DOBI ARSUE	5774	39443	100	88	1	369, Jln Pintas Pasir Puteh, 16800	+60192676783
 Gold Xpert Gym	6172	31894	49	88	1	lot 1687, Jln Manan, Pasir Puteh, 16800	+60179478272
 IPD Pasir Puteh	7868	31579	133	88	1	Jalan Pasir Puteh Kota Bharu, 16800	+60129895474
 Kedai Emas Sri Warisan	10928	33090	206	88	1	Seksyen 2, Jalan Nara, Pasir Puteh, 16800	+60199949494
-Masjid Al-Rahman, Mukim Telipot	10058	31634	36	88	1	Kampung Banggol Telipot, Jeram, 16800	
+Masjid Al-Rahman, Mukim Telipot	10058	31634	36	88	0	Kampung Banggol Telipot, Jeram, 16800	
 Ny Jaya Trading	5719	39342	71	88	0	Pasir Puteh, 16800	+60139228006
 emart24 Pasir Puteh	8214	36995	31	88	1	Tingkat Bawah, PT3053 & PT3054, Jalan Pasir Puteh Sentral 2/4, 16800	+601116236530
 Ct Yang Aquarium	11912	31453	273	87	1	Pasir Puteh, 16800	+601111453198
@@ -208,7 +208,7 @@ D'Abah Homestay	25355	36804	70	75	1	Lot 347, Bukit Awang, 16800	+60192480203
 Hj Hatta Agro Trading	7401	32014	298	75	0	122-B, Jalan Kota Bharu, Pasir Puteh, 16100	+6097860932
 Hotel Azimah Pasir Puteh	870	40763	1	75	0	jalan pekeliling bulatan kampung surau, Pasir Puteh, 16800	+60199657869
 Kabinet dapur	694	40394	86	75	1	lot 2689 B jalan kelubi by pass, Pasir Puteh, 16800	+60197574656
-Kg. Bukit Tanah Semerak Pasir Puteh	29439	39154	64	75	0	Kg.Bukit Tanah Kulim 16800 Pasir Puteh Kelantan	
+Kg. Bukit Tanah Semerak Pasir Puteh	29439	39154	64	0	0	Kg.Bukit Tanah Kulim 16800 Pasir Puteh Kelantan	
 Masjid As-Salam	23176	6670	36	75	1	Semerak, 16800	
 Pejabat Agama Jajahan Pasir Puteh	6098	30294	133	75	1	PT 761, KOMPLEKS HAL EHWAL ISLAM\nJALAN DATO' HASHIM, Pasir Puteh, 16800	+6097866877
 Pejabat Kesihatan Daerah Pasir Puteh	7316	30459	133	75	0	Pasir Puteh, 16800	+6097866157
@@ -298,7 +298,7 @@ Masjid Mukim Gong Kulim	9045	37520	36	0	0	Pasir Puteh
 NUWARA	10575	32864	239	63	0	131 Jalan Nara, Pasir Puteh, 16800	+6097860323
 Suzi Gold	8590	37188	228	63	0	Pt 3064, Jalan Pasir Puteh - Kampung Tok Bali, 16800	+60175951717
 3T Car Accessories	9465	33219	87	62	0	Lot 495, Jalan Nara, Pasir Puteh, 16800	+60162320160
-Big Wash Laundry Pasir Puteh	1069	40734	100	62	0	Lot 12978 , Kampung Surau, Pasir Puteh, 16800	+60137799059
+Big Wash Laundry Pasir Puteh	1069	40734	100	0	0	Lot 12978 , Kampung Surau, Pasir Puteh, 16800	+60137799059
 Petronas Pasir Puteh	6843	31723	13	62	0	limbongan, Pasir Puteh, 16800	
 Zon Ria Pasir Puteh	9817	33402	239	62	0	79b, Jalan Nara, Pasir Puteh, 16000	+6097860251
 Haretas Exclusive	11770	32794	239	61	0	NO32B, Jalan Nara, Pasir Puteh, 16800	+601110542374
@@ -310,7 +310,7 @@ Klinik Kesihatan Ibu & Anak (KKIA) Pasir Puteh	14068	33776	34	60	0	Pasir Puteh
 LG PuriCare Pasir Puteh	8152	36263	359	60	0	Jln Pasir Putih - Kampung Tok Bali, Sentral 1 Central, Pasir Puteh, Kelantan	+60142652133
 Masjid Hammim 7 - Pasir Puteh	9818	39893	146	60	0	Tepi Sungai Pengkalan Limbongan, Pasir Puteh, 16800	
 Masjid Mukim Gong Chapa	9193	31611	36	60	0	Pasir Puteh	
-PPKI SK Kamil 2	2309	31356	50	60	0	Kompleks Kamil, Pasir Puteh, 16800	
+PPKI SK Kamil 2	2309	31356	50	0	0	Kompleks Kamil, Pasir Puteh, 16800	
 SK Magic Selising	14580	29952	12	60	0	Jalan Kota Bharu, Kampung Wakaf Berangan, 16800 Pasir Puteh, Kelantan	+601139894078
 The Pirates Bistro	47786	49142	28	60	0	No 22 Jalan Sungai Petai, Jalan Gaal, Bukit Awang, 16800	+60149512638
 Haz Computer War baik pulih Laptop hardware software	11275	32398	380	59	0	14 Jalan Madrasah, Pasir Puteh, 16800	+60189167040

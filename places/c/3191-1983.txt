@@ -56,7 +56,7 @@ GSCinemas	37831	22102	65	99	1	Amanjaya Mall, 1 Jalan Badlishah, Sungai Petani, 0
 Galaxy X Cafe & Bistro	44174	2906	28	99	1	No 38 Tingkat Bawah Jalan Seroja 1, Persiaran Amanjaya 2, Sungai Petani, 08100	+60167060488
 Gmart	21686	64702	13	99	1	Sungai Pasir, 08000	+60195052226
 HSBC Sungai Petani	33126	29960	178	99	1	163, Jalan Lagenda 1, Sungai Petani, 08000	+601300881388
-Half Full Coffee	13249	64425	10	99	1	4A Jalan Ibrahim, Sungai Petani, 08000	+60122190528
+Half Full Coffee	13249	64425	10	99	0	4A Jalan Ibrahim, Sungai Petani, 08000	+60122190528
 Hardcore Gym and Fitness	13630	47205	49	99	1	225-229 FIRST FLOOR, Riverfront City Sungai Petani, 3, Jalan Mawar 3, 08000	+60123269413
 Hazelatte Coffee Studio (Medan Selera Taman Ria)	35782	30364	10	99	0	Kiosk 4, Medan Selera, Jalan Ria, Sungai Petani, 08000	+601157878708
 Heap Hoe Tyres Sdn Bhd	44657	4696	104	99	1	107 Jalan Seroja 1/7, Sungai Petani, 08000	+60124963258
@@ -244,7 +244,7 @@ Empire Sushi Amanjaya Mall	36903	22574	175	98	1	Amanjaya Mall, SP31 B&C, Second 
 Farmasi KK SP	29263	42045	181	98	1	Sungai Petani, 08000	+6044237242
 Garden Station	11673	61794	74	98	1	Sebelah tesco, Sungai Pasir, 08000	+60122317879
 General Post Office	20548	46515	82	98	1	Jalan Pengkalan, Sungai Petani, 08000	
-Half Awake 半醒小酒馆	16372	47262	2	98	1	19 Jalan Taman Berjaya Baru, Sungai Petani, 08000	+60105435558
+Half Awake 半醒小酒馆	16372	47262	2	98	0	19 Jalan Taman Berjaya Baru, Sungai Petani, 08000	+60105435558
 Heart and Soul	53521	28140	28	98	1	CINTA SAYANG, A68, JALAN 5 CINTA SAYANG RESORT HOME, Sungai Petani, 08000	+60174129873
 Hock Khoon Spare Part	18482	52088	268	98	1	30 B, Jalan Kampung Baru, Sungai Petani, 08000	+6044218861
 Hong Leong Bank	33023	29472	328	98	0	255 Jalan Lagenda 10, Sungai Petani, 08000	
@@ -456,7 +456,7 @@ Sasa	21788	50215	96	97	0	Central Square, 23 Jalan Kampung Baru, Sungai Petani, 0
 Secret Recipe Amanjaya Mall	37563	22468	28	97	0	Lot GF-P2, No.1, Jalan Jati 1, Amanjaya Mall, Sungai Petani, 08000	+6044445682
 Senja Food Place	27113	45071	147	97	1	93a, Jalan Sekerat, Sungai Petani, 08000	+60125026036
 Smartfix Centre	42109	36486	144	97	1	No 12 Ground Floor, Persiaran Tuanku Haminah, Sungai Petani, 08000	+60103353520
-Smile Park Dental Clinic	33183	39660	35	97	1	11 Lorong 14, Sungai Pasir, 08000	+6044219669
+Smile Park Dental Clinic	33183	39660	35	0	0	11 Lorong 14, Sungai Pasir, 08000	+6044219669
 Smile Park Dental Clinic	21617	53761	35	97	1	11 Lorong 14, Sungai Pasir, 08000	+6044219669
 Sp 老招牌(大鼻)1971 年	21600	48146	16	97	1	No.18-19, BANGUNAN PKNK ,JALAN PETRI , 08000 SUNGAI PETANI KEDAH, DARUL AMAN(belakang bas stesen lama)	+60164594685
 Spacious Event Space	27629	15934	72	97	0	No 73, Persiaran BLM 1, Sungai Petani, 08000	+60195755573
@@ -628,7 +628,7 @@ Elstar Montessori	34053	21168	106	95	1	2A, Jalan Perdana Heights 1/7, Sungai Pet
 Farmasi Azam	54858	58772	181	95	1	6, Jalan Cindai Jaya 1, Sungai Petani, 08000	+60195557294
 Farmasi Lavender	56541	185	181	95	1	45, Jalan Melor 1/1, Sungai Petani, 08000	+6044404579
 HQR Indah Trading	51461	57910	96	95	1	NO 6 GROUND FLOOR, JALAN CINDAI JAYA 1A, Sungai Petani, 08000	+60174040031
-Half Full Coffee	22454	45340	10	95	1	4A Jalan Ibrahim, Sungai Petani, 08000	+60122190528
+Half Full Coffee	22454	45340	10	0	0	4A Jalan Ibrahim, Sungai Petani, 08000	+60122190528
 Hardware Titi Semeling	7873	19380	227	95	1	Lot 42969, 9, Jalan Titi semeling, Sungai Petani, 08000	+60194444152
 Hello Petsmart	41090	39114	273	95	1	18, Jalan Gamelan, Sungai Petani, 08000	+601165189800
 Hock Heng	15826	56741	134	95	1	NO 23&, 23A, Jalan Bakar Arang, Sungai Pasir, 08000	+6044212559
@@ -657,8 +657,8 @@ Merpati Villa Homestay	25935	41690	1	95	1	345, Jalan Merpati, Sungai Petani, 080
 Mimosa Wedding	35993	23634	412	95	0	JT Express Amanjaya Lot88 Perdana Height KDH 012, 11 Jalan Perdana Heights 2/2, Sungai Petani, 08000	
 Mitsubishi Motors Sungai Petani	35851	21599	61	95	0	31 B, Jalan Perdana Heights 1/2, Sungai Petani, 08000	+6042913090
 My Secret Cafe	34258	18865	28	95	1	114, Jalan Melati 1/3A, Sungai Petani, 08000	+60174997703
-Noble Makeup Studio	38121	31770	224	95	1	1084 Lorong 61, Sungai Petani, 08000	+60125343291
-Noble Makeup Studio	36306	37306	224	95	1	1084 Lorong 61, Sungai Petani, 08000	+60125343291
+Noble Makeup Studio	38121	31770	224	95	0	1084 Lorong 61, Sungai Petani, 08000	+60125343291
+Noble Makeup Studio	36306	37306	224	0	0	1084 Lorong 61, Sungai Petani, 08000	+60125343291
 Norizan Courts	22363	46307	310	95	0	21d Jalan Ibrahim, Sungai Petani, 08000	+6044254500
 North Kingdom Learning Centre	32346	30794	287	95	1	1ST FLOOR, 217, Jalan Legenda 8, Sungai Petani, 08000	+60178913481
 Old Town White Coffee	31158	33053	10	95	1	No. 137 & 138, Jalan Lagenda 5, Lagenda Heights, Sungai Petani, 08000	+6044222928
@@ -756,7 +756,7 @@ Klinik Pergigian Lagenda	32614	29322	35	94	1	259B, Tingkat 1, Jalan Lagenda 10, 
 Klinik Remedic SP Saujana	58373	13659	88	94	1	128, Jalan PKS (B), Sungai Petani, 08000	+6044419818
 Koek Kee Restaurant 國記茶樓	21652	46980	329	94	1	6, Jalan Dewa, Sungai Pasir, 08000	+6044212114
 Kompleks Maahad Tahfiz Intan	3811	41123	52	94	1	Kg Teluk, Sungai Pasir, 08000	+60351017480
-Maktok Ikan Bakar SP	36972	32919	2	94	1	51 Jalan Sejati, Sungai Petani, 08000	+60194410950
+Maktok Ikan Bakar SP	36972	32919	2	94	0	51 Jalan Sejati, Sungai Petani, 08000	+60194410950
 Mcrita Fried Chicken	37455	35555	2	94	1	1 Lorong Ria Indah 19, Sungai Petani, 08000	+60168383247
 Milomia Pet Shop	29906	34299	273	94	1	Milomia Pet Shop, 31 Jalan Lagenda 2, Sungai Petani, 08000	+60175405093
 Moon Beauty Confinement Center	30065	29932	84	94	1	170, Jalan Lagenda 16, Sungai Petani, 08000	+60162214438
@@ -824,7 +824,7 @@ Chenta Bridal House	56456	64528	412	93	1	197 tingkat, 1, Jalan BPJ 1 / 2, Sungai
 Courts Mammoth Sdn. Bhd	22408	46249	86	93	0	No. 21 D, Jalan Ibrahim, Sungai Petani, 08000	+6044254500
 D1 Roti Canai Taman Ria	36693	33451	10	93	1	Lorong 51 Taman Ria, Sungai Petani, 08000	
 Dataran Ikan Bakar	17829	48386	95	93	1	Pekan Baru, Sungai Petani, 08000	+60105276067
-Dikoli Holdings Sdn Bhd	54647	41407	419	93	1	Lot 175, Jalan PKNK 3/5, Kawasan Perusahaan Sungai Petani, 08000	+6044416348
+Dikoli Holdings Sdn Bhd	54647	41407	419	93	0	Lot 175, Jalan PKNK 3/5, Kawasan Perusahaan Sungai Petani, 08000	+6044416348
 Diptech Industries Sdn. Bhd.	34144	60041	124	93	1	11, Jalan Angsana 1/3, Sungai Petani, 08000	+6044223688
 Dynasty Bonecare Chinese Orthopedics and Acupuncture Centre	15029	52677	391	93	1	7, Lorong 12, Taman Mewah, Sungai Pasir, 08000	+60164261240
 EMZI Care	21379	45791	45	93	1	EMZI HQ, Menara Kompleks SP Plaza, Jalan Ibrahim, Sungai Petani, 08000	+6044246273
@@ -1032,8 +1032,8 @@ Zaharah Eyecare	30514	34577	327	92	1	49, Jalan Lagenda 3, Sungai Petani, 08000	+
 名阁中餐厅	11895	64096	2	92	1	N City, Sungai Pasir, 08000	+60176830933
 夫妻俩 La Vida Cafe	5358	50582	28	92	1	57, JALAN INTAN SETIA 1/1, Sungai Pasir, 08000	+60165141423
 廣式细蓉	43827	38385	74	92	1	No,208a, 208b, Food Court, Jalan Gamelan 5, Sungai Petani, 08000	
-檀香(公主城分园)托儿所,安亲班	26851	52337	106	92	1	No. 821, Jalan BPJ 3/16, Bandar Puteri Jaya, Kedah, 08000 Sungai Petani	+601110388945
-清凉2.0 Prajna2.0	26265	47438	242	92	1	C-40,Jalan Indah Dua,Taman Sejati Indah,08000 Sungai Petani,Kedah,MALAYSIA., Sungai Pasir	+601155011596
+檀香(公主城分园)托儿所,安亲班	26851	52337	106	92	0	No. 821, Jalan BPJ 3/16, Bandar Puteri Jaya, Kedah, 08000 Sungai Petani	+601110388945
+清凉2.0 Prajna2.0	26265	47438	242	0	0	C-40,Jalan Indah Dua,Taman Sejati Indah,08000 Sungai Petani,Kedah,MALAYSIA., Sungai Pasir	+601155011596
 潮式炒粿条 Teo Chew Char Kway Teow	13869	46829	2	92	1	175 Jalan Mawar 2, Sungai Petani, 08000	+60193307740
 雙溪大年 聖德斗母宫 九皇大帝(新老宫斗母宫)	28757	47440	257	92	1	84 Jalan Pergam, Sungai Petani, 08000	+60124258648
 ADAMsunroof	37074	18487	87	91	1	Jalan Teratai 1, Sungai Petani, 08000	+60195030309
@@ -1068,8 +1068,8 @@ Hotel El-Zahraa	31249	34488	1	91	0	75 & 76, Jalan Legenda 1, Sungai Petani, 0800
 IKA - Kedai Barangan Plastik	21896	45752	71	91	1	Jalan Bank, Sungai Petani, 08000	
 Ibnu Sina Pharmacy	35123	57681	181	91	1	76 Jalan Angsana Sari 6, Sungai Petani, 08000	+60124911729
 Jackson Conversions	13567	59567	150	91	1	156, Jalan Bakar Arang, Sungai Pasir, 08000	+6044212286
-Jollylife Nutrition	33086	29912	121	91	1	140 Jalan Lagenda 1, Sungai Petani, 08000	+60162149338
-Jollylife Nutrition	31027	33062	121	91	1	140 Jalan Lagenda 1, Sungai Petani, 08000	+60162149338
+Jollylife Nutrition	33086	29912	121	91	0	140 Jalan Lagenda 1, Sungai Petani, 08000	+60162149338
+Jollylife Nutrition	31027	33062	121	0	0	140 Jalan Lagenda 1, Sungai Petani, 08000	+60162149338
 KVM Thulasiraman	22470	45729	192	91	1	14, Jalan Ibrahim, Sungai Petani, 08000	+6044239889
 Kedai Emas Sri Amanjaya	35811	23918	228	91	1	No. 19, Tingkat Bawah, Jalan Perdana Heights 2/2, Sungai Petani, 08000	+6044241951
 Kent One Mobile	21708	50270	53	91	1	No.45,1st Floor, Jalan Kampung Baru, Sungai Petani, 08000	+60143484234
@@ -1159,22 +1159,22 @@ Ex2 Hair Salon	41033	37647	224	90	1	163, Jalan Kelab Cinta Sayang, Sungai Petani
 Fish Mart	41494	38147	135	90	1	58, Lorong Gamelan 3/1, Sungai Petani, 08000	+6044412492
 Food Stand Armada	31755	33496	74	90	1	Wisma Ria, Sungai Petani, 08000	
 Gerai Niaga Pasar Awam Taman Bersatu	23580	51822	13	90	1	Jalan Aman, Taman Bersatu, Sungai Petani, 08000	
-Half Awake 半醒小酒馆	27346	55066	2	90	1	19 Jalan Taman Berjaya Baru, Sungai Petani, 08000	+60105435558
+Half Awake 半醒小酒馆	27346	55066	2	0	0	19 Jalan Taman Berjaya Baru, Sungai Petani, 08000	+60105435558
 Hap Yee Autoparts	31055	51153	87	90	1	226-E, Jalan Kuala Ketil, Sungai Petani, 08000	+60164172123
 Hazlina Optometrist	26356	16177	605	90	1	Lorong BLM 1/6, Sungai Petani, 08000	+60174724218
 Hospital Sungai Petani	28580	39913	275	90	1	Sungai Petani, 08000	+6044213333
 Hup San Motor	42370	53534	87	90	1	35 & 37, Lor 1, Jalan Metro, Taman, Sutra 08000 Sungai Petani, Kedah.	+60164226520
 Irama Jaya Group Sungai Petani Hq	36562	18349	243	90	1	No. 1, 2nd Floor, Jalan Melati 1, Sungai Petani, 08000	+6044882331
 JOJI Roasted Chicken	13562	47107	186	90	1	223A, JALAN MAWAR 3/2, TAMAN PEKAN BARU, 08000 SUNGAI PETANI, KEDAH.	+60172238893
-JOJI Roasted Chicken	52781	3161	186	90	1	223A, JALAN MAWAR 3/2, TAMAN PEKAN BARU, 08000 SUNGAI PETANI, KEDAH.	+60172238893
+JOJI Roasted Chicken	52781	3161	186	0	0	223A, JALAN MAWAR 3/2, TAMAN PEKAN BARU, 08000 SUNGAI PETANI, KEDAH.	+60172238893
 JS Kopitiam	26561	48306	2	90	1	43-53, Jalan Satu, Sungai Petani, 08000	
 Jiar Yuan Restaurant	15081	58917	2	90	1	Tmn Muhibah, 14, Jalan Bakar Arang, Sungai Pasir, 08000	
 Just Bread	43463	37873	68	90	1	186, Lorong Gamelan 2, Sungai Petani, 08000	+6044445812
 KV Educare	20906	55297	278	90	1	20, Lorong 22, Sungai Petani, 08000	+60124225125
 Kampong Kitchen	25804	48543	2	90	1	Hadapan Maktab Perguruan, Taman Sri Impian, Jalan Kuala Ketil, Sungai Petani, 08000	+601137151799
 Karate-Do Goju-Kai	16310	47646	49	90	1	NO. 153, Tingkat, 2, Jalan Mawar 2, Sungai Petani, 08000	+60124758582
-Kennysmys	25310	14378	203	90	1	14 Lorong BLM 5/2, Sungai Petani, 08000	+60124638728
-Kennysmys	25122	17128	203	90	1	14 Lorong BLM 5/2, Sungai Petani, 08000	+60124638728
+Kennysmys	25310	14378	203	90	0	14 Lorong BLM 5/2, Sungai Petani, 08000	+60124638728
+Kennysmys	25122	17128	203	0	0	14 Lorong BLM 5/2, Sungai Petani, 08000	+60124638728
 Klinik BATIK - DR TAN	59232	53363	188	90	1	196, JALAN BATIK 2/1A, TAMAN BATIK, Sungai Petani, 08000	+60162157092
 Klinik Cinta Sayang	40276	37765	295	90	1	145, Jalan Kelab Cinta Sayang, Sungai Petani, 08000	+6044412171
 Klinik Joe	22355	47383	295	90	0	36 Jalan Ibrahim, Sungai Petani, 08000	+60122544061
@@ -1191,8 +1191,8 @@ Masjid Al-Amin	13061	35784	36	90	1	8, Jalan Sungai Layar, Sungai Petani, 08000	+
 Max Badminton Court, Sg Petani	34810	48463	265	90	1	Taman Kenari, Sungai Petani	
 May厨娘小食馆 May‘s Home Kitchen	33308	46577	2	90	1	No.2198, Lorong Mak Yong 2, Taman Ria Jaya, Sungai Petani, 08000	+60199096456
 Mr. Gadget Riverfront	14705	47191	53	90	1	Lot 205 & 206, Tingkat Bawah, 2, Jalan Mawar 3, Sungai Petani, 08000	+60164831118
-Mummy RQ Sdn Bhd	33973	58228	2	90	1	24 Jalan Angsana 2, Sungai Petani, 08000	
-Mummy RQ Sdn Bhd	55694	29696	2	90	1	24 Jalan Angsana 2, Sungai Petani, 08000	
+Mummy RQ Sdn Bhd	33973	58228	2	90	0	24 Jalan Angsana 2, Sungai Petani, 08000	
+Mummy RQ Sdn Bhd	55694	29696	2	0	0	24 Jalan Angsana 2, Sungai Petani, 08000	
 Mydin Hypermall Sungai Petani	59238	53152	92	90	0	Taman Batik, Sungai Petani, 08000	
 New Jade Garden Seafood Restaurant	38746	23293	11	90	0	PT23534, Lengkok Cempaka 2, Sungai Petani, 08000	+60102201862
 Nilam Sari Central Park	2517	56117	27	90	0	Sungai Pasir	
@@ -1211,7 +1211,7 @@ Pusat Pengajian Pondok Aisyah	55210	63605	56	90	1	11 Lorong Bandar Utama 2, Pina
 Qdees Minda Jaya	21071	51817	106	90	1	40A, Jalan Kampung Baru, Sungai Pasir, 08000	+60174521323
 RF3World Stokis S. Petani	43718	3290	224	90	1	Taman Ria Food Court, 34 Lorong 2, Sungai Petani, 08000	+60194149090
 Rainbow Car Air-Cond & Accessories	33006	30245	87	90	1	170 & 171, Jalan Lagenda 1, Sungai Petani, 08000	+60164183748
-Recon Hotel Furniture	29821	8105	1	90	1	Kompleks SP PLAZA, Tingkat 3 (Ada Lift), Sungai Petani, 08000	+601121213239
+Recon Hotel Furniture	29821	8105	1	0	0	Kompleks SP PLAZA, Tingkat 3 (Ada Lift), Sungai Petani, 08000	+601121213239
 Restoran Nasi Kandar SMA Amin	22487	45080	139	90	0	1, Jalan Ibrahim, Sungai Petani, 08000	
 Rosli BH Roadtax and Insurans	23733	46608	270	90	1	Ukir Square, 7, Jalan Kuala Ketil, Sungai Petani, 08000	+6044465760
 SJKC Sin Min A	18909	37210	50	90	1	SJK (C) SIN MIN A, JALAN PEGAWAI, Sungai Petani	+6044212509
@@ -1241,9 +1241,9 @@ Wong Beh & Toh	41443	37492	342	90	1	Suite 4, First Floor, No. 173 & 174, alan Ke
 XG Coating - Tinted, Polishing, Car Wash & PPF Sungai Petani Kedah	26413	17574	189	90	1	68 Lorong BLM 2/2, Sungai Petani, 08000	+60183881564
 YANU	22698	54350	28	90	1	43, Lorong 13, Sungai Petani, 08000	+60175938762
 Yoga Studio	41096	51491	411	90	1	No.5, 2nd Floor, Jalan Aman Square 1, Aman Square, Sungai Petani, 08000	+60165203796
-Ywc car cushion center	39770	39463	274	90	1	31 Jalan 2, Sungai Petani, 08000	+60164679977
+Ywc car cushion center	39770	39463	274	90	0	31 Jalan 2, Sungai Petani, 08000	+60164679977
 加国饭店	16918	49386	2	90	1	12 Jalan Zamrud 2, Sungai Pasir, 08000	+60164428936
-培智学校 Sjkc Poi Chee	10376	61779	40	90	1	SJKC POI CHEE, TAMAN SP SAUJANA PERMAI,  08000 SUNGAI PETANI, KEDAH.	
+培智学校 Sjkc Poi Chee	10376	61779	40	90	0	SJKC POI CHEE, TAMAN SP SAUJANA PERMAI,  08000 SUNGAI PETANI, KEDAH.	
 新串时代 K.A.O	13647	46844	186	90	1	223-A, JALAN MAWAR 3/2, TAMAN PEKAN BARU, 08000 SUNGAI PETANI, KEDAH.	
 新兴隆卤面	39538	46080	44	90	1	13A-B, Jalan Seruling, Sungai Petani, 08000	
 日日香茶餐室	26299	48923	242	90	1	Jalan Pekan Lama, Sungai Petani	
@@ -1327,8 +1327,8 @@ Tadika Fitrah Ibtihaj	36374	62463	106	89	1	59, Jalan Keladi 4, Sungai Petani, 08
 Tai Kar Seafood Restaurant	7759	46678	95	89	1	No402,403&404,jalan zamrud 10 , taman pekan baru, Sungai Pasir, 08000	+60194419178
 Taman Cahaya PKNK	15195	61411	77	89	1	Sungai Pasir	
 Taman Delima,sungai Petani	6604	59215	27	89	1	Taman Delima, Sungai Pasir, 08000	
-Taman Desa Jaya	28307	23446	27	89	1	Lorong Desa Jaya 2/9, Sungai Petani, 08000	
-Taman Desa Jaya	29889	18767	27	89	1	Lorong Desa Jaya 2/9, Sungai Petani, 08000	
+Taman Desa Jaya	28307	23446	27	89	0	Lorong Desa Jaya 2/9, Sungai Petani, 08000	
+Taman Desa Jaya	29889	18767	27	0	0	Lorong Desa Jaya 2/9, Sungai Petani, 08000	
 Twenty Two	34343	46479	239	89	1	Sungai Petani, 08000	+60164049219
 U Bowl Bowling	37404	22301	368	89	0	Amanjaya Mall, Sungai Petani, 08000	+6044400746
 United Edible Oils	34724	53289	594	89	1	269, BATU DUA, Jalan Kuala Ketil, Sungai Petani, 08000	+6044212248
@@ -1341,7 +1341,7 @@ Yogurt 4 Life	37518	21980	659	89	1	Amanjaya Mall, Sungai Petani, 08000	+60175115
 温家小厨 Sarawak mee kolok, Laksa, Beverages & Hakka Food.	39708	56961	11	89	1	46 Jalan Cengal 3, Sungai Petani, 08000	+601118968678
 猫仔烧腊	28119	48875	538	89	1	156B, Jln Pergam, Sungai Petani, 08000	+60164007818
 老酒屋	30486	56962	3	89	1	Sungai Petani	+601116427988
-雙溪大年救世壇中壇元帥	35237	41583	257	89	1	346, lorong 1/2 , taman sinar intan , 08000 sungai petani, kedah\n, Sungai Pasir	
+雙溪大年救世壇中壇元帥	35237	41583	257	89	0	346, lorong 1/2 , taman sinar intan , 08000 sungai petani, kedah\n, Sungai Pasir	
 雙溪大年齊靈壇斗母宮九皇大帝	26652	27771	90	89	1	24285,Tokong Cina,Lorong Desa Indah 1,Taman Desa Indah,08000 Sungai Petani,Kedah	
 雙溪拉蘭德教會明立善閣	47292	3028	145	89	1	Sg.Lalang, Sungai Petani, 08000	+6044583939
 食旺肉骨茶	19860	58325	2	89	1	16 Lorong 46, Sungai Pasir, 08000	+6044241683
@@ -1437,13 +1437,13 @@ Wellcare Pharmacy	41699	37695	181	88	1	176, Jalan Kelab Cinta Sayang, Lorong Gam
 Xianweoi Thai Kopitiam 鲜味泰式饭店	35970	19656	11	88	1	Jalan Melati 1, Sungai Petani, 08000	+60194329015
 YWC Car Cushion Centre	31186	55852	150	88	1	31, Tingkap bawah, Jln Beringin 2, Sungai Petani, 08000	+60164679977
 YesYes Thai Food Restaurant	27625	49545	3	88	1	323K, Jalan Kuala Ketil, Sungai Petani, 08000	+601125828298
-Ywc car cushion center	25622	32038	274	88	1	31 Jalan 2, Sungai Petani, 08000	+60164679977
+Ywc car cushion center	25622	32038	274	0	0	31 Jalan 2, Sungai Petani, 08000	+60164679977
 丽晶宫饮食中心	44350	50193	44	88	1	Lot 1516, Sungai Petani, 08000	
-培智学校 Sjkc Poi Chee	60382	19142	40	88	1	SJKC POI CHEE, TAMAN SP SAUJANA PERMAI,  08000 SUNGAI PETANI, KEDAH.	
+培智学校 Sjkc Poi Chee	60382	19142	40	0	0	SJKC POI CHEE, TAMAN SP SAUJANA PERMAI,  08000 SUNGAI PETANI, KEDAH.	
 年少有为	25184	46421	2	88	1	331, Jalan Sekerat, Sungai Petani, 08000	+601134417777
 拼多多马来西亚 踩雷 避雷 不踩坑	16850	47716	430	88	1	12A Jalan Ibrahim, Sungai Petani, 08000	
 虚玄玄学馆	7111	59260	72	88	1	254, Lorong Baiduri 2/1, Sungai Pasir, 08000	+60164061536
-雙溪大年救世壇中壇元帥	4255	48236	257	88	1	346, lorong 1/2 , taman sinar intan , 08000 sungai petani, kedah\n, Sungai Pasir	
+雙溪大年救世壇中壇元帥	4255	48236	257	0	0	346, lorong 1/2 , taman sinar intan , 08000 sungai petani, kedah\n, Sungai Pasir	
 AHBK Corner’s	18295	46685	74	87	1	1 Jalan Mawar, Sungai Petani, 08000	+60174861367
 AMIN AUTO service	35100	58203	189	87	1	1 Jalan Batik 1, Sungai Petani, 08000	
 Al Bukhari Nasi Kandar	26914	17190	16	87	1	1 Lorong BLM 1/5, Sungai Petani, 08000	+60125858608
@@ -1486,8 +1486,8 @@ Klinik Partheeban	34155	46816	34	87	1	6 Jalan Kenari Biru 2/1, Sungai Petani, 08
 LX Beemer Automotive Garage	56365	64679	61	87	1	193, tingkat bawah, Jalan Bandar Puteri Jaya 1/2, Sungai Petani, 08000	+60164568244
 Lao Lao Soya Bean	26703	49113	229	87	1	314, Jalan Kuala Ketil, Sungai Petani, 08000	+60123502025
 Liang Power Best Auto Care	37000	62383	340	87	1	LOT6282,GM376 KAMPUNG HUJUNG BAKU MUKIM 08000 SUNGAI PETANI, KEDAH.(KELADI 2)	+60174408820
-Liberty Insurance Sg Petani	27227	57419	243	87	1	4 Jalan Kampung Baru, Sungai Pasir, 08000	+6044218854
-Liberty Insurance Sg Petani	21833	50831	243	87	1	4 Jalan Kampung Baru, Sungai Pasir, 08000	+6044218854
+Liberty Insurance Sg Petani	27227	57419	243	87	0	4 Jalan Kampung Baru, Sungai Pasir, 08000	+6044218854
+Liberty Insurance Sg Petani	21833	50831	243	0	0	4 Jalan Kampung Baru, Sungai Pasir, 08000	+6044218854
 Little Caliphs Islamic Kindergarten	27164	16357	106	87	1	No 55, Lorong BLM 1/6, Sungai Petani, 08000	+60197718500
 Little Darwisy Educare Centre LDEC	36955	35547	84	87	1	JALAN RIA INDAH 13, TAMAN RIA INDAH, Sungai Petani, 08000	+60176540585
 M.Y & Tnt Hair Saloon	21782	50383	224	87	1	Central Square, 23 Jalan Kampung Baru, Sungai Petani, 08000	+60164444394
@@ -1618,7 +1618,7 @@ Super Ceramic Tiles Sungai Petani	59380	41601	430	86	0	No. C8, Susur Lencongan T
 Surau Al-Iman	1957	54069	36	86	1	Jalan Nilam, Sungai Pasir, 08000	
 Tadika HarapanMu	12470	28333	106	86	1	6, Jalan Melor 1/1A, Sungai Petani, 08000	+601155718815
 Taman berangan	36892	56807	64	86	0	55, Lorong Berangan 1/2, Sungai Petani, 08000	+60197897154
-Tanah Perkuburan Islam Sungai Petani	36983	41122	307	86	1	Darul Aman Perdana, Sungai Petani, 08000	+60124679880
+Tanah Perkuburan Islam Sungai Petani	36983	41122	307	86	0	Darul Aman Perdana, Sungai Petani, 08000	+60124679880
 Tanglish Cafe	25796	16401	60	86	0	5, Lorong BLM 1/4, Sungai Petani, 08000	+60174433805
 The Nine Kitchen 揪号厨房	13863	46965	11	86	1	2 Jalan Mawar, Sungai Petani, 08000	+6044218810
 The Nine Kitchen 揪号厨房	26680	33764	11	86	1	218 Jalan Wira 2, Sungai Petani, 08000	+6044218810
@@ -1635,7 +1635,7 @@ Yes Store Sungai Petani	21924	50017	452	86	1	Lot 1F-24, 3rd Floor, Central Squar
 Yu Zhu Energy Healthcare Centre	32762	28996	23	86	1	273, Jalan Legenda 11, Sungai Petani, 08000	+6044251998
 ZnCol Hair & Make-Up Studio	42177	36530	111	86	1	12B Tingkat Bawah, Jalan Kelab Cinta Sayang, Sungai Petani, 08000	+60164387379
 Zurich Life Insurance and Family Takaful	17868	48151	270	86	1	117 & 118, Jalan Pengkalan, Sungai Petani, 08000	+6044223930
-丰Hong Curry Mee咖喱面→Sungai Petani双溪大年	34127	46506	177	86	1	https://g.co/kgs/5eECYCV, Sungai Petani	+60162583183
+丰Hong Curry Mee咖喱面→Sungai Petani双溪大年	34127	46506	177	86	0	https://g.co/kgs/5eECYCV, Sungai Petani	+60162583183
 佳源饮食中心	15041	58773	20	86	1	Jalan Bakar Arang, Sungai Pasir, 08000	
 揾食快茶餐室165	26891	16329	2	86	1	49 Lorong BLM 1/6, Sungai Petani, 08000	+60164468915
 百福花园叻沙 Laksa	53168	27683	2	86	1	No86, Lorong 1/4, \nTaman Berangan(休息星期二）, Sungai Petani, 08000	+60173282788
@@ -1728,8 +1728,8 @@ Tadika Albaghdadi Playtime Centre	26379	17020	106	85	1	Tingkat Atas, 32A & 32C, 
 Taj Mahal Restaurant	27591	32166	60	85	1	18 Jalan Pahlawan, Sungai Petani, 08000	+60124185393
 Taman Seri Negeri	15849	42224	77	85	1	15, Lorong 2, Sungai Petani, 08000	
 Taman mutiara indah	33461	44827	64	85	0	Jln Mutiara Indah 3, Sungai Petani, 08000	
-TiA Auto Service & Tyre - Laguna Merbok	26436	11606	104	85	1	52 Lorong BLM 4/1, Sungai Petani, 08000	+60174377714
-TiA Auto Service & Tyre - Laguna Merbok	29992	8301	104	85	1	52 Lorong BLM 4/1, Sungai Petani, 08000	+60174377714
+TiA Auto Service & Tyre - Laguna Merbok	26436	11606	104	85	0	52 Lorong BLM 4/1, Sungai Petani, 08000	+60174377714
+TiA Auto Service & Tyre - Laguna Merbok	29992	8301	104	0	0	52 Lorong BLM 4/1, Sungai Petani, 08000	+60174377714
 Tocomo Enterprise. Sp	22095	49963	53	85	1	Tingkat 1, Sungai Petani, 08000	+60164141441
 TotalEnergies Quartz Auto Services - Eng Li Car Service Centre Sdn Bhd	44123	43942	6	85	0	14, Jalan Kuda Kepang 1/1A, Sungai Petani, 08000	+6044416636
 TotalEnergies Quartz Auto Services - NZ Auto Centre	10092	64311	455	85	1	No 9, Jalan Ppz 1 Pusat Perniagaan Zamrud, Sunga1 Petani, 08000	+60125369878
@@ -1820,12 +1820,12 @@ Warong Rindu - Taman Keladi	41050	64626	2	84	1	1908 Lorong Angsana 49, Sungai Pa
 Xiaomi Store	37444	21969	53	84	0	G10, Ground Floor, Jalan Jati 1/1, Sungai Petani, 08000	+60176249961
 YS Garage	29889	21207	274	84	1	87, Jalan Sungai Tukang, Sungai Petani, 08000	+60163279820
 Yamaha Kedah & Penang	27011	45489	268	84	0	TIKAM BATU, Pekula, 08000	+60182554727
-丰Hong Curry Mee咖喱面→Sungai Petani双溪大年	31527	45492	177	84	1	https://g.co/kgs/5eECYCV, Sungai Petani	+60162583183
+丰Hong Curry Mee咖喱面→Sungai Petani双溪大年	31527	45492	177	0	0	https://g.co/kgs/5eECYCV, Sungai Petani	+60162583183
 友缘肉骨茶	15786	56859	2	84	1	23B, Jalan Kampung Baru, Sungai Pasir, 08000	+60122739851
 新食代美食广场 Xin Shi Dai Food Court	27084	45673	6	84	0	Lot 2400, Jalan Sekerat, Sungai Petani, 08000	+60178177932
 牛逼小吃	17231	50707	68	84	0	NO.253A, GROUND FLOOR, 3/3,TAMAN PEKAN BARU MAWAR, Sungai Petani, 08000	+60105647321
 百福花园叻沙 Laksa	34815	37592	2	84	1	4 Lorong 11/1A, Sungai Petani, 08000	+60173282788
-皇足脚底按摩保健中心-分行	26026	32849	172	84	1	16 Lorong 8, Sungai Petani, 08000	+60198637898
+皇足脚底按摩保健中心-分行	26026	32849	172	84	0	16 Lorong 8, Sungai Petani, 08000	+60198637898
 稻香南洋茶室 Dao Xiang	11297	50784	2	84	1	NO3 Lorong Sinar Intan 2/1, Taman Intan Setia, 08000 Sungai Petani, Kedah, Sungai Pasir	+60163187288
 育才补习中心 - Pusat Tuisyen IMIS	40095	46801	45	84	1	1 Jalan Seruling, Sungai Petani, 08000	+60125706212
 阿松板面	29394	46808	74	84	1	90 Jalan Pergam, Sungai Petani, 08000	+60182886570
@@ -1888,7 +1888,7 @@ Spa Dan Salon Muslimah Illyani	33012	30084	224	83	1	165 Jalan Lagenda 1, Sungai 
 Surau Al-Mujahidin	33786	40760	36	83	1	Lrg 3-A, Sungai Petani, 08000	
 Surau As-Solihin	36283	45059	36	83	1	Lorong 3a, Sungai Petani, 08000	
 Surau At-Taqwa	36761	27157	36	83	0	Jalan Ria 3, Sungai Petani, 08000	+60123429210
-TEN TEN Sungai Petani	40954	54953	239	83	1	No 3, 3A & 5,Ground Floor, Jalan 2, Aman Square, Sungai Petani, 08000	+60179860510
+TEN TEN Sungai Petani	40954	54953	239	83	0	No 3, 3A & 5,Ground Floor, Jalan 2, Aman Square, Sungai Petani, 08000	+60179860510
 TITIM Travel Sungai Petani	18009	47978	8	83	0	1 Jalan Pengkalan, Sungai Pasir, 08000	+60194247214
 Tadika Cerdik Pandai	28916	24659	106	83	1	352, Lorong 3 / 11, Sungai Petani, 08000	+60134348687
 Taman Indah,Sungai Petani	27693	27849	64	83	0	Sungai Petani	
@@ -1903,8 +1903,8 @@ Yee Shen Auto Cooling & Accessories Services	34116	46488	105	83	1	83 Jalan Mutia
 信诚生鲜超市 XinSeng Fresh Market	43884	37850	116	83	0	230-233, Lorong Gamelan 4,  \nTaman Ria Jaya, Sungai Petani, 08000	+60199784800
 双溪大年斗母宫	25759	49520	257	83	1	LOT 71107, Kampung Tebu, Pekan Lama, Sungai Petani, 08000	
 富贵香点心	38809	38264	2	83	1	Sungai Petani, 08000	+60124156113
-牛逼小吃	13744	47167	68	83	1	NO.253A, GROUND FLOOR, 3/3,TAMAN PEKAN BARU MAWAR, Sungai Petani, 08000	+60105647321
-皇足脚底按摩保健中心-分行	35202	42462	172	83	1	16 Lorong 8, Sungai Petani, 08000	+60198637898
+牛逼小吃	13744	47167	68	0	0	NO.253A, GROUND FLOOR, 3/3,TAMAN PEKAN BARU MAWAR, Sungai Petani, 08000	+60105647321
+皇足脚底按摩保健中心-分行	35202	42462	172	0	0	16 Lorong 8, Sungai Petani, 08000	+60198637898
 绿茵小屋	43946	36656	2	83	1	2945, Lorong Serampang 2/4, Sungai Petani, 08000	+60125316168
 莲花庵	28245	51248	257	83	1	350-C, Kampung Tebu, Jalan Kuala Ketil, Sungai Petani, 08000	+60183599246
 靜思書軒	38218	24616	145	83	0	08000, 44-80, Lengkok Cempaka 2, Sungai Petani	
@@ -1980,7 +1980,7 @@ Whk Embroidery	30998	34455	463	82	1	131, Jalan Legenda 4, Sungai Petani, 08000	+
 Yeely Copier	58919	50427	136	82	1	727, Jalan Batik 3/1, Sungai Petani, 08000	+6044416508
 misai barber shop	34759	31106	110	82	1	No 12, Lorong 7, Sungai Petani, 08000	+601128448846
 找茶	18858	53690	2	82	1	3 taman setia sungai petani, Sungai Pasir, 08000	+601158953530
-羅東 Luodong	37022	45579	229	82	1	179b,jalan bakar sampah, Sungai Petani, 08000	+60109717671
+羅東 Luodong	37022	45579	229	82	0	179b,jalan bakar sampah, Sungai Petani, 08000	+60109717671
 Adam's Boutique	41170	6434	239	81	1	No 14 A and 15 A JALAN SEROJA 3/5, PERSIARAN AMANJAYA SUNGAI LALANG, Sungai Petani, 08000	+60174493686
 Alim Harmony Sdn Bhd	29889	34218	194	81	1	31, 32, 33, Jalan Legenda 2, Sungai Petani, 08000	+60194466757
 Aman Berjaya Stationery & Rubber Stamp	32119	47513	222	81	1	15A Jalan Semangat Baru 1, Sungai Petani, 08000	+6044239935
@@ -2084,7 +2084,7 @@ CelcomDigi Express Lite Store Taman Tuanku Haminah	1717	50205	288	80	0	20, Tingk
 CelcomDigi Express Store Aman Jaya	36715	19055	288	80	0	No. 1, Jalan Jati 1, Kompleks Aman Jaya, Lot No. 3B, Tingkat Bawah, Sungai Petani, Kedah, 8000, Malaysia	
 Cengal Business Centre	40578	56887	92	80	1	56 Jalan 3, Sungai Petani, 08000	+60122521822
 Central Industrial Corporation Bhd	26243	62637	45	80	0	Persiaran 11 Perindustrian Bakar Arang, Sungai Petani, 08000	
-Central Industrial Corporation Bhd	25406	59786	45	80	0	Persiaran 11 Perindustrian Bakar Arang, Sungai Petani, 08000	
+Central Industrial Corporation Bhd	25406	59786	45	0	0	Persiaran 11 Perindustrian Bakar Arang, Sungai Petani, 08000	
 Ch Tint Shop	36727	23751	280	80	1	27 Jalan Cempaka 1, Sungai Petani, 08000	+60125944028
 Char Kuew Teow Sri Pinang	31431	39143	2	80	1	4 Lorong 2, Sungai Petani, 08000	+60184630564
 Choon Yen Motor	56394	65325	134	80	1	66, Jalan Bandar Puteri Jaya 1/1, Sungai Petani, 08000	+60174001389
@@ -2133,8 +2133,8 @@ Messer & Saegen Products Sdn Bhd 717106 D	38536	13757	45	80	1	Sg Lalang, Sungai 
 MiniHub Mamasab Sungai Petani	6121	59277	68	80	0	429 Lorong Baiduri 3/2 Taman Delima, Sungai Pasir, 08000	+60134184008
 MiniHub Mamasab Taman Delima	6121	59277	68	80	1	429, Lrg Baiduri 2/4, Sungai Pasir, 08000	+60174680968
 Moon Care Centre Nursing Home Sungai Petani	27420	26840	314	80	1	2 Jalan Desa Indah, Sungai Petani, 08000	+60164409013
-Nasi Lemak D’Layar	20986	46924	28	80	1	Jalan Patani, Taman Pekan Baru, Sungai Petani, 08000	+60194884002
-Nasi Lemak D’Layar	22084	49596	28	80	1	Jalan Patani, Taman Pekan Baru, Sungai Petani, 08000	+60194884002
+Nasi Lemak D’Layar	20986	46924	28	80	0	Jalan Patani, Taman Pekan Baru, Sungai Petani, 08000	+60194884002
+Nasi Lemak D’Layar	22084	49596	28	0	0	Jalan Patani, Taman Pekan Baru, Sungai Petani, 08000	+60194884002
 Nasi Lemak Kak Noor Mas Suria	21225	45865	121	80	1	2 Jalan Patani, Sungai Petani, 08000	+60175188332
 OCBC Al-Amin	31511	33097	178	80	0	104, Jalan Legenda 4, Sungai Petani, 08000	+60383149310
 PETTO Pet Shop	47485	43297	273	80	1	6531, Kawasan Perindustrian Ringan, Sungai Petani, 08000	+60149082168
@@ -2157,7 +2157,7 @@ Sri Sitti Vinayagar Temple, Sungai Petani	31266	30257	264	80	1	Sungai Petani
 Sri Sitti Vinayagar Temple, Sungai Petani	27238	43152	264	80	1	Sungai Petani	
 Sungai Wang Auto Car Accessories Air Cond	56189	64926	150	80	1	187, Jalan Bandar Puteri Jaya 1/2, Sungai Petani, 08000	+60142764360
 Syed Original Nasi Ayam	44054	40234	152	80	1	6306, Lorong Inang 5, Sungai Petani, 08000	+601140748595
-TEN TEN Sungai Petani	41107	51464	239	80	0	No 3, 3A & 5,Ground Floor, Jalan 2, Aman Square, Sungai Petani, 08000	+60179860510
+TEN TEN Sungai Petani	41107	51464	239	0	0	No 3, 3A & 5,Ground Floor, Jalan 2, Aman Square, Sungai Petani, 08000	+60179860510
 Tadika Tahfiz Teratak Al-Hidayah	32506	39254	106	80	1	15 Lorong 8, Sungai Petani, 08000	+60135818148
 Taman Bunga Raya	24205	32712	64	80	0	6, Lorong Bunga Raya 8, Sungai Petani, 08000	
 Taman Kenari Jaya	36135	48896	27	80	1	20 Lebuh Kenari Jaya 1, Sungai Petani, 08000	+60174287947
@@ -2205,7 +2205,7 @@ Hentian Bas Sungai Petani	23768	46719	388	79	1	Sungai Petani
 Homesta D'Venice	25554	12761	17	79	1	7, Lorong BLM 2/12, Sungai Petani, 08000	+60134921115
 Homestay Keluarga Sungai Petani	42660	50624	1	79	1	Taman Meriah, Batu Dua, Sungai Petani, 08000	+60102043442
 Hong Leong Bank ATMs	21111	50549	237	79	1	No. 9A & 9B, 9A & 9B, Jalan Kampung Baru, Sungai Petani, 08000	+6044205225
-Jabatan Pembangunan Masyarakat MPSPK	15178	53708	133	79	1	Aras 4, Menara MPSPK, Jalan Patani, Sungai Petani, 08000 Sungai Petani, Kedah	+6044296666
+Jabatan Pembangunan Masyarakat MPSPK	15178	53708	133	79	0	Aras 4, Menara MPSPK, Jalan Patani, Sungai Petani, 08000 Sungai Petani, Kedah	+6044296666
 Jade Garden Sungai Petani	43622	37928	11	79	0	Taman Ria Jaya, Sungai Petani, 08000	
 KH Pack Solution - KOTAK	35879	32569	135	79	1	Plot 12, Jalan Pknk 1/2, Sungai Petani Industrial Estate, Kedah, 08000 Sungai Petani	+60125931443
 Kampung Raja,sungai Petani	32017	51373	64	79	0	Kampung Raja, Sungai Petani	
@@ -2256,8 +2256,8 @@ Taman Mewah Jaya, Sungai Petani	12857	55330	64	79	0	Sungai Pasir
 Taman Peruda Sungai Petani Kedah	33086	40087	64	79	0	Sungai Petani	
 Taman Wira Badminton Court	28456	35431	265	79	0	Taman Wira, Sungai Petani, 08000	
 Voltron Malaysia Sdn. Bhd.	9255	63239	124	79	1	A15, Jalan Fairuz 9/2, Taman Perusahaan Ringan Bakar Arang, 08000, Sungai Petani, Kedah, Sungai Pasir	+6044315519
-Western Budak Kampung	28962	62556	2	79	1	31 Jalan Aman, Sungai Petani, 08000	+60124406663
-Western Budak Kampung	24092	50016	2	79	1	31 Jalan Aman, Sungai Petani, 08000	+60124406663
+Western Budak Kampung	28962	62556	2	79	0	31 Jalan Aman, Sungai Petani, 08000	+60124406663
+Western Budak Kampung	24092	50016	2	0	0	31 Jalan Aman, Sungai Petani, 08000	+60124406663
 Xiang Ling Fang	35009	38056	184	79	1	A33, Lorong 11/1b, Sungai Petani, 08000	+601111884213
 Zill Zul Auto Service and Tyre	59727	10709	150	79	1	63, Jalan PKS (A), Sungai Petani, 08000	+60174193691
 Zurina Salon dan Spa Muslimah	52690	55261	224	79	0	184 Lorong Songket 4, Sungai Petani, 08000	+60174413984
@@ -2283,7 +2283,7 @@ Dr.Pajak SP Utara 第一當	33234	31403	361	78	1	1, Lorong 1, Sungai Petani, 080
 Easy Home Centre	21196	53897	38	78	1	23, 25, 27 & 29, Lorong 14, Sungai Pasir, 08000	+60109413550
 Eco Nature Essence Sdn Bhd	30560	51239	71	78	1	376, Jalan Kuala Ketil, Sungai Petani, 08000	+60174339799
 Esther's Bakery & Cafe	36665	51204	6	78	0	4 Jalan Kenari Merdu, Sungai Petani, 08000	+60188734972
-Eurobenz Conti Motors	40021	45975	150	78	1	2a Jalan Seruling 3, Sungai Petani, 08000	+60125825977
+Eurobenz Conti Motors	40021	45975	150	78	0	2a Jalan Seruling 3, Sungai Petani, 08000	+60125825977
 FNS Electronic & Hardware	35987	37507	250	78	1	476 lorong 11, Jalan Ria 4, Sungai Petani, 08000	+60108807318
 Family Corner	32944	30417	68	78	1	174, Jalan Lagenda 1, Sungai Petani, 08000	+60195738512
 FixBay Sungai Petani	31220	33800	53	78	1	No118, Jalan Legenda 4, Sungai Petani, 08000	+60133333486
@@ -2305,8 +2305,8 @@ MBSB Sungai Petani Branch	17925	48027	178	78	0	114A Jalan Pengkalan, Sungai Pasi
 MY Home Furnishing	31402	33342	86	78	1	110, 111, Jalan Legenda 4, Legenda Height, Sungai Petani, 08000	+6044257878
 Masjid Pengkalan Lebai Man (Masjid Sayyidina Bilal Ibnu Rabah)	26641	53024	36	78	1	80-81, 80-81, Kampung Pengkalan Lebai Man, Sungai Petani, 08000	
 Master Wash Auto Spa	15178	47034	404	78	1	148,149&150,Tingkat Bawah, Jalan Mawar 2, Sungai Petani, 08000	+60164343811
-Mdk Swiftlet Sdn Bhd - Page	34304	18768	131	78	1	1 Jalan Jati 1, Sungai Petani, 08000	+60125922396
-Mdk Swiftlet Sdn Bhd - Page	37239	21945	131	78	1	1 Jalan Jati 1, Sungai Petani, 08000	+60125922396
+Mdk Swiftlet Sdn Bhd - Page	34304	18768	131	78	0	1 Jalan Jati 1, Sungai Petani, 08000	+60125922396
+Mdk Swiftlet Sdn Bhd - Page	37239	21945	131	0	0	1 Jalan Jati 1, Sungai Petani, 08000	+60125922396
 Meja Bulat Icu Hospital Abdul Halim	43850	25497	275	78	1	Jln Lencongan Timur Bandar Amanjaya, Sungai Petani, 08000	
 Mr. Mar Barbershop	36044	37154	110	78	1	581-E, Lorong 12, Sungai Petani, 08000	+60142584546
 Nalanda Education and Outreach Centre	60074	55268	145	78	1	210, Jln BM 2/2, Sungai Petani, 08000	+60389381500
@@ -2493,7 +2493,7 @@ EUROPRO PERFORMANCE, SG PETANI	24815	42979	624	77	0	LOT 109, SUNGAI PETANI, 0800
 Ecobatt Enterprise	16702	47642	189	77	0	A3-1/34,GF, Centrepoint@SP, Sungai Petani, 08000	
 Eleeta Automobile	34599	37043	61	77	1	Lot No. 1283, Mukim Pinang Tunggal, Sungai Petani, 08000	+60164550084
 Eupe Corporation Berhad	32199	34494	26	77	0	5th Floor, Wisma Ria, Sungai Petani, 08000	+6044414888
-Eurobenz Conti Motors	42774	47940	150	77	0	2a Jalan Seruling 3, Sungai Petani, 08000	+60125825977
+Eurobenz Conti Motors	42774	47940	150	0	0	2a Jalan Seruling 3, Sungai Petani, 08000	+60125825977
 FARMASI EMZI CARE SP PLAZA	22015	43402	181	77	0	Lot 42, Ground Floor, Menara Kompleks SP Plaza, Jalan Ibrahim, Sungai Petani, 08000	+60194008423
 Fantasi Impian Wedding & Event Space	35726	23283	72	77	1	No 1, Tingkat, 2, Jln Perdana Heights 2/1, Sungai Petani, 08000	+60185712218
 Farid Garage	16065	49267	150	77	1	143, Lorong Zamrud 3/1, Sungai Pasir, 08000	+60174415917
@@ -2524,8 +2524,8 @@ Hameediyah Restaurant, Sungai Petani Branch	36500	23311	60	77	0	1, Jalan Cempaka
 Happy Home Superstore	37011	22352	86	77	0	Jalan Jati, Sungai Petani, 08000	
 Harold's Bread	31743	31754	68	77	0	S1, Lotus's Sungai Petani Utara, 08000	+6044557826
 Hasani Books Amanjaya	36942	23064	880	77	0	Amanjaya, Sungai Petani, 08000	
-Hello Pizza Hq	35771	24112	47	77	1	88 Jalan Bakar Arang, Sungai Petani, 08000	+60175169592
-Hello Pizza Hq	48013	33040	47	77	1	88 Jalan Bakar Arang, Sungai Petani, 08000	+60175169592
+Hello Pizza Hq	35771	24112	47	77	0	88 Jalan Bakar Arang, Sungai Petani, 08000	+60175169592
+Hello Pizza Hq	48013	33040	47	0	0	88 Jalan Bakar Arang, Sungai Petani, 08000	+60175169592
 Heng Hun Yeow	20053	44617	355	77	0	37 Lrg 20 Taman Petani Jaya, Sungai Petani, 08000	+6044244124
 Hicom Petro-Pipes Sdn Bhd	52764	39319	135	77	0	Lot 250, Jalan PKNK 3, Kawasan Perindustrian Sungai Petani, Fasa 2, 08000	+6044417255
 Hijrah ifix Sungai Petani - Phone Repair Specialist	3407	55906	53	77	0	No.7 Tingkat Bawah, Jalan Nilam Sari, SUNGAI PETANI, 08000	+60144001102
@@ -2539,7 +2539,7 @@ Intan Corner Medan Selera Ikan Bakar	51336	57357	16	77	0	Jalan Kuala Ketil, Sung
 Istana Derbar Raja	28518	26892	16	77	0	302, Jalan Desa Aman, Taman Desa Aman, Sungai Petani, 08000	
 Izz Char Koey Teow	39992	38278	139	77	0	Taman Ria Jaya, Sungai Petani, 08000	
 J&T Hub Bakar Arang	13738	61576	244	77	0	Jalan Miel 4, Sungai Petani, 08000	
-Jabatan Pembangunan Masyarakat MPSPK	20576	44440	133	77	1	Aras 4, Menara MPSPK, Jalan Patani, Sungai Petani, 08000 Sungai Petani, Kedah	+6044296666
+Jabatan Pembangunan Masyarakat MPSPK	20576	44440	133	0	0	Aras 4, Menara MPSPK, Jalan Patani, Sungai Petani, 08000 Sungai Petani, Kedah	+6044296666
 Jai Vapors Pekan Baru	17766	46607	286	77	1	14, Jalan Mawar, Sungai Petani, 08000	+60195952323
 Jalan Jalan Japan Apparel	31630	32469	239	77	0	Village Mall, Sungai Petani, 08000	
 Jane Ladies Fitness Centre	32557	46098	49	77	1	20 Jalan Sekerat, Sungai Petani, 08000	+60164002173
@@ -2601,7 +2601,7 @@ Mai Homestay	32876	41243	1	77	1	607, Jalan Peruda 1, Sungai Petani, 08000	+60125
 Mai Mengopi & Pau Goreng Station	1086	62962	32	77	0	LOT 3285, SUNGAI PETANI, 08000	+601121402276
 Major Interest Sdn Bhd	42223	12585	26	77	1	D39, Jalan 2B-1, Sungai Petani, 08000	+6044420905
 Manulife Asset Management - Sg Petani	35868	23950	373	77	0	17 Jalan Perdana Heights 2/2, Sungai Petani, 08000	
-Maple Concept Furniture	27761	26952	86	77	0	NO.6 JALAN PUTERI 2 , TAMAN DESA PUTERI, Sungai Petani, 08000	
+Maple Concept Furniture	27761	26952	86	0	0	NO.6 JALAN PUTERI 2 , TAMAN DESA PUTERI, Sungai Petani, 08000	
 Masjid Madad	3971	42092	36	77	0	Kampung Telok, Sungai Petani, 08000	
 Mastan Villa's Restaurants	32455	60529	2	77	1	15B TKT BAWAH, JAYA TAMAN ANGSANA JAYA, Jln Angsana, Sungai Petani, 08000	+60109315847
 Master Ang Chiropractic Center	32528	59959	550	77	1	35B Jalan Angsana Jaya 1, Sungai Petani, 08000	+6044467731
@@ -2854,7 +2854,7 @@ taman ria indah	36514	37635	438	77	1	Lorong Ria Indah 12, Sungai Petani, 08000
 淞金点心茶楼	12134	50278	329	77	0	397 A-7 Lorong Intan D2, Sungai Petani, 08000	
 漢勝 Hang Seng Kedai Barang-barang	26624	48544	32	77	0	615, Jln Pergam, Kampung Sungai Tongka, Sungai Petani, 08000	
 真善美の小厨	40903	51762	121	77	0	28GF AMAN SQUARE, SUNGAI PETANI, 08000	
-羅東 Luodong	29536	50214	551	77	0	179B Jalan Bakar Sampah, Sungai Petani, 08000	
+羅東 Luodong	29536	50214	551	0	0	179B Jalan Bakar Sampah, Sungai Petani, 08000	
 老友 Lou Yu Kopitiam	19382	47575	44	77	0	151 Jalan Masjid 1, Sungai Petani, 08000	
 联胜贸易 Lean Xeng Enterprise	7247	47235	192	77	0	Taman Sinar Intan, 08000 Sungai Petani, Kedah	
 金龙海鲜粥 Uncle Poh	11059	49578	11	77	0	365, Lorong D, 3, Taman Intan, Kampung Telok, Sungai Petani, 08000	
@@ -2919,9 +2919,9 @@ Primer Cherang Clinic Sungai Petani	31334	30683	188	76	1	22g Jalan Lagenda 12, S
 Pusat Servis Kenderaan ASIA SP	48731	43335	150	76	0	6466-D, Jalan Bunga Rampai, Bangunan Industri Ringan, Kawasan Perusahaan Taman Ria Jaya, Sungai Petani, 08000	
 Pusat Tuisyen Impak Maksima	25901	15262	287	76	1	8, Lorong BLM 1/7, Sungai Petani, 08000	+60104654604
 QM Spa Health & Beauty Treatment	52781	5446	224	76	1	1 Jalan Mawar 2/3, Sungai Petani, 08000	+601112970466
-Rakuden 樂殿	13630	47557	6	76	0	Lot 253,Ground Floor,Jalan Mawar 3/3,Taman Pekan Baru, Sungai Petani, 08000	+60199997139
+Rakuden 樂殿	13630	47557	6	0	0	Lot 253,Ground Floor,Jalan Mawar 3/3,Taman Pekan Baru, Sungai Petani, 08000	+60199997139
 Ran Rao Thai Restaurant - ร้านเรา	24513	47715	2	76	1	521 Jalan Kuala Ketil, Sungai Petani, 08000	+60135521729
-Restoran Tea Garden 茶园饮食中心	32961	49918	44	76	1	27 Lorong 8, Sungai Pasir, 08000	+60174176162
+Restoran Tea Garden 茶园饮食中心	32961	49918	44	0	0	27 Lorong 8, Sungai Pasir, 08000	+60174176162
 Roti Canai Brada	28136	39158	121	76	0	130 Lorong 6, Sungai Petani, 08000	
 S.P. Car Wash	13545	60138	404	76	1	Lot 298/94, Jalan Bakar Arang, Sungai Pasir, 08000	+60194582166
 SMZ Umrah and Haji Essentials	30930	34735	239	76	1	61, JALAN LAGENDA HEIGHTS 3 GROUND FLOOR & FIRST FLOOR, Sungai Petani, 08000	+60133650424
@@ -2991,7 +2991,7 @@ Kedai Emas Nur Taqwa	22414	46008	228	75	1	19, Jalan Ibrahim, Sungai Petani, 0800
 Kedai fotostat & Alat tulis Laguna Merbok	63129	43954	463	75	0	131 Jalan Anggerik 5/15, Sungai Petani, 08000	+60189849373
 Kelinik Gopi	45647	1022	188	75	0	81, Jalan Permai 1, Sungai Petani, 08000	
 Kk Ezy Enterprise	27368	29792	289	75	0	39 Jalan Desa Jaya 8, Sungai Petani, 08000	+60125604810
-Kk Ezy Enterprise	21583	46868	289	75	0	39 Jalan Desa Jaya 8, Sungai Petani, 08000	+60125604810
+Kk Ezy Enterprise	21583	46868	289	0	0	39 Jalan Desa Jaya 8, Sungai Petani, 08000	+60125604810
 Kompleks Darul Quran dan Tarbiyyah Al-Irfan	9221	22422	52	75	1	lot 1326, Sungai Petani, 08000	+60194145967
 Lagenda heights sungai petani	32182	29213	80	75	1	5 Jalan Lagenda 12, Sungai Petani, 08000	+6044258972
 Mabrown	20616	47419	152	75	0	Jalan Dewa, Sungai Petani, 08000	
@@ -3009,8 +3009,8 @@ Padang Hoki Astroturf	20206	45292	726	75	0	Unnamed Road, Sungai Petani, 08000
 Plascycle Resources	39031	13553	632	75	1	A108 & A109, Jalan 2A-2, Kawasan Perusahaan MIEL Sungai Lalang, Sungai Petani, 08000	+6044428929
 Pusat Hemodialisis Al Husna	32745	39643	381	75	1	No. 4, 5 & 6, Lorong 8, Jalan Peruda 1, Sungai Petani, 08000	+6044249090
 Pusat Tuisyen Fokus Kejayaan	29235	62753	554	75	1	No 68,69 Tingkat Atas Taman Seri Wang, 08000 Sungai Petani, Kedah	+60164020106
-Q' Mart & Little Cafe	32420	39554	28	75	1	8 Jalan Peruda 1, Sungai Petani, 08000	+60175141570
-Q' Mart & Little Cafe	34383	35915	28	75	0	8 Jalan Peruda 1, Sungai Petani, 08000	+60175141570
+Q' Mart & Little Cafe	32420	39554	28	75	0	8 Jalan Peruda 1, Sungai Petani, 08000	+60175141570
+Q' Mart & Little Cafe	34383	35915	28	0	0	8 Jalan Peruda 1, Sungai Petani, 08000	+60175141570
 Red Camel Academy Cinta Sayang	52707	27827	287	75	1	57, Jalan 3A, Sungai Petani, 08000	+60123007015
 S and S Leisure Cafe	42387	36522	5	75	0	7, Jln Tuanku Haminah 1, Sungai Petani, 08000	
 Sang Yean Vegetarian Restaurant	26982	49387	184	75	1	312, Jalan Kuala Ketil, Sungai Petani, 08000	+60134129932
@@ -3046,7 +3046,7 @@ Adam Sup Campur Power	58368	1023	16	74	1	4, Jalan Melor 1/1, Sungai Petani, 0800
 Aksi Aktif Auto Services	58026	49019	150	74	1	Lot 716 & 717, Jalan Batik 3/2, Taman Batik, Sungai Petani, 08000	+6044410888
 ArieWarna Enterprise	8840	56707	61	74	1	335, Lebuh Arked, Sungai Pasir, 08000	+601121683122
 Babylon Homestay	45146	34832	1	74	1	74, Jln Persiaran Cinta Sayang, Sungai Petani, 08000	+60182111450
-Bandar Laguna Merbok	29388	15710	64	74	0	28a Lorong BLM 1/11, Sungai Petani, 08000	+60134806887
+Bandar Laguna Merbok	29388	15710	64	0	0	28a Lorong BLM 1/11, Sungai Petani, 08000	+60134806887
 Beneras Sdn. Bhd.	52912	32629	124	74	0	Perusahaan Ringan, No. 34, Jalan Pknk 1/12, Sungai Petani, 08000	+60193899445
 Care Plus Baby & Sundries Products	32660	29582	386	74	1	214, Jalan Legenda 8, Legenda Heights, Sungai Petani, 08000	+6044727628
 Chien Nai Granite Sdn Bhd	34229	61638	419	74	0	Lot 6282, Kampung Bukit, Pengkalan Lebai Man, Sungai Petani, 08000	
@@ -3152,8 +3152,8 @@ Laser Compo	53742	38553	522	73	1	Laser Compo Sdn. Bhd., No-09, Jalan 1/2, Kaw. P
 Lembaga Hasil Dalam Negeri Cawangan Sungai Petani	46063	26226	133	73	0	menara hasil, jalan lencongan timur bandar aman jaya, Sungai Petani	
 Lotus Fancy Enterprise	27784	43391	239	73	1	B9, Jalan Sekerat, Sungai Petani, 08000	+601162404500
 MU99 Bistro & Pub	14227	46733	5	73	0	168 Jalan Mawar 2, Sungai Petani, 08000	
-MU99 Bistro & Pub	16668	48156	5	73	0	168 Jalan Mawar 2, Sungai Petani, 08000	
-Mahan CMS Caterers	55040	58886	291	73	1	3a Jalan Cindai Jaya 1, Sungai Petani, 08000	+60164996910
+MU99 Bistro & Pub	16668	48156	5	0	0	168 Jalan Mawar 2, Sungai Petani, 08000	
+Mahan CMS Caterers	55040	58886	291	73	0	3a Jalan Cindai Jaya 1, Sungai Petani, 08000	+60164996910
 Mav Auto Stock	26430	45015	61	73	0	35 Jalan Sekerat, Sungai Petani, 08000	+60164392448
 Maybank	33478	29845	178	73	1	ESSO Aman Jaya, PT 22384,Jalan Sungai Lalang,Bandar Aman Jaya, Sungai Lalang, Sungai Petani, 08100	+601300886688
 Mr. Don's Cafe	4943	32085	2	73	0	Lot 11589, Jalan Sungai Jagong 2, Sungai Petani, 08000	+60124944007
@@ -3218,7 +3218,7 @@ DTJ Organic Store - Scenature	41739	35199	101	72	1	101 Jalan Persiaran Cinta Say
 De Vone Hair Studio	20747	33559	111	72	1	58, Taman Cemara 1, Sungai Petani, 08000	+60194300826
 Delima Kempas Workshop	56297	50698	383	72	0	NO 15 B GERAI MPSPK TAMAN BANDAR BARU SG. LALANG, Sungai Petani, 08100	
 Didesa	35726	42026	44	72	1	9 Lorong 9, Sungai Petani, 08000	+60135556568
-Dikoli Holdings Sdn Bhd	41494	42407	419	72	1	Lot 175, Jalan PKNK 3/5, Kawasan Perusahaan Sungai Petani, 08000	+6044416348
+Dikoli Holdings Sdn Bhd	41494	42407	419	0	0	Lot 175, Jalan PKNK 3/5, Kawasan Perusahaan Sungai Petani, 08000	+6044416348
 Diy Accessories Amanjaya Mall	37620	22043	53	72	0	S6A, 2ND FLOOR, AMANJAYA MALL, JALAN JATI, Sungai Petani, 08000	+6044445236
 Ezlink Hardware Trading	29940	34282	71	72	1	Ground Floor, 29, Jalan Legenda 2, Sungai Petani, 08000	+60192176828
 Famax Technology Malaysia Sdn. Bhd.	39327	11595	45	72	1	A135, Jalan 2B, Kawasan Perusahaan MIEL, Fasa 3, Sungai Lalang, Sungai Petani, 08000	+6044415998
@@ -3248,14 +3248,14 @@ Kim Chui Seafood Restaurant	17959	59912	11	72	1	A1, Taman Sejahtera, Sungai Pasi
 Klinik Pergigian Dentiste' Sg Petani 4	43116	3805	576	72	0	NO. B5, GROUND FLOOR, JALAN BAKAR ARANG, Sungai Petani, 08000	+6044247999
 Koh Lipe 丽贝岛	22141	54923	59	72	1	31 Lorong 20, Sungai Pasir, 08000	+60143245027
 La Prima Puteri Homestay - Poolside	55637	64131	70	72	0	Jalan Prima 14, Sungai Petani	+60124391956
-Laser Industries Sdn Bhd	43884	25490	419	72	1	Lot 118, Sungai Petani industrial estate, 08000	+6044411426
+Laser Industries Sdn Bhd	43884	25490	419	72	0	Lot 118, Sungai Petani industrial estate, 08000	+6044411426
 Lollipop Ropitiam N City	12270	64079	68	72	1	64, Jalan NCity 1/6, Sungai Pasir, 08000	+60194433451
 MM Aquarium Center	40715	38004	390	72	1	92, Lorong Gamelan 3/1, Sungai Petani, 08000	+60194238527
 MY Art Studio	21634	55107	535	72	1	53, Lorong 20, Sungai Pasir, 08000	+60108465277
 MZO HomeConcept	34030	59753	6	0	0	15 Jalan Angsana 1, Keladi, 09000	+60164170622
 Maahad Tahfiz Intan Rasmi	369	32626	50	72	1	11559 Kg Teluk Jalan Sungai Jagung, Sungai Petani, 08000	+60105643032
 Maahad Tahfiz Pusat As-Solihin - MATAS	60159	13440	90	72	0	Batu 4 Jalan Surau Suluk Kg Panchang Bedena, Sungai Petani, 45300	+60332243825
-Mahan CMS Caterers	41318	55869	291	72	1	3a Jalan Cindai Jaya 1, Sungai Petani, 08000	+60164996910
+Mahan CMS Caterers	41318	55869	291	0	0	3a Jalan Cindai Jaya 1, Sungai Petani, 08000	+60164996910
 Master Printing Studio	55967	65216	222	72	1	Master Printing Studio , Lorong Ayam Didik , Taman Ria Jaya Industrial Park, Sungai Petani, 08000	+601155059363
 Maxis	21913	49954	156	72	1	No. 23, Jalan Kampung Baru, 08000, Sungai Petani, Kedah	+60124898999
 Maz Fix Solution	45676	54069	156	72	1	29, Batu 2, Jalan Kuala Ketil, Sungai Petani, 08000	+60195444580
@@ -3283,7 +3283,7 @@ S.Ling Beauty Studio	31015	64810	224	72	1	154 Lorong Angsana 5, Sungai Pasir, 08
 SFP Consultancy	32108	29848	270	72	1	C246, Tingkat, Satu, Jalan Lagenda 9, Sungai Petani, 08000	+60194444231
 SK Magic Kedah	31613	32599	12	72	1	Village Mall, Jalan Legenda 1, Legenda Heights, 08000 Sungai Petani	+60137664778
 SPS Smart Travel & Tours	21105	46586	89	72	0	30, Jalan Pengkalan, Sungai Petani, 08000	+6044214936
-STM Sungai Petani	21623	47211	498	72	1	No.312-D, Jalan Kampung Baru, Sungai Petani, 08000	
+STM Sungai Petani	21623	47211	498	72	0	No.312-D, Jalan Kampung Baru, Sungai Petani, 08000	
 Sekolah Kebangsaan Sungai Lalang	41101	887	50	72	0	Jalan Sekolah, Sungai Lalang, Sungai Petani, 08000	
 Serata RATA Bundle HQ 2.0	21879	44899	45	72	0	Lot G1 Ground Floor SP Plaza, Sungai Petani, 08000	+60134922404
 Shukran Kurma HQ	25771	14514	6	72	0	36 Lorong BLM 2/4, Sungai Petani, 08000	+60138490755
@@ -3379,7 +3379,7 @@ S Plus Tuition Centre	15228	47005	433	71	1	148A, Jalan Mawar 2, Sungai Petani, 0
 SK Ibrahim	23625	38340	40	71	1	Sungai Petani	+6044212330
 SK Studio Legenda Heights	32403	29558	46	71	1	234, Jalan Lagenda 9, Sungai Petani, 08000	+60178172148
 SP Windscreen Specialist	42393	36510	392	71	1	7, Jln Tuanku Haminah 1, Sungai Petani, 08000	+601111221316
-STM Sungai Petani	18113	52084	498	71	1	No.312-D, Jalan Kampung Baru, Sungai Petani, 08000	
+STM Sungai Petani	18113	52084	498	0	0	No.312-D, Jalan Kampung Baru, Sungai Petani, 08000	
 Sekolah Menengah Kebangsaan Khir Johari Sg Petani	22431	50090	50	71	1	Sungai Petani	
 Sewa Costume Murah Bundle Sp	59847	4086	633	71	1	392,Jalan Kenanga 7/5, Persiaran Amanjaya 5, Sungai Petani, 08000	+60137678002
 Sky Sonic Car Body Kit	52827	58680	87	71	1	25, Jalan Cindai Jaya 1, Sungai Petani, 08000	+60165919951
@@ -3435,7 +3435,7 @@ H&H Automotive Works	53196	27826	150	70	1	A47, Jalan 3A, Sungai Petani, 08000	+6
 Honda Tony	17465	46921	61	70	0	JM Motor Venture Sdn Bhd, 2632&2633 Jalan Song Ban Kheng, Bukit Mertajam, 14000	+60164248979
 Hong Sheng Fruit Supply 丰盛生菓批发与零售	25258	47821	360	70	1	126 Jalan Sekerat, Sungai Petani, 08000	+60122070553
 IPG Kampus Sultan Abdul Halim	47826	56247	56	70	1	Jalan Kuala Ketil, Sungai Petani, 08000	+6044218622
-IW Premium Frozen Seafood	57656	56295	95	70	0	1 Jalan Batik 1, Sungai Petani, 08000	+60135339518
+IW Premium Frozen Seafood	57656	56295	95	0	0	1 Jalan Batik 1, Sungai Petani, 08000	+60135339518
 JM Dessert House	27181	48192	2	70	1	84C, Jln Pergam, Sungai Petani, 08000	+60164580722
 JWM Darts Shop	28211	49858	109	70	1	1 Jalan Pergam, Sungai Petani, 08000	+60195714779
 Jessica Cosmetology Academy	53811	28063	363	70	0	1 Cinta Sayang Resort Home 8, Sungai Petani, 08000	
@@ -3454,7 +3454,7 @@ Mahabbah Archery Club	64114	3411	606	70	0	469, Jln kenanga 7/14, Sungai Petani, 
 Mahabbah Learning Centre	32108	45720	287	70	1	No 1, Sungai Petani, 08000	+601117914396
 Masjid Bandar Puteri Sungai Petani	15041	44719	36	70	1	Sungai Petani	
 Masjid Taman Ria Jaya..	40977	38319	36	70	1	Sungai Petani	
-Mitek Steel(M)SDN BHD	54584	49393	71	70	0	40 Jalan Sutera Idaman 6/4, Sungai Petani, 08000	+60128318123
+Mitek Steel(M)SDN BHD	54584	49393	71	0	0	40 Jalan Sutera Idaman 6/4, Sungai Petani, 08000	+60128318123
 MudahnyaKurus	26055	14588	109	70	1	48 Lorong BLM 2/2, Sungai Petani, 08000	+60193895896
 Nasi Ayam De Sempoi	51364	57874	2	70	0	4, Jalan Cindai Jaya 1, Sungai Petani, 08000	
 Old Studio Hair Saloon & Beauty	21748	50376	224	70	1	11 Jalan Kampung Baru, Sungai Petani, 08000	+60125850429
@@ -3498,7 +3498,7 @@ YHJ Trading	56479	65230	91	70	1	65, Jalan BPJ 1/1, Sungai Petani, 08000	+6012538
 庭园laksa	17316	57025	399	70	1	22A, TAMAN Perpaduan Bakar Arang 08000 sungai petani kedah.	+60164201188
 德系车 Kedah	13789	60688	6	70	0	Lot 51, 16C-9, Jalan Miel 4/5, Kawasan Perusahaan Bakar Arang, Sungai Pasir, 08000	+60174614022
 45 Fourty Five Best Enterprise	22744	54434	252	69	0	41, Lrg 15, Sungai Petani, 08000	+60125560659
-AAJ Agensi Arena Jaya913	31282	34805	279	69	0	1 Jalan Lagenda 2, Sungai Petani, 08000	+60168739133
+AAJ Agensi Arena Jaya913	31282	34805	279	0	0	1 Jalan Lagenda 2, Sungai Petani, 08000	+60168739133
 Athalia Jaya Sdn Bhd	41409	40314	262	69	0	No 72, Tingkat Bawah, Lorong Gamelan 3/1, Taman Ria Jaya, Sungai Petani, 08000	+60195712147
 Ayam Gepuk Pak Raden SP	41751	36445	45	69	0	113 Jalan Tuanku Haminah 2, Sungai Petani, 08000	+60143941669
 Azalia Sweet Cakes House	7577	20940	124	69	0	lot 61457, Sungai Petani, 08000	+60194745834
@@ -3585,8 +3585,8 @@ PRAY DKM	336	24519	30	68	0	Lot 1717, Kampung Che Bema, Sungai Layar Ujung, Sunga
 Pak Tongko Warisan	8351	59151	138	68	0	156, lebuh arkid, Sungai Pasir, 08000	+601137290042
 Perniagaan Nik Adib Sdn Bhd	30520	34565	896	68	0	Lot 55 & 54, Jalan Lagenda 3, Sungai Petani, 08000	+6044207241
 Proton e.Mas Sungai Petani - Mercu Usaha	4960	63908	61	68	0	Off, 1, Jalan Batu Lintang, Lot 3268, Jln Lencongan Barat, Sungai Pasir, 08000	+60125859707
-Robotland SP South	33262	29677	603	68	0	B1, 2nd Floor, Jalan Bakar Arang, Sungai Petani, 08000	+60125119843
-Robotland SP South	36163	40919	603	68	0	B1, 2nd Floor, Jalan Bakar Arang, Sungai Petani, 08000	+60125119843
+Robotland SP South	33262	29677	603	0	0	B1, 2nd Floor, Jalan Bakar Arang, Sungai Petani, 08000	+60125119843
+Robotland SP South	36163	40919	603	0	0	B1, 2nd Floor, Jalan Bakar Arang, Sungai Petani, 08000	+60125119843
 Roti Canai Tepi Petronas Bandar Mutiara	60217	54424	44	68	0	Warung Tepi Jalan, Sebelah Petronas Bdr Mutiara, Sungai Petani, 08000	
 Sekolah Integriti Sungai Petani	22414	44810	50	68	0	Sungai Petani, 08000	
 Sekolah Kebangsaan Pauh Jaya	31619	37360	50	68	0	Sg petani, Sungai Petani, 08000	
@@ -3619,7 +3619,7 @@ Iman Premier Sdn Bhd	35788	24418	239	67	0	No 35, Jalan Perdana Heights 2/2, Sung
 JI CHUAN TAYAR and BATERI	46046	2277	104	67	0	45, Jalan Permai 1 Taman Desa Permai Sungai Lalang, Sungai Petani, 08000	+6044580676
 Keruing Restoran & Katering	35652	19594	2	67	0	18 Jalan Jati 1, Sungai Petani, 08000	+60132772427
 Kopi Goyang Sungai Petani	42695	46576	28	67	0	Masjid Batu 2 Kuala Ketil, Sungai Petani, 08000	+601165156224
-Kopi Goyang Sungai Petani	53549	27801	28	67	0	Masjid Batu 2 Kuala Ketil, Sungai Petani, 08000	+601165156224
+Kopi Goyang Sungai Petani	53549	27801	28	0	0	Masjid Batu 2 Kuala Ketil, Sungai Petani, 08000	+601165156224
 La Quince Boutique	35032	23306	239	67	0	25, Jln Perdana Heights 2/1, Sungai Petani, 08000	+60125904199
 Lao Sun Zhu Chang Fen	16855	49123	147	67	0	12, Jalan Zamrud 2, Sungai Petani, 08000	+60163289286
 Lazor Beauty Hair Salon	26760	16038	224	67	0	36, Lorong BLM 1/6, Sungai Petani, 08000	+60125611570
@@ -3728,7 +3728,7 @@ nasi ganja RIO	56996	393	74	66	0	Jalan Melor 1/6, Sungai Petani, 08000	+60176936
 深度旅游找良谊 MLS In-Depth	22078	54971	8	66	0	31 Lorong 20, Sungai Pasir, 08000	+60105895332
 百福叻沙(分行)bakar Arang	20843	50667	2	66	0	4 Jalan Kampung Baru, Sungai Pasir, 08000	+601143668687
 A Scholar Tuition Centre (Sungai Petani Branch)	26282	47801	287	65	0	85, Jalan 1A, Sungai Petani, 08000	+60173393099
-ASES Komputer	50722	56059	259	65	0	35 Jalan 1, Sungai Petani, 08000	+60197666799
+ASES Komputer	50722	56059	259	0	0	35 Jalan 1, Sungai Petani, 08000	+60197666799
 Adose Pharmacy	18597	47475	181	65	0	94, Ground Floor, Jalan Pengkalan, Sungai Petani, 08000	+60189780785
 Alharamain Travel &Tours Sdn Bhd,Cawangan Sg Petani,Kedah	32824	29099	8	65	0	276, Tingkat, 1, Jalan Legenda 11, Sungai Petani, 08000	+60105954842
 Anchor builders	26277	16468	187	65	0	30, Lorong BLM 1/4, Sungai Petani, 08000	+6044410463
@@ -3741,7 +3741,7 @@ D'Dapur Cafe	31345	34366	2	65	0	79, Jalan Legenda 1, Sungai Petani, 08000	+60192
 Elegant Advertising Design	33354	30680	420	65	0	16, Lorong 1, Sungai Petani, 08000	+60163011614
 Eunice Yoga Bellydance Studio	41318	51894	443	65	0	16,Tingkat 1,Jalan 3,Aman Square, Sungai Petani, 08000	+60174992918
 Fong Healthy Sweet Home	25503	14432	242	65	0	22b Lorong BLM 2/4, Sungai Petani, 08000	+60164380866
-Fong Healthy Sweet Home	26123	17085	242	65	0	22b Lorong BLM 2/4, Sungai Petani, 08000	+60164380866
+Fong Healthy Sweet Home	26123	17085	242	0	0	22b Lorong BLM 2/4, Sungai Petani, 08000	+60164380866
 Futoro Pet City	40721	41923	273	65	0	No 134, tingkat bawah jalan inai , taman ria jaya, Sungai Petani	+60134698376
 Gemini Hair Salon	21333	59749	224	65	0	91, Jalan Tujuh, Sungai Pasir, 08000	+60135017821
 HB Clay Resources Sdn Bhd	38240	13757	227	65	0	PT 638, Kawasan Perindustrian, Bukit Selambau, Sungai Petani, 08010	+60133668808
@@ -3753,9 +3753,9 @@ Honda Lee Motors	37609	14741	61	65	0	Lot PT 60458, Sungai Petani, 08000	+6012516
 Impiana Homestay Bandar Laguna Merbok	28620	14541	70	65	0	3, Lorong BLM 3/7, Sungai Petani, 08000	+60194782710
 J&T Express Tuanku Haminah	39878	37332	45	65	0	63A, Jln Tuanku Haminah 1, Sungai Petani, 08000	+601300809000
 Karaoke Pc Blue	21771	50386	249	65	0	3 Jalan Seri Bayu 2/1, Sungai Petani, 08000	+6044319263
-Karaoke Pc Blue	22118	47611	249	65	0	3 Jalan Seri Bayu 2/1, Sungai Petani, 08000	+6044319263
+Karaoke Pc Blue	22118	47611	249	0	0	3 Jalan Seri Bayu 2/1, Sungai Petani, 08000	+6044319263
 Kedai Carpet Ali Buneri	31431	29798	431	65	0	134 Jalan Legenda 15, Sungai Petani, 08000	+60195383786
-Kedai Carpet Ali Buneri	31351	33400	431	65	0	134 Jalan Legenda 15, Sungai Petani, 08000	+60195383786
+Kedai Carpet Ali Buneri	31351	33400	431	0	0	134 Jalan Legenda 15, Sungai Petani, 08000	+60195383786
 Kedai Jahit D'Maya EZ	56087	65129	6	65	0	183, Jalan Bandar Puteri Jaya 1/2, Sungai Petani, 08000	+60194005892
 Kelas Al-Quran Bandar Seri Astana, Sungai Petani	53777	58759	51	65	0	Jalan Astana 7 Bandar Seri Astana, Pinang Tunggal, 08000	+60174628072
 Kompleks Darul Quran & Pusat Tarbiyyah Al-Irfan	11656	25311	287	65	0	lot 1326, Kampung Sungai Layar Hujung, Sungai Petani, 08000	+60194145967
@@ -3802,7 +3802,7 @@ Cristal Paint Centre	35151	41242	274	64	0	56, Lorong Zamrud 2/1 Taman Pekan Baru
 Crystal Car Wash Laguna Merbok	30514	9657	404	64	0	8 Lorong BLM 4/1, Sungai Petani, 08000	+60175469820
 Darussyifa' Sungai Petani	26305	14828	188	64	0	88 Jalan Bakar Arang, Sungai Petani, 08000	+60194718901
 Derma Master	31152	33866	23	64	0	121 Jalan Lagenda 14, Sungai Petani, 08000	+6044222277
-Derma Master	30680	30804	23	64	0	121 Jalan Lagenda 14, Sungai Petani, 08000	+6044222277
+Derma Master	30680	30804	23	0	0	121 Jalan Lagenda 14, Sungai Petani, 08000	+6044222277
 Diamond snooker CAFE	27398	13168	28	64	0	32A , LORONG BLM 1/4 , BANDAR LAGUNA MERBOK, Sungai Petani, 08000	+601112340674
 ESPEE Gerbang Kursus Kahwin	27392	13928	302	64	0	1a Lorong BLM 1/6, Sungai Petani, 08000	+60194002284
 Econo Jaya	44134	43992	13	64	0	12-13, Jalan Kuda Kepang 1/1, Sungai Petani, 08000	+6044413278
@@ -3826,7 +3826,7 @@ My Home Garden Cafe and Delivery	19575	50848	28	64	0	2 Lorong 25, Sungai Pasir, 
 Nakota Mart	48839	43353	360	64	0	No. 6525, Kawasan Perindustrian Ringan, Sungai Petani, 08000	+601110547218
 Nam Eong Kongsi Sdn. Bhd	24853	48207	262	64	1	535, Jalan Kuala Ketil, Sungai Petani, 08000	+6044212226
 Nasi Lemak 85	37899	27766	16	64	0	Lorong 85 Taman Ria, Sungai Petani	+60178110163
-Nation Pet	24997	12880	273	64	0	18 Persiaran BLM 1, Sungai Petani, 08000	+60175003475
+Nation Pet	24997	12880	273	0	0	18 Persiaran BLM 1, Sungai Petani, 08000	+60175003475
 New Lian Bing Food Court	48781	43884	147	64	0	6477A, Jalan Ayam Didik 2, Sungai Petani, 08000	+60149000080
 Newcastle Sdn Bhd	20440	50395	45	64	0	No 2, Jalan Kampung Baru, Sungai Petani, 08000	+6044213934
 Nique Interior Design	35703	22909	187	64	0	No 2, 2nd floor, Jalan Perdana Heights 1, 1, Persiaran Perdana Heights, Sungai Petani, 08000	+60104642707
@@ -3842,7 +3842,7 @@ Ropia Cafe by Al Rizq	50579	55898	2	64	0	29A, 1, Jalan Songket Indah 1, Sungai P
 Ryu Chin Auto	34412	30394	150	64	0	118, Lorong 3, Sungai Petani, 08000	+6044421939
 SK Laguna Merbok	26937	12755	50	64	0	Sungai Petani, 08000	
 SLS Spa & Beauty	22408	45947	23	64	0	17b Jalan Ibrahim, Sungai Petani, 08000	+60125763446
-SLS Spa & Beauty	38986	17315	23	64	0	17b Jalan Ibrahim, Sungai Petani, 08000	+60125763446
+SLS Spa & Beauty	38986	17315	23	0	0	17b Jalan Ibrahim, Sungai Petani, 08000	+60125763446
 SP Barber	2110	65367	110	64	0	No 3a jln masjid, Sungai Pasir, 08000	+60104437470
 Sekolah Latihan Kontinjen Kuala Muda	23489	41619	56	64	0	Kuala Muda, Sungai Petani	
 Shan Haur Enterprise	32636	30306	87	64	0	197, Jalan Legenda 7, Sungai Petani, 08000	+60164019766
@@ -3910,7 +3910,7 @@ Neo Salon	22283	54209	111	63	0	28, Lorong 17, Sungai Petani, 08000	+60165534937
 Ooi's Tae Kwon Do	22704	54666	317	63	0	9B, Lorong 20, Sungai Pasir, 08000	+60127238046
 PPKI SK Bukit Kiara, Sungai Petani	10256	23288	40	63	0	Sekolah Kebangsaan Bukit Kiara, Sungai Petani	
 Pengedar Produk Organik : Roslan Sidek	63220	5963	6	63	0	43 Jalan Kenanga 7/9, Sungai Petani, 08000	+60199647755
-Pengusaha Akrab Jaya	9761	1322	86	63	0	30 Jalan Seruling, Sungai Petani, 08000	+60134666583
+Pengusaha Akrab Jaya	9761	1322	86	0	0	30 Jalan Seruling, Sungai Petani, 08000	+60134666583
 Perabot Yeap	56741	64684	86	63	0	50,51,52,53, Jalan Bandar Puteri Jaya 1/1, Sungai Petani, 08000	+6044243581
 Percetakan Makmor	16338	50403	222	63	0	24-B, C-D, Jalan Zamrud 2/3, Sungai Pasir, 08000	+6044213406
 Platinum Phase	54414	39183	124	63	0	PLOT 155, Jalan PKNK Utama, Sungai Petani, 08000	+6044428018
@@ -3990,7 +3990,7 @@ Pos Mini Central Square	21896	49791	82	62	0	Central Kedah Sports Equipment Centr
 Purabelle Beauty and Nail Parlour	21827	55322	224	62	0	52, Lorong 24, Sungai Petani, 08000	+6044318936
 Pusat Tuisyen Generasi Genius	33217	31105	287	62	0	No 9, Tingkat, 1, Lorong 1, Sungai Petani, 08000	+60164065009
 Restoren Maulana Resipi	25281	16356	2	62	0	41, Lorong BLM 1/1, Sungai Petani, 08000	+6044411122
-SP COOL Supreme Protection	22408	47933	274	62	0	No 1 Tingkat bawah Wisma bandaran jalan ibrahim, Sungai Petani, 08000	+60174442528
+SP COOL Supreme Protection	22408	47933	274	0	0	No 1 Tingkat bawah Wisma bandaran jalan ibrahim, Sungai Petani, 08000	+60174442528
 SP Park Auto	61195	48508	61	62	0	Jln Kuala Ketil, Kg. Raja, Sungai Petani, 08000	+60124747329
 SP Sentoan Jaya Group - AIA	27192	44945	270	62	0	128-A, Second Floor, Jalan Sekerat, Sungai Petani, 08000	+60123165779
 Sabah Motel	22562	54075	83	62	0	29, Lorong 13, Sungai Pasir, 08000	+60103974500
@@ -4070,7 +4070,7 @@ Xs Cahaya Bintang Glass & Aluminium 星顺玻璃铝业	45345	1040	45	61	0	14 Jal
 YMCA Kedah	31857	18349	98	61	0	NO. 165, ZON MELATI,, Jalan Melati 1, Sungai Petani, 08000	+6044445455
 Zep Service Centre Taman Sutera	42689	53385	104	61	0	No. 21, Lorong 1, Sungai Petani, 08000	+6044253379
 吉中德教会立善阁青年团	20150	33326	6	61	0	吉中双溪大年德教会立善阁礼堂 Kedah, Sungai Petani, Jalan Air Mendidih, 邮政编码: 08000	+60184004900
-吉中德教会立善阁青年团	62481	52677	6	61	0	吉中双溪大年德教会立善阁礼堂 Kedah, Sungai Petani, Jalan Air Mendidih, 邮政编码: 08000	+60184004900
+吉中德教会立善阁青年团	62481	52677	6	0	0	吉中双溪大年德教会立善阁礼堂 Kedah, Sungai Petani, Jalan Air Mendidih, 邮政编码: 08000	+60184004900
 天天来88经济饭(阿香姐著名炸鸡腿 · 烧烧经济饭)	9733	5982	2	61	0	82，Pekan Semeling, 08100	+60194779328
 日日香茶餐室	34912	46179	2	61	0	no 116 pekan lama, Sungai Petani, 08000	+60127144939
 生意旺家乡小厨	31328	58229	11	61	0	https://maps.app.goo.gl/TXJ2DPeop5rggHSw7, Sungai Petani	+60124746929
@@ -4102,7 +4102,7 @@ Klinik Mesra & Surgeri 友善诊所	31152	34184	34	60	0	125, Jalan Legenda 4, Su
 Kompleks Mahkamah Sungai Petani	25395	47958	345	60	0	Sungai Petani	
 Kuil Sri Samayapuram Mariamman	27363	23809	90	60	0	Jalan Desa Jaya, Sungai Tukang, Sungai Petani, 08000	+60134211406
 Kumie & Budin's	21259	46332	2	60	0	3, Jalan Pengkalan, Sungai Petani, 08000	+60194459570
-Laser Industries Sdn Bhd	52400	39308	419	60	0	Lot 118, Sungai Petani industrial estate, 08000	+6044411426
+Laser Industries Sdn Bhd	52400	39308	419	0	0	Lot 118, Sungai Petani industrial estate, 08000	+6044411426
 Lasto Technology	29787	34066	259	60	0	35, Jalan Legenda 2, Sungai Petani, 08000	+60123439838
 Legend Craft	55165	2035	28	60	0	322, Jalan Melor 1, 3, Persiaran Amanjaya 4, Sungai Petani, 08000	+601117549984
 Legenda Utama Agency	32699	29030	546	60	0	272 Jalan Lagenda 11, Sungai Petani, 08000	+6044216889
@@ -4149,7 +4149,7 @@ Znet Cyber Cafe	22420	53846	28	60	0	Taman Patani Jaya, Sungai Pasir, 08000	+6012
 vegetarian stall (黄记-健康素食档)	20661	52348	184	60	0	45, Lorong 6, Sungai Petani, 08000	+60125938815
 华仔驰名祖传鸡蛋饼	21355	47872	2	60	0	No.15, Bangunan PKNK, Jalan Petri, Sungai Pasir, 08000	+60124777035
 博彧补习中心	31402	47656	433	60	0	1 Jalan Jati 1, Sungai Petani, 08000	+60174667030
-博彧补习中心	37478	13569	433	60	0	1 Jalan Jati 1, Sungai Petani, 08000	+60174667030
+博彧补习中心	37478	13569	433	0	0	1 Jalan Jati 1, Sungai Petani, 08000	+60174667030
 喜连连结婚用品专卖店 Twins Dragon Ent	33229	31687	412	60	0	3255, Lrg 8, Sungai Petani, 08000	+60184666833
 堪舆行	17647	46488	145	60	0	10 Tingkat, 1, Lorong Mawar 1, Sungai Petani, 08000	+601158794813
 老家伙海鲜餐馆	28262	32706	11	60	0	5 Jalan Pahlawan, Sungai Petani, 08000	+60164984163
@@ -4221,7 +4221,7 @@ Yen catering 燕自助餐	35066	56852	429	59	0	JT Express Taman Berangan, 5 Jala
 Zai B Y Motor Enterprise	56274	746	150	59	0	148, Jalan Melor 1/6, Sungai Petani, 08000	+60174252776
 Zam Army Car Wash	50795	2114	404	59	0	14, Jalan Gemilang 1, Sungai Petani, 08000	+601139471799
 bandar sri astana	34912	42875	59	59	0	44 Lorong 5, Sungai Petani, 08000	+60125275209
-吉打州双溪大年第四殿五官王观音大士爷慈善机构	63703	49238	30	59	0	D8C Kampung Min Terk, Sungai Petani, 08000	+60129653745
+吉打州双溪大年第四殿五官王观音大士爷慈善机构	63703	49238	30	0	0	D8C Kampung Min Terk, Sungai Petani, 08000	+60129653745
 吉打新光鹤功体育会	24166	33177	98	59	0	55 Lorong Bunga Raya 5, Sungai Petani, 08000	+60164922842
 家郷叻沙	32915	59487	2	59	0	81 Jalan Angsana 3, Sungai Petani, 08000	+60135883926
 新南兴 Sin Nam Heng Food Ind. M S/B	25025	48329	13	59	0	680 Jalan Kuala Ketil, Sungai Petani, 08000	+6044212443
@@ -4282,7 +4282,7 @@ R N L Aluminium and Glass Works	51131	2006	2	58	0	6 Jalan Gemilang 1, Sungai Pet
 S Ichigo Motorsport	23051	33113	87	58	0	54 Jalan Bunga Raya 3/1, Sungai Petani, 08000	+60125555007
 SAM Beer Houz	41244	52124	5	58	0	33 Jalan Ibrahim, Sungai Petani, 08000	+60125341128
 SM DOBI	22112	41732	45	58	0	NO 109 LORONG GAMELAN 3/1 TAMAN RIA JAYA, Sungai Petani, 08000	+60164469463
-SM DOBI	21134	36550	45	58	0	NO 109 LORONG GAMELAN 3/1 TAMAN RIA JAYA, Sungai Petani, 08000	+60164469463
+SM DOBI	21134	36550	45	0	0	NO 109 LORONG GAMELAN 3/1 TAMAN RIA JAYA, Sungai Petani, 08000	+60164469463
 SMC Futsal Sungai Petani	26128	64655	42	58	0	Lot Pt 465/466, Kawasan Perindustrian Bakar Arang, Sungai Petani, 08000	+60194060055
 SP Cafe	40766	37312	28	58	0	Taman Ria Jaya, Sungai Petani, 08000	+60124591865
 Sempoi TRUCK Accessories	57025	206	410	58	0	Jalan Melor 1/6, Sungai Petani, 08000	+60175819216
@@ -4301,7 +4301,7 @@ Akmal Ruwaida and Associates	19706	47221	825	57	0	No. 5, Kedai Masjid Abd Rahman
 Al Iman Nasi Mandy Dan Nasi biryani	35555	37380	44	57	0	D161 Lorong 11 Taman Sejati Indah, Sungai Petani, 08000	+60194191406
 Ali Homestay Sungai Petani	38001	30843	70	57	0	922, Lorong 64, Sungai Petani, 08000	+601126786779
 Alyssa Nails Studio	13818	46485	214	57	0	First Floor, 178, Jalan Mawar 2, Sungai Petani, 08000	+60164292693
-Amank - Multimedia Studio	35458	18740	424	57	0	155, Jalan Melati, Bandar Amanjaya, Sungai Petani, 08000	+601155051439
+Amank - Multimedia Studio	35458	18740	424	0	0	155, Jalan Melati, Bandar Amanjaya, Sungai Petani, 08000	+601155051439
 Anc Stainless Steel Works	33240	50256	522	57	0	Lot 429, Lorong 7, Sungai Petani, 08000	+60164702839
 Ask Heng Hock Trading兴福神料花菓行	35049	46307	116	57	0	9 Jalan Gamelan,Taman Ria Jaya\n, Sungai Petani, 08000	+60175397693
 Az Design Studio	37353	23509	475	57	1	16, 2nd Floor, Lengkok Cempaka 1, Bandar Aman Jaya, Sungai Petani, 08000, Sungai Petani, Kedah	+6044413405
@@ -4311,20 +4311,20 @@ Berangan Steamboat and Grill	21827	45459	226	57	0	14 Jalan Padang, Sungai Petani
 Chill Chill Cafe	20849	35218	28	57	0	45 Jalan Kolam Air, Sungai Petani, 08000	+60125811644
 Coway Sungai Petani	21543	42709	12	57	0	17 Jalan Jati 1, Sungai Petani, 08000	+60126220667
 Coway Sungai Petani	56502	65248	12	57	0	Persiaran Bandar Puteri Jaya 1/1, Bandar Puteri Jaya, Sungai Petani	+601159001147
-Dawani Akrab Enterprise	63703	49238	31	57	0	Jalan Delima 5, Sungai Petani, 08000	+60124282744
+Dawani Akrab Enterprise	63703	49238	31	0	0	Jalan Delima 5, Sungai Petani, 08000	+60124282744
 Devide Coffee	37506	14056	10	57	0	Ground Floor, Jalan Kasturi 1, Taman Kasturi, Sungai Petani, 08000	+60125033224
 Dinar Kebab	40538	55398	13	57	0	29 Jalan 2, Sungai Petani, 08000	+60195604391
 Doctor Wei Mobile redone /hotlink/ celcomdigi /Unifi	15570	59571	156	57	0	Redone service center econsave Taman petani jaya, Sungai Pasir, 08000	+60198858934
 Emerald Puteri Hotel By Marketing Div	27011	45489	1	57	0	Taman Sejati, Sungai Petani, 08000	+6044315555
 Fight Bac Lab	15331	45409	188	57	0	115 Jalan Mawar 2/4, Sungai Petani, 08000	+60125062140
-Fight Bac Lab	51251	5844	188	57	0	115 Jalan Mawar 2/4, Sungai Petani, 08000	+60125062140
+Fight Bac Lab	51251	5844	188	0	0	115 Jalan Mawar 2/4, Sungai Petani, 08000	+60125062140
 Fine Fashion Designer	37307	24273	239	57	0	1, Tingkat 1, Lengkok Cempaka 2, Persiaran Cempaka, Sungai Petani, 08000	+60164179853
 Flower By JM	27187	48173	73	57	0	84C, Jln Pergam, Sungai Petani, 08000	+60164580722
 GTR Burger Sungai Lalang	43713	6169	203	57	0	Jalan Seroja 2 & Persiaran Aman Jaya 2, Sungai Petani, 08000	+60194346467
 Genius Phonics Resources	29781	15256	287	57	0	31, Lorong BLM 5/12, Sungai Petani, 08000	+60135052498
 Hijazi Cafe (Arabic , Western , Asia)	27454	15808	28	57	0	65-67, Lorong BLM 1/8, Sungai Petani, 08000	+60172559335
 Home Decor SP	26254	15969	6	57	0	No 167 & 168 Jalan Melati 1, Bandar Amanjaya, Sungai Petani	+60177176074
-Homestay Cikgu Sungai Petani Kedah	21156	46307	70	57	0	1 Jalan Pengkalan, Sungai Petani, 08000	+60194122526
+Homestay Cikgu Sungai Petani Kedah	21156	46307	70	0	0	1 Jalan Pengkalan, Sungai Petani, 08000	+60194122526
 Hotel Pengkalan	18101	46380	1	57	0	77-82 Jalan Mawar, Sungai Petani, 08000	+6044202691
 Idaman Water Sdn. Bhd.	27204	44944	227	57	0	128-A Ground Floor, Jalan Sekerat, Sungai Petani, 08000	+60122485779
 Iqmal KW Keat Wei Motor	33638	48667	383	57	0	NO 4, Sungai Petani	+601136018901
@@ -4374,7 +4374,7 @@ Wescourt Home Deco	41568	6003	86	57	0	Jalan Seroja 3/5, Sungai Petani, 08000	+60
 A-masjid	46711	40416	36	56	0	6423 Lorong Inang 5/2, Sungai Petani, 08000	+60174747007
 AYAM SEDAP	26271	52510	147	56	0	Ayam Sedap , Taman Berjaya, Sungai Petani, 09100	+60198001879
 Abang Kunafa Sg Petani	18233	35209	229	56	0	38 Jalan Melati 2, Sungai Petani, 08000	+60102758090
-Abang Kunafa Sg Petani	36158	19339	229	56	0	38 Jalan Melati 2, Sungai Petani, 08000	+60102758090
+Abang Kunafa Sg Petani	36158	19339	229	0	0	38 Jalan Melati 2, Sungai Petani, 08000	+60102758090
 Aia public takaful mzulfa	34451	48484	270	56	0	8 Lebuh Kenari Jaya 1, Sungai Petani, 08000	+60135015849
 Alice Wonderland Healthy & Fit	34895	48929	6	56	0	NO 81-1 (TINGKAT 1), JALAN PPC 3, PUSAT PERNIAGAAN CENGAL, 08000 SUNGAI PETANI, KEDAH. (C MART BARU JLN METRO)	+60134883498
 Arjuna Bundle Sungai Petani	36693	23998	105	56	0	32-G, jalan cempaka, 1, Persiaran Cempaka, Sungai Petani, 08000	+60164722947
@@ -4496,10 +4496,10 @@ Kuah Rojak Buah PAK NIK	20872	50297	311	55	0	151,Jalan Kampung Baru, Bakar Arang
 Landscape Kawan Tani	18813	46856	480	55	0	PLOT 877, Jalan Pengkalan, Sungai Petani, 08000	+601112233400
 Leomag Waffle Billion	16946	47432	28	0	0	Sungai Petani	
 Luster Property Group	53941	41286	236	55	0	Plot 36 & 37, Jalan PKNK Utama, Kawasan Perusahaan Sg. Petani, Sungai Petani, 08000	+6044417980
-Luster Property Group	54454	35391	236	55	0	Plot 36 & 37, Jalan PKNK Utama, Kawasan Perusahaan Sg. Petani, Sungai Petani, 08000	+6044417980
+Luster Property Group	54454	35391	236	0	0	Plot 36 & 37, Jalan PKNK Utama, Kawasan Perusahaan Sg. Petani, Sungai Petani, 08000	+6044417980
 MM99 perabut sungai petani	17055	39751	6	55	0	74,mukim, Sungai Pasir, 08000 Sungai Petani, Kedah\n\n	
 Man Burger Bakar	15724	32221	203	55	0	Lorong 6,Taman Sri Tanjung, Sungai Petani, 08000	+60124394286
-Man Burger Bakar	28216	39025	203	55	0	Lorong 6,Taman Sri Tanjung, Sungai Petani, 08000	+60124394286
+Man Burger Bakar	28216	39025	203	0	0	Lorong 6,Taman Sri Tanjung, Sungai Petani, 08000	+60124394286
 Maxroc Barbershop	21338	46334	110	55	0	5, Jalan Pengkalan, Taman Pekan Baru, Sungai Pasir, 08000	+601110932598
 Mr. JD SUNLIGHT ENTERPRISE	27357	17167	110	55	0	6, Lorong BLM 1/11, Sungai Petani, 08000	+601133169903
 Nasi Ayam Sempoii Cindai Jaya	54971	58843	152	55	0	2 Jalan Cindai Jaya 1, Sungai Petani, 08000	+60194219262
@@ -4615,7 +4615,7 @@ Thoyyiba Biryani House & Catering	25315	16262	291	54	0	21 Lorong BLM 1/6, Sungai
 Topnicco Home Decoration	34366	46479	430	54	0	B82, Jalan Mutiara 1, Sungai Petani, 08000	+60125869725
 Transport dan Kanopi Paksudet	55785	50881	244	54	0	Jalan Sutera Idaman, Sungai Petani, 08000	+60135037541
 Unimax Group Company's	32915	64633	6	54	0	43 Jalan Sungai Tukang 2, Sungai Petani, 08000	+60192682838
-Unimax Group Company's	30640	22621	6	54	0	43 Jalan Sungai Tukang 2, Sungai Petani, 08000	+60192682838
+Unimax Group Company's	30640	22621	6	0	0	43 Jalan Sungai Tukang 2, Sungai Petani, 08000	+60192682838
 Vital Heat Treatment Sdn. Bhd.	48315	54323	419	54	0	No. C25, Plot 477, Susur Lencongan Kanan, Kawasan Perindustrian Cendana (Zone C), 08000 Sungai Petani, Kedah.	+60194111092
 Wad 2 hospital seberang jaya	17601	52920	275	0	0	Sungai Petani	
 Warehouse Electrical Sungai Petani	25281	59469	360	54	0	82B, Persiaran Sebelas, Kawasan Perusahaan Ringan Bakar Arang, 08000 Sungai Petani, Kedah.	+6044218188
@@ -4710,7 +4710,7 @@ Azham Halim and Nor Asiah	22437	46177	342	52	0	1st Floor, 20A, Jalan Ibrahim, Su
 BMV Premium Autoparts	25531	48390	189	52	0	679D Jalan Kuala Ketil, Sungai Petani, 08000	+60198938185
 BraDer BurGer	6491	53418	28	52	0	Jalan Pengkalan, Hadapan Public Bank, Up Town Sg. Petani...< cawangan : Medan Selera Bakar Arang....bangunan MPSPK...., Sungai Pasir, 08000	+60134232425
 Bundle Babykids	53833	63742	386	52	0	No 687 jalan bpj 1/6b seksyen 1, Sungai Petani, 08000	+601116986729
-CHERY IUE 4S- Serene Lim	31544	31573	61	52	0	Lot 1113, Padang Tembusu, Mukim Sungai Pasir, Daerah Kuala Muda, 08000 Sungai Petani, Kedah	+60124589966
+CHERY IUE 4S- Serene Lim	31544	31573	61	0	0	Lot 1113, Padang Tembusu, Mukim Sungai Pasir, Daerah Kuala Muda, 08000 Sungai Petani, Kedah	+60124589966
 Central Kedah Plywood Factory Sdn Bhd	13203	63827	71	52	0	Jalan Satu, Bakar Arang Industrial Estate, Sungai Pasir, 08007	+6044212693
 Cholos burger	6656	58002	28	52	0	663, Taman Delima, Sungai Pasir, 08000	+60124411332
 CompAsia Amanjaya Mall	37660	21796	53	52	0	2F-P25, 1, Jalan Jati, Sungai Petani, 08000	+60122521845
@@ -4742,7 +4742,7 @@ NAT Homestay	9216	50106	70	52	0	B86, Lebuh Intan, Sungai Pasir, 08000	+601111405
 NWR Inspirasi	44743	51165	298	52	0	No, 3704 bt, 2, Sungai Petani, 08000	+60164365357
 Nasi Kerabu Lobster	26351	15992	44	52	0	26 Lorong BLM 2/6, Sungai Petani, 08000	+60163440421
 Neoh Radio	11286	51906	144	52	0	13 Jalan Merbok, Sungai Pasir, 08000	+60125282479
-Neoh Radio	28171	11958	144	52	0	13 Jalan Merbok, Sungai Pasir, 08000	+60125282479
+Neoh Radio	28171	11958	144	0	0	13 Jalan Merbok, Sungai Pasir, 08000	+60125282479
 Northern Healthcare	43986	44417	181	52	0	Lorong Kuda Kepang 1, Taman Ria Jaya, Sungai Petani, 08000	+6044428969
 Nurture Little Amal	53771	29185	194	52	0	1 Cinta Sayang Resort Home 8, Sungai Petani, 08000	+60184609936
 Perfect Skin Solution & Dr Eslee	14563	46768	224	52	0	160, Jalan Mawar 2, Sungai Petani, 08000	+60165011770

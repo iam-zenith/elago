@@ -213,7 +213,7 @@ HWC Coffee	2167	62449	10	99	1	LG.31A (LG Floor, 100, Jalan Putra, Bandar Kuala L
 HaQim Bistro	10973	34186	2	99	1	93, Jalan 1, Setapak, 53000	+60340210574
 Hainam Island Kopitiam 海南島陶圈咖啡店	17282	38618	10	99	1	31, Jalan Prima Setapak 5, 53300	+60166878338
 Hair Secret	1979	49028	111	99	0	28 G floor, Jalan 14/48a, Bandar Kuala Lumpur, 51000	+60340428172
-Happy Garden Vege Cafe	23000	36573	184	99	1	3A Jalan Genting Kelang, Setapak, 53000	+60328582647
+Happy Garden Vege Cafe	23000	36573	184	99	0	3A Jalan Genting Kelang, Setapak, 53000	+60328582647
 Happy Pharmacy	33411	32603	181	99	0	32 Jalan 1/27B, Setapak, 53300	+60143094821
 Haru Tei	20690	36845	164	99	1	No 27, PV 128, Jalan Genting Kelang, Setapak, 53300	+60341313088
 Harvey Norman KL East Mall	30862	19368	86	99	0	823 Jalan Lingkaran Tengah 2 KL East Mall, Lot G2 01-02 & G3 01-02, Setapak, 53100	+60341616268
@@ -598,7 +598,7 @@ Restoran Diva	38934	48159	16	99	1	26, Jalan 11/55c, Setapak, 54200	+60129248747
 Restoran Haslam	7293	55066	16	99	0	Jalan Pahang, Bandar Kuala Lumpur, 53000	+60340237559
 Restoran Hen Kee 兄记茶餐室	45579	30246	11	99	1	51, Jalan Negara, Melawati, 53100	+60341074297
 Restoran Home Town Yong Tow Foo	40516	30405	44	99	1	Jalan Wangsa Setia 1, Setapak, 53300	+60341439443
-Restoran Hussin Sup & Popiah	9420	46034	409	99	1	9 Jalan Puah Jaya, Setapak, 53000	+60162841578
+Restoran Hussin Sup & Popiah	9420	46034	409	99	0	9 Jalan Puah Jaya, Setapak, 53000	+60162841578
 Restoran Ipoh Road Hakka Yong Tau Fu	21321	37895	11	99	0	123, Jalan 4/23a, Setapak, 53300	+60348214765
 Restoran Kari Kepala Ikan Rampai	32170	41751	11	99	1	No. 20 & 22, Jalan 42/26, Setapak, 53300	+60340232708
 Restoran Kelapa Muda (Masakan Asli Padang)	6730	64452	108	99	1	8a, Jln Raja Alang, Bandar Kuala Lumpur, 50300	+60126051380
@@ -674,7 +674,7 @@ Sekolah Bimbingan Jalinan Kasih	8076	62306	50	99	0	39, Lrg Haji Hussein 2, Banda
 Sekolah Kebangsaan Taman Koperasi Polis	2412	22090	50	99	1	Jalan 29/10, Batu, 68100	+60361871880
 Sekolah Menengah Kebangsaan Taman Keramat	40368	59331	102	99	0	Jalan Enggang Timur 4, Ampang, 54200	+60342579837
 Sekolah Menengah Kebangsaan Taman Setiawangsa Kuala Lumpur	40186	48826	102	99	1	sekolah kebangsaan setiawangsa,jalan setiawangsa 13,taman setiawangsa, Hulu Kelang, 54200	
-Selera Daryna	51529	45581	3	99	0	6 Jalan Keramat, Bandar Kuala Lumpur, 54000	+601110779761
+Selera Daryna	51529	45581	3	0	0	6 Jalan Keramat, Bandar Kuala Lumpur, 54000	+601110779761
 Sentimas Sdn. Bhd.	11235	39686	61	99	1	Lot 313, Batu 3, 3/4, Jln Gombak, Setapak, 53000	+60340241899
 Sentul Medical Centre	2426	56861	275	99	0	631, Jalan Sentul, Bandar Kuala Lumpur, 51000	+60340416962
 Sentul Optical Centre ( Pusat Kaca Mata V)	2600	49292	327	99	1	14, Jalan 13/48a, Bandar Kuala Lumpur, 51100	+60146280324
@@ -719,7 +719,7 @@ Soon Hong Trading	21629	31262	134	99	1	No. 23, Wilayah Persekutuan, Jalan 3/23b,
 Sports Direct	2275	62579	246	99	0	2-19, 2-20 & 2-21, Second Floor, Sunway Putra Mall, No 100, Jalan Putra, Kuala Lumper, 50350	
 Sports Seven Futsal Centre	26589	37351	458	99	1	Jalan 2/27A, Off Jalan Usahawan, Setapak, 53300	+60163366237
 Sri Kenny	56	64365	6	99	0	28, Jalan Tun Ismail, Bandar Kuala Lumpur, 50480	+60326985555
-Sri Lanka Buddhist Temple	1263	46347	90	99	1	85 Jalan Sentul, Bandar Kuala Lumpur, 51000	+60340419459
+Sri Lanka Buddhist Temple	1263	46347	90	99	0	85 Jalan Sentul, Bandar Kuala Lumpur, 51000	+60340419459
 Sri Niara Seafood Restaurant	36875	23657	3	99	1	Dataran Letak Kereta, Jalan 5/4c, Setapak, 53100	+60145855556
 Sri Raja Rajeswary Temple	46944	65390	264	99	0	4 1/2 Miles, Jln Ulu Klang, Ampang, 68000	+60342564059
 Sri Sakthi Vinayagar Alayam	47252	63060	264	99	1	Lot 1178, Jalan Kabus, Ampang, 68000	+60164041730
@@ -1205,7 +1205,7 @@ Restoran Port Tomyam & Western	7173	19953	2	98	1	Jln 2/10, Batu, 68100	+60172842
 Restoran RNS Nasi Kandar	48196	38959	60	98	1	Jalan 3/27d, Setapak, 54200	+60341319779
 Restoran Raso Omak Den	44742	30213	16	98	1	Jalan Bandar 13, Melawati, 53100	+60193441754
 Restoran Ros Fatimah	11861	29844	16	98	1	No 574 Batu 4 3, 4, Jln Gombak, Setapak, 53100	+60196559033
-Restoran Sahrul Kambing Bakar & Tomyam	14625	63426	2	98	1	3 Jalan Raja Muda Musa, Bandar Kuala Lumpur, 50300	+60196162611
+Restoran Sahrul Kambing Bakar & Tomyam	14625	63426	2	0	0	3 Jalan Raja Muda Musa, Bandar Kuala Lumpur, 50300	+60196162611
 Restoran Salai-Salai	28666	38144	16	98	1	7, Jalan Rampai Niaga 5, Setapak, 53300	+60123047997
 Restoran Tar Sido Mampir	6172	61986	108	98	0	522, Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur, 50300	+60166293059
 Restoran Tuu Dok Ko	5467	11284	2	98	1	Jln Samudera Utara 2, Batu Caves, 68100	+60122155143
@@ -1295,7 +1295,7 @@ Tealive Sri Gombak	8299	9065	28	98	0	G63A, Jalan Prima SG 3/1, Batu Caves, 68100
 The Body Shop	2435	62455	96	98	0	G-09, Ground Floor, Lot, 100, Jalan Putra, Bandar Kuala Lumpur, 50350	+60162236296
 The Chicken Rice Shop	33086	35840	152	98	1	Bandar Baru, G12B, Jalan R1, Setapak, 53300	+60348208237
 The Coffee Bean & Tea Leaf	2332	62547	10	98	1	Unit No. 1-36, First Floor, Sunway Putra Mall No. 100, Jalan Putra Kuala Lumpur, Bandar Kuala Lumpur, 50350	+60340507721
-The Grato Original	35504	55189	125	98	0	4d Jalan Desa Permai, Kuala Lumpur, 58100	+60143534783
+The Grato Original	35504	55189	125	0	0	4d Jalan Desa Permai, Kuala Lumpur, 58100	+60143534783
 The Nest Serviced Apartment	18494	38210	6	98	0	Residensi 357 Setapak (The Nest), Lorong 2/23D, 53300	+60340315991
 The Palladium Condominium	21287	62249	6	98	0	Jln Gurney 2, Bandar Kuala Lumpur, 54000	+6026922026
 The Soybean Factory	20178	33564	229	98	1	Shop 2, The Palette Hub Komersial, 8, Jln Langkawi, Setapak, 53300	+60341319880
@@ -1324,7 +1324,7 @@ Weng Choon Sport Rim	7275	9662	104	98	1	2, Jalan SG 1/5, Batu Caves, 68100	+6012
 Weststar The Art Shop	45846	29091	225	98	1	9171, Jalan Negara, Melawati, 53100	+60341088322
 WhiteButter KL	13784	62619	2	98	1	52, Jalan Hamzah, Bandar Kuala Lumpur, 50300	+60133619858
 Wira Hotel	3948	62835	1	98	1	117 Jalan Thamboosamy, Bandar Kuala Lumpur, 50350	+60340423333
-Wolf & Turtle Coffee	44208	30066	10	98	1	K2, The Stories of Taman Tunku, Melawati	+60348207918
+Wolf & Turtle Coffee	44208	30066	10	98	0	K2, The Stories of Taman Tunku, Melawati	+60348207918
 XpXb Garage	10202	5521	268	98	0	21 Jalan Sg 3/10, Batu Caves, 68100	+60182249701
 YES International College	16821	65413	56	98	1	5 Jalan Yap Kwan Seng, Bandar Kuala Lumpur, 50450	+60327100180
 Yahala Express	30344	19570	128	98	1	27, Jalan Melati Utama 4, Setapak, 53100	+60341610101
@@ -1409,7 +1409,7 @@ CIC Taman Permata	46665	32794	106	97	1	4A, Persiaran Permata 10, Setapak, 53300	
 CK Automotive	22948	29722	150	97	1	55G, Jalan 2a/6, Setapak, 53100	+60174066619
 CK Kopitiam	4716	62450	44	97	0	56, Jalan Putra, Bandar Kuala Lumpur, 50350	+60122172455
 CMC Garage	4681	45558	150	97	1	Jalan 1/48a, Bandar Kuala Lumpur, 51000	+601133473347
-Cafe Lagenda Malaya	1081	21582	28	97	1	No.75 Jalan Kepong Kampung Batu 51200 Kuala Lumpur	+60123953280
+Cafe Lagenda Malaya	1081	21582	28	97	0	No.75 Jalan Kepong Kampung Batu 51200 Kuala Lumpur	+60123953280
 Caltex Setiawangsa	50819	47206	41	97	1	6 Jalan 8/56, Hulu Kelang, 54200	
 Caspo Hotel	3584	62204	1	97	1	80, Jalan Putra, Bandar Kuala Lumpur, 50350	+60340448888
 Cemara Ayu	5120	55648	241	97	1	50 Persiaran 65C, Bandar Kuala Lumpur, 53000	+60132209135
@@ -1528,7 +1528,7 @@ Klinik Al-Fatih	43178	35417	188	97	1	9, Jalan Wangsa Melawati 4 Taman Wangsa Mel
 Klinik As-Sakinah	8072	19189	34	97	1	13, Jln 2, Batu, 68100	+60361785908
 Klinik Audiologi & Sains Pertuturan UKM	16076	56161	693	97	1	Jalan Asrama, Bandar Kuala Lumpur, 53200	+60392895040
 Klinik Baharom	2286	53669	34	97	1	758, Jln Sentul, Bandar Kuala Lumpur, 51000	+60340423049
-Klinik Bistaria	57196	39869	188	97	1	B-G-11,RESIDENSI BISTARIA,TAMAN UKAY BISTARI,68000 AMPANG SELANGOR, Melawati	+60341617219
+Klinik Bistaria	57196	39869	188	0	0	B-G-11,RESIDENSI BISTARIA,TAMAN UKAY BISTARI,68000 AMPANG SELANGOR, Melawati	+60341617219
 Klinik Chew Wangsa Maju	34486	33623	88	97	1	3, Seksyen 2, Jalan Metro Wangsa, Setapak, 53300	+60341494590
 Klinik D Melawati	42405	28908	525	97	0	B3-G-2 & B3-G-3, LORONG SELANGOR , PUSAT BANDAR MELAWATI, TAMAM, 53100	+60341623838
 Klinik Famili Dr Wan Kamariah	38638	53930	159	97	0	19, Jalan Setiawangsa 9, Ampang, 54200	+60342560462
@@ -1710,7 +1710,7 @@ Restoran Delima Makcik Ramlah	42262	37801	16	97	1	34Q-0-5, Jalan Wangsa Delima 6
 Restoran D’pattani Tomyam	2213	57455	2	97	1	Lot No BG1, Plaza Pekeliling, Bandar Kuala Lumpur, 50400	+601111633440
 Restoran Fareed	41773	38002	60	97	1	Pusat Wangsa Maju , No. 37G, Jalan Wangsa Delima 5, Seksyen 5, Setapak, 53300	+60341424537
 Restoran Haji Imran	45692	31662	16	97	1	No. 2786, Jalan Permata 6, Taman Permata, Melawati, 53300	+60341472249
-Restoran Hussin Sup & Popiah	6411	50301	409	97	1	9 Jalan Puah Jaya, Setapak, 53000	+60162841578
+Restoran Hussin Sup & Popiah	6411	50301	409	0	0	9 Jalan Puah Jaya, Setapak, 53000	+60162841578
 Restoran Kam Gim Kheng 慶顺茶餐室	46336	30664	11	97	1	18, Jalan Bandar 2, Melawati, 53100	+60129712063
 Restoran Lilla Tomyam	11354	7141	2	97	1	Jalan Makmur, Batu Caves, 68100	+60122510557
 Restoran Nasi Kandar Deen	17009	27408	60	97	0	Business Center, No 10, Jalan Jernai 3, Setapak, 53100	+601111906030
@@ -1779,8 +1779,8 @@ Taco Bell Setiawangsa	39736	54173	32	97	1	36-G & 36-1, Jalan Setiawangsa 10, Set
 Tadika Big Apple Setapak	21430	44289	106	97	1	No 518, Jalan Ayer Jerneh, Setapak, 53300	+60102683044
 Tadika Ilham	24354	58661	106	97	1	Residensi UTM KL, No. 8, Jln Maktab, Setapak, 54000	+60172499373
 Tadika St James	1251	57128	50	97	1	243 Jalan Ipoh, Bandar Kuala Lumpur, 50300	+601136595099
-Tahfiz Madinatul Huffaz Official	7258	24514	56	97	1	1 Jalan Marmar 1, Batu Caves, 68100	+60163332962
-Tahfiz Madinatul Huffaz Official	8556	20708	56	97	1	1 Jalan Marmar 1, Batu Caves, 68100	+60163332962
+Tahfiz Madinatul Huffaz Official	7258	24514	56	97	0	1 Jalan Marmar 1, Batu Caves, 68100	+60163332962
+Tahfiz Madinatul Huffaz Official	8556	20708	56	0	0	1 Jalan Marmar 1, Batu Caves, 68100	+60163332962
 Taman Bukit Mewah	61166	46855	27	97	0	1 Jalan Bukit Setiawangsa, Setapak, 53300	
 Taman Sri Rampai	31180	41452	28	97	1	Jalan 34/26, Setapak, 53300	+60168891640
 Tamil Methodist Church Sentul	2366	52167	145	97	1	1, Jalan Lima, Bandar Kuala Lumpur, 51000	+60340416853
@@ -1797,7 +1797,7 @@ The Blue Kopitiam 蓝咖啡馆	20770	32632	28	97	1	G-18, PV12 Platinum Lake Cond
 The Coffee Bean & Tea Leaf	30993	19033	10	97	1	LG-02, KL East Mall, Off MRR2 Kuala Lumpur, Setapak, 53100	+60341615070
 The Gudang	11890	30839	321	97	0	Jln Gombak, Setapak, 53000	+60122217060
 The Hamilton	36283	39538	6	97	0	8, Jalan Wangsa Delima, Setapak, 53300	+60327113088
-The KO.PI	688	30646	28	97	1	G-06 Sky Awani Residence, Batu	
+The KO.PI	688	30646	28	97	0	G-06 Sky Awani Residence, Batu	
 The Legend Hotel	4021	62105	1	97	1	100 Jalan Putra, Bandar Kuala Lumpur, 50350	+60340429888
 Thiru Murugan Alaya Paribalana Sabai	12606	59877	264	97	1	Jalan Raja Muda, 50586 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Bandar Kuala Lumpur	+60166035808
 Thread Division	637	26903	222	97	1	9 Jalan 13, Batu Caves, 68100	
@@ -1894,7 +1894,7 @@ Bukit Mas Apartment	39134	14218	64	96	0	31, Jalan 1/4b, Setapak, 53100	+60163199
 Bukit Wangsamas	38929	44723	64	96	0	Kl, Setapak, 53300	+60192768845
 Bungkus Kaw Kaw	38536	38770	121	96	1	Lot-GK-01D, G Floor, 9, Jalan Wangsa Perdana 1, Setapak, 53300	
 CTR 313 Muay Thai Gym	39549	39446	49	96	1	3rd floor, 21-3, Jalan Wangsa Delima 13, Setapak, 53300	+60195869996
-Cafe Lagenda Malaya	2855	27871	28	96	1	No.75 Jalan Kepong Kampung Batu 51200 Kuala Lumpur	+60123953280
+Cafe Lagenda Malaya	2855	27871	28	0	0	No.75 Jalan Kepong Kampung Batu 51200 Kuala Lumpur	+60123953280
 Cafeteria Warisan	25571	63569	2	96	1	Market, Bandar Kuala Lumpur, 54000	+60165546641
 Cakoi Hujan Panas	20958	25582	74	96	1	Jln Madrasah, Setapak, 53100	+60108977269
 Cakoi Power Gombak	8442	19012	44	96	1	SERI SELERA MPS, 3, JALAN, Batu Caves, 68100	+60193108940
@@ -1951,7 +1951,7 @@ Gadgets World 666 Danau Kota	22209	32095	53	96	1	No.7 & 8.0, Block C, Platinum W
 Gbk Motorworks	18517	17944	134	96	1	1593, 68, Gombak, 53000	+60164000252
 Gombak Guan Yin Temple	12998	33971	257	96	1	lot 195, 7, Jalan Malawali, Setapak, 53000	+60129669598
 Goodyear Servitekar MN RAKAN	42507	29368	150	96	0	B1-G-3A, Gaya Commercial Centre, Jalan Taman Melawati, Pusat Bandar Melawati, 53100	+60331105369
-Gym @ Villa Wangsamas Condominium	35151	42054	49	96	1	Jalan Seri Wangsa-2, Setapak, 53300	
+Gym @ Villa Wangsamas Condominium	35151	42054	49	96	0	Jalan Seri Wangsa-2, Setapak, 53300	
 HairLoft Studio	7662	8705	111	96	1	18, Jalan Prima SG 1, Batu Caves, 68100	+60189064260
 Hangout bukit antarabangsa	60063	43873	20	96	1	Lot 9597, Lot 9597, Jalan Wangsa 1, Melawati, 68000	+60194228806
 Hard Rock Nasi Lemak	51985	38002	16	96	1	7 Jalan AU 4, Melawati, 54200	
@@ -2075,7 +2075,7 @@ Naza World	12077	61694	87	96	1	No.115, Menara Naza Jalan Raja Muda Abdul Aziz,Ka
 New Heng Huat Auto Supplies	5490	60308	87	96	0	36, Jalan Datuk Haji Eusoff, Bandar Kuala Lumpur, 50400	+60126879826
 New Sunrise Auto SDN BHD	5205	3119	150	96	1	11, Jalan TIB 1/21, Batu Caves, 68100	+60102299981
 Nexedge Technology Sdn Bhd	27847	39295	156	96	1	Setapak, 53300	+60341319424
-Oh Jun Hair Salon	38115	40918	224	96	1	1 Jalan Selaman 1/1, Ampang, 68000	+60123801727
+Oh Jun Hair Salon	38115	40918	224	0	0	1 Jalan Selaman 1/1, Ampang, 68000	+60123801727
 One Top Auto Car Wash	14603	28034	274	96	1	Jln Gombak, Setapak, 53000	+60162292987
 Optic Lab Desa Setapak	33325	32688	258	96	1	Lot 26, Jalan 1/27b, Setapak, 53300	+60195856955
 Optimal Optometrist	12566	12426	327	96	1	SH 1A, Jln 10, Batu Caves, 68100	+60138671488
@@ -2185,7 +2185,7 @@ Skymax Aver hair studio	540	32399	1137	96	1	G16 maxim citylight jalan setul perd
 Soon Lee Auto Sdn Bhd	125	15842	61	96	1	DOLOMITE BUSINESS PARK, 70213,70214, Jalan DBP, Batu Caves, 68100	+60143983191
 Soon Ly Seafood Restaurant	36255	32533	11	96	1	10 Jalan 4/27A, Section 2, Setapak, 53300	+60341431259
 Spa Bekam Ar Rayyan HQ	17334	24464	281	96	1	4 Jalan Gombak, Setapak, 53000	+60176896094
-Sri Lanka Buddhist Temple	3788	50083	90	96	1	85 Jalan Sentul, Bandar Kuala Lumpur, 51000	+60340419459
+Sri Lanka Buddhist Temple	3788	50083	90	0	0	85 Jalan Sentul, Bandar Kuala Lumpur, 51000	+60340419459
 Sri Utama Auto Sdn. Bhd	25793	38020	61	96	1	21, Jalan Usahawan 5, 53200 Kuala Lumpur, Wilayah Persekutuan, Setapak	+60340242266
 Sriti Batu Muda	1905	22739	52	96	1	KOP BUSINESS CENTRE, 17G, Jalan 60/10, Batu, 68100	+60105374720
 Stayrehat	14222	19001	1	96	1	Lot 433, S1, Jln Changkat Setia, Batu Caves, 68100	+601145395033
@@ -2281,7 +2281,7 @@ Ariani Wangsa Maju	38587	40015	239	95	1	No. 6, Jalan Wangsa Delima 10, Desa Wang
 Ark Malawti Hotel	43258	30003	1	95	1	261, Jalan Bandar 12, Melawati, 53100	+60341618681
 Arowana Beauty Spa	45783	28746	23	95	1	Melawati Square, Lot 328, Jalan Negara, 53100	+60341086825
 Art Genius	20486	37536	535	95	1	2-5, PV128, Jalan Genting Kelang, Setapak, 53300	+60122272977
-Asrama Malaysia KL	9813	55313	261	95	0	Jalan Kuantan, Taman Tasik Titiwangsa, Bandar Kuala Lumpur, 55200	+60340211820
+Asrama Malaysia KL	9813	55313	261	0	0	Jalan Kuantan, Taman Tasik Titiwangsa, Bandar Kuala Lumpur, 55200	+60340211820
 Ayam Gepuk Pak Gembus Gombak	16526	27405	108	95	1	Lot 481, LBKL 130, Jln Gombak, Setapak, 53000	+60198311889
 Ayam Penyet Best Setapak Central	22778	33395	44	95	1	Lot No. S-22 Second Floor, Setapak Central Mall, Jln Taman Ibu Kota, 53300	+601131305421
 B.A.D Kitchen Melawati	46182	28807	74	95	1	Jalan Bandar 4, Taman Melawati, 53100	
@@ -2320,7 +2320,7 @@ Daily Fresh	39168	38811	2	95	1	FK-30, Wangsa Walk Mall, Wangsa Avenue, 9, Jalan 
 Damai 12 by Sahara Tent (Iraqi Restaurant)	28000	64986	75	95	1	2, Lorong Damai 12, Bandar Kuala Lumpur, 55000	+601162668310
 Dapur Meks Viral	22334	32648	16	95	1	No 65G E, Platinum Walk, Setapak, 53100	+60178462181
 Darul Hasani Ampang	55944	39033	90	95	1	1 Jalan Ukay 2, Ampang, 68000	+60148442702
-Darul Murtadza Centre	45129	36280	90	95	1	3f Jalan AU 5D/10, Hulu Kelang, 54200	
+Darul Murtadza Centre	45129	36280	90	0	0	3f Jalan AU 5D/10, Hulu Kelang, 54200	
 Dataran Jelatek	33853	55957	75	95	1	Dataran Jelatek, Jln Jelatek, Ampang, 54200	
 De Orchid Gombak Setia Hall	20201	21958	72	95	1	Jln Dewan, Gombak, 53100	+60192032706
 Deen Seafood	25207	157	95	95	1	1403-2,Gerai Jln Gombak Batu 8 1/2 Wp, 53100	+601127088613
@@ -2337,7 +2337,7 @@ Econsave Setapak Central	23671	34811	13	95	0	Lot G01, KL Festival City, No. 67 J
 Emart24 KL East Mall	31180	19581	31	95	1	Lot G3-09, Ground Floor 3, KL East Mall 823, Jalan Lingkaran Tengah 2 KL Timur, Setapak, 53100	+601162365302
 Empayar Nasi Lemak	18016	37381	2	95	1	Flat, Block C, Setapak, 53100	+60192603760
 Eraco Law Firm	9677	34565	342	95	1	Block B, 48-2, KL, Traders Square, Jln Gombak, Setapak, 53100	+60397791953
-Euphora	22175	32029	96	95	1	Platinum Walk, Jalan Langkawi, Setapak, 53300	+60162600550
+Euphora	22175	32029	96	95	0	Platinum Walk, Jalan Langkawi, Setapak, 53300	+60162600550
 Eye Memory	16367	40935	258	95	1	14, Jln 2/50C, Setapak, 53300	+60176096306
 FINO Nail Lounge	1996	49007	214	95	1	No.28, Jalan Sentul, 1, Jalan 14/48a, Bandar Kuala Lumpur, 51000	+601116538838
 FOODTUNNEL	5722	62426	2	95	1	38 Jalan Chow Kit, Bandar Kuala Lumpur, 50350	+60122035313
@@ -2372,7 +2372,7 @@ Guardian • Taman Melawati Kuala Lumpur	44742	30537	96	95	0	Ground Floor, METRO
 Gulai Kawah Terbakaq	41824	55376	16	95	1	Jalan AU 2b, Hulu Kelang, 54200	+60135374417
 Gurney Heights Condominium	29127	60215	80	95	1	C&D, Jalan Bukit Keramat, Bandar Kuala Lumpur, 54000	+60342513371
 HKD Tit Tar Setapak	16804	41477	281	95	1	199, Jalan Genting Kelang, Setapak, 53300	+60197272729
-HOUSE of jambul	16088	44943	273	95	1	258 Jalan Ayer Jerneh, Setapak, 53200	
+HOUSE of jambul	16088	44943	273	95	0	258 Jalan Ayer Jerneh, Setapak, 53200	
 Haiqal Ikan Bakar	25367	18213	2	95	1	28-40, Jalan Taman Melati 11, Setapak, 53100	+60172243254
 Hannan Medispa Muslimah	10342	35167	224	95	1	93-1, Plaza KL Traders Square Block E, Jln Gombak, Setapak, 53000	+60194739129
 Hassminmotor Autoworks	47610	62075	150	95	0	Lot 100, 68100, Jln Hulu Kelang, Ampang, 68000	+60176964537
@@ -2618,7 +2618,7 @@ Wan Locksmith Tukang Kunci KL Selangor	12259	12727	558	95	1	SH 31, Jalan 7, Batu
 Warisan Rasa Kuala	47473	55017	16	95	1	Medan Selera Taman Keramat, Jalan AU 2c/2, Melawati, 54200	+60173039119
 Warong Krams	27551	61265	2	95	1	Lorong Kiri 10, Bandar Kuala Lumpur, 54000	
 Warung Pak Tam kita	26373	60449	2	95	1	lot 1508, jalan persiaran gurney, Bandar Kuala Lumpur, 54000	+60167213656
-Weng Chuan Tyre	18357	40056	61	95	1	Jalan Genting Klang, Setapak, 53200	+60340230923
+Weng Chuan Tyre	18357	40056	61	95	0	Jalan Genting Klang, Setapak, 53200	+60340230923
 White N Black Cafè	20116	37544	28	95	1	Pv128, Setapak, 53200	
 Wisma FELCRA	32111	44466	307	95	1	Aras Lobbi, Wisma Felcra, Jalan Rejang, Setapak, 53300	+60341455000
 Wisma Jaiwan	23574	64427	71	95	1	44a Jalan Aman, Bandar Kuala Lumpur, 54000	+60342560668
@@ -2676,7 +2676,7 @@ Bin Daud Wangsa Melawati	43173	35401	239	94	1	No 3, Jalan Wangsa Melawati 4, Set
 Binary College	3976	60588	56	94	1	22 Jalan Ipoh Kecil, Bandar Kuala Lumpur, 50350	+60340418562
 Biryani Station	38980	41031	60	94	1	G-01, Wangsa 118, Jalan Wangsa Delima, Setapak, 53300	+60341419507
 Box Office Cafe	39071	38789	10	94	0	Wangsa Walk Mall, 2nd floor, Setapak, 53300	+60341430255
-BubbleZ Malaysia	36687	54464	2	94	1	17 Jalan AU 1A/4B Taman Keramat Permai, Ampang, 54200	+60169760829
+BubbleZ Malaysia	36687	54464	2	0	0	17 Jalan AU 1A/4B Taman Keramat Permai, Ampang, 54200	+60169760829
 CHUEN 1954 Hainanese Restaurant Wangsa Walk	39521	38461	2	94	1	A&W Wangsa Walk Mall, 9 Jalan Wangsa Perdana 1, Setapak, 53300	+60341415505
 CIMB Bank	44651	30725	178	94	1	228, Jalan Bandar 13, Melawati, 53100	+60362047788
 CT Scan @ HKL	8351	58011	937	94	1	Bandar Kuala Lumpur	+443305343671
@@ -2731,7 +2731,7 @@ Hab Ilmu Gen.T - Gombak	6332	11309	287	94	1	587-A, Jln Samudera Utara 2, Batu Ca
 Hailam Kopitiam	38308	39220	10	94	0	Jalan Wangsa Delima, Setapak, 53300	+60341418283
 Halis Tomyam	31271	39729	16	94	1	Sri Rampai, Setapak, 53300	+601123569719
 Hampshire Place Office Tower	20486	64920	72	94	1	Hampshire Place Office 157 Hampshire 1, Bandar Kuala Lumpur, 50450	
-Happy Garden Vege Cafe	14426	43653	184	94	1	3A Jalan Genting Kelang, Setapak, 53000	+60328582647
+Happy Garden Vege Cafe	14426	43653	184	0	0	3A Jalan Genting Kelang, Setapak, 53000	+60328582647
 Hazriq Tomyam Seafood	26083	19593	2	94	1	No 25 jalan melati 8, 5, taman melati, Setapak, 53100	+60178794692
 Healing Chambers Of Asia	29928	64935	159	94	1	108, Jalan Damai, Bandar Kuala Lumpur, 55000	+60340233333
 Hj Sharin Low Grand Restaurant	10626	5585	11	94	1	31 Jalan Sg 3/10, Batu Caves, 68100	+60166887800
@@ -2864,7 +2864,7 @@ Platinum Splendor Residensi Semarak	26566	51728	6	94	0	4, Jalan Lestari, Setapak
 Plaza Idaman	17829	27517	10	94	1	No G-21, Jalan Jernai 6, Setapak, 53100	+60143839017
 Police Station Wangsamaju	32153	35829	48	94	1	Bandar Baru Wangsa Maju, Setapak, 53300	+60341492222
 Power Gym Fitness Centre	17322	28302	49	94	1	44, Jalan Jernai, Setapak, 53100	+60192899449
-Prosperity Cafe 鸿利小食店	43599	63189	44	94	0	Wisma Cosway, Bandar Kuala Lumpur, 50450	+60321444204
+Prosperity Cafe 鸿利小食店	43599	63189	44	0	0	Wisma Cosway, Bandar Kuala Lumpur, 50450	+60321444204
 Public Bank	5000	64827	178	94	0	300, Jln Raja Laut, Bandar Kuala Lumpur, 50350	+60326939555
 Pusat Darah Negara	12663	57860	938	94	1	Pusat Darah Negara, Jalan Tun Razak, Bandar Kuala Lumpur, 50400	+60326933888
 Pusat Kecemerlangan Pengajian Islam Baitul Itqan	4294	12425	52	94	1	No. 5-1, Prima Samudera Jalan, 11 m, Lorong Samudera Utara, Batu Caves, 68100	+60189698766
@@ -2903,7 +2903,7 @@ SK Sri Perak	7116	50566	40	94	1	Bandar Kuala Lumpur
 SK Taman Melati	29190	22158	40	94	0	Jalan Melati Utama 2, Setapak, 53100	+60341084420
 SKL Sentul DIY Sdn. Bhd.	858	40602	71	94	1	Lot 2006, Bangunan Dato Hj Suhaimi, 2008 & 2010, Jln Sentul Pasar, Setapak, 51000	+60340446228
 SOL Integrative Wellness Centre	9187	48376	281	94	1	Floor 6, 442, Jalan Pahang, Bandar Kuala Lumpur, 53000	+60340226689
-SS Luxury Auto Trading Sdn Bhd	23455	35204	61	94	1	23 Jalan Genting Kelang, Setapak, 53200	+60340321808
+SS Luxury Auto Trading Sdn Bhd	23455	35204	61	94	0	23 Jalan Genting Kelang, Setapak, 53200	+60340321808
 ST Exhaust Specialist	22931	32531	150	94	1	76-84, Jalan 8/23e, Setapak, 53300	+60163702869
 SY Autowork	10162	63429	150	94	0	93, Jalan Raja Abdullah, Bandar Kuala Lumpur, 50300	+60132661210
 Sabai Sabai Restaurant	11644	63378	3	94	1	13, Jalan Raja Uda, Bandar Kuala Lumpur, 50300	+601128109579
@@ -2984,7 +2984,7 @@ Wisma Rampai	31413	41345	92	94	1	Jalan 34/26, Setapak, 53300	+60341432698
 YL Wheel Specialist Sdn Bhd	5546	6718	150	94	1	10, Jalan TIB 1/11, Batu Caves, 68100	+60123711913
 Yayasan Ikram Malaysia	43189	29688	98	94	1	300, Lorong Selangor, Melawati, 53100	+60341622762
 Yomie's Rice and Yogurt	20121	33402	28	94	1	Shop 3 & 4, The Palette @, Setapak, 53300	+60126301063
-Yong Tau Foo 酿豆腐	16639	41649	11	94	1	189 Jalan Genting Kelang, Setapak, 53200	
+Yong Tau Foo 酿豆腐	16639	41649	11	94	0	189 Jalan Genting Kelang, Setapak, 53200	
 Zafa Bina Sdn. Bhd.	23529	32515	301	94	1	33 Jalan 9/23E, Setapak, 53300	+60341423575
 Zam Zam Nasi Lemak	43952	32547	16	94	1	937A Lorong Merpati off Jalan Langgar, Melawati, 53300	
 klinik pergigian semarak	31311	40715	35	94	1	31, 1st floor, Jalan 46A/26, Taman Sri Rampai, 53300, Setapak, WP, 27, Jalan 46a/26	+60341424818
@@ -3037,7 +3037,7 @@ Balqis Izham	12253	29490	68	93	1	LBKL, 131, Jln Gombak, Setapak, 53100	+60129546
 Bank Simpanan Nasional	30839	19984	178	93	0	57 Jalan Melati Utama 4, Setapak, 53100	+60341054421
 Banna Thai	20895	35866	3	93	1	1A Jalan Danau Niaga 1, Setapak, 53300	+60124703632
 Believe Fitness Sama Square	22989	41789	49	93	1	L1-01 & L1-02, First Floor, SAMA Square, Jalan 1/23c, Setapak, 53200	+60123574228
-Bhp	6718	10773	41	93	1	Jalan Makmur, Taman Sri Gombak, Batu Caves, 68100	
+Bhp	6718	10773	41	93	0	Jalan Makmur, Taman Sri Gombak, Batu Caves, 68100	
 Big Ben Education Group	16812	65490	427	93	0	B-0-10, Megan Avenue 2, Jalan Yap Kwang Seng, Jalan Yap Kwan Seng, Bandar Kuala Lumpur, 50450	+60358705588
 Brainy Bunch Setapak	23842	33990	106	93	1	Blok A-02-03A, Pusat Komersial Setapak Starparc Point Jalan, Taman, 53300	+601176011390
 Bubble Gum Wax	38593	39395	382	93	1	20G, Jalan Wangsa Delima 11, Setapak, 53300	+60125107796
@@ -3062,7 +3062,7 @@ Columbia Hotel	21083	36782	1	93	1	127 Jalan Genting Kelang, Setapak, 53200	+6034
 Commerze Capital Sdn Bhd	21128	64654	355	93	1	Unit C-10-3A, KL Trillion. 338, Jalan Tun Razak KL Triliion, Bandar Kuala Lumpur, 50400	+60327113129
 D Pinggiran Cafe	54408	45145	28	93	1	8, Jalan Pinggiran 1, Melawati, 68000	+60133804225
 DHD Car Zone Shop	13084	28611	87	93	1	Kedai No 2 & 3, Lot 503, Persinggahan Nur Restu, Batu 5 Off, Jln Gombak, Setapak, 53000	+60129668427
-DM Garage	26254	290	150	93	1	4 Jalan Gombak, 53100	+60142764320
+DM Garage	26254	290	150	93	0	4 Jalan Gombak, 53100	+60142764320
 Dapur Amiey	9597	12030	16	93	1	16, Jln 10, Batu Caves, 68100	+60147891949
 Dapur Labu Labi	23671	32929	10	93	1	47, Jalan 9/23e, Setapak, 53300	+601123239924
 Dewan Bedah Neurosurgery Hospital Kuala Lumpur	9984	58942	275	93	0	Hospital, Bandar Kuala Lumpur, 50586	
@@ -3074,7 +3074,7 @@ Diamond Square Block B	12197	40868	72	93	1	Diamond Regency Condominium, 19-1, Jl
 DobiQueen Laundry Service and Delivery	7059	9904	100	93	1	11 Jalan Sg 1/3, Batu Caves, 68100	+60380843737
 Don't Say Bojio	17613	38491	2	93	1	Jalan Genting Klang, A-1-3A, Plaza Prima Setapak, Jalan Prima Setapak, 53300	+60367321152
 Donut Panas Viral	17698	24049	126	93	1	Lorong Pasar, Gombak, 53100	+601136627785
-EZ Qurban	3840	9944	307	93	1	NO 79, JALAN 3, BATU CAVES CENTREPOINT, 68100	+60361861911
+EZ Qurban	3840	9944	307	0	0	NO 79, JALAN 3, BATU CAVES CENTREPOINT, 68100	+60361861911
 Elevate Gonstead Chiropractic	50454	33543	550	93	1	8-2A, Ukay Boulevard Jalan Ulu Kelang (MRR2), Batu 8 Ampang, Melawati, 68000	+601116160797
 Emay Hair and Beauty Saloon	31795	40902	224	93	1	16, Jalan 45a/26, Setapak, 53300	+60122696257
 Envy Hair Cut Design	46774	29593	111	93	1	No. 9126, Jalan Bandar 4, Melawati, 53100	+60125554698
@@ -3249,7 +3249,7 @@ REDSPEED motorsport	29729	19322	417	93	1	Lot-9LG, Jalan Melati Utama 4, Setapak,
 Racing Art Tyre Sdn Bhd	8664	8093	150	93	1	Seri Gombak, No. 60, Lorong Perusahaan Ringan 1, Batu Caves, 68100	+60166725309
 Rainbow Haven Child Care Centre 彩虹阁托育中心	35038	32005	278	93	1	Setapak	+601153801680
 Rampai Esteem Beauty	28870	38865	224	93	1	9 Jalan Rampai Niaga 3, Setapak, 53300	+60341435259
-Red Pepper htt	20138	37449	2	93	1	45 Jalan Genting Kelang, Setapak, 53000	+601158989382
+Red Pepper htt	20138	37449	2	93	0	45 Jalan Genting Kelang, Setapak, 53000	+601158989382
 Residensi Rampai	30236	38101	6	93	0	2, Jalan 1/27, Setapak, 53300	+60348209916
 Restaurant Lucky Setapak 行运美食中心	21856	44811	2	93	1	17,18, 19, Jalan Ayer Lombong, Setapak, 53200	+60340233263
 Restoran Berkayu 2 Tingkat	7321	26974	44	93	1	Jalan Cangkat, Setapak, 53100	
@@ -3264,7 +3264,7 @@ Roti John Titiwangsa	30037	63180	74	93	1	199, Jalan Datuk Keramat, Bandar Kuala 
 SMK Taman Melati	28470	20947	102	93	0	Jalan Melati Utama 2, Setapak, 53100	+60341055193
 SNR Auto Care	27539	41215	150	93	1	SRI RAMPAI, 16, Jln Seri Rejang 4, Setapak, 53300	+60162889425
 SRA Raja Muda Musa | Kuala Lumpur	14039	64693	40	93	1	Jalan Raja Muda Musa Kampung Bharu, Bandar Kuala Lumpur, 50300	+60326970249
-SS Luxury Auto Trading Sdn Bhd	18244	39287	61	93	1	23 Jalan Genting Kelang, Setapak, 53200	+60340321808
+SS Luxury Auto Trading Sdn Bhd	18244	39287	61	0	0	23 Jalan Genting Kelang, Setapak, 53200	+60340321808
 Safwan Din - Honda Sales Advisor KL	8641	51610	61	0	0	Lot 12 , Seksyen, 85A, Jalan Pahang, Bandar Kuala Lumpur, 53000	+60172997924
 Santai Corner	5518	9855	147	93	1	Jalan SG 1/4, Batu Caves, 68100	+601123815856
 Sasuke Outlet	22351	32321	321	93	1	15G, Block B, Platinum Walk Business Center, 2, Jln Langkawi, Setapak, 53300	+60341415204
@@ -3279,7 +3279,7 @@ Selayang mansion Flat	4710	62870	6	93	0	Jln Raja Laut, Bandar Kuala Lumpur, 5035
 Sentul Pasar	1741	44855	13	93	1	Kampung ChuBadak, Bandar Kuala Lumpur, 51000	+60173431060
 Sepiring	2150	62316	44	93	0	Lingkaran Syed Putra, Lot FK010, 1st Floor, South Court Mid Valley Megamall, Bandar Kuala Lumpur, 50350	+60328560460
 Sham Therapy Centre	2201	57347	466	93	1	A19, First Floor, Plaza Pekeliling, Jln Kampar, Bandar Kuala Lumpur, 50400	+60340410751
-Shin-Etsu Sdn. Bhd	48316	56376	72	93	1	2 Lorong Enggang 3, Ampang, 54200	+60342596600
+Shin-Etsu Sdn. Bhd	48316	56376	72	93	0	2 Lorong Enggang 3, Ampang, 54200	+60342596600
 Sk Klang Gate	38024	25368	50	93	1	Setapak, 53100	+60341084646
 Sparato Pizza	6337	8589	47	93	1	56, Jalan SG 1/10, Batu Caves, 68100	+601159002100
 Sri Ehsan Tomyam	45437	29582	74	93	1	300-315, Lorong Perak, Melawati, 53100	+60123547688
@@ -3403,7 +3403,7 @@ Chiropractic First	29906	18804	550	92	1	G3-07, 3rd Floor, KL East Mall, 823, Jln
 City Square	19717	64371	92	92	1	Jalan Tun Razak, Kuala Lumpur, Malaysia, Bandar Kuala Lumpur, 50400	
 Classic Chair System	7594	34278	86	92	1	Lian Hin Rubber Factory, Lot 2103, Block E-1, Jalan Kampung Bandar Dalam, Wilayah Persekutuan, Setapak, 51100	+60162285852
 D Laksa Melawati Mall	44264	29243	32	92	0	Pusat, LG 29, 355 Jalan, Jln Bandar Melawati, 53100	+60126928667
-DM Garage	20395	4258	150	92	1	4 Jalan Gombak, 53100	+60142764320
+DM Garage	20395	4258	150	0	0	4 Jalan Gombak, 53100	+60142764320
 DQ Hair & Beauty	1194	21625	224	92	1	Fasa 2, 31-1, Jalan 57/10, Batu, 68100	+60123253579
 Dak Bistro	12344	40655	2	92	1	17, Jalan Semarak Api 2, Setapak, 53000	+60327022921
 Dayah Satay	6302	28718	2	92	1	Jln Kampung Padang Balang, Setapak, 53100	+60182205469
@@ -3429,7 +3429,7 @@ GSC KL East Mall	30543	18935	65	92	0	G3-18, Level G3, Jln Lingkaran Tengah 2, Se
 German Car Mechanics	36437	24267	150	92	1	1 & 3, Jalan 3/4c, Setapak, 53100	+60341069395
 Gym	3441	61891	49	92	1	Tomei, 100 Jalan Putra, Bandar Kuala Lumpur, 50350	
 HONDA G-MART AUTOWORLD - Jalan Pahang	20411	39924	61	92	1	85a Jalan Pahang, Bandar Kuala Lumpur, 53000	+60102000460
-HOUSE of jambul	18829	40626	273	92	1	258 Jalan Ayer Jerneh, Setapak, 53200	
+HOUSE of jambul	18829	40626	273	0	0	258 Jalan Ayer Jerneh, Setapak, 53200	
 Hamdan's Roti Canai	6707	62634	2	92	1	497, Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur, 50350	+60176942280
 Health Lane Family Pharmacy Taman Setiawangsa	38786	53838	181	92	0	33G, Jalan Setiawangsa 11a, Ampang, 54200	+60328587171
 Hidayah Travel & Tours	45454	31813	8	92	1	2753-B, Tingkat 1, Jalan Changkat Permata, Taman Permata, Melawati, 53300	+60341063151
@@ -3543,7 +3543,7 @@ Red Chairs	41670	39325	3	92	1	10 Jalan Wangsa Delima 6, Setapak, 53300
 Red Garage Malaysia	18915	64139	268	92	1	14 Jalan Liew Weng Chee, Bandar Kuala Lumpur, 50450	+60132626661
 Regalia Residence	2514	64098	1	92	0	Regalia Residence, Jalan Anjung Putra, 2, Jln Sultan Ismail, Bandar Kuala Lumpur, 50480	+60124221883
 Rembayung	10553	62403	2	92	0	28 Jalan Daud, Bandar Kuala Lumpur, 50300	
-Residensi Hektar	10245	36541	592	92	1	356, Jalan Gombak, Taman Setapak, 53100	+60123288307
+Residensi Hektar	10245	36541	592	92	0	356, Jalan Gombak, Taman Setapak, 53100	+60123288307
 Restaurant Al Bidayah	56	36114	16	92	1	AG-21, 8, Jln Sentul Pasar, Setapak, 51000	+60340238121
 Restaurant Mani Curry House	802	39614	60	92	1	2048, Jalan Sentul Pasar Dalam, Setapak, 51000	+60125173556
 Restaurant Pegaga	50113	33559	2	92	1	Jalan Lingkaran Tengah 2,Ampang, Ampang, Melawati, 68000	+60341616569
@@ -3612,7 +3612,7 @@ Tgv	39162	38671	65	92	1	Setapak, 53300
 Thai Hot Mookata	20843	35278	186	92	1	26 Jalan Danau Niaga 1, Setapak, 53300	+60341418758
 Thds team hairdressing salon	17197	38741	111	92	1	29, Jalan Prima Setapak 5 pusat perniagaan prima, 53000	+60340237653
 The Aboos Barbershop	44697	28655	110	92	0	urban 1, 339, Lorong Sarawak, Melawati, 53100	+60102345651
-The Barn Wedding Hall	10245	36541	72	92	0	BatuMudaTambahan, Setapak, 51100	+60123594780
+The Barn Wedding Hall	10245	36541	72	0	0	BatuMudaTambahan, Setapak, 51100	+60123594780
 The Barn Wedding Hall	239	29126	72	92	0	BatuMudaTambahan, Setapak, 51100	+60123594780
 The Haute	28410	59246	6	92	1	The Haute Gurney KL, No. 3, Jalan Bukit Keramat, Setapak, 54000	+60166608933
 The Nest-Sierra Cube Sdn Bhd	17970	37926	243	92	1	Jalan 2/23D, Setapak, 53300	+60340219199
@@ -3752,7 +3752,7 @@ Gerai Ah Kow	11309	60792	152	91	1	Jalan Raja Muda Abdul Aziz, Bandar Kuala Lumpu
 Gezal Minhat	42336	29443	72	91	1	Tingkat 6 Prima Wisma LJT Lorong Perak, Taman Melawati, 53000 Kuala Lumpur, 53100	+60167728120
 Giant	3675	11388	13	91	0	1,Jalan Bintang,Pusat Bandar Rawang, Batu Caves, 48000	+60360920161
 Gloria Jean's Coffee	17663	61125	10	91	1	Menara 238, Bandar Kuala Lumpur	
-Gloria Jean's Coffee	39236	38637	10	91	1	Menara 238, Bandar Kuala Lumpur	
+Gloria Jean's Coffee	39236	38637	10	0	0	Menara 238, Bandar Kuala Lumpur	
 Golf Trip Malaysia	31328	41588	369	91	1	Suite 2-2-46 Wisma Sri Rampai, Jalan 34/26 Taman Sri Rampai, Ampang, 53300	+60126851218
 Gombak Horse Riding Club	41028	581	608	91	1	Lot 5639, Jln Sungai Pusu, Majlis Perbandaran Selayang, 53100	+60122702212
 Gong Cha	38798	38791	167	91	1	Lot GK-01C, Wangsa Walk Mall, Wangsa Avenue, No, 9, Jalan Wangsa Perdana 1, Setapak, 53300	+60379325328
@@ -3891,11 +3891,11 @@ Rakuzen	2173	62217	164	91	1	Sunway Putra Mall , Jalan Putra, Bandar Kuala Lumpur
 Regalia Residence: Deluxe 2-Bedroom 3 Beds Family Apartment	2269	64349	80	91	1	Bandar Kuala Lumpur	+60122756899
 Rehat Rehat	23165	34083	23	91	0	S54, KIPMall Setapak, 67, Jln Taman Ibu Kota, 53300	+60341443022
 RentNow Apartments	3493	61769	70	91	1	Bistari Towers, Southern Block, First Floor Lobby, Jalan 64/1D, Off,, Jalan Putra, Bandar Kuala Lumpur, 50350	+60340436090
-Residensi Hektar	13915	28529	592	91	1	356, Jalan Gombak, Taman Setapak, 53100	+60123288307
+Residensi Hektar	13915	28529	592	0	0	356, Jalan Gombak, Taman Setapak, 53100	+60123288307
 Restoran Fairos	17260	39112	60	91	1	No. 26, Jalan Prima Setapak 3, Off Jalan Genting Klang, 53300	+60356376786
 Restoran Nasi Kandar Ar Raaziq	3470	61976	60	91	1	2, Jalan Chow Kit Kiri, Bandar Kuala Lumpur, 50350	+601175178372
 Restoran Nasi Kandar Deen	21157	32419	2	91	1	G23, Platinum Lake Condo, Jln Langkawi, Setapak, 53300	+60187606090
-Restoran New ManLee Bak Kut Teh	20656	37646	2	91	1	43 Jalan Genting Kelang, Setapak, 53000	+60123776865
+Restoran New ManLee Bak Kut Teh	20656	37646	2	91	0	43 Jalan Genting Kelang, Setapak, 53000	+60123776865
 Restoran Thaqwa Corner	380	31470	60	91	1	S-G-01 Maxim Citylights Sentul, Setapak, 47000	+60123406786
 Rising Sun Industries	54123	41227	522	91	1	LOT 15, BATU 7, JALAN ULU KLANG, Melawati, 68000	+60192638911
 Rojak Sameem	11434	11896	2	91	1	224, Jalan 4, Batu Caves, 68100	
@@ -3951,7 +3951,7 @@ Tint Master	14330	43658	157	91	1	65, Jalan Genting Kelang, Setapak, 53300	+60162
 Tint Solution	23523	35806	61	91	1	Setapak, 53300	+60341431535
 Transit Bayu Mewah 美铧安亲班	22926	61096	50	91	1	2 Jalan Maktab 5, Bandar Kuala Lumpur, 54000	+60322025767
 Tri-D Travel and Tours	39424	39103	8	91	1	HQ):No. 27, Ground Floor, Link, Jalan Wangsa Delima 12, Setapak, 53300	+60341497815
-Troka Coffee	38838	31200	2	91	1	04 Jalan Bandar 3, Melawati, 53100	+60341019466
+Troka Coffee	38838	31200	2	91	0	04 Jalan Bandar 3, Melawati, 53100	+60341019466
 True Harmony Wangsa Maju	39355	39169	224	91	1	21G, Jalan Wangsa Delima 12, Setapak, 53300	+60168895669
 U Optics Optical Center	21936	24044	258	91	1	53100, G-15,M3 Mall, Jln Madrasah, Setapak	+60183888975
 U.S. Polo Assn.	43969	29639	239	91	1	Gf - 24, Melawati Mall, 355, Jln Bandar Melawati, 53100	+60392128450
@@ -3990,7 +3990,7 @@ AAP Shop	24365	3381	241	90	1	LOT 1428, NO 36, Jalan Gombak BT 8, 53100	+60146405
 ATAH Menengah	21395	61446	287	90	1	19 Jalan Gurney 3, Bandar Kuala Lumpur, 54000	+60136070894
 Aafiya Rehab	33917	43689	295	90	1	21-B, Block B, Plaza Wangsa Maju, Jalan Maju Ria 1, Setapak, 53300	+60177178633
 Afiq Travel and Tours	6570	15803	8	90	1	No. 9, Jln PPS 1, Batu Caves, 68100	+60348207908
-Afqaya Business Services	9921	64457	349	90	0	1 Jalan Selaman 1/1, Ampang, 68000	+60342669762
+Afqaya Business Services	9921	64457	349	0	0	1 Jalan Selaman 1/1, Ampang, 68000	+60342669762
 Air Terjun Mini Jeram	63783	24283	42	90	0	Hk 017, Jalan Taman Zooview, Ulu Kelang, 68000	+60166002631
 Ajak Garden Nursery	17561	15465	38	90	1	4 Jalan Gombak, 53100	+60133211005
 Al-Murni	22721	35284	135	90	1	Setapak, 53200	+60341415255
@@ -4100,9 +4100,9 @@ Kedai Makan Besty Best	10410	6415	211	90	1	1 Jalan Sg 3/4, Batu Caves, 68100	+60
 Kedai Motor Sentul	2600	56633	150	90	1	628 Jalan Sentul, Bandar Kuala Lumpur, 50400	
 Kedai makan contoh	10763	65480	2	90	0	no 46 jalan nasi lemak,gombak, Bandar Kuala Lumpur, 53100	+60123456789
 Kee Cheong Auto Sdn Bhd	19808	40018	150	90	1	Lot 9, Jalan Perusahaan Kiri Kawasan, Lorong Perusahaan Ringan, Setapak, 53200	+60340222899
-Kelab Taekwondo WTF Dan Seni Bela Diri Cemerlang	36579	23908	317	90	1	2 Jalan Lingkaran Tengah 2, Ampang, 68000	+60135061983
-Kerabu Sani	35396	57597	385	90	1	Nasi Kerabu Sani.com,Jalan Au 1,Taman Keramat Permai, Melawati, 54200	+60162960419
-Kerabu Sani	34935	53602	385	90	1	Nasi Kerabu Sani.com,Jalan Au 1,Taman Keramat Permai, Melawati, 54200	+60162960419
+Kelab Taekwondo WTF Dan Seni Bela Diri Cemerlang	36579	23908	317	90	0	2 Jalan Lingkaran Tengah 2, Ampang, 68000	+60135061983
+Kerabu Sani	35396	57597	385	90	0	Nasi Kerabu Sani.com,Jalan Au 1,Taman Keramat Permai, Melawati, 54200	+60162960419
+Kerabu Sani	34935	53602	385	0	0	Nasi Kerabu Sani.com,Jalan Au 1,Taman Keramat Permai, Melawati, 54200	+60162960419
 Kg Kuala Ampang	44765	63192	64	90	0	Ampang	
 Khalil and Co	45482	29161	349	90	1	305-A, Lorong Perak, Melawati, 53100	+60341613993
 Kingsmen Brogue	45977	36089	239	90	1	39, Jalan AU 5D/10, Hulu Kelang, 54200	+60176022280
@@ -4135,8 +4135,8 @@ Mabros Shisha	22260	32186	216	90	1	Plantinum Walk, Setapak, 53300	+601130135689
 Madrasah As-Saadah	30976	35048	36	90	0	Jalan 3/27a, Setapak, 53300	+60341444192
 Madrasah Jumaeah	3601	30342	36	90	1	Jalan Mahasa, Setapak, 51000	
 Mahkamah Perusahaan Malaysia	17555	61953	133	90	1	Bandar Kuala Lumpur	+60392365000
-Mail Boxes Etc. - MBE KL Traders Square 运输服务	20809	32574	244	90	1	8 Jalan Gombak, Setapak, 53000	+60126908881
-Mail Boxes Etc. - MBE KL Traders Square 运输服务	10166	34848	244	90	1	8 Jalan Gombak, Setapak, 53000	+60126908881
+Mail Boxes Etc. - MBE KL Traders Square 运输服务	20809	32574	244	90	0	8 Jalan Gombak, Setapak, 53000	+60126908881
+Mail Boxes Etc. - MBE KL Traders Square 运输服务	10166	34848	244	0	0	8 Jalan Gombak, Setapak, 53000	+60126908881
 Mail Mee Rebus	5484	45643	2	90	1	178, Jalan Bahagia 2, Bandar Kuala Lumpur, 51000	+601126278625
 Mail Mee Rebus Penang	38599	52566	2	90	1	Gerai 4, Medan Selera, Jalan Setiawangsa 13, Ampang, 54200	+60123485221
 Marak Cafe	41904	55528	16	90	1	Jalan AU 2b, Hulu Kelang, 54200	+60194742093
@@ -4210,7 +4210,7 @@ Roti By d'Tandoor	26390	64943	60	90	0	82, Jalan Damai, Bandar Kuala Lumpur, 5500
 SK Seri Nilam	2144	24957	40	90	0	Taman Koperasi Polis Fasa 2, Setapak, 68100	+60361854178
 SML Motorcycle Sdn Bhd Sentul	1990	58288	268	90	1	301 Jalan Ipoh, Bandar Kuala Lumpur, 51200	+60108211939
 SRI Darul Adwa	6030	16059	50	90	1	11 Jalan PPS 2, Batu Caves, 68100	+60189606441
-Sabha Physio & Rehab Center Official	20195	11464	284	90	1	77-01, Jalan Prima SG 3, Prima Seri Gombak, Setapak, 68100	+60172294660
+Sabha Physio & Rehab Center Official	20195	11464	284	90	0	77-01, Jalan Prima SG 3, Prima Seri Gombak, Setapak, 68100	+60172294660
 Sakae Sushi	22169	31737	2	90	1	F12, First Floor, Kl Festival City, No.67, Jalan Taman Ibu Kota Taman Danau Kota, Setapak, 53300	+60341317218
 Saloma Steamboat & Grill Keramat AU3	50802	44840	2	90	1	14, Jalan 4/56, Hulu Kelang, 54200	+60143117736
 Samsung Setapak Central	23039	33688	53	90	0	Setapak Central Mall, FIRST FLOOR (LEVEL 1), LOT FK07 & FK08, 67, Jln Taman Ibu Kota, 53300	+60178997377
@@ -4218,7 +4218,7 @@ Season Optical Giant Setapak	15633	42605	188	90	1	Season Optical Giant Setapak G
 Sek Ren Keb Tmn Melawati 2	46705	28230	254	90	1	Taman melawati	
 Sellection	38980	41100	6	90	0	8 Jalan Wangsa Delima 6, Setapak, 53300	+60341420000
 Sen Hui Auto Parts	2406	54515	87	90	1	726, Jln Sentul, Bandar Kuala Lumpur, 51000	+601168135844
-Sentul Vegetarian Restaurant	1052	41745	2	90	1	1064 Jalan Sentul, Setapak, 51000	+60183824338
+Sentul Vegetarian Restaurant	1052	41745	2	0	0	1064 Jalan Sentul, Setapak, 51000	+60183824338
 Shahirah Tomyam Sentul	4471	45529	2	90	1	No.33 Kg Chubadak Jaya, Bandar Kuala Lumpur, 51000	+60199246673
 Shellambak_Official	60199	43880	16	90	1	Melawati	+601169993277
 Sila Tour & Travel	2474	57399	8	90	1	6, Jln Kampar, Bandar Kuala Lumpur, 51000	+60340411953
@@ -4236,7 +4236,7 @@ Stadium Mini Setiawangsa	38299	53763	277	90	1	1, Jalan Taman Setiawangsa, Ampang
 Star Go Child Care Centre	42336	33233	84	90	1	1, Jln Wangsa Ceria 7b, Setapak, 53300	+60193749742
 Supermarkets OTK	16230	28024	13	90	1	42-50, Jalan Jernai 3, Setapak, 53100	+60340248290
 Surau Al Mukmin	20934	10663	36	90	0	Surau Al Mukmin, Jalan Mutiara 1, Gombak, 53100	+60361777989
-Surau Al-Hijriah PPR Sri Aman	23074	65039	36	90	0	PPR Sri Aman, Bandar Kuala Lumpur, 52000	+60126553022
+Surau Al-Hijriah PPR Sri Aman	23074	65039	36	0	0	PPR Sri Aman, Bandar Kuala Lumpur, 52000	+60126553022
 Surau Jawa, Kampung Baru KL	15559	63535	36	90	1	Jalan Raja Tun Uda, Bandar Kuala Lumpur	
 Surau Nurul Iman	62674	25885	36	90	0	Hulu, Jalan Zooview, Melawati, 68000	+60145066156
 Surau Pinggiran 2	19473	531	36	90	1	15, Jalan Ahmad, Batu Caves, 53100	
@@ -4250,14 +4250,14 @@ Taman Hillview	51831	54850	27	90	0	2329 lorong 3/a taman hillview ampang, Melawa
 Taman Permata Kuala Lumpur	44367	36145	64	90	0	Setapak	
 Taman Sri Gombak,Selangor	6252	2366	64	90	0	Batu Caves	
 Taman Sri Ukay, KUL	43098	31331	64	90	0	Jalan 4, Taman Sri Ukay, Melawati	
-Taman Sri Ukay, KUL	51404	53399	64	90	0	Jalan 4, Taman Sri Ukay, Melawati	
+Taman Sri Ukay, KUL	51404	53399	64	0	0	Jalan 4, Taman Sri Ukay, Melawati	
 Taska BM Mutiara Hati Taman Keramat AU2	42262	55977	84	90	1	NO. 2, JALAN AU 2B/1, TAMAN KERAMAT, Hulu Kelang, 54200	+601137624596
 Teratak Spa	1854	62018	23	90	1	4th Floor, Seri Pacific Hotel, Jalan Putra, Bandar Kuala Lumpur, 50350	+60194493121
 Thai Pan Buffet Steamboat and Grill	32273	32294	3	90	1	Jalan Genting Klang, Wangsa Maju, Wilayah Persekutuan, Malaysia, Setapak, 53300	+60142208879
 The Malaysian AIDS Council	2582	49296	98	90	1	Shop Office, 12, Jalan 13/48A, The Boulevard, Off, Jln Sentul, Bandar Kuala Lumpur, 51000	+60340474222
 The Sanctuary Tamil Church	23045	39055	145	90	1	15-4, Jalan 10/23A, Off, Jalan Usahawan 5, Setapak, 53300	+601126888200
 Tiga Ikan	35589	24330	292	90	1	9 Jalan Wangsa Perdana 1, Setapak, 53300	+601167721698
-Tikka & Tandoor	21805	29416	60	90	1	5 Jalan 1B/6, Setapak, 53300	+60172133937
+Tikka & Tandoor	21805	29416	60	90	0	5 Jalan 1B/6, Setapak, 53300	+60172133937
 Time Toybar	4981	63299	356	90	0	107, Jln Raja Laut, Bandar Kuala Lumpur, 50350	+60340400068
 Titiwangsa Lake Gardens	13221	54128	27	90	1	Jalan Kuantan, Bandar Kuala Lumpur, 53200	
 Tokyo Megane Optometry & Hearing Aids	7378	62430	258	90	1	3 Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur, 50350	+60173279493
@@ -4283,7 +4283,7 @@ Warung Pokok Ketapang	52070	45832	44	90	1	1, Jalan AU 3/27, Melawati, 54200	+601
 Western Onion	15445	63592	2	90	1	Madrasah Rajaiyah, Depan, 11, Jln Datok Abdul Malik, Bandar Kuala Lumpur, 50300	+601155555356
 Wisma Tatt Khalsa	8111	63554	72	90	1	Gb 36, Lorong Raja Bot, Bandar Kuala Lumpur, 50300	+919853000750
 Wisma Veteran	25844	57268	314	90	1	4, Jalan Kent 7, Setapak, 57000	+60192456517
-Wolf & Turtle Coffee	50614	32848	10	90	1	K2, The Stories of Taman Tunku, Melawati	+60348207918
+Wolf & Turtle Coffee	50614	32848	10	0	0	K2, The Stories of Taman Tunku, Melawati	+60348207918
 World Wise International Language Centre	24337	34057	427	90	1	E-03-10, StarParc Point, Jalan Genting Kelang, Setapak, 53300	+60199992427
 XL Fitness	42763	28891	49	90	1	B3-G3 Gaya Kondo, Melawati, 53100	
 Yana Rich Hair and Beauty Salon	30480	62494	224	90	1	1X, Jalan Keramat, Bandar Kuala Lumpur, 54000	+60143217956
@@ -4301,7 +4301,7 @@ sun rose unisex saloon beauty spa	11371	12653	224	90	1	NO 18, BAZAAR MPS, TAMAN 
 太阳花学园 Sunflower Academy	31072	30492	50	0	0	23 Jalan Cerdas 1, Cheras (Kuala Lumpur), 56000	+60182022342
 明香茶餐室	9876	6463	242	90	0	No 2 Jalan 3/5, Batu Caves	+60162899037
 松竹梅茶室	44839	63267	242	90	1	No 238, Lorong Awan 10, Ampang, 68000	+60123092362
-桃林素食直播台 TL Vegetarian Food Trading	1057	45286	184	90	1	B-1-11, Boulevard Business Park @ Pusat Komersial Jalan Kuching, No. 115, Jalan Kepayang, Taman Kok Lian, Off Jalan Kuching, Batu, 51200	+60196688285
+桃林素食直播台 TL Vegetarian Food Trading	1057	45286	184	0	0	B-1-11, Boulevard Business Park @ Pusat Komersial Jalan Kuching, No. 115, Jalan Kepayang, Taman Kok Lian, Off Jalan Kuching, Batu, 51200	+60196688285
 26SamudraJaya	21133	32359	222	89	0	Kiosk 4, MyMydin, PV12 Condo, Setapak, 53300	+60132057996
 A&W Restaurant	22658	33342	32	89	1	Central Mall, AG36, Setapak, 67, Jln Taman Ibu Kota, 53300	+60341317257
 ARL AutoCare GarageZ	46216	35287	150	89	1	2 Jalan Ampang, 68000	+60182206779
@@ -4313,7 +4313,7 @@ AlloyMtd Group of Companies	3634	10120	243	89	1	Batu Caves	+60361951111
 Anak Din Nasi Kukus	15598	36340	10	89	1	3/23f, Jln Langkawi, Setapak, 53000	+60136333973
 Aqua Wash Laundry	31038	62257	100	89	1	Jalan Keramat Dalam, Bandar Kuala Lumpur, 54000	+60133609498
 Arkitek ICB	39025	48323	545	89	1	14-1, Jalan 11/55c, Setapak, 54200	+60342567750
-Aruaru Community	10034	32120	232	89	1	4 Jalan Gombak, Setapak, 53000	+601116683450
+Aruaru Community	10034	32120	232	0	0	4 Jalan Gombak, Setapak, 53000	+601116683450
 As Bismi Mini Mart	1678	41035	13	89	1	11, Jalan Taman Dato Senu, Setapak, 51000	+601133338220
 Awin Auto Pro Car Care	19627	38219	150	89	0	No.126-G-12, Metro Genting Kelang, Jalan Genting Kelang, Setapak, 53300	+601116498498
 B.Live Pharmacy	15012	37092	181	89	1	No39, Jalan 1/23f, Setapak, 53300	+60172972359
@@ -4506,7 +4506,7 @@ Qazi Restoran	5677	61369	2	89	1	33 Jalan Ipoh, Bandar Kuala Lumpur, 50400	+60116
 Qitthaus Pet Grooming & Hotel - Cat Boarding	30492	42098	315	89	1	Jalan Megan Setapak 1, 53300	+60175232397
 Qualiteeth Dental Clinic Sri Gombak	7213	4009	35	89	1	5 Jalan Sg 1/1, Batu Caves, 68100	+60183993775
 RNJ Humanitarian	20605	9698	30	89	1	21 Jalan 1, Melawati, 53100	+60135631544
-Radiology Department Hospital Pusrawi	17777	61033	188	89	1	232 Jalan Tun Razak, Bandar Kuala Lumpur, 53200	+60326875015
+Radiology Department Hospital Pusrawi	17777	61033	188	89	0	232 Jalan Tun Razak, Bandar Kuala Lumpur, 53200	+60326875015
 Ragdoll Catfe Setapak	21248	36000	142	89	1	No 60-1, Plaza Usahawan Crystal Ville, Off, Jalan Danau Niaga 1, Setapak, 53300	+60123901026
 Randevú Coffee	41375	37735	10	89	1	5 Jalan Wangsa Delima, Setapak, 53300	
 Rasta love shisha	41335	39267	216	89	1	23 Jalan 2/27F, Setapak, 53300	+60194420654
@@ -4564,13 +4564,13 @@ Texabit Sdn Bhd	40027	52800	426	89	1	LOT 6-6-6, LEVEL 6, PRIMA PENINSULA, Jalan 
 The Basikal	12845	50920	462	89	1	23, Jalan Titiwangsa, Bandar Kuala Lumpur, 53200	+60126459560
 Tod's Western Street	12669	385	2	89	1	117, 73, Jalan SG 8/7, Batu Caves, 68100	+60122337364
 Trichy Spice Restaurant	19393	38473	60	89	1	5 Jalan Genting Kelang, Setapak, 53000	+60340310181
-Troka Coffee	44356	29470	2	89	1	04 Jalan Bandar 3, Melawati, 53100	+60341019466
+Troka Coffee	44356	29470	2	0	0	04 Jalan Bandar 3, Melawati, 53100	+60341019466
 Tumpuan Vacation Sdn Bhd	41949	38809	8	89	1	Jalan Wangsa Delima 6, Setapak, 53300	+60123990645
 Twh Dream	29547	64502	72	89	1	8 Jalan Mesra, Bandar Kuala Lumpur, 54000	
 Uilfu Auto Parts	882	15420	150	89	0	8, Jalan Dbp 3, Batu Caves, 68100	+60361888700
 Urut Terapeutik & Penjagaan By Pusat Rawatan Panji Alam Gombak	8158	10052	172	89	1	1-93, Jalan Prima SG 3, Batu Caves, 68100	+60185729125
 Ustaz PC	7708	9316	380	89	1	No. 8, Floor 1, Taman, Jalan Prima SG 1, Batu Caves, 68100	+60103151306
-VIP Care Auto Accessories	23546	33269	61	89	1	2A Jalan Rampai Niaga, Setapak, 53300	+60348205678
+VIP Care Auto Accessories	23546	33269	61	89	0	2A Jalan Rampai Niaga, Setapak, 53300	+60348205678
 Vaporiz Ecig	25224	18008	286	89	1	1 Jalan Taman Melati 1, Setapak, 53100	+60163750548
 Viciously Fast Garage	27807	39811	6	89	0	BENGKEL MOTOR VF3i KL Lot 2490, Jalan Kilang, 53300 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur  https://wa.me/60123004480 https://maps.app.goo.gl/H77qPjTyLD5bqt82A, Setapak	+60123004480
 WRC Auto Sdn Bhd	29280	30671	61	89	1	N 0 3 Jalan 3/27F, Jalan Genting Kelang, Setapak, 53300	+60341438628
@@ -4809,7 +4809,7 @@ The Fairway View Cafe	15951	52624	28	88	1	Jalan Temerloh, Taman Tasik Titiwangsa
 The Farm Coffee	21726	35774	10	88	1	13 Jalan Genting Kelang, Setapak, 53000	
 The Fish Bowl	44219	28924	523	88	1	Jln Bandar Melawati, 53100	+60123018742
 The Saffron Condominium	250	51820	243	88	1	Jalan Perhentian, Sentul, 51100 Sentul, Wilayah Persekutuan, Bandar Kuala Lumpur, 51000	+60122148748
-Tikka & Tandoor	23848	40991	60	88	1	5 Jalan 1B/6, Setapak, 53300	+60172133937
+Tikka & Tandoor	23848	40991	60	0	0	5 Jalan 1B/6, Setapak, 53300	+60172133937
 Toptuna	38985	38658	28	88	1	GL-03 & FL-03, Wangsa Walk Mall, Setapak, 53300	+60341315151
 UKM Optometry	8823	61567	188	88	1	61 Jalan Raja Muda Abdul Aziz, Bandar Kuala Lumpur, 50300	
 UMH Travel and Services	12185	41154	8	88	1	Diamond Square Business Centre, Suite 1-5-20, Jalan 1/50, Off Jalan Gombak, Setapak, 53000	+60340224444
@@ -4851,7 +4851,7 @@ Achik Printing Taman Permata	46137	32829	222	87	1	2716-2718, Jalan Permata 4, Me
 Adnan Computer & Phone	36067	24699	259	87	1	13 Jalan 3/4C, Setapak, 53100	+60182334479
 Affin Bank Setapak	16179	42047	178	87	0	159, 161, Jalan Genting Kelang, Setapak, 53200	+60382302222
 Afiya Muslimah Salon	42820	30121	224	87	1	No 275A, Jalan Bandar 11 Taman Melawati WP, 53100	+60192903529
-Aidan Group of Companies	21447	37139	98	87	1	1 Jalan 2A/27A, Setapak, 53300	+60341430572
+Aidan Group of Companies	21447	37139	98	87	0	1 Jalan 2A/27A, Setapak, 53300	+60341430572
 Al Amin Edu Oasis Sdn Bhd	42786	30323	72	87	1	271-B, Jalan Bandar 11, Melawati, 53100	+60193063412
 AlBaghdadi Playtime Centre APC Keramat AU3	45590	55898	106	87	1	1 Jalan AU 2C/1, Ampang, 54200	+60192558072
 Arokaya House	2224	62443	172	87	1	fifth floor, The Mall, 5-21, Jalan Putra, Bandar Kuala Lumpur, 50300	+60323810785
@@ -4874,8 +4874,8 @@ Brotherworks Training Center	22448	33083	50	87	1	Platinum Walk 43-1, Blok F, Lev
 Bsn	44606	30097	178	87	1	Jalan Bandar 13, Taman Melawati, 53100	+60341058453
 Bunker Hotel & Restaurant	7457	53853	1	87	1	49, Jalan Sarikei, Bandar Kuala Lumpur, 53000	+60340312557
 Butik Mariposa, Sunway Putra Mall	2258	62274	92	87	0	Lot 4.100 Level 4 Sunway Putra Malll, Bandar Kuala Lumpur, 50350	
-Caracas Auto	27602	40635	189	87	1	Caracas Auto (Sri Rampai), Setapak, 53300	+60162304146
-Caracas Auto	14660	40796	189	87	1	Caracas Auto (Sri Rampai), Setapak, 53300	+60162304146
+Caracas Auto	27602	40635	189	87	0	Caracas Auto (Sri Rampai), Setapak, 53300	+60162304146
+Caracas Auto	14660	40796	189	0	0	Caracas Auto (Sri Rampai), Setapak, 53300	+60162304146
 Chek's Bawal Hangat Keramat	45437	55308	139	87	1	21, Jalan AU 2c/1, Hulu Kelang, 68000	+60123979432
 Citrus Hotel	4369	64729	1	87	1	51 Jalan Tiong Nam Off Jalan Raja Laut, Bandar Kuala Lumpur, 50350	+60391959999
 Clever P. Ramlee Daycare Tuition Centre	14956	40560	287	87	1	5, Lorong Bunga China, Setapak, 53000	+60189122115
@@ -4940,7 +4940,7 @@ Kedai Kek Hidayah	6217	11286	68	87	1	Batu Caves, 68100	+60361894654
 Kedai Makan Sate Padang Pak Saf	12321	65047	108	87	1	18-19, Persimpangan (Junction) Jalan Raja Muda Musa, &, Jalan Hassan Salleh, Bandar Kuala Lumpur, 50300	+60136442064
 Kee Nguyễn - Vietnam Coffee	13926	64480	10	87	0	51a Jalan Raja Muda Musa, Bandar Kuala Lumpur, 50300	
 Keedsflix Campus Setiawangsa	36670	54710	287	87	1	18-1 & 20-1, Jalan AU 1a/4c, Ampang, 54200	+60102823380
-Kelab Taekwondo WTF Dan Seni Bela Diri Cemerlang	28740	26750	317	87	0	2 Jalan Lingkaran Tengah 2, Ampang, 68000	+60135061983
+Kelab Taekwondo WTF Dan Seni Bela Diri Cemerlang	28740	26750	317	0	0	2 Jalan Lingkaran Tengah 2, Ampang, 68000	+60135061983
 Kg Klang Gate Baru	37802	22797	64	87	0	Setapak	
 Kg. Sg. Merali, Gombak	8322	36186	64	87	0	Lorong Balai Raya, Setapak	+60142298179
 Kgb Auto Work	12942	64958	150	87	1	31 Jalan Raja Uda, Bandar Kuala Lumpur, 50300	+60172732371
@@ -4995,7 +4995,7 @@ Nasi Ayam Naga	19638	58671	152	87	0	26a Jalan 54/26, Setapak, 53300	+60112920388
 Nasi Jelapang Utara	40192	52884	13	87	1	6 Jalan Taman Setiawangsa, Hulu Kelang, 54200	+60167551786
 Nasi Kandar Deen Bistro	46859	30301	60	87	1	No 1, 3, Jln Bandar, Melawati, 53100	+601111884786
 Nazrin Shah Tailor	43593	30092	337	87	1	259, Jalan Bandar 12, Melawati, 53100	+60341621641
-No 54 JAYA BARU Workshop	40573	57123	150	87	1	42 Jalan AU 1C/3K, Ampang, 54200	+60195247001
+No 54 JAYA BARU Workshop	40573	57123	150	0	0	42 Jalan AU 1C/3K, Ampang, 54200	+60195247001
 Nuzul'S Tomyam & Seefood	5000	41718	16	87	1	28, Jalan Dato Senu 30, Setapak, 51000	+60104212279
 OLIVE HOUSE Hulu Kelang	27437	20761	188	87	1	8 Jalan Taman Melati 2, Setapak, 53100	+60173860106
 Old Town Kopitiam Cheras	8357	53043	2	87	1	No. 12, Jalan Pahang, Bandar Kuala Lumpur, 53200	+60340210768
@@ -5033,7 +5033,7 @@ SHA Food Court	22511	21077	2	87	1	Persiaran Pertahanan, Gombak, 53100	+601333078
 SHAM’s Banana Leaf Restaurant	45886	30909	60	87	1	37 Jalan Bandar 1, Melawati, 53100	+60341089337
 SK Taman Setia	21743	19080	50	87	1	Jalan Akik, Taman Setia, Batu Caves, 53100	+60361884104
 SRITI Al-Abqari Gombak	10467	6620	52	87	1	Wisma Cerdas, 38B, Jalan SG 3/2, Batu Caves, 68100	+601158989522
-Sabha Physio & Rehab Center Official	17965	37898	284	87	1	77-01, Jalan Prima SG 3, Prima Seri Gombak, Setapak, 68100	+60172294660
+Sabha Physio & Rehab Center Official	17965	37898	284	0	0	77-01, Jalan Prima SG 3, Prima Seri Gombak, Setapak, 68100	+60172294660
 Safuan Travel and Holidays	7025	64942	8	87	1	Lot 1-05A, 1st Floor, Safuan Plaza, Jln Raja Alang, Bandar Kuala Lumpur, 50350	+60326978033
 Satay Padang Jalan Raja Alang	9108	64658	74	87	1	34 Jalan Raja Alang, Bandar Kuala Lumpur, 50300	+601121019332
 Sayang Dialysis Wangsa Maju	41118	37859	295	87	1	26 & 26-1, Jln Wangsa Delima 2A, Setapak, 53300	+60341492015
@@ -5076,7 +5076,7 @@ Tmn Setiawangsa	38814	51275	64	87	0	Ampang
 To Power PC	9779	34784	259	87	1	A-03A-2, PLAZA KLTS KL TRADERS SQUARE, Jalan Gombak, Setapak, 53000	+60193788566
 Tune Wow Malaysia	9671	35331	47	87	1	5 Jalan Gombak, Setapak, 53000	+601169226297
 Utm Jalan Semarak	23284	56828	56	87	1	UTM International Campus, Kuala Lumpur	+60326154100
-VIP Care Auto Accessories	28961	38750	61	87	1	2A Jalan Rampai Niaga, Setapak, 53300	+60348205678
+VIP Care Auto Accessories	28961	38750	61	0	0	2A Jalan Rampai Niaga, Setapak, 53300	+60348205678
 Vintage Night Market	8328	63196	252	87	1	Jalan Raja Bot, Bandar Kuala Lumpur, 50300	
 WELCOME 786 Pakistani Restaurant	3908	59918	2	87	1	128, Jln Sultan Azlan Shah, Bandar Kuala Lumpur, 51200	+60340509011
 Wad Pesakit Separa Kritikal,Hospital Kuala Lumpur[wad Kuning]	8328	58506	275	87	1	Bandar Kuala Lumpur	
@@ -5110,7 +5110,7 @@ Adnaa Kuala Lumpur	29673	20823	25	86	1	Adnaa Kuala Lumpur, Setapak, 53100	+60182
 Aeda Perodua 4U	19524	62030	61	86	0	No 2A, Jalan Persiaran Gurney, 54000, Kuala Lumpur, Bandar Kuala Lumpur	+60126684531
 Afil Adjusters & Investigators	31072	35936	270	86	1	34-1, Jalan 2a/27a, Setapak, 53300	+60341439140
 Ai Health Relax & Reflexology	46506	30169	281	86	1	9, Jln Bandar 3, Melawati, 53100	+60122529595
-Aidan Group of Companies	16765	41567	98	86	1	1 Jalan 2A/27A, Setapak, 53300	+60341430572
+Aidan Group of Companies	16765	41567	98	0	0	1 Jalan 2A/27A, Setapak, 53300	+60341430572
 Air Jagung	90	27906	16	86	1	Jalan 2/12b, Setapak, 51100	
 Apt	45391	54784	224	86	1	Aeon AU2 Shopping Centre, Lot G61, Jalan 37/56, Hulu Kelang, 68000	+60342511888
 Arah Tenang Sdn Bhd	12163	41294	651	86	1	1-3-12, Block C, Business Centre, Diamond Square, Off, Jln Gombak, Setapak, 53000	+60340315452
@@ -5205,7 +5205,7 @@ Kedai Ikan Kuan Sang	48099	60041	273	86	1	Lot 6, Jalan Hulu Kelang, Ampang, 6800
 Kedai Makan Che Yah Kerutuk Itik Serati	49840	36508	44	86	1	Lot 11, Jln. AU 5, Melawati, 68000	+60192435312
 Kedai Vitamin Gombak dan Batu Caves	7088	14659	395	86	1	169 Jalan Samudera Selatan 7, Batu Caves, 68100	+60123390665
 Kelumpuk Mawar	48286	49545	243	86	1	Jalan 16/56, Hulu Kelang, 54200	+601111867838
-Kemensah Heights Bungalow	55011	27021	243	86	1	Kemensah Heights Resort Retreat, 57 Jalan 7, Ampang, 68000	+60175148588
+Kemensah Heights Bungalow	55011	27021	243	86	0	Kemensah Heights Resort Retreat, 57 Jalan 7, Ampang, 68000	+60175148588
 Keropok Lekor Fresh	21025	4411	55	86	1	Lot 1436, Batu 7¾, Jln Gombak, 53100	+60173708004
 Kg Bharu	8340	63232	116	86	1	Jalan Raja Bot, Bandar Kuala Lumpur, 50300	+601123324066
 Kg Seri Gombak Indah	4858	6179	64	86	0	Batu Caves	
@@ -5268,7 +5268,7 @@ Pusat Tuisyen Satu	12276	40631	433	86	1	1st Floor, Blok C Diamond Square, Jalan 
 Pv20 Platinum Lake Setapak Jalan Usahawan Kuala Lumpur	24308	38091	6	86	0	5 Jalan Usahawan, Setapak, 53200	
 Qeqoz Doorgifts	11207	34691	191	86	1	88-G & 87-2, KL, Traders Square, Jln Gombak, Setapak, 53000	+60136628829
 RINI MAJU Corner	40772	31552	28	86	1	4 Jalan Wangsa Budi 4, Setapak, 53300	+601163667185
-Radiology Department Hospital Pusrawi	15490	59565	188	86	0	232 Jalan Tun Razak, Bandar Kuala Lumpur, 53200	+60326875015
+Radiology Department Hospital Pusrawi	15490	59565	188	0	0	232 Jalan Tun Razak, Bandar Kuala Lumpur, 53200	+60326875015
 Radiotherapy and Oncology Institute	9870	58551	188	86	1	Hospital Kuala Lumpur, Bandar Kuala Lumpur, 50586	+60326155555
 Regalia Hotel	2941	64190	1	86	1	2 Jalan Pasar, Bandar Kuala Lumpur, 55100	+60172929769
 Restaurant Baba Seafood	24757	2691	3	86	1	Sungai Batu 8, Gombak	
@@ -5421,7 +5421,7 @@ Durian runtuh starpacr point	24587	34531	2	85	1	Jalan Danau Kota, Setapak, 53100
 DwiSha Photography	4363	50550	6	85	0	No 834, Jalan Sentul, Kuala Lumpur, 51000	+60163115323
 Dyno Dragon Motorsport	5512	4453	268	85	1	8A, Jalan TIB 3/3, Batu Caves, 68100	+60162936362
 Dyslexia Gombak Enrichment Care Center	12606	552	50	85	1	63a Jalan Sg 8/7, Batu Caves, 68100	+60361776179
-ETC Cleaning Services Sdn Bhd - Your Integrated Professional Soft Services Provider	15235	22269	1143	85	0	B1-01, Wisma E&C, No. 2, Lorong Dungun Kiri, Kuala Lumpur, 50490	+60327014882
+ETC Cleaning Services Sdn Bhd - Your Integrated Professional Soft Services Provider	15235	22269	1143	0	0	B1-01, Wisma E&C, No. 2, Lorong Dungun Kiri, Kuala Lumpur, 50490	+60327014882
 Ease Physio & Rehab	14051	28416	284	85	1	G-1, Residensi 126 Gombak, Jln Gombak, Setapak, 53000	+60128850074
 Everlasting Gospel Fellowship Church	12429	6430	145	85	1	1B, 2nd Floor, Jalan SG 3/17, Batu Caves, 68100	+60146339594
 Ezypay	5535	61965	426	85	1	Level 14, Vista Tower, The Intermark, No. 348, Kuala Lumpur, 50400	+60162996160
@@ -5692,14 +5692,14 @@ platz showroom	23972	34086	135	85	1	68, Jln Taman Ibu Kota, Setapak, 53300	+6012
 山顶中西餐馆	12725	856	11	85	0	Jalan 8/7, Batu Caves	
 栩稀教育学院	13494	41239	287	85	1	46 Jalan Mawar, Setapak, 53000	+60193350289
 雪隆南安会馆	5916	63187	6	85	0	1 Lorong Haji Taib 4, Bandar Kuala Lumpur, 50350	+60167013831
-雪隆南安会馆	8772	62679	6	85	0	1 Lorong Haji Taib 4, Bandar Kuala Lumpur, 50350	+60167013831
+雪隆南安会馆	8772	62679	6	0	0	1 Lorong Haji Taib 4, Bandar Kuala Lumpur, 50350	+60167013831
 鹿角巷 The Alley Malaysia	2667	62411	58	85	1	100 Jalan Putra, Bandar Kuala Lumpur, 50350	+601155516842
 180 Degrees Language Centre	39594	39699	427	84	1	28 Jalan Wangsa Budi 1, Setapak, 53300	+60122813180
 1malaysia Tow Truck & Car Carrier 1mttcc	39367	39245	244	84	1	33 Jalan Wangsa Delima 12, Setapak, 53300	+60178862651
 711 Street Kitchen	22488	33083	16	84	1	37-0, Platinum Walk, off, Jln Langkawi, Setapak, 53300	+60126711897
 75 AVG	5097	62087	559	84	1	150, Jln Raja Laut, Bandar Kuala Lumpur, 50350	+60162321377
 99 Speedmart	24274	3439	31	84	0	Lot 1428, No :, 37 & 38, Jln Gombak, 53100	+60333626863
-AEON Credit Service	12253	61568	355	84	0	7 Jalan Kerinchi, Kuala Lumpur, 59200	+60327199999
+AEON Credit Service	12253	61568	355	0	0	7 Jalan Kerinchi, Kuala Lumpur, 59200	+60327199999
 AMP Garage	34332	59453	134	84	1	TM Taman Melawati, 53100	+60197627028
 ATV Kemensah Ady	52161	22337	109	84	0	LOT 1288-A Jalan Kemensah Kg Kemensah, Melawati, 68000	+60182766239
 Agha KL	41494	38142	2	84	1	19, Jln Wangsa Delima 2A, Setapak, 53300	+60134327270
@@ -5764,7 +5764,7 @@ Glo Laser Centres	6633	64038	224	84	1	GF-12, Ground Floor, Kompleks Sogo, 190, J
 Global Peace Mission Malaysia	31061	35615	146	84	1	33/1, Jalan 2a/27a, Setapak, 53300	+60341443441
 Gombak Nasi Padang	10125	36899	2	84	1	No 8A, Batu 4, Jln Gombak, Setapak, 53000	+60122069469
 Green Fresh Vege Cafe	21048	35507	184	84	1	40 Jalan Danau Niaga 1, Setapak, 53300	+60172268963
-Gym @ Villa Wangsamas Condominium	25224	44394	49	84	0	Jalan Seri Wangsa-2, Setapak, 53300	
+Gym @ Villa Wangsamas Condominium	25224	44394	49	0	0	Jalan Seri Wangsa-2, Setapak, 53300	
 HOT City NASI LEMAK	4642	43035	147	84	1	7 Jalan Taman Dato Senu, Setapak, 51000	+60166789114
 Happy Bee	49145	48704	167	84	1	16, Jalan 1/56, Setapak, 54200	+60197898236
 Happy Kids Wonderland	20445	35199	278	84	1	1, Jalan Danau Niaga 1, Setapak, 53300	+60122695706
@@ -5805,10 +5805,10 @@ Koffee Kulture	11866	5512	10	84	1	Jalan SG3/10, Taman Sri Gombak, Batu Caves, 68
 Kolab Detailing Center ( Melawati Mall )	44253	29131	404	84	0	CW-B1, Melawati Mall, 01, Jln Bandar Melawati, 53100	+60182213223
 Kompleks Penghulu Mukim Hulu Kelang	53264	37450	72	84	0	Lorong Penghulu, Melawati, 68100	+60341012241
 Koperasi Tentera Cawangan Wangsa Maju	40612	37916	178	84	1	No 25, Jalan Wangsa Delima 1a, Setapak, 53300	+60341420613
-Laris Powder Coating & Metal Works	41033	45609	522	84	0	Lot A3 & A4, Kompleks Industri MARA, Off KM 13, Jalan Batu Caves, 68100	
+Laris Powder Coating & Metal Works	41033	45609	522	0	0	Lot A3 & A4, Kompleks Industri MARA, Off KM 13, Jalan Batu Caves, 68100	
 Lembaga Pembangunan Industri Pembinaan Malaysia	6382	60029	133	84	1	Tingkat 10, Grand Season Avenue, Jalan Pahang, Bandar Kuala Lumpur, 53000	+60326170200
 Leong Spraying and Mudguard	21236	38938	274	84	1	419, Jalan Perusahaan Ringan, Off, Jalan Genting Kelang, Setapak, 53200	+60122455023
-Logos International Leadership College	47485	62977	56	84	1	17, Jalan Sayor, Bandar Kuala Lumpur, 55100	+60392213007
+Logos International Leadership College	47485	62977	56	84	0	17, Jalan Sayor, Bandar Kuala Lumpur, 55100	+60392213007
 MBO Cinemas	19319	28195	1020	84	1	29 Jalan Taman Ibukota, Setapak, 53100	+60376822800
 MNA management & implementation (M) sdn bhd	40544	30341	45	84	1	27 Jalan Wangsa Setia 1, Setapak, 53300	+60348209943
 MR DIY	45841	53772	38	84	1	AEON AU2 SHOPPING CENTRE LOT. F68,NO.6, JALAN TAMAN SETIAWANGSA JALAN 37/56), AU2 BANDAR BARU AMPANG, MUKIM, Hulu Kelang, 54200	+60389611338
@@ -5912,7 +5912,7 @@ Telekom Training Centre	20161	58660	63	84	1	Jalan Semarak, Bandar Kuala Lumpur
 Thai Bamboo Restaurant (Setapak)	17152	38995	3	84	1	24, Jalan Prima Setapak 3, 53300	+60183189207
 The ICON Building, Jln Tun Razak	3834	60439	127	84	0	1 Jalan 1/64A, Bandar Kuala Lumpur, 50350	
 The Iqbal's Roti Canai	27010	45310	60	84	0	Jalan Rejang, Setapak Jaya, 53300 Kuala Lumpur, Federal Territory of	
-The KO.PI	694	26773	28	84	0	G-06 Sky Awani Residence, Batu	
+The KO.PI	694	26773	28	0	0	G-06 Sky Awani Residence, Batu	
 The Pirates Coconut Shake Taman Melati	24945	18477	2	84	1	20, Jalan Taman Melati 11, Setapak, 53100	+60173184710
 The Valley	43292	54396	6	84	0	12, Jalan Taman Setiawangsa, Hulu Kelang, 54200	+601133001261
 The White Forest	17925	64930	2	84	1	Level 1, Scarletz Suites by EXSIM, 10, Jalan Yap Kwan Seng, Bandar Kuala Lumpur, 50450	+60122727817
@@ -5923,7 +5923,7 @@ Thunder Gadget	9876	34915	53	84	1	Block D,Unit 69-G, Ground Floor, Plaza KLTS, 9
 Titiwangsa station	4340	57620	446	84	1	Bandar Kuala Lumpur	
 Tmn Melawati Food Court	45357	29626	2	84	0	Jalan Negara, Melawati, 53100	
 Tmn Setapak Indah Kuala Lumpur	23790	28573	64	84	0	Setapak	
-Toyota Hazirah Md Aros	31356	35966	61	84	1	1 Jalan 2A/27A, Setapak, 53300	+60126753138
+Toyota Hazirah Md Aros	31356	35966	61	0	0	1 Jalan 2A/27A, Setapak, 53300	+60126753138
 Tropika Kemensah 3	52184	21643	80	84	1	1-9, Jalan Tropika Kemensah 3, Melawati, 68000	+60105123431
 Tupperware Brands Wangsa Maju	29314	30955	135	84	0	Off Jalan Genting Klang, Setapak, 53300	
 Tycoon Vape Station Distribution	27812	39324	286	84	1	34, NO 28 (G), WANGSA BIZ AVENUE OFF, 26, Jalan Wangsa Niaga, Setapak, 53300	+60183818108
@@ -5984,14 +5984,14 @@ Chery Ampang - Daya Agresif Sdn Bhd	52605	36178	135	83	0	2 Jalan Lingkaran Tenga
 Children's Training Center	17601	39187	50	83	1	30, Jalan Prima Setapak 1, 53000	+60182854879
 Church Of The Good Shepherd1964	17066	44605	145	83	0	7 Jalan Ayer Puteh, Setapak, 53200	+60340234786
 City Auto & Tyre Services	21356	31606	150	83	1	26 Jalan 4/23B, Setapak, 53300	+60340237781
-Comfort Zone - Room For Pleasure	8777	22834	224	83	1	4, Jalan SG 3/5, Taman Sri Gombak, Batu Caves, 68100	+60397557412
+Comfort Zone - Room For Pleasure	8777	22834	224	83	0	4, Jalan SG 3/5, Taman Sri Gombak, Batu Caves, 68100	+60397557412
 Cuckoo Melawati	46659	30335	45	83	1	27-4 Cuckoo Melawati Agent, 53100	+60123455285
 Dahlia Home	5672	49997	1	83	1	A-11-3A Rafflesia Condominium, Jalan 6/48a Bandar Baru Sentul, Bandar Kuala Lumpur, 51000	+60183284452
 Dailycare Pharmacy | Farmasi Taman Melati	25014	18484	181	83	1	20, Jalan Taman Melati 11, Setapak, 53100	+60341613397
 Damai LRT station	25884	64051	446	83	1	Bandar Kuala Lumpur	
 Dar Al-Qari Kuala Lumpur	38894	31293	287	83	1	3, Jalan Dataran Wangsa 1, Setapak, 53300	+60341313925
 De Vape Fellaz Melawati	45391	29256	339	83	1	Taman Melawati, 53100	
-Dermalene Skin Centre Ampang	30060	33753	6	83	0	2 Jalan 11, Ampang, 68000	+60126774027
+Dermalene Skin Centre Ampang	30060	33753	6	0	0	2 Jalan 11, Ampang, 68000	+60126774027
 Dermalene Skin Centre Ampang	50341	57271	6	83	0	2 Jalan 11, Ampang, 68000	+60126774027
 Dewan Perkahwinan Mahar Cinta M3	5211	43153	72	83	1	M3 Mall, Bandar Kuala Lumpur	
 Dunkin' Malaysia	48372	55739	10	83	1	Industrial Area, Lot 4, Lorong Enggang 37, Hulu Kelang, 68000	+60342560688
@@ -6015,7 +6015,7 @@ Honda Body And Paint Center	27226	37074	61	83	1	Setapak, 53300	+60134716328
 Honda G-Mart Autoworld	8681	51619	61	83	0	LOT 12 SEKSYEN, 85A, Jalan Pahang, Bandar Kuala Lumpur, 53000	+60102836760
 Hope EFC Wangsa Maju Sunday Service (main entrance)	38542	40195	145	83	1	Unit 6 & 8, Jalan Wangsa Delima 9, Setapak, 53300	+60123293032
 Hot Burger Malaysia	12265	44090	203	83	1	10 Jalan Bunga Melati, Setapak, 53000	+60164141944
-Hutan Simpan Frim Kepong	21981	26855	204	83	1	Megan Avenue 1, Batu	
+Hutan Simpan Frim Kepong	21981	26855	204	0	0	Megan Avenue 1, Batu	
 ITA kosmetik danau kota	22851	30185	96	83	1	24, Jalan 1a/6, Setapak, 53100	+60183190467
 Ibu Pejabat Pusat Bimbingan Raudhatus Sakinah	6030	10942	146	83	1	Jalan Samudera Utara 1, Batu Caves, 68100	+60361781922
 JUPEM Tingkat 2 Bahagian Pusaka	21043	59281	345	83	1	Jabatan Ukur Dan Pemetaan, Bandar Kuala Lumpur, 54000	
@@ -6036,7 +6036,7 @@ Kedai Hup Heng	7697	64402	594	83	1	42 Jalan Raja Alang, Bandar Kuala Lumpur, 503
 Kedai Pak Abu	9852	48876	16	83	0	Lorong Chow Kit 1, 1 Jalan Chow Kit, Bandar Kuala Lumpur, 50350	
 Kek Molek	48662	27989	28	83	1	5436, Jalan J9, Melawati, 53100	+60193560500
 Kelumpuk Nuri A	44197	51813	6	83	1	Kelumpuk Nuri Block C, Jalan 27/56, Hulu Kelang, 54200	
-Kemensah Heights Bungalow	53492	22177	243	83	0	Kemensah Heights Resort Retreat, 57 Jalan 7, Ampang, 68000	+60175148588
+Kemensah Heights Bungalow	53492	22177	243	0	0	Kemensah Heights Resort Retreat, 57 Jalan 7, Ampang, 68000	+60175148588
 Kenwingston Platz, Jalan Gombak	10746	37143	243	83	1	Jalan Gombak, Setapak, 53000	+60182584489
 Kg Padang Balang, Gombak	6434	28915	64	83	0	Jalan Kampung Padang Balang, Setapak	+60199704339
 Khar Bintang Auto Parts Specialist	4738	3552	87	83	1	37, Jalan TIB 1/19, Taman Industrial Bolton, Batu Caves, 68100, Batu Caves	+60361886633
@@ -6084,7 +6084,7 @@ Nizam Cendol Goncang	22897	21150	16	83	1	Sri Tioman 1, Persiaran Pertahanan, Gom
 NuelBom Garden Korean Restaurant	227	56511	177	83	1	268 Jalan Strachan, Off, Jalan Ipoh, Sentul West, 51100, Bandar Kuala Lumpur	+601164237660
 One Transfer Remittance Sdn Bhd	9568	61836	119	83	1	6 Jalan Abdul Rahman Idris, Bandar Kuala Lumpur, 50300	+60182800946
 Ordinery	41278	17118	2	83	1	1, Jalan H 3, Melawati, 53100	+601154393005
-Oriental Sports Medicine Sdn. Bhd	16105	42115	181	83	0	18 Lorong Mergastua, Batu, 52100	+60163333787
+Oriental Sports Medicine Sdn. Bhd	16105	42115	181	0	0	18 Lorong Mergastua, Batu, 52100	+60163333787
 PCCO	4675	61101	349	83	1	17, Jalan Ipoh Kecil, Bandar Kuala Lumpur, 50350	+60340421177
 Pasar Pertanian Gombak	17829	24971	235	83	0	Setapak, 53100	+60361896905
 Pasar Setapak Jaya	28438	43605	80	83	1	Setapak	
@@ -6095,7 +6095,7 @@ Perpustakaan KEMENTAH	25674	55539	137	83	1	Perpustakaan KEMENTAH, Markas Angkata
 Persatuan Warga Istimewa dan Rehabilitasi Anggota	7065	56036	98	83	1	Bandar Kuala Lumpur, 50586	+60356377026
 Perumahan Awam Seri Negeri Sembilan	4306	50882	64	83	0	Jalan 2/48a, Bandar Kuala Lumpur, 51000	
 Pesuruhjaya Sumpah Wangsa Maju	32193	36233	355	83	1	1 Jalan 8/27A, Setapak, 53300	+60192725175
-Phoenix Gastrobar KL	1239	60441	2	83	1	KL Metropolis, Menara The MET, 20, Jalan Dutamas 2, Segambut, Federal Territory of Kuala Lumpur, Batu, 50480	
+Phoenix Gastrobar KL	1239	60441	2	0	0	KL Metropolis, Menara The MET, 20, Jalan Dutamas 2, Segambut, Federal Territory of Kuala Lumpur, Batu, 50480	
 Poksu Pik Ayam Kampung Sri Gombak	10034	6538	2	83	1	18 Jalan Sg 3/2, Batu Caves, 68100	+60109000943
 Pondok Makan Setia Menanti	34850	63091	108	83	1	Jln Jelatek, Ampang, 54200	+60146396037
 Pondok Polis	5996	64308	48	83	1	Lorong Haji Taib 1, Bandar Kuala Lumpur, 50350	+60326939022
@@ -6181,10 +6181,10 @@ che' nan corner tomyam	17709	23950	2	83	1	Gombak, 53100	+60132668900
 iTrain Malaysia	21133	64601	482	83	1	C-19-8, KL Trillion, 338, Jln Tun Razak, Bandar Kuala Lumpur, 50400	+60327330337
 ஸ்ரீ மகா சாஸ்தா மணிகண்டன் Sri Maha Saastha Manigandan	26311	47568	90	83	0	SRI SAMAYAPURA MARIAMMAN ALAYAM No. 2963, Kg Loke Yew, Jalan Semarak, Setapak, 54100	
 文良港衛星市盂蘭盛會	28569	44371	145	83	1	18b, Jalan Rejang 6, Setapak, 53300	+60341425255
-珍好味の家	13812	1701	11	83	0	3 Jalan Sg 8/11, Batu Caves, 68100	
+珍好味の家	13812	1701	11	0	0	3 Jalan Sg 8/11, Batu Caves, 68100	
 22 Jalan Datuk Keramat, Kuala Lumpur	25395	61853	80	82	1	keramat lorong kiri17, Bandar Kuala Lumpur	+60182342269
 A-Look Eyewear	46165	54421	258	82	1	Lot F05, Aeon AU2 Shopping Centre, No. 6, Jalan Taman Setiawangsa, Hulu Kelang, 54200	+60162423358
-ABE 27 Vape Gombak	14074	11803	135	82	0	3 Jalan 9, Batu Caves, 68100	+60192727063
+ABE 27 Vape Gombak	14074	11803	135	0	0	3 Jalan 9, Batu Caves, 68100	+60192727063
 AIM Coffee	35965	24651	10	82	1	No A-1A, 19, Jalan 2/4C, Setapak, 53100	+60341624113
 AM Theme Works	54749	45471	187	82	1	16, Jalan Pinggiran 2, Melawati, 68000	+60125901036
 APFIXX Mobile Repair	11685	11714	53	82	1	No. 22, Gerai MPS, Bazaar, Taman, Batu Caves, 68100	+60173232879
@@ -6328,8 +6328,8 @@ Safaa ‘n Marwah Restaurant	5569	58563	16	82	0	6 Jalan Pangkor, off, Jln Tun Ra
 Safira Printing Services	5876	50368	222	82	1	Blok 21-00-04, Bandar Baru Sentul, Bandar Kuala Lumpur, 51000	+60320882694
 Sainas Salon	46319	28927	224	82	1	9153, Jalan Bandar 4, Melawati, 53100	+60162288496
 Samsung Premium Store	44151	30201	53	82	1	Melawati Mall, L4-20, Level 4, Jln Bandar Melawati, 53100	+60178069973
-Sawanah HQ	6713	17061	147	82	1	8 Jalan Selasih 18, Batu Caves, 68100	+601176067959
-Sawanah HQ	9614	8834	147	82	0	8 Jalan Selasih 18, Batu Caves, 68100	+601176067959
+Sawanah HQ	6713	17061	147	82	0	8 Jalan Selasih 18, Batu Caves, 68100	+601176067959
+Sawanah HQ	9614	8834	147	0	0	8 Jalan Selasih 18, Batu Caves, 68100	+601176067959
 Sazali Samad Gym And Fitness	46483	31994	49	82	1	LOT M2.1 ARAS 2, Giant Permata, Jalan Changkat Permata, Melawati, 53300	+60104546948
 Sek Men Keb Seksyen 5 Wangsa Maju	42353	39171	323	82	0	Setapak	
 Sentul Pork Noodle	836	40038	399	82	1	2030, jalan sentul pasar dalam, Jln Sentul Pasar, Setapak, 51100	+60163848790
@@ -6411,14 +6411,14 @@ Al Ghazali Special Kids	791	30193	50	81	1	Batu Caves	+60136318431
 Alpro Pharmacy Sri Gombak	6951	9327	181	81	1	15, Jalan SG 1/6, Batu Caves, 68100	+60136851923
 Ambasada RP w Kuala Lumpur	27249	65502	678	81	1	Bandar Kuala Lumpur	
 Any Time at Wangsa Walk Mall	39662	38711	228	81	1	G49, Wangsa Walk Mall, Wangsa Avenue, 9, Jalan Wangsa Perdana 1, Setapak, 53300	+60341438631
-Aqua Kent Malaysia	17453	28002	71	81	1	54 Jalan Jernai, Setapak, 53100	+60173742195
+Aqua Kent Malaysia	17453	28002	71	81	0	54 Jalan Jernai, Setapak, 53100	+60173742195
 Arulmiguntha Sri Vaitheeswaran Alayam	18318	44403	264	81	1	27b, Jalan Ayer Hijau, Setapak, 53200	+60182461118
 Au5d	45226	36254	110	81	1	Setapak	
 Ayam Penyet Mak Limah	29735	63184	2	81	1	Bandar Kuala Lumpur, 54000	+60166881487
 Bahagian Pangkalan Data Geospatial Negara - BPDGN	21094	59628	133	81	1	17 Jalan Semarak, Bandar Kuala Lumpur, 53200	+60326921566
 Banyan Auto	22914	31834	150	81	1	29, Jalan 6/23e, Setapak, 53100	+60340253508
 Batu Caves Centre Point	4192	10352	64	81	0	3 Jalan 9/3A, Batu, 68100	
-Bhp	10763	7261	41	81	1	Jalan Makmur, Taman Sri Gombak, Batu Caves, 68100	
+Bhp	10763	7261	41	0	0	Jalan Makmur, Taman Sri Gombak, Batu Caves, 68100	
 Bukit Beruang, Melacca	11872	370	127	81	1	Batu Caves	+601206021718
 Bukit Haslam	42040	22104	103	81	0	Taman Melawati	
 Cake Mansion	3390	835	68	81	1	32, Jalan SG 10/11, Batu Caves, 68100	+60126335595
@@ -6578,7 +6578,7 @@ sekolah Kebangsaan Wangsa Maju Seksyen 1 setapak	31453	36752	40	81	0	Setapak
 金鸿哥劳勿海南茶室 Raub SYC Hainan Kopitiam Setapak	24279	35518	2	81	1	9 Jalan 3/23B, Setapak, 53300	+60126618636
 100 Residency	16082	37886	6	80	0	100 Residensi, Jalan Prima Setapak 7, 53100	+60362772666
 19Trees at Taman Melawati	33405	28416	243	80	0	3°13'21.0"N 101°45'37.0"E68000, 68000 Ampang, Selangor, Setapak	+60182827478
-19Trees at Taman Melawati	39924	26545	243	80	0	3°13'21.0"N 101°45'37.0"E68000, 68000 Ampang, Selangor, Setapak	+60182827478
+19Trees at Taman Melawati	39924	26545	243	0	0	3°13'21.0"N 101°45'37.0"E68000, 68000 Ampang, Selangor, Setapak	+60182827478
 3treestooges	11770	41388	110	80	1	Seasons Garden Residences, G-31, Jalan 26/26, Seksyen 10, Wangsa Maju, Setapak, 53300	+60176123405
 ACT-Chievers Sdn Bhd (Ampang)	47075	64154	61	80	0	No 41, Jalan Ulu Kelang, Ukay Heights 1, Ampang, 68000 Selangor.	
 Abang Zaki Fresh Mart	1342	21664	13	80	1	No 27, Jalan 57/10, Taman Koperasi Polis Fasa 2, Batu Caves, 68100	+601111238076
@@ -6668,7 +6668,7 @@ Kampung Chempedak,Sentul	3219	37223	64	80	0	Setapak
 Kampung Warisan Condominium	34275	55232	64	80	0	2, Jln Jelatek, Ampang, 54200	+60342520199
 Karwaz	49800	36479	274	80	1	NO.7 JALAN AU5C/15, LEMBAH KERAMAT, Melawati, 54200	+60194176680
 Kawasan Rekreasi AU2 Keramat	44833	59060	27	80	0	Jalan AU2A/16, Ampang, 54200	
-Kawasan Rekreasi AU2 Keramat	46427	56486	27	80	0	Jalan AU2A/16, Ampang, 54200	
+Kawasan Rekreasi AU2 Keramat	46427	56486	27	0	0	Jalan AU2A/16, Ampang, 54200	
 Kedai Gunting Rambut Au2b	41881	56577	110	80	1	Jalan AU 2b, Hulu Kelang, 54200	+60162661648
 Kedai Runcit Murah Raya	28973	44201	245	80	1	No 7, Jalan Rejang 7, Setapak, 53300	+60162575167
 Keropok Ori Terengganu	21492	21864	385	80	1	71 Jalan Madrasah, Setapak, 53100	+60146067335
@@ -6723,7 +6723,7 @@ McDonald's	34366	61051	32	80	0	Part of Lot 127517, Astrum Ampang, Jalan Jelatek,
 McDonald's	18141	39868	32	80	0	5241 & 5242, 295, Jalan Genting Kelang, Perusahaan PKNS, 53200 Kuala Lumpur.	
 McDonald's Petronas Melati DT	29223	18812	32	80	0	Lot 3644 HS (D) 70344 &, Lot PT 8081 HS (D) 107241, Taman Melati, Mukim Setapak, 53100, Kuala Lumpur, Malaysia	
 Medan Selera Seksyen 10	35179	45765	147	80	1	33, Jalan 3/27E, Setapak, 53300	+60126314018
-Medical Academies Of Malaysia	8539	56857	56	80	1	211 Jalan Tun Razak, Bandar Kuala Lumpur, 55000	
+Medical Academies Of Malaysia	8539	56857	56	0	0	211 Jalan Tun Razak, Bandar Kuala Lumpur, 55000	
 Medical Library of Hospital Kuala Lumpur	6667	54993	137	80	1	Hospital Kuala Lumpar, Jala Pahang, Kuala Lumpur, 50586	
 Mek Na Sri Timur	49766	36735	16	80	1	No:7, Medan Selera AU5, Melawati, 54200	+601123300905
 Mek Stall LRT Sentul Timur	4625	48341	16	80	0	Bandar Kuala Lumpur	
@@ -6781,7 +6781,7 @@ Restoran Bolton mix rice 宝敦什饭	5239	7943	44	80	1	Batu Caves	+60163309219
 Rosli Burger Jalan E1 Taman Melawati	38485	20980	203	80	1	E, AJ361 Komersial, Setapak, 53100	+60189032891
 Rot Thai Steamboat and Grill	34162	43655	3	80	1	No.19.G, Plaza Wangsa Maju, Jalan Maju Ria 1, Setapak, 53300	+60162483977
 Royale Baby	9477	8144	239	80	1	21 Jalan Sesama, Batu Caves, 68100	+60182536913
-Rumaa Cafe	5825	58086	28	80	0	91 Jalan Klang Lama, Kuala Lumpur, 58000	+601170000232
+Rumaa Cafe	5825	58086	28	0	0	91 Jalan Klang Lama, Kuala Lumpur, 58000	+601170000232
 Santa Fe Interior Architecture	46813	15200	187	80	1	12, Persiaran Bukit Melawati 2, 53100	+60128389982
 Sardaarji - Flavours of Punjab - Klang valley	26117	64718	2	80	1	4 Lorong Damai 8, Bandar Kuala Lumpur, 54000	+60124747069
 Sataywak Satay Classic	6405	17345	2	80	1	Fasa 1, 30, Jalan Selasih Indah, Batu, 68100	+60183717051
@@ -6853,7 +6853,7 @@ embaga Pembangunan Seni Visual Negara	8385	57130	137	80	0	No 2 Jalan Temerloh of
 熱水胡巴刹 (早市)	21401	45256	13	80	0	Lorong Air Tenang, Setapak, 53200	
 (CALISTO) MYANGKASA OPTIKAL Aeon Big Wangsa Maju	39441	41013	258	79	1	Lot F1-03A, 1st Floor, Aeon Big, Jalan 8/27a, Setapak, 53300	+60341315228
 1212 Car interior	4545	9123	274	79	1	4, Jalan TIB 1/1, Batu Caves, 68100	+60149665822
-19Trees at Taman Melawati	53441	19440	243	79	0	3°13'21.0"N 101°45'37.0"E68000, 68000 Ampang, Selangor, Setapak	+60182827478
+19Trees at Taman Melawati	53441	19440	243	0	0	3°13'21.0"N 101°45'37.0"E68000, 68000 Ampang, Selangor, Setapak	+60182827478
 5677, Hillcrest View	14370	4827	80	79	0	Hillcrest View, 5677, Jalan Lintang, Batu Caves, 68100	
 7 Vape Taman Sri Gombak	10313	6918	286	79	1	Jalan SG 3/1, Batu Caves, 68100	+60361776154
 ADHEM	4426	9021	143	79	1	5, Jalan TIB 1/1, Batu Caves, 68100	+60136622644
@@ -6972,8 +6972,8 @@ National Integrated College KL	31465	41354	56	79	1	6th Floor, Setapak, 53300	+60
 Nimblebee Setiawangsa	40021	54119	50	79	1	6 Jalan Taman Setiawangsa, Hulu Kelang, 54200	+601152707700
 Pasar Basah Tmn Seri Gombak	10268	6281	80	79	1	Batu Caves	
 Patin Tempoyak Mak Ton Pahang	22431	21192	74	79	0	5 Jalan Tras, Bentong, 28700	+60193542826
-Pengedar Sah Sahajidah Hai O	33223	42383	135	79	1	Rampai Karaoke, 35 Jalan 46B/26, Setapak, 53300	+60162028456
-Pengedar Sah Sahajidah Hai O	47814	35197	135	79	1	Rampai Karaoke, 35 Jalan 46B/26, Setapak, 53300	+60162028456
+Pengedar Sah Sahajidah Hai O	33223	42383	135	79	0	Rampai Karaoke, 35 Jalan 46B/26, Setapak, 53300	+60162028456
+Pengedar Sah Sahajidah Hai O	47814	35197	135	0	0	Rampai Karaoke, 35 Jalan 46B/26, Setapak, 53300	+60162028456
 Perodua Mustafa	3954	12814	61	79	1	Jalan Samudra Utama, Batu Caves, 68100	+60126731146
 Persada Solution Sdn Bhd	33814	63405	45	79	1	No. 5-3, Tingkat 3, Jalan Jelatek 1, Jelatek Business Centre, Ampang, 54200	+60342604599
 Plant & Pot Studio	13681	40823	298	79	1	48B-0-6 R, Pangsa Koperasi Forlong, Jalan Mawar, Setapak, 53000	+601111083280
@@ -7027,7 +7027,7 @@ Surau Iktisamiah Tmn Melati	25469	19463	36	79	1	Taman Melati, Setapak
 Surau Jumaat At Taqwa PPR Air Panas	21975	40870	133	79	1	Setapak	
 Surau Kampung Changkat	11815	20304	36	79	1	Lot 519, Jalan Dato Haji Sidin, Gombak, 53100	+60126973987
 Surau Nurul Iman, Jln 15/56, Ampang Hulu Klang.	48048	49761	30	79	0	Hulu Kelang	
-Tadika Gcc Si Manja Canggih	22835	39528	106	79	1	9 Jalan Usahawan, Setapak, 53200	+60341428336
+Tadika Gcc Si Manja Canggih	22835	39528	106	79	0	9 Jalan Usahawan, Setapak, 53200	+60341428336
 Tahfiz Integrasi Akhtar	41056	30517	36	79	1	Jalan Wangsa Setia 3, Melawati, 53300	+60341417219
 Taman Desa Pendidik, Keramat Permai, KL	38627	56286	64	79	0	Ampang	
 Taman Ibu Kota, Kuala Lumpur	19854	28293	232	79	0	Taman Ibukota Gombak KL, Setapak, 53100	
@@ -7045,7 +7045,7 @@ Titim Haji dan Umrah	40527	31142	56	79	1	1 Jalan Wangsa Setia 3, Setapak, 53300	
 Tom yam variety @ (Lehpak D'Qalbi)	17749	44519	2	79	1	Nasi ayam hainan Qalbi cafe@(Lehpak D'qalbi, Jalan Ayer Panas, Setapak, 53200	+60102779592
 Torres Petronas	6155	64115	59	79	1	Bandar Kuala Lumpur	+60192124825
 Toyota Service Centre	27977	39115	61	79	0	No. 2A, Jalan Wangsa Niaga 1, Off, Jalan 2/27a, Setapak, 53300	+60341433090
-Trigo Kuala Lumpur	4960	62500	1	79	1	Trigo Hotel KL, Jalan Raja Laut, Bandar Kuala Lumpur, 50350	+60192391768
+Trigo Kuala Lumpur	4960	62500	1	0	0	Trigo Hotel KL, Jalan Raja Laut, Bandar Kuala Lumpur, 50350	+60192391768
 Tunable Record Sdn Bhd	22778	32301	362	79	1	2-3, Jalan 8/23e, Setapak, 53300	+60172915779
 Ultrasound Hospital Kuala Lumpur	8316	58258	275	79	1	Bandar Kuala Lumpur	
 Union Vision Sdn Bhd	23125	33933	327	79	1	Kl Festival City, Lot F-48, 1st Floor, Jalan Taman Ibu Kota, Taman Danau Kota, Setapak, 53300	+60341317088
@@ -7057,7 +7057,7 @@ Ville Barbershop	3083	41041	110	79	1	116, Jalan Taman Dato Senu, Bandar Kuala Lu
 Vistana Condominium	6263	59264	80	79	1	32 Jalan Pahang, Bandar Kuala Lumpur, 50400	+60122001292
 Warung Kak Long Selera Kelantan	44646	51622	2	79	1	Jalan 23/56, Hulu Kelang, 54200	+60124945509
 Weng Fatt Car Service Centre	824	50454	150	79	1	91 Jalan Haji Salleh, Bandar Kuala Lumpur, 51100	+60186605563
-Weng Fatt Car Service Centre	20793	35287	150	79	1	91 Jalan Haji Salleh, Bandar Kuala Lumpur, 51100	+60186605563
+Weng Fatt Car Service Centre	20793	35287	150	0	0	91 Jalan Haji Salleh, Bandar Kuala Lumpur, 51100	+60186605563
 Y&E Electrical Trading	45601	32717	144	79	1	2729, Jalan Permata 4, Melawati, 53300	+601168744931
 Yard TNB KL-Pusat Ulu Kelang	52968	45594	124	79	1	Melawati	
 kelumpuk Jerijit A	46900	49818	80	79	1	Jalan 18/56, Taman Setiawangsa, 54200 Kuala Lumpur, Federal Territory of, Hulu Kelang	
@@ -7101,13 +7101,13 @@ Dewan Serbaguna Seksyen 4 Wangsa Maju	39054	34701	42	78	0	303, Jalan Wangsa Perd
 Dewan Serbaguna Taman Bunga Raya	28114	28098	232	78	1	Lorong Ria, Setapak, 53000	+60341070879
 Di Masjid Jamik Kuala Lumpur	30993	41510	36	78	1	Kualalumpur, Petaling Jaya	
 Divers Lab	32688	32708	246	78	1	2, Jalan 41/27b, Setapak, 53300	+60133149727
-Dobi Layan Diri Kuala Lumpur	5159	62602	100	78	1	GVE LAUNDRY EQUIPMENT PLT\nMenara A, Level 12, Lot A – 1207 Persiaran MPAJ, Jalan Pandan Utama, Pandan Indah, 55100 Kuala Lumpur, Bandar Kuala Lumpur	+601121950882
+Dobi Layan Diri Kuala Lumpur	5159	62602	100	78	0	GVE LAUNDRY EQUIPMENT PLT\nMenara A, Level 12, Lot A – 1207 Persiaran MPAJ, Jalan Pandan Utama, Pandan Indah, 55100 Kuala Lumpur, Bandar Kuala Lumpur	+601121950882
 Don Maju Trading	29644	61761	301	78	1	33X Jalan Keramat Tepi, Bandar Kuala Lumpur, 54000	+60178710745
 Drone Service Center (Wan World Services)	17925	27726	250	78	1	Lot 2-195, 2nd floor, Plaza Idaman Shopping Mall, Jalan Jernai 1, Setapak, 53100	+60143442929
 ET Electric World Sdn Bhd	6269	8731	449	78	1	45, Jalan SG 1/9, Batu Caves, 68100	+60361883331
 Edaran Tan Chong Motor Nissan JRL Jeremy Yap	5222	60551	61	78	1	61 Jalan Ipoh, Bandar Kuala Lumpur, 50400	+60123667152
 Emmanuel EFC Office	31670	29953	804	78	0	B-0-10, Vista Wira 2, Section 2, Jalan 4/27a, Setapak, 53300	
-Euphora	18090	34133	96	78	1	Platinum Walk, Jalan Langkawi, Setapak, 53300	+60162600550
+Euphora	18090	34133	96	0	0	Platinum Walk, Jalan Langkawi, Setapak, 53300	+60162600550
 Exchange TM Keramat	45510	58786	243	78	0	Au2, Ampang, 54200	
 Extreme Aquarium & pets	22897	32478	390	78	1	No:10,jalan 8/23E,taman danau kota,setapak, Kepong, 53300	+60341313177
 Extreme Leather Co.	39327	38425	135	78	1	G-59, Wangsa Walk Mall, 9, Jalan Wangsa Perdana 1, Setapak, 53300	+60323030218
@@ -7140,7 +7140,7 @@ Jabatan Dietetik & Sajian Hospital Tunku Aminah (HTA)	9005	60098	275	78	1	Hospit
 Jabatan Urologi Hospital Kuala Lumpur	7583	58738	275	78	1	Bandar Kuala Lumpur	
 Jalan Raja Bot Police Station	8083	63312	48	78	1	Jalan Raja Bot, 50300, Kuala Lumpur, Bandar Kuala Lumpur	+60326948022
 KK Super Mart	16895	41339	31	78	0	No. 205, Jalan Genting Kelang, Setapak, 53300	+60162281822
-KOLEJ Breyer	5142	62752	56	78	1	1 Jalan Tiong Nam, Bandar Kuala Lumpur, 50350	+60145057911
+KOLEJ Breyer	5142	62752	56	0	0	1 Jalan Tiong Nam, Bandar Kuala Lumpur, 50350	+60145057911
 KS Costume Jewellery	5518	63425	228	78	1	5-16, Plaza GM, Lorong Haji Taib 5, 50350, Kuala Lumpur, Bandar Kuala Lumpur, 50300	+60340431213
 KYB Kayaba Absorber Store	4476	60424	383	78	1	93 Jalan Sultan Azlan Shah, Bandar Kuala Lumpur, 50400	+60183712988
 Kampung Fajar, Ulu Klang	48805	31004	64	78	0	Melawati	
@@ -7177,7 +7177,7 @@ Malaysian Institute of Art	45129	30611	56	78	1	Metro Building, 213, Jalan Negara
 Manis & Kopi	31174	39876	28	78	1	Jalan 58/26, Setapak, 53300	+60143381519
 May Mey Gourmet Seafood Restaurant	45727	63438	95	78	1	2 Lorong Awan 6, Ampang, 68000	+60342523212
 Muo Le	4181	4483	291	78	1	1 Jalan Tib 3/5, Batu Caves, 68100	+60333100707
-Muqmeen Group Kuala Lumpur	11747	50499	270	78	0	23-3, Setapak, 53300	+60166668775
+Muqmeen Group Kuala Lumpur	11747	50499	270	0	0	23-3, Setapak, 53300	+60166668775
 My Siakap	21851	32257	16	78	0	Platinum Optical House, 60 Jalan Langkawi, Setapak, 53300	
 NICU KK9 Paediatric	9887	60324	188	78	1	Wad KK9 Aras 3 Institut Paediatric, Bandar Kuala Lumpur, 50300	+60326155555
 NS Auto Glass	11707	45537	392	78	1	468, Jalan Pahang, Setapak, 53000	+60174982226
@@ -7196,13 +7196,13 @@ Pasti An-Najihah,Taman Melati	34685	35152	106	78	1	43 Jalan Metro Wangsa, Setapa
 Pasti Malaysia	4045	12977	106	78	1	1027, Jalan Samudera Utama, Batu Caves, 68100	+60361876592
 Pejabat Pos Jalan Gurney	21133	59736	82	78	1	Tingkat Bawah, Wisma Ukur, Jalan Sultan Yahya Petra, Bandar Kuala Lumpur, 54100	+601300300300
 Pekeliling Malay Town	6041	58143	2	78	0	Bandar Kuala Lumpur, 50400	
-Perodua Puspa Canggih - Jalan Ipoh	5921	61544	61	78	1	10 Jalan Ipoh, Batu, 51200	+60362507698
+Perodua Puspa Canggih - Jalan Ipoh	5921	61544	61	0	0	10 Jalan Ipoh, Batu, 51200	+60362507698
 Persatuan Akauntan Percukaian Malaysia - MATA	39441	39050	349	78	1	7 Jalan Wangsa Delima, Setapak, 53300	+60341499599
 Petron Dato Keramat	25042	63366	41	78	0	1, Jalan Datuk Keramat, Bandar Kuala Lumpur, 54000	+60342575181
 Phonelab Wangsa Maju	33757	46460	45	78	1	W.P, G29 Seasons Garden, Jln 1/27e, Setapak, 53300	+60143335953
 Platinum Clinic	34872	43705	188	78	1	G-7, Lexa Residence, Platinum Clinic, Setapak, 53300	+60197574075
 Plaza Rah Kg Bharu KL homestay	10222	61776	243	78	1	Plaza Rah, Kg Bharu, Bandar Kuala Lumpur, 50300	+60199504581
-Pok Nik Dubai	29889	19297	2	78	0	Serambi Dataran Putra Lot C-008 Souq Putrajaya, Presint 1 Putrajaya Wilayah Persekutuan Kuala Lumpur, Malaysia, 62000	+60164211500
+Pok Nik Dubai	29889	19297	2	0	0	Serambi Dataran Putra Lot C-008 Souq Putrajaya, Presint 1 Putrajaya Wilayah Persekutuan Kuala Lumpur, Malaysia, 62000	+60164211500
 Port brado2....tabong haji lamo@depan bank rakyat jalan ipoh....	3060	59520	243	78	0	28 Jalan Rahmat, Bandar Kuala Lumpur, 50350	+60177755597
 Pos Malaysia	46574	30375	82	78	1	No. 1, Jalan Bandar 3, Taman Melawati, 53100	+60341073337
 Pos Malaysia Batu Caves Surrender	5285	8263	82	78	0	13, Jalan TIB 1/2, Batu Caves, 68100	+60361854858
@@ -7251,7 +7251,7 @@ Surau Taman Melewar	7452	22486	90	78	1	Jalan Amzil, Batu, 53000
 Surau Tinggi KG Chubadak Dalam	4198	36863	36	78	1	Setapak	
 T Shirt Printing Murah	5666	50737	124	78	1	NO. 43A-1-15, SENTUL PERDANA JALAN 3/48A, BANDAR BARU SENTUL, Bandar Kuala Lumpur, 51000	+60179916991
 TLS Uniform Sdn Bhd	802	45169	514	78	1	Pusat Komersial Sinar Sentul, 10 & 12, Jalan Sinar Sentul 1, Setapak, 51000	+60340425099
-Tadika Gcc Si Manja Canggih	35436	42127	106	78	1	9 Jalan Usahawan, Setapak, 53200	+60341428336
+Tadika Gcc Si Manja Canggih	35436	42127	106	0	0	9 Jalan Usahawan, Setapak, 53200	+60341428336
 Tadika Gems Smart Kids	807	40577	106	78	1	23A-1, Jalan Sentul Perdana, Taman Pelangi, Bandar Kuala Lumpur, 51000	+60132363457
 Taman Balak,Dato Keramat	31078	62635	64	78	0	Ampang	
 Taman Bukit Lela	18221	14599	27	78	0	Jalan Kajang-Dengkil, Gombak, 53100	
@@ -7303,7 +7303,7 @@ radiologi & ongkologi, Hospital Kuala Lumpur.	9483	58752	275	78	0	Bandar Kuala L
 1922 Laundry	4471	59270	100	77	0	79 Jalan Datuk Haji Eusoff, Kuala Lumpur, 50400	
 1991 Burger	21754	30291	203	77	0	Jalan 3A/6, Kuala Lumpur, 53300	
 1Harmonis	18790	12208	243	77	1	13 Jalan Taman Harmonis, Gombak, 53100	+60173506935
-2% two percent tattoo studio	15513	42740	182	77	1	No126-2-1, Metro genting kelang 126, Jalan genting kelang, Setapak, 53300	+601119625968
+2% two percent tattoo studio	15513	42740	182	77	0	No126-2-1, Metro genting kelang 126, Jalan genting kelang, Setapak, 53300	+601119625968
 24 Hour Electrician @ CIVASAKTHI ENTERPRISE	46062	32389	354	77	1	2754B JALAN CHANGKAT PERMATA, KUALA LUMPUR, 53300	+60146275203
 27 Corner	5501	52095	32	77	1	2 Jalan Dato Senu 4, Setapak, 51000	+60173693627
 27haven	21998	31530	25	77	0	46-1 block G Platinum walk 2, Setapak, 53300	+60147220688
@@ -7425,7 +7425,7 @@ Accident & Emergency KPJ Tawakkal Specialist Hospital	33285	2751	275	77	0	Level 
 Ace Hardware	44543	30581	71	77	0	244-246, Ground Flr, Jalan Bandar 13, Taman Melawati, Kuala Lumpur, 53100	
 Achik One Stop Printing Centre	45317	30428	402	77	0	220, Jalan Negara 2, Kuala Lumpur, 53100	+60341081277
 Acs Car Services	27710	41805	150	77	0	No 2, Taman Seri Rampai, Kuala Lumpur, 53300	
-Acumake Cafe	29889	19297	2	77	0	Serambi Dataran Putra Lot C-008 Souq Putrajaya, Presint 1 Putrajaya Wilayah Persekutuan Kuala Lumpur, Malaysia, 62000	+60164211500
+Acumake Cafe	29889	19297	2	0	0	Serambi Dataran Putra Lot C-008 Souq Putrajaya, Presint 1 Putrajaya Wilayah Persekutuan Kuala Lumpur, Malaysia, 62000	+60164211500
 Ada carwash kg baru KL	13824	63349	274	77	0	49 Jalan Raja Uda, Bandar Kuala Lumpur, 50300	+60178839827
 Adam Laundry	17322	24711	115	77	0	5-G, Jalan GJ2, Batu 6, Jalan Gombak, 53100	
 Adamson Park Kuala Lumpur	8385	61960	1	77	0	No 40 Lorong Haji Hussein 2 Off Jalan Raja Muda Ab, Kuala Lumpur, 50300	+60326980028
@@ -7491,7 +7491,7 @@ Andfield, Liverpool Stadium.	37524	54990	313	77	1	Ampang
 Angah Burger	34053	64308	203	77	0	No.26, Danau Kota, 53300	
 Angah Group Sdn Bhd	181	26761	236	77	0	A2 Kompleks Industri MARA, 68100	+60361781883
 Ani Sentul Fine Food	1882	50593	16	77	0	Lorong Sentul Kechil, 51000	+60166194146
-AniNik NASILEMAKrm1jer #resepibonda1985	8249	64487	74	77	0	AniNik CAFE33 \nNo 33 Medan Selera MPS Pinggiran Batu Caves	+601137410678
+AniNik NASILEMAKrm1jer #resepibonda1985	8249	64487	74	0	0	AniNik CAFE33 \nNo 33 Medan Selera MPS Pinggiran Batu Caves	+601137410678
 Animix	23188	34121	356	77	0	1st floor, Setapak Central Mall, Wangsa Maju, 50620	
 Anis Family Veterinar	30253	41549	282	77	0	Jalan Megan Setapak, Kuala Lumpur, 53300	
 Anjung Damai	22300	64246	123	77	0	Jalan Murni, Kuala Lumpur, 55000	
@@ -7797,7 +7797,7 @@ Caring Pharmacy	45750	29486	181	77	1	9179, Jalan Negara, Taman Melawati, Kuala L
 Caring Pharmacy	2588	48236	181	77	0	19, Jalan 11/48A, Kuala Lumpur, 51000	
 Carnival Travel Sdn Bhd	5842	61090	81	77	1	Wisma Paradise, 26 Jalan Ipoh, Kuala Lumpur, 51200	+60340443055
 Carro (Formerly Mytukar) Setapak - Inspection Centre	18522	38679	553	77	1	Jalan 2/23D, 吉隆坡, 53300	+60162996736
-Casa Home Deco	41665	38496	135	77	1	No 23 Jalan AWF 1, Ampang Waterfront, 68000 Ampang, Selangor	+60173040157
+Casa Home Deco	41665	38496	135	0	0	No 23 Jalan AWF 1, Ampang Waterfront, 68000 Ampang, Selangor	+60173040157
 Casa Lynda KL	19688	40872	3	77	0	257 Jalan Genting Klang, Setapak, 53200	+60122255365
 Castel Restaurant	21907	63534	75	77	0	Jalan Damai, Kuala Lumpur, 54000	
 Cat & The Fiddle Cakes	44242	29201	10	77	0	No. L2-03, Melawati Mall 355, Taman Zoo View, 53100	
@@ -10017,7 +10017,7 @@ We' Member (學會記得)	19524	34762	28	77	0	Plaza Crystalville Genting Kelang,
 WeDrink	21100	36181	167	77	0	72a, Setapak, 53300	
 Wei Chong Herbal Medical & Convenience Store	28518	44425	181	77	1	20 Jalan Rejang 6, Taman Setapak Jaya, Kuala Lumpur, 53300	+60123552288
 Wellness Centre	14973	59613	743	77	0	Level 6, Block, Institut Jantung Negara, Kuala Lumpur, 50400	
-Weng Chuan Tyre	15980	41879	61	77	1	Jalan Genting Klang, Setapak, 53200	+60340230923
+Weng Chuan Tyre	15980	41879	61	0	0	Jalan Genting Klang, Setapak, 53200	+60340230923
 Weng Hoa Flower Boutique Sdn Bhd	4642	59489	499	77	0	No 1 Lorong Hang Lekir, Kuala Lumpur, 50000	+60320325288
 Wesley Methodist School	4021	52456	102	77	0	Lot 185, Jalan 1/48A, Kuala Lumpur, 51000	
 Western Eastern	4693	60346	46	77	1	42 jalan ipoh, 吉隆坡, 51200	+60340415331
@@ -10256,8 +10256,8 @@ Elis Sparepart	23364	32105	134	76	1	10 Jalan 9/23E, Setapak, 53300	+601119393979
 Excellent Scooter enterprise	2196	58122	134	76	0	no. 203, BATU 2, 1, 2, Jalan Ipoh, Bandar Kuala Lumpur, 51200	+60126274207
 Ezze Auto Marketing	27778	37694	72	76	1	no 15 jalan 5/23h kawasan prindustrian ringan, off, Jalan Kilang, Setapak, 53300	+60126496610
 F.O.S	23136	33652	239	76	1	F-36, 67, Jln Taman Ibu Kota, Setapak, 53100	+60341416196
-Felcra Bekalan & Perkhidmatan Sdn. Bhd	27829	43785	135	76	1	Lot Pt 4780, Jalan Rejang, Setapak, 53300	+60341423094
-Felcra Bekalan & Perkhidmatan Sdn. Bhd	29798	45629	135	76	1	Lot Pt 4780, Jalan Rejang, Setapak, 53300	+10341423094
+Felcra Bekalan & Perkhidmatan Sdn. Bhd	27829	43785	135	76	0	Lot Pt 4780, Jalan Rejang, Setapak, 53300	+60341423094
+Felcra Bekalan & Perkhidmatan Sdn. Bhd	29798	45629	135	0	0	Lot Pt 4780, Jalan Rejang, Setapak, 53300	+10341423094
 Freedom.Dance.School	16992	39197	443	76	1	Jalan Prima Setapak 3, 53000	+60129088622
 Gadgets World 666 Sri Rampai	29144	38036	53	76	1	27, Jalan Rampai Niaga 5, Setapak, 53300	+60341415666
 Geox	2963	62767	289	76	1	Sunway Putra Mall, 100 Jalan Putra, Bandar Kuala Lumpur, 50350	+60340507802
@@ -10384,7 +10384,7 @@ Sharifah Food	2059	27540	147	76	1	Kompleks Industri Makanan MARA, Setapak, 68100
 SimonTan Automotive	11122	40073	61	76	1	No. 72, Batu 3, Jln Gombak, Setapak, 53000	+60109823236
 Simpang 3 Gombak	15302	11873	64	76	0	simpang 3, Batu Caves, 53100	
 Simple Setapak Central Mall	23262	34301	434	76	0	Setapak	
-Sin Siang Hin Sdn. Bhd. - 86 Jalan Pahang	9398	48943	150	76	1	86 Jalan Pahang, Bandar Kuala Lumpur, 53000	+60340224888
+Sin Siang Hin Sdn. Bhd. - 86 Jalan Pahang	9398	48943	150	76	0	86 Jalan Pahang, Bandar Kuala Lumpur, 53000	+60340224888
 Skyworld	44868	55025	45	76	0	Jalan AU 2/8, Hulu Kelang, 54200	
 Smk Tmn Seri Rampai	32290	43804	50	76	1	Setapak	
 Soho Hotel Gombak	8038	9409	1	76	0	No.92-1 , Jalan Prima SG 3 , Taman Prima Sri Gombak, 68100 Batu Caves,Selangor.	+60361842315
@@ -10460,9 +10460,9 @@ Ahmad fruits trading	5865	65032	594	75	1	48 Lorong Haji Taib 1, Bandar Kuala Lum
 Al Ibrahim Maju	5260	65234	16	75	0	No.47, Lorong Haji Taib, Bandar Kuala Lumpur, 50350	
 Al-Amin Kota Mas School, Batu Caves	1621	14458	287	75	1	31 Jalan DBP, Batu Caves, 68100	
 Al-Mandili Travel & Tours	16850	27566	8	75	1	20-B, Jalan Jernai 3, Setapak, 53100	+60340314111
-Ali Grand Hall Melawati Mall	44049	30304	72	75	0	Melawati Mall, 53300	
+Ali Grand Hall Melawati Mall	44049	30304	72	0	0	Melawati Mall, 53300	
 Anthi Eswaran Temple	3725	49389	264	75	1	Jalan Khalsa, Taman Kaya, 51100 Kuala Lumpur, Wilayah Persekutuan, Bandar Kuala Lumpur	
-Aqua Kent Malaysia	10239	34815	71	75	1	54 Jalan Jernai, Setapak, 53100	+60173742195
+Aqua Kent Malaysia	10239	34815	71	0	0	54 Jalan Jernai, Setapak, 53100	+60173742195
 Asjati Sdn. Bhd	756	15731	87	75	1	No. 21, Jalan DBP Dolomite Business Park, Batu Caves, 68100	+60361883136
 Auditorium Perdana, Hospital Wanita & Kanak-Kanak Kuala Lumpur	9852	59783	275	75	0	Bandar Kuala Lumpur	
 Auralisha Busana and Hijab	45414	35000	412	75	1	14, Jalan AU5D/1, Setapak, 54200	+601115260775
@@ -10590,7 +10590,7 @@ OneCENT	9568	61836	135	75	1	6 Jalan Abdul Rahman Idris, Bandar Kuala Lumpur, 503
 Overloaded Western KL	48031	52577	2	75	1	No. 37, 56, Jalan 1/27d, Hulu Kelang, 54200	+60126988502
 PS Western Food	14480	63198	147	75	0	66 Jalan Raja Uda, Bandar Kuala Lumpur, 50300	
 PTS Publications & Distributors	1484	15494	702	75	1	12, Jalan DBP, Batu Caves, 68100	+60361880316
-PWA Head Quarter	47166	24678	355	75	1	334a Jalan F1, Melawati, 53100	+60341629818
+PWA Head Quarter	47166	24678	355	75	0	334a Jalan F1, Melawati, 53100	+60341629818
 Pak Cocok	21822	32105	2	75	0	No 81-0 Ground Floor, Elrah Exclusive Setapak Hq, Block D, Jln Langkawi, 53300	
 Pasar Karat Orkid	9301	38723	341	75	1	76q Jalan Puah, Setapak, 53000	+60198417873
 Pasar Malam LRT Kg Baru	12373	63303	196	75	1	27, Jalan Raja Uda, Bandar Kuala Lumpur, 50300	
@@ -10611,7 +10611,7 @@ Plumber tukang paip.area taman melati ridwan	59010	28203	430	75	1	lot 18196,band
 Pokku Dessert HQ	31101	41193	229	75	1	No 2-G-17, Jalan 34/26, Setapak, 53300	+60186600696
 Ppr Kg Baru Air Panas	22465	41963	80	75	1	15 Jalan Genting Kelang, Setapak, 53200	+60172986774
 Prestige Gallery Furniture	10547	34118	86	75	1	59-G, PLAZA KLTS, Jln Gombak, Setapak, 53000	+60176241989
-Psychedelic Store Publika Outlet	1131	45531	310	75	0	No 47 , Level G2 , Publika Shopping Gallery, Kuala Lumpur, 50480	+60173134776
+Psychedelic Store Publika Outlet	1131	45531	310	0	0	No 47 , Level G2 , Publika Shopping Gallery, Kuala Lumpur, 50480	+60173134776
 Quantum Nexus PLT	15724	60565	356	75	1	GC-01, The Orion Condominium, 149, Jln Tun Razak, Bandar Kuala Lumpur, 50400	+60166966566
 Quinn Residence	34469	33531	485	75	1	3 Jalan Metro Wangsa, Setapak, 53300	+60166944550
 RCC Bakery Rusalya Cakes and Cookies	50659	45437	124	75	1	Kelumpuk Serindit C, No 15-0-1, Kelumpuk Serindit C, Jalan 5/56 Ampang, Hulu Klang, Wilayah Persekutuan, Melawati, 54200	+60193339282
@@ -10639,7 +10639,7 @@ Selera Tradisi Anok Teranung	1228	10391	13	75	1	32, Jln SM 2, Batu Caves, 68100	
 Serina's Simply Delicious	32215	40813	2	75	1	35 Jalan 45/26, Setapak, 53300	+60166919156
 Setia Gemilang Workshop	53413	45218	150	75	1	No. 67 & 68, Jalan AU3/1, Wilayah Persekutuan, Melawati, 54200	+60193722563
 Shell Jln Tun Razak	16281	59785	41	75	1	Jalan Tun Razak, Titiwangsa, 53200 Kuala Lumpur, Wilayah Persekutuan, Malaysia, Bandar Kuala Lumpur	
-Sin Siang Hin Sdn. Bhd. - 86 Jalan Pahang	8669	52689	150	75	1	86 Jalan Pahang, Bandar Kuala Lumpur, 53000	+60340224888
+Sin Siang Hin Sdn. Bhd. - 86 Jalan Pahang	8669	52689	150	0	0	86 Jalan Pahang, Bandar Kuala Lumpur, 53000	+60340224888
 Singgora Cafe	20423	29484	2	75	0	Jalan Danau Kota, Setapak, 53300	
 SkyAlliance Julian Team @ Skyworld Setiawangsa Gallery	44680	55232	77	75	1	Jalan AU 2c, Hulu Kelang, 54200	+60166755577
 Sri Anantha Vinayagar Devasthanam	11568	43019	264	75	0	Setapak	+601116002375
@@ -10691,7 +10691,7 @@ Yard Teknikal TNB Blok KL Timur	53043	45378	437	75	1	Melawati, 54200
 Yayasan UNITI	14586	61148	98	75	1	7-05, Aras 7, Menara Arina UNITI, Jalan Raja Muda Abdul Aziz, 50300 Kuala Lumpur, WP Kuala Lumpur, Malaysia., Bandar Kuala Lumpur	+60196856621
 Yes I Do	18398	45731	412	75	1	3a Jalan Ayer Madu, Setapak, 53200	+60168943450
 Yoga ria studio	16867	39275	411	75	1	3 Jalan Genting Kelang, Setapak, 53000	+60197461752
-Yong Tau Foo 酿豆腐	21600	37257	11	75	0	189 Jalan Genting Kelang, Setapak, 53200	
+Yong Tau Foo 酿豆腐	21600	37257	11	0	0	189 Jalan Genting Kelang, Setapak, 53200	
 Zainal Canopy	50244	51622	302	75	1	Jalan AU 3/1, Melawati, 54200	+60193288799
 Zaiton Cake House	6667	41381	68	75	1	214 Jalan Sentul, Setapak, 51000	+60172864461
 Zamin Julianto Event and Space	1023	51780	302	75	1	A-9-7 THE TAMARIND CONDO JALAN SENTUL INDAH, Bandar Kuala Lumpur, 51200	+60129191193
@@ -10747,7 +10747,7 @@ Bukit Bukau	6707	62381	64	74	0	Bandar Kuala Lumpur
 Bukit Melawati	45709	14982	64	74	0	39 Jalan P3, Melawati, 53100	
 Bukit bintang KL	12105	32829	64	74	0	Setapak	
 Bumitra Malaysia	22351	32926	146	74	1	Unit F – 43 – 3, Tingkat 3, Blok F, Platinum Walk, No. 2, Jln Langkawi, Setapak, 53300	+60341499011
-Buraqoil	17015	65334	41	74	1	5 Jalan Yap Kwan Seng, Bandar Kuala Lumpur, 50450	+60321623322
+Buraqoil	17015	65334	41	74	0	5 Jalan Yap Kwan Seng, Bandar Kuala Lumpur, 50450	+60321623322
 CPR Faculty @IJN,13A, Bangunan Yayasan Selangor	14432	61019	287	74	0	Bangunan Yayasan Selangor, 143, Jalan Raja Muda Abdul Aziz, Bandar Kuala Lumpur, 50300	
 CafeBoy	6337	53093	28	74	1	Pangsapuri Fasa3 Blok23, CafeBoy, Jalan 1/48a, Bandar Kuala Lumpur, 51000	+601113131492
 Canting	46148	30067	239	74	1	21-A Jalan Bandar, Melawati, 53100	+60193044533
@@ -10768,7 +10768,7 @@ Dusun Ali King Paintball	36568	3810	465	74	1	Jln Sungai Pusu, Gombak, 53100	+601
 E Beauty Care	5552	60805	23	0	0	42A-1, Jalan 3/33A, Kepong Baru, Kepong 52100 kl, Bandar Kuala Lumpur	
 E Spare Parts	47718	61635	87	74	1	Lot 94A, KM 8, Jln Ulu Klang, Ampang, 68000	+60173688940
 ES Pitwork Auto Service	28979	38482	87	74	1	16, Jalan Rampai Niaga 4, Setapak, 53300	+60162622276
-El Gato Veterinary Clinic	18585	45664	282	74	0	No. 1-G, Block B, Jalan Maju Ria 2, Plaza Wangsa Maju, Seksyen 10, Wangsa Maju, Setapak	+60177007626
+El Gato Veterinary Clinic	18585	45664	282	0	0	No. 1-G, Block B, Jalan Maju Ria 2, Plaza Wangsa Maju, Seksyen 10, Wangsa Maju, Setapak	+60177007626
 El Gato Veterinary Clinic	36977	35838	282	74	1	No. 1-G, Block B, Jalan Maju Ria 2, Plaza Wangsa Maju, Seksyen 10, Wangsa Maju, Setapak	+60177007626
 Eldoret Glaziers and Hardware	29166	38498	683	74	0	Malaba Road, Rupa Business Park, Setapak, 30100	+254726940255
 Emergency Department Hospital Kuala Lumpur	9426	58628	275	74	0	Bandar Kuala Lumpur	
@@ -10862,8 +10862,8 @@ Nasi Lemak Lori Ujang Keramat	36448	55314	2	74	1	Unit 1-2G, Level, 2, Jalan AU 1
 Nur~Ain Optometrist	45488	30809	258	74	1	64, Jalan Negara, Melawati, 53100	+60193115445
 Oson Quality Marketing	4528	9136	241	74	1	3, Jalan TIB 1/1, Batu Caves, 68100	+60361777368
 P5G Resources SDN BHD	21936	32312	146	74	1	1 Jalan Langkawi, Setapak, 53300	+60167962134
-PET Bottle Malaysia	5267	8072	360	74	1	15 Jalan Tib 1/2, Batu Caves, 68100	+60162437176
-PET Bottle Malaysia	9876	5667	360	74	1	15 Jalan Tib 1/2, Batu Caves, 68100	+60162437176
+PET Bottle Malaysia	5267	8072	360	74	0	15 Jalan Tib 1/2, Batu Caves, 68100	+60162437176
+PET Bottle Malaysia	9876	5667	360	0	0	15 Jalan Tib 1/2, Batu Caves, 68100	+60162437176
 Padang F Taman Melawati	43787	17036	27	74	0	Jalan F Taman Melawati, 53100	
 Pak Chap Corner	51353	50111	2	74	1	Jalan Au3/7, Melawati, 54200	+60163339487
 Panaric Pictures	11969	5824	791	74	1	31a Jalan Sg 3/19, Batu Caves, 68100	+60166309862
@@ -10886,7 +10886,7 @@ Restoran Kaliammans	4095	60682	60	74	0	Bandar Kuala Lumpur, 50350	+60165418584
 STEPHEALTH MEDIFEET Kuala Lumpur	6979	55096	289	74	0	22, Jalan Pahang Barat, Bandar Kuala Lumpur, 53000	+60340310557
 Saiful Autoworks	26191	45894	150	74	1	no 6,kawasan industri putra damai, keroh dalam,, Jln Ayer Keroh, Setapak, 53300	+60193546770
 Sally Unisex Hair & Beauty Salon	46603	30281	110	74	1	No. 4-A, First Floor, Jalan Bandar 3, Taman Melawati, 53100	+60341085291
-Sayapniaga Bikes	19979	41448	134	74	1	31 Jalan Ayer Jerneh, Setapak, 53200	+60129581373
+Sayapniaga Bikes	19979	41448	134	74	0	31 Jalan Ayer Jerneh, Setapak, 53200	+60129581373
 ScoopIDoo	29616	928	167	74	1	No 13, Seri Selera MPS, Sg Pusu Kuala Lumpur MY, Off, Jln Gombak, 53100	+60173379381
 Seavoy Nursing Home	36739	23321	314	74	1	20, Jalan 5/4c, Setapak, 53100	+60176772460
 Sekolah Islam Hatimurni	42040	38619	50	74	1	Setapak	
@@ -10947,7 +10947,7 @@ Zahari & Co.	45584	32374	349	74	1	2747 Jalan Changkat Permata, Melawati, 53300	+
 pasar malam jalan cemur	5830	58261	196	74	1	town, Jalan Cemur, Bandar Kuala Lumpur, 50400	+60107998645
 中华路住家泰国小炒	13283	39053	2	74	1	lot 5909 no 15 jln chong hwa 2 bt 3 1/2 gombak 53000 kl, Setapak	+60166793655
 雪隆華校董事會聯合會	22704	39379	98	74	1	10, Jalan 9/23a, Setapak, 53300	+60341422960
-2% two percent tattoo studio	19381	38573	182	73	1	No126-2-1, Metro genting kelang 126, Jalan genting kelang, Setapak, 53300	+601119625968
+2% two percent tattoo studio	19381	38573	182	0	0	No126-2-1, Metro genting kelang 126, Jalan genting kelang, Setapak, 53300	+601119625968
 28 studio and coffee	21367	29821	28	73	1	1 Jalan 2A/6, Setapak, 53300	+60135933135
 7-Eleven Taman Koperasi Polis	1137	22180	27	73	0	Batu	+60361887463
 AJ Advisers	38570	39390	373	73	1	20, Jalan Wangsa Delima 11, Setapak, 53300	+60348201975
@@ -11077,7 +11077,7 @@ Medan Idaman Gombak	16076	31856	80	73	0	Jalan 2 21d, Setapak, 53100
 Meji Laptop Services	29474	1162	380	73	1	No.06, Seri Selera MPS, Jln Sungai Pusu, Gombak, 53100	+60133117590
 Menara Kayangan	61514	33296	243	73	0	Taman TAR, Ampang	
 Midzmi Boutique & Bagnshoeport	40954	37062	25	73	1	79 Jalan Wangsa Delima 5 Pusat Bandar Wangsa Maju (KLSC, Setapak, 53300	+60341494755
-Mimaland Park	9346	18167	375	73	0	6 Jalan 17, Batu Caves, 68100	
+Mimaland Park	9346	18167	375	0	0	6 Jalan 17, Batu Caves, 68100	
 NUBA thai	61456	39493	6	73	0	17 Jalan Kelab Ukay 6, Melawati, 68000	+60193726653
 Nail & Foot Spa	22829	33768	224	73	1	Tingkat 1, No.67, Lot F.21, Jln Taman Ibu Kota, Setapak, 53300	+60341316088
 Nasi Ayam Utara - Setiawangsa	5825	59067	152	73	1	Jalan setiawangsa, Bandar Kuala Lumpur	+60186664912
@@ -11089,7 +11089,7 @@ ORS Technologies Sdn Bhd	16048	41232	233	73	1	Unit 2-5 MH Avenue, 2, Jalan Bunga
 OSHE UTM Kuala Lumpur	25321	52052	869	73	1	Jalan Sultan Yahya Petra, Bandar Kuala Lumpur, 54100	+60326154927
 OYO First Business Inn	4977	59893	1	73	1	Plot No, 72, Jalan Datuk Haji Eusoff, Bandar Kuala Lumpur, 50400	+60104011393
 Octane Autoworks	927	32880	150	73	1	no 3 jalan pelangi 17 taman pelangi sentul 3, Jalan Pelangi 17 Batu muda, Setapak, 51100	+60172514292
-PWA Head Quarter	43502	16959	355	73	1	334a Jalan F1, Melawati, 53100	+60341629818
+PWA Head Quarter	43502	16959	355	0	0	334a Jalan F1, Melawati, 53100	+60341629818
 Pasar Pagi Taman Sri Gombak	9773	6132	349	73	1	Batu Caves	
 Pasar Raya Greenwood	11901	11846	252	73	1	Taman Greenwood, Batu Caves	
 Pasaraya Kk	48611	49357	31	73	0	2 Jalan AU 3/21, Taman Sepakat, Hulu Kelang, 54200	
@@ -11121,7 +11121,7 @@ Restoran Seri Mutiara	40709	31376	60	73	1	2, Jalan Wangsa Setia 4, Taman Melawat
 Rhadium Batu Caves	8112	9983	274	73	1	3 Jalan Batu Caves, 68100	+60102556608
 SAC Homeopaths	17851	15482	188	73	1	\tNo. 2-13A, PV128, Jalan Genting Klang, Setapak 53300, Kuala Lumpur, Malaysia	+60173791388
 SALIHIN (Chartered Accountants)	49755	2528	349	73	0	Level 25 - 02, Menara FELDA No 11, Persiaran KLCC, Bandar Kuala Lumpur, 50088	+60361859970
-SALIHIN (Chartered Accountants)	4476	11687	349	73	0	Level 25 - 02, Menara FELDA No 11, Persiaran KLCC, Bandar Kuala Lumpur, 50088	+60361859970
+SALIHIN (Chartered Accountants)	4476	11687	349	0	0	Level 25 - 02, Menara FELDA No 11, Persiaran KLCC, Bandar Kuala Lumpur, 50088	+60361859970
 SBS Elektrik Sdn. Bhd.	3948	62614	358	73	1	No. 115, Jalan Thamboosamy, Off Jalan Putra, 50350, Kuala Lumpur, Wilayah Persekutuan, Bandar Kuala Lumpur	+60340431177
 SK Taman Koperasi Polis II, KL	1342	20853	48	73	1	Batu	
 SWEDA	44510	30226	98	73	1	238C, Jalan Bandar 13, Melawati, 53100	+60341073228
@@ -11231,7 +11231,7 @@ Chetak 17	39788	31725	6	72	0	17a, Jalan Wangsa Murni 4, Setapak, 53300	+60192959
 Chilli Api Station	5194	42435	28	72	1	No 9 dan 10, Jalan Dato Senu 4, Setapak, 51000	+60126634809
 China Imam Qin Halal Restaurant	29002	30841	2	72	1	8 Jalan 4/27F, Setapak, 53300	+60341496088
 Cool Gard Setapak	22511	30101	157	72	1	4, Jalan 5a/6, Setapak, 53300	+60192536011
-Coway Kuala Terengganu	42546	50972	12	72	0	800 Jalan Sentul, Bandar Kuala Lumpur, 51000	+60165234300
+Coway Kuala Terengganu	42546	50972	12	0	0	800 Jalan Sentul, Bandar Kuala Lumpur, 51000	+60165234300
 Crispyburger	51951	49512	74	72	1	blok 6 jln au3/1 ulu klang, Melawati, 54200	+60102507996
 D' Kutek Nasi Gulai, Kerabu Dan Dagang Kelantan	11485	11925	16	72	1	Jln 10, Batu Caves, 68100	+60182904143
 D'M3Lati Homestay	21196	23667	78	72	1	Jln Madrasah, Gombak, 53100	+60199247230
@@ -11300,7 +11300,7 @@ Koperasi Yayasan Guru dan Penjawat Awam Malaysia Berhad - Kygpamb Rasmi	47035	30
 Kumon	45960	32384	287	72	1	2750b, Jalan Changkat Permata, Melawati, 53300	+60122954590
 LRT Taman Melati	24177	22897	4	72	0	Lrt Station Tmn Melati, Setapak, 53100	
 LS Auto Interior	35413	61142	45	72	1	Lot 79 & 309 , Jalan Enggang, Lorong Enggang 4, Ampang, 54200	+60102635580
-Laksam	6581	10731	147	72	0	1 Jalan Samudera Barat, Batu Caves, 68100	+60126648853
+Laksam	6581	10731	147	0	0	1 Jalan Samudera Barat, Batu Caves, 68100	+60126648853
 Laman Herba AU2	30060	62187	232	72	1	6a Jalan Keramat, Bandar Kuala Lumpur, 54000	+60123534089
 Laman Sejahtera Kiosk Sg Bonus	24097	46748	28	72	0	Kiosk 30 SERI BONUS LAMAN SEJAHTERA, Setapak, 53300	
 Lanzone DIY Beauty Concept	17413	39338	619	72	1	No.24, Jalan Prima Setapak 1, 53000	+60198871948
@@ -11323,7 +11323,7 @@ Masjid felda. Kumai	22721	25039	36	72	1	Setapak
 Maxis AU2 Setiawangsa	45721	53748	156	72	1	G27, AEON AU2 SETIAWANGSA, 6, Jalan Taman Setiawangsa, Hulu Kelang, 54200	+601111015478
 Mee Bandung House	7788	55031	16	72	0	No.4, Jalan Pahang Barat, Off Jalan Pahang, Bandar Kuala Lumpur, 53000	
 Mekkah masjid alharam	2594	12516	24	72	1	Batu Caves	
-Melawati Heights Taman Melawati	41910	18592	485	72	0	Jalan Melawati 6, 68000	
+Melawati Heights Taman Melawati	41910	18592	485	0	0	Jalan Melawati 6, 68000	
 Mermaid Store	24473	34279	25	72	1	D-02-03 STARPARC POINT,, Jln Taman Ibu Kota, Setapak, 53300	+60341312412
 Messrs Azwan and Azman	44822	28859	342	72	1	Urban 1, No. 339A, Lorong Sarawak, Melawati, 53100	+60125088051
 Messrs Fadhli Sutris & Associates	39275	30720	342	72	1	no. 35, 1, Jalan Dataran Wangsa 1, Setapak, 53300	+60341311557
@@ -11373,7 +11373,7 @@ Restoran Mydina | Kuala Lumpur	14608	58950	2	72	1	Megan Avenue 1, Block - E, Jal
 Restoran Wah Soon 華順茶餐室	1638	50215	329	72	1	22, Jalan Haji Salleh, Bandar Kuala Lumpur, 51100	+60162979210
 Rindayu Spa & Beauty House	6166	50855	23	72	1	43-1 Jalan 1/48A, Bandar Kuala Lumpur, 51000	+601111291764
 SALIM Brand Malaysia	1189	25459	450	72	0	No. 1-13, Anggun Lumayan, Jalan Tasek Permaisuri 1, Cheras, Kuala Lumpur, 56000	+60122802772
-SALIM Brand Malaysia	802	29911	450	72	0	No. 1-13, Anggun Lumayan, Jalan Tasek Permaisuri 1, Cheras, Kuala Lumpur, 56000	+60122802772
+SALIM Brand Malaysia	802	29911	450	0	0	No. 1-13, Anggun Lumayan, Jalan Tasek Permaisuri 1, Cheras, Kuala Lumpur, 56000	+60122802772
 SC Neighbourhood Market, Sri Gombak	6923	8787	13	72	1	13, 15, 17, Jalan SG 1/9, Batu Caves, 68100	+60123910557
 SK Jalan Raja Muda	12890	61364	40	72	1	Jalan Raja Muda Abdul Aziz, Bandar Kuala Lumpur, 50300	+60326938080
 SMK Setapak Indah	23883	24977	50	72	0	SMK Setapak Indah, 53300	
@@ -11435,7 +11435,7 @@ Wong Yeng Mun & Co	5575	61103	349	72	1	36, Jln Sultan Azlan Shah, Bandar Kuala L
 abeyen nasi kerabu greenwood	9329	17333	147	72	1	jalan 9 taman gombak ria, Batu Caves, 68100	+60129815740
 taman Sierra ukay, Ukay Perdana	64346	38620	64	72	0	Melawati	
 吉隆坡文良港泉源中心(中小学安亲课业辅导)	19234	49274	50	72	1	10 Lorong Ayer Jernih 2, Setapak, 53200	+60123911324
-马来西亚富贵集团 Nirvana Group Malaysia	4636	45988	483	72	0	NCKL, 16, Jalan Dewan Bahasa, Bukit Seputeh, 50460 Kuala Lumpur, Bandar Kuala Lumpur	+601125669428
+马来西亚富贵集团 Nirvana Group Malaysia	4636	45988	483	0	0	NCKL, 16, Jalan Dewan Bahasa, Bukit Seputeh, 50460 Kuala Lumpur, Bandar Kuala Lumpur	+601125669428
 4x4 accessories - Carhome	9631	4054	87	71	1	2 Jalan Sg 7/4, Batu Caves, 68100	+60361779832
 5th Gearautoworks	5813	7241	150	71	0	10b Jalan Tib 1/5, Batu Caves, 68100	
 AMM Gaming Laptop	7765	8886	259	71	1	15 Jalan Prima Sg 1, Batu Caves, 68100	
@@ -11532,7 +11532,7 @@ Kampung Kuantan,setapak Garden Gombak	15058	30851	64	71	0	jalan umbun taman seta
 Kampung Sebat Baru, Sematan, Sarawak	14614	38062	64	71	0	Setapak	
 Kasdi Vanette Specialist Services	11064	23862	150	71	1	Jln Kampung Changkat Batu 6, Batu Caves, 53100	+60129772257
 Kedai makan simpang	23848	4392	2	71	0	IIUM, Jalan Gombak	
-Kerepek Bawang KereWang	25144	63482	6	71	0	MS134 UG UTC Kompleks Keramat Mall, Bandar Kuala Lumpur, 50480	+60173102969
+Kerepek Bawang KereWang	25144	63482	6	0	0	MS134 UG UTC Kompleks Keramat Mall, Bandar Kuala Lumpur, 50480	+60173102969
 Kereta Sewa Terminal Bersepadu Gombak - KLEZCAR Car Rental	26419	16078	107	71	1	terminal bersepadu gombak, Jalan Terminal Putra, 53100	+601153351001
 Kg Batu Muda, Jalan Ipoh, Kuala Lumpur	79	25608	64	71	0	51200, Batu	
 Kg setia jaya Tmn Melati	32398	22970	64	71	0	Setapak	
@@ -11565,8 +11565,8 @@ Nasi Ayam Lembah Keramat	45573	35174	2	71	1	10, Jalan AU 5d/1, Melawati, 54200	+
 Nasi Briyani Kukus Padu	38451	20766	2	71	1	AJ361 Komersial Taman Melawati E, Setapak, 53100	+601127131322
 Nasi Kandar Jamal Mohamed	23193	33540	60	71	1	A.01.08, Ground Level, Jalan Taman Ibu, Setapak, 53300	+60341317786
 Nasi Kandar Penang Heritage	2167	48249	2	71	1	G, Sentul Raya Boulaverd, Jalan 11/48A, Off, Jln Sentul, Bandar Kuala Lumpur, 51000	+60146928180
-Nasi Lemak Taliban	27613	61231	121	71	0	2 Jalan Keramat Hujung Atas, Ampang, 54200	
-Official Yayasan Guru Malaysia Berhad - YGMB	43281	29767	98	71	0	2 Jalan Alamanda, Putrajaya, 62000	+60388931155
+Nasi Lemak Taliban	27613	61231	121	0	0	2 Jalan Keramat Hujung Atas, Ampang, 54200	
+Official Yayasan Guru Malaysia Berhad - YGMB	43281	29767	98	0	0	2 Jalan Alamanda, Putrajaya, 62000	+60388931155
 Old Traford Stadium England	12390	32975	277	0	0	Setapak	
 PPMD Aspirasi	2269	53724	287	71	0	756-1, Jln Sentul, Bandar Kuala Lumpur, 51000	+60193565406
 PTPK	250	61290	133	71	1	Jalan Tun Ismail, Bandar Kuala Lumpur, 50480	+60340453800
@@ -11626,7 +11626,7 @@ Surau Al-Thaqwa	8243	7981	36	71	0	39, Jalan Prima SG 2, Batu Caves, 68100
 Surau Madrasah At-Taqwa	14353	9687	36	71	1	Lorong Sepakat 3, Batu Caves, 53100	
 Surau Nurul Iman, AU3 Keramat	25901	62157	90	71	1	15 Jalan Keramat, Bandar Kuala Lumpur, 54000	+60192160603
 Swee Seng Kopitiam	9847	32405	2	71	1	Lorong Sungai Mulia, Setapak, 53000	+60192111706
-TSM Electric	830	29343	144	71	1	6 Jalan 6/18D, Batu, 51200	+60362413858
+TSM Electric	830	29343	144	0	0	6 Jalan 6/18D, Batu, 51200	+60362413858
 Tadika ABS Taman Cemerlang, Gombak 010 539 2957	24183	18429	50	71	1	14b Jalan Taman Melati 2, Setapak, 53100	+60105392957
 Taisoon GROUP	9705	5660	104	71	1	1 Jalan Sg 3/10, Batu Caves, 68100	+60122996838
 Taman Permata Playground	42712	30451	27	71	0	Jalan Permata 2, Melawati, 53300	
@@ -11683,7 +11683,7 @@ Baker Brothers Cafe	36414	24531	28	70	1	No.6 0, Jalan 3/4c, Setapak, 53100	+6011
 Balai Polis Lama Gombak	17226	38984	1192	70	1	Setapak	
 Bank Rakyat	45880	54604	178	70	0	Aeon Au2 Shopping Centre, Hulu Kelang, 54200	
 Bazaria Wangsa Maju, Uptown Pasar Larut Malam Danau Kota, Kuala Lumpur	43861	60334	92	70	1	Ampang	
-Bestari Hall UniKL	8897	42873	387	70	0	Level 2, Bandar Kuala Lumpur, 50250	
+Bestari Hall UniKL	8897	42873	387	0	0	Level 2, Bandar Kuala Lumpur, 50250	
 Btm Motorsport (Workshop And Bike Spa)	6035	11324	134	70	1	593, Jln Samudera Utara 2, Batu Caves, 68100	+601160612788
 Buddy	44965	29744	229	70	1	Masjid Ibn Abbas, Taman Ibukota, KL, Setapak	+601164228413
 Bukit Katil Melaka	11998	42690	64	70	0	Setapak	
@@ -11746,7 +11746,7 @@ Kolam Pancing Udang Jimah Baru	19473	36327	334	70	0	No.,93, kg jimah baru 70300 
 Kolej Vokasional Setapak KL	19028	40756	63	70	1	Setapak	
 Kredit Komuniti We Delima Capital	40755	30171	279	70	1	35 Jalan Wangsa Setia 1, Setapak, 53300	+60182559939
 Kuil Marathadi Madurai Veeran	3515	56904	90	70	1	Jalan Sentul Manis, Batu Caves, Bandar Kuala Lumpur, 51000	
-Kurnia Norehan Kasim Agency	25577	63490	270	70	1	UTC Keramat Mall, Jalan Dato Keramat, Bandar Kuala Lumpur, 54100	+60182200140
+Kurnia Norehan Kasim Agency	25577	63490	270	70	0	UTC Keramat Mall, Jalan Dato Keramat, Bandar Kuala Lumpur, 54100	+60182200140
 Kurogane_motorsport	21873	29865	189	70	1	27 Jalan 2A/6, Setapak, 53300	+60162740199
 L One Auto Services Sdn Bhd	21219	30008	45	70	1	No. 1 (Ground Floor, Jalan 2a/6, Setapak, 53100	+60163079149
 LS Music	38684	38883	457	70	1	Sunway Wangsawalk Mall, Lot 1-15B, Tingkat 1, Jalan Wangsa Perdana 1, Setapak, 53300	+60198539288
@@ -11761,7 +11761,7 @@ MOK THAI	45698	32239	3	70	1	Jalan Changkat Permata, Taman Permata 53300 Ampang, 
 Mahkamah rendah syariah gombak timur	48588	53273	345	70	1	Hulu Kelang	
 Mainroom Family Karaoke	8129	8147	249	70	1	113, Jalan Prima SG 3/2, Batu Caves, 68100	+60183413677
 Mangga Susu Gombak	11935	11922	202	70	1	Gerai MPS No. 7, Gerai, Jln Batu Caves, 68100	+60192949587
-Mango Shack	6724	61632	74	70	1	Jalan Tunku Abdul Rahmah, Bandar Kuala Lumpur, 51000	+60126995747
+Mango Shack	6724	61632	74	0	0	Jalan Tunku Abdul Rahmah, Bandar Kuala Lumpur, 51000	+60126995747
 Mart	7304	3792	13	70	1	No: 15 &17 (G), Taman Sri Gombak 3, Batu Caves, 68100	+60361850812
 Masjid Jamed	17470	61579	36	70	1	Setapak	
 Masjid Muadz Bin Jabal, Setiawangsa	37336	51816	36	70	1	Melawati	
@@ -11912,7 +11912,7 @@ Aqua Best Aquatic Pet Store	23637	62412	390	69	0	42, Flat Seri Perlis, 2 Blok E,
 Ar-Rahnu X'Change Setiawangsa	39281	52601	178	69	0	Ampang, 54200	+601113157418
 Aspial Production	31180	21115	424	0	0	1 Jalan Dato Abu Bakar 16/1, Petaling Jaya, 46350	+60165323453
 Ayam Penyet	21760	24484	108	69	0	10 Level 2 Signature Food Court, Suria KLCC, Kuala Lumpur, City Center, Gombak, 53100	+60133408799
-Ayam Penyet Q Station	62191	63135	108	69	0	Jalan 5/1, Taman Dagang, Ampang, 68000	+60192120636
+Ayam Penyet Q Station	62191	63135	108	0	0	Jalan 5/1, Taman Dagang, Ampang, 68000	+60192120636
 B5 & B7 Puspakom	26624	34717	133	69	0	Setapak, 53300	
 Bagus Live Mall	8618	62693	604	69	0	19A, Lorong Haji Hussein 1, Bandar Kuala Lumpur, 50300	+60103161662
 Bahagian Pendaftar Kuala Lumpur	22442	57886	56	69	0	Jalan Sultan Yahya Petra, Bandar Kuala Lumpur, 54100	+60326154415
@@ -12016,7 +12016,7 @@ Pusat Terapi Sonotron Shafa	11741	5498	284	69	0	57, Jalan SG 3/10, Batu Caves, 6
 Qadra Frozen	7179	15130	311	69	0	No 3 Gerai MPS, Jalan Samudera Selatan 10, Batu Caves, 68100	+60102000852
 R3 Phone Centre	31157	41472	53	69	0	G-06. Wisma Rampai, Jalan 34/46, Setapak, 53300	+60133634432
 RF-R Motor	27107	63678	150	69	0	16, Lorong Keramat 21, Bandar Kuala Lumpur, 54000	+60123693910
-Red Pepper htt	30538	27826	2	69	0	45 Jalan Genting Kelang, Setapak, 53000	+601158989382
+Red Pepper htt	30538	27826	2	0	0	45 Jalan Genting Kelang, Setapak, 53000	+601158989382
 Red Speed Motorsport	40828	28593	210	69	0	16 Jalan Wangsa Setia 3, Setapak, 53300	+60133311971
 Rosidi Hassan & Co.	36715	54381	243	69	0	Jalan AU 1a/4b, Ampang, 54200	+60342652991
 Rumah Tumpangan Hing Loong	8664	62066	1	69	0	No. 48, Lorong Haji Hussain Dua, Bandar Kuala Lumpur, 50500	+60326985481
@@ -12050,7 +12050,7 @@ The Bachelors' Kitchen	60995	43885	2	69	0	19, Jalan Wangsa 11, Melawati, 68000	+
 The Wolves Dance Studio	17135	27800	443	69	0	19A,jalan Jernai 2,Medan Idaman Business Centre, Setapak, 53100	+60136013620
 Tjm Sdn Bhd	6997	60612	61	69	0	lot 147, JALAN TUN RAZAK, Bandar Kuala Lumpur, 50400	+60172701995
 Tokomaru CO.	9079	19001	323	69	0	1 Jalan Gombak Ria 5, Batu Caves, 68100	+60183990391
-Trinity Sensoria Ampang North	47701	33775	243	69	0	Trinity Sensoria Sales Gallery, 4 Jalan Lingkaran Tengah 2, Ampang, 68000	+60166213993
+Trinity Sensoria Ampang North	47701	33775	243	0	0	Trinity Sensoria Sales Gallery, 4 Jalan Lingkaran Tengah 2, Ampang, 68000	+60166213993
 Twinbladez Sticker	11230	384	87	69	0	196 Jalan Permai Taman Sri Gombak, Batu Caves, 68100	+60361779655
 UCMAS Taman Sri Rampai	33877	43640	287	69	0	Unit 27-2, Blok A, Plaza Wangsa Maju, Jalan Maju Ria 2, Setapak, 53300	+60166911696
 Universiti Islam Antarabangsa Malaysia	16844	27413	56	69	0	International Islamic University Malaysia, Jalan Gombak, Kuala Lumpur, 53100	+60361964000
@@ -12201,7 +12201,7 @@ SK Magic Batu Caves	7088	14659	12	68	0	Jalan Medan Batu Caves, Medan Batu Caves,
 SK Magic Muadzam Shah	47382	50484	12	68	0	6 Jalan 17/56, Hulu Kelang, 54200	+60123346969
 Safety Jogger	17208	65133	289	68	0	B-0-8 Megan Avenue 2, 12, Jalan Yap Kwan Seng, Bandar Kuala Lumpur, 50450	+60178752281
 Satekusedap Sentul	6417	40372	385	68	0	satekusedap Sentul\n38, Jalan Enggang, Taman Keramat, Kuala Lumpur, Selangor, Malaysia, Batu Caves, 54200	+60163870441
-Sayapniaga Bikes	20969	48873	134	68	0	31 Jalan Ayer Jerneh, Setapak, 53200	+60129581373
+Sayapniaga Bikes	20969	48873	134	0	0	31 Jalan Ayer Jerneh, Setapak, 53200	+60129581373
 Scubatista Divers	30799	41843	183	68	0	2A-1, 1, Jalan Megan Setapak, 53300	+60135041480
 Sek Agama Assa'Adah	28888	34495	40	68	0	Sekolah Agama Assa'Adah Seksyen 1 Wangsa Maju 53300 Kuala Lumpur Kuala Lumpur Wilayah Persekutuan 53300 Malaysia Kuala Lumpur Kuala Lumpur, Setapak	+60341427462
 Sekolah Islam Adni	52423	52100	52	68	0	9, Jalan 3, Melawati, 68000	
@@ -12317,7 +12317,7 @@ Klinik Famili Dr Wan Kamariah Sdn Bhd	5950	10770	295	67	0	566 Jalan Samudera Uta
 Klinik Rosman	12429	61550	159	67	0	121, Jalan Raja Muda Abdul Aziz, Bandar Kuala Lumpur, 50300	+60326981725
 Koperasi Jabatan Ukur dan Pemetaan Malaysia Berhad	45863	58187	355	67	0	21 (Tingkat, Satu, Jalan AU 2a/17, Ampang, 54200	+60342568960
 Koperasi Kakitangan FELCRA (M) Berhad	30060	41326	243	67	0	No. 36, Jalan Megan Setapak, 53300	+60341431942
-Kurnia Norehan Kasim Agency	26510	52672	270	67	0	UTC Keramat Mall, Jalan Dato Keramat, Bandar Kuala Lumpur, 54100	+60182200140
+Kurnia Norehan Kasim Agency	26510	52672	270	0	0	UTC Keramat Mall, Jalan Dato Keramat, Bandar Kuala Lumpur, 54100	+60182200140
 Letsmangan	19387	38428	74	67	0	5 Jalan Genting Kelang, Setapak, 53000	+60139304458
 Linhon Machinery Sdn Bhd	3413	3553	61	67	0	11 Jalan Tib 3/1, Batu Caves, 68100	+60361899688
 Little Caliphs Sri Rampai	30634	41157	50	67	0	5 Jalan 46B/26, Setapak, 53300	+60126870231
@@ -12384,7 +12384,7 @@ School of Putonghua	45903	30183	50	67	0	240C, Jalan Bandar 13, Taman Melawati, 5
 Sekolah Menengah Kebangsaan Bandar Baru Sentul . Kuala Lumpur 51000	7407	50014	63	67	0	Bandar Kuala Lumpur	
 Sekolah Raja Muda	16531	64082	40	67	0	Bandar Kuala Lumpur, 50300	
 Sharuddin Sahada Agency	28768	39377	270	67	0	7, Jalan Rampai Niaga 2, Setapak, 53000	+60192817718
-Shin-Etsu Sdn. Bhd	35942	61641	72	67	0	2 Lorong Enggang 3, Ampang, 54200	+60342596600
+Shin-Etsu Sdn. Bhd	35942	61641	72	0	0	2 Lorong Enggang 3, Ampang, 54200	+60342596600
 Sixteen Garage	19074	19996	134	67	0	5, Jalan Intan, Gombak, 53100	+60175141436
 Sokmo Bistro	24416	58472	28	67	0	1-15, UTM Hotel & Residence, Gurney Mall, Bandar Kuala Lumpur, 54000	+60127865170
 Spectech Construction	11394	45825	227	67	0	9 Jalan Pahang, Bandar Kuala Lumpur, 53000	+60340222228
@@ -12513,7 +12513,7 @@ Mahkota ENT	44356	51205	72	66	0	NO 9, Jalan 24/56, Hulu Kelang, 54200	+603425609
 Makan Apa @ GuaVape Sri Gombak	7304	6866	147	66	0	2, Jalan SG 1/16, Batu Caves, 68100	+60102500982
 Malayan Nasi Kuning Datuk Keramat	27733	61066	385	66	0	2 Lorong Kiri 11, Bandar Kuala Lumpur, 54000	+60196849695
 Mekaniku - KL Motoren Werke Sdn Bhd	27778	41143	150	66	0	9, Jalan Seri Rejang 4 Pusat Industri Taman Sri Rampai, Setapak, 53300	+60142500457
-Mike's Auto Detailer Sri Rampai	27744	40555	189	66	0	29 Jalan Seri Rejang 3, Setapak, 53300	+60122514116
+Mike's Auto Detailer Sri Rampai	27744	40555	189	0	0	29 Jalan Seri Rejang 3, Setapak, 53300	+60122514116
 Mobile Station @Wangsa Walk Mall	38673	39083	53	66	0	Lot 1-23B, 1-23C & 1-25A, Wangsa Walk Mall, Jalan Wangsa Perdana 1, Setapak, 53300	+60341310105
 Molly Fantasy	46131	54364	312	66	0	39, Jalan AU 2c/2, Hulu Kelang, 54200	+60342657569
 MotoFix Auto Repair & Restorations	5535	61216	150	0	0	32, Jalan 3/3C, Seri Utara, Off Jalan Ipoh, Batu, 68100	+60166966926
@@ -12536,7 +12536,7 @@ Pecal LeLe Berlade - Santapandiakmal	28410	42304	13	66	0	No 31,29 (D'tasik) meda
 Pejabat Rela Daerah Gombak	9824	6814	98	66	0	No. 3-G, 3-1, Plaza Makmur Taman, Batu Caves, 68100	+60361864250
 Pekeliling Villa Apartment	3634	58474	6	66	0	15 Jalan Batu Bata, Bandar Kuala Lumpur, 50400	+60166688899
 Peramit Sdn Bhd	8191	5719	150	66	0	48 Jalan Sg 2/9, Batu Caves, 68100	+60361780811
-Permata Maiwp Nurul Ilmi	6035	52648	106	66	0	Blok 31 & 35 Flat Sri Perak, Bandar Baru Sentul, Bandar Kuala Lumpur, 51000	+60340479444
+Permata Maiwp Nurul Ilmi	6035	52648	106	0	0	Blok 31 & 35 Flat Sri Perak, Bandar Baru Sentul, Bandar Kuala Lumpur, 51000	+60340479444
 Permodalan Penerbit Filem Malaysia Berhad	46979	30909	72	66	0	Unit B-08-3A, Melawati Corporate Center, Jalan Taman Melawati, 53100	+60341088660
 Perodua	6763	58995	61	66	0	86 Jalan Pahang, Bandar Kuala Lumpur, 50400	+60340320161
 Pertubuhan Anak Yatim dan Asnaf An-Naafi	64625	40448	98	66	0	No.52, Jalan Mulia 1/3, Taman Bukit Mulia, Melawati, 68000	+60163590869
@@ -12565,7 +12565,7 @@ Sekolah Menengah Sains Tuanku Munawir	9045	38354	63	66	0	Jalan Sikamat, Setapak
 Setapak Baptist Church	24047	35865	145	66	0	25, Jalan 3/23a, Setapak, 53300	+60173049078
 Setapak jaya	30878	39909	6	66	0	Perumahan Awam Setapak Jaya 1a Block 08, Jalan 58/26, 53300	
 Seven Point Car Audio Accessories	46142	31065	87	66	0	34, Jalan Bandar 2, Melawati, 53100	+60126159068
-Shafila BMI Corner	27721	17847	16	66	0	No. 25R Batu 81/2 Gombak Utara, 53100	+60122972692
+Shafila BMI Corner	27721	17847	16	0	0	No. 25R Batu 81/2 Gombak Utara, 53100	+60122972692
 Shahril SpeedCultured	22766	30232	45	66	0	Uptown Danau Kota, Jalan Taman Ibu Kota, Setapak, 53300	+60183800775
 Shakeboom mango shake	8584	25571	6	66	0	KEDAI BLOK G-00-09 PERUMAHAN AWAM DESA REJANG TAMAN SETAPAK JAYA, 53300	+60173535035
 Shellout Top Kampung Baru	13766	63230	2	66	0	54, Jalan Raja Uda, Bandar Kuala Lumpur, 50300	+60124092060
@@ -12579,7 +12579,7 @@ Suffah Travel & Tours	40891	30083	8	66	0	31/1, Jalan Wangsa Setia 1, Setapak, 53
 Sukan Reme	17703	27475	246	66	0	G53A, Plaza Idaman, Jalan Jernai 1, Setapak, 53100	+60340240988
 Sun Ling Gong (孫靈宮)	14267	44231	90	66	0	39 Jalan Ayer Dusun, Setapak, 53200	+60177851168
 Surau Pekeliling	4630	57844	36	66	0	Bandar Kuala Lumpur	
-Sutra Active Club	4937	55294	49	66	0	22a Persiaran 65C, Bandar Kuala Lumpur, 53000	
+Sutra Active Club	4937	55294	49	0	0	22a Persiaran 65C, Bandar Kuala Lumpur, 53000	
 Switch	2013	62526	53	66	0	G-24A & G-25 , Ground Floor, Jalan Putra, Bandar Kuala Lumpur, 50350	+60167354591
 TJM import recond car-Malaysia Murah	18141	62190	61	66	0	lot 147 jalan tun razak, Kuala Lumpur, 50400	+60136799967
 Taman Tasik Dato' Keramat	33132	61374	64	66	0	Near LRT Jelatek, Ampang	
@@ -12651,7 +12651,7 @@ Geo Solution Resources	11656	5489	45	65	0	53C, Jalan SG 3/10, Batu Caves, 68100	
 Global UNITY Network	1860	57547	146	65	0	A35 & A36, Level 3, Plaza Pekeliling, Jln Kampar, Bandar Kuala Lumpur, 50400	+601110281025
 HG Salon	39128	39633	224	65	0	31-1 Jalan Wangsa Delima 13, Wangsa Link, Setapak, 53300	+60162439071
 HONOR STORE Setapak Central	23495	34058	250	65	0	67 Jalan Taman Ibukota, Setapak, 53300	+60341418967
-Hadramawt Kingdom Restaurant Ampang مطعم مملكة حضرموت امبانج	60319	63568	2	65	0	4 Jalan Mengkudu, Ampang, 55000	+601111000043
+Hadramawt Kingdom Restaurant Ampang مطعم مملكة حضرموت امبانج	60319	63568	2	0	0	4 Jalan Mengkudu, Ampang, 55000	+601111000043
 Harmoni Frame Design	39367	61529	45	65	0	41 Jalan Enggang, Ampang, 54200	+60162432974
 Homestay Ilnara Kuala Lumpur KLTS	20804	9589	1	65	0	7 Jalan Gombak, Setapak, 53000	+60165554582
 Homestay Regalia Studio	2576	64095	70	65	0	Off Jalan Sultan Ismail, Bandar Kuala Lumpur, 50480	+60169191276
@@ -12677,7 +12677,7 @@ Klinik Vicky	26601	44704	188	65	0	18 Jalan 3/54A, Setapak, 53300	+60167073094
 Konsortium Wakaf Quran	324	24719	90	65	0	2 Jalan Bullion Mewah 2, Batu, 68100	
 Kredit Komuniti Al Shifa	16759	27744	279	65	0	21 Jalan Gombak, 53100	+60104022296
 Kumpulan Enak Rasa	42109	33146	291	65	0	3 Jalan Bukit Bintang, Bandar Kuala Lumpur, 50200	+60133314389
-Kumpulan Enak Rasa	12470	5317	291	65	0	3 Jalan Bukit Bintang, Bandar Kuala Lumpur, 50200	+60133314389
+Kumpulan Enak Rasa	12470	5317	291	0	0	3 Jalan Bukit Bintang, Bandar Kuala Lumpur, 50200	+60133314389
 Kwik and EZ Cut	45863	54624	111	65	0	6, Jalan Taman Setiawangsa, Hulu Kelang, 54200	+60342950000
 Laili Al Yemen Restaurant	14865	29924	2	65	0	Jalan Meranti, Setapak, 53100	+60107165171
 Laman Delima	35499	55158	2	65	0	531, Jalan Jelatek 2, Setiawangsa, Kuala Lumpur, Setapak, 54200	+60193616888
@@ -12759,7 +12759,7 @@ Terminal KL Sentral	18381	20744	446	65	0	Gombak
 The Gorpis Setapak (Pisang Goreng Cheese)	26020	39242	2	65	0	30488, Jalan Usahawan 6, Setapak, 53300	+601126228280
 Tok Dy Cafe	6792	58965	2	65	0	MALAYTOWN JALAN PEKELILING, Bandar Kuala Lumpur, 50400	+60198700656
 TrigStation Sdn Bhd	41460	34021	72	65	0	12, Jalan Wangsa Budi 1, Setapak, 53300	+60341318881
-Tsl Parts & Machinery Sdn Bnd	4203	12743	262	65	0	1 Jalan 1C, Batu Caves, 68100	+60162161988
+Tsl Parts & Machinery Sdn Bnd	4203	12743	262	0	0	1 Jalan 1C, Batu Caves, 68100	+60162161988
 Twelve O Two Coffee	41267	38538	10	65	0	No. 3-1, Seksyen 5, Jln Wangsa Delima 2A, Setapak, 53300	+60142510866
 UDA Property Malaysia	6627	64025	77	65	0	13 Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur, 50350	+601117225558
 Ukhwah Training Center	36619	24737	36	65	0	2 Jalan 4/4C, Setapak, 53100	
@@ -12957,7 +12957,7 @@ Wisma Kop. Sgms	6189	62700	512	64	0	Tingkat 6, Wisma Kop. SGMS, Jalan Chow Kit, 
 WoundPlus	915	42434	525	64	0	1st Floor, 229-1, Jln Sentul, Bandar Kuala Lumpur, 51000	+60126909003
 X Pro Shop Wangsa Walk - Bowling	38747	39259	246	64	0	03A/1 Wangsa Walk Mall, 9, Jalan Wangsa Delima 11, Setapak, 53300	+60122400086
 XM Cat Hotel	39333	53389	142	64	0	22-2, Jalan Setiawangsa 8, Ampang, 54200	+60162424809
-Y&Y Homezone Sdn Bhd	9562	33768	187	64	0	1 Jalan Suria Setapak 1, 53000	+60146667708
+Y&Y Homezone Sdn Bhd	9562	33768	187	0	0	1 Jalan Suria Setapak 1, 53000	+60146667708
 Yayasan Mawaddah	45721	29746	98	64	0	Fasa 2, 53a, Jalan Negara, Melawati, 53100	+60193007344
 Yoong Soo Kee Trading	7981	62670	6	64	0	2, Lorong Haji Hussein 1, Bandar Kuala Lumpur, 50300	+60122912023
 Yop Burger	19586	25779	203	64	0	Sri Langkawi 01, Setapak, 53100	+60172006544
@@ -13030,7 +13030,7 @@ JKP Zon 3 MPAJ	45966	35648	6	63	0	Dewan Kecil Orang Ramai (DEKOR) Jalan AU 5D/11
 Jahit Pukal Airiz Atelier	23290	32538	6	63	0	25 Jalan 9/23E, Setapak, 53300	+60173849843
 Jom Lepak Mamak	16918	24057	2	63	0	6 Jalan Gombak, Setapak, 53000	+60167903444
 K T S Motor	4818	64180	268	63	0	74 Jalan Raja Laut, Bandar Kuala Lumpur, 50350	+60326942863
-KIA Motors - MPV Car Service Sdn Bhd 3S	8453	53424	61	63	0	One maxim, Jalan Pelangi 2, Setapak, 53000	+60340213311
+KIA Motors - MPV Car Service Sdn Bhd 3S	8453	53424	61	0	0	One maxim, Jalan Pelangi 2, Setapak, 53000	+60340213311
 KK Mart Setiawangsa	38997	53630	31	63	0	Jalan Setiawangsa 8, Ampang	+60342523308
 KK Super Mart Gombak Ria	8789	18592	31	63	0	10-G, Jalan Gombak Ria, Batu Caves, 68100	+60162281822
 Kafa Fitrah Melati Utama	29468	20989	52	63	0	Unit 11-1, PV7, Jalan Melati Utama 2, Jalan Melati Utama 2, Melati Utama Melati Utama, Setapak, 53100	+60341628784
@@ -13040,7 +13040,7 @@ Klinik Danau Kota	18318	16956	188	63	0	lot 2815-c, batu 6 1/4 Jalan Gombak KUALA
 Klinik Pertama	17766	34601	34	63	0	Platinum Lake Condominium, No. 0.25 Gf Pv12 No. 6, Jalan Langkawi, Taman Danau Kota, Setapak, 58000	+60341316105
 Koperasi Koguma Bhd	4517	59412	512	63	0	71, Jalan Datuk Haji Eusoff, Bandar Kuala Lumpur, 50400	+60340420069
 Kyra Cafe Boat Noodle Bangkok	22192	30399	3	63	0	20, Jalan 5a/6, Setapak, 53300	+60182015066
-Lee tw09 Auto	159	33625	189	63	0	no 2770,kg perwira jaya,kg pandan dalam, Bandar Kuala Lumpur, 55100	+60139893360
+Lee tw09 Auto	159	33625	189	0	0	no 2770,kg perwira jaya,kg pandan dalam, Bandar Kuala Lumpur, 55100	+60139893360
 Legal Bureau, National MIC Youth	3003	59774	133	63	0	12 Jalan Rahmat, Bandar Kuala Lumpur, 50350	+60340431111
 Ltm Slumber Lodge	15314	62611	1	63	0	25 Jalan Hamzah, Bandar Kuala Lumpur, 50300	+60127081241
 ML Yoga Studio	17293	39405	411	63	0	2nd, floor, Jalan Genting Kelang, 18-2, Jalan Prima Setapak 1, 53300	+60125298976
@@ -13140,7 +13140,7 @@ Zabeeh - Qurban & Aqiqah Online	7930	19536	45	63	0	7 Jalan Tiga, Batu Caves, 681
 铭欣迷你商店MinYan Mini Market - Prima Setapak Condo	17481	38359	13	63	0	5 Jalan Prima Setapak 5, 53000	+60123963383
 雪隆王氏公会	4380	60984	146	63	0	12 Jalan Ipoh Kecil, Bandar Kuala Lumpur, 50350	+60163680788
 0129020301 Adam. Tukang Rumah, Tukang Paip, Plumber area Ampang Ulu Kelang	56166	35049	714	62	0	au4, Melawati, 68000	+60129020301
-0129020301 Adam. Tukang Rumah, Tukang Paip, Plumber area Ampang Ulu Kelang	52815	40560	714	62	0	au4, Melawati, 68000	+60129020301
+0129020301 Adam. Tukang Rumah, Tukang Paip, Plumber area Ampang Ulu Kelang	52815	40560	714	0	0	au4, Melawati, 68000	+60129020301
 23 Journeys	41403	36997	8	62	0	68-2, Jalan Wangsa Delima 6, Setapak, 53300	+601169397039
 2f Ventures Sdn Bhd	3919	10072	227	62	0	Batu Caves Centrepoint, Jalan 3, 68100	+60367322249
 A&A Burger	23472	62785	203	62	0	8A, Jalan Datuk Keramat, Bandar Kuala Lumpur, 54000	+601114208983
@@ -13198,7 +13198,7 @@ GTC Bridal Gallery	5597	61331	412	62	0	K22-24, Jalan Ipoh, Batu 4 Jalan Ipoh, Ku
 Galeri ARIANI PWTC	1626	61423	25	62	0	L2, 2-11 , Convention Complex WTCKL, Jalan Tun Ismail, Bandar Kuala Lumpur, 50480	+60340503669
 Gombak Muslim Homestay	27721	17847	1	62	0	kg.sungai Salak.Bt 10 Gombak, Setapak, 53100	+60193241487
 Gombak Permai Extreme Cycle	8191	850	91	62	0	G5, Jalan GP2, Pangspuri Kenanga, Taman Gombak Permai, Batu Caves, 68100	+60122149372
-Gombak Permai Extreme Cycle	8954	17863	91	62	0	G5, Jalan GP2, Pangspuri Kenanga, Taman Gombak Permai, Batu Caves, 68100	+60122149372
+Gombak Permai Extreme Cycle	8954	17863	91	0	0	G5, Jalan GP2, Pangspuri Kenanga, Taman Gombak Permai, Batu Caves, 68100	+60122149372
 HKC KL	43400	29812	133	62	0	310 Jalan Bandar Melawati, 53100	+60341081887
 High Dependency Ward, KPJ Tawakkal Hospital	22738	37762	275	62	0	Jalan Genting Klang, Setapak	
 Homestay Hospita Selayang	3521	63398	70	62	0	B13-18, magnaville condominium, Bandar Kuala Lumpur	+60136974958
@@ -13249,7 +13249,7 @@ Neko Cat R Us	46904	30984	273	62	0	4, Jalan Bandar Melawati, Taman Melawati, 531
 New KH Tyre & Care Auto Services	31049	35757	150	62	0	29, Jalan 2A/27A, Wangsa Maju, Section 1, 53300, Kuala Lumpur, WP Kuala Lumpur, Setapak	+60341481077
 New YY Letrik Logam Enterprise	36522	55189	71	62	0	3g, Jalan AU 1a/4e, Ampang, 54200	+60348214172
 Niza Din & Co.	43229	29986	243	62	0	Metro 2, 261 C, Jalan Bandar 12, Melawati, 53100	+60341621484
-Odeon KL	9517	61641	6	62	0	237, Odeon KL, Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur, 50100	+60127017872
+Odeon KL	9517	61641	6	0	0	237, Odeon KL, Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur, 50100	+60127017872
 Ong Tai Kim Supermarket	1393	44796	13	62	0	Jln Sentul, Bandar Kuala Lumpur, 51000	+60340456993
 Opportunist Capital	38638	38537	355	62	0	9 Jalan Wangsa Delima 13, Setapak, 53300	+60104029606
 PAMELA	22209	31962	239	62	0	Mac City, 67 Jalan Taman Ibukota, Setapak, 53300	+60341421885
@@ -13264,7 +13264,7 @@ Persatuan Silat Chekak Silat Papan Sekeping Malaysia	47161	57160	317	62	0	57, Ja
 Pertubuhan Kebajikan & Penjagaan Nur Hidayah (PKPNH)	21373	61560	98	62	0	20 Jalan Gurney 2, Bandar Kuala Lumpur, 54000	+60127218078
 Petronas Jalan Gombak	9767	33408	41	62	0	Jalan Gombak, Setapak, 53000	
 Pharmacy Pil Gugur Kl	35129	45428	651	62	0	Seksyen 10, Jln 2/27E, Setapak, 53300	+601151132320
-Popia Pisang Padok	29298	37847	74	62	0	Oldtown, Sri Rampai, 55 Jalan Rampai Niaga 5, Setapak, 53300	
+Popia Pisang Padok	29298	37847	74	0	0	Oldtown, Sri Rampai, 55 Jalan Rampai Niaga 5, Setapak, 53300	
 Power Laundry	56911	40100	100	62	0	C-9-12, Residen Bistaria, Melawati, 68000	+60123793922
 Pusat penjaja Danau Kota	22122	30262	147	62	0	Jalan 3a/6, Setapak, 53100	
 QQ Baby Shop	23273	39339	386	62	0	27-4, Jalan 10/23 A, Off, Jalan Usahawan, Setapak, 53200	+60166701877
@@ -13281,7 +13281,7 @@ Restaurant Eat Yong Tau Foo	20144	45563	2	62	0	No342, Jalan Ayer Panas, Setapak,
 Restaurant TST & AT	21014	36083	11	62	0	22A, Plaza Usahawan Genting Klang, Jalan Danau Niaga, Setapak, 53300	+60341315579
 Restoran BEKWoh	45482	28908	16	62	0	317, Lorong Kedah, Melawati, 53100	+60109835451
 Restoran Cik Tri Sahara- Branch Danau Kota	21782	32242	2	62	0	80 Jalan Langkawi, Setapak, 53300	+60163355220
-Restoran New ManLee Bak Kut Teh	30492	27856	2	62	0	43 Jalan Genting Kelang, Setapak, 53000	+60123776865
+Restoran New ManLee Bak Kut Teh	30492	27856	2	0	0	43 Jalan Genting Kelang, Setapak, 53000	+60123776865
 Restoran Qasar Saba	8328	52628	75	62	0	NO 2 Jalan Jernai, Bandar Kuala Lumpur, 53100	+60182405541
 Restoran Rafiya	6542	59274	2	62	0	9 Jalan Pahang, Bandar Kuala Lumpur, 53000	+60199597786
 Restoran Warisan Pak Dins	50847	44953	267	62	0	Jalan 4/56, Melawati, 54200	+60199595141
@@ -13300,7 +13300,7 @@ Seksyen Pengurusan Perniagaan, UTM Kuala Lumpur	19069	61514	45	62	0	3 Jalan Sult
 Senseplus Design	21834	32101	320	62	0	No.78-1, Platinum Walk, Block J, Jln Langkawi, Setapak, 53300	+601123442868
 Shahrul Hamidi & Haziq	1148	60452	272	62	0	Suite 36A, Level 36, Menara Dato Onn (PWTC, Jalan Tun Ismail, Bandar Kuala Lumpur, 50480	+60340503330
 Signature Wangsa Maju	35197	43615	86	62	0	G-02, Lexa Residence, 45, Jalan Wangsa 34/26, Setapak, 53300	+60169705333
-Sk Magic Gombak	42598	50919	12	62	0	582 Jalan Ipoh, Batu, 51200	+60146407871
+Sk Magic Gombak	42598	50919	12	0	0	582 Jalan Ipoh, Batu, 51200	+60146407871
 Soon Lee Enterprise	8158	63208	135	62	0	40, Jalan Raja Bot, Bandar Kuala Lumpur, 50300	+60326984752
 Speed Biker	2514	55408	134	62	0	684a, Jln Sentul, Bandar Kuala Lumpur, 51000	+60102472360
 SriGombak HomeGarden Seafood	7287	8102	95	62	0	1 Jalan Sg 1/12, Batu Caves, 68100	+60163287304
@@ -13425,8 +13425,8 @@ Ling Seng Temple	15707	40154	264	61	0	Setapak
 Looi Pak Lai	33695	33171	2	61	0	19 Jalan 1/27B, Setapak, 53300	+60341499228
 Lorong Sungai Mulia 5A	10421	25697	64	61	0	15a, Lorong Sungai Mulia 5, Setapak, 53000	
 Lot 1-123a, Plaza Idaman	17613	27685	135	61	0	5 Jalan Batu Jauhari 5, 68100	+601139925440
-Lot 1-123a, Plaza Idaman	14796	27052	135	61	0	5 Jalan Batu Jauhari 5, 68100	+601139925440
-Ltm Slumber Lodge	12259	62792	1	61	0	25 Jalan Hamzah, Bandar Kuala Lumpur, 50300	+60127081241
+Lot 1-123a, Plaza Idaman	14796	27052	135	0	0	5 Jalan Batu Jauhari 5, 68100	+601139925440
+Ltm Slumber Lodge	12259	62792	1	0	0	25 Jalan Hamzah, Bandar Kuala Lumpur, 50300	+60127081241
 MB Pet Shop	18556	11817	273	61	0	Lot 5404, 4, Jln Gombak, 53100	+60139533488
 MEDIFEET Wangsa Maju	41841	39058	651	61	0	20, Jalan Wangsa Delima 6 Pusat Bandar Wangsa Maju, Setapak, 53300	+60341311748
 MK Toys & Snack Trading	16622	28319	192	61	0	43GF, Jalan Jernai 2, Setapak, 53100	+60340320779
@@ -13474,7 +13474,7 @@ ROTI JOHN Cheese TARIK	42546	57433	203	61	0	NO 4 GERAI PUSAT PENJAJA TLK JALAN T
 Rawatan Tulang Belakang	30970	30972	188	61	0	No 2, Jalan 29/27b, Setapak, 53300	+60163900916
 Real Max Optic	17413	38983	258	61	0	A-G-12, Plaza Prima Setapak, Jalan Prima Setapak 5, 53300	+60340238988
 Restoran Sam	18284	38302	16	61	0	33 Jalan 2/23B, Setapak, 53300	+60133342018
-Restoren Cendol Amir	23557	21033	16	61	0	Persiaran Pertahanan, Kampung Wira Jaya, Setapak, 53100	+60166920019
+Restoren Cendol Amir	23557	21033	16	0	0	Persiaran Pertahanan, Kampung Wira Jaya, Setapak, 53100	+60166920019
 SJ Hardware Trading	6610	11308	71	61	0	582, Jln Samudera Utara 2, Batu Caves, 68100	+60361852346
 SK Magic Kuala Berang	13056	64256	359	61	0	2w Jalan Raja Laut, Bandar Kuala Lumpur, 50350	+60183251767
 SKH Haberdashery & Handicrafts Trading	6138	63166	323	61	0	4A, Lorong Haji Taib 4, Bandar Kuala Lumpur, 50350	+60193998116
@@ -13539,8 +13539,8 @@ pasar tani	18352	17968	388	61	0	International Islamic University Malaysia, Jalan
 3T Travel and Tours	41443	38906	8	60	0	Kuala Lumpur Sub Urban Centre (KLSC), No. 43-3, Jalan Wangsa Delima 5, 53300, Kuala Lumpur, Selangor and Putrajaya, Setapak	+60320213143
 AE Steamboat & Noodle's	29513	37449	74	60	0	62, Jalan 2/27a, Setapak, 53300	+601119528455
 AMKL Mobile	22175	32160	53	60	0	Mixue Platinum Walk, 41 Jalan Langkawi, Setapak, 53300	
-AMKL Mobile	24803	38034	53	60	0	Mixue Platinum Walk, 41 Jalan Langkawi, Setapak, 53300	
-ANNA Fashion HQ	43883	62941	310	60	0	21 Jalan Tong Shin, Bandar Kuala Lumpur, 50200	+60174457736
+AMKL Mobile	24803	38034	53	0	0	Mixue Platinum Walk, 41 Jalan Langkawi, Setapak, 53300	
+ANNA Fashion HQ	43883	62941	310	0	0	21 Jalan Tong Shin, Bandar Kuala Lumpur, 50200	+60174457736
 APX Garage	53367	46043	87	60	0	Tesco Extra Ampang, Persiaran Pandan Prima, Melawati, 68000	+601170703701
 ATFAL Kids Jazari Branch	42330	28354	106	60	0	B6-1-1, Gaya Apartment, lorong selangor, Melawati, 53100	+60341626997
 AbleKindergarten(Setapak)	16025	37256	106	60	0	1, Jalan 7/23F, Setapak, 53100	+601116435332
@@ -13580,7 +13580,7 @@ EMBAH Headquarters	38468	39345	96	60	0	No 22 Wangsa Link, 3, Jalan Wangsa Delima
 Elrah Exclusive KUALA Lumpur	22687	30350	6	60	0	16g Jalan 1A/6, Setapak, 53300	+60108364998
 Erasoft Corporation (M) Sdn Bhd	41250	30313	45	60	0	20 Jalan Wangsa Setia 3, Setapak, 53300	+60133510255
 FAM AUTO	11366	61585	61	60	0	103 Jalan Raja Muda Abdul Aziz, Bandar Kuala Lumpur, 50300	+60167028379
-FRDE CAR Battery Selangor	5586	42171	360	60	0	2 Jalan 11/48A, Bandar Kuala Lumpur, 51000	+60173968567
+FRDE CAR Battery Selangor	5586	42171	360	0	0	2 Jalan 11/48A, Bandar Kuala Lumpur, 51000	+60173968567
 Facial valet	29036	39449	23	60	0	26 Jalan Rampai Niaga 2, Setapak, 53300	+60102040598
 Farhan Homestay	2918	30369	70	60	0	LOT 2125-66A, LORONG SEPAKAT 2, KG PADANG BALANG, Setapak, 51100	+60189723441
 GATAO Fried Chicken Setapak	19461	38368	32	60	0	Klinik Haiwan Genting Kelang, 133 Jalan Genting Kelang, Setapak, 53200	+60178796721
@@ -13629,7 +13629,7 @@ Levi's	17385	7154	239	60	0	Lot G1-11, KL East Mall, Jalan Lingkaran Tengah 2, Ta
 Lotte Duty Free 樂天免稅店	3606	30984	6	60	0	11a Jalan Pelangi 10, Setapak, 51100	
 MCA Wangsa Maju	23347	33176	72	60	0	46, Jalan 8/23e, Setapak, 53300	+60341431270
 MORHA Medisaloon	46176	31930	188	60	0	Lot 1B, Tingkat 1, GIANT Hypermarket Taman Permata,  53300 Kuala Lumpur, Melawati	+60192854692
-MORHA Medisaloon	57821	37497	188	60	0	Lot 1B, Tingkat 1, GIANT Hypermarket Taman Permata,  53300 Kuala Lumpur, Melawati	+60192854692
+MORHA Medisaloon	57821	37497	188	0	0	Lot 1B, Tingkat 1, GIANT Hypermarket Taman Permata,  53300 Kuala Lumpur, Melawati	+60192854692
 Mahbub Computer	26362	63346	380	60	0	GB 106 KERAMAT MALL Jalan Kg Dato, Bandar Kuala Lumpur, 54000	+60123548056
 Man Spaq	6120	10233	150	60	0	Depan CIMB Bank Sri Gombak, Jalan SG1/12, Batu Caves, 51100	+60162379394
 Mawwa De Cynus	53446	40997	332	60	0	No 1 Bangunan IKS au3 jalan au3/1 taman keramat 54200 kuala lumpur, Melawati	+601128088670
@@ -13785,7 +13785,7 @@ Butik Delimamoda official	5802	9633	310	59	0	11 Jalan PP 1, Batu Caves, 68100	+6
 CALT Enterprise	4482	9527	222	59	0	43 Jalan 2, Batu Caves, 68100	+60163616577
 COF Industry Sdn Bhd	22533	32517	72	59	0	20-1, Block B, Platinum Walk, Setapak, 53300	+60341418155
 Canton Smart Home	31920	41340	189	59	0	37 Jalan 45/26, Setapak, 53300	+60126600266
-Car Boot Sale Wangsa Walk Mall Wangsa Maju	8340	62030	252	59	0	Wangsa Walk Mall, Setapak, 53300	+60183536303
+Car Boot Sale Wangsa Walk Mall Wangsa Maju	8340	62030	252	0	0	Wangsa Walk Mall, Setapak, 53300	+60183536303
 Car Boot Sale Wangsa Walk Mall Wangsa Maju	38695	39486	252	59	0	Wangsa Walk Mall, Setapak, 53300	+60183536303
 Cassawary Villa	53202	34697	72	59	0	1566, Jalan Kasawari, Melawati, 68000	+60176419497
 Cavelia Malaysia Hq Store	8681	9553	619	59	0	Ground Floor, LOT 21, JALAN PERUSAHAAN RINGAN, Batu Caves, 68100	+60179680788
@@ -13832,7 +13832,7 @@ KHAIMAL Car Rental KL City	24798	25024	89	59	0	Jalan 2/6 Taman Setapak Indah, 53
 KHR - Chartered Accountants	16736	65323	45	59	0	Megan Avenue II, 12 Jalan Yap Kwan Seng, Bandar Kuala Lumpur, 50450	+60327107717
 KK Super Mart	13420	40293	31	59	0	G-7, Pangsapuri Residensi 222 2A, Jalan Semarak Api, Off, Jln Gombak, Setapak, 53000	+60168782308
 KL Auto Houz	2076	52822	268	59	0	784 Jalan Sentul, Bandar Kuala Lumpur, 51000	+60102299884
-Kak Lah Nasi Berlauk Taman Gombak Ria	42700	36420	6	59	0	Jalan Taman Gombak, Taman Gombak Ria, Batu Caves, 68100	+601119492309
+Kak Lah Nasi Berlauk Taman Gombak Ria	42700	36420	6	0	0	Jalan Taman Gombak, Taman Gombak Ria, Batu Caves, 68100	+601119492309
 Kedai Barang Perubatan Kampung, Chow Kit	7287	62508	45	59	0	NO. 228 TAPAK PENJAJA, JLN HJ HUSSEIN, CHOW KIT, 50300 KUALA LUMPUR, Bandar Kuala Lumpur	+60182929176
 Kedai Dobi Shamrich SpinCity	15496	41352	100	59	0	17 Jalan Angsana, Setapak, 53000	+60193684150
 Kedai Kaca, Aluminium & partition	6786	11022	683	59	0	553 Jalan Samudera Utara 1, Batu Caves, 68100	+60133173984
@@ -13870,7 +13870,7 @@ NMY Auto Parts Trading	2423	12545	87	59	0	108, Jalan Samudera Barat 1, Batu Cave
 Nasi Kukus Ayam Dara	45613	58874	152	59	0	Lot 2, 16, Jalan AU 2a, Ampang, 54200	+60182226225
 Nazz TintXpert Co.	3965	41086	147	59	0	Genting Court Condominium, Off Jalan Genting Klang, Taman Setapak Indah Jaya, 53300	+60105233446
 Nicks Cafe	25184	63337	2	59	0	MS014 UTC Keramat Mall Kg Datuk Keramat, Bandar Kuala Lumpur, 54000	+60192688676
-Nicks Cafe	29650	62980	2	59	0	MS014 UTC Keramat Mall Kg Datuk Keramat, Bandar Kuala Lumpur, 54000	+60192688676
+Nicks Cafe	29650	62980	2	0	0	MS014 UTC Keramat Mall Kg Datuk Keramat, Bandar Kuala Lumpur, 54000	+60192688676
 Nirwana Motor Trading	49169	52754	61	59	0	A306-1, Jalan Au3/4, Melawati, 68000	+60341622970
 Noir Beauty World	39537	39004	23	59	0	1 Jalan Teknologi, Petaling Jaya, 47810	+60341317033
 Nur Nirwana HQ	5603	20918	45	59	0	Lot 1699 K-3, Jalan Datok Haji Kahariuddin, Kg Changkat, Batu 6 3/4, Gombak, 53100	+60122223182
@@ -13884,7 +13884,7 @@ Penerbitan Seribu Dinar Sdn. Bhd.	22408	29713	194	59	0	49 Jalan 2A/6, Setapak, 5
 Penganan & Kopi	36340	43250	28	59	0	G-01, Residensi Fera, Jalan 34/26, Setapak, 53300	+60198000784
 Perfume and Coffee	21793	30673	10	59	0	Level 2, Danau Kota Suite Apartment Jalan 6a/6 off taman ibukota, Setapak, 53300	+60125924244
 Persatuan Penerbit Filem Malaysia (PFM)	43605	29176	98	59	0	Unit B-8-3A, Lobi B Pusat Korporat Melawati, Jalan Bandar Melawati, Taman Melawati, 53100	+60341088660
-Platinum Herbs Sdn. Bhd.	5142	41986	6	59	0	8 Jalan Taman Dato Senu, Setapak, 51000	+60125225744
+Platinum Herbs Sdn. Bhd.	5142	41986	6	0	0	8 Jalan Taman Dato Senu, Setapak, 51000	+60125225744
 Poliklinik Siti Fatimah	37250	55714	295	59	0	No. 16, Jalan AU 1A/4F, Taman Keramat Permai, Ampang, 54200	+60342523033
 Pro-Image Hair Saloon	6519	64501	224	59	0	No. 480A, Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur, 50100	+60340428814
 Prowell Elderly Home Care Centre - Titiwangsa	8453	54051	314	59	0	2, Persiaran Titiwangsa 2, Bandar Kuala Lumpur, 53200	+60125301478
@@ -13897,7 +13897,7 @@ RIpKL RepairIphoneMurahKL - Repair iphone kl repair iphone Selangor repair iPhon
 Rasamas	7697	54686	2	59	0	KPJ Tawakal Specialist Hospital, Lot No. 1, Jalan Pahang Barat, Bandar Kuala Lumpur, 53000	+60193513749
 Rawatan Baikpulih Kelakian Kuala Lumpur	26481	37621	188	59	0	20 Jalan Usahawan, Setapak, 53200	+60108152533
 Rayno Window Film	4335	9138	157	59	0	9 Jalan Tib 1/1, Batu Caves, 68100	+60196699333
-Reed Language Academy	20099	35195	427	59	0	Grand Barakah Hotel-Parking Garage, 3 Jalan Selaman, Ampang, 68000	+60122519985
+Reed Language Academy	20099	35195	427	0	0	Grand Barakah Hotel-Parking Garage, 3 Jalan Selaman, Ampang, 68000	+60122519985
 Restoran Adam Seafood	29121	61806	95	59	0	14 Jalan Keramat, Bandar Kuala Lumpur, 54000	+60122732465
 Rimasa Restaurant	24848	23576	2	59	0	37, Persiaran Pertahanan, Setapak, 53100	+60182294897
 S Fashion City	21902	24067	386	59	0	Jln Madrasah, Gombak, 53100	+601133511671
@@ -13912,7 +13912,7 @@ Santa Fe Interior Architecture	60871	52027	545	59	0	5, Jalan BU 1/1, Taman Bukit
 Santan Asli Nordin Keramat	28569	61124	147	59	0	Pasar, 44 , Lorong Keramat 8, Jalan Datuk Keramat, Bandar Kuala Lumpur, 54000	+60122497434
 Sekolah Rendah Jenis Kebangsaan Cina Chong Hwa	7753	56795	98	0	0	Setapak, 53000 Kuala Lumpur, Federal Territory of Kuala Lumpur, Bandar Kuala Lumpur	
 Selera Pengasih	5034	64699	2	59	0	2.2 & 2.3, Jalan Tiong Nam, Chow Kit, Kuala Lumpur, Bandar Kuala Lumpur, 50350	+60322027331
-Seram Sejuk Corner - SSC	995	25874	16	59	0	jalan kg puah hilir, Setapak, 53000	+60105395267
+Seram Sejuk Corner - SSC	995	25874	16	0	0	jalan kg puah hilir, Setapak, 53000	+60105395267
 Serantau Desa Industries	2110	27503	124	59	0	Lot 15, Kompleks Industri Makanan Mara KIMAR, KM 13 Off Jalan Batu Caves, 53300	+60123346846
 Seri Murni Tomyam Seafood	49800	36653	2	59	0	1-9, Jln. AU 5, Melawati, 54200	+601137766850
 Shasaf Tailor	31356	62218	337	59	0	236, LORONG KERAMAT DALAM JLN D, DATUK, Bandar Kuala Lumpur, 54000	+601154268235
@@ -13945,7 +13945,7 @@ Udang Rimau - ANOMALI's Seafood	28609	60895	95	59	0	30 Jalan Keramat, Bandar Kua
 Unhuat Panashop wangsa maju	31550	36009	6	59	0	16 Jalan 1A/27A, Setapak, 53300	+60125304483
 VP Event Studio	2429	48203	72	59	0	5-4, Jalan 11/48a, Bandar Kuala Lumpur, 51000	+60163113529
 Ventura Tuning Malaysia	47530	62642	87	59	0	115A Jalan Lingkaran Tengah 2, Ampang, 68000	+60197807656
-Ventura Tuning Malaysia	39134	48453	87	59	0	115A Jalan Lingkaran Tengah 2, Ampang, 68000	+60197807656
+Ventura Tuning Malaysia	39134	48453	87	0	0	115A Jalan Lingkaran Tengah 2, Ampang, 68000	+60197807656
 Wangsa 9 Residence	9534	50622	227	59	0	Jalan Wangsa Perdana 1, Bandar Kuala Lumpur, 53300	+60146820899
 Wangsa Maju	33245	29242	6	0	0	Setapak, 53300	
 Wanna Auto Services	1297	21620	150	59	0	27, Jalan 57/10, Batu, 68100	+60195652207
@@ -14059,7 +14059,7 @@ Kesatuan Kebangsaan Pekerja Pekerja Penguasa Penguasa Tempatan Semenanjung Malay
 Khao Mok Kandar Kg Baru	13983	64349	44	58	0	Jalan Raja Muda Musa, Bandar Kuala Lumpur, 50300	+60173490465
 Kitty Paws Pet Store	9506	33159	273	58	0	No 16, Jalan Suria Setapak,4 1/2 Miles, 53000	+60340210355
 Kluang Speed Power Taekwondo	22664	30711	317	58	0	10 Jalan 1A/6, Setapak, 53300	+60127443479
-Kredit Komuniti Al Shifa	18676	8342	279	58	0	21 Jalan Gombak, 53100	+60104022296
+Kredit Komuniti Al Shifa	18676	8342	279	0	0	21 Jalan Gombak, 53100	+60104022296
 Krt Seksyen 10	34338	47392	133	58	0	pusat aktiviti rukun tetangga seksyen 10, Bandar Kuala Lumpur, 53300	+60341428720
 Kudap Letops	28143	3329	55	58	0	No 30 SERI SELERA MPS, Gombak, 53100	+60183711014
 LQ Education and Training Center	6724	15426	50	58	0	17 Jalan PPS 1, Batu Caves, 68100	+60162323546
@@ -14092,7 +14092,7 @@ Nom Cha Kl	34	22818	6	58	0	Jalan 2/12, Kampung Batu Muda, 51100 Kuala Lumpur, Wi
 Nor & Associates - Advocates & Solicitors	21367	45182	342	58	0	275-2 Jalan Genting Kelang, Setapak, 53200	+60340315433
 Orchid Bistro	39930	40852	2	58	0	Jalan 34/26, Setapak, 53300	+60341421542
 PASTI Darul Iqra	16542	28409	50	58	0	52A-2, Jalan Jernai 2, Setapak, 53100	+60193212360
-PKKKL	28586	38711	133	58	0	Jalan Beserah Off Jalan Kuantan, Bandar Kuala Lumpur, 53200	+60340253933
+PKKKL	28586	38711	133	0	0	Jalan Beserah Off Jalan Kuantan, Bandar Kuala Lumpur, 53200	+60340253933
 Pak Ali Lemang Asli	50893	33874	74	58	0	Jln Lingkaran Tengah 2, Melawati, 68000	+60122540969
 Pasti Al-Farabi	6120	12728	106	58	0	819, Jalan Samudera Utara 10, Batu Caves, 68100	+60173596865
 Peguam Syarie Mazidah Husain Associates	11866	41006	342	58	0	5-6-2, Block A, Diamond Square Jalan Semarak Api 1, Off, Jln Gombak, Setapak, 53000	+601158905848
@@ -14122,7 +14122,7 @@ SK Magic Taman Maluri	25765	51193	359	58	0	Taman Maluri Shopping Complex, Maluri
 Sahabat PetShop	779	22807	142	58	0	10 Jalan Sg 1/1, Batu Caves, 68100	+60199760663
 Sahabat PetShop	4625	170	142	58	0	10 Jalan Sg 10/1, Batu Caves, 68100	+60199760663
 Sambundle gombak	12185	20534	239	58	0	Jalan Dato Haji Mohd Sidin, Batu Caves, 53100	+60102179442
-Sambundle gombak	13016	17031	239	58	0	Jalan Dato Haji Mohd Sidin, Batu Caves, 53100	+60102179442
+Sambundle gombak	13016	17031	239	0	0	Jalan Dato Haji Mohd Sidin, Batu Caves, 53100	+60102179442
 Seko Suites by Aurelius	7355	62361	69	58	0	73-75, Jalan Haji Hussein, Bandar Kuala Lumpur, 50300	+60109197188
 Sekolah Kebangsaan Ampang	45084	18921	50	58	0	No1, Ampang	
 Sengkuang Lagenda KL	25759	61458	124	58	0	Kedai Suran Al-Ansar, Lot 1, Lorong Kiri 5, Bandar Kuala Lumpur, 54000	+60133626202
@@ -14219,7 +14219,7 @@ Fajar Pakeer	21731	60603	702	57	0	Lot 7 Jalan Perusahan Amari, Bandar Kuala Lump
 Felcra Plantation	26151	37107	450	57	0	2a Jalan Rejang, Setapak, 53300	+60341426000
 Fine Elastic Sdn. Bhd.	1410	14528	104	57	0	32a Jalan DBP, Batu Caves, 68100	+60361853216
 Forari Corporation	50244	33598	61	57	0	10G & 11G, Ukay Boulevard, Jalan Lingkaran Tengah Dua, Melawati, 68000	+60341623600
-GP Autostore	14028	28225	87	57	0	Jalan Gombak, Batu Caves, 53000	+60192256182
+GP Autostore	14028	28225	87	0	0	Jalan Gombak, Batu Caves, 53000	+60192256182
 Gayong Maarifat Group of Companies	29826	19168	26	57	0	2, 9, Jalan Melati Utama 4, Setapak, 53100	+60341627024
 Gerhana motorsports 2 jamal fz	2076	57677	135	57	0	6 Jalan Tun Razak, Bandar Kuala Lumpur, 55000	+60163371424
 Global Racing Motorsport	31715	36110	87	57	0	8, Jalan 2a/27a, Setapak, 53300	+60192232834
@@ -14235,7 +14235,7 @@ ICER Brakes Malaysia	8220	6586	150	57	0	1 Jalan Sg 2/5, Batu Caves, 68100	+60361
 Integrated Assessment Services	20172	64819	45	57	0	30A Jalan Tun Razak, Bandar Kuala Lumpur, 50400	+60193964603
 J A Warisan Mekar Sdn Bhd	10257	34510	715	57	0	1 Jalan Gombak, Setapak, 53000	+60340317220
 JHRACING Performance Empire	25645	18066	134	57	0	No. 25-A Unit DBKL, Jalan Taman Melati 13, Setapak, 53100	+601127005528
-Jalal Johari Consultants	51854	25722	233	57	0	UG13A, Lexa Galleria, Jalan 34/26, Wangsa Maju, Setapak, 53300	+60327017761
+Jalal Johari Consultants	51854	25722	233	0	0	UG13A, Lexa Galleria, Jalan 34/26, Wangsa Maju, Setapak, 53300	+60327017761
 Jalal Johari Consultants	22613	39224	233	57	0	UG13A, Lexa Galleria, Jalan 34/26, Wangsa Maju, Setapak, 53300	+60327017761
 Jaz Garage Auto	28102	40902	150	57	0	11, Jln Seri Rejang 3, Setapak, 53300	+60102019732
 Jet Fuels	40089	53484	41	57	0	36-2, Jalan Setiawangsa 11a, Setapak, 54200	+60342653663
@@ -14294,7 +14294,7 @@ Penapis Air Setapak by Bella	23221	36133	12	57	0	Taman Ibu Kota LOT G21A, Taman 
 Perintis Kembara Sdn Bhd	31555	35945	301	57	0	11, Jalan 2a/27a, Setapak, 53300	+60341415200
 Perodua sentul	8794	16825	383	57	0	22 Jalan 9, Batu Caves, 68100	+60183931216
 Persatuan Kebajikan Amal Cahaya Mata Masyarakat Malaysia 爱育儿童收容中心	13573	34342	98	57	0	35, Jalan Umbun 1, Setapak, 53000	+60162398823
-Pertama Therapy Zone Massage	6604	64148	188	57	0	3 Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur, 50350	+60122763523
+Pertama Therapy Zone Massage	6604	64148	188	0	0	3 Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur, 50350	+60122763523
 Phang Hoon Wei & Co.	28	63980	272	0	0	25 Jalan Tasik Selatan 30D, Petaling, 57000	+60390546055
 PinkBox & LME Studio	29752	41306	443	57	0	Jalan Megan Setapak, 53300	+60146416971
 Pintu Pictures	43440	29074	129	57	0	No. 303, Level 4, Lorong Perak, Melawati Square Business Centre, Taman Melawati, 53100	+60132777807
@@ -14317,7 +14317,7 @@ Rejimen Askar Jurutera DiRaja	26612	56037	133	57	0	Wisma Pertahanan, Jalan Padan
 Restoran Hambali Seafood	13294	62714	3	57	0	43, Jalan Hamzah, Bandar Kuala Lumpur, 50300	+60166822978
 Restoran Sajian Nenda	39494	53853	2	57	0	20g, Jalan Setiawangsa 10, Ampang, 54200	+60362777332
 Ripest Control Services	4704	9736	464	57	0	110-1A, Jalan 3 Batu caves centrepoint, 68100	+60172525903
-Rosseli Tailor	10905	30422	337	57	0	5 Jalan Desa Gombak 4, Setapak, 53000	+60193196703
+Rosseli Tailor	10905	30422	337	0	0	5 Jalan Desa Gombak 4, Setapak, 53000	+60193196703
 Rumah Sihat Urut & Bekam	42115	36452	23	57	0	lorong ria 2, taman bunga raya, Setapak, 53000	+60109459048
 SAS Resources	29069	38054	291	57	0	2A Jalan Rampai Niaga, Setapak, 53300	+601111737098
 SFT Advisory Sdn Bhd	38877	39517	45	57	0	D’Wangsa, 1-3, Jalan Wangsa Delima 12, Setapak, 53300	+60122265852
@@ -14430,7 +14430,7 @@ Desa House Hotel	37301	23968	1	0	0	NO 12 JALAN 54, DESA JAYA KEPONG, Setapak, 52
 Dewan Amal Islami (DAMAI)	12765	40891	98	56	0	No. SA. 1-1A, Jalan Pertama Lima, Pandan Utama, Ampang, 55100	+60348211059
 Dewi Petshop Wangsa Maju	41932	38053	142	56	0	10 Jalan 2/27F, Setapak, 53300	+60341314295
 Disaster Preparedness and Prevention Center	19222	60740	518	56	0	Malaysia-Japan International Institute of Technology, Jalan Sultan Yahya Petra (Jalan Semarak), Bandar Kuala Lumpur, 54100	+60322031585
-Disaster Preparedness and Prevention Center	22897	56516	518	56	0	Malaysia-Japan International Institute of Technology, Jalan Sultan Yahya Petra (Jalan Semarak), Bandar Kuala Lumpur, 54100	+60322031585
+Disaster Preparedness and Prevention Center	22897	56516	518	0	0	Malaysia-Japan International Institute of Technology, Jalan Sultan Yahya Petra (Jalan Semarak), Bandar Kuala Lumpur, 54100	+60322031585
 Divine Classic Interiors	34969	43634	187	56	0	Lexa Galleria, UG1-10, Jalan 34/26, Setapak, 53300	+60123697500
 Double Black Motorsport	26674	45779	150	56	0	29B, Kawasan Perindustrian Putra Damai,Air Keroh, Setapak, 53200	+60182724496
 Dunia Kereta Online	11855	11775	270	56	0	NO 20 GROUND FLOOR, BAZAR MPS GREENWOOD, Batu Caves, 68100	+60123453484
@@ -14442,13 +14442,13 @@ Ezy Bakery	25628	63851	68	56	0	MS 110 LEVEL UG, Mall, MEDAN SELERA, Jalan Datuk 
 Fantastic Holidays Sdn Bhd • DMC Malaysia	4391	64738	8	56	0	54A, Jln Raja Laut, Bandar Kuala Lumpur, 50350	+60178470771
 G2 Energy Fabrication Sdn Bhd	42325	34783	233	56	0	No.52-2, Jalan Dataran Wangsa, Setapak, 50250	+60321104777
 GPMC Malaysia	1239	60516	146	56	0	33D-3-1, Villa Puteri Condominium Jalan Tun Ismail, Bandar Kuala Lumpur, 50480	+60129999106
-GPMC Malaysia	3225	63412	146	56	0	33D-3-1, Villa Puteri Condominium Jalan Tun Ismail, Bandar Kuala Lumpur, 50480	+60129999106
+GPMC Malaysia	3225	63412	146	0	0	33D-3-1, Villa Puteri Condominium Jalan Tun Ismail, Bandar Kuala Lumpur, 50480	+60129999106
 Gerai Laksa Penang Cik Nod	37444	23911	55	56	0	Jalan Kolam Air, Setapak, 53100	+601133109275
 Giant Mini Taman Sri Rampai	31289	40701	31	56	0	31 Ground Floor, Jalan 46a/26, Setapak, 53300	+60377239393
 Global Mesra Holdings	4733	55619	72	56	0	38, Persiaran 65c, Bandar Kuala Lumpur, 53000	+60340227533
 Golden Fly Venture	18290	40010	8	56	0	282-3-1, Wisma Mutiara Genting Jalan Ayer Jernih, Off, Jalan Genting Kelang, Setapak, 53200	+60367323036
 Gombak Maternity Centre	12253	6474	459	56	0	3a Jalan Sg 1/1, Batu Caves, 68100	+60132823724
-Hadramawt Kingdom Restaurant Wangsa Maju مطعم مملكة حضرموت وانجسا ماجو	48457	39702	75	56	0	2 Jalan Metro Wangsa, Setapak, 53300	+601111000046
+Hadramawt Kingdom Restaurant Wangsa Maju مطعم مملكة حضرموت وانجسا ماجو	48457	39702	75	0	0	2 Jalan Metro Wangsa, Setapak, 53300	+601111000046
 Hard Rock Keramat Burger Bakar	52036	37980	203	56	0	Au4, Melawati	+60136367288
 Hentian Bas & Teksi Jalan Genting Klang	23563	35599	4	56	0	Jalan Genting Klang, Bandar Kuala Lumpur, 53300	
 HeroMarket Taman Melawati	42364	28505	13	56	0	B5-G-1 & B5-G-2 Lorong Selangor Pangsapuri Gaya Pusat Bandar, B3, Lorong Selangor, Melawati, 53100	+60380600829
@@ -14457,7 +14457,7 @@ Human Life Advancement Foundation	2571	57320	98	56	0	Ste 1707, Level 17th, Jln K
 Hwa Thong Bags Industries	13926	40260	239	56	0	74 Jalan Mawar, Setapak, 53000	+60340225037
 Hypershoe	45921	32464	289	56	0	2750 Jalan Changkat Permata, Melawati, 53300	+60341081779
 Imagetron Technology	30646	40997	222	56	0	No. 21-1 & No, 23-1, Jln 46B/26, Setapak, 53300	+60341436181
-Infinity-notebook Repairing Centre	20724	36417	380	56	0	15 Jalan Genting Kelang, Setapak, 53200	+601112223308
+Infinity-notebook Repairing Centre	20724	36417	380	0	0	15 Jalan Genting Kelang, Setapak, 53200	+601112223308
 International Da'wah Institute PERKIM	1222	57540	90	56	0	250, Jln Sultan Azlan Shah, Bandar Kuala Lumpur, 51200	+60340431012
 Internet of Things Research Laboratory UTM Kuala Lumpur	22550	57992	56	56	0	Internet of Things Research Laboratory, Cyber Physical Systems Research Group, Department of Advanced Informatics, Razak Faculty of Technology and Informatics, Universiti Teknologi Malaysia, Jalan Sultan Yahya Petra, Bandar Kuala Lumpur, 54100	+60321805217
 Izzan Global Trading (M) Sdn Bhd	23898	35909	45	56	0	27-2, Jalan 3/23a, Jalan Genting Klang, Setapak, 53300	+60177085596
@@ -14508,7 +14508,7 @@ Nailfun Studio	17999	27543	214	56	0	L1-112, Plaza Idaman, Setapak, 53100	+601127
 Nasi Crispy Beef	31698	36044	385	56	0	10 Jalan 2A/27A, Setapak, 53300	+60132562100
 Nasi Lemak Mama	4141	45536	13	56	0	No. 59A Kampung Chubadak Jaya, Sentul Pasar, 51000 Kuala Lumpur, Bandar Kuala Lumpur	+60147341436
 Nassir Hafiz Nazri & Rahim	43446	29946	272	56	0	308a, Lorong Selangor, Melawati, 53100	+60341077077
-Nibav Home Elevators - Malaysia	35851	43513	542	56	0	G-13 Fera Residence, No 47 Jalan 34/26 Wangsa Maju, Setapak, 53300	+601112801966
+Nibav Home Elevators - Malaysia	35851	43513	542	0	0	G-13 Fera Residence, No 47 Jalan 34/26 Wangsa Maju, Setapak, 53300	+601112801966
 Norfa Beauty Spa & Academy	45539	36676	23	56	0	21 Jalan AU 5D/9, Hulu Kelang, 54200	+60172381776
 Nur Ain Singgang 2	8026	62635	2	56	0	2 Lorong Haji Hussein 1, Bandar Kuala Lumpur, 50300	+60326174523
 Nuraiman Seafood and Western	32853	34216	2	56	0	1182, Jalan 1/27a, Setapak, 53300	+601112373868
@@ -14562,7 +14562,7 @@ TY Car Accessories & Air Cond & Tinted	8294	9020	87	56	0	G-63, Jalan Prima SG 3/
 Tabika Kemas Taman Seri Keramat Tengah	51148	37354	106	56	0	Jalan AU 4/9a, Melawati, 54200	+60172306438
 Tadika Islam Masjid Jamek	13545	64852	106	0	0	Bandar Kuala Lumpur, 50300	
 Tehran Barbershop	6252	49997	110	56	0	43A-1, sentul Perdana, 11, Jalan 3/48a, Bandar Kuala Lumpur, 51000	+60176750501
-Teppanyaki	44214	29251	2	56	0	Lot 29703,Desa Melawati, Jalan Kolam Air, 53100 Kuala Lumpur	+60122443822
+Teppanyaki	44214	29251	2	0	0	Lot 29703,Desa Melawati, Jalan Kolam Air, 53100 Kuala Lumpur	+60122443822
 Tepung Pelita Seri Semarak	24274	46145	229	56	0	PPR Seri Semarak, Jalan Ayer Keroh, Setapak, 53300	+60129072396
 The Baker's Cottage	11702	5833	68	56	0	No.21, Jalan Sg 3/19, Tmn Sri Gombak, Batu Caves, 68100	+60361784427
 The Chic - Ipge	45220	55731	127	56	0	Lot 1282, Jalan Taman Setiawangsa 54200, Mukim ulu kelang, Kuala lumpur, Malaysia.\n, Hulu Kelang	+60182176992
@@ -14586,14 +14586,14 @@ johannas f&b trading	31726	47124	229	56	0	Kedai Blok C-00-05 Perumahan Awam Desa
 paKLan	35191	57328	12	56	0	21, Jalan AU 1a/3f, Ampang, 54200	+60173401469
 vivoMobileInt	37375	38681	135	56	0	9 Jalan Wangsa Perdana 1, Setapak, 53300	+60182221055
 zumi cleaning detailing	18858	15877	306	56	0	LOT 1875-7 (1B-3A, Off, Jalan Taman Harmonis, Gombak, 53100	+60142213284
-大家亲茶餐室	23694	37987	11	56	0	2b Jalan 45/26, Setapak, 53300	+60163845298
+大家亲茶餐室	23694	37987	11	0	0	2b Jalan 45/26, Setapak, 53300	+60163845298
 宝意佛具神料文物	5705	60924	6	56	0	35, kampung batu 5, jalan ipoh, Bandar Kuala Lumpur, 51200	+60126221556
 永隆 Weng loong	8328	62728	31	0	0	Bandar Kuala Lumpur	
 7-Eleven Jalan Genting Klang	17146	41186	45	0	0	Setapak	+60340213605
 7eleven Shell Karak	23961	7294	31	0	0	Gombak	
 ABMK Garage	5842	6995	150	55	0	No.4-B, Jalan TIB 1, Batu Caves, 68100	+60196102463
 AM MART -KL Traders	10257	34987	135	55	0	No 99, Jalan Gombak, Kampung Kuantan, Setapak, 53000	+60340310254
-AMB Malaysia	9255	15525	87	55	0	10b Jalan 5, Batu Caves, 68100	+60127979433
+AMB Malaysia	9255	15525	87	0	0	10b Jalan 5, Batu Caves, 68100	+60127979433
 AZ Travel and Tours Sdn Bhd	17539	27456	8	55	0	No 91 plaza Idaman Gombak, Setapak, 53100	+601161877900
 Agensi Pekejaan Maid Hub Sdn Bhd 女佣中心私人有限公司	8624	48467	84	55	0	9 Jalan Pahang, Bandar Kuala Lumpur, 53000	+60340320001
 Ahmad Toko Antik	25844	63344	73	55	0	85 Jalan Keramat, Bandar Kuala Lumpur, 54000	+60182100566
@@ -14633,7 +14633,7 @@ DJM Autoworks	8772	53217	150	55	0	8B Persiaran Titiwangsa 2, Bandar Kuala Lumpur
 DK's Gentlemen Barber Studio	37546	61597	110	55	0	No.27, Jalan Enggang, Lorong Enggang 11, Ampang, 54200	+60163144843
 DM PORT	18113	33756	32	55	0	19 Jalan Andaman 2, Setapak, 53300	+60340243482
 DSTK Frozen Food - Ejen Segar Dimsum Semarak dan Titiwangsa	18688	55296	135	55	0	JKR 4696 BLOK B-2-5 PULAPOL KUALA LUMPUR, Setapak, 54100	+60186614322
-DUKE Sentul Park	4716	59688	6	55	0	Jalan 1/48G Sentul Park, Bandar Kuala Lumpur, 51100	+60377278550
+DUKE Sentul Park	4716	59688	6	0	0	Jalan 1/48G Sentul Park, Bandar Kuala Lumpur, 51100	+60377278550
 Danau Air Cond and Accessories Auto Works	21282	31413	150	55	0	18, Jalan 4/23b, Setapak, 53300	+601121152252
 Dariz Kopi Ais Kaw	12658	64853	28	55	0	24 Jalan Raja Uda, Bandar Kuala Lumpur, 50300	+60174577880
 Daya Auto Parts Supply (Kl) Sdn. Bhd.	4636	59455	87	55	0	69, Jalan Datuk Haji Eusoff, Bandar Kuala Lumpur, 50400	+60340454743
@@ -14675,7 +14675,7 @@ Ili Laundry	33069	46231	100	55	0	G-15 SEASONS GARDEN JALAN 1/27E SEKSYEN 10, Wan
 IlmuStudio Physical Class	24450	59939	287	55	0	2 Jalan Datuk Keramat, Bandar Kuala Lumpur, 54000	
 Imperial Dimsum Taman Keramat Permai	36499	54695	74	55	0	Jalan AU 1a/4c, Ampang, 54200	+601159562259
 Insaf Signature	6707	63411	6	55	0	166 Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur, 50350	+60122233418
-Isuzu Malaysia Khairil Abd	18693	62723	61	55	0	Lot 867, Chan Sow Lin, Kuala Lumpur, 55200	+60192117275
+Isuzu Malaysia Khairil Abd	18693	62723	61	0	0	Lot 867, Chan Sow Lin, Kuala Lumpur, 55200	+60192117275
 Ita Kosmetik	10746	48266	6	55	0	1a/6 Jalan Taman setapak indah\n, 53300	+60183190467
 JM Chong Vincent Chee & Co.	4966	65385	342	55	0	288, Jln Raja Laut, Bandar Kuala Lumpur, 50350	+60326949988
 Jack Rin SDN BHD	15519	29065	337	55	0	11 Jalan Jernai, Setapak, 53100	+60189614407
@@ -14784,7 +14784,7 @@ Trillion Cafe & Restaurant	20878	65183	28	55	0	Wisma Restaurant, 163 Jalan Ampan
 Tukang jahit Kl	4579	65487	239	55	0	16 Jalan Raja Laut, Bandar Kuala Lumpur, 50350	+60127278954
 Umiratna Patin Tempoyak	9858	36019	2	55	0	No . Lot 626, Kampung Sungai Merali, 53000 Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia, Setapak	+60102323636
 VMC CLUB	2031	49110	6	55	0	32 Jalan 14/48A, Bandar Kuala Lumpur, 51000	+60162544324
-Van Rental Car/ Sewa Van/ Minivan Hire Klia Airport /KL Sentral Car Rental	15729	32923	107	55	0	JALAN LANGKAWI, SETAPAK, 53300	+60122448854
+Van Rental Car/ Sewa Van/ Minivan Hire Klia Airport /KL Sentral Car Rental	15729	32923	107	0	0	JALAN LANGKAWI, SETAPAK, 53300	+60122448854
 Vape Hood Prima Gombak	7765	8963	286	55	0	12 Jalan Prima Sg 1, Batu Caves, 68100	+60361782689
 Vendor House Kaqqis Kitchen	6598	27853	23	55	0	Jalan kampung padang balang, Setapak	+601123445077
 Vivace Dance Academy	43969	29620	443	55	0	L6-16, MELAWATI MALL, 355, Jln Bandar Melawati, 53100	+601126188303
@@ -14826,7 +14826,7 @@ Ar Rahnu KT KL Utama	8681	52576	361	54	0	9 Jalan Pahang, Bandar Kuala Lumpur, 53
 Arfan Automation	8914	47138	45	54	0	2 Lorong Setapak 2, Bandar Kuala Lumpur, 51000	+601111489901
 Ateck Pad Print Sdn. Bhd.	5438	4163	222	54	0	No: 15, Jalan TIB 1/17, Batu Caves, 68100	+60361867599
 Ayam Bismi Gombak	6906	10975	311	54	0	No 551, Ground Floor, Jalan Samudera Utara 1, Batu Caves, 68100	+601110774041
-Ayame Ramen	1336	59821	164	54	0	2 Jalan Dutamas Melor, Batu, 50480	+60362064964
+Ayame Ramen	1336	59821	164	0	0	2 Jalan Dutamas Melor, Batu, 50480	+60362064964
 Azim Hussin Loan Bank	18636	64322	355	54	0	19 Lorong Yap Kwan Seng, Bandar Kuala Lumpur, 50450	+601111402522
 BB Motor Trading	32881	63600	268	54	0	218, Lorong Keramat 12, Bandar Kuala Lumpur, 54000	+60342661391
 BDS Computer System	733	41348	259	54	0	67 Jalan Sentul, Bandar Kuala Lumpur, 51000	+60123162314
@@ -14891,13 +14891,13 @@ Ilook Optometry Prima Sri Gombak	8100	8064	6	54	0	36 Jalan Prima Sg 2, Batu Cave
 Intansuri	6684	63602	135	54	0	90 Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur, 50350	+60182015856
 JSY Aquarium and Pet Shop	864	41759	273	54	0	1066, Jln Sentul, Bandar Kuala Lumpur, 51100	+60193187355
 Jacky Tyre Services Center	29752	41512	61	54	0	1 Jalan Andaman 1, Setapak, 53300	+60122107143
-Jacky Tyre Services Center	29075	34801	61	54	0	1 Jalan Andaman 1, Setapak, 53300	+60122107143
+Jacky Tyre Services Center	29075	34801	61	0	0	1 Jalan Andaman 1, Setapak, 53300	+60122107143
 Jagat St. Kitchen	761	32000	28	54	0	G-32, Maxim Citylights, 25, Jalan Sentul Perdana, 51100 Kuala Lumpur, Setapak	
 Jijah Satay	25901	10719	16	54	0	7 Jalan Keramat, Bandar Kuala Lumpur, 54000	+60169804052
 JomSate Felda	21992	60212	2	54	0	Jln Maktab, Bandar Kuala Lumpur, 54000	+60183886877
 Jubin Cantik	38991	31732	6	54	0	2 Lorong Dataran Wangsa, Setapak, 53300	+60387442342
 KK Super Mart	5216	42351	31	54	0	No. 92, Jalan Dato Senu 4, Off, Jalan Sentul, Bandar Kuala Lumpur, 51000	+60102308362
-KalaoVoyages	12976	34248	8	54	0	13 Jalan Taman Melati 1, Setapak, 53100	+60122357123
+KalaoVoyages	12976	34248	8	0	0	13 Jalan Taman Melati 1, Setapak, 53100	+60122357123
 Kambing Bakar Lala Lamb	2042	33489	186	54	0	19 Jalan Pelangi 2, Setapak, 51100	+601136683568
 Kampung Fajar	48492	31812	291	54	0	No 1, Kedai Kampung Fajar, Melawati, 68000	+601118750087
 Kayla's Cafe	23569	33883	28	54	0	Caltex Jalan Genting Kelang, Setapak, 53300	+60123630572
@@ -14908,18 +14908,18 @@ Kepok Lekor Mok Ambe	16958	26881	2	54	0	Jalan Lima, Jln Gombak, Setapak, 53000	+
 Khadijah Greenwood	10621	13464	147	54	0	Taman Greenwood, Batu Caves, Selangor, Malaysia, 68100	+60109598689
 Kl Volcare Service Centre	47098	61273	150	54	0	72 Jalan Embun, Ampang District, 68000	+60342565827
 Klinik Rawatan Dr Mahmud	5848	65226	188	54	0	44, Lorong Haji Taib 1, Bandar Kuala Lumpur, 50350	+60326924652
-Kombat Zone	27539	20694	465	54	0	1 Jalan Bandar 2, Melawati, 53100	+60193120888
+Kombat Zone	27539	20694	465	0	0	1 Jalan Bandar 2, Melawati, 53100	+60193120888
 Kombat Zone	46597	30278	465	54	0	1 Jalan Bandar 2, Melawati, 53100	+60193120888
 Koperasi Jaringan Muamalat Integriti Selangor	23910	18129	607	54	0	1 Jalan Taman Melati 1, Setapak, 53100	+601158879778
 Kopi Cedok Gombak	7503	5458	2	54	0	uptown sri gombak,taman sri gombak, Batu Caves, 68100	+60189895109
 Labeau Yunohana	17413	34487	23	54	0	63 Jalan Langkawi, Setapak, 53300	+60122123492
-Labeau Yunohana	22163	32508	23	54	0	63 Jalan Langkawi, Setapak, 53300	+60122123492
+Labeau Yunohana	22163	32508	23	0	0	63 Jalan Langkawi, Setapak, 53300	+60122123492
 Larneya Spa	53555	63882	23	54	0	2f Jalan Lingkaran Tengah 2, Ampang, 68000	+60139989875
 Little Wok Kitchen	22778	33327	2	54	0	Jalan Taman Ibu Kota G36 & Ag36, Setapak, 53300	+60129532088
 Localbarat	18853	61776	6	54	0	3 Persiaran Gurney, Bandar Kuala Lumpur, 54000	+60173131334
 Lorong Aliff Prihatin	8117	27987	64	54	0	2B, Lorong Padang Balang 3, Setapak, 51100	
 Loviera	1183	42929	225	54	0	D6-1-6 & D6-1-7, D6 @ Sentul East, Bangunan Perdagangan D6, 801 Jalan Sentul, Bandar Kuala Lumpur, 51000	
-Loviera	19597	38248	225	54	0	D6-1-6 & D6-1-7, D6 @ Sentul East, Bangunan Perdagangan D6, 801 Jalan Sentul, Bandar Kuala Lumpur, 51000	
+Loviera	19597	38248	225	0	0	D6-1-6 & D6-1-7, D6 @ Sentul East, Bangunan Perdagangan D6, 801 Jalan Sentul, Bandar Kuala Lumpur, 51000	
 M Rampai Automart	29782	38324	150	54	0	48, Jalan Rampai Niaga 4, Setapak, 53300	+60341435707
 MA Performance Garage	11122	46236	150	54	0	423, Jalan Pahang, Setapak, 53000	+60176260238
 MAU Catering & Event	7088	7116	291	54	0	14 Jalan Semarak Api 2, Setapak, 53000	
@@ -14928,7 +14928,7 @@ Mahkamah Majistret Sivil 5	5051	65165	345	0	0	Bandar Kuala Lumpur
 Maktok POPIA RINDU	23176	61499	138	54	0	2g Persiaran Gurney, Bandar Kuala Lumpur, 54000	+60183513128
 Malaysian Association Of Technical Analysts	41944	38856	72	54	0	No. 76-1, KLSC) Wangsa Maju, Jalan Wangsa Delima 6, Setapak, 53300	+60122807848
 Master Fire Protection Services	7247	6370	872	54	0	1, Jalan SG 1/18, Batu Caves, 68100	+60361895405
-Mee Lee Bar	3327	59053	5	54	0	145 Jalan Ipoh, Bandar Kuala Lumpur, 50400	+60340441501
+Mee Lee Bar	3327	59053	5	0	0	145 Jalan Ipoh, Bandar Kuala Lumpur, 50400	+60340441501
 Melati Cafe Racer	26914	21127	28	54	0	5 Jalan Taman Melati 1, Setapak, 53100	+60174424262
 Melewar Homestay @ KPB	6855	30773	70	54	0	Lot 569-6B Jln Kg Padang Balang, Kg, Setapak, 51000	+60172799278
 Mie Aceh Pasar Baru	2753	2898	44	54	0	Jalan Bunga Cempaka, Batu Caves, 20623	
@@ -15038,12 +15038,12 @@ hospital tg ampuan afzan	11525	15867	275	54	0	Jalan tanah putih, Batu Caves	+609
 996 冻鲜生	5335	4629	62	53	0	21 Jalan Tib 3/3, Batu Caves, 68100	+60178771682
 A & L Bind Enterprise	5103	551	194	53	0	47 Jalan Sg 10/4, Batu Caves, 68100	+60146085949
 A3D International	39383	53403	545	53	0	23-2, Jalan Setiawangsa 8, Ampang, 54200	+60342650235
-ABC Putrajaya	5029	62411	98	53	0	Presint 11,Putrajaya, Bandar Kuala Lumpur, 62300	
+ABC Putrajaya	5029	62411	98	0	0	Presint 11,Putrajaya, Bandar Kuala Lumpur, 62300	
 AF Auto Services	18774	62983	150	53	0	Ground Floor, Blok C, Jln Tun Razak, Bandar Kuala Lumpur, 50400	+60326985149
 AHM Sticker	18904	19897	124	53	0	1, Jalan Intan, Gombak, 53100	+60193503160
 AL-Ciptra Design Associates Sdn Bhd	1854	22478	45	53	0	2 Jalan 59/10, Batu, 68100	+60361842826
 ALAA Consultancy	21139	64764	72	53	0	Unit C-13-3, Level 13, KL Trillion, 338, Jln Tun Razak, Bandar Kuala Lumpur, 50400	+60327166390
-AMKL Mobile	26868	41741	53	53	0	Mixue Platinum Walk, 41 Jalan Langkawi, Setapak, 53300	
+AMKL Mobile	26868	41741	53	0	0	Mixue Platinum Walk, 41 Jalan Langkawi, Setapak, 53300	
 Aisyah Corner	1177	22723	74	53	0	33, Jalan 60/10, Batu, 68100	+60178763729
 Alat Muzik Dikir Barat Arjunasukma	12253	5645	457	53	0	77a Jalan Sg 3/10, Batu Caves, 68100	+60194192006
 Albaghdadi Taman Pelangi Sentul	659	32755	50	53	0	2a Jalan Pelangi 18, Setapak, 51100	+60136450804
@@ -15092,7 +15092,7 @@ Dzahir Homestay at Sri Rampai	30651	41383	1	53	0	Jalan Megan Setapak, 53300	+601
 ES Planners and Designers	37051	24763	545	53	0	1-10 Saville @ Melawati, No2, Jalan Kolam Air, Setapak, 53100	+60341628321
 Echo Print (Online)	471	30570	222	53	0	27, Jln Sentul Pasar, Setapak, 51100	+60178671265
 Edibee	5865	3456	13	53	0	3 Jalan Tib 1/19, Batu Caves, 68100	+60127779038
-Edibee	4471	9256	13	53	0	3 Jalan Tib 1/19, Batu Caves, 68100	+60127779038
+Edibee	4471	9256	13	0	0	3 Jalan Tib 1/19, Batu Caves, 68100	+60127779038
 Elianto	23495	34572	96	53	0	Lot No. F-K2A, 1st Floor, KL Festival City, No. 67, Jalan Taman Ibu, Setapak, 53300	+60341316063
 Emerald Nails Gallery	8123	8570	214	53	0	No 1-100, Taman, Jalan Prima SG 3/2, Batu Caves, 68100	+60126318188
 Enon Cookies & Bizz	25895	63951	68	53	0	MS005- LG, Keramat Mall, KG Dato Keramat, Jalan Datuk Keramat, Bandar Kuala Lumpur, 54000	+60176751909
@@ -15133,7 +15133,7 @@ KAFA Masjid Khalid Al-Walid	27249	57706	50	53	0	Jalan Padang Tembak, Kampung Dat
 KURMA Ramadhan	32295	37699	74	53	0	Klsc, 5 Jalan Wangsa Delima, Setapak, 53300	+60174983284
 Kafetaria Kelab Sukan Hospital Kuala Lumpur	6730	59447	523	0	0	Hospital, Bandar Kuala Lumpur	
 Kak Teh Chambo Special	1644	553	44	53	0	10 Jalan Berlian, Batu Caves, 68100	+60142997575
-Kambing Bakar Lala Lamb	3976	30606	186	53	0	19 Jalan Pelangi 2, Setapak, 51100	+601136683568
+Kambing Bakar Lala Lamb	3976	30606	186	0	0	19 Jalan Pelangi 2, Setapak, 51100	+601136683568
 Karate Do	45812	32348	317	53	0	2747, Cangkat Permata, Melawati, 53300	+60126600759
 Katalina Medispa	37211	24523	23	53	0	G-12, Saville @ Melawati, 2, 53100 Kuala Lumpur Wilayah Persekutuan, Jalan Kolam Air, Setapak	+60341617559
 Kebun Kemensah	53771	24256	454	53	0	Jalan 1, Kemensah Heights, Melawati, 68000	+60134044218
@@ -15164,7 +15164,7 @@ Libra Beauty Skin Care	26168	37161	23	53	0	4 Jalan Kilang, Setapak, 53300	+60129
 Little Caliph	23398	61798	106	53	0	61 Jalan Persiaran Gurney, Off, Jalan Sultan Yahya Petra, Bandar Kuala Lumpur, 54000	+601110269008
 Liysa Hair Beauty Salon	45300	32127	224	53	0	Lot 2791,tingkat, 1, Jalan Changkat Permata, Melawati, 53300	+601128885181
 Louise Cakery Setapak	19177	38129	68	53	0	125 Jalan Genting Kelang, Setapak, 53200	+60166100068
-Loviera	2292	51683	225	53	0	D6-1-6 & D6-1-7, D6 @ Sentul East, Bangunan Perdagangan D6, 801 Jalan Sentul, Bandar Kuala Lumpur, 51000	+601163037210
+Loviera	2292	51683	225	0	0	D6-1-6 & D6-1-7, D6 @ Sentul East, Bangunan Perdagangan D6, 801 Jalan Sentul, Bandar Kuala Lumpur, 51000	+601163037210
 M Shopping	38712	39092	135	53	0	11 Jalan Wangsa Delima, Setapak, 53300	+60146647898
 Marosh Arabian Restaurant	17066	61732	207	53	0	Lorong Raja Uda 1 Lot 1659 50300 Kuala Lumpur KL, Bandar Kuala Lumpur, 55100	+60193030047
 Master Perodua	7782	53339	6	53	0	8 Jalan Pahang Kecil, Bandar Kuala Lumpur, 53200	+601120662633
@@ -15187,7 +15187,7 @@ Nur Humairah Collection	26180	62976	239	53	0	GB23, Keramat Mall, Jalan Datuk Ker
 O.Si.O Korean Fusion Restaurant	38621	39869	177	53	0	8 Jalan Wangsa Delima 10 D'wangsa Maju, Setapak, 53300	+60341490810
 Ocey Pet House Sentul KL	6081	51082	142	53	0	Berhadapan Sky Meridien, No. 31-A, Kg Chubadak Jaya, Sentul Pasar, Sentul, 51000 Wilayah Persekutuan Kuala Lumpur, Bandar Kuala Lumpur	+60196343321
 Ommajun's Oven	61274	38587	68	53	0	2 Jalan SU 1E, Melawati, 68000	+60177945085
-OneWorld Real Estate	19319	38416	243	53	0	348 Jalan Tun Razak, Bandar Kuala Lumpur, 50400	+60122094813
+OneWorld Real Estate	19319	38416	243	0	0	348 Jalan Tun Razak, Bandar Kuala Lumpur, 50400	+60122094813
 OneWorld Toastmasters Club	20332	35226	287	53	0	Plaza Usahawan, 2-2, Jalan Danau Niaga 1, Jalan Genting Kelang, Setapak, 53100	+60126736131
 Otak otak warisan	28637	60842	2	53	0	102 Jalan Keramat, Bandar Kuala Lumpur, 54000	+60173713675
 PDRM Football Club	22499	56444	831	53	0	JKR No. 2004, Jalan Selangor, PULAPOL Jalan Sultan Yahya Petra, Setapak, 54100	+60326020811
@@ -15310,7 +15310,7 @@ Arena Bahan Binaan Sdn. Bhd.	14523	12132	441	52	0	No. 2344, Jalan Batu Caves, Ka
 Arkitek Saifullizan Osman	38502	39355	545	52	0	D'Wangsa, 22A-3, Jalan Wangsa Delima 11, Setapak, 53300	+60341494770
 Art Case Galleries	61224	41591	46	52	0	6 Jalan Kelab Ukay 3, Melawati, 68000	+60193118804
 Atmarais Construction	18090	38187	227	52	0	02-03, Residensi 357 Setapak, Jln 2/23D, 53300	+60182861268
-BDS Computer System	2128	52784	259	52	0	67 Jalan Sentul, Bandar Kuala Lumpur, 51000	+60123162314
+BDS Computer System	2128	52784	259	0	0	67 Jalan Sentul, Bandar Kuala Lumpur, 51000	+60123162314
 BHPetrol	1239	42294	41	0	0	Bandar Kuala Lumpur	
 BSL Eco Energy	5273	3733	816	0	0	No. 5-2, Jalan SET 3/1, Setia Eco Templer, Batu Caves, 48000	+60364204191
 Basri LP Enterprise	7014	9884	296	52	0	15B, Jalan SG 1/3, Batu Caves, 68100	+60361771491
@@ -15329,7 +15329,7 @@ Cool Formula Tint Enterprise	8362	8781	157	52	0	Jalan Prima SG 3/1, Batu Caves, 
 Cuckoo Setapak	17760	38963	6	52	0	2191 , Cuckoo Setapak, 51000	+601158637646
 Cyber Coffee	16748	39696	10	52	0	Jalan Prima Setapak 1, Taman Setapak, 53000	+60341427644
 D' UJANG cendol	44458	30081	147	52	0	311 Lorong Selangor, Melawati, 53100	+60173259201
-D' UJANG cendol	47416	29514	147	52	0	311 Lorong Selangor, Melawati, 53100	+60173259201
+D' UJANG cendol	47416	29514	147	0	0	311 Lorong Selangor, Melawati, 53100	+60173259201
 D'Hass Caterer	30372	41500	302	52	0	31-1B Tingkat 1,Jalan UP 1/6,Ukay Perdana, Setapak, 68000	+601120713140
 D'Legacy Warung	4573	63481	2	52	0	Wilayah Persekutuan, 99, Jalan Tiong Nam, Bandar Kuala Lumpur, 50350	+60175599012
 D'Touch Health and Beauty Centre	8123	8435	96	52	0	1-58 & 1-59, 1st Floor, Jalan Prima SG 3/1, Taman Prima Sri Gombak, 68100, Batu Caves, Selangor	+60361892399
@@ -15360,7 +15360,7 @@ Home	9067	61524	1	52	0	75, Jalan Raja Muda Abdul Aziz, Bandar Kuala Lumpur, 5030
 Home Stay AyumanSuitegombak	21031	12374	1	52	0	20 Jalan Sentosa 2, Gombak, 53100	+60132252971
 Hometown Steamboat	17487	40259	11	52	0	Apartmen Sri Pelangi, 126-0-03 & 126-0-04, Jalan Genting Kelang, Setapak, 53300	+60340311930
 IZZ Nasi Berlauk	23387	61806	2	52	0	61 Persiaran Gurney, Bandar Kuala Lumpur, 54000	+60162220264
-Icon Production	34827	58440	626	52	0	UG1-15, Lexa Galleria, No.45 Jalan Wangsa, Jalan 34/26, Wangsa Maju, Ampang, 53300	+60133228811
+Icon Production	34827	58440	626	0	0	UG1-15, Lexa Galleria, No.45 Jalan Wangsa, Jalan 34/26, Wangsa Maju, Ampang, 53300	+60133228811
 Icon Production	34577	43947	626	52	0	UG1-15, Lexa Galleria, No.45 Jalan Wangsa, Jalan 34/26, Wangsa Maju, Ampang, 53300	+60133228811
 Idea Planet Network	11315	6131	360	52	0	13B, Jalan SG 3/14, Batu Caves, 68100	+60165708055
 Imam	51910	39856	16	52	0	No.2, Jalan AU 4/1, Ampang Ulu Klang, Melawati, 54200	+60323535564
@@ -15375,7 +15375,7 @@ Jalan Chow Kit Kiri	3515	62470	24	52	0	Jalan Chow Kit Kiri, Bandar Kuala Lumpur,
 Jeeling Wheels Industries Asia Sdn. Bhd.	9255	9593	189	52	0	59, Jalan Sesama, Batu Caves, 68100	+60361860806
 Jez Wedding & Craft	39731	39331	412	52	0	5 - 1, Jalan Wangsa Delima 13, Setapak, 53300	+60192599561
 Jowie Early Learning Centre 小袋鼠幼儿培育中心 -主页	6809	21237	106	52	0	1 Jalan 2/18B, Batu, 51200	+60362770090
-KURMA Ramadhan	40471	38286	74	52	0	Klsc, 5 Jalan Wangsa Delima, Setapak, 53300	+60174983284
+KURMA Ramadhan	40471	38286	74	0	0	Klsc, 5 Jalan Wangsa Delima, Setapak, 53300	+60174983284
 Kaizen Gadget	17072	12413	53	52	0	Lot 5403B, Jln Gombak, 53100	+60162240024
 Kakashi Takoyaki	24848	63263	32	52	0	Persiaran Kiri 1, Bandar Kuala Lumpur, 54000	+60172354457
 Kampung Baru North site office	13306	61595	64	0	0	Bandar Kuala Lumpur	
@@ -15489,7 +15489,7 @@ Warong Laypark Santai	50653	48727	2	52	0	44, Jalan 5/56, Melawati, 54200	+601279
 Wati Maxim Citylights Homestay KL	2582	56212	1	52	0	Maxim Citylights, Jalan Sentul Pasar, Sentul Pasar, Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia, Setapak, 51100	+60192251414
 White Sox Stadium	6929	42295	1021	0	0	Bandar Kuala Lumpur	
 World Business Marketing	2360	49200	410	52	0	6 Jalan 13/48A, Bandar Kuala Lumpur, 51000	+601160633238
-World Discovery Travel	5962	64766	8	52	0	Ground Floor, Wisma T K Tang, Kuala Lumpur, 50050	+60320261128
+World Discovery Travel	5962	64766	8	0	0	Ground Floor, Wisma T K Tang, Kuala Lumpur, 50050	+60320261128
 World Reflexology	36129	54412	172	52	0	No. 30, Permai, Wilayah Persekutuan, Jalan AU 1a/4a, Ampang, 54200	+60323890552
 Xiang Yi Hardware Trading	31994	40904	71	52	0	5 & 7 & 9, Jalan 45A/26, Taman Sri Rampal, Setapak, 53300, Setapak, WP	+60341436348
 YS Thai Sri Gombak	7697	9376	508	52	0	1-06, Jalan Prima SG 1, Batu Caves, 68100	+60102996742
@@ -15608,7 +15608,7 @@ Persatuan Bulan Sabit Merah Malaysia	35839	64747	243	51	0	32, Jalan Nipah, Ampan
 Persatuan Karyawan Malaysia Rasmi	41449	38948	98	51	0	JP 3-2, Jalan Jelatek 1, Jelatek Business Centre, Setapak	+60341442770
 Pizzro Cafe	41642	37242	28	51	0	Pizzro Cafe, Lot 58, Jalan Wangsa Delima 6, Seksyen 5, Setapak, 53300	+60134308810
 Poltera	21356	31518	146	51	0	24A, Jalan 4/23b, Setapak, 53300	+60176742222
-Powerix	22863	23830	259	51	0	B27, Giant Hypermarket Daerah Gombak, Batu Caves, 68100	+60361899928
+Powerix	22863	23830	259	0	0	B27, Giant Hypermarket Daerah Gombak, Batu Caves, 68100	+60361899928
 Powerix	3504	11204	259	51	0	B27, Giant Hypermarket Daerah Gombak, Batu Caves, 68100	+60361899928
 Prismtech Solution Sdn Bhd	65399	34247	509	51	0	13-3A, Jalan UP 1/8, Melawati, 68000	+60323035852
 Proton Edar Jalan Semarak	20008	59461	87	51	0	2 Lorong Gurney, Pulapol, Kuala Lumpur, Wilayah Persekutuan, Bandar Kuala Lumpur, 10024	+60182077273
@@ -15661,7 +15661,7 @@ Agensi Pekerjaan Highlands Era	12737	40739	546	50	0	Jln Semarak Api 3, Setapak, 
 Aliii Big Wangsa Maju	32096	36974	13	50	0	10, Jalan 1a/27a, Setapak, 53300	+601700819577
 Allimiki Optical House	17686	39012	258	50	0	Block A-G-3A, Plaza Prima Setapak, 35, Jalan Prima Setapak 5, 53300	+60323035250
 AngahDoorgifthq	2201	21573	222	50	0	A2 Kompleks Industri Mara, Jalan 46/10 Off Jalan Batu Caves, 68100	+60133377005
-AngahDoorgifthq	227	26780	222	50	0	A2 Kompleks Industri Mara, Jalan 46/10 Off Jalan Batu Caves, 68100	+60133377005
+AngahDoorgifthq	227	26780	222	0	0	A2 Kompleks Industri Mara, Jalan 46/10 Off Jalan Batu Caves, 68100	+60133377005
 Ariena Bridal Creation	5722	8735	302	50	0	23-A, Jalan SG 1/9, Batu Caves, 68100	+60173524626
 Art At Home	41438	37754	86	50	0	33, Jalan Wangsa Delima 5, Setapak, 53300	+60341417987
 Audit Department	40300	35243	98	50	0	HLA Group of Companies, 89 Jalan 2/27F, Setapak, 53300	+60341426515

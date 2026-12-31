@@ -1,5 +1,5 @@
 Bandukan Resort	43053	141	1	99	0	Off Jalan Bunsit-Bandukan, Bingkor, Keningau., 89000	+601122338800
-Tomyam Anak Kampung	42029	48910	16	99	1	Tomyam Anak Kampung, Keningau, 89000	+60178988076
+Tomyam Anak Kampung	42029	48910	16	99	0	Tomyam Anak Kampung, Keningau, 89000	+60178988076
 District 88 Coffee and Co	53577	61948	28	98	1	Lot 16, Ground Floor, Block A-3, Keningau, 89000	+6087336530
 Keningau Golf & Country Club, Keningau, Sabah, Malaysia.	46051	52728	277	98	1	Jalan Pasir Putih,P.O.Box 990, Keningau, 89000	+6087331113
 Keningau Golf and Country Club	46148	52232	14	98	1	Kampung Pasir Putih, Jalan Luagan, Keningau, 89008	+6087336825
@@ -19,11 +19,11 @@ Klinik Kesihatan Bingkor	64830	26638	34	95	1	Bingkor, Keningau	+6087391158
 Mr Beast Fitness Gym	59113	51764	49	95	1	500, Keningau, 89000	+60198677625
 SK Luagan	61360	52863	50	95	1	Peti Surat 193, Keningau, 89008	+6087391198
 SMK Keningau II	56951	53405	102	95	1	km 5, Jln Apin-Apin, Sebelah Hospital Baru, Keningau, 89000	+6087391280
-Tomyam Anak Kampung	46603	52176	16	95	1	Tomyam Anak Kampung, Keningau, 89000	+60178988076
+Tomyam Anak Kampung	46603	52176	16	0	0	Tomyam Anak Kampung, Keningau, 89000	+60178988076
 D'Menara Cafe	47940	52995	2	94	1	Jalan Luagan, Keningau, 89000	+60135500117
 Family Care Clinic Bandar Baru, Keningau	52980	62088	88	94	1	1 Jalan Bandukan Baru, Keningau, 89000	+6087312454
 Kg.tudan baru keningau	57082	46486	80	94	1	Keningau	+60142191836
-Le' Fox Tea	41989	55219	242	94	1	Keningau Mall 3rd Floor Lot 3-06, 89000	
+Le' Fox Tea	41989	55219	242	94	0	Keningau Mall 3rd Floor Lot 3-06, 89000	
 Masjid Al-Taqwa	53424	58739	36	94	0	Masjid at taqwa, Jalan Sondoton Baru, Keningau, 89000	+6087331600
 Sk Kampung Keningau	35720	55462	50	94	1	Keningau, 89008	+6087334494
 Klinik Oftalmologi Hospital Keningau	58248	52924	685	93	0	Keningau	+6087313000
@@ -31,7 +31,7 @@ Klinik Pergigian Apollo - GBT Certified	53879	62247	35	93	1	Lot 22 & 23, Block A
 Nz garage Keningau	59278	48885	318	93	1	Jalan Bingkor Bypass, Keningau, 89007	+60125507049
 Pusat Kraftangan Sabah	60433	53665	225	93	0	KM 5, Jalan Apin - Apin, \n  \n, Keningau	+6087333176
 St. James The Apostle Catholic Church	47695	6643	348	93	1	Keningau, 89000	
-Ether Technology S/B	42205	55427	380	92	1	lot 2-27,2nd floor keningau mall,89000 keningau,sabah	+6087332899
+Ether Technology S/B	42205	55427	380	92	0	lot 2-27,2nd floor keningau mall,89000 keningau,sabah	+6087332899
 ICU Hospital Keningau	57980	52579	275	92	0	Keningau, 89000	+6087313000
 Medan Citra Rasa	40527	50243	2	91	1	Keningau, 89000	+60178917597
 Restoran Puncak Damai	64762	46813	2	91	1	Jalan Apin-apin, P.O.Box 2844, Keningau, 89000	+6087392944
@@ -93,7 +93,7 @@ Ali Store Mart	51211	56581	135	80	1	Lot 1, Lorong Taman Luagan D, Keningau, 8900
 Borneo Tomyam	56809	55904	44	80	1	KINGKONG FOODCOURT, Keningau, 89000	+60168148332
 Hanafoto Studio	54050	62797	415	80	1	Lot 33A Block B4, Keningau, 89007	+60162251103
 Hotstation Corner S & R Warung Allan, Keningau, Sabah.	43781	49661	16	80	1	Jalan Luagan, Keningau, 89000	+6087312810
-Pusat Tuisyen Genius Keningau	41403	52749	433	80	1	Tingkat 1, Lot no 2, kompleks waja, pekan keningau atas restoran Tun Tai, belakang bangunan Bataras Baru., 89008	+60134903921
+Pusat Tuisyen Genius Keningau	41403	52749	433	80	0	Tingkat 1, Lot no 2, kompleks waja, pekan keningau atas restoran Tun Tai, belakang bangunan Bataras Baru., 89008	+60134903921
 Taman Nunuk Kiporing	26589	32742	375	80	1	kg Padang Tembak, Keningau, 89008	+60146996700
 Sushi Panda Bataras Hypermarket Keningau	52878	62289	175	79	0	PL 207353, Keningau, 89000	+60162132612
 Taman MDK	43758	49950	64	79	0	Taman MDK, Keningau, 89008	
@@ -113,7 +113,7 @@ Pusat Ziarah Keluarga Kudus, Nulu, Sosopon, Keningau.	15160	64659	145	77	0	Dioce
 Sk Sodomon, Keningau	41221	56069	50	77	1	Keningau	
 Taman Luagan lorong C No. 110	51126	56442	64	77	0	Lot 127, Lorong Taman Luagan D, Keningau, 89000	+60168156575
 Unu Fried Chicken (Taman Luagan)	50682	55421	16	77	0	Berhadapan Taman Luagan, Keningau, 89000	
-Venus Bistro & Grill	53771	62188	648	77	0	Lot 25, Block A, Bandar Baru Keningau Phase 1, 89000	
+Venus Bistro & Grill	53771	62188	648	0	0	Lot 25, Block A, Bandar Baru Keningau Phase 1, 89000	
 jabatan patologi hospital keningau	58129	52868	743	77	0	Hospital Keningau, 89007	
 Borneo Smoked and Satay House	52451	38654	2	76	0	Jalan Kg. Keningau Pamalan, Kg. Tetiku Pamalan, 89000	+601164866623
 Kg Bunsit Bingkor Keningau	49254	6557	64	76	0	Kg Bunsit, Keningau, 89008	

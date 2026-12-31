@@ -211,8 +211,8 @@ HD Computers	44191	60442	259	94	1	PT 13707 GROUND FLOOR, UTAMA, Cukai, 24000	+60
 Hong Leong Bank	45192	61054	178	94	0	No. 5686 & 5694-B, Jalan Kubang Kurus, Cukai, 24000	+6098588898
 Itaewon House Kemaman	49146	41352	177	94	1	B-G-05, BLOCK B, Persiaran Coast, Cukai, 24000	+60139097426
 Kedai Buku Men Men	47240	51667	194	94	1	9671 & 9672, Taman Chukai Utama, Cukai, 24000	+6098583642
-Kedai Makan D' Syukur Kemaman	30497	46375	2	94	1	18210 Jalan Air Putih, Cukai, 24000	
-Kedai Makan D' Syukur Kemaman	34201	46787	2	94	1	18210 Jalan Air Putih, Cukai, 24000	
+Kedai Makan D' Syukur Kemaman	30497	46375	2	94	0	18210 Jalan Air Putih, Cukai, 24000	
+Kedai Makan D' Syukur Kemaman	34201	46787	2	0	0	18210 Jalan Air Putih, Cukai, 24000	
 Kemaman Lodge & Cafe	46562	61637	1	94	0	2851, Jalan Pungguk, Cukai, 24000	+60192732151
 Klinik Kesihatan Kuala Kemaman	57611	61542	34	94	1	Cukai	+6098683659
 Klinik Luqman & Nadirah	41176	57204	188	94	1	LOT 6032 ( TINGKAT BAWAH), JALAN BUKIT MENTOK, TAMAN BUKIT MENTOK, Cukai, 24000	+6098593143
@@ -456,7 +456,7 @@ MR DIY	7799	51733	38	87	1	Lot 1421, 1422 & 1423, Susur Desa Impian 2, Taman Desa
 Masjid Ar-Rahman Bukit Kuang	49123	29627	36	87	1	Teluk Kalong	
 Masjid Bukit Kuang	54664	27902	145	87	1	Jalan Masjid, Teluk Kalong, 24000	
 Nirwana Maju	44584	58962	13	87	1	Chukai, Lot 2027, Jalan Kubang Kurus, Cukai, 24000	+6098586131
-Otto Wraps	46103	60193	6	87	0	Otto Motorsport, PT 21082, Tingkat Bawah, Jalan Kedidi Kiri, Taman Cukai Utama, 24000	+60143374773
+Otto Wraps	46103	60193	6	0	0	Otto Motorsport, PT 21082, Tingkat Bawah, Jalan Kedidi Kiri, Taman Cukai Utama, 24000	+60143374773
 Pasar Binjai	2776	56071	147	87	1	Binjai, 24000	
 Pejabat Kesihatan Daerah Kemaman	45425	52368	133	87	1	Jalan Hospital, Cukai, 24000	+6098591330
 Perkuburan Islam Bukit Mentok	33968	59662	307	87	1	Jln Kampung Bukit Mentok, Cukai, 24000	
@@ -473,7 +473,7 @@ Warung Man Salai & Catering	43582	50806	385	87	1	Jalan dato, belakang MPK, Cukai
 Amera Homestay	58663	26452	1	86	1	PT-9564, Taman Reno 2, Teluk Kalong, 24000	+60129662043
 Badminton Court	32352	55286	129	86	0	Bukit Mentok, Cukai	
 Butik Jururawat Kemaman	47775	56057	135	86	1	639 Jalan Mak Dayang, Cukai, 24000	+60199846423
-Butik Jururawat Kemaman	58771	28130	135	86	0	639 Jalan Mak Dayang, Cukai, 24000	+60199846423
+Butik Jururawat Kemaman	58771	28130	135	0	0	639 Jalan Mak Dayang, Cukai, 24000	+60199846423
 COAST Kemaman by UDA Land - East Sdn. Bhd	48981	42224	243	86	1	Jalan Penghiburan Kemaman, Cukai, 24000	+6096305555
 Cendana Cartrade	46364	61746	61	86	0	LOT 10956, Jalan Pungguk, Cukai, 24000	+60199923882
 Desa Solehah Kemaman	32466	33839	64	86	0	Cukai	
@@ -553,7 +553,7 @@ Kg Dusun Nyior	51746	56697	64	84	0	Cukai
 Lee's Optical Centre	50796	55228	258	84	1	No. K, 315, Jalan Che Tong, Cukai, 24000	+6098591502
 Little Blue House Kemaman Guesthouse - Four-Bedroom House	45772	59371	70	84	1	Cukai	+60199288111
 Maahad Tahfiz Darul Uloom Bukit Takal	26732	16665	52	84	1	Lot 2068, Kemaman, 24000	+60145424841
-Madrasah Syeikh Abdul Malik - MASIK	42728	58542	50	84	1	LOT2314, JALAN KUANTAN-KEMAMAN, CHENDOR, Sungai Karang, 26080	+6098681049
+Madrasah Syeikh Abdul Malik - MASIK	42728	58542	50	84	0	LOT2314, JALAN KUANTAN-KEMAMAN, CHENDOR, Sungai Karang, 26080	+6098681049
 Mardiah Cafe and Catering	51956	54153	28	84	1	Bangunan Aked Mara Chukai, K600L, Jalan Sulaimani, Cukai, 24000	+601111785055
 Mr Tinted	44617	60736	157	84	1	K-9713, Jalan Kubang Kurus, Cukai, 24000	+60103412591
 Nasi Lemak Pak Su Chicken Chop	39805	50895	16	84	1	Cukai, 24000	+60142947590
@@ -597,7 +597,7 @@ Ain Snow Wash & Auto Spa	48020	44863	274	82	0	Jalan Abd Rahman, Cukai, 24000
 Azzahra Eye Centre	48128	51792	685	82	1	WISMA IKY NAGA, LOT K711 & 713, TINGKAT BAWAH BANGUNAN 3 TINGKAT, Jalan Sulaimani, Cukai, 24000	+60192333292
 Binjai Motor	17544	51637	268	82	1	Binjai, 24000	+6098594169
 CR Studio	46962	63343	28	82	1	L 94-1, JALAN RAJA UDANG 3, RIVER FRONT BUSINESS CENTRE, Cukai, 24000	+60139642739
-CR Studio	53156	30335	28	82	1	L 94-1, JALAN RAJA UDANG 3, RIVER FRONT BUSINESS CENTRE, Cukai, 24000	+60139642739
+CR Studio	53156	30335	28	0	0	L 94-1, JALAN RAJA UDANG 3, RIVER FRONT BUSINESS CENTRE, Cukai, 24000	+60139642739
 Cahaya Mesra Seafood	48531	43286	3	82	0	Jalan Penghiburan, Cukai, 24000	+6098582411
 Galley Kemaman	48480	38557	2	82	1	K415, LOT4270, Taman Kemaman, Cukai, 24000	+60122034415
 Jabatan Pengangkutan Jalan	34543	43936	133	82	1	Jalan Mak Chili, Kemaman, Cukai, 24000	+6098592390
@@ -623,7 +623,7 @@ The Hogeh Coffee	23632	48382	10	82	1	Berhadapan Pejabat Pendidikan Daerah, Jalan
 Wanti Sayang Vacation Home	43224	55443	1	82	1	PT 15501 Taman Chukai Indah 2, Jalan Kubang Kurus, Kemaman, Cukai, 24000	+60139307872
 Yellow Town, Cukai Kemaman	47194	51923	110	82	0	yellowtown,jln lebai saras chukai, Cukai	
 铭濠海鲜饭店	43957	59912	95	82	0	k-9650 taman chukai utama,jalan kubang kurus, Cukai, 24000	
-Ain Snow Wash & Auto Spa	48946	53751	274	81	0	Jalan Abd Rahman, Cukai, 24000	
+Ain Snow Wash & Auto Spa	48946	53751	274	0	0	Jalan Abd Rahman, Cukai, 24000	
 Anuar Auto Garage	49152	37665	61	81	1	1998-1, Jln Kampung Bakau Tinggi, Teluk Kalong, 24000	+60199126080
 Ar-Rahnu Cahaya Kemaman	45158	58832	361	81	1	GROUND FLOOR,LOT K7760, Jalan Kubang Kurus, Cukai, 24000	+601159649213
 C U Vehicles Service Centre	50915	63166	150	81	1	Cukai, 24000	+60169440777
@@ -671,7 +671,7 @@ Little Caliphs Kindergarten	44265	61996	106	80	1	10773-G, BGN Kedai Jalan Kubang
 McCafé	45181	54667	10	80	0	K-191, Jalan Kubang Kurus, Cukai Kemaman, 24000, Kemaman, Terengganu, Malaysia	
 Nasi Kukus Ayam Percik Pok Din	56803	27532	2	80	1	Teluk Kalong, 24000	+60199725895
 No. 1 Murtabak	43844	46739	147	80	1	1955A Jalan Gong Limau, Cukai, 24000	+60178848143
-Perkhidmatan Bateri Yee Fong	49811	61029	150	80	1	5374 Jalan Jakar, Cukai, 24000	+60129006228
+Perkhidmatan Bateri Yee Fong	49811	61029	150	80	0	5374 Jalan Jakar, Cukai, 24000	+60129006228
 Perodua Agenda Cendana	45135	60932	61	80	1	Lot 1651, Jalan Kubang Kurus, Taman Chukai Utama, 24000 Kemaman, Cukai	+6098687239
 Persatuan Nelayan Kawasan Kemaman	63317	47376	133	80	1	Kompleks LKIM Kemaman, Cukai, 24000	+6098683048
 Pokok Dan Kopi	46017	44934	10	80	1	Jalan Padang, Cukai, 24000	+60199839884
@@ -714,7 +714,7 @@ Pasaran Ekonomi Berjaya	46938	51677	310	79	1	9-13, Jalan Lebai Saras, Cukai, 240
 Pasaraya Ku Kemaman	47655	51967	239	79	1	K-38 - K-41, Block D, Jalan Limbong K.G Limbong, Cukai, 24000	+6098588772
 Pasaraya Ten Ten	47189	51890	239	79	1	Jalan Melawi - Semerak, Cukai, 24000	+60178186100
 Pisang Goreng Crispy Kemaman	45414	52782	2	79	1	Bukit Kuang Jalan Utama Kemaman Kuantan, Cukai, 24000	+60145225428
-Pondok Cafe	40146	48401	28	79	1	K-704 tingkat bawah taman merpati jaya gong limau, Cukai, 24000	+60176617116
+Pondok Cafe	40146	48401	28	79	0	K-704 tingkat bawah taman merpati jaya gong limau, Cukai, 24000	+60176617116
 SK Seri Iman	44970	43443	50	79	1	Hadapan Tadika Yayasan Lot 144, Kampung Gong Limau, Cukai, 24000	+6098502725
 Surau Taman Sri Jaya	38354	53278	36	79	1	Cukai, 24000	
 Taman Ros Merah	9984	46959	77	79	0	Taman Ros Merah Binjai	
@@ -737,9 +737,9 @@ Medifeet Kemaman	39691	48916	289	78	1	3050, Jalan Melati, Cukai, 24000	+60146228
 Merin	43502	61296	309	78	1	No 10706, Jalan Kubang Kurus, Cukai, 24000	+601111287689
 Mini Engraving Centre	51922	54184	87	78	1	Bangunan Aked Mara Chukai, Jalan Sulaimani, Cukai, 24000	+60139837670
 ONEXOX Syamazmy Centre Kemaman	45192	52169	156	78	1	24000, Jalan Hospital, Cukai	+601122082008
-Perkhidmatan Bateri Yee Fong	47001	61795	150	78	1	5374 Jalan Jakar, Cukai, 24000	+60129006228
+Perkhidmatan Bateri Yee Fong	47001	61795	150	0	0	5374 Jalan Jakar, Cukai, 24000	+60129006228
 Pizza Village	5945	53489	47	78	1	3565 Tingkat bawah,bangunan smny taman Semarak, Binjai, 24000	+60148477889
-Pondok Cafe	32438	47646	28	78	0	K-704 tingkat bawah taman merpati jaya gong limau, Cukai, 24000	+60176617116
+Pondok Cafe	32438	47646	28	0	0	K-704 tingkat bawah taman merpati jaya gong limau, Cukai, 24000	+60176617116
 Restaurant Stuffed Crab Kemaman	50465	54309	2	78	1	K166e, Cukai, 24000	+60129587149
 SK Pusat	24644	48189	50	78	1	Jalan Air Putih, Cukai, 24000	+6098594985
 Walon Machinery	47661	51534	241	78	1	K541, Jalan Sulaimani, Cukai, 24000	+6098591061
@@ -924,7 +924,7 @@ Big Palate	55352	32250	76	74	1	Lot 3929 Kg Bukit Kuang 24000 Kemaman, Terengganu
 Coway Chukai	46677	60703	12	74	1	Coway Chukai, No. K2 & K3 Jalan Dato Omar, Chukai, Kemaman 24000, Terengganu, Kampung Gong Pauh, 24000 Chukai, Terengganu, Cukai	+60125808461
 Drazz Anglers Kemaman	55164	27487	299	74	1	K-10, Kedai Koperasi, Jalan Masjid, Teluk Kalong, 24000	+60129895551
 Hair Creative salon	47752	52029	224	74	1	Kcp43,Tingkat1, Jalan Lebai Saras, Cukai, 24000	+60122568875
-Kampung Batu 4 Binjai,Kemaman,Terengganu	12151	45086	64	74	0	Batu 4 Binjai Kemaman.terengganu, 24000	
+Kampung Batu 4 Binjai,Kemaman,Terengganu	12151	45086	64	0	0	Batu 4 Binjai Kemaman.terengganu, 24000	
 Kampung Geliga	58612	58912	135	74	0	2801-2, Jalan Todak, Cukai, 24000	
 Kampung Geliga	57656	61776	64	74	0	Cukai	
 Kg Besut, Chukai	47815	43971	64	74	0	Cukai	
@@ -1057,7 +1057,7 @@ Cakna Anak Yatim Kemaman, Malaysia	47252	61306	98	69	0	688 Jalan Da’Omar 24000
 E Wellness Physiotherapy	45567	59990	284	69	0	PT 11265 Tkt 1 Taman Chukai Utama, Jalan Kubang Kurus, Cukai, 24300	+6098589818
 Fyna herbs & beauty	53583	29590	6	69	0	FYNA HEALTH & BEAUTY 6359 Lorong Nibong Bukit Kuang, Teluk Kalong, 24000	+601170381440
 Garo Builder m Sdn Bhd	35379	42726	301	69	0	7560 Jalan Air Putih, Cukai, 24000	+601111153580
-Garo Builder m Sdn Bhd	37842	47698	301	69	0	7560 Jalan Air Putih, Cukai, 24000	+601111153580
+Garo Builder m Sdn Bhd	37842	47698	301	0	0	7560 Jalan Air Putih, Cukai, 24000	+601111153580
 IMITS N32 Air Putih	39708	47299	133	69	0	K-378-B, BANGUNAN MPK JALAN AIR PUTIH, BINJAI, 24000	+6098587857
 ITStreet Solution Sdn Bhd	46887	50828	45	69	0	Lot 104, Jalan Sulaiman, Cukai, 24000	+6098585382
 Ideal Jupiter Sdn Bhd	45056	53504	438	69	0	PT 8217, Lot 60202, Kawasan Perindustrian Telok Kalong, Cukai, 24000	+60199955558
@@ -1089,7 +1089,7 @@ Mie Exhaust And Car Services	10114	52223	150	68	0	No. 39 A, Km 6, Kampung Batu E
 N Ezee Collection	43150	55838	239	68	0	Lorong Haji Wan Ngah 2, Cukai, 24000	+60179227773
 PetroTech East sdn bhd	44799	42247	45	68	0	OY 59 & 60 Open Yard Phase 1 , Kemaman Supply Base KSB, Cukai, 24007	+60196387690
 RED TULIP Chukai Kemaman	47758	62593	25	68	0	Jln Kuantan - Kemaman, Cukai, 24000	+60139376893
-S'dulang	45385	51478	2	68	0	Jalan Dato 24000 Kemaman Terengganu, Cukai	+601120660046
+S'dulang	45385	51478	2	0	0	Jalan Dato 24000 Kemaman Terengganu, Cukai	+601120660046
 St Joseph's Church	45573	59989	679	68	0	Pt 11266 Tingkat 2, Jalan Kubang Kurus, Taman Chukai Utama Fasa 3, Terengganu, Cukai, 24000	+601129305598
 Tayaria	45402	56764	104	68	0	No. 2301, Ground Floor, Jalan Kubang Kurus, Taman Bersekutu, Terengganu, Cukai, 24000	+6098598688
 Teratak Homestay	47246	38643	1	68	0	No.1505,Jalan Pengkalan Sir, Cukai, 24000	+60142179746
@@ -1205,7 +1205,7 @@ Surau Kampung Tok Kapor	2081	54059	36	63	0	NO. 1334, KG TOK KAPOR, Jalan Air Put
 Tadika Bina Insaan	15160	51668	106	63	0	Jalan Seroja 2, Binjai, 24000	+60139464150
 Taman Alamanda	45994	58812	64	63	0	6167, Jalan Enggang 2, Cukai, 24000	
 Taman Kalong	54673	31606	77	63	0	Taman Kalong, Teluk Kalong, 24000	
-Tanamera SRI ATI	47633	51571	23	63	0	10 Jalan Sulaimani, Cukai, 24000	+60139525677
+Tanamera SRI ATI	47633	51571	23	0	0	10 Jalan Sulaimani, Cukai, 24000	+60139525677
 Taska Rania	42057	55655	106	63	0	No. 4916, Jalan Haji Wan Ngah, Taman Si Buyong, Terengganu, Cukai, 24000	+6098599889
 Tiram Travel	43434	56614	8	63	0	PT6492, Jalan Bukit Mentok, Cukai, 24000	+6098587858
 UDA Plaster Ceiling Kemaman	44390	59500	227	63	0	No. 1, Rumah Warisan, Jalan Mak Lagam, Cukai, 24000	+60192096353
@@ -1221,7 +1221,7 @@ Coway Kemaman	36716	58397	6	62	0	Jalan Kg Baharu, Jalan Kg Batu 4 Dalam, 24000 C
 Coway Kemaman	40283	48796	12	62	0	No 19966 & 19967 (1st Floor), Bangunan Notex, Batu 1, Jalan Air Putih, Cukai	+60179513385
 Coway Kemaman	48111	27181	6	62	0	Lorong Bistari 3/3, 24000 Kemaman, Terengganu, Teluk Kalong	+60196133594
 Detailing House	52047	28895	274	62	0	Lot 2387 Jalan Cempaka Bukit Kuang 24000 Kemaman Terengganu, Teluk Kalong	+60142314551
-GH Kitchen & Interior Renovation	45636	56682	187	62	0	PT 18548, Lot 50415 BWH, Jalan Kubang Kurus, Taman Bersekutu, Kg.Kubang Kurus, Cukai, 24000	+60137600188
+GH Kitchen & Interior Renovation	45636	56682	187	0	0	PT 18548, Lot 50415 BWH, Jalan Kubang Kurus, Taman Bersekutu, Kg.Kubang Kurus, Cukai, 24000	+60137600188
 Gerai Pisang Cheese	37216	55119	2	62	0	10814 Jalan sri jaya kampung Pengkalan Pandan Luar, Cukai, 24000	+60182258854
 Homestay Kemaman Terengganu - D'Sara Homestay	50198	59362	1	62	0	D'Sara Homestay , PT10437, Jalan Cempaka Kanan, 7, Taman Rakyat Bestari 2, Kampung Bukit Kuang, 24000 Chukai, Terengganu, Cukai	+601165625353
 Jazzy Snow Wash	40931	42785	274	62	0	Lot 17686, jalan rahmat, kampung jabor kubur, 24000 kemaman, terengganu, Cukai	+60197985458
@@ -1268,7 +1268,7 @@ Adie Auto Aircond Service	15030	52131	150	60	0	Persiaran Seroja, Binjai, 24000	+
 Bestcom Solution (M) Sdn Bhd	49476	60898	259	60	0	K-85, Jalan Jakar, Cukai, 24000	+601135139182
 Bumsnbums Kemaman	45021	59040	386	60	0	K-7760 GROUND FLOOR TAMAN BERSEKUTU, JALAN KUBANG KURUS, Cukai, 24000	+601121973308
 D'Benang Bonda	43548	52991	73	60	0	010204-3, Jalan Dato, Cukai, 24000	+60199715242
-Gtp Autocar Detailing	61638	38139	274	60	0	1 Lorong Chendor Perdana 3/6, Banggul, 24000	+60139904824
+Gtp Autocar Detailing	61638	38139	274	0	0	1 Lorong Chendor Perdana 3/6, Banggul, 24000	+60139904824
 Home Dobi Strawberry Chukai	40573	51481	100	60	0	1725a, Jalan Gong Pauh, Cukai, 24000	+60139946099
 I Change	50722	54409	49	60	0	K-127, Tingkat, 1, Jalan Abdul Rahman, Cukai, 24000	+60179839940
 IMC Garage	49015	61904	127	60	0	2993 Jalan Feri Lama, Cukai, 24000	+60179165358
@@ -1343,7 +1343,7 @@ SJK(C) Kuala Kemaman	60921	52664	56	58	0	SRJK(C) Kuala Kemaman Kampung Kuala Kem
 Soon Huat Auto	50909	57646	61	58	0	K-3452, Jalan Jakar, Kemaman, Cukai, 24000	+6098591309
 Surau Jalan Dato	43184	52535	145	0	0	Cukai, 24000	
 Warung TokLong Generation "WTG"	48884	32878	2	58	0	433 kampung pengkalan cicar bukit kuang, Teluk Kalong, 24000	+60195461216
-Warung su meh	921	58937	2	58	0	6391, t135  kampung bukit mentok, Cukai, 24000	+601121282881
+Warung su meh	921	58937	2	0	0	6391, t135  kampung bukit mentok, Cukai, 24000	+601121282881
 Yong Tau Foo Kemaman "melekat"	36232	40521	2	58	0	Jalan JPJ Mak Chili Kemaman\n\n, Cukai, 24000	+60194668028
 Zara Homestay Kemaman	43332	59275	70	58	0	No. 15294 Taman Pengkalan Pandan 2, Jalan Pengkalan, Cukai, 24000	+60196921729
 A&Abikeworks	49345	60975	134	57	0	31, Jalan Jakar, Cukai, 24000	+601131279846
@@ -1392,7 +1392,7 @@ Mohafina Kitchen	56001	26426	74	56	0	Jalan Masjid Kampung Bukit Kuang, Teluk Kal
 NUFA Homestay Kemaman	47718	27259	70	56	0	LOT 5603 TAMAN RAKYAT BESTARI 2, BUKIT KUANG, Teluk Kalong, 24000	+60199437725
 Naz Galaxy Group Sdn Bhd	59704	29795	150	56	0	6 Lorong Ketapang 2A, Teluk Kalong, 24000	+6098584301
 Pasar mlm chukai	46068	50473	196	0	0	Cukai	
-Perniagaan SRI Tempurong	45323	55385	135	56	0	4155-3 Kampung Tempurung, 24000 Kemaman Terengganu, Cukai	+601119914323
+Perniagaan SRI Tempurong	45323	55385	135	0	0	4155-3 Kampung Tempurung, 24000 Kemaman Terengganu, Cukai	+601119914323
 Rainc Car Spa	47007	47402	404	56	0	1121b, Jalan Kampung Tuan, Cukai, 24000	+60199193434
 Sriserojatomyam - binjai	14154	52748	2	56	0	47 jalan air putih kg batu 4 binjai	+60148205760
 Tradesman Master	50727	52617	222	56	0	Lot B4, Bangunan Arked Mara, Jalan Sulaimani, Cukai, 24000	+60108445056
@@ -1421,13 +1421,13 @@ kedai keropok cap perahu payang	57235	62314	147	55	0	Lot 2939, Cukai, 24000	+609
 Adi Design Solution	46671	46935	320	54	0	1127-C&D hadapan masjid sultan ahmad, Jalan Penghiburan, Cukai, 24000	+60199728323
 Aienz Hair Saloon Muslimah	48850	44591	224	54	0	Lorong Kampung Besut 12, Cukai, 24000	+60136401000
 Coway Chukai Agent By Syasya	33467	53134	359	0	0	PT 8804, Jalan Siantan 1, Bandar Baru Bukit Mentok, 24000 Chukai, Terengganu, Cukai	+601139116721
-Ekopark - Terengganu	59699	29829	375	54	0	Lot 4725, Jalan Eshah off Jalan Teluk Kalong, Kampungn Teluk Kalong, 24000	+60106333555
+Ekopark - Terengganu	59699	29829	375	0	0	Lot 4725, Jalan Eshah off Jalan Teluk Kalong, Kampungn Teluk Kalong, 24000	+60106333555
 Goal Corner Cafe 14	29604	47234	28	54	0	Jalan air putih,Kampung Pulau Tempurung, Cukai, 24000	+60129016147
 Haleesya Homestay Bukit Kuang Kemaman Terengganu	61456	33540	1	54	0	PT 60077 Lorong Pinang 8, Perumahan 1097, Taman Bukit Kuang Indah, 24000 Kemaman,Terengganu, Teluk Kalong	+60139802863
 Homestay Mak Arah, Chukai, Kemaman	38104	58095	1	54	0	12184 Jln Bukit Mentok, Kg. Pengkalan Pandan, Cukai, 24000	
 Hotoh Outlet Kemaman	47929	51653	6	54	0	M-529, TINGKAT BAWAH JALAN SULAIMANI, KEMAMAN, Cukai, 24000	+60196046644
-Indah Net Sale & Service	47223	51762	53	54	0	GA4 Tingkat Bawah Casa Llimbong, Cukai, 24000	+60199644511
-Indah Net Sale & Service	50875	52877	53	54	0	GA4 Tingkat Bawah Casa Llimbong, Cukai, 24000	+60199644511
+Indah Net Sale & Service	47223	51762	53	0	0	GA4 Tingkat Bawah Casa Llimbong, Cukai, 24000	+60199644511
+Indah Net Sale & Service	50875	52877	53	0	0	GA4 Tingkat Bawah Casa Llimbong, Cukai, 24000	+60199644511
 Leong Seafood Restaurant	50187	55097	2	54	0	Jalan Abdul Rahman, Cukai, 24000	+60129017776
 MDD ASIA Agency	46683	55108	270	54	0	1361-A, Lorong 4, Jalan Injin Gergaji, Cukai, 24000	+60129559579
 Myra Homestay	35692	46514	70	54	0	Jalan Mak Chili Bayu 1, Cukai, 24000	+60199150743
@@ -1435,7 +1435,7 @@ Pajak Gadai Yen Lee	50773	55203	361	54	0	K-314, Tingkat Bawah, Jalan Che Teng, C
 Pakar Pengurusan Insurans Kenderaan & Insurans Nyawa	48076	51837	355	54	0	Lot 11455-1, Depan JPJ,Lorong Petaling 2,Kg.Mak Chili, Cukai, 24000	+60199353565
 Pusat e-waste Kemaman	2292	56578	715	54	0	G-18, Binjai Souq, Kemaman	+60129217562
 RR Homestay	44953	39013	70	54	0	Kawasan Perumahan Lot, PT10551, 144, Jalan Delima 9, Cukai, 24000	+60199868190
-Rafflesia Footwear	43787	43426	135	54	0	5 Jalan Lebai Saras, Cukai, 24000	+60189773435
+Rafflesia Footwear	43787	43426	135	0	0	5 Jalan Lebai Saras, Cukai, 24000	+60189773435
 Refurbished Furniture Kemaman	45158	57980	6	54	0	LOT 52608 TAPAK MEDAN SELERA KOPERASI MASJID GELIGA\n, Cukai	+601114227281
 SUKAhijau Enterprise	28404	42368	68	54	0	Jalan Medang, Kampung Mak Chili, Cukai, 24000	+60128755079
 Sup Kambing kemaman	35270	41910	409	54	0	Sup Kambing Kemaman, 4546 Lorong Saga 1, Kg Mak Chili Paya, Cukai, 24000	+60199151029
@@ -1448,7 +1448,7 @@ C Jannah Kids Enrichment Kingdom	44515	44117	287	53	0	PT 20278, Jalan Limau Nipi
 Coway Chukai	49026	41463	12	53	0	A-G-01/02/03 & A-01-01/02/03 Coast Kemaman, Kampung Besut, 24000 Chukai, Terengganu, Cukai	+60133176035
 Coway Kemaman	43969	44591	12	53	0	No 19967 (Ground Floor) & No 19966 & 19967 (1st Floor), Bangunan Notex, Batu 1, Jalan Air Putih, Cukai, 24000	+60176339921
 Darson Kemaman	47115	51250	360	53	0	No. 1, Ground Floor, Bangunan MPK, Jalan Sulaimani, Cukai, 24000	+6098587110
-Ekopark - Terengganu	60688	34943	375	53	0	Lot 4725, Jalan Eshah off Jalan Teluk Kalong, Kampungn Teluk Kalong, 24000	+60106333555
+Ekopark - Terengganu	60688	34943	375	0	0	Lot 4725, Jalan Eshah off Jalan Teluk Kalong, Kampungn Teluk Kalong, 24000	+60106333555
 Flash Format Enterprise	45619	39332	380	53	0	144, Jalan Delima 8, Cukai, 24000	+60145061706
 Gdex	44913	59152	461	53	0	K9714 Ground Floor, Jalan Kubang Kurus, Cukai, 24000	+6098583091
 Goreng Pisang Pok Saling	44504	40729	32	53	0	24000, 47, perumahan lot 144, Cukai	+60129891110

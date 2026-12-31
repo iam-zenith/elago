@@ -3,7 +3,7 @@ Caltex Malaysia	5086	48506	41	99	0	KM 210, Lebuhraya Simpang Empat Ayer Keroh, G
 Dunkin' Donuts	2298	46268	10	99	0	Malacca Butterfly & Reptile Sanctuary , 75450 Ayer Keroh, Malacca, Gadek	+6065562968
 KFC	3122	45965	32	99	0	KFC JEJANTAS AYER KEROH, Gadek, 78000	+60136037953
 Masjid As Syahidin Kg Pulau Sebang	14165	8980	36	99	1	Masjid Pulau Sebang, Jalan Pulau Sebang/kemuning, 78000	+60143223862
-Zol sate	9022	2494	16	99	1	27 Jalan IKS Ps 2, Pulau Sebang, 78000	+60122652766
+Zol sate	9022	2494	16	99	0	27 Jalan IKS Ps 2, Pulau Sebang, 78000	+60122652766
 Petronas	5341	48932	41	98	0	596 Lebuhraya Utara - Selatan, Gadek, 78000	+601300888181
 Tadika Nur Aulad	5757	57809	106	98	1	KM174, 26, Jln Kasa Height, Kelemak, 78000	+60176690767
 AFamosa Villa	3043	23140	1	97	0	Unit 953, A Famosa Resort, Pegoh, 73000	+60173669951
@@ -23,7 +23,7 @@ Ah Jun Kopitiam	8180	64617	147	96	1	Jalan SS 1, Kelemak, 78000	+60166230182
 Alan Grill Steak House	25036	31029	2	96	1	19 1/4 PADANG SEBANG ALOR GAJAH, 78000	+60183685963
 Caltex Malaysia	2070	46267	124	96	0	KM 210 (Northbound), Lebuhraya Simpang Empat-Ayer Keroh, Gadek, 78000	+6065562816
 Klinik Kesihatan Padang Sebang	24143	25467	34	96	1	Klinik Kesihatan Padang Sebang, Padang Serbang, 78000	+6065547932
-Pejabat Pendidikan Daerah Alor Gajah	18409	38556	133	96	1	d/a Jalan Utama Pengkalan Indah, 78000 Alor Gajah, Melaka, Kelemak	+6065491222
+Pejabat Pendidikan Daerah Alor Gajah	18409	38556	133	0	0	d/a Jalan Utama Pengkalan Indah, 78000 Alor Gajah, Melaka, Kelemak	+6065491222
 Restoran Al Mashur	8174	65190	2	96	1	1 Jalan Pengkalan Indah 2/3, Melaka Pindah, 78000	
 Ibu Pejabat Polis Daerah Alor Gajah	10939	64115	48	95	1	Jalan Melaka Pindah, 78000	+6065562222
 Klinik kesihatan Hutan Percha	62657	13017	34	95	1	Kemuning, 78000	+6065548224
@@ -162,14 +162,14 @@ Klinik 1 Malaysia Kg Gadek	15428	45860	34	77	0	No 29, Taman Pisang Mas, Alor Gaj
 Nabila Chalet	19245	38706	180	77	1	Lot 4100 Batu 18 1, 2, Gadek, 78000	+60173201986
 Nasi Ayam Kampung Baru (Jelatang)	2884	53189	117	77	0	Jalan Alor Gajah – Tampin, 75260	
 Petron	56757	61640	122	77	0	Jalan Machap, Machap Baru, 75260	
-Realme	6246	60387	53	77	1	3148 JALAN BESAR, PULAU SEBANG 78000 ALOR GAJAH MELAKA, Kelemak	+6062880208
+Realme	6246	60387	53	0	0	3148 JALAN BESAR, PULAU SEBANG 78000 ALOR GAJAH MELAKA, Kelemak	+6062880208
 SK Ganun Alor Gajah	16867	36993	40	77	0	Alor Gajah, 78000	
 Sports 99 Arena	7003	2738	670	77	0	1641 Jalan Iks PS 6, Alor Gajah, 78000	
 Surau Nur Hidayah,Tmn Samarinda	8396	61329	36	77	1	Jalan Samarinda 9, Taman Samarinda, Sri Pengkalan, Kelemak, 78000	
 Surau R&R Air Keroh	4948	48064	36	77	0	Tanjung Emas, Gadek	
 Taman Kemuning, Alor Gajah Melaka	44965	3978	64	77	0	Kemuning	
 The Moments Villa - Lot 928	1939	21097	0	77	0	928 A Famosa Golf Resort, Alor Gajah, 78000	
-jiksoo_tampin_posmelaka	6627	2991	6	77	0	Mydin Mall MITC, No. 12, Hang Tuah Jaya, Melaka, 75450 Ayer Keroh	+601164838178
+jiksoo_tampin_posmelaka	6627	2991	6	0	0	Mydin Mall MITC, No. 12, Hang Tuah Jaya, Melaka, 75450 Ayer Keroh	+601164838178
 远香中西菜馆	2412	61413	44	77	0	Main Road Alor Gajag, Melaka, 78000	
 Heavy Duty Coatings - Product	10478	2619	560	76	1	Lot 2880, Jalan Batu Belang, Bandar Tampin, 73000	+60196629633
 Madrasatul Nadia	5837	686	36	76	0	Jalan Baiduri 1, Pulau Sebang, 78000	
@@ -214,7 +214,7 @@ Klinik Desa Gadek	23449	38765	34	71	1	Jalan Dalong Kampung Binjai, Gadek, 78000
 Madrasah Al-Ehsan Kampung Ganun	16077	42257	40	71	0	61, Gadek, 78000	
 Tsum Tsum Homestay Melaka	7440	61711	1	71	0	Jalan Ss 20 Taman Sri Sutera 2262, Kelemak, 78000	
 Unit Kecemasan Hospital Alor Gajah	1507	50029	275	71	1	Kelemak	
-Women Stage Beauty House	13511	10128	224	71	0	Jalan Besar, Kampung Pulau Sebang, 78000	+60175986898
+Women Stage Beauty House	13511	10128	224	0	0	Jalan Besar, Kampung Pulau Sebang, 78000	+60175986898
 A Famosa Full House Villa 880	727	21701	1	70	1	880, Jalan Hang Nadim 4 Kawasan Perumahan A Famosa Fasa 9 78000 Alor gajah Melaka Malaysia, Alor Gajah, 78000, Melaka, Pegoh	
 Agrofarm Sahabat Gadek Ayam kg Saga	33883	45149	101	70	0	KM 30, Jalan Gadek Dalam 1, Alor Gajah, 78000	+60166405687
 BaBa Awoxx Garage	7373	3262	87	70	1	Ps 1956 Jalan Iks 6 Kawasan Perindustrian, Pulau Sebang, 78000	+60133687399
@@ -265,7 +265,7 @@ Taman Lesung Batu Emas	19040	57921	64	0	0	no.40, 48, Jalan BKD 27, Melaka Pindah
 Traf Trd Event	14643	10368	72	0	0	2863 Jalan SJ 3/6B, Rantau, 70450	+60196857002
 Yong8899 Enterprise	7862	64655	156	62	0	KM2733,Jalan SS1,Taman Sri Sutera, Kelemak, 78000	+60193030966
 Atj console	8663	64206	277	61	0	Km 4600, Jln Samarinda 2, Taman Samarinda, Melaka Pindah, 78000	+60142685508
-Burger Bakar Elly Kitchen	26561	49019	74	61	0	Taman Sri Naning, Taboh Naning, 78000	+601119537633
+Burger Bakar Elly Kitchen	26561	49019	74	0	0	Taman Sri Naning, Taboh Naning, 78000	+601119537633
 Center RF3World Alor Gajah	11577	63949	72	61	0	Jalan Lesung Batu Jaya 1, Melaka Pindah, 78000	+60123840860
 Excellent Wisdom Sdn Bhd	9466	65179	2	61	0	Mp 826, Jalan Melaka Perdana 3, Melaka Pindah, 78000	+6065566852
 KOPI CINTA	20878	33854	10	61	0	JC 860 JALAN RM4 TAMAN RIM MUTIARA, Gadek, 77000	+60123742473
@@ -273,9 +273,9 @@ Kembara Kafe	4807	48399	28	61	0	Kawasan Rehat & Rawat (RnR) Ayer Keroh KM 209 Ar
 Pusat Aktiviti Warga Emas	22078	59892	98	61	0	Kompleks Penyayang, Melaka Pindah, 78000	+6065563097
 Restoran Aidamanshafis Catering	8584	63893	291	61	0	No .2744,JALAN SRI SUTERA, Jalan Pengkalan, Kelemak, 78000	+60183100871
 Selasih Homestay	1973	22016	1	61	0	LOT 914, PERUMAHAN A FAMOSA, JALAN KEMUS, ALOR GAJAH MELAKA, Pegoh, 78000	+60104506290
-Sri Casa Guesthouse, Melaka	7970	57830	1	61	0	281 JALAN KASA HEIGHT 6, TAMAN KASA HEIGHT, Kelemak, 78000	+601155076929
+Sri Casa Guesthouse, Melaka	7970	57830	1	0	0	281 JALAN KASA HEIGHT 6, TAMAN KASA HEIGHT, Kelemak, 78000	+601155076929
 Aafiyah Guesthouse Melaka	3760	58945	1	60	0	KM 389-1 Jalan Kasa Heights 35, Taman Kasa Heights, Kelemak, 78000	+601110097079
-Aafiyah Guesthouse Melaka	8795	64190	1	60	0	KM 389-1 Jalan Kasa Heights 35, Taman Kasa Heights, Kelemak, 78000	+601110097079
+Aafiyah Guesthouse Melaka	8795	64190	1	0	0	KM 389-1 Jalan Kasa Heights 35, Taman Kasa Heights, Kelemak, 78000	+601110097079
 Coway Alor Gajah	5119	12800	359	60	0	MYDIN PULAU SEBANG TAMPIN, Lot PT20 & PT2053, Bandar Pulau Sebang, Seksyen 11, Mukim Pulau Sebang, 73000 Alor Gajah, Melaka., Pegoh	+60177288127
 Dapur Cintarasa	5045	48002	147	60	0	KEDAI NO 2, R&R AYER KEROH, Gadek, 78000	+60198565965
 Grande Maison Homestay afamosa near Tampin/ Alor Gajah	2565	13806	1	60	0	2 Jalan Prima 1, Pulau Sebang, 78000	+601119894562
