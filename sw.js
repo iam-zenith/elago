@@ -4,7 +4,7 @@
    search or directions answers.
 
    When you upload a new version, raise the number below by one. */
-const VERSION = "elago-v161";
+const VERSION = "elago-v162";
 const PLACES = "places-4";                // the extra places: raise the number when the files in places/ change
 const VOICE_ENGINE = "voice-engine-1";   // Elara's voice: see the fetch handler below
 
@@ -115,7 +115,7 @@ self.addEventListener("fetch", (event) => {
 
   // Everything else (search, directions, traffic) goes straight to the network
   if (!isOwnFile) return;
-  if (url.pathname.endsWith("/privacy.html")) return;       // a page of its own, always the newest one
+  if (/\/(privacy|terms)\.html$/.test(url.pathname)) return;   // pages of their own, always the newest ones
 
   // The extra places. Inside the Android app they're on the phone already: no second copy of them.
   // On the website each piece is kept once fetched, so it's quick the next time and works offline.
