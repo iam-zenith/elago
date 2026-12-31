@@ -135,6 +135,14 @@ window.ELAGO_CONFIG = {
   // They are sent the same thing: the road ahead of you. Use [] for none.
   overpassBackups: ["https://overpass.kumi.systems/api/interpreter"],
 
+  // Accounts (Supabase): sign in, and the same Home, saved places and settings on every device.
+  // Empty = no accounts at all, and nothing about them is shown. The steps are in ElaGo-Account.
+  // accountKey is the PUBLISHABLE key (sb_publishable_…). It is safe in public; never put a secret key here.
+  accountUrl: "",
+  accountKey: "",
+  accountGoogle: true,    // Sign in with Google (websites only: Google doesn't allow it inside apps)
+  accountEmail: true,     // sign in with a code sent by email (needs the email sender to be set up)
+
   // Where the map opens before your location is known
   // (after the first fix, ElaGo! remembers your last position on this device)
   startCenter: [10, 30],   // [longitude, latitude]

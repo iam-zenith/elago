@@ -166,7 +166,7 @@
       <input type="file" id="photoInput" accept="image/*" hidden>
       <div class="profile-id">
         <input id="profileName" class="profile-name" maxlength="30" placeholder="Add your name" aria-label="Your name" autocomplete="off" spellcheck="false">
-        <small>On this device only · no account</small>
+        <small id="profileWhere">On this device only · no account</small>
         <button type="button" class="link-btn" id="photoRemove" hidden>Remove photo</button>
       </div>
     </div>
@@ -176,6 +176,7 @@
       <div><strong id="statDist">0</strong><small id="statDistUnit">km travelled</small></div>
     </div>
     <div class="menu-list">
+      <button type="button" class="menu-row" id="menuAccount" hidden><svg aria-hidden="true"><use href="#i-user"/></svg><span></span><small></small><svg class="menu-chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
       <button type="button" class="menu-row" id="menuSettings"><svg aria-hidden="true"><use href="#i-settings"/></svg><span>Settings</span><svg class="menu-chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
       <button type="button" class="menu-row" id="menuLanguage"><svg aria-hidden="true"><use href="#i-globe"/></svg><span>Language</span><small id="menuLangValue" data-no-translate></small></button>
       <button type="button" class="menu-row" id="menuVoice"><svg aria-hidden="true"><use href="#i-sound"/></svg><span>Voice</span><small id="menuVoiceValue"></small></button>
@@ -187,7 +188,17 @@
       <input type="file" id="restoreInput" accept=".json,application/json" hidden>
       <button type="button" class="menu-row" id="menuCredits"><svg aria-hidden="true"><use href="#i-info"/></svg><span>Map credits</span></button>
     </div>
-    <p class="panel-note">No accounts, ads or tracking.</p>
+    <p class="panel-note" data-acct-text="No ads or tracking.">No accounts, ads or tracking.</p>
+  </section>
+
+  <!-- ACCOUNT: filled in by account.js; hidden until the account service is set in config.js -->
+  <section class="glass panel" id="accountPanel" role="dialog" aria-labelledby="accountTitle" hidden>
+    <div class="panel-head">
+      <button type="button" class="round panel-back" id="accountBack" aria-label="Back to profile"><svg aria-hidden="true"><use href="#i-back"/></svg></button>
+      <h2 id="accountTitle"></h2>
+      <button type="button" class="round panel-close" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div id="accountBody" data-no-translate></div>
   </section>
 
   <!-- SETTINGS -->
@@ -253,7 +264,7 @@
     <button type="button" class="row-btn row-icon row-danger" id="homeRemoveBtn" hidden><svg aria-hidden="true"><use href="#i-close"/></svg>Remove Home</button>
     <h3 class="panel-sub">Privacy</h3>
     <button type="button" class="row-btn" id="clearRecentBtn">Clear recent places</button>
-    <p class="panel-note">Home, saved and recent places, trips and your traffic stay on this device. ElaGo! has no accounts, ads or tracking.</p>
+    <p class="panel-note" data-acct-text="Home, saved and recent places, trips and your traffic stay on this device unless you sign in. ElaGo! has no ads or tracking.">Home, saved and recent places, trips and your traffic stay on this device. ElaGo! has no accounts, ads or tracking.</p>
     <h3 class="panel-sub">About</h3>
     <button type="button" class="row-btn" id="aboutCreditsBtn">Map credits</button>
   </section>
@@ -290,7 +301,7 @@
       Space view: the Sun, Moon and stars are calculated on your device from the current time; the International Space Station's position from <a href="https://wheretheiss.at" target="_blank" rel="noopener">Where the ISS at?</a>; asteroids passing near the Earth from NASA's <a href="https://api.nasa.gov" target="_blank" rel="noopener">NeoWs</a> (JPL). Neither is sent your location.
       GPS satellites overhead: worked out on your device from orbit data by <a href="https://tle.ivanstanojevic.me" target="_blank" rel="noopener">TLE API</a> (from CelesTrak). It is not sent your location.
       <span id="tomtomCredit" hidden>Live traffic © <a href="https://www.tomtom.com" target="_blank" rel="noopener">TomTom</a>.</span></p>
-      <p class="privacy-line">Your saved and recent places stay on this device. No accounts, ads or tracking.</p>
+      <p class="privacy-line" data-acct-text="Home, saved and recent places, trips and your traffic stay on this device unless you sign in. ElaGo! has no ads or tracking.">Your saved and recent places stay on this device. No accounts, ads or tracking.</p>
     </div>
   </section>
 
@@ -648,6 +659,7 @@
   <script src="countries-list.js" defer></script>
   <script src="nav-camera.js" defer></script>
   <script src="nav-state.js" defer></script>
+  <script src="account.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>

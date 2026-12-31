@@ -31,6 +31,7 @@
     },
     set(key, value) {
       try { localStorage.setItem("elago." + key, JSON.stringify(value)); } catch (e) { /* storage full or off */ }
+      if (store.changed) store.changed(key);          // the account, when signed in (account.js)
     }
   };
 
@@ -3271,7 +3272,7 @@
     $("profileBtn").setAttribute("aria-label", name ? tr("Profile and settings: {name}", { name }) : tr("Profile and settings"));
   }
   /* ---------- Profile photo: shrunk to a small square and kept on this device ---------- */
-  async function setProfilePhoto(file) {
+  async function setProfilePhoto(file, silent) {
     if (!file || !/^image\//.test(file.type || "image/")) return;
     const url = URL.createObjectURL(file);
     try {
@@ -3284,16 +3285,16 @@
       store.set("profilePhoto", c.toDataURL("image/jpeg", 0.85));
       if (store.get("profilePhoto", null) == null) throw new Error("storage");
       renderAvatars();
-      toast(tr("Photo updated"));
+      if (!silent) toast(tr("Photo updated"));
     } catch (e) {
-      toast(tr("Couldn't use that picture. Try a JPG or PNG photo."));
+      if (!silent) toast(tr("Couldn't use that picture. Try a JPG or PNG photo."));
     } finally {
       URL.revokeObjectURL(url);
     }
   }
 
   /* ---------- Back up and restore: one file you keep, for moving to another phone ---------- */
-  const BACKUP_SKIP = ["spaceNeo", "gpsTle", "simSettings", "simCar", "simHud"];   // downloaded data ElaGo! fetches again, and the old Drive Sim
+  const BACKUP_SKIP = ["acct", "acctBase", "acctLast", "acctFlow", "spaceNeo", "gpsTle", "simSettings", "simCar", "simHud"];   // the sign-in (never in a file), downloaded data ElaGo! fetches again, and the old Drive Sim
   function backupKeys() {
     const keys = [];
     for (let i = 0; i < localStorage.length; i++) {
@@ -3354,7 +3355,7 @@
 
   // Only one panel open at a time; tapping the map closes it
   let openPanelId = null;
-  const PANEL_BUTTONS = { layersPanel: "layersBtn", settingsPanel: "profileBtn", profileMenu: "profileBtn", creditsPanel: "profileBtn" };
+  const PANEL_BUTTONS = { layersPanel: "layersBtn", settingsPanel: "profileBtn", profileMenu: "profileBtn", creditsPanel: "profileBtn", accountPanel: "profileBtn" };
   function togglePanel(id) {
     if (openPanelId === id) { closePanels(); return; }
     closePanels();
@@ -3385,6 +3386,7 @@
   function wirePanels() {
     $("layersBtn").addEventListener("click", () => togglePanel("layersPanel"));
     $("profileBtn").addEventListener("click", () => togglePanel(openPanelId && PANEL_BUTTONS[openPanelId] === "profileBtn" ? openPanelId : "profileMenu"));
+    ["menuAccount", "accountBack"].forEach((id, i) => $(id).addEventListener("click", () => togglePanel(i ? "profileMenu" : "accountPanel")));
     $("settingsBack").addEventListener("click", () => togglePanel("profileMenu"));
     $("menuSettings").addEventListener("click", () => togglePanel("settingsPanel"));
     $("menuLanguage").addEventListener("click", () => openSettingsAt("langSection"));
@@ -8696,6 +8698,18 @@
   setTimeout(ownWarmUp, 2500);
 
   // For testing in the browser console only
+  // Sign-in and the same places on every device: only when config.js has the account service (account.js)
+  if (window.ElagoAccount) ElagoAccount.create({ cfg: CFG, store, tr, toast, app: {
+    native: !!(window.ElagoAndroid || window.ElagoIOS),
+    busy: () => nav.on || route.open,
+    setPhoto: (blob) => setProfilePhoto(blob, true),
+    refresh(keys) {
+      if (keys.includes("home")) renderHome();
+      if (place) updateSaveButton();
+      renderAvatars();
+      if (openPanelId === "profileMenu") renderProfile();
+    }
+  } });
   window.ElaGo = { get map() { return map; }, loc, route, nav, ask, own, alerts: al, av3 };
   // The phone apps show navigation on the car's screen (Android Auto, Apple CarPlay) with these same functions,
   // so there is only one navigation engine. Used by nav-state.js and car/car-link.js.
