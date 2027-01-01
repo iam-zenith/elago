@@ -5628,7 +5628,7 @@
     return sideHere.left;
   }
 
-  const ARRIVE_BOX = "0 0 300 373";      // the arrival pin (t-arrive in index.html): the same pink pin as on the map
+  const ARRIVE_BOX = "0 0 300 373";      // the arrival pin (t-arrive in index.html): the map pin's shape, in the banner's own colour
   function arrowFor(st) {
     const m = st.maneuver || {};
     const mod = m.modifier || "straight";
