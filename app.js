@@ -3098,10 +3098,8 @@
     window.ElagoStyle.applyTheme(map, theme);
     ["route-line", "route-dots"].forEach((id) => { if (map.getLayer(id)) map.setPaintProperty(id, "line-color", ElagoTheme[theme].route.line); });
     if (map.getLayer("route-case")) map.setPaintProperty("route-case", "line-color", ElagoTheme[theme].route.casing);
-    ["route-trail", "route-trail-tip"].forEach((id) => {
-      if (map.getLayer(id + "-case")) map.setPaintProperty(id + "-case", "line-color", trailLook().casing);
-      if (map.getLayer(id + "-line")) map.setPaintProperty(id + "-line", "line-color", trailLook().line);
-    });
+    if (map.getLayer("route-trail-case")) map.setPaintProperty("route-trail-case", "line-color", trailLook().casing);
+    if (map.getLayer("route-trail-line")) map.setPaintProperty("route-trail-line", "line-color", trailLook().line);
     drawTrailTip(true);
     if (map.getLayer("results-pins")) {
       map.setPaintProperty("results-pins", "text-halo-color", ElagoTheme[theme].map.halo);
@@ -4181,12 +4179,14 @@
     return { type: "FeatureCollection", features };
   }
   /* The way you've come while navigating: a grey line, as thick as the blue one, that ends under the arrow.
-     base = finished pieces (an older route, or off the road); from..along = the piece of the route driven now.
+     Only on the route: nothing is drawn where you are off it.
+     base = finished pieces, each its own line (an older route, or before leaving the road);
+     from..along = the piece of the route driven now.
      The whole line is redrawn with the blue one; two short pieces in between are already
      in place ahead of the arrow and only change colour under it, which never waits for a busy map. */
   const TRAIL = { light: { line: "#A3ADBA", casing: "#6E7A8A" }, dark: { line: "#7D8A9B", casing: "#4A586B" } };
   const trailLook = () => TRAIL[theme] || TRAIL.light;
-  const trail = { base: [], from: null, along: 0, tipT: 0, tipOn: false, segs: [null, null], cur: 0 };
+  const trail = { base: [], from: null, along: 0, tipT: 0, segs: [null, null], cur: 0 };
   function resetTrail() { trail.base = []; trail.from = null; trail.along = 0; trail.segs = [null, null]; }
   function routePiece(a, b) {
     const cum = nav.cum, out = [pointAt(a)];
@@ -4198,27 +4198,24 @@
   }
   // Leaving this route (a new one, or off the road): keep what was driven of it
   function keepTrail() {
-    if (trail.from != null) trail.base = trail.base.concat(routePiece(trail.from, trail.along));
+    if (trail.from != null && trail.along - trail.from > 1) trail.base.push(routePiece(trail.from, trail.along));
     trail.from = null;
   }
   function stepTrail() {
-    if (nav.alongMode) {
-      if (trail.from == null) trail.from = trail.base.length ? nav.dispAlong : 0;
-      trail.from = Math.min(trail.from, nav.dispAlong);
-      trail.along = nav.dispAlong;
-      return;
-    }
-    keepTrail();
-    if (!trail.base.length && nav.start) trail.base.push(nav.start);
-    const last = trail.base[trail.base.length - 1];
-    if (!last || distanceM(last, nav.disp) > 4) trail.base.push(nav.disp.slice());
+    if (!nav.alongMode) { keepTrail(); return; }
+    // Setting off: from the white circle. Joining the route further on: from where you joined it
+    if (trail.from == null) trail.from = !trail.base.length && nav.dispAlong < 40 ? 0 : nav.dispAlong;
+    trail.from = Math.min(trail.from, nav.dispAlong);
+    trail.along = nav.dispAlong;
   }
   const trailLine = (c) => ({ type: "FeatureCollection", features: nav.on && c.length > 1
     ? [{ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: c } }] : [] });
   function drawTrail() {
     const src = map && map.getSource("route-trail");
     if (!src) return;
-    src.setData(trailLine(trail.from != null ? trail.base.concat(routePiece(trail.from, trail.along)) : trail.base));
+    const lines = trail.from != null ? trail.base.concat([routePiece(trail.from, trail.along)]) : trail.base;
+    src.setData({ type: "FeatureCollection", features: nav.on && lines.length
+      ? [{ type: "Feature", properties: {}, geometry: { type: "MultiLineString", coordinates: lines } }] : [] });
     drawTrailTip(true);
   }
   const SEG_M = 600, SEG_LEAD = 250;     // a piece is this long; the next one is put in place this far ahead
@@ -4228,11 +4225,8 @@
     map.getSource("route-trail-" + n).setData(trailLine(s.b > s.a ? routePiece(s.a, s.b) : []));
   }
   function drawTrailTip(force) {
-    if (!map || !map.getSource("route-trail-tip")) return;
-    const along = nav.on && trail.from != null, off = nav.on && !along && !!nav.disp;
-    // Off the road: a short line from the last point to the arrow
-    if (off || trail.tipOn) map.getSource("route-trail-tip").setData(trailLine(off ? trail.base.slice(-3).concat([nav.disp.slice()]) : []));
-    trail.tipOn = off;
+    if (!map || !map.getSource("route-trail-0")) return;
+    const along = nav.on && trail.from != null;
     if (along) {
       const at = trail.along, s = trail.segs[trail.cur], o = 1 - trail.cur, next = trail.segs[o];
       if (!s || s.v !== nav.version || at < s.a || at > s.b) placeSeg(trail.cur, Math.max(trail.from, at - 30));
@@ -4348,7 +4342,7 @@
       paint: { "line-color": ["match", ["get", "cls"], 1, TRAFFIC.busyRoute, 2, TRAFFIC.slow, TRAFFIC.jam],
                "line-width": W(4.2, 7.3, 13.5) } }, before);
     // The way you've come, on top of the blue line so no blue shows behind the arrow
-    const grey = trailLook(), trailSrc = ["route-trail", "route-trail-tip", "route-trail-0", "route-trail-1"];
+    const grey = trailLook(), trailSrc = ["route-trail", "route-trail-0", "route-trail-1"];
     trail.segs = [null, null];         // a fresh map: put the pieces in place again
     trailSrc.forEach((id) => { if (!map.getSource(id)) map.addSource(id, { type: "geojson", maxzoom: LINE_ZOOM, data: emptyFC(), lineMetrics: /\d$/.test(id) }); });
     trailSrc.forEach((id) => map.addLayer({ id: id + "-case", type: "line", source: id,
