@@ -73,7 +73,7 @@
     const KINDS = [["theme", "Theme Colours"], ["route", "Route Line Colours"], ["map", "Map Styles"]];
     function swatch(kind, l) {
       const m = isDark() ? "dark" : "light", c = L.mix(l ? { [kind]: l.id } : {}, m).c, s = el("span", { className: "look-dot" });
-      s.style.background = kind === "theme" ? "linear-gradient(135deg," + c.ui["nav-banner"] + " 50%," + (c.ui.accent || "#7E2EEE") + " 50%)"
+      s.style.background = kind === "theme" ? "linear-gradient(135deg," + c.ui["turn-card"] + " 50%," + (c.ui.accent || "#7E2EEE") + " 50%)"
         : kind === "route" ? "linear-gradient(90deg," + c.route.casing + " 0 22%," + c.route.line + " 22% 78%," + c.route.casing + " 78%)"
         : "linear-gradient(135deg," + c.map.land + " 0 45%," + c.map.park + " 45% 68%," + c.map.water + " 68%)";
       return s;

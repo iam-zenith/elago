@@ -6278,7 +6278,7 @@
       toast(tr("Directions stay on top while you use other programs. Keep this tab open."), 4500);
     },
     close() { const w = mini.win; mini.win = null; if (w) w.close(); renderMini(); },
-    // The same words and arrow as the green banner
+    // The same words and arrow as the turn card
     update() {
       if (!mini.win) return;
       const q = (s) => mini.win.document.querySelector(s), put = (s, t) => { const el = q(s); if (el && el.textContent !== t) el.textContent = t; };

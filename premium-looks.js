@@ -12,7 +12,7 @@
   "use strict";
   const T = window.ElagoTheme;
   const ALLOWED = {
-    ui: ["nav-banner", "nav-then", "accent", "accent-text", "accent-press"],
+    ui: ["nav-banner", "turn-card", "turn-line", "nav-then", "accent", "accent-text", "accent-press"],
     route: ["line", "casing"],
     map: ["land", "landLow", "residential", "commercial", "industrial", "hospital", "school", "cemetery", "park", "parkEdge", "wood", "grass",
       "farmland", "sand", "wetland", "water", "waterDeep", "shore", "waterLine", "building", "buildEdge", "building3d", "bLow", "bMid", "bTall",
@@ -33,9 +33,10 @@
   const apart = (a, b) => { const p = lab(a), q = lab(b); return Math.hypot(p[0] - q[0], p[1] - q[1], p[2] - q[2]); };   // under about 25: could be mixed up
 
   /* ---------- The looks ---------- */
+  // The turn card takes the look's own colour here, without the thin edge of the normal charcoal one
   const ui = (banner, then, accent, press, dBanner, dThen, dAccent, dPress, dText) => ({
-    light: { ui: { "nav-banner": banner, "nav-then": then, accent, "accent-text": accent, "accent-press": press } },
-    dark: { ui: { "nav-banner": dBanner, "nav-then": dThen, accent: dAccent, "accent-text": dText, "accent-press": dPress } }
+    light: { ui: { "nav-banner": banner, "turn-card": banner, "turn-line": "transparent", "nav-then": then, accent, "accent-text": accent, "accent-press": press } },
+    dark: { ui: { "nav-banner": dBanner, "turn-card": dBanner, "turn-line": "transparent", "nav-then": dThen, accent: dAccent, "accent-text": dText, "accent-press": dPress } }
   });
   const route = (line, casing, dLine, dCasing) => ({ light: { route: { line, casing } }, dark: { route: { line: dLine, casing: dCasing } } });
   const LOOKS = {
@@ -73,7 +74,8 @@
   function problems(c, mode) {
     const bad = [], traffic = Object.values(T.traffic), d = mode === "dark";
     const need = (part, what, a, b, min) => { if (!rgb(a) || !rgb(b)) bad.push([part, what + ": not a plain colour"]); else if (contrast(a, b) < min) bad.push([part, what + " " + contrast(a, b).toFixed(2) + " (needs " + min + ")"]); };
-    need("ui", "words on the turn card", c.ui["nav-on-banner"], c.ui["nav-banner"], 4.5);
+    need("ui", "words on the turn card", c.ui["nav-on-banner"], c.ui["turn-card"], 4.5);
+    need("ui", "words in the mini window", "#FFFFFF", c.ui["nav-banner"], 4.5);
     need("ui", "words on the Then card", c.ui["nav-on-banner"], c.ui["nav-then"], 4.5);
     if (c.ui.accent) { need("ui", "words on buttons", "#FFFFFF", c.ui.accent, 4.5); need("ui", "coloured words", c.ui["accent-text"], d ? "#1C2634" : "#FFFFFF", 4.5); }
     ROUTE_LIES_ON.forEach((k) => { if (rgb(c.map[k])) need("route", "route on " + k, c.route.line, c.map[k], 3); });
