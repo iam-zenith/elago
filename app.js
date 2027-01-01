@@ -3098,6 +3098,11 @@
     window.ElagoStyle.applyTheme(map, theme);
     ["route-line", "route-dots"].forEach((id) => { if (map.getLayer(id)) map.setPaintProperty(id, "line-color", ElagoTheme[theme].route.line); });
     if (map.getLayer("route-case")) map.setPaintProperty("route-case", "line-color", ElagoTheme[theme].route.casing);
+    ["route-trail", "route-trail-tip"].forEach((id) => {
+      if (map.getLayer(id + "-case")) map.setPaintProperty(id + "-case", "line-color", trailLook().casing);
+      if (map.getLayer(id + "-line")) map.setPaintProperty(id + "-line", "line-color", trailLook().line);
+    });
+    drawTrailTip(true);
     if (map.getLayer("results-pins")) {
       map.setPaintProperty("results-pins", "text-halo-color", ElagoTheme[theme].map.halo);
     }
@@ -4175,9 +4180,82 @@
     features.sort((a, b) => (a.properties.sel ? 1 : 0) - (b.properties.sel ? 1 : 0));
     return { type: "FeatureCollection", features };
   }
+  /* The way you've come while navigating: a grey line, as thick as the blue one, that ends under the arrow.
+     base = finished pieces (an older route, or off the road); from..along = the piece of the route driven now.
+     The whole line is redrawn with the blue one; two short pieces in between are already
+     in place ahead of the arrow and only change colour under it, which never waits for a busy map. */
+  const TRAIL = { light: { line: "#A3ADBA", casing: "#6E7A8A" }, dark: { line: "#7D8A9B", casing: "#4A586B" } };
+  const trailLook = () => TRAIL[theme] || TRAIL.light;
+  const trail = { base: [], from: null, along: 0, tipT: 0, tipOn: false, segs: [null, null], cur: 0 };
+  function resetTrail() { trail.base = []; trail.from = null; trail.along = 0; trail.segs = [null, null]; }
+  function routePiece(a, b) {
+    const cum = nav.cum, out = [pointAt(a)];
+    let lo = 0, hi = cum.length;
+    while (lo < hi) { const mid = (lo + hi) >> 1; if (cum[mid] <= a) lo = mid + 1; else hi = mid; }
+    for (; lo < cum.length && cum[lo] < b; lo++) out.push(nav.coords[lo]);
+    out.push(pointAt(b));
+    return out;
+  }
+  // Leaving this route (a new one, or off the road): keep what was driven of it
+  function keepTrail() {
+    if (trail.from != null) trail.base = trail.base.concat(routePiece(trail.from, trail.along));
+    trail.from = null;
+  }
+  function stepTrail() {
+    if (nav.alongMode) {
+      if (trail.from == null) trail.from = trail.base.length ? nav.dispAlong : 0;
+      trail.from = Math.min(trail.from, nav.dispAlong);
+      trail.along = nav.dispAlong;
+      return;
+    }
+    keepTrail();
+    if (!trail.base.length && nav.start) trail.base.push(nav.start);
+    const last = trail.base[trail.base.length - 1];
+    if (!last || distanceM(last, nav.disp) > 4) trail.base.push(nav.disp.slice());
+  }
+  const trailLine = (c) => ({ type: "FeatureCollection", features: nav.on && c.length > 1
+    ? [{ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: c } }] : [] });
+  function drawTrail() {
+    const src = map && map.getSource("route-trail");
+    if (!src) return;
+    src.setData(trailLine(trail.from != null ? trail.base.concat(routePiece(trail.from, trail.along)) : trail.base));
+    drawTrailTip(true);
+  }
+  const SEG_M = 600, SEG_LEAD = 250;     // a piece is this long; the next one is put in place this far ahead
+  function placeSeg(n, a) {
+    const s = { v: nav.version, a, b: Math.min(nav.total, a + SEG_M), p: -1 };
+    trail.segs[n] = s;
+    map.getSource("route-trail-" + n).setData(trailLine(s.b > s.a ? routePiece(s.a, s.b) : []));
+  }
+  function drawTrailTip(force) {
+    if (!map || !map.getSource("route-trail-tip")) return;
+    const along = nav.on && trail.from != null, off = nav.on && !along && !!nav.disp;
+    // Off the road: a short line from the last point to the arrow
+    if (off || trail.tipOn) map.getSource("route-trail-tip").setData(trailLine(off ? trail.base.slice(-3).concat([nav.disp.slice()]) : []));
+    trail.tipOn = off;
+    if (along) {
+      const at = trail.along, s = trail.segs[trail.cur], o = 1 - trail.cur, next = trail.segs[o];
+      if (!s || s.v !== nav.version || at < s.a || at > s.b) placeSeg(trail.cur, Math.max(trail.from, at - 30));
+      else if (s.b < nav.total && at > s.b - SEG_LEAD) {
+        if (!next || next.v !== nav.version || next.b <= s.b) placeSeg(o, s.b - 60);
+        else if (at > s.b - 20) trail.cur = o;
+      }
+    }
+    trail.segs.forEach((s, n) => {
+      const id = "route-trail-" + n;
+      if (!map.getLayer(id + "-line")) return;
+      const p = along && s && s.v === nav.version && s.b > s.a ? Math.max(0, Math.min(1, (trail.along - s.a) / (s.b - s.a))) : 0;
+      if (s && !force && Math.abs(p - s.p) * SEG_M < 0.3) return;
+      if (s) s.p = p;
+      const look = trailLook(), grey = (c) => ["step", ["line-progress"], c, p, "rgba(0,0,0,0)"];
+      map.setPaintProperty(id + "-case", "line-gradient", grey(look.casing));
+      map.setPaintProperty(id + "-line", "line-gradient", grey(look.line));
+    });
+  }
   function drawRoutes() {
     const src = map && map.getSource("route");
     if (src) src.setData(routeFC());
+    drawTrail();
     syncTrafficFeed();
     drawRouteTraffic();
     refreshRouteTraffic(false);
@@ -4269,6 +4347,17 @@
       layout: { "line-join": "round", "line-cap": "round" },
       paint: { "line-color": ["match", ["get", "cls"], 1, TRAFFIC.busyRoute, 2, TRAFFIC.slow, TRAFFIC.jam],
                "line-width": W(4.2, 7.3, 13.5) } }, before);
+    // The way you've come, on top of the blue line so no blue shows behind the arrow
+    const grey = trailLook(), trailSrc = ["route-trail", "route-trail-tip", "route-trail-0", "route-trail-1"];
+    trail.segs = [null, null];         // a fresh map: put the pieces in place again
+    trailSrc.forEach((id) => { if (!map.getSource(id)) map.addSource(id, { type: "geojson", maxzoom: LINE_ZOOM, data: emptyFC(), lineMetrics: /\d$/.test(id) }); });
+    trailSrc.forEach((id) => map.addLayer({ id: id + "-case", type: "line", source: id,
+      layout: { "line-join": "round", "line-cap": "round" },
+      paint: { "line-color": grey.casing, "line-width": W(6.8, 11.5, 20) } }, before));
+    trailSrc.forEach((id) => map.addLayer({ id: id + "-line", type: "line", source: id,
+      layout: { "line-join": "round", "line-cap": "round" },
+      paint: { "line-color": grey.line, "line-width": W(4.2, 7.3, 13.5) } }, before));
+    drawTrail();
     map.addLayer({ id: "route-ends", type: "circle", source: "route", filter: ["==", ["get", "end"], true],
       paint: { "circle-color": "#FFFFFF", "circle-stroke-color": "#1F1F1F", "circle-pitch-alignment": "map",
                "circle-radius": W(4, 6.8, 11), "circle-stroke-width": W(1.5, 2, 2.5) } }, before);
@@ -5493,6 +5582,7 @@
   }
 
   function loadNavRoute(r, full) {
+    keepTrail();                       // while the old route is still here
     nav.r = r;
     nav.full = full !== false;
     nav.coords = r.geometry.coordinates;
@@ -6101,6 +6191,7 @@
     nav.sound = store.get("sound", store.get("muted", false) ? "off" : "on");
     setNavZoom();
     nav.bearing = map ? map.getBearing() : 0;
+    resetTrail();
     loadNavRoute(sel.r, sel.full);
     nav.start = nav.coords[0];
     resetRoadAlerts();
@@ -7156,6 +7247,7 @@
     more = more || Math.abs(db) > 0.3;
     if (meMarker) { meMarker.setLngLat(nav.disp); meMarker.setRotation(getAvatar().shape === "emoji" ? 0 : nav.bearing); }
 
+    stepTrail();
     updateSignal();
     watchTurn();
     if (nav.follow && pointersDown === 0 && !camBusy) {
@@ -7172,10 +7264,12 @@
         nav.drawnKey = key;
         const src = map.getSource("route");
         if (src) src.setData(routeFC());
+        drawTrail();
         drawRouteTraffic();
       }
       roadPill.update();
     }
+    if (t - trail.tipT > 50 || !more) { trail.tipT = t; drawTrailTip(); }
     if (more) scheduleNavCam(); else navLastT = 0;
   }
   // Start (or start again) from wherever the map is now
