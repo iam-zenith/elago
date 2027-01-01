@@ -8903,12 +8903,22 @@
 
   function registerServiceWorker() {
     if ("serviceWorker" in navigator && window.isSecureContext) {
-      // A new version was fetched while the app was open: switch to it the next time you leave the app
+      // A new version was fetched while the app was open: switch to it at once if you only just opened the app
+      // and haven't touched anything yet, otherwise the next time you leave the app
       const had = !!navigator.serviceWorker.controller;
-      let fresh = false;
-      navigator.serviceWorker.addEventListener("controllerchange", () => { fresh = had && !window.ElagoAndroid; });
-      document.addEventListener("visibilitychange", () => { if (document.hidden && fresh && !nav.on && !route.open && !place) location.reload(); });
-      navigator.serviceWorker.register(window.ElagoAndroid ? "sw.js?app=android" : "sw.js").catch(() => { /* app still works online */ });
+      let fresh = false, touched = false, reg = null, checked = Date.now();
+      ["pointerdown", "keydown", "wheel"].forEach((e) => window.addEventListener(e, () => { touched = true; }, { once: true, capture: true, passive: true }));
+      const change = () => { if (fresh && !nav.on && !route.open && !place) { fresh = false; location.reload(); } };
+      navigator.serviceWorker.addEventListener("controllerchange", () => {
+        fresh = had && !window.ElagoAndroid;
+        if (!touched && performance.now() < 60000) change();
+      });
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) return change();
+        // A tab left open for long: look for a new version when you come back to it, at most once an hour
+        if (reg && !window.ElagoAndroid && Date.now() - checked > 3600000) { checked = Date.now(); reg.update().catch(() => {}); }
+      });
+      navigator.serviceWorker.register(window.ElagoAndroid ? "sw.js?app=android" : "sw.js").then((r) => { reg = r; }).catch(() => { /* app still works online */ });
     }
   }
 
