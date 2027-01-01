@@ -3207,7 +3207,7 @@
      thick clear glass. Each shape gets a small "bend map" (made here, on the device) used by an SVG
      filter behind it. Only Chrome-based browsers (Android, Windows, Mac) can do this; elsewhere,
      and on modest phones, the glass looks the same but without the bending. */
-  const LIQUID_SEL = ".glass.round, .glass.chip, .glass.search-bar, .glass.zoom";
+  const LIQUID_SEL = ".glass.round, .glass.chip, .glass.search-bar, .glass.zoom, .nav-side .nav-btn, .nav-speed, .nav-recenter";
   const liquid = { on: false, defs: null, made: new Map(), blur: 5, ro: null, nodes: new Set(), timer: 0 };
   function liquidSupported() {
     if (/[?&]liquid\b/.test(location.search)) return true;                      // for testing

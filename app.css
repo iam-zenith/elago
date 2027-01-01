@@ -1224,7 +1224,8 @@ body.page-open .panel { z-index: 12; top: calc(var(--page-top, 72px) + 10px); ma
 body.navigating .top, body.navigating .side, body.navigating .bottom,
 body.navigating .test-panel.closed { display: none !important; }
 /* Solid navigation panels and buttons, like Google Maps. The --nav-… colours are in theme.js.
-   Text inside panels uses --ink everywhere, so pointing it at the theme recolours all of it. */
+   Text inside panels uses --ink everywhere, so pointing it at the theme recolours all of it.
+   With Liquid Glass on they become tinted glass: see "Navigation in Liquid Glass" below. */
 .nav-solid, body.navigating :is(.ask-card, .toast) {
   --ink: var(--nav-text); --ink-2: var(--nav-text-2); --ink-3: var(--nav-text-2);
   background: var(--nav-surface); color: var(--nav-text); text-shadow: none;
@@ -1568,6 +1569,73 @@ body.navigating :is(.ask-card, .toast)::before { display: none; }
   .nav-recenter { left: calc(50% + 230px); }
   .nav-speed { left: calc(var(--safe-l) + var(--edge) + 456px); bottom: calc(var(--safe-b) + var(--edge)); }
 }
+
+/* ---------- Navigation in Liquid Glass (Settings → Glass → Liquid Glass on) ----------
+   The panels and buttons above as tinted glass: the map shows softly through them and the edge catches the
+   light. Only a little see-through, so every word stays easy to read while driving, also over white roads and
+   satellite photos. With Liquid Glass off ("solid" on <html>) none of this applies. Browsers that can't blur
+   or mix colours keep the solid panels too. */
+@supports (color: color-mix(in srgb, red 50%, transparent)) and ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  html:not(.solid) {
+    /* How much of its own colour each piece keeps. Lower = clearer glass, but harder to read */
+    --ng-card: 82%; --ng-then: 86%; --ng-sheet: 76%; --ng-alert: 92%; --ng-menu: 88%; --ng-btn: 80%;
+    --ng-card-blur: blur(10px) saturate(170%) brightness(0.5);       /* darker behind the white words of the turn card */
+    --ng-blur: blur(12px) saturate(180%) brightness(1.1);
+    --ng-light: linear-gradient(150deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0) 42%, rgba(255,255,255,0.03) 100%);
+    --ng-inner: linear-gradient(150deg, rgba(255,255,255,0.92) 0%, rgba(255,255,255,0.55) 100%);
+    --ng-edge: inset 1px 1px 0.5px -0.5px rgba(255,255,255,0.95), inset -1px -1px 0.5px -0.5px rgba(255,255,255,0.80);
+    --ng-text-2: #4D5156;
+    /* What one piece of glass is made of. Each kind below changes only what differs */
+    --ng-colour: var(--nav-surface); --ng-keep: var(--ng-sheet); --ng-filter: var(--ng-blur); --ng-side: 0 0 0 0 transparent;
+  }
+  html.theme-dark:not(.solid) {
+    --ng-card: 68%; --ng-then: 74%; --ng-sheet: 68%; --ng-alert: 76%; --ng-menu: 84%; --ng-btn: 62%;
+    --ng-card-blur: blur(10px) saturate(170%) brightness(0.8);
+    --ng-blur: blur(12px) saturate(170%) brightness(0.7);
+    --ng-light: linear-gradient(150deg, rgba(255,255,255,0.11) 0%, rgba(255,255,255,0.01) 42%, rgba(255,255,255,0.05) 100%);
+    --ng-inner: linear-gradient(150deg, rgba(255,255,255,0.17) 0%, rgba(255,255,255,0.06) 100%);
+    --ng-edge: inset 1px 1px 0.5px -0.5px rgba(255,255,255,0.34), inset -1px -1px 0.5px -0.5px rgba(255,255,255,0.20);
+    --ng-text-2: #B9BCC1;
+  }
+  html.liquid.theme-dark:not(.solid) { --ng-btn: 72%; }      /* the bending (app.js) blurs and darkens less, so a little more colour */
+  html:not(.solid) :is(.nav-main, .nav-then, .nav-solid, .nav-side .nav-btn, .nav-recenter), html:not(.solid) body.navigating :is(.ask-card, .toast) {
+    background: var(--ng-light), color-mix(in srgb, var(--ng-colour) var(--ng-keep), transparent); background-origin: border-box;
+    border-color: transparent;
+    box-shadow: var(--ng-side), var(--glass-glow), var(--ng-edge), 0 0 0 0.5px var(--glass-hairline), var(--glass-shadow);
+    -webkit-backdrop-filter: var(--ng-filter); backdrop-filter: var(--ng-filter);
+  }
+  html:not(.solid) .nav-solid, html:not(.solid) body.navigating :is(.ask-card, .toast) { --ink-2: var(--ng-text-2); --ink-3: var(--ng-text-2); }
+  html:not(.solid) :is(.nav-eta, .nav-speed, .ra-text) { text-shadow: var(--glass-halo); }
+  html:not(.solid):not(.theme-dark) #navLeft.slow { color: color-mix(in srgb, var(--eta-slow) 88%, #000); }   /* orange is hard to read on light glass */
+  html:not(.solid) :is(.nav-bar.open, .avatar-sheet, .ask-card) { --ng-keep: var(--ng-menu); }                /* lists and longer texts */
+  html:not(.solid) .road-alert { --ng-keep: var(--ng-alert); --ng-side: inset 4px 0 0 var(--ra, #E5383B); }
+  html:not(.solid) :is(.nav-side .nav-btn, .nav-recenter) { --ng-colour: var(--nav-btn); --ng-keep: var(--ng-btn); }
+  html:not(.solid) .nav-side .nav-btn { position: relative; }
+  html:not(.solid) :is(.nav-main, .nav-then) {
+    --ng-filter: var(--ng-card-blur); --ng-edge: 0 0 0 0 transparent;
+    --glass-glow: inset 0 1px 1px rgba(255,255,255,0.28), inset 7px 9px 18px -12px rgba(255,255,255,0.40), inset -7px -9px 18px -12px rgba(255,255,255,0.22);
+  }
+  html:not(.solid) .nav-main { --ng-colour: var(--nav-banner); --ng-keep: var(--ng-card); }
+  /* A pill of its own: two see-through cards can't overlap */
+  html:not(.solid) .nav-then { --ng-colour: var(--nav-then); --ng-keep: var(--ng-then); position: relative; margin-top: 6px; padding: 9px 16px 9px 14px; border-radius: 20px; }
+  /* Buttons lying on a glass panel: a lighter piece of glass, without a blur of their own */
+  html:not(.solid) :is(.nav-row .nav-btn, .nav-end, .nav-solid .glass.round), html:not(.solid) body.navigating .ask-card .glass.round {
+    position: relative; background: var(--ng-inner); background-origin: border-box; border-color: transparent;
+    box-shadow: var(--ng-edge), 0 0 0 0.5px var(--glass-hairline), 0 2px 8px rgba(0,0,0,0.10);
+  }
+  /* The bright rim, the same as on the buttons of the Explore screen. Not on boxes that scroll (it would scroll along) */
+  html:not(.solid) :is(.nav-main, .nav-then, .nav-speed, .nav-side .nav-btn, .nav-recenter)::before {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.4px; background: var(--glass-rim); pointer-events: none;
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  }
+  html:not(.solid) :is(.nav-speed, .nav-side .nav-btn, .nav-recenter)::before { inset: -1px; }                 /* over their border */
+  /* They slide in one by one: glass inside a box that fades can't see the map behind it */
+  html:not(.solid) :is(.nav-banner, .nav-side):not([hidden]) { animation: none; }
+  html:not(.solid) .nav-banner > :not([hidden]) { animation: notice-in 0.34s var(--ease-out) both; }
+  html:not(.solid) .nav-side > :not([hidden]) { animation: fade-up 0.36s 0.08s var(--ease-out) both; }
+}
+
 /* Your arrow while navigating */
 /* Lies flat on the map like a road marking, so it tilts and turns with the streets */
 .me-arrow { display: none; position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; }
