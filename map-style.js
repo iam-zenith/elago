@@ -79,8 +79,68 @@
 
   // Buildings grow up out of the ground as you zoom in (never thinner than a 1-storey shed)
   const BUILD_H = ["max", ["coalesce", ["get", "render_height"], 6], 3.5];
-  const HEIGHT_3D = ["interpolate", ["cubic-bezier", 0.42, 0, 0.58, 1], ["zoom"], 14.6, 0, 16.2, BUILD_H];
-  const BASE_3D = ["coalesce", ["get", "render_min_height"], 0];
+  const rise = (h) => ["interpolate", ["cubic-bezier", 0.42, 0, 0.58, 1], ["zoom"], 14.6, 0, 15.5, h];
+  const HEIGHT_3D = rise(BUILD_H);
+  const BASE_3D = rise(["coalesce", ["get", "render_min_height"], 0]);     // upper parts rise together with the rest
+  // The theme's colour for its height, with a touch of the building's real colour where OpenStreetMap knows it
+  const BUILD_TONE = ["interpolate", ["linear"], BUILD_H, 0, C.bLow, 15, C.bMid, 60, C.bTall, 180, C.bTower];
+  const BUILD_COLOR = ["case", ["has", "colour"],
+    ["interpolate", ["linear"], T(0.3, 0.12), 0, BUILD_TONE, 1, ["to-color", ["get", "colour"], "#B9BEC4"]], BUILD_TONE];
+
+  /* Floors and windows on the 3D buildings. They're worked out on the graphics chip while it paints the walls,
+     so there is nothing to download and no extra shapes to draw. MapLibre has no setting for this: its own small
+     paint program for 3D blocks gets a few lines added on its way to the chip. After updating the files in
+     maplibre/, check that windows still show: if its program changed, WALL_V or WALL_F has to follow.
+     Skipped on lighter phones ("lite"), which keep plain blocks. */
+  const WALL_V = "float t=mod(normal.x,2.0);", WALL_F = "in vec4 v_color;void main() {fragColor=v_color;";
+  const WALL_OUT = "highp vec4 v_wall;", WALL_NIGHT = "highp float v_night;";
+  const WALL_PAINT = `
+    highp float tall = v_wall.z, up = v_wall.y;
+    highp vec3 c = v_color.rgb / max(v_color.a, 0.001);
+    if (v_wall.w > 0.5) {
+      // Whole floors of about 3.5 m and window bays of about 3.4 m; towers get wide bands of glass
+      highp float floors = max(1.0, floor(tall / 3.5 + 0.3)), tower = smoothstep(45.0, 80.0, tall);
+      highp vec2 at = vec2(v_wall.x * 0.298 / 3.4, up / tall * floors);
+      highp vec2 px = max(fwidth(at), vec2(0.0001)), f = fract(at), cell = floor(at);
+      highp vec2 lo = mix(vec2(0.22, 0.28), vec2(0.07, 0.20), tower), hi = mix(vec2(0.78, 0.78), vec2(0.93, 0.86), tower);
+      highp vec2 w = smoothstep(lo - px, lo + px, f) * (1.0 - smoothstep(hi - px, hi + px, f));
+      // Too small to see one by one: fade to their average, so nothing flickers while driving
+      highp vec2 seen = 1.0 - smoothstep(vec2(0.25), vec2(0.6), px);
+      w = mix(hi - lo, w, seen);
+      highp float glass = w.x * w.y * smoothstep(4.5, 6.0, tall);
+      highp float dice = fract(sin(dot(cell + floor(tall * 7.0), vec2(12.9898, 78.233))) * 43758.5453);
+      highp float clear = seen.x * seen.y;
+      highp vec3 day = c * mix(vec3(0.70, 0.79, 0.88), vec3(0.62, 0.76, 0.90), tower) * mix(1.0, 0.94 + 0.12 * dice, clear);
+      highp float lit = mix(0.2, step(0.8, dice), clear);
+      highp vec3 dark = mix(c * 0.72, mix(vec3(0.93, 0.74, 0.45), vec3(0.72, 0.78, 0.84), step(0.95, dice) * clear), lit * 0.5);
+      c = mix(c, mix(day, dark, v_night), glass * mix(0.8, 0.9, v_night));
+      c *= mix(0.80, 1.0, smoothstep(0.0, min(9.0, tall), up));                       // darker near the ground
+      highp float rim = max(fwidth(up), 0.0001);
+      c *= 1.0 + 0.10 * smoothstep(tall - 0.9 - rim, tall - 0.9 + rim, up);           // a light edge under the roof
+    }
+    fragColor = vec4(min(c, 1.0) * v_color.a, v_color.a);`;
+  function paintWalls() {
+    const GL = window.WebGL2RenderingContext;
+    if (!GL) return;
+    const give = GL.prototype.shaderSource;
+    GL.prototype.shaderSource = function (shader, code) {
+      // "lite" is known only once app.js runs, so it is asked here. Computers always get the windows
+      if (document.documentElement.classList.contains("lite") && /Android|iPhone|iPad|iPod|Mobi/i.test(navigator.userAgent)) return give.call(this, shader, code);
+      if (code.includes(WALL_F)) {
+        code = code.replace(WALL_F, () => "in " + WALL_OUT + "in " + WALL_NIGHT + "in vec4 v_color;void main() {" + WALL_PAINT);
+      } else if (code.includes(WALL_V) && code.includes("out vec4 v_color;")) {
+        code = code.replace("out vec4 v_color;", () => "out vec4 v_color;out " + WALL_OUT + "out " + WALL_NIGHT)
+          // Along the wall, height above the ground, height of the roof, and wall (1) or roof (0).
+          // The night light is bluish (see LIGHT): that's how the program knows it's night
+          .replace(WALL_V, () => WALL_V + "v_wall=vec4(a_normal_ed.w,(t>0.0?height:base)-height_terrain3d_offset,max(height-height_terrain3d_offset,0.1),a_normal_ed.z<8192.0?1.0:0.0);v_night=u_lightcolor.r<0.85?1.0:0.0;");
+      }
+      return give.call(this, shader, code);
+    };
+  }
+  paintWalls();
+
+  const shadowAt = (k) => ["interpolate", ["exponential", 1.6], ["zoom"], 15, ["literal", [0.6 * k, 0.8 * k]], 18, ["literal", [2.5 * k, 3.5 * k]], 20, ["literal", [6 * k, 8 * k]]];
+  const SHADOW = shadowAt(1), SHADOW_3D = shadowAt(2.2);
 
   // Place types: colour, name shown on the place card, and OpenMapTiles classes
   const FAMILIES = [
@@ -349,8 +409,9 @@
       // A soft shadow under each building gives the flat map some depth
       { id: "building-shadow", type: "fill", source: "omt", "source-layer": "building",
         minzoom: 15,
+        filter: ["<=", ["coalesce", ["get", "render_min_height"], 0], 0],    // only parts on the ground, or stacked parts add up to black
         paint: { "fill-color": C.bShadow,
-                 "fill-translate": ["interpolate", ["exponential", 1.6], ["zoom"], 15, ["literal", [0.6, 0.8]], 18, ["literal", [2.5, 3.5]], 20, ["literal", [6, 8]]],
+                 "fill-translate": SHADOW,
                  "fill-translate-anchor": "viewport",
                  "fill-opacity": fadeIn(15, 16) } },
       { id: "building-flat", type: "fill", source: "omt", "source-layer": "building",
@@ -359,8 +420,8 @@
                  "fill-opacity": fadeIn(14, 15.5) } },
       { id: "buildings", type: "fill-extrusion", source: "omt", "source-layer": "building",
         minzoom: 14.5,
-        paint: { "fill-extrusion-color": ["interpolate", ["linear"], BUILD_H,
-                    0, C.bLow, 15, C.bMid, 60, C.bTall, 180, C.bTower],
+        filter: ["!=", ["get", "hide_3d"], true],       // outlines of buildings that are also drawn in separate, exact parts
+        paint: { "fill-extrusion-color": BUILD_COLOR,
                  "fill-extrusion-height": HEIGHT_3D,
                  "fill-extrusion-base": BASE_3D,
                  "fill-extrusion-opacity": 0,
@@ -544,7 +605,7 @@
     if (!detailsWait) return;
     detailsWait = false;
     for (const id of DETAILS) {
-      if (!map.getLayer(id) || (satOn && SAT_HIDE.includes(id)) || (id === "building-shadow" && blocksOn)) continue;
+      if (!map.getLayer(id) || (satOn && SAT_HIDE.includes(id))) continue;
       map.setLayoutProperty(id, "visibility", "visible");
     }
   }
@@ -704,7 +765,6 @@
     const defs = {};
     for (const l of layers()) defs[l.id] = l;
     for (const id of SAT_HIDE) {
-      if (!on && id === "building-shadow" && map.getLayer("buildings") && blocksOn) continue;
       if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", on ? "none" : "visible");
     }
     for (const id in SAT_PAINT) {
@@ -749,8 +809,8 @@
     blocksOn = on;
     if (!clearing) map.setPaintProperty("buildings", "fill-extrusion-opacity", on ? 1 : 0);   // else: when the new colours are ready
     if (map.getLayer("building-flat") && !satOn) map.setPaintProperty("building-flat", "fill-opacity", on ? FLAT_UNDER_3D : FLAT);
-    // The flat shadows would show through the 3D blocks, so they step aside
-    if (map.getLayer("building-shadow") && !satOn && !detailsWait) map.setLayoutProperty("building-shadow", "visibility", on ? "none" : "visible");
+    // Under 3D blocks the shadow falls further, so they stand on the ground instead of floating
+    if (map.getLayer("building-shadow")) map.setPaintProperty("building-shadow", "fill-translate", on ? SHADOW_3D : SHADOW);
   }
 
   /* ---------- Drawn map images ---------- */
