@@ -5628,6 +5628,7 @@
     return sideHere.left;
   }
 
+  const ARRIVE_BOX = "0 0 300 373";      // the arrival pin (t-arrive in index.html): the same pink pin as on the map
   function arrowFor(st) {
     const m = st.maneuver || {};
     const mod = m.modifier || "straight";
@@ -5645,7 +5646,7 @@
     const a = arrowFor(st);
     $(useId).setAttribute("href", "#" + a.id);
     $(svgId).classList.toggle("flip", a.flip);
-    $(svgId).setAttribute("viewBox", a.id === "t-arrive" ? "0 0 24 40" : "0 0 24 24");
+    $(svgId).setAttribute("viewBox", a.id === "t-arrive" ? ARRIVE_BOX : "0 0 24 24");
   }
 
   // Distances rounded the way people say them
@@ -6198,7 +6199,7 @@
       const q = (s) => mini.win.document.querySelector(s), put = (s, t) => { const el = q(s); if (el && el.textContent !== t) el.textContent = t; };
       const draw = (el, href) => { if (el.dataset.now !== href) { el.dataset.now = href; const sym = document.querySelector(href); el.innerHTML = sym ? sym.innerHTML : ""; } };
       draw(q(".mini-arrow"), nav.arrived ? "#i-pin-drop" : $("navArrowUse").getAttribute("href"));
-      q(".mini-arrow").setAttribute("viewBox", nav.arrived ? "0 0 24 24" : $("navArrow").getAttribute("viewBox") || "0 0 24 24");
+      q(".mini-arrow").setAttribute("viewBox", nav.arrived ? "0 0 24 24" : $("navArrowUse").getAttribute("href") === "#t-arrive" ? "-12 -12 300 373" : "0 0 24 24");
       q(".mini-arrow").classList.toggle("flip", !nav.arrived && $("navArrow").classList.contains("flip"));
       put(".mini-dist", nav.arrived ? tr("You're here!") : $("navDist").textContent);
       put(".mini-instr", nav.arrived ? nav.dest.name : $("navInstr").textContent);
@@ -8146,7 +8147,7 @@
       const st = nav.steps[k];
       const li = document.createElement("li");
       const a = arrowFor(st.st);
-      li.innerHTML = '<svg aria-hidden="true" viewBox="' + (a.id === "t-arrive" ? "0 0 24 40" : "0 0 24 24") + '"' +
+      li.innerHTML = '<svg aria-hidden="true" viewBox="' + (a.id === "t-arrive" ? ARRIVE_BOX : "0 0 24 24") + '"' +
         (a.flip ? ' class="flip"' : "") + '><use href="#' + a.id + '"/></svg><span class="step-text"></span><span class="step-dist"></span>';
       li.querySelector(".step-text").textContent = instruction(st.st, k === nav.steps.length - 1);
       li.querySelector(".step-dist").textContent = navDistance(Math.max(0, st.along - nav.along));
