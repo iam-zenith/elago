@@ -45,12 +45,14 @@
   function arrowImage() {
     var S = 112, c = document.createElement("canvas"), g = c.getContext("2d");
     c.width = c.height = S;
-    // Same puck as on the phone: white disc, soft shadow, blue arrow, all around the exact centre
-    g.shadowColor = "rgba(4,18,48,0.5)"; g.shadowBlur = 10;
-    g.beginPath(); g.arc(56, 56, 42, 0, 7); g.fillStyle = "#FFFFFF"; g.fill();
+    // Same puck as on the phone, around the exact centre: a white disc with a soft shadow and a blue arrow,
+    // at night a see-through blue disc with a white arrow
+    if (!dark) { g.shadowColor = "rgba(4,18,48,0.5)"; g.shadowBlur = 10; }
+    g.beginPath(); g.arc(56, 56, 42, 0, 7); g.fillStyle = dark ? "rgba(40,121,208,0.82)" : "#FFFFFF"; g.fill();
     g.shadowColor = "transparent";
+    if (dark) { g.translate(56, 56); g.scale(0.9, 0.9); g.translate(-56, -56); }
     g.beginPath(); g.moveTo(56, 28); g.lineTo(77.9, 78.8); g.lineTo(56, 69.1); g.lineTo(34.1, 78.8); g.closePath();
-    g.lineJoin = "round"; g.lineWidth = 4.4; g.strokeStyle = g.fillStyle = "#1A73E8"; g.fill(); g.stroke();
+    g.lineJoin = "round"; g.lineWidth = 4.4; g.strokeStyle = g.fillStyle = dark ? "#FFFFFF" : "#1A73E8"; g.fill(); g.stroke();
     return { width: S, height: S, data: new Uint8Array(g.getImageData(0, 0, S, S).data.buffer) };
   }
   map.on("style.load", function () {

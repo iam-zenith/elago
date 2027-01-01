@@ -18,6 +18,8 @@
   --puck-size: 98px;
   --puck-base: #FFFFFF;
   --puck-arrow: #1A73E8;
+  --puck-night: #2879D0;        /* at night: a see-through blue disc … */
+  --puck-night-arrow: #FFFFFF;  /* … with a white arrow */
   --puck-halo: rgba(26,115,232,0.20);
   --puck-shadow: rgba(4,18,48,0.45);
 }
@@ -1522,11 +1524,15 @@ body.navigating :is(.ask-card, .toast)::before { display: none; }
 .me.is-vehicle .me-arrow svg { width: 70px; height: 70px; margin: -3px; }
 /* The 3D vehicle is drawn by the map itself: the flat one hides, but stays tappable */
 .me.is-3d .me-arrow svg { visibility: hidden; }
-/* The puck: a white disc with a blue arrow. Its shadow has no offset, so it stays even while turning */
+/* The puck: a white disc with a blue arrow (at night a blue disc with a white arrow). Its shadow has no offset, so it stays even while turning */
 .me.is-arrow .me-arrow svg { width: var(--puck-size); height: var(--puck-size); margin: calc((64px - var(--puck-size)) / 2); }
 .me-arrow .puck { filter: drop-shadow(0 0 3px var(--puck-shadow)); }
 .puck-base { fill: var(--puck-base); stroke: none; }
-.puck-arrow { stroke-width: 2.5; stroke-linejoin: round; }
+.puck-arrow { fill: var(--puck-own, var(--puck-arrow)); stroke: var(--puck-own, var(--puck-arrow)); stroke-width: 2.5; stroke-linejoin: round; }
+/* At night the colours swap: the road shows softly through the disc, so there's no shadow under it */
+.theme-dark .puck-base { fill: var(--puck-own, var(--puck-night)); fill-opacity: 0.82; }
+.theme-dark .puck-arrow { fill: var(--puck-night-arrow); stroke: var(--puck-night-arrow); transform: scale(0.9); transform-origin: 32px 32px; }
+.theme-dark .me-arrow .puck, .theme-dark .avatar-opt .puck, .theme-dark .avatar-preview .puck { filter: none; }
 .puck-halo { fill: var(--puck-halo); stroke: none; opacity: 0; transition: opacity 0.4s; }
 .me.low-acc:not(.stale) .puck-halo { opacity: 1; }
 .avatar-opt .puck, .avatar-preview .puck { filter: drop-shadow(0 0 2px var(--puck-shadow)); }

@@ -8321,13 +8321,13 @@
           '<text class="av-emoji" x="32" y="34" text-anchor="middle" dominant-baseline="central" font-size="38">' + t.innerHTML + '</text>';
       }
       default: {
-        // The puck: a white disc with a blue arrow, drawn around the exact centre (32,32) so it turns on the
+        // The puck: a white disc with a blue arrow (at night a blue disc with a white arrow), drawn around the exact centre (32,32) so it turns on the
         // spot. Size and colours: the --puck-… settings at the top of app.css.
-        // The standard blue, and colours too pale to see on white, use the --puck-arrow colour.
+        // The standard blue, and colours too pale to see against white, use the --puck-… colours.
         const n = parseInt(c.slice(1), 16), pale = 0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255) > 215;
-        const ink = pale || c.toUpperCase() === AVATAR_COLORS[0] ? "var(--puck-arrow)" : c;
-        return '<g class="av puck"><circle class="puck-base" cx="32" cy="32" r="24"/>' +
-          '<path class="puck-arrow" d="M32 16 44.5 45 32 39.5 19.5 45Z" style="fill:' + ink + ';stroke:' + ink + '"/></g>';
+        const own = pale || c.toUpperCase() === AVATAR_COLORS[0] ? "" : ' style="--puck-own:' + c + '"';
+        return '<g class="av puck"' + own + '><circle class="puck-base" cx="32" cy="32" r="24"/>' +
+          '<path class="puck-arrow" d="M32 16 44.5 45 32 39.5 19.5 45Z"/></g>';
       }
     }
   }
