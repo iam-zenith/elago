@@ -4155,6 +4155,7 @@
       } else todo = (nav.snap ? [nav.snap] : []).concat(nav.coords.slice(nav.idx + 1));
       if (nav.arrived) return { type: "FeatureCollection", features: [] };
       if (todo.length > 1) features.push({ type: "Feature", properties: { mode: nav.mode, sel: true }, geometry: { type: "LineString", coordinates: todo } });
+      if (nav.start) features.push(routeEnd(nav.mode, nav.start));      // stays where you set off, also after a new route
       features.push(routeEnd(nav.mode, nav.coords[nav.coords.length - 1]));
       return { type: "FeatureCollection", features };
     }
@@ -6100,6 +6101,7 @@
     setNavZoom();
     nav.bearing = map ? map.getBearing() : 0;
     loadNavRoute(sel.r, sel.full);
+    nav.start = nav.coords[0];
     resetRoadAlerts();
 
     // The route's history step becomes the navigation's: Back no longer leaves by accident
