@@ -9,6 +9,7 @@
 
   const CFG = window.ELAGO_CONFIG;
   const T = (light, dark) => ({ __t: true, light, dark });
+  const dayNight = (a, b) => ({ __t: true, get light() { return a.light; }, get dark() { return b.dark; } });   // one colour by day, another one at night
 
   // The colours themselves are in theme.js, one set for light and one for dark
   const PAL = window.ElagoTheme, C = {};
@@ -50,11 +51,39 @@
     "road-major": [{ "primary,secondary": 1.7, _: 1.35 }],
     "road-motorway": [{ _: 2.0 }]
   };
-  const roadSize = (id, steps) => roadWidth(ROAD_SIZES[id][0], ROAD_SIZES[id][1] || 0, steps);
-  function wideRoads(map, on) {
-    for (const id in ROAD_SIZES) if (map.getLayer(id)) map.setPaintProperty(id, "line-width", roadSize(id, on ? NAV_STEPS : ZOOM_STEPS));
+  /* By day: blue-grey highways with a darker edge, ramps about half as wide, light main roads with a fine edge that lie
+     over the ramps, and thin light blue-grey streets without an edge. The sizes above are for the night map and for the
+     lines on satellite photos. Here: the zoom, then the pixels for a highway, ramp, main road, other road and street */
+  const DAY_STEPS = [[6, 0.6, 0.2, 0.5, 0.4, 0.2], [12, 2.8, 0.9, 1.7, 1, 0.6], [14, 6.1, 4, 4, 2.3, 1.6], [16, 13.4, 9, 10.5, 8, 6.2], [20, 52, 34, 45, 36, 27]];
+  const DAY_NAV = NAV_STEPS.map(([z, f]) => [z, 2 * f, 1.25 * f, 1.7 * f, 1.35 * f, f]);
+  const MAIN = ["primary", "secondary"], RAMP = ["==", ["get", "ramp"], 1], BRIDGE = ["==", ["get", "brunnel"], "bridge"];
+  const byClass = (c, a, b) => ["match", ["get", "class"], c, a, b];
+  const DAY_SIZES = {
+    "road-tunnel": (h, r, m, o, s) => byClass(["motorway", "trunk"], ["case", RAMP, r, h], byClass(MAIN, m, byClass("tertiary", o, s))),
+    "road-casing": (h, r, m, o, s) => byClass("tertiary", ["case", RAMP, s, o], byClass(MAIN, ["case", RAMP, o, 0], 0)),   // other roads, slip roads
+    "road-minor": (h, r, m, o, s) => byClass("service", 0.6 * s, s),
+    "road-highway-edge": (h, r) => ["case", RAMP, r + 1.5, h + 1.5],
+    "road-ramp": (h, r) => r,
+    "road-main-edge": (h, r, m) => m + 1.2,
+    "road-major": (h, r, m) => byClass(MAIN, ["case", RAMP, 0, m], 0),
+    "road-motorway": (h, r) => ["case", RAMP, ["case", BRIDGE, r, 0], h]           // flyovers go over the main roads
+  };
+  let wide = false;                                     // while navigating
+  function roadSize(id) {
+    const day = ["interpolate", ["exponential", 1.5], ["zoom"]];
+    if (DAY_SIZES[id]) for (const [z, ...px] of wide ? DAY_NAV : DAY_STEPS) day.push(z, DAY_SIZES[id](...px));
+    const night = ROAD_SIZES[id] ? roadWidth(ROAD_SIZES[id][0], ROAD_SIZES[id][1] || 0, wide ? NAV_STEPS : ZOOM_STEPS) : 0;
+    return T(DAY_SIZES[id] ? day : night, night);
   }
-  // Live traffic stays slimmer than the roads, so the white and yellow show on both sides
+  function wideRoads(map, on) {
+    wide = !!on;
+    const day = lastTheme === "light" && !satOn;
+    for (const id of new Set([...Object.keys(ROAD_SIZES), ...Object.keys(DAY_SIZES)])) {
+      if (map.getLayer(id)) map.setPaintProperty(id, "line-width", resolve(roadSize(id), day ? "light" : "dark"));
+    }
+    if (map.getLayer("road-oneway")) map.setLayoutProperty("road-oneway", "visibility", day && !wide ? "visible" : "none");
+  }
+  // Live traffic stays slimmer than the roads, so the road shows on both sides
   const TRAFFIC_STEPS = [[6, 0.25], [12, 1], [16, 3.2], [20, 14]];
   const trafficWidth = (widths) => roadWidth(widths, 0, TRAFFIC_STEPS);
   function roadWidth(widths, extra = 0, steps = ZOOM_STEPS) {
@@ -337,13 +366,13 @@
         minzoom: 11,
         filter: ["all", notTunnel, isClass("primary", "secondary", "tertiary", "minor", "street", "service")],
         layout: { "line-cap": "round", "line-join": "round" },
-        paint: { "line-color": ["match", ["get", "class"], ["primary", "secondary"], C.majorCase, C.casing],
+        paint: { "line-color": ["match", ["get", "class"], MAIN, dayNight(C.casing, C.majorCase), C.casing],
                  "line-width": roadSize("road-casing"),
                  "line-opacity": fadeIn(11, 13) } },
       { id: "road-motorway-casing", type: "line", source: "omt", "source-layer": "transportation",
         minzoom: 8, filter: ["all", notTunnel, isClass("motorway", "trunk")],
         layout: { "line-cap": "round", "line-join": "round" },
-        paint: { "line-color": C.motorCase, "line-width": roadSize("road-motorway-casing") } },
+        paint: { "line-color": C.motorCase, "line-width": roadSize("road-motorway-casing"), "line-opacity": T(0, 1) } },
 
       { id: "road-path", type: "line", source: "omt", "source-layer": "transportation",
         minzoom: 15, filter: ["all", notTunnel, isClass("path", "track")],
@@ -356,6 +385,20 @@
         layout: { "line-cap": "round", "line-join": "round" },
         paint: { "line-color": C.minor, "line-width": roadSize("road-minor") } },
 
+      // By day only: the edges of highways and ramps, the ramps, then the edges of main roads
+      { id: "road-highway-edge", type: "line", source: "omt", "source-layer": "transportation",
+        minzoom: 8, filter: ["all", notTunnel, isClass("motorway", "trunk")],
+        layout: { "line-cap": "round", "line-join": "round" },
+        paint: { "line-color": C.motorCase, "line-width": roadSize("road-highway-edge"), "line-opacity": T(1, 0) } },
+      { id: "road-ramp", type: "line", source: "omt", "source-layer": "transportation",
+        minzoom: 5, filter: ["all", notTunnel, isClass("motorway", "trunk"), RAMP],
+        layout: { "line-cap": "round", "line-join": "round" },
+        paint: { "line-color": C.motorway, "line-width": roadSize("road-ramp"), "line-opacity": T(1, 0) } },
+      { id: "road-main-edge", type: "line", source: "omt", "source-layer": "transportation",
+        minzoom: 9, filter: ["all", notTunnel, isClass(...MAIN), ["!", RAMP]],
+        layout: { "line-cap": "round", "line-join": "round" },
+        paint: { "line-color": C.majorCase, "line-width": roadSize("road-main-edge"), "line-opacity": T(1, 0) } },
+
       { id: "road-major", type: "line", source: "omt", "source-layer": "transportation",
         minzoom: 7, filter: ["all", notTunnel, isClass("primary", "secondary", "tertiary")],
         layout: { "line-cap": "round", "line-join": "round" },
@@ -366,6 +409,13 @@
         minzoom: 5, filter: ["all", notTunnel, isClass("motorway", "trunk")],
         layout: { "line-cap": "round", "line-join": "round" },
         paint: { "line-color": C.motorway, "line-width": roadSize("road-motorway") } },
+
+      // By day only: small arrows on the one-way halves of main roads
+      { id: "road-oneway", type: "symbol", source: "omt", "source-layer": "transportation",
+        minzoom: 14, filter: ["all", notTunnel, isClass(...MAIN), ["!", RAMP], ["has", "oneway"]],
+        layout: { visibility: T("visible", "none"), "symbol-placement": "line", "symbol-spacing": 220, "icon-image": "oneway", "icon-padding": 8,
+                  "icon-rotate": ["match", ["get", "oneway"], -1, 180, 0], "icon-rotation-alignment": "map",
+                  "icon-size": ["interpolate", ["linear"], ["zoom"], 14, 0.9, 16, 1.1, 18, 1.7] } },
 
       // Railways: grey line with white hatching
       { id: "rail", type: "line", source: "omt", "source-layer": "transportation",
@@ -728,13 +778,13 @@
     }
     if (map.setSky) map.setSky(resolve(SKY, theme));
     if (map.setLight) map.setLight(resolve(LIGHT, theme));
-    if (satOn) { satOn = false; setSatelliteLook(map, true, theme); }
+    if (satOn) { satOn = false; setSatelliteLook(map, true, theme); } else wideRoads(map, wide);
   }
 
   // How the drawn map changes on top of the satellite photo:
   // land colours go, roads become fine see-through lines, labels turn white
   const SAT_HIDE = ["landuse", "landuse-sport", "building-shadow", "landcover", "park", "park-edge", "water", "water-shore", "waterway",
-    "building-flat", "road-casing", "road-motorway-casing", "road-tunnel", "road-path", "rail-hatch", "boundary-glow"];
+    "building-flat", "road-highway-edge", "road-ramp", "road-main-edge", "road-casing", "road-motorway-casing", "road-tunnel", "road-path", "rail-hatch", "boundary-glow"];
   const DARK_HALO = "rgba(0,0,0,0.72)";
   const SAT_PAINT = {
     "road-minor":    { "line-color": "#FFFFFF", "line-opacity": 0.38 },
@@ -775,6 +825,7 @@
         map.setPaintProperty(id, prop, on ? SAT_PAINT[id][prop] : normal);
       }
     }
+    wideRoads(map, wide);
   }
 
   // Map type and details from the Layers panel
@@ -923,8 +974,17 @@
     };
   }
 
+  // The small arrow on one-way roads
+  function drawOneway() {
+    const { c, ctx } = canvas(10, 6, IMG_PR);
+    ctx.fillStyle = "#7F8995";
+    ctx.fill(new Path2D("M0.6 2.4H5.2V0.6L9.6 3L5.2 5.4V3.6H0.6Z"));
+    return { data: ctx.getImageData(0, 0, c.width, c.height), options: { pixelRatio: IMG_PR } };
+  }
+
   // Called by the map whenever a style asks for an image it doesn't have yet
   function makeImage(id) {
+    if (id === "oneway") return drawOneway();
     if (id.startsWith("poi-")) return drawPin(id.slice(4));
     if (id.startsWith("shield-")) return drawShield(id.slice(7));
     return null;

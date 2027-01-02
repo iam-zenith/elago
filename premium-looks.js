@@ -5,8 +5,8 @@
      · a look may change only the colours in ALLOWED. Traffic, arrival times and warnings are not in it,
        and are fixed in ElagoTheme.traffic (theme.js);
      · words on the turn card and road name stay readable (4.5 to 1);
-     · the route line stands out from the land and roads it lies on (3 to 1 in light; its outline helps in dark), and
-       is never close to a traffic colour.
+     · the route line stands out from the land and roads it lies on (3 to 1 in light, on highways by its outline; its
+       outline helps in dark), and is never close to a traffic colour.
    A colour that fails is left out, and the normal one is used. */
 (function () {
   "use strict";
@@ -55,12 +55,12 @@
     map: [
       { id: "paper", name: "Paper",
         light: { map: { land: "#F4F1EA", landLow: "#F1EDE4", residential: "#EFEBE1", commercial: "#F0E9DE", industrial: "#EAE8E3", park: "#CFE3BF", parkEdge: "#B5D0A2", wood: "#C4DBB3", grass: "#D8E8C8",
-          farmland: "#EFEDDB", water: "#A9CFE0", waterDeep: "#98C3D7", shore: "#CBE3EC", waterLine: "#A9CFE0", building: "#E5E0D5", buildEdge: "#D5CEC0", casing: "#D9D3C6" } },
+          farmland: "#EFEDDB", water: "#A9CFE0", waterDeep: "#98C3D7", shore: "#CBE3EC", waterLine: "#A9CFE0", building: "#E5E0D5", buildEdge: "#D5CEC0" } },
         dark: { map: { land: "#24221F", landLow: "#24221F", residential: "#282622", commercial: "#2B2823", industrial: "#272624", park: "#263227", parkEdge: "#33432F", wood: "#233024", grass: "#273428",
           farmland: "#28291F", water: "#14202A", waterDeep: "#101A22", shore: "#24333F", waterLine: "#14202A", building: "#35322C", buildEdge: "#45413A" } } },
       { id: "mist", name: "Mist",
         light: { map: { land: "#EFF2F6", landLow: "#EBEFF4", residential: "#E8ECF2", commercial: "#ECEBF1", industrial: "#E4E8ED", park: "#C5E0D2", parkEdge: "#A9CDBB", wood: "#BBD9CA", grass: "#D0E6DB",
-          farmland: "#E9EFEA", water: "#A6C8EA", waterDeep: "#94BAE0", shore: "#C9DFF4", waterLine: "#A6C8EA", building: "#DFE4EB", buildEdge: "#CDD5DF", casing: "#D3DAE3" } },
+          farmland: "#E9EFEA", water: "#A6C8EA", waterDeep: "#94BAE0", shore: "#C9DFF4", waterLine: "#A6C8EA", building: "#DFE4EB", buildEdge: "#CDD5DF" } },
         dark: { map: { land: "#171C24", landLow: "#171C24", residential: "#1A2029", commercial: "#1C212B", industrial: "#191E27", park: "#18302C", parkEdge: "#23423C", wood: "#172C29", grass: "#19312D",
           farmland: "#1A242A", water: "#0A121D", waterDeep: "#080E17", shore: "#1A293A", waterLine: "#0A121D", building: "#232B37", buildEdge: "#2E3947" } } }
     ]
@@ -78,7 +78,7 @@
     need("ui", "words in the mini window", "#FFFFFF", c.ui["nav-banner"], 4.5);
     need("ui", "words on the Then card", c.ui["nav-on-banner"], c.ui["nav-then"], 4.5);
     if (c.ui.accent) { need("ui", "words on buttons", "#FFFFFF", c.ui.accent, 4.5); need("ui", "coloured words", c.ui["accent-text"], d ? "#1C2634" : "#FFFFFF", 4.5); }
-    ROUTE_LIES_ON.forEach((k) => { if (rgb(c.map[k])) need("route", "route on " + k, c.route.line, c.map[k], 3); });
+    ROUTE_LIES_ON.forEach((k) => { if (rgb(c.map[k])) need("route", "route on " + k, c.route[k === "motorway" && !d ? "casing" : "line"], c.map[k], 3); });
     need("route", "route and its outline", c.route.line, c.route.casing, 1.5);
     traffic.forEach((t) => { if (rgb(c.route.line) && apart(c.route.line, t) < 30) bad.push(["route", "route too close to traffic " + t]); });
     if (rgb(c.map.land)) traffic.slice(0, 4).forEach((t) => { if (apart(c.map.land, t) < 30) bad.push(["map", "land too close to traffic " + t]); });

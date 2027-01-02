@@ -387,8 +387,23 @@
                   "text-max-width": 9, "text-anchor": "top", "text-offset": [0, 0.5], "text-optional": true },
         paint: { "text-color": ["get", "color"], "text-halo-color": "rgba(255,255,255,0.95)", "text-halo-width": 1.6 } });
     }
+    addTrees();
     addRouteLayers();
     add3dLayer();                      // the 3D vehicle, on top of everything
+  }
+
+  // Simple 3D trees (trees.js), among the 3D buildings and under every name. They come and go with the buildings;
+  // satellite photos show the real ones
+  function addTrees() {
+    if (!window.ElagoTrees || map.getLayer("trees")) return;
+    try {
+      map.addLayer(ElagoTrees.layer({
+        show: () => buildings3DOn && prefs.type !== "satellite",
+        look: () => ({ wood: ElagoTheme[theme].map.wood, dark: theme === "dark" }),
+        still: () => reduceMotion.matches,
+        fewer: isMobile && document.documentElement.classList.contains("lite")
+      }), "water-name-line");
+    } catch (e) { console.warn("Trees:", e.message); }
   }
 
   const emptyFC = () => ({ type: "FeatureCollection", features: [] });

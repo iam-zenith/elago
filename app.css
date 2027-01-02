@@ -1008,8 +1008,8 @@ body.page-open .panel { z-index: 12; top: calc(var(--page-top, 72px) + 10px); ma
 /* Little drawn previews of each map type */
 .thumb-default {
   background:
-    linear-gradient(115deg, transparent 46%, #fff 46%, #fff 54%, transparent 54%),
-    linear-gradient(25deg, transparent 60%, #F8D49A 60%, #F8D49A 66%, transparent 66%),
+    linear-gradient(115deg, transparent 46%, #D8E0E7 46%, #D8E0E7 54%, transparent 54%),
+    linear-gradient(25deg, transparent 60%, #8AA4C0 60%, #8AA4C0 66%, transparent 66%),
     radial-gradient(circle at 78% 26%, #4DB6E4 0 18%, transparent 19%),
     radial-gradient(circle at 22% 78%, #93DE8F 0 22%, transparent 23%),
     #EEF3EA;
