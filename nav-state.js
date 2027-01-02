@@ -58,7 +58,7 @@
       const f = loc.fix, at = nav.on && nav.target ? nav.target : f ? [f.lon, f.lat] : null, h = fn.currentHeading(), c = camera();
       const m = { b: Math.round(nav.on ? nav.targetBearing || 0 : h == null ? 0 : h), z: c.zoom, t: c.pitch, near: c.near, nav: nav.on && !nav.arrived };
       if (at) m.p = [round(at[0], 6), round(at[1], 6)];
-      if (nav.on) m.i = nav.idx;
+      if (nav.on) { m.i = nav.idx; m.still = !nav.moving; }      // still: a dot instead of the arrow, as on the phone
       return m;
     }
     // The whole route line, and a name for it that changes when the route does

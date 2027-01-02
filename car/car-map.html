@@ -42,7 +42,7 @@
     var img = ElagoStyle.makeImage(e.id);
     if (img) map.addImage(e.id, img.data, img.options);
   });
-  function arrowImage() {
+  function arrowImage(still) {
     var S = 112, c = document.createElement("canvas"), g = c.getContext("2d");
     c.width = c.height = S;
     // Same puck as on the phone, around the exact centre: a white disc with a soft shadow and a blue arrow,
@@ -50,6 +50,8 @@
     if (!dark) { g.shadowColor = "rgba(4,18,48,0.5)"; g.shadowBlur = 10; }
     g.beginPath(); g.arc(56, 56, 42, 0, 7); g.fillStyle = dark ? "rgba(40,121,208,0.82)" : "#FFFFFF"; g.fill();
     g.shadowColor = "transparent";
+    // Standing still: a round dot in the arrow's place
+    if (still) { g.beginPath(); g.arc(56, 56, dark ? 17.4 : 18.7, 0, 7); g.fillStyle = dark ? "#FFFFFF" : "#1A73E8"; g.fill(); return { width: S, height: S, data: new Uint8Array(g.getImageData(0, 0, S, S).data.buffer) }; }
     if (dark) { g.translate(56, 56); g.scale(0.9, 0.9); g.translate(-56, -56); }
     g.beginPath(); g.moveTo(56, 28); g.lineTo(77.9, 78.8); g.lineTo(56, 69.1); g.lineTo(34.1, 78.8); g.closePath();
     g.lineJoin = "round"; g.lineWidth = 4.4; g.strokeStyle = g.fillStyle = dark ? "#FFFFFF" : "#1A73E8"; g.fill(); g.stroke();
@@ -59,6 +61,7 @@
     var W = ["interpolate", ["linear"], ["zoom"], 5, 4.8, 13, 8.4, 18, 17], C = ["interpolate", ["linear"], ["zoom"], 5, 7.8, 13, 12.6, 18, 23.5];
     var round = { "line-join": "round", "line-cap": "round" }, under = map.getLayer("road-shield") ? "road-shield" : undefined;
     map.addImage("me", arrowImage(), { pixelRatio: 2 });
+    map.addImage("me-still", arrowImage(true), { pixelRatio: 2 });
     ["route", "near", "traffic", "end", "pins", "me"].forEach(function (id) { map.addSource(id, { type: "geojson", data: fc() }); });
     // Both borders first, then both blue lines, so the two parts of the route look like one
     ["route", "near"].forEach(function (s) { map.addLayer({ id: s + "-case", type: "line", source: s, layout: round, paint: { "line-color": ElagoTheme[dark ? "dark" : "light"].route.casing, "line-width": C } }, under); });
@@ -72,7 +75,7 @@
       "circle-color": ["match", ["get", "kind"], "camera", "#2563EB", "works", "#EE7B00", "lanes", "#EE7B00", "hazard", "#D99400", "flood", "#1A7ED4", "object", "#8A4FE0", "#D0103A"] } });
     map.addLayer({ id: "pin-text", type: "symbol", source: "pins", layout: { "text-field": ["get", "label"], "text-font": ["Noto Sans Bold"],
       "text-size": 15, "text-anchor": "left", "text-offset": [1.1, 0], "text-optional": true }, paint: { "text-color": "#C8102E", "text-halo-color": "#fff", "text-halo-width": 2 } });
-    map.addLayer({ id: "me", type: "symbol", source: "me", layout: { "icon-image": "me", "icon-rotate": ["get", "b"], "icon-size": 1.17,
+    map.addLayer({ id: "me", type: "symbol", source: "me", layout: { "icon-image": ["case", ["get", "still"], "me-still", "me"], "icon-rotate": ["get", "b"], "icon-size": 1.17,
       "icon-rotation-alignment": "map", "icon-pitch-alignment": "map", "icon-allow-overlap": true, "icon-ignore-placement": true } });
     ready = true;
     recolor();
@@ -109,7 +112,7 @@
   function drawMe(k) {
     if (!ready || !at) return;
     set("near", line(route.length ? [at.p].concat(route.slice(nextCorner(k || 0), cut + 1)) : []));
-    set("me", fc([{ type: "Feature", properties: { b: at.b }, geometry: { type: "Point", coordinates: at.p } }]));
+    set("me", fc([{ type: "Feature", properties: { b: at.b, still: !!last.still }, geometry: { type: "Point", coordinates: at.p } }]));
   }
 
   /* The camera: the phone's auto-zoom (closer and flatter near a turn, wider when fast) with the phone's own

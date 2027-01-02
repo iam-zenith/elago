@@ -769,7 +769,7 @@
     scheduleHeading();
     updatePlaceDistance();
     if (!$("searchSheet").hidden) refreshDistances();
-    if (nav.on) navOnFix(fix); else onRouteFix();
+    if (nav.on) { noteMoving(fix); navOnFix(fix); } else onRouteFix();
   }
 
   function onPositionError(err) {
@@ -6290,6 +6290,7 @@
     renderMute();
     renderMini();
     hideNotice("trip");
+    setMoving(false);                 // a dot until you move
     meEl.classList.add("nav");
     if (meMarker && meMarker.setPitchAlignment) meMarker.setPitchAlignment("map"); // arrow lies on the road and moves with the map
     nav.signal = null;
@@ -6438,6 +6439,7 @@
     if (ask.rec) finishListening(true);
     ["navBanner", "navBar", "navSide", "navArrive", "navSpeed", "navRecenter", "avatarSheet"].forEach((id) => { $(id).hidden = true; });
     setNavMore(false);
+    clearTimeout(motion.timer);
     meEl.classList.remove("nav", "sig-left", "sig-right", "is-3d");
     nav.signal = null;
     alignAvatar();
@@ -8412,7 +8414,7 @@
         const n = parseInt(c.slice(1), 16), pale = 0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255) > 215;
         const own = pale || c.toUpperCase() === AVATAR_COLORS[0] ? "" : ' style="--puck-own:' + c + '"';
         return '<g class="av puck"' + own + '><circle class="puck-base" cx="32" cy="32" r="24"/>' +
-          '<path class="puck-arrow" d="M32 16 44.5 45 32 39.5 19.5 45Z"/></g>';
+          '<path class="puck-arrow" d="M32 16 44.5 45 32 39.5 19.5 45Z"/><circle class="puck-dot" cx="32" cy="32" r="10.7"/></g>';
       }
     }
   }
@@ -8489,6 +8491,48 @@
       av3.raf = requestAnimationFrame(tick);
     };
     av3.raf = requestAnimationFrame(tick);
+  }
+
+  /* ---------- Moving or standing still ----------
+     The arrow is there while you move. Standing still, and at the start until you first move, it's a round dot
+     (.me.still in app.css). Every new GPS reading of a drive comes here once. */
+  const MOTION = { go: 0.8, goRough: 1.2, sure: 2,   // metres a second: three readings of "go" in a row (rough GPS: "goRough"), or one of "sure", and you move
+                   stop: 0.5, calm: 2500, quiet: 8000 };   // a dot again after "calm" ms below "stop", or "quiet" ms without any news
+  const motion = { hint: 0, calm: false, timer: 0, at: 0, from: null };
+  function setMoving(on) {
+    clearTimeout(motion.timer);
+    motion.hint = 0; motion.calm = false;
+    if (!on) motion.from = null;
+    nav.moving = on;
+    meEl.classList.toggle("still", !on);
+  }
+  function dotAfter(ms) { clearTimeout(motion.timer); motion.timer = setTimeout(setMoving, ms, false); }
+  function noteMoving(fix) {
+    const now = performance.now(), gap = now - motion.at, v = fix.speed, known = v != null && v >= 0;
+    motion.at = now;
+    const going = known ? v >= (nav.moving ? MOTION.stop : fix.acc > 15 ? MOTION.goRough : MOTION.go) : gettingAway(fix, now);
+    if (!nav.moving) {
+      if (!going) { if (known) motion.hint = 0; return; }
+      if (++motion.hint < (known ? 3 : 2) && !(known && v >= MOTION.sure)) return;
+      setMoving(true);
+    }
+    if (going) { motion.calm = false; dotAfter(Math.min(30000, Math.max(MOTION.quiet, gap * 2.5))); }   // some devices report only now and then
+    else if (known && !motion.calm) { motion.calm = true; dotAfter(MOTION.calm); }
+  }
+  // Computers don't say how fast you go. There you move when you get further and further away from where you
+  // were, by more than the reading's own error: one jump to another spot and back isn't moving.
+  function gettingAway(fix, now) {
+    const acc = fix.acc || 0, here = { p: [fix.lon, fix.lat], acc, d: 0, t: now }, was = motion.from;
+    if (!was || acc < was.acc * 0.6) { motion.from = here; motion.hint = 0; return false; }      // the first, or a much better one
+    const d = distanceM(was.p, here.p);
+    if (nav.moving) {
+      if (d <= Math.max(4, acc * 0.3)) return false;
+      motion.from = here;
+      return true;
+    }
+    if (d > Math.max(10, acc, was.acc) && d > was.d + Math.max(2, acc * 0.1)) { was.d = d; was.t = now; return true; }
+    if (was.d && now - was.t > 8000) { motion.from = here; motion.hint = 0; }                    // no further since then: it was a jump
+    return false;
   }
 
   /* ---------- Turn signals ----------

@@ -1519,9 +1519,15 @@ body.navigating :is(.ask-card, .toast)::before { display: none; }
 .me-arrow .puck { filter: drop-shadow(0 0 3px var(--puck-shadow)); }
 .puck-base { fill: var(--puck-base); stroke: none; }
 .puck-arrow { fill: var(--puck-own, var(--puck-arrow)); stroke: var(--puck-own, var(--puck-arrow)); stroke-width: 2.5; stroke-linejoin: round; }
+/* Standing still, and at the start until you move: a round dot in the arrow's place, in the arrow's colour */
+.puck-dot { fill: var(--puck-own, var(--puck-arrow)); stroke: none; opacity: 0; }
+.me-arrow .puck-arrow, .me-arrow .puck-dot { transition: opacity 0.25s; }
+.me.still .puck-arrow { opacity: 0; }
+.me.still .puck-dot { opacity: 1; }
 /* At night the colours swap: the road shows softly through the disc, so there's no shadow under it */
 .theme-dark .puck-base { fill: var(--puck-own, var(--puck-night)); fill-opacity: 0.82; }
 .theme-dark .puck-arrow { fill: var(--puck-night-arrow); stroke: var(--puck-night-arrow); transform: scale(0.9); transform-origin: 32px 32px; }
+.theme-dark .puck-dot { fill: var(--puck-night-arrow); transform: scale(0.93); transform-origin: 32px 32px; }
 .theme-dark .me-arrow .puck, .theme-dark .avatar-opt .puck, .theme-dark .avatar-preview .puck { filter: none; }
 .puck-halo { fill: var(--puck-halo); stroke: none; opacity: 0; transition: opacity 0.4s; }
 .me.low-acc:not(.stale) .puck-halo { opacity: 1; }
