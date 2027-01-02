@@ -676,7 +676,7 @@ PC Image - ICT Komtar, Penang	35253	20248	259	99	1	1d Jalan Penang, George Town,
 PETRONAS - Jalan Masjid Negeri	15542	39270	41	99	0	427, Jln Masjid Negeri, George Town, 11600	+6046578472
 PG Chinese Muslim Cuisine	37615	15337	139	99	1	24A, Lebuh Leith, George Town, 10200	+60183558018
 PPKK & ILKKM Pergigian Georgetown, Pulau Pinang	18824	16148	56	99	1	4 Jalan Sepoy Lines, George Town, 10350	+6042299233
-PUMA Gurney Plaza	22931	4420	239	99	1	170-01-57/58, First Floor, Plaza Gurney, Persiaran Gurney, 10250 Penang	
+PUMA Gurney Plaza	19751	2473	239	99	1	170-01-57/58, First Floor, Plaza Gurney, Persiaran Gurney, 10250 Penang	
 Pacific Bakery	34616	20163	68	99	1	Arked Penang 1, L1 , Komtar , Jalan Penang , Georgetown , 10000 Puala Pinang, George Town, 10300	+601128508023
 Palm Mansion Boutique Suites	41722	17053	1	99	1	76-88, China St, George Town, 10200	+60124221858
 Pandora	20104	2219	228	99	1	Plaza Gurney, Lot 170-01-12A, First Floor, Persiaran Gurney, George Town, 10250	+6042288198
@@ -968,7 +968,7 @@ The Chicken Rice Shop	19495	2233	152	99	1	Unit 170-B1-05B Basement 1 Plaza Gurne
 The Coffee Bean & Tea Leaf	26931	7895	10	99	0	Lot G-12, Ground Floor, Gurney Walk No. 18 Persiaran Gurney Georgetown, George Town, 10250	+6042868359
 The Coffee Bean & Tea Leaf	20354	2422	10	99	0	Unit No. G-03 Retail Space 1, Ground Floor, G Hotel 168A, Persiaran Gurney Georgetown, George Town, 10250	+6042958972
 The Coffee Bean & Tea Leaf	20064	6223	10	99	0	No:9-1-01, Moulmein Rise, Jalan Moulmein, Pulau Tikus Georgetown, George Town, 10350	+6042263066
-The Coffee Bean & Tea Leaf	21720	8508	10	99	0	No:9-1-01, Moulmein Rise, Jalan Moulmein, Pulau Tikus Georgetown Penang 10350, George Town	+6046046376
+The Coffee Bean & Tea Leaf	21720	8508	10	0	0	No:9-1-01, Moulmein Rise, Jalan Moulmein, Pulau Tikus Georgetown Penang 10350, George Town	+6046046376
 The Daily Dose Cafe	40408	16192	2	99	0	36 Lorong Stewart, George Town, 10200	+60124388373
 The Edison George Town	38524	15185	1	99	0	15 Lebuh Leith, George Town, 10200	+6042622990
 The FOUNDERS Hutton	35407	16105	28	99	1	17 Jalan Hutton, George Town, 10050	+60187735303
@@ -1900,7 +1900,7 @@ He Jia Huang 合家欢煮炒茶室	3191	32673	11	97	1	102A-2, Farlim Square Jala
 Hejmo Suites, George Town	27744	10070	78	97	1	Jalan Sultan Ahmad Shah, George Town, 10450	+60142536078
 Heng Furnishing	3658	27448	86	97	1	23E, Jalan Air Itam, Air Hitam, 10460	+6048288268
 Heritage House	40607	19500	225	97	0	25, Lbh Armenian, George Town, 10200	+60104523839
-Hertz	35140	15495	8	97	1	L1 128-128A JALAN TRANSFER, PENANG, 10500	+6042268602
+Hertz	35140	15495	8	97	0	L1 128-128A JALAN TRANSFER, PENANG, 10500	+6042268602
 Hidden Bar	36557	21536	5	97	1	63, Jalan Magazine, George Town, 10300	+60164992299
 Hillside Retreat Penang	1354	24397	1	97	1	Bukit Bendera	+60198858951
 Hock Kee Seafood	23227	31432	11	97	1	330E-1, Harmony Square, Jalan Perak, Lintang Slim, Jelutong, 11600	+60124597023
@@ -2947,7 +2947,7 @@ Yik Kheng Kee Cafe 益群居	36511	18311	11	95	1	161, Lebuh Kimberley, George To
 Yume Studio	40078	20029	28	95	1	34, Lbh Acheh, George Town, 10450	+60164489119
 ZOOM HOTEL	31630	18272	1	95	0	49 Jalan Zainal Abidin, George Town, 10400	+6042290824
 Zheng Xiang Yam Rice	31630	16421	11	95	1	11, Jalan Rangoon, George Town, 11450	+6042290355
-senQ Digital Station	7503	27020	144	95	1	Senq Sunshine Central Mall, 13 Jalan Thean Tek, Air Hitam, 11500	+601110888306
+senQ Digital Station	2946	31796	144	95	1	Senq Sunshine Central Mall, 13 Jalan Thean Tek, Air Hitam, 11500	+601110888306
 啊牛云吞面专卖店	38371	19180	399	95	1	152 Lebuh Carnarvon, George Town, 10100	+60124424359
 夜市Lok Lok - Sungai Pinang	19575	25250	11	95	1	24 Medan Sungkai, George Town, 10460	+60164638015
 大肥Laksa	28029	31684	44	95	1	Lebuh Perak, Jelutong	
@@ -4437,7 +4437,7 @@ Ali Nasi Kandar	28729	21669	139	89	0	George Town
 Aquacult Studio	41460	20687	390	89	1	156A, Victoria St, George Town, 10300	+60124237147
 Arbway	30503	21186	2	89	1	216, Jalan Dato Keramat, George Town, 10150	+60142318286
 Asia Klinik Batu Lanchang	14409	35612	460	89	1	50, Jalan Masjid Negeri Taman Green Lane Jelutong, George Town, 11600	+60143060376
-Athens Fitness Sunshine Central Mall	9443	26673	49	89	1	Level 4, Sunshine Central, Jalan Thean Teik, Bandar Thean Teik, George Town, 11500	+60194963555
+Athens Fitness Sunshine Central Mall	2730	32026	49	89	1	Level 4, Sunshine Central, Jalan Thean Teik, Bandar Thean Teik, George Town, 11500	+60194963555
 BONIA	25935	7339	135	89	1	53 Persiaran Gurney, George Town, 10250	+6042280199
 Balai Rakyat Jalan Patani	29078	24068	72	89	0	Jalan Patani, George Town, 10150	
 Barkita	39674	16797	2	89	0	77, Love Ln, George Town, 10200	+60165593202
@@ -4654,7 +4654,7 @@ Xinya Spa and Beauty	14438	35809	23	89	1	56, Jalan Masjid Negeri Taman Guan Joo 
 Xuan Hong Tang Restaurant	38627	19681	11	89	1	10, Lorong Carnarvon, George Town, 10100	+60165031300
 Ying Her Kopitiam	31778	19094	10	89	1	104 E, Jln Macalister, George Town, 10400	+601112559309
 Zatshen Sdn. Bhd.	38684	21469	299	89	1	No. 470 (Ground Floor) Eng Hock Building, Beach St, George Town, 10300	+6042614423
-chimac_station	24018	7875	177	89	1	3A-G-6, Straits Quay, Jalan Seri Tg Pinang, Tanjong Tokong	+601116369748
+chimac_station	24018	7875	177	0	0	3A-G-6, Straits Quay, Jalan Seri Tg Pinang, Tanjong Tokong	+601116369748
 eSaver Optical | Pinang George Town	31721	27144	258	89	1	Kompleks Adorna Gold, Jalan Brick Kiln, George Town, 10300	+60164166643
 iTCM Healthcare Centre	25769	12732	281	89	0	No 2, 3rd Floor, Jalan Padang Victoria, George Town, 10400	+601155881919
 vietnam pho	32688	15495	552	89	1	Jalan Burma, George Town, 10450	
@@ -4762,7 +4762,6 @@ Kek Ooi & Lee Hong	43098	18521	342	88	1	1st Floor, 53, Beach St, George Town, 10
 Kheng Hoe Beer Garden	9465	26670	2	88	1	George Town, 11400	+6048281206
 Klinik Desa Sg. Gelugor	22926	50542	34	88	1	Jalan Akuarium, Gelugor, 11700	+6045982978
 Klinik Pergigian Ting Prestige Dental	24553	20090	35	88	1	80-G(Tingkat Bawah, Jln Perak, George Town, 10150	+6042290980
-Klinik ihealth Bayan Lepas	30720	28672	188	88	0	Bayan Point, 1 Medan Kampung Relau, Bayan Lepas, 11900	+60164261387
 Kuang Huat Enterprise	19712	36592	150	88	1	80, Jln Tan Sri Teh Ewe Lim, Jelutong, 11600	+60164481511
 LBL Laundry Services	597	38725	100	88	1	4-A, Medan Angsana 2, Air Hitam, 11500	+6048271908
 LaundryHub Greenlane Heights	10575	36483	100	88	1	D-1-5, Hunza Complex, Jalan Gangsa, George Town, 11600	+60143409898
@@ -5380,7 +5379,6 @@ Hashumi Tereemi Roti Bakar	22391	22428	2	85	1	18 Jalan Dato Keramat, George Town
 Hearing Partners - Hearing Clinic in Tanjung Tokong	17994	433	567	85	1	15-G, Jalan Tanjong Tokong, Tanjung Tokong, 10470	+60108317098
 Heng Kee Char Koay Teow	35276	22334	2	85	1	67D, Lebuh Presgrave, George Town, 10300	+60164806702
 Hock cafe 现煮粿条汤	32881	23303	74	85	1	33 Jalan C. Y. Choy, George Town, 10300	+60164424077
-Hon Jeh Agency	31869	13929	270	85	0	Wisma Aia , Level 8 , Straits Quay Office Block, Jalan Seri Tanjung Pinang, 10470 Penang, Tanjong Tokong	+60164649291
 Hong Xiang Bak Kut Teh	32441	19356	11	85	0	88, Jln Macalister, George Town, 10400	+6042298131
 IDP Education Penang - International Education Specialists	22704	7537	26	0	0	441-1-1, Pulau Tikus Plaza, Jalan Burma, Penang, 10350	+6042250220
 IQOS Corner, 7-Eleven Bandar Baru Air Itam	830	38948	31	85	0	5A, Jln Angsana, Bandar Baru Air Itam, (Air Itam), Ayer Itam, 11500	+601800883858
@@ -5621,7 +5619,7 @@ Kopitiam Jie Ping 2020	17305	36353	74	84	1	139 Jalan Tan Sri Teh EWE Lim, Jeluto
 Kwang Beef Noodle	45112	17384	74	84	1	Sri Weld Food Court, George Town	+60164214435
 La vie en MEI GUI Cafe	30310	19663	6	84	0	67 Jalan Irving, George Town, 10400	+60176724567
 Lepak Jer	34833	22830	28	84	0	92, Lebuh Mcnair, George Town, 10300	
-Line Pilates Penang	33951	19881	584	84	0	502-I, Jalan Tanjung Bungah, George Town, 11200	+60164527502
+Line Pilates Penang	33951	19881	584	0	0	502-I, Jalan Tanjung Bungah, George Town, 11200	+60164527502
 Lodge 22	18961	6718	17	84	1	22, Lengkok Berjaya, George Town, 10350	+60164433163
 Lowe Grocery	31083	30658	31	84	1	10, Solok Sungai Pinang 3, Jelutong, 11600	+60135557055
 Luo Meow Meow	31897	15189	2	84	1	79, Jalan Nagor, George Town, 10050	+60102919673
@@ -5963,7 +5961,6 @@ Jigerthanda Cafe Dawood Restaurant	41278	17897	147	82	1	Little India, 61, Lebuh 
 Just Duvet Guesthouse	40806	16698	39	82	1	39 Jalan Penang, George Town, 10200	+60164821929
 KIS MOTEL Penang Room For Rental	20889	19700	6	82	0	23 Jalan Utama, George Town, 10460	+60165907557
 KS Coins & Collectibles	40954	17502	602	82	1	70, Jln Masjid Kapitan Keling, George Town, 10200	+60124897099
-Kampungku Restoran	20594	55374	2	82	1	Blok B, 303-3, Krystal Point, 7, Jalan Sultan Azlan Shah, Gelugor, 11900	+60189671411
 Kedai Wantex Trading	34087	20302	729	82	1	235, Jalan Magazine, George Town, 10300	+60124808123
 Koniway Sdn Bhd	30958	34571	222	82	1	45, Jalan Perusahaan Jelutong 3, 11600	+6042831923
 Koperasi Tentera Cawangan Butterworth	62879	29410	512	82	1	15, Jalan Selat, Butterworth, 12000	+6043324480
@@ -6299,7 +6296,6 @@ Cocomelo Pet Hugs	28472	11810	273	80	1	21, Jalan Chow Thye, George Town, 10050	+
 Cosway Pharmacy Island Glades	15815	43990	181	80	0	Lorong Delima 5, Taman Islands Glades, Gelugor, 11700	+6046573835
 Cuckoo Georgetown	35692	19835	45	80	1	Cuckoo Georgetown, George Town, 10300	+60123455285
 Dancenter Penang Street Art Formerly Queen City Hotel	41181	18007	1	80	1	Super OYO 998 Queen City, 63, Queen Street, Little India, Central George Town, North-East, George Town, Penang, Malaysia, Penang-Island	
-DermaSign Malaysia	3368	31460	23	80	0	Island Plaza, 118 Jalan Tanjung Tokong, Tanjong Tokong, 10470	+60124390533
 Education Network Consultants	35146	16290	45	80	1	38-1, Lebuh Dickens, George Town, 10050	+60162827098
 Ehipassiko Buddhist Meditation Society	15089	3379	257	80	0	Behind No, 14A, Jalan Mount Erskine, George Town, 10470	+6042289366
 Emmanuel Haute Couture	29986	19739	337	80	1	8, Lorong Seratus Tahun, George Town, 10400	+60194791747
@@ -6307,14 +6303,14 @@ Eng Ong Heong Trading	31032	17190	135	80	1	39, Jalan Rangoon, George Town, 10400
 Fourier TVET Center Sdn.Bhd	26783	36704	56	80	1	Golden Triangle 29-3-28,27,26 & 23 A   Relau, Jelutong, 11900	+6046371560
 GIATMARA Bukit Gelugor	19854	52710	56	80	1	363R, Jalan Sultan Azlan Shah, Gelugor, 11700	+6046585815
 GURNEY PARAGON MEGA	20343	4492	239	80	1	Shop L2-21, Gurney Paragon Mall, George Town, 10250	
-Gong Cha	26492	7212	58	80	1	Lot 170-B1-K23/25/26, Level B1, Plaza Gurney, Persiaran Gurney, 10250, Pulau Pinang, Malaysia	
+Gong Cha	26492	7212	58	0	0	Lot 170-B1-K23/25/26, Level B1, Plaza Gurney, Persiaran Gurney, 10250, Pulau Pinang, Malaysia	
 Great Life Wellness & Nutrition 健康瘦身	18630	42342	730	80	1	30 Lebuhraya Gelugor, Jelutong, 11600	+60126776397
 Gurney port cafe	18602	412	3	80	1	Gurney Dr, George Town, 10250	+601175763677
 HCMS Management Sdn. Bhd.	26885	21958	45	80	1	1 Sri Pelangi, Jalan Bukom, George Town, 10150	+6042261717
 HS Colazione Healthy Station by Chulia	38530	16412	304	80	1	352 Lebuh Chulia, George Town, 10200	+60124945719
 Hairz Station	26982	33243	111	80	1	The H2O, 301-3A-7, Jalan Jelutong, 11600	+60163338939
 HeartWarming Studio	16663	44379	72	80	1	2, Jalan Yeap Chor Ee, Gelugor, 11700	+601122808888
-Hertz	31470	21571	107	80	1	L1 128-128A Jalan Transfer, Penang	
+Hertz	31470	21571	107	0	0	L1 128-128A Jalan Transfer, Penang	
 Hock Seng Coffee Shop	26482	29585	10	80	0	56A, Lorong Perak, Jelutong, 11600	+60124002700
 Home Cafe Penang	36488	18644	211	80	1	12a Jalan Sungai Ujong, George Town, 10100	+601111343194
 Horangi Korean Kitchen	33285	20529	177	80	1	Jalan Dato Keramat, George Town, 10150	+60182788853
@@ -6399,7 +6395,7 @@ Sri Muthu Mariamman Temple	22300	21156	264	80	1	691, Lorong Kulit, George Town, 
 Standard Chartered	20838	3792	328	80	0	L3.01, L3.02, L3.02A, L3.04 & L3.A4, Third Floor, Gurney Paragon Mall, 163D, Gurney Drive, 10250 Georgetown, Penang	
 Sunway Ceria	6440	60855	6	80	1	Sunway Ceria, Persiaran Bukit Gambir, Gelugor, 11700	+6046557455
 Surau Ar-Rahman	38729	24713	36	80	1	42a, Gat Lebuh Macallum, George Town, 10300	+60183891696
-Swarovski	26629	1705	228	80	0	Lot G10 GURNEY PARAGON MALL 163D-1-10, PERSIARAN GURNEY, GEORGETOWN, 10250 PENANG, Malaysia	
+Swarovski	26629	1705	228	0	0	Lot G10 GURNEY PARAGON MALL 163D-1-10, PERSIARAN GURNEY, GEORGETOWN, 10250 PENANG, Malaysia	
 Swettenham Pier Cruise Terminal	46798	16589	4	80	0	1, Jalan Tun Syed Sheh Barakbah, George Town, 10200	+6042102350
 TERANG Cermin Mata	24690	21170	258	80	1	491, Jalan Dato Keramat, George Town, 10150	+601157528531
 TT Auto Garage	14534	38506	61	80	1	88H, Jln Masjid Negeri, George Town, 11600	+60134466666
@@ -7216,7 +7212,6 @@ Coffee Junkie	38769	16652	28	77	1	401 Lebuh Chulia, Georgetown, 10200	+601246098
 Coffee Lane	38118	16405	10	77	0	435 Lebuh Chulia, Georgetown, 10200	+6042263350
 Cold Storage	19348	2931	13	77	0	Gurney Plaza, Georgetown, 10250	+6042290390
 Coliseum Club	30213	14945	21	77	0	16 Anson Road, George Town, 10050	
-Collect All Card Shop	16605	65352	28	77	0	723D-2, Vanda Business Park, Gelugor, 11700	
 Colourful Professional MakeUp House	20013	32048	400	77	0	Jalan Van Praagh, Georgetown, 11600	
 Commisioner Of Oaths	35094	20074	746	77	0	P 202 upstairs, George Town, 10300	+60125065287
 Common Social	36090	14579	28	77	0	75 Sri Bahari Road, George Town, 10050	
@@ -7508,7 +7503,7 @@ Ginmit Furniture	10188	23274	86	77	0	1-1-4 & 1-2-4 Jalan P. Ramlee, George Town,
 Girl Guides Association	14643	24319	30	77	0	260 Jalan Air Itam, George Town, 10460	+6042282566
 Gizwiz Studio	27864	9911	46	77	0	Suite 1A, 16th floor, Wing A, Northam Tower, Georgetown	+6042289931
 Go Noodles House 有間麵館	19723	2613	399	77	0	170-07-02/03 Gurney Plaza, George Town, 10250	+6043732343
-Go Sushi By Little June	32198	19888	175	77	0	102-C-04 New World Park, George Town, 10050	
+Go Sushi By Little June	32489	15414	175	77	0	102-C-04 New World Park, George Town, 10050	
 Goh Gin Seong 吳連祥咖啡粉	36129	19255	395	77	0	188 Prangin Road, George Town, 10100	
 Golden And Prosperity Food Restaurant	36784	16391	44	77	0	51 Kampung Malabar, Georgetown, 10100	
 Golden Chang Thai BBQ & Steamboat	27642	21215	186	77	0	354 Dato' Kramat Road, Georgetown, 10150	
@@ -9022,7 +9017,6 @@ The Nook Books and Coffee by Wiki	38513	21030	28	77	0	4. Halaman Khoo Cheow Teon
 The North	32904	18711	28	77	0	28 Kinta Lane, Georgetown, 10400	
 The Oasis	16748	48907	123	77	0	Lorong Buah Pala, Gelugor, 11700	+60125311628
 The Original Master Wok 大圣	16384	36054	11	77	0	210 Batu Lanchang Road, Jelutong, 11600	
-The Pacific Insurance Berhad	32790	12824	270	77	0	A-3-7 & 8, Vantage Desiran Tanjung, Tanjung Tokong, 10470	+6048931757
 The Perfect Feed	37154	15517	125	77	1	36, Leith Street, Georgetown, 10200	+60164160717
 The Perfect Gift (Hamper & Flower)	15530	39409	351	77	1	549, Jalan Masjid Negeri, Jelutong, 11600	+6046588411
 The Press	42825	20329	768	77	1	2 Gat Lebuh Chulia, Georgetown, 10300	+60124024042
@@ -9489,6 +9483,7 @@ tmt by Thunder MATCH	36061	20944	380	77	0	Komtar Lot 3.03, Level 3, Jalan Penang
 黎记面家 Loy Kee Noodles House	20212	20983	665	77	0	Jalan Air Itam, Georgetown, 10460	
 黑人 Lok Lok - Boat Food Court	41687	20406	32	77	0	Lebuh Vitoria, George Town, 10300	
 쉼표 Shwim Pyo	7162	62370	177	77	0	Ivory Plaza, Gelugor, 11700	+60188237171
+Mae De Cor	31254	14675	25	77	0	No. 222, 2nd Floor, Penang Plaza, 10050	+6042262861
 4our Sports Bar	43451	15704	2	76	1	4, Lebuh Penang, George Town, 10200	+60164414897
 66 Unisex Hair Saloon	20838	38178	224	76	1	47, Jalan Penaga, Jelutong, 11600	+60124020866
 AED @ Balai Rakyat Batu Lanchang	17174	37930	525	76	0	Lintang Batu Lancang, Jelutong, 11600	
@@ -9644,6 +9639,7 @@ vivoMobileInt	35908	20971	53	76	1	Lot No2-15, Second Floor 1st Avenue Mall, 182,
 檳城惠南聯鄉會	35504	22606	146	76	0	46 Lebuh Presgrave, George Town, 10300	
 牛干冬小食街	39628	17091	2	76	0	283, Lbh Chulia, George Town, 10200	
 联公司批发商 Syarikat Lean & Wholesaler	42990	19550	488	76	0	272b Lebuh Victoria, George Town, 10200	
+Ameer Mini Kiosk	35982	19923	10	76	0	Atrium Prangin Mall Komtar, Jalan Dr Lim Chwee Leong, 10100 Penang, Batu Caves, 68100	+60133777526
 2023协和小学6c班	28677	13637	40	75	1	219 Jalan Burma, George Town, 10400	+60129218134
 70's Ice	41977	20936	167	75	1	78, Gat Lebuh Armenian, George Town, 10300	+60164703038
 A2B | Adyar Ananda Bhavan • Penang	41989	17774	60	75	1	King Street, George Town, 10200	+6046386786
@@ -9928,7 +9924,6 @@ Penang Hospice Society	17003	23296	98	74	0	Jalan Air Itam, George Town
 Penang Snake Temple Bayan Baru	7219	25196	257	74	1	Bayan Baru, Air Hitam	
 Penang Weight Loss Clinic & Surgery	27295	10526	649	0	0	1 Jalan Pinang 1, Bukit Mertajam, 14000	+60135255494
 Persatuan Seni Silat Cekak Malaysia	17169	47647	98	74	1	110, Jalan Bunga Raya, Gelugor, 11700	+60125623741
-Pos Laju	34713	19501	82	74	0	No. 723Z-1, Vanda Business Park, Jalan Sungai Dua, George Town, 11700	
 Pure Harmony Beauty and Wellness	23870	6275	224	74	1	39, Lorong Birch, George Town, 10250	+60125492424
 Pusat Latihan MBPP	42831	18746	72	74	0	10200, 63-71, Beach St, George Town	
 Pusat Pengajian Komunikasi, Universiti Sains Malaysia	16821	63210	63	74	1	Bayan Lepas	
@@ -9995,7 +9990,7 @@ the Mayfair Gymnasium	32557	12114	42	74	0	Jalan Sultan Ahmad Shah, George Town
 新南成神料专卖店 Sin Lum Seng	40948	16518	135	74	1	37 Lorong Stewart, George Town, 10200	+6042611614
 新记小炒 Xin Kee Cuisine	30975	18980	147	74	1	63, Jln Macalister, George Town, 10400	+60147533161
 普陀岩	33359	24202	307	74	0	182, Jalan C.Y. Choy, George Town, 10300	
-槟城丰收教会	31209	16918	145	74	0	77-4B-1 Penang Times Square, George Town, 10150	
+槟城丰收教会	31499	21555	145	74	0	77-4B-1 Penang Times Square, George Town, 10150	
 槟城九皇爷素食	17442	36334	74	74	0	Jalan Tan Sri Teh Ewe Lim, Jelutong, 11600	
 玄武關『龍虎財神』	35402	28952	90	74	0	St Ghaut, No 294, Pengkalan Weld, Off, Lebuh Macallum, George Town, 10300	
 秦庄 Karpal Singh	34338	32241	6	74	0	29D-03-01,02,03,Maritime Suite, Persiaran Karpal Singh,11600 Jelutong Penang, Malaysia.	
@@ -10303,7 +10298,7 @@ Sis Honey X Fareha Hijab	36369	15386	25	72	1	14 Jalan Argyll, George Town, 10050
 Smart Reader Kids Greenlane	13095	34450	106	72	1	29, Jalan Besi, George Town, 11600	+60164829003
 Smart Sensation Education Academia	19080	26578	50	72	1	106, Jln Trengganu, George Town, 10460	+60164820261
 Step to Step Foot Treatment	39435	17444	508	72	1	8c, Lebuh Carnarvon, George Town, 10100	+601135235420
-Sunshine Residence Suites	6155	27296	70	72	1	Sunshine Residence Suites @ Sunshine Central, Jln Thean Tek, Bandar Baru Air Itam, 11500 Ayer Itam, Pulau Pinang, Air Hitam	+60124777932
+Sunshine Residence Suites	6155	27296	70	0	0	Sunshine Residence Suites @ Sunshine Central, Jln Thean Tek, Bandar Baru Air Itam, 11500 Ayer Itam, Pulau Pinang, Air Hitam	+60124777932
 Surau Al Madinah	22743	27506	90	72	0	6-01-12 Greenlane Heights, Jalan Gangsa, George Town, 11600	
 Swettenham Port, Port Klang Cruise Terminal In Penang, Malaysia	46722	16605	6	72	0	George Town	
 Syarikat Ayob Bin Saud	14467	46746	788	72	1	3-01-10, Lorong Delima 20, Off, Jalan Yeap Chor Ee, Gelugor, 11700	+6046594733
@@ -10663,7 +10658,7 @@ TGS Garden Center	39378	17402	298	70	0	6 Jalan Tanjung Tokong, George Town, 1047
 Tadika Rajawali	25537	13564	106	70	0	1, Jalan Khaw Sim Bee, George Town, 10400	+6042266978
 Tamarra_EventSpace	35709	12913	127	70	1	36a Jalan Sultan Ahmad Shah, George Town, 10050	+601112487582
 Tan Tan's BBQ Skewers 碳碳烧烤串	31658	31231	152	70	0	560, Lebuh Sungai Pinang, Jelutong, 10300	
-Tao Cuisine	28717	26881	2	70	1	First Floor, Penang Times Square, Jalan Dato Keramat, 10150 Georgetown, Jelutong	+6042285826
+Tao Cuisine	31440	21500	2	70	1	First Floor, Penang Times Square, Jalan Dato Keramat, 10150 Georgetown, Jelutong	+6042285826
 Taska Sri Monti	11804	38666	106	70	1	25 Jalan Tembaga, George Town, 11600	+6046583716
 Taska Sri Monti	13260	38957	106	70	1	25 Jalan Tembaga, George Town, 11600	+6046583716
 Tata Panipuri	20986	19730	60	70	1	17 Jalan Utama, George Town, 10460	+60124328627
@@ -10739,7 +10734,7 @@ Esteem Stationery and Office Automation	31169	20546	135	69	0	4B, Jalan Irving, G
 Flyt Garage	27784	19353	404	69	0	91, Jalan Siam, George Town, 10400	+60125639693
 Folio Coworking Space Penang	29132	13703	72	69	0	217 Jalan Burma, George Town, 10400	+60128812894
 GLMM	32751	21281	6	69	0	39 Jalan Trang, George Town, 10150	+60186247687
-Gohyang Seafood	44919	18389	135	69	0	LG-01, Gurney Paragon Mall, George Town, 10250	+601117470969
+Gohyang Seafood	20724	4122	135	69	0	LG-01, Gurney Paragon Mall, George Town, 10250	+601117470969
 Gurney 182	19114	949	1	69	0	170 Persiaran Gurney, George Town, 10250	+60163459866
 Gurney Luxe Inn Guest House	19535	1687	1	69	0	14, Solok Gurney 1, George Town, 10250	+60164878516
 HaHa Eyewear	2156	33100	258	69	0	72A-1, FARLIM SQUARE, Jln Pisang Berangan, Air Hitam, 11500	+60103444997
@@ -11236,7 +11231,7 @@ Grab Crab 蟹蟹老板	39110	16839	95	65	0	361 Lebuh Chulia, George Town, 10200	
 HT penang homestay	11730	40272	70	65	0	4, Halaman Tembaga, George Town, 11600	+60164109123
 Holy Spirit Place	20389	56386	145	65	0	17 Jalan Sultan Azlan Shah, Gelugor, 11700	+60194481328
 Hup Huat Corporation Sdn Bhd	22192	8013	135	65	0	244C, Jalan Burma, George Town, 10350	+6042270126
-Impulse Gaming Penang Branch	33109	12884	414	65	0	2F-05 Queensbay Mall, 100 Persiaran Indah, George Town, 11900	+60127404633
+Impulse Gaming Penang Branch	33109	12884	414	0	0	2F-05 Queensbay Mall, 100 Persiaran Indah, George Town, 11900	+60127404633
 International	24962	10832	296	65	0	321G, Jalan Perak, George Town, 11600	+6042822900
 Island Girls' School Rasmi	33871	13202	50	65	0	Jln Sultan Ahmad Shah, Pulau Pinang, George Town, 10050	+6042263402
 Itp Lebuh Victoria	39844	21593	56	65	0	"No. 245, 3rd Floor, Lbh Victoria", George Town, 10300	+6042614257
@@ -11847,9 +11842,8 @@ Lakshmi Tailorings & Academy	26317	28782	45	61	0	88-3-18, Lintang Sungai Pinang,
 Lapang Sasar FRU Pulau Pinang	2059	22901	7	61	0	Jalan Padang Tembak, Air Hitam	+60176995584
 Laser EngraveTech at My Craft Collection	31709	27098	225	61	0	8 Lintang Beringin 10, Batu Maung, 11960	+60129312497
 Leong Sun Chan Sdn Bhd	22221	37957	135	61	0	631, Jalan Jelutong, 11600	+6046583969
-MC Memories Creation	36243	19401	45	61	0	Queensbay Mall, George Town, 11900	+60195059678
 MCW Machinery Engineering and Services	35527	23231	233	61	0	20, Lebuh Tye Sin, George Town, 10300	+60164997138
-MR DIY	43502	16060	430	61	0	Lot 170-04-18, Forth Floor, Plaza Gurney, George Town, 10250	+60389611338
+MR DIY	43502	16060	430	0	0	Lot 170-04-18, Forth Floor, Plaza Gurney, George Town, 10250	+60389611338
 MS. READ Plaza Gurney	19746	2029	310	61	0	Lot 170-2-30/31, Second floor, Plaza Gurney, Persiaran Gurney, George Town, 10250	+6042286066
 Malaysian Institute of Estate Agents	20975	7497	146	61	0	Unit 9, 3rd Floor, Axis Complex, 35, Jalan Cantonment, George Town, 10350	+60183808333
 Marvels Food Supplies Sdn Bhd	16480	30066	138	61	0	35 Halaman Free School, Jelutong, 11600	+60189172019
@@ -11927,6 +11921,7 @@ warung mamak sebelah Masjid Prangin.	35157	18715	28	61	0	George Town
 重慶香辣煲 Spicy Hotpot - Penang	35112	24552	11	61	0	206 Jalan C. Y. Choy, George Town, 10300	+6042610200
 陈老头鱼头米粉	36061	26234	10	61	0	344-G 21, Pengkalan Weld, George Town, 10300	+60165532217
 黄金贼Squidto - 1st Avenue Mall	35874	21203	92	61	0	1st Avenue Mall, George Town	+60124813832
+Juice Works	19692	2418	202	61	0	170-02-41A, Plaza Gurney, Persiaran Gurney, 10250 Penang, Malays,Persiaran Gurney, Petaling Jaya	+60322877066
 14th Penang Company The Boys' Brigade in Malaysia	483	40725	540	60	0	Ground Floor, 4 D, Lorong Semarak Api 1, Air Hitam, 11500	+60124959801
 91 Village Cafe	36727	26306	2	60	0	346 Gat Lebuh Cecil, George Town, 10300	+60149448304
 Acus salon	34361	21334	111	60	0	150, Lebuh Noordin, George Town, 10300	+6042245665
@@ -12012,7 +12007,6 @@ New Bob Rent	13829	6724	107	60	0	11, Jalan Gottlieb, George Town, 10350	+6012418
 Nippon Paint	36864	19012	560	60	0	132, Jalan Pintal Tali, George Town, 10100	+6042617584
 Old Town White Coffee	23552	33476	10	60	0	357 Jalan Perak, Jelutong, 11600	+60165233128
 Om Baramee 泰佛行	28359	18739	90	60	0	Jalan Seang Tek, Georgetown, George Town, 10400	+60143018490
-Organic Oases - Penang	31180	14584	96	60	0	3A-1-13, Straits Quay, Jalan Seri Tanjung Pinang, Tanjung Tokong, George Town, Penang, Tanjong Tokong, 10470	+60164017596
 PGThaiMart	20263	6690	31	60	0	421 Jalan Burma, George Town, 10350	+60124022909
 Papa Laundry	64688	26615	283	60	0	45 Jalan Loader, Butterworth, 12000	+60174949204
 Penang Curry Fish Head Special	13590	51728	16	60	0	Pasar Dan Kompleks  Makanan, Jln Permai,Taman Brown, 11700 Gelugor	+60174459487
@@ -12221,7 +12215,7 @@ Ascension of Life - AOL	15735	5304	287	58	0	2e Halaman Burma, George Town, 10350
 Atomy Jelutong Brilliant Life Center	23358	33222	287	58	0	54-2-7, Wisma Sri Mata, Jalan Van Praagh, Jelutong, 11600	+6042812104
 Authentic Nyonya Zhang	22909	33823	74	58	0	Block 3-G-1, Millenium Food Centre, 2, Jalan Tapah, Jelutong, 11600	+60132065576
 Ayam King's	14443	52187	10	58	0	Berhadapan blok 3a, Gelugor, 11700	+60143821790
-BBQ Express Gurney Paragon	38377	24556	177	58	0	Kelawai Gurney Paragon Mall, George Town, 10250	+60124290747
+BBQ Express Gurney Paragon	20665	4067	177	58	0	Kelawai Gurney Paragon Mall, George Town, 10250	+60124290747
 BRIAN Penang	28916	23382	61	58	0	89a Jalan Sungai Pinang, Jelutong, 10150	+60164918288
 Barbara Moore Gallery	39765	20565	46	58	0	13 Lorong Toh Aka, George Town, 10100	+60164673207
 Beau Brows Beauty House	15331	40709	224	58	0	18 - 2 - 07, Lorong Delima 1, Gelugor, 11600	+6046592012
@@ -12497,7 +12491,7 @@ Yuka Home	28745	12071	1	57	0	24, Solok Tavoy, George Town, 10050	+60165151888
 ZH Bakery & Confectionery Centre	27977	18915	68	57	0	207, Lebuh Melaka, George Town, 10400	+60195209396
 东菇鸡丝面	26840	21935	74	57	0	14 Jalan Bukom, George Town, 10150	+60124301325
 云顶炒饭王子 Genting Fried Rice Prince	14666	43450	74	57	0	Lorong Delima 3, Island Glades, 11700 Gelugor, Pulau Pinang, Malaysia	+60164189001
-养生馆	546	38351	74	57	0	Zus Coffee Farlim Square, 1 Jalan Pisang Embun, Air Hitam, 11500	+601153439877
+养生馆	2218	33120	74	57	0	Zus Coffee Farlim Square, 1 Jalan Pisang Embun, Air Hitam, 11500	+601153439877
 博雅公学-马来西亚 Boya Institute Malaysia	36033	22741	287	57	0	41 Lebuh Presgrave, George Town, 10300	+60123041256
 成兴汽车冷气服务 Seng Hin Auto Air Con Services (Pc0001870-A)	5711	29408	383	57	0	23 Jalan Thean Tek, Air Hitam, 11500	+60134832932
 林记怀旧古玩小铺	36033	17005	351	0	0	1 Jalan Penang, George Town, 10200	+60164822777
@@ -12591,7 +12585,7 @@ Proton Harimau Utara Wong	63067	31205	61	56	0	LOT 199, Jalan Bagan Luar, Butterw
 Qis Pan Mee	21919	19595	11	56	0	kompleks bukit jambul,bayan baru,\nPulau Pinang, Malaysia, Bayan Lepas	+60167307112
 Raffles Hair Studio	35629	19497	111	56	0	Prangin Mall, 33-03-22, Jalan Lim Chwee Leong, George Town, 10100	+60134811818
 Rahim Cafe	20116	37918	2	56	0	Jalan Penaga, Jelutong, 11600	+60164946240
-Redone Center prangin mall Penang Malaysia	20036	18834	156	56	0	prangin mall, George Town, 10100	+60164888466
+Redone Center prangin mall Penang Malaysia	35923	19868	156	56	0	prangin mall, George Town, 10100	+60164888466
 RevBike Utara	31016	20412	439	56	0	35A Jalan Irving, George Town, 10400	+601131706390
 Revonix Hair Studio	24877	28643	224	56	0	89 Jalan Sungai Pinang, Jelutong, 10150	+6042829184
 Ritztu Travel & Tours Sdn Bhd	15666	65508	8	56	0	559 Jalan Sungai Dua, Gelugor, 11700	+6046588681
@@ -12759,7 +12753,6 @@ T2bang Heritage Life Story	32847	21335	135	55	0	39, Jalan Trang, George Town, 10
 Taman Penyayang	26865	19359	129	55	0	George Town	
 Tang Chao 堂潮-潮汕肠粉	20776	36710	147	55	0	52, Jln Tan Sri Teh Ewe Lim, Kampung Batu Lanchang Jelutong, 52, Jln Tan Sri Teh Ewe Lim, Kampung Batu Lanchang, 11600 George Town	+60176991282
 Tasty Toasty Baker Workshop	23534	29475	68	55	0	310-G-02, Superfield Plaza, Jln Perak, George Town, 11600	+60164608861
-Tauke Niao Cafe 老板娘	43474	16098	2	55	0	35-1-20,Golden Triangle 2, George Town, 11900	+60194799521
 The Postcard Shop	42813	20159	28	55	0	57, Gat Lebuh Chulia, George Town, 10200	+60122022638
 The Small Inn	38017	19256	1	55	0	19, Lebuh Kimberley, George Town, 10100	+6042260774
 The Straits Trading Co. Ltd	63027	29863	72	55	0	No. 75, 2nd Flooor, Jalan Selat, Butterworth, 12000	+6043325988

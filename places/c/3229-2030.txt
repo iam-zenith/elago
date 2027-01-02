@@ -1781,7 +1781,7 @@ Tadika Tunas Mesra	61849	57273	106	85	1	35, Jalan Rimbun 6, Masai, 81750	+601268
 Taman Perindustrian Desa Cemerlng	22271	18914	27	85	1	Taman Desa Cemerlang, Ulu Tiram	
 Taman Perindustrian Desa Cemerlng	17555	22221	27	85	1	Taman Desa Cemerlang, Ulu Tiram	
 Taman Seri Molek Perdana, Fasa 2 (Management Office)	3294	46418	1016	85	1	Jalan Seri Molek Perdana 3, Masai, 81100	+60197137817
-Tambayan rooftop shisha lounge n bar~permas city	14364	55592	26	85	1	08-02(block b), Jalan permas utara(Permas city), Johor bahru, 81750	+60167043772
+Tambayan rooftop shisha lounge n bar~permas city	14091	52196	26	85	1	08-02(block b), Jalan permas utara(Permas city), Johor bahru, 81750	+60167043772
 Taste Blissful House	11064	12038	68	85	1	NO17, Jalan Johar 3/1, Ulu Tiram, 81800	+60196644776
 The New Chapter 新篇.站	1741	9859	6	85	0	26a Jalan Gaya 28, Ulu Tiram, 81800	+601162862887
 Tocos Living (M) Sdn Bhd	17003	30069	338	85	1	34, Jalan Gemilang 9, Taman Perindustrian Cemerlang, Ulu Tiram, 81800	+60147748712
@@ -2415,6 +2415,7 @@ iStudy Education	12822	60904	554	78	1	53 Jalan Permas 10/1, Masai, 81750	+607386
 阿弥陀佛方便所	620	42268	257	78	0	14, Jalan Saujana Utama, Johor Bahru, 81100	
 顺康中医针灸药房 Tabib Akupunktur Soon Kang	1780	11897	391	78	1	4a Jalan Gaya 1, Ulu Tiram, 81800	+60167253019
 龙记鱼肉粿條汤	10962	63947	147	78	1	44, Jalan Permas 10/7, Masai, 81750	+60167553440
+MR Dollar	54874	64832	135	78	1	Lot No 0-7, Today's Market, Masai, 81750	+60389611338
 118 Mookata House	6689	14294	3	77	0	23G, Jalan Tanjong 3, Ulu Tiram, 81800	+60163184612
 2Co Eco-Shop	14449	38895	31	77	0	No. 8, Masai, 81750	
 3M AUTO DETAILER - ULU TIRAM	15132	4760	404	77	0	10, JALAN  TIRAM SEJAHTERA 3,TAMAN PERINDUSTRIAN TIRAM SEJAHTERA, ULU TIRAM, 81800	+601155882235
@@ -2809,14 +2810,13 @@ Wistaria R Bistro	11070	63987	5	77	0	38 jalan permas 10/7 taman permas jaya, Mas
 Woodies Grocer	10410	64264	13	77	0	Jalan permas 11, 81750	
 Woodies Grocer	12453	62061	13	77	0	60 Jalan Permas 10/7, Masai, 81750	
 XPERT SERI ALAM	55700	57455	53	77	0	NO49G, Masai, 81750	
-Xin Florist & Gifts Centre@Taman Johor Jaya	620	35607	499	77	0	No. 45 & 47,Jalan Ros Merah 2/1, Taman Johor Jaya, Johor Bahru, 81100	+6073533188
+Xin Florist & Gifts Centre@Taman Johor Jaya	620	35607	499	0	0	No. 45 & 47,Jalan Ros Merah 2/1, Taman Johor Jaya, Johor Bahru, 81100	+6073533188
 Xin Xin Hardware Supply Sdn Bhd	3589	36106	71	77	1	106, Jalan Seroja 39, Johor Bahru, 81100	+6073535424
 Yatt Yatt huat kopitiam	9199	63159	10	77	0	2G Jalan permas 11/1A, Masai, 81750	
 Yet Sen Jewellery	2799	29385	228	77	1	101, Jalan Dedap 4, Johor Bahru, 81100	+60127087736
 Yew Swee Laksa	11981	62819	44	77	0	8, Jln Permas 10/5, Bandar Baru Permas Jaya, 81750 Masai, Johor, Malaysia	
 Yew's Cafe	5148	31097	28	77	0	2 Jalan Dedap 3, Johor Bahru, 81100	+6073542312
 Yoong Kim Food & Beverage	11503	63779	11	77	0	26 Jalan Permas 10/7, Masai, 81750	
-Young Hearts	12401	60247	322	77	0	Lot F70, 1st Floor, No.8, Jalan Indah, 15/2, Bukit Indah, AEON Bukit Indah Shopping Centre, Johore Bahru, 81200	
 ZE XIANG HOTEL 澤翔旅店	3435	19886	23	77	0	18，20，22, Taman Desa Jaya, 81100	+6073576612
 Zus Coffee Permas Jaya	12350	63663	10	77	0	28 (Ground Flr), Jalan Permas 10, Masai, 81750	
 bingxue Johor jaya	8999	36685	58	77	1	13 Jalan Dedap 1, Johor Bahru, 81100	+60147711460
@@ -3134,7 +3134,6 @@ Kamal Kia JB RedCube Plentong	13681	41324	189	73	1	2 Jalan Mutiara 6, Johor Bahr
 Kejuruteraan Letrik Etara	20246	11539	233	73	1	14, Jalan Indah Gemilang 5, Ulu Tiram, 81800	+6078614958
 Kg Plentong Baru, Masai, Johor	12697	47195	64	73	0	Masai	
 Klinik Medcare Kota Masai	20252	42749	188	73	1	7 Jalan Kenanga 7, Masai, 81750	+6072567662
-MednSPA KSLcity	5677	31022	23	73	0	Lot13 Level2 KSL City, Johor Bahru, 80250	+60162604949
 Multi Square Sdn.Bhd.	16862	22240	61	73	1	28, Jalan Canggih 1, Ulu Tiram, 81800	+6078611112
 Nail_Workshop • Cherish	10194	10077	224	73	1	taman desa cemerlang, Ulu Tiram, 81800	+60167799179
 Nasi Arab Abu Ziyad	56456	64313	128	73	0	47 Jalan Suria 7, Masai, 81750	
@@ -3427,7 +3426,6 @@ MaxRev Motorcycle	1609	8410	268	70	1	25-01, Jln Cantik 20, Ulu Tiram, 81800	+601
 Men Yen Day Care Centre	63214	58450	106	70	1	Jalan Tasek 58, Masai, 81750	+60133430393
 Mizuumi Auto Trading (M) Sdn Bhd	37279	63221	150	70	1	38, Jalan Cenderai 25, Masai, 81750	+60167217281
 Muslim Cempaka Homestay	19262	44593	70	70	0	Jln Bunga Seroja, Masai, 81750	
-Naja Safety Sdn Bhd	904	10107	869	70	1	No. 09-03, Block C, Kompleks Austin Perdana, Tebrau, 81100	+6073612506
 Pak Ku Tomyam	14484	62320	16	70	0	21, Jalan Permas 9/1, Masai, 81750	
 Parcelhub Tmn Desa Cemerlang, JB	7941	16559	244	70	0	27 Jalan Tanjong 1, Ulu Tiram, 81800	+60143158722
 Parcelhub Tmn Desa Cemerlang, JB	10308	14392	244	0	0	27 Jalan Tanjong 1, Ulu Tiram, 81800	+60143158722
@@ -4061,7 +4059,7 @@ pejabat majlis perbandaran johor bahru tengah cawangan taman johor jaya	546	2886
 0187616123 Oscar Kulai New Car S.A	10706	7314	61	61	0	439 Jalan Scientex Jaya 11, Senai, 81400	+60187616123
 2N Shop - Malaysia	22163	51535	316	61	0	26 Jalan Sri Wangi 1/4, Masai, 81750	+6073883818
 ABS Hotel Management Systems	14711	62292	253	61	0	9 Jalan Permas 9/1, Masai, 81750	+6073863222
-Adda Office System Supply	5074	11592	6	61	0	No. 155, Jalan Adda 3/1, Taman Adda Heights, Tebrau, 81100	+60177319528
+Adda Office System Supply	5074	11592	6	0	0	No. 155, Jalan Adda 3/1, Taman Adda Heights, Tebrau, 81100	+60177319528
 Agensi Pekerjaan Shaveh	2957	8793	45	61	0	No. 7, Jalan Sasa 1, Johor Bahru, 81800	+6072888373
 Al waheed	55841	64354	2	61	0	LG 07 taman suria muafakat, Masai, 81750	+60127424742
 Amim Dental Surgery	55876	65422	35	61	0	4 ground floor, Jalan Suria 2, Masai, 81750	+6072510348
@@ -4340,7 +4338,6 @@ Boss Hair Studio	3509	19200	224	57	0	27 Jalan Permatang 5, Johor Bahru, 81100	+6
 C&V Beauty	4448	30473	619	57	0	27, Jalan Dedap 7, Johor Bahru, 81100	+6073515646
 CK GROUP Permas	12407	63634	338	57	0	10 Jalan Permas 10/6, Masai, 81750	
 Chi Chong Spray Painting and Welding Workshop	5432	37028	343	57	0	56, Jalan Seroja 39, Johor Bahru, 81100	+60197112964
-Coway Tebrau	3538	7854	12	57	0	Aeon Tebrau City Shopping Centre, 3, Persiaran Desa Tebrau, Taman Desa Tebrau, 81100 Johor Bahru, Johor	+60199802805
 D'cafe Surau	15815	51592	2	57	0	gerai B jln permas 1/20, bdr, Masai, 81750	+60108156269
 Edm motor lubricant & battery trading	18625	45897	360	57	0	55, Jalan Rotan Bakau, Masai, 81750	+60127908707
 Edustar Tuition Centre	4522	19241	287	57	0	4a, Jalan Danau 2, Johor Bahru, 81100	+60149136698
@@ -4387,7 +4384,7 @@ Sedap Corner	14484	64441	20	57	0	1 Jalan Permas Utara, G13 Level G AEON Permas J
 Shiva Shastha Cash and Carry	12151	64030	13	57	0	5, Jalan Permas 10/7, Masai, 81750	+60167277197
 Sinar Ixora Tuition Centre	50642	52188	287	57	0	Jalan Lembah 16, Masai, 81750	+60197576404
 Smart Little Beans【Johor Jaya】小荳荳三语阅读园地	1974	30322	50	57	0	33a Jalan Dedap 21, Johor Bahru, 81100	+60127725548
-Sole Beauty	2901	30046	224	57	0	107A, Jalan Harmonium 35/1 Taman Desa Tebrau, Johor Bahru, 81100	+60167070507
+Sole Beauty	2901	30046	224	0	0	107A, Jalan Harmonium 35/1 Taman Desa Tebrau, Johor Bahru, 81100	+60167070507
 Starbriite Cafe	17066	54407	28	57	0	10 Jalan Permas 1, Masai, 81750	+60127636660
 Sunrise Embroidery	9545	32112	463	57	0	No 62, Jalan Teratai 8, Johor Bahru, 81100	+60126235099
 Sunroof Metal Roofing Construction M Sdn Bhd	17351	25540	71	57	0	9 Jalan Gemilang 1, Ulu Tiram, 81800	+60183539434

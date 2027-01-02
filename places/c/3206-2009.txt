@@ -32,7 +32,7 @@ Dome	3834	17206	28	99	1	Suite 1118, Genting Premium Outlets KM 13, Genting Highl
 E Farm Restaurant	6110	54941	11	99	0	Jln Genting Sempah, 28750	+60194772667
 FUHU Restaurant	12862	1305	2	99	1	Level 3, Crocksfords Hotel, Resort World Genting, Bentong, 69000	+60193903738
 Family Mart	13778	1217	31	99	1	Lot No. T1-03 of Level G, SkyAvenue, Genting Highlands Resort, Bentong, 69000	
-FamilyMart	4380	16035	31	99	1	Lot No. 2-3, Level 2, Awana SkyCentral, Genting Highlands Resorts, Bentong, 69000	
+FamilyMart	4380	16035	31	99	0	Lot No. 2-3, Level 2, Awana SkyCentral, Genting Highlands Resorts, Bentong, 69000	
 Five Guys	12606	1028	32	99	1	Lot SA – T2A – 25, SkyAvenue, Bentong, 69000	+60361011026
 Fossil	4414	16720	228	99	0	Suite 314, Genting Highlands Premium Outlets, Bentong, 69000	+60364368108
 Furla	14187	154	105	99	1	Resort, T2A-22, Level 2, Sky Avenue Mall Lot T2A-22, Bentong, 69000	+60136188239
@@ -207,6 +207,7 @@ The Eatery	10524	2036	44	97	1	Bentong, 69000	+60361013169
 The Four Face Buddha	41978	22978	394	97	0	Bentong	
 The Garden at Midhill Genting Highlands	5268	28701	17	97	1	T3-11-01, Midhill Condo, Jln Meranti, Bentong, 69000	+60162322070
 Under Armour Sky Avenue	14193	473	135	97	1	Sky Avenue, Genting Highlands Resorts, #T2B-55, 69000	+60361011050
+SnowWorld Genting Highlands	12862	651	50	97	1	T2A-07 Level T2A, First World Plaza, Genting Highlands, Bentong, 69000	+60173368343
 Akemi Outlet	3350	16967	86	96	1	Lot 902, Genting Highlands Premium Outlets, Bentong, 69000	+60364368030
 Awana Golf & Country Club	3334	20056	1	96	1	Awana, Bentong	+60361013015
 Awana SkyWay	4147	16576	1220	96	1	Level 4, Awana SkyCentral, Genting Highlands, 69000	+60361011118
@@ -471,17 +472,17 @@ Vision City @ Genting Highlands	11651	1332	6	81	0	Bentong
 BODY GENTING PREMIUM OUTLET	4881	16808	239	80	1	Suite 210, Pahang, 69000	
 Berjaya Hills Resort	45812	23424	1	80	1	Bentong	
 D'Hut at Janda Baik	61240	61361	1	80	1	Bentong	
-FamilyMart	11610	2612	31	80	0	Lot No. 2-3, Level 2, Awana Skyway Station, Genting Highlands Resorts, 69000 Genting Highlands, Pahang	
+FamilyMart	11610	2612	31	0	0	Lot No. 2-3, Level 2, Awana Skyway Station, Genting Highlands Resorts, 69000 Genting Highlands, Pahang	
 GENTING PREMIUM OUTLET MEGA	3726	16881	239	80	0	Suits 304, Genting Highland Resort, 69000	
 Hot Pot	12731	853	11	80	1	First World Hotel & Plaza, No. F/L2A.30, Genting Highlands Resorts, Bentong, 69000	+60327181118
 KIDS GENTING PREMIUM OUTLET	3777	16495	239	80	1	Suite 632, Genting Premium Outlet, 69000	
 McCafé	9989	55766	10	80	0	Kawasan Rehat Genting-Sempah, KM 38.4 Lebuhraya KL-Karak, Genting Sempah, 28750, Bentong, Pahang, Malaysia	
-Pandora	4113	18033	228	80	0	Lot T2B-37, Level T2B, Sky Avenue, Genting Highlands Resort, Pahang	
+Pandora	4113	18033	228	0	0	Lot T2B-37, Level T2B, Sky Avenue, Genting Highlands Resort, Pahang	
 Rsc4	10308	1720	152	80	1	Bentong	+60198688177
 Safar Hill Selesa Hillhomes	31658	52192	17	80	1	Selesa hillhomes resort, Bentong, 28750	+60179772176
 Skechers Genting Premium Outlet	6878	21402	289	80	1	KM13, Genting Highlands, 69000	
 Swarovski	10649	1593	228	80	1	Genting Highlands Resort, 69000 Genting Highlands, Malaysia	
-Under Armour Factory House	12401	1631	239	80	1	Suite No.108, Genting Highlands Premium Outlets KM 13, Genting Highlands Resort, Genting Highlands, Pahang Darul Makmur, Malaysia 69000	
+Under Armour Factory House	12401	1631	239	0	0	Suite No.108, Genting Highlands Premium Outlets KM 13, Genting Highlands Resort, Genting Highlands, Pahang Darul Makmur, Malaysia 69000	
 Bukit Tinggi 法國村	48213	3774	64	79	0	Bentong	
 Geo Antharas Sales Gallery	528	29011	77	79	1	Antharas Residence, Jalan Permai 2, Bentong, 69000	+601168666608
 Motivate Fitness Gym	29531	51442	49	0	0	No 53, Tingkat 2, Jalan Sri Jaya 5-1 Tmn Bukit Sri Jaya, Bentong, 26500	+60178685815
@@ -549,7 +550,7 @@ First World Hotel Bus Terminal	14176	1395	388	77	0	First World Hotel, Genting Hi
 First World Hotel Lobby	13119	563	1	77	0	First World Hotel, Genting Highlands	+60327727365
 First World Plaza	12959	630	92	77	0	Genting Highlands, 69000	+60361013437
 Flavors (美味館)	12697	690	11	77	0	Sky Avenue Mall, Genting Highlands, 69000	+60364363669
-Focus Point	5136	16984	258	77	0	Suite 630, Genting Highlands Premium Outlets, 69000	+60364368171
+Focus Point	5136	16984	258	77	1	Suite 630, Genting Highlands Premium Outlets, 69000	+60364368171
 Fox Century Safety Office	13289	2319	398	77	0	Lot 6337, Genting Highlands, 65150	
 G&H	13328	893	239	77	0	First World Plaza, Genting Highlands, 69000	
 G2000 Outlet	4829	16792	223	77	0	Suite 414, Genting Highlands Premium Outlets, 69000	+60364368178

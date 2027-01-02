@@ -628,7 +628,7 @@ Kompleks Karamunsing	44419	61828	92	96	1	Lot 1.93.95, Shopping mall, Kota Kinaba
 Kota Kinabalu Wetland Ramsar Site	54943	49252	799	96	1	Off Jalan Bukit Bendera Upper Likas, Kota Kinabalu, 88400	
 Kungfu Bak Kut Teh	46205	51500	11	96	0	79, Jalan Gaya, Kota Kinabalu, 88000	+60168359988
 Kura Sumibi Yakiniku Japanese Restaurant	61235	65253	164	96	1	Jesselton Twin Towers, Off, Jalan Bersatu, Kota Kinabalu, 88300	+60127501154
-Leather Avenue - Imago Shopping Centre	37836	61557	956	96	0	KK Times Square, Phase 2, Off Coastal Highway, Malaysia, 88100	+6088278599
+Leather Avenue - Imago Shopping Centre	37836	61557	956	96	1	KK Times Square, Phase 2, Off Coastal Highway, Malaysia, 88100	+6088278599
 Lembaga Koko Malaysia	38718	59576	133	96	1	Ting 5,6 & 7, Wisma SEDCO, Lorong Plaza Wawasan, Kota Kinabalu, 88999	+6088206400
 Little Gaya Hotel	47200	49461	1	96	1	1st Floor, Lot 52, Jalan Gaya, Kota Kinabalu, 88000	+6088261838
 Llaollao	45721	49375	202	96	0	Jalan Tun Fuad Stephens, Kota Kinabalu, 88000	
@@ -693,7 +693,7 @@ Aroma Mughni Reflexology	40931	55825	23	95	1	Warisan Square, Kota Kinabalu, 8800
 BSN	45659	52171	178	95	1	581, Jalan Kota Kinabalu Lama 2, 88000	+601300881900
 BTC Textile Emporium	43313	54139	239	95	0	Sinsuran Complex, Lot 1, Tingkat 2, Blok A, Kota Kinabalu, 88000	+6088218761
 Basic Hotel	45540	56698	1	95	0	3, Lorong Berjaya 2, Kota Kinabalu, 88000	+6088216400
-Burger King	44401	52057	32	95	0	Block A, Lot 1, GF (Corner), Damai Plaza, Jalan Damai Luyang, 88300, Kota Kinabalu, Sabah.	
+Burger King	44401	52057	32	0	0	Block A, Lot 1, GF (Corner), Damai Plaza, Jalan Damai Luyang, 88300, Kota Kinabalu, Sabah.	
 CHANEL Fragrance & Beauty	36863	62116	25	95	1	Parkson Imago KK Times Square, Lot No.G001,F001 & S001, Imago Shopping Mall , KK Times Square PH2, Off coastal Highway, Kota Kinabalu, 88100	+6088274618
 CIMB Bank Api-Api Centre	40629	58846	328	95	0	API-API Centre, Lot 4/G3, Kota Kinabalu, 88000	+6088264287
 CIMB Investment Bank Berhad	46148	50214	178	95	0	20, Jalan Pantai, Kota Kinabalu, 88000	+6088313830
@@ -902,7 +902,7 @@ Happy Muslim Restaurant	42217	55012	2	93	1	Lorong Sinsuran 4, Kota Kinabalu, 880
 HerbaLine	44703	61833	23	93	1	Block B, Lot 2.64, Kompleks Karamunsing, Jalan Tuaran, Kota Kinabalu, 88300	+6088244626
 Ho Ciak Kopitiam	45499	52077	10	93	1	42, Jalan Pantai, Kota Kinabalu, 88000	
 ISKIN Aesthetics Centre	41153	57803	96	93	1	Shoplot 2-0-6, Ground Floor, Block 2, Kota Kinabalu, 88000	+6088260949
-JT Mega Advisory Sdn Bhd	39759	62848	355	93	1	Suite 3A - 01, Level 3A, Riverson Walk, SABAH, Kota Kinabalu, 88100	+60168330606
+JT Mega Advisory Sdn Bhd	36340	63095	355	93	1	Suite 3A - 01, Level 3A, Riverson Walk, SABAH, Kota Kinabalu, 88100	+60168330606
 Jabatan Hal Ehwal Wanita	52752	57897	98	93	1	Wisma Wanita, Tingkat 3 & 4, Wisma Wanita KM. 3.5, Jalan Tuaran, Beg Berkunci 2082, Kilometer 3.5, Jln Tuaran, Kota Kinabalu, 88999	+6088236110
 Jabatan Pembangunan Sumber Manusia Negeri Sabah	45135	55823	133	93	1	Bangunan Wisma Bandaraya, Tingkat Bawah, 4 & 5, Jalan Masjid Lama, Sabah, Kota Kinabalu, 88000	+6088218722
 KK Room	42854	54418	1	93	1	lot 3, block e,1st floor sinsuran komplex jalan 19, Jln Dua Puluh, Kota Kinabalu, 88000	+601155023913
@@ -1028,7 +1028,7 @@ F.O.S.	41847	56522	239	91	1	Lot C8-C14,3rd Floor, Jln Centre Point, Kota Kinabal
 FS Saloon	46079	48845	111	91	1	Lot 3-72, 3rd Floor Suria Sabah Shopping Mall, Kota Kinabalu, 88000	+6088706798
 Florina Florist	47724	48406	73	91	1	Ground Floor, Wisma Takada, 53, Jalan Gaya, Kota Kinabalu, 88000	+6088217442
 Focus Point Imago KK	37063	61625	258	91	0	B-33, Imago Shopping Mall Jalan Coastal KK Times Square Phase 2, Kota Kinabalu, 88100	+60175255308
-Focus Point Vision Care Group	40720	55284	327	91	1	Lot B-69 & B-70, LG Floor, Suria Sabah Shopping Mall, No. 1, Jalan Tun Fuad Stephens, Kota Kinabalu, 88000	+6088487787
+Focus Point Vision Care Group	40720	55284	327	0	0	Lot B-69 & B-70, LG Floor, Suria Sabah Shopping Mall, No. 1, Jalan Tun Fuad Stephens, Kota Kinabalu, 88000	+6088487787
 G Cafe	45289	49868	44	91	1	4th Floor, Gaya Centre Hotel, Jln Tun Fuad Stephens, Kota Kinabalu, 88000	+6088245567
 Guardian	39310	59954	135	91	1	Plaza Wawasan, NO 2-1-15B, LEVEL 1, GROUND FLOOR, Lorong Plaza Wawasan, Kota Kinabalu, 88000	+6088246342
 Habib Jewels Suria Sabah	45852	49740	228	91	0	G-25 & G-26, Ground Floor, Suria Sabah Shopping Mall 1, Jalan Tun Fuad Stephens, Kota Kinabalu, 88000	+6088484468
@@ -1296,7 +1296,7 @@ Never Close Mini Mart	40993	57464	31	87	1	1 Lorong Api-Api 2, Kota Kinabalu, 880
 Oren Signmaker	36693	63111	135	87	1	22 KK Times Square Boulevard, Kota Kinabalu, 88100	+60128032486
 Our Way Cafe	56616	58770	28	87	1	Lot 11 Mile 2 1/2, Jalan Tuaran, Kota Kinabalu, 88300	+60168318383
 PHANTACi	37091	61979	239	87	1	Imago Shopping Mall, Kota Kinabalu, 88000	
-Pandora	40715	61359	25	87	1	KK Times Square Phase 2, Off Coastal Highway, Kota Kinabalu, 88000	+6088275888
+Pandora	40715	61359	25	0	0	KK Times Square Phase 2, Off Coastal Highway, Kota Kinabalu, 88000	+6088275888
 Pezzo	41693	56152	47	87	1	Centre Point Sabah, Lot L10A, Basement Floor, No. 1, Jalan Centre Point Sabah, Kota Kinabalu, 88000	+6088309882
 Posstore Inanam Capital	50625	57601	244	87	1	No. A-G-13, Block A, Ground Floor, Lrg Inanam Kapital 2, Inanam Capital, Kota Kinabalu, 88450	
 Rafflesia Spa Sdn. Bhd.	41068	55565	224	87	1	2nd Floor, Block B, Warisan Square, Jln Tun Fuad Stephens, Kota Kinabalu, 88000	+6088448128
@@ -1387,8 +1387,8 @@ JSK Borneo Reef (JSK Counter)	47393	47405	8	85	1	Lot C13, Jesselton Point Ferry 
 JSK Scuba	44970	50779	183	85	1	LOT AG38(1 & 2), Ground Floor Phase 1, Wisma Merdeka, Jalan Tun Razak, Kota Kinabalu, 88000	+6088210038
 Kementerian Kemajuan Luar Bandar dan Wilayah	42843	63696	133	85	1	Tingkat 2, Blok C, Bangunan Kwsp, Jalan Karamunsing, Kota Kinabalu, 88000	+6088254316
 Kinabalu Seafood Restaurant & Cafe	43065	56385	6	85	0	Asia@Kinabalu Seafood Restaurant, Lot 30, Ground Floor, Block E, Sedco Complex, Jalan Albert Kwok, Asia City, Opposite of Onestop Asia City, Kota Kinabalu, 88000	+601125318608
-L'Occitane en Provence	63180	54902	135	85	1	Suria Sabah, G-60, Ground Floor, Suria Sabah Shopping Mall, 88000	+6088487128
-Leather Avenue - Suria Sabah	56752	44993	956	85	1	Lot 1-1 & 1-1A, First Floor, Suria Sabah Shopping Mall, Kota Kinabalu, 88000	+6088487289
+L'Occitane en Provence	45994	49525	135	85	0	Suria Sabah, G-60, Ground Floor, Suria Sabah Shopping Mall, 88000	+6088487128
+Leather Avenue - Suria Sabah	45935	49470	956	85	1	Lot 1-1 & 1-1A, First Floor, Suria Sabah Shopping Mall, Kota Kinabalu, 88000	+6088487289
 Lintasan Deasoka	45011	53349	365	85	0	Jalan Bandaran, Kota Kinabalu, 88000	
 Mizube Japanese Cuisine	40385	55661	2	85	1	Lot 7, The Waterfront, Anjung Samudera, Jalan Tun Fuad Stephens., Kota Kinabalu, 88000	+60178161995
 Musthafa Maju Curry House	45106	56030	60	85	1	Jalan K.K. Bypass, Kota Kinabalu, 88000	
@@ -1406,7 +1406,7 @@ Restoran Nuryana	45807	51939	2	85	1	102, 84, Jalan Gaya, Kota Kinabalu, 88000
 Restoran Sri Malawali	41778	56067	2	85	1	1, Lrg Centre Point, Kota Kinabalu, 88000	+60146574235
 Rustycake Tattoo Studio	48452	46435	182	85	1	2-07, Level 2, JQ Central, Coastal highway, Off, Jln Tun Fuad Stephens, Kota Kinabalu, 88400	+60122741052
 SW Beauty Jesselton Quay	48702	46740	224	85	1	Coastal HighwayMY Sabah Kota Kinabalu Jalan Tun Fuad Stephens, 88400	+601155003638
-Sephora	42342	57989	135	85	1	Suria Sabah Shopping Mall, Lot G-17, G16 & G80, Ground Floor, Kota Kinabalu, 88000	+6088301254
+Sephora	42342	57989	135	0	0	Suria Sabah Shopping Mall, Lot G-17, G16 & G80, Ground Floor, Kota Kinabalu, 88000	+6088301254
 Sky City Kota Kinabalu	41488	61916	5	85	1	Jln Karamunsing, Kota Kinabalu, 88300	
 Snik.bki	36175	63057	543	85	1	B-G-7 & B-G-8, Block B, Ground level, Riverson walk, Kota Kinabalu, 88000	+60168507001
 Sri Perdana, Lahad Datu, Sabah	62031	62074	80	85	1	Jalan Silam, Kota Kinabalu	
@@ -1425,6 +1425,8 @@ Winecellars	42319	58144	549	85	1	No 2, Jalan Jati, Pusat Bandar Kota Kinabalu, 8
 Yin Shu Thong Medical Hall	44868	52734	181	85	1	53, Jalan Pantai, Kota Kinabalu, 88801	+6088234802
 Zetlink Solutions	46335	51136	438	85	1	NO. 58, Ground Floor, Jalan Pantai, Kota Kinabalu, 88000	+60168289193
 llao llao	46188	49207	167	85	1	B, Suria Sabah Shopping Mall, Kota Kinabalu, 88000	+6088211670
+Kedai emas wah mei	41932	56239	228	85	0	Centre Point Sabah, 1 Jalan Coastal, Kota Kinabalu, 88000	+6088234185
+Sipadan Dive Centre MABUL | Kota Kinabalu	44987	50707	8	85	0	LotA1026, 10th Floor, Phase 1, Wisma Merdeka, Jalan Tun Razak, Tuaran, 88000	+6088240584
 AMP Square Karaoke	45846	49609	249	84	1	Suria Sabah Shopping Mall, Lot 8-3, 8th Floor, Jalan Tun Fuad Stephen, Kota Kinabalu, 88000	+6088484242
 Affin Bank Jalan Gaya	45949	51659	178	84	0	86, Jalan Gaya, Kota Kinabalu, 88000	+60382302222
 Alpha Hotel	43798	54747	1	84	1	Lot G 29, Lorong Merdeka, Kota Kinabalu, 88400	+6088210120
@@ -1440,7 +1442,7 @@ Fresh Mart	56752	59015	116	84	1	No 5, Jalan Tuaran, Kota Kinabalu, 88100	+601098
 Glam's Fress Seafood	44538	55524	95	84	1	Jln Haji Yaakub, Kota Kinabalu, 88000	+60168497272
 Hanara Spa and Wellness	37449	62735	6	84	0	1 Jalan Coastal, Kota Kinabalu, 88100	+60138962385
 Hotel Capsule Kota Kinabalu	43548	58026	1	84	1	Lot No 6, 1st to 3rd Floor Blok J , Jln singgah mata Asia city, Kota Kinabalu, 88000	+6088201888
-Imago KK	42063	56655	638	84	0	G-53, KK Times Square Phase 2, Off Coastal Highway, 88100 Kota Kinabalu, Sabah	
+Imago KK	42063	56655	638	0	0	G-53, KK Times Square Phase 2, Off Coastal Highway, 88100 Kota Kinabalu, Sabah	
 Institut Usahawan Muda Malaysia	39287	59919	287	84	1	Lot 2-3-19 A, Tingkat 2 Wawasan Plaza, 88000 Kota Kinabalu Sabah	+6088249945
 Karamunsing Complex Sabah Glory open air F&B Centre	44065	62151	28	84	1	Karamunsing Complex, Kota Kinabalu, 88000	+60168300390
 Kedai Gunting Rambut Kk	43855	54908	110	84	1	5, Lorong Merdeka, Kota Kinabalu, 88000	+6088225978
@@ -1542,7 +1544,7 @@ Coway Kota Kinabalu Authorized Agent - Nurul	45551	63497	12	0	0	1 Jalan Lintas, 
 Crystal Optometrist	45471	50290	327	82	1	1st Floor, Wisma Sabah, Lot 102, Jln Tun Razak, Kota Kinabalu, 88000	+6088253325
 D'Bundle Mania Thrift Shop	41073	56496	239	82	0	Unit No A-G-09, Ground Floor, D'Bundle Mania Thrift Shop, Warisan Square, Block A, Jln Tun Fuad Stephens, Kota Kinabalu, 88000	
 Decrypt Coffee	37074	64226	6	82	0	Lvl 1,A-1-07, Sutera Avenue, Block A, Lorong Lebuh Sutera, Kota Kinabalu, 88100	+601131513723
-Fantasy Theatre Kk	36835	62692	312	82	1	Lot P25-P27 ,Tingkat 4 ,Palm Square Centre Point Sabah, Kota Kinabalu, 88000	+60168306620
+Fantasy Theatre Kk	36835	62692	312	0	0	Lot P25-P27 ,Tingkat 4 ,Palm Square Centre Point Sabah, Kota Kinabalu, 88000	+60168306620
 Gelatolab Malaysia	37535	61919	167	82	1	Lot B-42, Basement, Imago, Kota Kinabalu, 88100	+60168701665
 Guntur Tatu	36300	63198	182	82	1	Riverson Soho, Riverson@Sembulan, Riverson Soho, Ground Floor, Kota Kinabalu, 88000	+60168110436
 Hairloft - Hair Salon in Jesselton Quay ( By appointment only)	48992	46398	111	82	1	Unit 3-38 ,Level 3 ,JQ Central Coastal Highway ,Off Jalan Tun Fuad Stephen Jesselton Quay, Kota Kinabalu, 88400	+60168364454
@@ -1585,7 +1587,7 @@ Sue's Reflexology Beauty Centre	45181	50707	508	82	1	B231, 2nd Floor, Wisma Merd
 Sunlight Pharmacy KK	45249	52006	460	82	1	41, Jalan Pantai, Kota Kinabalu, 88000	+6088258803
 TACTIC Tactical Tailor	42479	58410	360	82	1	Lot 1.77, Star City North, Jalan Asia City, Kota Kinabalu, 88000	+6088448836
 TauTa Cafe	45601	56596	203	82	1	65, Lorong Berjaya 2, Kota Kinabalu, 88000	+601135969346
-Tinggi Tinggi Creative Hub Kota Kinabalu Sabah	61838	63342	46	82	0	Ground Floor, I-Tower, Jesselton Quay Central, Kota Kinabalu, 88400	+60168816813
+Tinggi Tinggi Creative Hub Kota Kinabalu Sabah	48844	46820	46	82	0	Ground Floor, I-Tower, Jesselton Quay Central, Kota Kinabalu, 88400	+60168816813
 Tmn Seri Kiansom	65149	62337	64	82	0	19 Lorong Seri Manis 3, Kota Kinabalu, 88450	
 VI Vacation and Travel Services	45255	62009	8	82	1	Unit B-1-3A, 1st Floor, Karamunsing Capital, Lorong Kapital, Kota Kinabalu, 88000	+6088447997
 Valley Hotel	44760	57181	1	82	1	52, Lorong Berjaya 5, Kota Kinabalu, 88000	+60137373194
@@ -1681,7 +1683,6 @@ Radiotronic	49322	58232	405	80	1	Radiotronic Sdn Bhd 13, Industri E33 Likas, Mil
 Restoran Nurhidayah	45795	52257	2	80	0	No. 38, Jalan Gaya, Kota Kinabalu, 88000	+6088250339
 SENHENG Malaysia	43650	53813	144	80	1	LOT 104- 107, BLOCK L, ALAMESRA, 88400, KOTA KINABALU, SABAH	+601110888514
 SURIA SABAH MEGA	45943	49650	239	80	0	G6, 7, 8, 72, 74 & FF 1-9, 1-11, 1-84, 1-85, Kota kinabalu, 88000	
-Sabah Judo 沙巴柔道	62719	55619	317	80	1	Lot 13, 2nd floor, Block C, Kepayan Point, Jalan Penampang Bypass, Kota Kinabalu, 88200	+60146793216
 Sabah State Library	46523	51193	137	80	0	88300 Kota Kinabalu, Locked Bag 2023, 88999	
 Santai Borneo Spa	45266	56907	224	80	1	2 Lorong Sinsuran 3, Kota Kinabalu, 88000	+60189793889
 Sime Darby Auto Connexion Sdn Bhd (Sandakan / BRANCH)	44344	51426	61	80	1	Lot 32-33, Sedco Industrial Estate, Batu 3, Jalan Labuk., Malaysia	
@@ -1689,7 +1690,7 @@ Skechers Imago KK Times Square	36181	62592	289	80	0	F-10, KK Time square phrase 
 Smiggle	38007	61452	694	80	1	Parkson Imago Mall, Kk Times Square, Lot No G-01/1-01/2-01, 88100	
 Sports Direct	37694	62401	246	80	1	Lot 1-21/22, Level 1, Imago Shopping Mall, KK Times Square Phase 2, 88100	
 Standard Chartered	44180	57019	328	80	0	Plaza Shell Ground Floor, 29, Jalan Tunku Abdul Rahman Pusat Bandar Kota Kinabalu, 88000 Kota Kinabalu, Sabah	
-Superdry	42564	53740	239	80	1	Suria KK Suria Sabah, Lot G77 & G12, 1 Jalan Tun Fuad Stephens, Kota Kunabalu, 88000	
+Superdry	42564	53740	239	0	0	Suria KK Suria Sabah, Lot G77 & G12, 1 Jalan Tun Fuad Stephens, Kota Kunabalu, 88000	
 Supergold Commerce Sdn. Bhd.	40954	58136	279	80	1	1 Lorong Api-Api 1, Kota Kinabalu, 88000	+601131506037
 Swarovski	46261	50023	228	80	0	LORONG JESSELTON, JALAN HAJI SAMAN, 88300 KOTA KINABALU, Malaysia	
 TMpoint Sadong Jaya	42057	63217	156	80	1	Lot 71, 3rd Floor, Blok J, Lot 68 & 69, Ground Floor , Block J, Sadong Jaya, Kota Kinabalu, 88100	+6088299380
@@ -1700,6 +1701,7 @@ Triumph | Kota Kinabalu	38018	62194	310	80	1	Imago Shopping Mall, Kk Times Squar
 Under Armour Factory House	42075	56657	239	80	0	Lot 1-02/70, First Floor, IMAGO Shopping Mall, KK Times Square Phase 2, Off Coastal Highway, Kota Kinabalu, Sabah, Malaysia 88000	
 Waterfront Kk	43849	51070	109	80	0	Jalan Kampung Air 2, Kota Kinabalu	
 Yayasan Sabah	43741	53820	137	80	0	Lock Bag 190, Sabah, Kota Kinabalu, 88996	
+CelcomDigi Express Lite Store Karamunsing Mall	44413	61814	288	80	0	Lot G88, Ground Floor, Kompleks Karamunsing, Kota Kinabalu 88300 Sabah	
 Ashtac Tactical Store	43030	52674	246	79	1	401, Jalan Tun Fuad Stephen, Kota Kinabalu, 88000	+60102380219
 Bali-Bali Massage and Therapy	35976	62842	23	79	1	B-G-3a, Riverson@Sembulan, OffJalan, Jalan Coastal, Kota Kinabalu, 88100	+60178111195
 Bank Simpanan Nasional Kota Kinabalu Main Branch	41090	61467	178	79	1	Jalan Kemajuan, Kota Kinabalu, 88000	+6088215600
@@ -2014,8 +2016,8 @@ Japan Boat Takoyaki	38206	62048	164	77	0	IMAGO Shopping Mall, Kota Kinabalu, 881
 Jesselton Magazine Home	44589	61856	194	77	0	Kompleks Karamunsing, Kota Kinabalu, 88300	
 Jesselton Mall	46599	48059	92	77	0	Jalan Haji Saman, Kota Kinabalu, 88000	
 Jesselton Quay Premier Suite Maplehome	48526	47030	520	77	0	G-37, Tower 1, Jesselton Quay Central, Kota Kinabalu, 88400	+60169513068
-Jo Malone	37933	61954	400	77	0	Ground Floor, Imago Shopping Mall, Kota Kinabalu, 88100	
-Jo Malone London	43144	54556	135	77	1	Lot No SPK G-04, Ground Floor, KK Times Square Phase 2, Kota Kinabalu, 88000	+60122602358
+Jo Malone	37933	61954	400	77	1	Ground Floor, Imago Shopping Mall, Kota Kinabalu, 88100	
+Jo Malone London	43144	54556	135	0	0	Lot No SPK G-04, Ground Floor, KK Times Square Phase 2, Kota Kinabalu, 88000	+60122602358
 Jogging Track Tg.lipat, Kota Kinabalu	64141	44932	109	77	0	Taman Awam Tg. Lipat, Kota Kinabalu, 88400	
 Jollibee	37762	61823	32	77	0	Imago Mall, Kota Kinabalu, 88000	
 Justberrys Dessert House	46142	49825	229	77	0	Suria Sabah Shopping Mall, Kota Kinabalu, 88000	
@@ -2054,7 +2056,7 @@ La Veranda	36926	64542	125	77	0	Cucina Italiana, Sutera Avenue, Level 1, Kota Ki
 Latest Recipe @ Le Méridien	41585	54697	429	77	0	Le Méridien Kota Kinabalu, 88000	
 Laundroluxe	41289	57800	28	77	0	Shop 3G3, Lorong Api-Api, Api-Api Centre, Kota Kinabalu, 88000	+601151825661
 Le Hotel	41847	55370	1	77	0	Lot 15-16 Block B Warisan Square, kota kinabalu, 88100	+6088319696
-Leather Avenue	51638	44000	599	77	1	Imago Shopping Mall, KK Times Square Phase 2, Off Coastal Highway, 88100, Kota Kinabalu, Sabah	+6088278599
+Leather Avenue	51638	44000	599	0	0	Imago Shopping Mall, KK Times Square Phase 2, Off Coastal Highway, 88100, Kota Kinabalu, Sabah	+6088278599
 Level 7,Kenanga 7A,Surgical Ward Queen Elizabeth Hospital 2	58373	64694	295	77	0	Kota Kinabalu, 88300	
 Likas Baseball Stadium	62719	49364	812	77	0	Lorong Likas, Likas, 88450 Kota Kinabalu, Sabah	
 Lily Yoga Studio @ The Peak Vista	52793	43119	411	77	0	Jalan Signal Hill Park Unit S17, Kota Kinabalu, 88400	
@@ -2140,7 +2142,7 @@ PEAK Adventure Travel	40476	56386	120	77	0	Block A, 3rd Floor Unit No.1, Kota Ki
 PF Furniture & Construction Sdn Bhd	42758	58523	86	77	0	Unit G109, Kompleks Asia City, Kota Kinabalu, 88000	+6088232098
 PHANTACi	45567	52536	239	77	0	Gaya Street, Kota Kinabalu, 88400	
 PROTON EDAR Sdn Bhd Wisma Egate	60677	57322	61	77	0	Wisma Egate,Ground floor & Mezzanine, Kota Kinabalu, 88450	
-PY Konsep Perunding	65211	65253	26	77	0	Lot 15&16, 1st Floor, Block C, Iramanis Centre, Kota Kinabalu, 88450	
+PY Konsep Perunding	65211	65253	26	0	0	Lot 15&16, 1st Floor, Block C, Iramanis Centre, Kota Kinabalu, 88450	
 Pacific City Showroom	54294	44356	26	77	0	Wisma Hakka, Kota Kinabalu, 88000	
 Pacific Sutera Tennis Court	34008	64272	510	77	0	Jalan Sutera Singkat, Kota Kinabalu, 88300	
 Pacific city	54710	44358	243	77	0	Wisma Hakka, 3rd Floor, Kota Kinabalu, 88450	
@@ -2353,6 +2355,7 @@ the OLDE STATION kopitiam	37990	62463	28	77	0	B-62 Imago Shopping Mall, Kota Kin
 蜀大侠	46768	49004	44	77	0	1st floor, Kota Kinabalu, 88000	
 蜀天下.花火锅	37780	61319	44	77	0	Unit A-G-9, Sutera Avenue, Kota Kinabalu, 88000	
 陕西面馆	45015	55012	399	77	0	1st floor. Borneon luyang, Kota Kinabalu, 88000	
+Zus Coffee Plaza Shell	44089	56930	28	77	0	Lot G.08, Ground Floor, Plaza Shell, 29, Kota Kinabalu, 88000	
 1NOWmy	44976	62141	144	76	1	5 Lorong Capital, Kota Kinabalu, 88600	+60168322939
 Alawa Homes	37336	64735	1	76	1	Tower 1, Sutera Avenue The Residence, Jalan Coastal, Kota Kinabalu, 88100	+60125354290
 Atukuupi kg.air	43605	55754	10	76	1	16, Lorong Perpaduan, Kota Kinabalu, 88000	+601158582373
@@ -2741,7 +2744,7 @@ Guitar Point	56525	56694	457	67	0	Lot 4, Block 32, Bandar Penampang Baru, Kota K
 Hawa By Firzanah	44595	61813	25	67	0	Lot No 1-5A, 1-5B & 5, Tingkat 1, Blok C, Kompleks, Kota Kinabalu, 88300	+60138806420
 Hotel Segama	44032	51820	1	67	0	Lot 2, 2nd & 3rd Floor, Block D, Shop14, Segama Complex, Jalan Labuk, Kota Kinabalu, 88000	+6088225094
 Institut Kecantikan Nuvis Sabah	41517	63486	56	67	0	Lot 6, 7 & 8, Tingkat 2, Blok D Sadong Jaya, Karamunsing, Kota Kinabalu, 88000	+6088230969
-Jesselton Homestay	39856	57064	1	67	0	Loft B, The Loft Imago, KK Times Square Phase 2, Coastal Highway, Kota Kinabalu, 88100	+60138555598
+Jesselton Homestay	37188	62438	1	67	0	Loft B, The Loft Imago, KK Times Square Phase 2, Coastal Highway, Kota Kinabalu, 88100	+60138555598
 Kimanis Ballroom	44561	51123	72	67	0	Hyatt Regency Kinabalu, Jalan Datuk Salleh Sulong, Kota Kinabalu, 88991	+6088221234
 Ly Unisex Saloon	42587	54376	224	67	0	Block D, Lot 8, Ground floor, Sinsuran Complex, Kota Kinabalu, 88000	+60143336731
 Marina Vacation Condos	40010	57188	1	67	0	Block B1-609, Marina Court Resort, KK, Kota Kinabalu, 88000	+60163311175
@@ -2782,7 +2785,7 @@ David-Universal 4u Automart Kota Kinabalu	46045	52659	553	65	0	Jalan Kelansanan 
 Golden Adventure Tours and Travel	46108	51413	8	65	0	No. 82, 2nd Floor, Jalan Gaya, Kota Kinabalu, 88000	+60126059575
 Gsmsoft - Asia City	42695	57325	86	65	0	LOT G76,GROUND FLOOR,ASIA CITY PHASE II., Kota Kinabalu, 88000	+60168471111
 Hing's Cuisine	45352	49328	28	65	0	Jln Haji Saman, Kota Kinabalu, 88000	+60168111316
-Hyperwave Systems Engineering Sdn Bhd	45704	50233	243	65	0	Centre Point Sabah, 1 Jalan Coastal, Kota Kinabalu, 88000	+6088256044
+Hyperwave Systems Engineering Sdn Bhd	41873	56184	243	65	0	Centre Point Sabah, 1 Jalan Coastal, Kota Kinabalu, 88000	+6088256044
 INFRA Caw. Sabah KKDW	39964	59421	133	65	0	MENARA MAA , TINGKAT 10 , LOT 10-10& 10-11, Kota Kinabalu, 88000	+6088318614
 JJSPA OLD	45061	60480	23	65	0	32 Lorong Karamunsing A, Kota Kinabalu, 88100	+6088311696
 Jeep Garage Accessories Malaysia	41938	64661	61	65	0	No.25, Karamunsing Warehouse, Kota Kinabalu, 88000	+60139013131
@@ -2869,6 +2872,7 @@ Times Square PALINDA	36454	62735	549	63	0	H-46-G,Ground Floor ,Block H, KK Times
 WV & Partners	46586	65403	342	63	0	489, Jalan Sang Kancil Satu, Kota Kinabalu, 88300	+6088486598
 Wei Sheng Technology SDN BHD	42882	63867	380	63	0	Lot 3.10 3rd Floor Kompleks Karamunsing, Kota Kinabalu, 88300	+60193590157
 World Of Feng Shui Kota Kinabalu	45590	62259	135	63	0	1-2 Lorong Lintas Plaza, Kota Kinabalu, 88450	+6088488618
+Borneo Tours & Travel	38718	59567	59	63	0	Lot S26, 2nd floor, wisma SEDCO, Lorong plaza wawasan, off coastal highway, Kota Kinabalu, 88823	+60138586018
 2071 Likas Bed & Breakfast	65524	49277	1	62	0	Jalan Mergastua Likas, Kota Kinabalu, 88400	+60109558407
 Api-Api Centre	40653	58387	32	62	0	Jalan Centre Point, Kota Kinabalu, 88806	+60143595227
 Ar-Rahn Api-Api Centre Sabah	40151	57344	355	62	0	1 Lorong Api-Api 2, Kota Kinabalu, 88000	+6088338906
@@ -2905,7 +2909,6 @@ AASK Yoga and Wellness	45829	48939	411	61	0	2-52/53, 2nd Floor, Suria Sabah Shop
 Allianz Malaysia - Sykt Far Eastern	44845	52850	270	61	0	54 Jalan Pantai, Kota Kinabalu, 88000	+60143539123
 Azalea Concept	60945	61591	72	61	0	LOT 59 BLOK G GROUND FLOOR ASIA CITY, Kota Kinabalu, 88000	+60168861423
 Beauty Workshop	44617	61862	224	61	0	Lot 1.50 Block C, Kompleks Karamunsing, Jalan Tuaran, Kota Kinabalu, 88300	+6088224778
-Beo Aesthetic Kota Kinabalu	57668	62323	23	61	0	Lot 11, Block B, Pintas Square, Jalan Pintas Penampang, 88300, Penampang, Sabah, Kota Kinabalu	+60199003336
 Care Haven KK	60342	50667	30	61	0	4 Lorong Burung Kenari 4A, Kota Kinabalu, 88400	+60168312234
 Chiang Optometrist and Contact Lens Specialists	42109	56314	327	61	0	Lot G 69, Ground Floor Centre Point, 88000, Kota Kinabalu, Sabah	+6088241941
 Ding Hao Coffee Shop	43605	55722	10	61	0	Lot 16, Jalan Perpaduan, Kota Kinabalu, 88000	+60168350061
@@ -2921,7 +2924,7 @@ Lancome Paris	37956	62503	96	61	0	Phase 2, KK Times Square, Off, Coastal Highway
 Mega Sunwise Sdn Bhd	42001	56484	227	61	0	Suite No. E9 & E10, 5th Floor, CPS Tower, Centre Point, No. 1, Jalan Centre Point, Kota Kinabalu, 88000	+6088269980
 Midas Wellness & Spa Kota Kinabalu	44857	60176	23	61	0	1st Floor, The Palace Hotel, No 1, Jalan Tangki, Kota Kinabalu, 88100	+6088221788
 Orange Convenience Store OGS5	45488	52468	31	61	0	ground floor block 17, 114, Jalan Gaya, Kota Kinabalu, 88000	+60198618867
-Origins	41512	54885	23	61	0	Suria Sabah Shopping Mall, No.1 Jalan Tun Fuad Stephen, Pusat Bandar Kota Kinabalu, 88000	+60388301254
+Origins	46004	49640	23	61	0	Suria Sabah Shopping Mall, No.1 Jalan Tun Fuad Stephen, Pusat Bandar Kota Kinabalu, 88000	+60388301254
 Pasar KPD Tanjung Lipat	56393	65400	252	61	0	Kota Kinabalu	
 Red Rose Reflexology	41432	55856	23	61	0	Parking, 1 Lorong Centre Point, Kota Kinabalu, 88000	+60198225886
 SMC Healthcare	57656	63522	295	61	0	Lorong Bersatu, Off Jalan Damai, Luyang, Kota Kinabalu, 88838	+60167136127
@@ -2959,7 +2962,7 @@ LG Subscribe Brand Kiosk @ Suria Sabah Shopping Mall	46051	49473	250	60	0	Kiosk 
 Messrs. FN Lee & Nasser	42928	52714	342	60	0	Unit 223, 2nd Floor, West Wing, Wisma Sabah, Jalan Tun Fuad Stephen, Kota Kinabalu, 88000	+601115895944
 Metro Pool & Snooker Centre	53953	62888	308	60	0	3 Jalan Damai, Kota Kinabalu, 88400	+60168317010
 My Little Bee Camp	61804	55763	106	60	0	11, Lorong Kelengkeng, Kota Kinabalu, 88450	+60123604240
-Nbl Sdn Bhd	49078	45776	129	60	0	BG51, WISMA MERDEKA PH 2, JALAN SALLEH SULONG, Kota Kinabalu, 88000	+6088235591
+Nbl Sdn Bhd	44928	50652	129	60	0	BG51, WISMA MERDEKA PH 2, JALAN SALLEH SULONG, Kota Kinabalu, 88000	+6088235591
 Nusantara Gearbox Soup	45425	56574	44	60	0	Lorong Satu, Kota Kinabalu, 88000	+601121613932
 Pandan House 斑斓之家	45164	51779	138	60	0	Jalan Pantai, Kota Kinabalu, 88100	+601174641699
 Pasar Malam Kota Kinabalu	41722	54080	196	60	0	Kota Kinabalu	
@@ -2978,7 +2981,7 @@ Swanibu Travel and Tour Sdn Bhd	47639	47581	8	60	0	5, Jalan Gaya, Kota Kinabalu,
 Thai Odyssey @ Sabah Suria Shopping Mall	45482	49490	172	60	0	Lot No. 2-34, 2-35 & part of 2-28A Second Floor, Suria Sabah Shopping Mall, 1, Jln Tun Fuad Stephens, Kota Kinabalu, 88000	+6088221098
 The Thrift Corner wawasan plaza	39885	60147	245	60	0	LOT-2-1-30G, GROUND FLOOR WAWASAN PLAZA, Kota Kinabalu, 88000	+60168439004
 United Overseas Bank	46222	50959	178	60	0	71 Jalan Gaya, Kota Kinabalu, 88000	+6088222440
-中国超市Karamunsing Capital	45141	54887	135	60	0	Block C Lot 18, Karamunsing  Capital, Kota Kinabalu, 88400	+60122888577
+中国超市Karamunsing Capital	45266	62164	135	60	0	Block C Lot 18, Karamunsing  Capital, Kota Kinabalu, 88400	+60122888577
 金森企业 Kam Sam Enterprise	57139	47700	360	60	0	Lot G5B, Ground Floor, Likas Square Commercial Centre, Likas, Jln Istiadat, 88800 K.K, Sabah., Kota Kinabalu	+60168408568
 20/20 Vision Optical Centre	44857	50875	258	59	0	A127, First Floor, Phase 1, Wisma Merdeka, Jln Tun Razak, Kota Kinabalu, 88000	+6088234599
 AK Games Center Point	42251	56239	414	59	0	Ground Floor, Lot G44, Centre Point Sabah, 1, Jln Centre Point, Kota Kinabalu, 88000	+60168782806
@@ -3090,7 +3093,6 @@ PersatuanTeoChewKK	45579	51175	98	57	0	3rd floor, bangunan Ken Ann, 18, Jalan Pa
 Pesuruhjaya Sumpah Kota Kinabalu	44089	56339	272	57	0	16, Jln Haji Yaakub, Kota Kinabalu, 88000	+60168332019
 Roland Cheng & Co.	46529	50940	342	57	0	10 & 11, 53, Jalan Gaya, Kota Kinabalu, 88000	+6088235480
 Rotary Club Of Kota Kinabalu Pearl	40521	55360	98	57	0	Wisma Wanita, First Floor, 3.5Km, Jalan Tuaran, Kota Kinabalu, Sabah, 88400	
-SK Magic Sabah HQ	53816	45824	359	57	0	Lot C23-1 & C23-2 Kepayan Perdana Commercial Centre, Off, Jln Lintas, 88200 Kota Kinabalu, Sabah	+601112471267
 SabahStay	42291	62129	1	57	0	Jalan Karamunsing, Kota Kinabalu, 88100	
 Sakman Arap	45988	48714	225	57	0	14 Jalan Tun Fuad Stephen, Kota Kinabalu, 88000	+60166068699
 Sarangnova Hotel	45807	51834	1	57	0	98-100, Gaya Street, Kota Kinabalu, 88000	+6088233750
@@ -3134,6 +3136,7 @@ by.ZAZA	57298	46923	135	0	0	By ZAZA\nLot G11C, Ground Floor\nKK PLAZA\nJalan Lap
 中国超市Karamunsing Capital	43816	61740	135	0	0	Block C Lot 18, Karamunsing  Capital, Kota Kinabalu, 88400	+60122888577
 新祥贸易 Jin Hiong Trading	39794	59914	360	0	0	4 Jalan Tuaran, Kota Kinabalu, 88450	+60168305650
 沙巴樂樂	39401	57408	2	56	0	17 Jalan Tun Fuad Stephen, Kota Kinabalu, 88000	+60102205230
+As Siddiq	44997	50822	239	56	0	AsSiddiq Lot BG-20, BG-19G & BG-19F, Ground Floor, Phase 1, Wisma Merdeka Jln Tun Razak, Kota Kinabalu, 88000	+6088211133
 APT Pickleball Court	59767	48619	42	55	0	68, Jalan Teluk Likas, Kota Kinabalu, 88400	+601111000800
 Aragang Family Wellness Centre	46296	50064	23	55	0	2nd Floor, 20, Jln Haji Saman, Kota Kinabalu, 88000	+60175025608
 Arkitek Jonathan Khoo	43019	57674	545	55	0	15 Lorong Lintas Plaza, Kota Kinabalu, 88450	+60109404510
@@ -3215,6 +3218,7 @@ Twomax Capital Sdn Bhd	44885	52785	512	54	0	3a Lorong KK Taipan 2, Kota Kinabalu
 Uncle Garry Recipe | Kota Kinabalu	63766	57905	16	54	0	23 Taman Nossob Jaya Phase 1, Kota Kinabalu, 88400	+60198230650
 Universal World Travel	42297	58571	8	54	0	Jalan Asia City, Kota Kinabalu, 88000	+60178677888
 Zaza Beauty Zone	36340	63358	224	54	0	1st Floor, 1L-69, Riverson Walk, Zaza Beauty Zone, Kota Kinabalu, 88300	+60165841407
+SK Magic Kinabalu	41942	56354	359	54	0	4th floor, Centre Point Sabah, 1, Lorong Centre Point, Pusat Bandar Kota Kinabalu, 88000 Kota Kinabalu, Sabah	+60183251767
 3AXIS	42843	55805	187	53	0	25 Jalan Lintas, Kota Kinabalu, 88450	+60168072327
 Box Vigilante	42661	57869	49	53	0	Lot 5, Wei Hing Warehouse, Jalan Bengkel Majlis, Kota Kinabalu, 88300	
 Bright Star EduCare 星光教育中心	55074	64752	287	53	0	2 Lorong Alpha 2, Kota Kinabalu, 88300	+60128280288
@@ -3250,6 +3254,8 @@ Uni Asia General Insurance	46045	50484	270	53	0	Ground & First Floor, No.1, Jala
 V.I.P Shoes Centre	41887	55938	289	53	0	A54-56-57,1st Floor, Centre Point, Kota Kinabalu, 88000	+6088241980
 Whoosh Eyewear	37916	61386	327	53	0	57 Jalan Coastal, Kota Kinabalu, 88100	+6088274248
 X45 Fitness	53316	44031	49	53	0	Unit S07, Ground Floor, The Peak Suites, Jalan Signal Hill Park, Kota Kinabalu, 88400	+60143547357
+Mimie - OGAWA SABAH	44354	61759	6	53	0	(OGAWA) HEALTHY WORLD LIFESTYLE SDN. BHD. LOT G64, GROUND FLOOR KOMPLEKS KARAMUNSING., Kota Kinabalu, 88300	+60189705181
+Umrah Orang Sabah - Zahra Travel	37129	62383	59	53	0	P1/G/37/1, FIRST FLOOR, BLOCK G, KK TIMES SQUARE, COASTAL HIGHWAY, Kota Kinabalu, 88100	+60106665917
 ACF Hampers & Gifts House	59033	61517	73	52	0	Taman sinar baru, Kota Kinabalu, 88100	+60128298188
 Adara Suites Jesselton Quay Kota Kinabalu	48423	46805	70	52	0	Jesselton Quay City Pad, 25, Jln Tun Fuad Stephens, Kota Kinabalu, 88400	+60168378076
 Aeropod Sales Gallery	37188	62874	243	52	0	B-10-G, Ground Floor, Block B, KK Times Square, Off Coastal Highway, Kota Kinabalu, 88100	+6088218255
@@ -3287,6 +3293,7 @@ W-King Karamunsing Capital	45642	62323	144	52	0	No. F-0-8 Lot 40, Ground Floor, 
 ZOOM @ Signature Optical - Centre Point	41938	56249	258	52	0	Kiosk GF 5A & 5B, Ground Floor, Centre Point, Shopping Mall, Kota Kinabalu, 88000	+60128895866
 nomad.bki	37097	63150	45	52	0	7 Jalan Coastal, Kota Kinabalu, 88100	+601135326982
 日本玩具進口商	43349	58420	356	52	0	Lot G-93, Ground Floor, Kompleks Asia City, 88000, Kota Kinabalu, 88200	+60146588104
+Coway Tanjung Aru	37198	62553	12	52	0	Kingston Hotel Kk Times Square, 6 Jalan Coastal, Kota Kinabalu, 88100	+601133107112
 AIA Berhad	42410	64923	243	51	0	Wisma AIA, No. 13, P.O.Box 10986, Jalan Karamunsing, Sabah, Kota Kinabalu, 88100	+6088248840
 Beauty By Sue	42098	56335	96	51	0	Lot No.G70, Ground Floor, Centre Point Shopping Mall, Kota Kinabalu, 88000	+60168222101
 Chua and Rahman	45118	50754	342	51	0	Phase 1, 10th Floor, Wisma Merdeka, Jln Tun Razak, Kota Kinabalu, 88000	+6088241906
@@ -3323,7 +3330,7 @@ Adrift Co-Working	43338	52070	6	50	0	Level 4, No. 14, The Indahsabah, 88000, Kot
 Borneo Lot 10	57133	48137	404	50	0	Likas Square Commercial Centre Lorong Likas Square, Jalan Istiadat, Kota Kinabalu, 88400	+60168353212
 Bornion Land	41949	54124	228	50	0	Lot 5 Block M, Sinsuran Complex, Sinsuran Pasar Malam, Kota Kinabalu, 88000	+6088222717
 CYS Fatalist Centre	42063	55155	1027	50	0	Lot 10, Block I, Kota Kinabalu, 88000	+60128389818
-Deluxe Sunrise Suite 3 bedroom Loft B side seaview above Imago Shopping Mall	45982	51571	70	50	0	Imago The Loft 8th Floor, KK Times Square, Phase 2, Off Coastal Highway, Kota Kinabalu, 88100	+60138677776
+Deluxe Sunrise Suite 3 bedroom Loft B side seaview above Imago Shopping Mall	37273	62326	70	50	0	Imago The Loft 8th Floor, KK Times Square, Phase 2, Off Coastal Highway, Kota Kinabalu, 88100	+60138677776
 Fotomat Service System	41289	56383	45	50	0	20, Lrg Centre Point, Kota Kinabalu, 88000	+6088241384
 GSM Flasher	42581	58288	53	50	0	Jalan Asia City, Kota Kinabalu, 88000	+60147012232
 Hannah Nails Beauty	44470	61659	214	50	0	Lot LG-21, Lower Ground, Kompleks Karamunsing, Kota Kinabalu, 88100	+601172379794

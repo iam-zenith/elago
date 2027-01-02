@@ -118,7 +118,7 @@ ATL Tyre Auto Trading	41602	19844	150	95	1	30 Lorong Kapar Setia 5, 42200	+60173
 Acob Tamil School	29468	1526	50	95	1	Jalan Akob, Kapar, 42200	+60332593485
 Beebies Aquatic Factory (Mini Zoo)	49334	44938	390	95	1	19, Lor Sungai Puloh 8/ku6, Kawasan Perindustrian Sungai Puloh, Klang, 42200	+60169171197
 CYS car service center	55916	57447	150	95	1	32, Jalan Sungai Keramat 6, Kapar, 42100	+60192351479
-E Steel	50505	45831	522	95	1	1 & 3, Lor Sungai Puloh 7/KU6, Kapar, 42100	+60332928686
+E Steel	50505	45831	522	95	0	1 & 3, Lor Sungai Puloh 7/KU6, Kapar, 42100	+60332928686
 Eye Sensei Optometrist	27761	18991	327	95	1	20, Jalan Besar, Kapar, 42200	+60166410673
 Grand Kapar Hotel	29217	19288	1	95	1	No. 1, Jalan Khoo Kek Kheng 1, Kapar, 42200	+60332592020
 Gympark Fitness	53629	58397	49	95	1	2, Lintang, Jln Sungai Keramat 9/KU6, Kapar, 41050	+60332901099
@@ -658,7 +658,7 @@ Connaught Seafood Restaurant	52030	51173	11	77	1	29, Jalan Aman Perdana 10A/KU5,
 Darul Muslimin Mosque	57497	11333	36	77	1	3708, Jalan Jambu, Kapar, 42200	+60133652676
 Dewan Orang Ramai Bukit Kapar	57326	1312	72	77	0	Jalan Kopi di Jalan Iskandar, Kapar	
 Dodo Mat Kapar Bestari	40083	41921	236	77	0	Jalan Bisitari 3, Kapar, 42200	
-E STEEL SDN BHD	63629	51992	631	77	0	No 3, Lorong Sungai Puloh 7/Ku6, Kawasan Perindustrian Sungai Puloh, Klang, 42100	+60163283359
+E STEEL SDN BHD	63629	51992	631	0	0	No 3, Lorong Sungai Puloh 7/Ku6, Kawasan Perindustrian Sungai Puloh, Klang, 42100	+60163283359
 E-Metro Logistics Park	64802	45988	631	77	0	2, Lot 109363, Persiaran Bukit Raja Kayangan KU/5, Bandar Bukit Raja, Klang, 41050	
 Easy by RHB-Kapar	24439	17444	328	77	0	266, Jalan Besar, Kapar, 42200	+60332500705
 Eds Gourmet Cafe	57452	7173	28	77	0	Jalan Kopi, Klang, 42200	
@@ -1432,7 +1432,6 @@ One One	56604	57946	360	52	0	141, Persiaran Sungai Kemarat, Kapar, 42100	+601994
 Pasti Al Mahmudah	33280	55753	52	52	0	Unnamed Road, Kapar, 42000	+60192231799
 Restoran Sup Tulang Power	24269	17655	409	52	0	No. 250 Pekan Kapar	+60193375318
 Suzuka Group Headquarters	50056	37689	441	52	0	Lot 6492 Jalan Haji Abdul Manan, Off, Jln Meru, Kapar, 41050	+60123595677
-Umie Collection & Beauty Saloon	34616	50612	224	52	0	LEVEL 23-5, MENARA BANGKOK BANK, BERJAYA CENTRAL PARK, JALAN AMPANG, Kapar, 50450	+60102978786
 WS Goh Holdings Sdn Bhd	60580	20152	360	52	0	7 Jalan Meru Indah 1, Kapar, 42200	+60333933788
 Ysh car wash services klang	55927	59267	404	52	0	no 6 lintang sungai keramat 9/ku6 taman klang utama 42100 klang, Kapar	+60163426444
 ketupat palas montel	21139	15717	147	52	0	29, Jalan Kerayong 4, Kapar, 42200	+60173009861

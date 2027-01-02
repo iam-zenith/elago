@@ -362,7 +362,7 @@ Kedai Makan Warungkita	10757	33109	2	89	1	Warung Kita, \nKampung Repoh, Sena, 01
 Kolam Pancing Strikes	53344	13042	334	89	1	6 Lot 137 Kampung Gial, Oran, 02500	+60134060530
 La Opera Caffe	10530	49173	162	89	1	La Opera Caffe Taman Sri Bakong, Jejawi, 01000	+60105037366
 Lembaga Pertubuhan Peladang	193	37444	133	89	1	No. 55 & 57, Medan Syed Alwi, Kangar, 01007	+6049761079
-Marrybrown	31647	33936	32	89	1	Jalan 2, Kompleks Tok Arau, Jalan Arau-Kodiang, Jejawi, 02600	+6049706759
+Marrybrown	31647	33936	32	0	0	Jalan 2, Kompleks Tok Arau, Jalan Arau-Kodiang, Jejawi, 02600	+6049706759
 Masjid As Syakirin	44213	19024	36	89	1	Ngolang	
 Myfirst Pharmacy	7088	40107	181	89	1	Pusat Perniagaan, Persiaran Dato' Ali, Kangar, 01000	+60195700979
 Mykōri Arau, Perlis	58151	45534	229	89	1	No. 12-A , Jalan Empat, Kompleks Tok Arau, Jalan Arau – Kodiang, 02600	+60124777475
@@ -804,7 +804,7 @@ Kampung Kubang Gajah, Arau, Perlis.	42945	32851	64	77	0	Jejawi
 Kebab & Rojak Bang Non	31095	33055	74	77	0	Taman Tembusu, Jejawi, 02600	
 Kedai Atas/Kakna	16361	32781	3	77	0	Taman sri pilihan, Kangar, 01000	
 Kedai Emas Sabnuha Jewellery	57839	47692	228	77	1	No. 7 Tingkat bawah, Jalan Syed Hussain, Arau, 02600	+6049860344
-Kedai Emas Seri Arau	58322	54930	228	77	0	Kompleks Tok Arau Cmart, 02600	
+Kedai Emas Seri Arau	57895	45819	228	77	0	Kompleks Tok Arau Cmart, 02600	
 Kedai Gunting Rambut Sciissorstrix & Shave	15667	43733	111	77	0	No. 1, Medan Niaga 12, Behor Indah, Kangar, 01000	
 Kedai Makan Affan	34662	32307	44	77	0	Km 1/2, Arau, 02600	
 Kedai Makanan & Minuman Hanida Binti Man	59528	36215	2	77	0	No 4 Gerai UPD, Arau, 02600	
@@ -1220,7 +1220,7 @@ Aynask Nasi Kukus Hq	54892	38770	385	67	0	A70, JALAN KAMPUNG KEBUN, Arau, 02600	
 Azhar & Family Ngulang Kopitiam	9637	23348	2	0	0	1 Jalan Satu, Chuping, 02450	+60134504315
 Coway Mattress Perlis	7787	33313	151	67	0	K, Tapak pasar tani, Taman Sena Indah, 01000 Kangar, Perlis	+60132401820
 D' Bendang Ikan Bakar	47217	33723	147	67	0	https://maps.app.goo.gl/Xa6DhHuhyaGSMdQV7, Sungai Adam	+601158923823
-Fix Your Laptop	61280	32167	259	67	0	Fix Your Laptop , A4 , Tingkat 1, Kompleks Tok Arau, 02600	+60134242786
+Fix Your Laptop	61280	32167	259	0	0	Fix Your Laptop , A4 , Tingkat 1, Kompleks Tok Arau, 02600	+60134242786
 IDS Corner	4096	43074	2	67	0	Jalan Kampung Bakau - Padang Behor, Utan Aji, 01000	+60189659939
 Jarn Auto Service	12999	45103	150	67	0	2a Jalan Seri Pulai, Sena, 01000	+60174138173
 Kebun Harummanis Bang Noq	21845	4394	101	67	0	Jalan Kaki Bukit, Kampung Padang Pauh, 01000	+60194986560

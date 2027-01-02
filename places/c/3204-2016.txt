@@ -175,7 +175,7 @@ Lion Mining Sdn Bhd	3106	3146	72	89	1	Level 4, Wisma Lion, Lot 2319, Banting, 42
 Lion Tin SDN. BHD.	2997	2955	72	89	1	Lot 2319, Mukim Tanjung 12, Kawasan Perindustrian Olak Lempit, Selangor, Banting, 42700	+60178454199
 National Automobile Museum Malaysia	56695	23819	29	89	1	Kuala Lumpur International Airport	+60387874759
 Pasar Malam Tmn Langat Murni	44993	6004	252	89	1	Banting, 42700	
-emart24	59909	46913	31	89	1	L2-27,29&30, Gateway @KLIA2, Terminal KLIA2, KL International Airport, Jalan KLIA 2/1, 64000 Sepang, Selangor, Kuala Lumpur International Airport	+601162365302
+emart24	59909	46913	31	0	0	L2-27,29&30, Gateway @KLIA2, Terminal KLIA2, KL International Airport, Jalan KLIA 2/1, 64000 Sepang, Selangor, Kuala Lumpur International Airport	+601162365302
 Auntie Shima Homestay	43190	8560	70	88	1	47, Jalan LU 1/4, Banting, 42700	+60126192273
 Bumbu Desa Malaysia - KLIA2	63351	50620	108	88	0	S-2-3-L07, Depart Hall KLIA 2, Kuala Lumpur International Airport	+60197464818
 FN CarWash	40709	4622	274	88	1	Jalan Masjid, Rancanggan Tanah Belia, Bukit Changgang, Banting, 42700	+60163345382
@@ -341,7 +341,7 @@ Gao Gao Italian Restaurant	56388	24147	125	77	0	G17, Mitsui Outlet Park, Sepang,
 Geox	56371	24007	289	77	0	G18, Mitsui Outlet Park, Sepang, 64000	
 Global Blue Tax Free	62935	51748	120	77	0	Kuala Lumpur International Airport 2 (KLIA2), Sepang, 43900	
 Gong Cha	56166	23664	58	77	0	F-06, First Floor, Persiaran Komersial, KLIA, Sepang, 64000	
-Gong Cha	62151	49339	58	77	0	L2-47, gateway@klia2, Sepang	+6062828020
+Gong Cha	62151	49339	58	77	1	L2-47, gateway@klia2, Sepang	+6062828020
 Gpr Cookies	62287	49062	351	77	0	gateway@klia2, Sepang, 64000	
 Grandmama's	62623	50423	2	77	0	level 5 Klia2, Sepang, 64000	
 Hartalega NGC Hostel	62828	707	69	77	0	Persiaran Tanjung, Sepang, 43900	
@@ -500,6 +500,7 @@ Klia2 International Airport, Kuala Lumpur Malaysia	62002	34266	6	74	0	KL Interna
 Perkuburan Islam RTB Bukit Changgang	44008	10459	307	74	1	170, Lorong Cempaka, Banting, 42700	
 Petronas Twin Tower KLCC	63783	52480	41	74	1	Kuala Lumpur International Airport	
 Taman Langat Utama.Banting Selangor	42939	7724	64	74	0	Banting	
+Sacoor Brothers	56394	23443	475	74	1	Mitsui Outlet Park KLIA Sepang, Lot G51 Persiaran Komersial, Klia, Sepang, 64000 Selangor, Kuala Lumpur International Airport	+60386602795
 Aerotel Kuala Lumpur's Bar	62907	50226	2	73	1	Level 2M, gateway@klia2, Terminal klia2, Kuala Lumpur International Airport, 64000	+60387780808
 Anggun WORLD GOLD - KEDAI EMAS Banting	44987	6421	228	73	1	16 Jalan Murni 1/3, Banting, 42700	+60183762269
 Ayam Goreng Lambong Langat Murni	45829	7823	2	73	1	Jalan Murni 1, Banting, 42700	+60169559155
@@ -538,6 +539,7 @@ Beauty Scents	56576	23372	96	69	0	G34, Mitsui Outlet Park, Kuala Lumpur Internat
 Klinik Desa Labohan Dagang	8356	4854	188	69	0	Banting	
 Masjid Lama Kg Labohan Dagang	7867	8925	36	69	0	Lot 1749-A, Jalan Masjid Lama, Banting, 42700	+601162383846
 Takoyaki Mabeles BC	41466	8669	276	69	0	Jalan LU 2/9, Banting, 43900	+60149496340
+ChopJoy 爽筷	62435	49786	2	69	0	L3-34 & 37, Level 3 Gateway@KLIA2\nTerminal klia2, KL International Airport Jalan klia 2/1, Kuala Lumpur International Airport, 64000	+60167412816
 Klinik Kesihatan Putrajaya	58965	34368	34	68	0		
 Kolam Memancing Tadom Hill	21299	5025	334	68	0	Jalan Bukit Tadom Asli, Banting, 42700	+60125225728
 Kompleks Tabung Haji KLIA	56581	16953	133	68	0	Jalan Masjid Klia, Kuala Lumpur International Airport, 64000	+60387878500
@@ -548,7 +550,7 @@ Surau Al-Faqihin (Surau Kariah)	7612	5138	145	68	0	Banting, 42700
 Bata	60000	49689	289	67	0	LT L2-58 LEVEL 2 GATEWAY KLIA2, Kuala Lumpur International Airport, 64000	+60387871314
 Nadira Agrofarm	7298	1320	6	66	0	2896 Jalan RDU 2, Banting, 42700	+60123832174
 Nadira Agrofarm	10120	1635	6	0	0	2896 Jalan RDU 2, Banting, 42700	+60123832174
-Texas Chicken Malaysia	56814	27354	152	66	0	2M-24, Level 2M, Gateway@KLIA2, Terminal KLIA 2, Kuala Lumpur International Airport, 64000	+60387902188
+Texas Chicken Malaysia	56814	27354	152	0	0	2M-24, Level 2M, Gateway@KLIA2, Terminal KLIA 2, Kuala Lumpur International Airport, 64000	+60387902188
 Wisma Lion	3111	3090	72	66	0	Lot 2319, Kawasan Perindustrian, Banting, 42700	+60178454199
 Pusat Rawatan As-Syafi	45209	11690	332	65	0	NO 25 A, JALAN LU 4/ 26, Banting, 42700	+601117196980
 Seen Eyewear Mitsui	56200	23720	258	65	0	GF-77, Level GF, Mitsui Outlet Park KILA Sepang, MITSUI OUTLET PARK, Persiaran Komersial, Kuala Lumpur International Airport, 64000	+60162529945
@@ -579,7 +581,7 @@ Ikan bakar portugis	15923	5376	2	58	0	1902 Jalan Aman, Banting, 42700	+601151677
 tabung haji check-in terminal sepang	56228	16508	6	0	0	Sepang, Kuala Lumpur International Airport, 64000	
 Bpagarage	43013	7839	150	57	0	1 Jalan Murni 1/2, Banting, 42700	+601110981502
 Solar Time Outlet	56587	23258	228	57	0	Mitsui Outlet Park, Persiaran Komersial, Kuala Lumpur International Airport, 64000	+60386602118
-Yong Sheng Gift Shop	56814	27354	73	57	0	Lot No. L3-22, Level 3, Gateway@KLIA2, Terminal KLIA 2/1, Kuala Lumpur International Airport, 64000	+60182133362
+Yong Sheng Gift Shop	62376	49731	73	57	0	Lot No. L3-22, Level 3, Gateway@KLIA2, Terminal KLIA 2/1, Kuala Lumpur International Airport, 64000	+60182133362
 Aquarium custom & lobster	16861	10733	173	56	0	Lot 6644 jalan aman kampung labohan dagang, Banting	+60108161726
 Coway KLIA	63357	50654	12	56	0	Lot L2-73b, Gateway@KLIA2, Terminal KLIA2, KLIA2 Arrival Lane, Kuala Lumpur International Airport, 64000 Sepang, Selangor	+60133421377
 Homestay D'Lapang	45414	9405	70	56	0	7-10, bukit changgang, pangsapuri klia C, Jalan Pramugara, Banting, 42700	+60105272802

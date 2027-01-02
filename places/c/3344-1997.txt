@@ -55,7 +55,6 @@ Meritz Hotel	64665	60837	1	99	0	Meritz Hotel, 1657, Jalan Miri Pujut, 98000	+608
 Million Inn Miri	61127	61375	1	99	0	6, Jalan South Yu Seng, Miri, 98000	+6085415077
 Miri City Medical Centre	62803	62279	275	99	0	Lot 916-920 & 1202, 1203, Jalan Hokkien, Miri, 98000	+6085426622
 My Little Porridge	60887	61460	2	99	1	Lot 269, Jalan Gardenia, Miri, 98000	+60165119565
-Mykōri Miri, Sarawak	58618	63071	229	99	1	Lot 1982, Ground Floor, Marina Square Phase 2, Marina Park City, Miri, 98000	+60128842603
 Nando's Bintang Megamall, Miri	64921	60459	152	99	0	Lot G.45 & 46, Ground Floor BintangLot 1657, Block 9, MCLD Megamall, Jalan Miri Pujut, 98000	+6085451331
 Noms	55164	64307	28	99	0	Ground Floor, Lot 1934, Jalan MS 2/2 Marina Square 2 Marina Park City, Miri, 98000	+60143753754
 Nova Hotel	61764	62130	1	99	0	Block 9, Lot 1016, Jalan Brooke, Miri, 98000	+6085322555
@@ -173,7 +172,6 @@ Klinik Asiah	61807	57542	34	97	0	Lot 666, 98008, Jalan Permaisuri, Miri, 98000	+
 La Mirina Boutique Inn	55272	64818	1	97	0	Lot 1955, Ground Floor, Marina Square 2, Miri, 98000	+60350378296
 Lau's Dental Surgery	59598	60450	35	97	0	1157, Ground Floor, Jalan Sri Dagang, Miri Waterfront, 98000, Miri, Sarawak	+6085413100
 Levi's	64921	60363	239	97	1	Bintang Plaza, G13, Jalan Merbau, Miri, 98000	+6085418018
-Ling Long Cafe	62014	62680	28	97	1	Lot 1954, Marina Square 2, Marina Park City, Miri, 98000	+60125554612
 Mani Pedi London	55927	64112	214	97	0	Marina Square, Lot 2285, 1st Floor, Phase 2, Miri, 98000	+60128193395
 Masjid Miri Jalan Merbau	60705	60070	36	97	1	Lot 2129, Jalan Merbau, Miri, 98000	+601112340904
 Maxgame	55284	64870	414	97	0	Lot 1957 Ground Floor , Marina Square, Phase 2, Jalan Marina 3, Miri, 98000	+60168926695
@@ -424,7 +422,7 @@ Inthemood Cafe	61439	59597	28	90	1	Ground Floor, Lot 633, Jalan North Yu Seng, M
 JJ Homestay	61854	61104	1	90	0	Lot 11A, Jalan Lee Tak, Miri, 98000	+60138332772
 JJ by Jen Fusion Restaurant	55995	64710	292	90	0	Ground Floor, Lot 1984 & 1985, Marina Square, Phase 2, Miri, 98000	+60128591019
 KOGI Korean Cuisine & Fusion Bar	56274	64082	177	90	1	Lot 1878, Marina Phase 2, Miri, 98000	+60122865460
-Kopi Kaw2 Fusion Kopitiam	65041	60779	2	90	1	Marina Square, Lot 1948 & 1949, Ground Floor, Jalan Temenggong Oyong Lawai Jau, Phase 2, 98000 Miri, Sarawak	+60142081926
+Kopi Kaw2 Fusion Kopitiam	65041	60779	2	0	0	Marina Square, Lot 1948 & 1949, Ground Floor, Jalan Temenggong Oyong Lawai Jau, Phase 2, 98000 Miri, Sarawak	+60142081926
 KyoChon Chicken @ Miri	62066	59165	177	90	1	Lot 2343, Ground and Mezzanine Floor, Block 9 MCLD, Jalan North Yu Seng, Miri, 98000	+601110896336
 Lepak Street Miri	62640	57657	28	90	1	No 15, Jalan Merpati. [Opposite Permaisuri City Mall / Escape Room Miri], 98000	
 Luke Tiong Chinese Medical Centre	61984	62817	281	90	0	Lot 1349,Ground Floor, Jalan Kwangtung, Miri, 98000	+60168748183
@@ -499,6 +497,7 @@ Top Fans Live Station	55594	65392	28	88	0	Lot 2000, Jln Marina 1, Miri, 98000	+6
 VIVO Permy Mall	65302	60459	53	88	1	mobile zone miri, 98000	+60168609674
 Wang Xiang.燒味竹麵馆	58322	63381	399	88	1	Level Ground, Block A,A-G-06, Jln Marina Utama Arcadia Square Parkcity, Miri, 98000	+60165885542
 旺仔点心	55147	64444	45	88	1	Lot 1936 Ground Floor, Marina Square, Miri, 98000	+601116680202
+烤时代	59733	59439	226	88	0	LOT 888  JLN PERMAISURI WATERFRONT COMMERCIAL CENTRE Miri, Sarawak, 98000	
 Aromatic SPA Centre	56064	63105	23	87	0	LOT 1897 GROUND FLOOR, MARINA SQUARE 2, MARINA PARK CITY, Miri, 98000	+6085326969
 Daily Pure•Yogurt Miri	55449	64978	242	87	1	Lot 1978, Marina Phase 2, Miri, 98000	+60168849084
 Grassmen Tailoring Miri	61149	59447	239	87	1	625 Jalan Sim Cheng Kay, Miri, 98000	+6085412917
@@ -511,11 +510,11 @@ Regiustea	54931	64856	242	87	0	Lot 1941, Marina Parkcity, Phase 2 Marina Parkcit
 Teck Hing Frame Makers Trading	59989	63029	225	87	0	No. 59, Jalan Bendahara, Backlane, Miri, 98000	+6085412313
 Telaga Marina	56066	63864	147	87	0	Lot 1890 Lorong 1,Marina Phase 2, Marina Parkcity, 98000 Miri	+60198575768
 Tokio Marine Life (Miri) Branch Office	55307	64083	270	87	1	Miri	
-Volker Miri	55893	64061	186	87	1	Bintang Megamall, Miri, 98000	+60104089319
+Volker Miri	65029	60367	186	87	1	Bintang Megamall, Miri, 98000	+60104089319
 Xhiwa-ryu Karate Athletics '94	55085	64370	317	87	0	1, Marina Phase II, Lot 1935, 2nd Floor, Marina Square, Miri, 98000	+601122339888
+Vision World Optics	62834	57821	258	87	1	Lot FF26, 1st Floor, Permaisuri Imperial City Mall, Jalan Merpati, Miri, 98000	+601165456439
 BS Dyno & Services	60427	58760	150	86	1	Lot 119, Jalan Sri Dagang, Miri, 98000	+60138018186
 Elken	61997	59291	316	86	1	Lot 588, Block 9, 1st Floor, Jalan Yu Seng Utara, Miri, 98000	+6085419366
-Golden Hotplate and BBQ	55335	64859	28	86	1	Golden Hotplate - BR Riam Foodcourt , Ground Floor Mega E-Mart Commercial Centre Block1 Bintulu-Miri Hwy,Miri Airport., 98000	
 Golf Advertisement	62862	57821	246	86	0	MST Golf Permaisuri Imperial Mall Sdn.Bhd. SF6,SF7,SF8,2nd Floor Permaisuri Imperial City Mall, Miri, 98000	
 Hiap Thai Tyre & Battery	62953	59619	104	86	0	12B, Jalan Parry, Miri, 98000	+6085430795
 Kampung Wireless	61439	56840	64	86	0	Miri	
@@ -582,6 +581,7 @@ Suukee Cabana	61843	58707	44	84	1	760 Lorong Calliandra, Miri, 98000	+6011649263
 Tint Wrapture	62136	56752	157	84	0	Lot 1241 Ground Floor, Jalan Permaisuri, 98000 Miri, Sarawak	+60139987768
 Uncle Pui Cafe	61053	58016	11	84	1	lot610, Jalan Cherry, Miri, 98000	+60168501226
 咚咚便利店 DD Mini Mart	59420	59439	31	84	0	Lot 1323, waterfront commercial Centre, Miri, 98000	+60198792222
+Caroline Dermal Physiology & Academy	58721	63226	224	84	0	Block D (Unit 01-16), D-1-12, Miri Times Square, Marina ParkCity., 98000	+60168502010
 Alai Burger	61673	60014	203	83	1	Miri, 98000	+60128581461
 Ambassador inn	60671	62611	1	83	1	Jalan Brooke, Miri, 98000	+60128550432
 Bukit Peninjau	62298	60005	64	83	0	Miri	
@@ -645,6 +645,7 @@ Ycl Motor Trading Co.	62790	60568	61	81	0	Miri, 98000	+60168718338
 一面之缘	62241	60031	6	81	0	6A JALAN HAJI LAMPAM MIRI SARAWAK, 98000	
 皇朝酒家 ,美里	62435	63284	11	81	1	Miri	+6085424000
 美里都九村Nenek 庙	61365	62007	90	81	1	Miri	+601131767657
+POH CHIN Goldsmith 寶真金舗	58662	63171	206	81	1	A-G-06, Ground Floor, Miri Times Square, 98000	+60128043388
 CelcomDigi Express Lite Store Jalan Asmara	63288	58916	288	80	0	Lot 936, GF Block 9 MCLD Jalan Post, 98000, Miri, Sarawak	
 CelcomDigi Express Store Marina Bay	64836	60145	288	80	0	Lot 2033, Phase 1, Marina Bay, Miri 98000 Sarawak	
 City Paint House Sdn. Bhd.	59731	62125	560	80	0	Lot 297, Ground Floor, Jalan Indica, Taman Jade Manis, 98000, Miri, Sarawak	+6085441499
@@ -770,7 +771,6 @@ Masjid Darul Taqwa	63249	57344	36	77	1	Jalan Merpati, Miri, 98000
 Maxis Centre	59414	63250	53	77	0	Times Square, Miri, 98000	
 Medan Niaga SEDC Miri	59491	64965	147	77	0	Jalan Bendahara, Miri, 98000	+6085660113
 MediSavers Submissions Center Miri (MXM International Sdn Bhd)	55512	63854	438	77	0	Lot 1913, 1st Floor, Marina Square Phase 2 Marina Park City, Miri, 98000	+6085680215
-MediaPlus Digital Sdn Bhd - Web Design Agency Malaysia	63590	57952	509	77	0	Lot 2164, Jalan Saberkas Utama Saberkas Commercial Centre, Miri, 98000	+6085421232
 MegaShine Car Accessories and Air Cond Services	62867	59483	87	77	1	8C, Jalan Parry, Miri, 98000	+6085427497
 Milcah Phô Viêt	60978	59074	552	77	0	Jalan Permaisuri, 米里, 89600	
 Ming Cafe | 明店	61536	60364	28	77	0	Cnr Jln North Yu Seng, Miri, 98000	
@@ -955,6 +955,7 @@ Talk Mobile	59522	64543	53	71	1	NO.19, Jalan Cina, Miri, 98000	+60138333882
 The Grocery Commercial	59710	62694	13	71	1	No. 12B, Ground Floor, Jalan Bendahara, Miri, 98000	+6085436279
 UTCS	61201	59911	13	71	1	Jalan Masjid, Miri, 98000	+60177803721
 港式街食 Hong Kong Street Food	59995	63845	13	71	1	Stall No A18, CNY Bazaar, Jalan Highstreet, Miri, 98000	+60165558508
+汆悦麻辣烫 - 美里 CuanYue Mala Tang-Miri	58731	63340	11	71	0	A-G-10 Miri Times Square, Marina Parkcity, Jalan Marina 1, 98000	+601111689960
 A & Z Wholesale Sdn. Bhd	62690	59458	135	70	0	3269 Jalan Parry, Miri, 98000	+6085417409
 Alan Inspiration	64637	59841	224	70	0	Bintang Mall, Miri	
 Ayra Kitchen Restaurant & Catering	59704	61282	44	70	1	Lot 438, Tingkat Bawah, Jalan Bendahara, Miri, 98000	+60133183137
@@ -974,6 +975,7 @@ Super Gadget Permaisuri Imperial City Mall	62890	57975	360	70	0	Permaisuri Imper
 Syarikat Ekonomi Trading Co - Miri SEDC	59426	64952	135	70	1	Lot Stall L20,Medan Niaga SEDC Miri Sarawak, 98000	+60109735807
 The Institution of Engineers Malaysia Miri Branch	60751	60397	233	70	1	Unit 14 (906-3-14), 2nd Floor Soon Hup Tower Complex, Jalan Merbau, Miri, 98000	+60128093718
 Young hearts Miri	62799	57764	322	70	1	SF9, 2nd Floor, Permaisuri Imperial City Mall, Miri, 98000	+60198159110
+Taufiq - ParkCity Show Gallery	58806	63114	554	70	1	PARKCITY, Pantai Bayu Indah Sdn Bhd, The Show Gallery, A-G-07, Miri Times Square, Marina Parkcity, Jalan Bendahara, 98000 Miri, Sarawak.	+60168849826
 Agro Rich Inn	61912	58756	1	69	0	Lot 762 2nd Floor, Jalan Merpati, Miri, 98000	+6084309304
 Autocare Car Accessories Miri	64375	56877	87	69	0	Lot 562, Jalan Permaisuri, Miri, 98000	+60168094422
 Bandamas Enterprise Sdn Bhd	61132	58063	71	69	0	Lot 609/611 Ground Floor Block 9,MCLD,Permaisuri Road, Miri, 98000	+60198033792
@@ -1036,6 +1038,7 @@ Pujut 7 Thai Massage Imperial 2 Branch	62185	58307	172	66	0	1st Floor, Lot755, B
 T4 清茶達人 「美里 Permaisuri 三店」	62981	57824	475	66	0	PICM-SFSB 7, Second Floor, Permaisuri Imperial City Mall, Miri, 98000	+60109657979
 Taizong Tattoo	60848	65215	182	66	0	Unit 2.06A, 2nd Floor Floor, Wisma Pelita Tunku, Jalan Padang, Miri, 98000	+601163398600
 Ted Hin Trading Co	59437	64508	135	66	0	22, Jalan Cina, Miri, 98000	+6085413150
+Goodrich Optometrist -Permaisuri Imperial City Mall	62775	57766	258	66	0	FF10,1ST FLOOR PERMAISURI IMPERIAL CITY MALL 98000 MIRI SARAWAK	+6085435996
 Aini Pelengkap Sdn Bhd	62364	56924	224	65	0	1248, Jalan Permaisuri, Miri, 98000	+60128541300
 CJ Clinic	60238	61295	188	65	0	248, Jalan Gardenia, Miri, 98000	+6085416725
 Ching Khiong Coffin Co.	59585	62760	483	65	0	Sarawak, Miri, Jalan Bendahara lot90,16-c River Road(MCLD)邮政编码:, 98000	+60138335053
@@ -1045,7 +1048,7 @@ PTI group	55284	64055	355	65	0	1st floor, lot 2243, Jalan m/s 2/2, marina bay sq
 Pakopi 1969 Miri	61559	62237	10	65	0	Lot 589,Ground Floor Jalan Sim Key ,98000 Miri Sarawak	+60128332000
 Perunding Geomatik Sdn.Bhd	55865	64978	788	65	0	LOT 1988, 1st Floor, Marina Phase 2, Miri, 98000	+6085424267
 RedONE Miri My Phone House	60450	62876	53	65	0	114, Jalan Brooke, Miri, 98000	+601155559504
-Universal Inn	58732	65273	1	65	0	Lot 1311 Ground Floor Jalan Bendahara Miri Waterfront Commercial Centre, 98000	+6085422230
+Universal Inn	59858	59639	1	65	0	Lot 1311 Ground Floor Jalan Bendahara Miri Waterfront Commercial Centre, 98000	+6085422230
 b-well pharmacy	59978	64630	181	65	0	Ground Floor, Lot 1643, Block 9, MCLD, Jalan Raja, Miri, 98000	+6085422998
 卢台长观世音菩萨心灵法门 Master Jun Hong Lu	54954	65084	90	65	0	Lot 1887, Eastwood industries, Miri by pass, 98000	+601118781887
 123 Mobile Sdn. Bhd. @ Imperial Mall	62674	58610	53	64	0	Lot 1.16, Level 1, The Imperial Mall, Jalan Merpati, Miri, 98000	+60165839519
@@ -1068,7 +1071,6 @@ Autumn Gallery	58305	63145	424	63	0	Unit A-1, Times Square, 7B, Jalan Bintulu - 
 Awang, Lai, Sandhu and Co.	59676	60508	342	63	0	Miri Waterfront Commercial Centre, Lot 1155 & 1154, 1st floor, Jalan Sri Dagang, 98000	+6085416688
 Bintulu Lumber Development	59255	60620	26	63	0	297, Jalan Bendahara, Miri, 98008, Miri, Sarawak, 1301, Jalan Sri Dagang, 98000	+6085421155
 Bleu Coast KTV Karaoke	62060	58134	249	63	0	Lot 1124, Ground Floor, Jalan Merpati / Jalan Venidium, Miri, 98000	+60178503309
-Eva Hair & Beauty Unisex Saloon	62207	58701	224	63	0	1st flr L1281 Jln Melayu Centre Point Commercial Centre 98000, Miri	+60198774674
 Guac’Amore Miri	58407	63102	74	63	0	AG11, JLN MARINA 1, MIRI TIMESQUARE MARINA PARKCITY, 98000	+60109694749
 Guan Chiong	60842	63457	71	63	0	Lot 21, jalan kingsway, Miri, 98000	+6085412075
 Hyundai Miri	62879	60674	61	63	0	15D, Jalan Merbau, Miri, 98000	+6085431202
@@ -1091,6 +1093,7 @@ Tong Ying Tong	60086	63738	894	62	0	14, Jalan High Street, Miri, 98000	+60854151
 Wefix Marina	56172	63549	45	62	0	Lot 1885, Marina Phase 2 98000 Miri Sarwak	+60109330092
 《民舞坊》舞蹈工作坊	63373	54901	287	62	0	Lot 612, 2nd Floor, Jalan Permaisuri, Miri, 98000	+60128504560
 朋友圈足道	59301	61072	508	62	0	Block 9, MCLD, Waterfront Commercial Centre, Miri, 98000	+6085797181
+SYTC Sdn Bhd	59799	59584	817	62	0	Lot 1316, Ground Floor, Block 9, MCLD Miri Waterfront Commercial Centre, 98000	+6085436640
 Bra-Zeal Wear & Fashion	65000	60565	239	61	0	Yu Lan Plaza, 1.34, Miri, 98000	+60168973963
 CSE Enterprise	60467	61438	53	61	0	Lot 259, Beautiful Jade Centre, 98000, Miri	+60198113888
 Golden Hill Memorial Park & AM2 Agency, Miri	62890	62776	27	61	0	Lot 1363 & 1364, Jalan Hokkien, Miri, 98000	+60168794039
@@ -1170,7 +1173,6 @@ Mirimi	59983	62478	2	56	0	299, Jalan Duranta, Miri, 98000
 Mulu Cave a.k.a 109 @ Walk Inn	64580	60860	69	0	0	Miri	
 Our Dobi	60694	60844	100	56	0	233, Jalan Maju, Miri, 98000	
 Raihan and Associates	59733	60751	342	56	0	2nd Floor, Waterfront Commercial Centre, Lot 1150, Jalan Sri Dagang, Miri, 98000	+6085427675
-SK Armada Sdn.Bhd	61684	59359	31	56	0	Lot 573, 2nd Floor, Pelita Commercial Centre, 98000 Miri, Sarawak, Malaysia	+6085212923
 SK-II Bintang Mega Mall	65393	60221	92	0	0	Bintang Megamall, Miri, 98000	+6085433517
 Secret Cuisine 私家好食	55500	65325	267	56	0	Marina Square 2, Miri, 98000	+60137466488
 Selera Desa Restaurant	60353	62001	16	56	0	lot 311 block 9 Mcld, Miri, 98000	+60168505771
@@ -1195,7 +1197,6 @@ D Buluh Perindu Cafe & Catering	65000	60269	2	54	0	3 Jalan Pujut 4, Miri, 98000	
 Elysyle Beauty Hall Miri	61257	59429	224	54	0	Jalan Sim Cheng Kay, Miri, 98000	+60145801166
 Hai Ba Wang	61900	59755	95	54	0	Jalan North Yu Seng, Miri, 98000	+6085413388
 Kurnia Plantation Money Lender	62697	56818	850	54	0	D-3-09 MIRI TIMES SQUARE MARINA PARKCITY 98000 MIRI SARAWAK	+60196696667
-Miri Scare House	65029	60220	129	54	0	MYY Mall, Miri, 98000	+6085663900
 Putt Tee Golf	58524	62053	208	54	0	Units A-1-58, A-1-59 & A-1-60, Parent Lot 1359, Miri Time Square, 98000	+601116059936
 QQ Restaurant	61382	62474	11	54	0	Lot 1942/10,Jalan Wan Siew,Sungai Chua, Miri, 43000	+60123359818
 Red Flower Sewing Institute	59875	62640	337	54	0	"No. 110, 1st Floor, Jalan Bendahara", Miri, 98000	+6085413232

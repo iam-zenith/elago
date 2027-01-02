@@ -529,7 +529,7 @@ Rakuzen	5375	1414	175	99	1	2, Sunway Pyramid, Lot 0B2-F-U2, 1st Floor, Oasis Bou
 Ramen Seirock-ya	12452	21961	164	99	1	Food Street, IOI Mall Shopping Centre, Puchong, 47100	+60358821262
 Ramly Motor Works	24308	740	150	99	1	128, Jalan PJS 3/6, Petaling Jaya, 46000	+60377858985
 Ranu Eye Specialist	12657	26066	685	99	1	52-A, Jalan Op 1/5, Puchong, 47160	+60327307616
-Rash Two Sam Hair Salon	10188	712	111	99	1	12, Jalan PJS 7/18, Subang Jaya, 46150	+60126101200
+Rash Two Sam Hair Salon	10188	712	111	99	0	12, Jalan PJS 7/18, Subang Jaya, 46150	+60126101200
 Rathaa Curry House	13067	36476	60	99	1	22, Jalan Puteri 1/5, Puchong, 47100	+60380511343
 Red crown barbershop	32597	21036	110	99	1	First Floor, 43, Jalan BK 5a/2, Puchong, 47180	+60199999291
 Reggae Ink tattoo studio	6172	1576	182	99	1	12A-2, Jalan PJS 11/28, Bandar Sunway Metro Subang Jaya, 47500	+60146306757
@@ -832,6 +832,7 @@ realme Experience Store @ Sunway Pyramid	4055	1324	53	99	0	Lot F1.16A, Sunway Py
 西關大少 Xiguan Authentic Wonton Noodles	20872	13440	11	99	1	G-8 Jalan Cenuk 1 Bandar Puchong Jaya 47100.	+60380761637
 财记蒸鱼头puchong	15735	15595	95	99	1	Choy Kee Steamed Fish Head, 8 Jalan Merak 4A, Puchong, 47170	+60122584785
 鼎盛22美食中心 Restaurant Ding Sheng 22	46660	30987	11	99	1	32 Jalan Damai Utama 1/5, Puchong, 47100	+60162361808
+Habanna charbroil grillhouse	5717	7088	76	99	0	X Park, Sunway South Quay, Jalan Tasik Selatan, Bandar Sunway, Subang Jaya, 47500	+60182277369
 3C Hotel	11212	31734	1	98	1	F10-1 & F10-2, SetiaWalk, Persiaran Wawasan, Puchong, 47100	+60176907339
 3Q MRC Bukit Puchong Kindergarten	21560	62547	106	98	1	1, Jalan BP 3, Puchong, 47100	+60173340084
 7-Eleven	10615	36742	31	98	0	16 Jalan Puteri 1/4, Puchong, 47100	+60380632664
@@ -1070,7 +1071,7 @@ Muhibbah Lrt Station	45431	9387	446	98	1	Petaling
 Mustang Dance Academy	55910	9980	443	98	1	9-12-1, Jalan Jalil Perkasa 15, Petaling, 57000	+601111810131
 My Teeth Dental Clinic	31914	18856	35	98	1	No. 19 0, Jalan BK 5a/3a, Puchong, 47180	+60182928108
 NakNak 낙낙 IOI Mall Puchong	12441	23045	177	98	0	EG002A, Ground Floor, IOI Mall Puchong, Jalan Puchong, 47170	+60380820272
-Nando's IOI Mall Puchong	12458	15812	152	98	1	Lot EG003 EG5, Ground Floor,  IOI Mall, Batu 9 Jalan Puchong, Bandar Puchong Jaya, 47100	+601300886555
+Nando's IOI Mall Puchong	12458	15812	152	0	0	Lot EG003 EG5, Ground Floor,  IOI Mall, Batu 9 Jalan Puchong, Bandar Puchong Jaya, 47100	+601300886555
 Nasi Kandar Gani Maju	51638	19269	60	98	1	28, Jln Jalil 1, Petaling, 57000	+60123637496
 Nasi Kandar HAJI OMAR | OUG Parklane	41733	4400	60	98	1	A2, Ground Floor, A2-0, OUG Parklane, 19, Jalan 1/152, Petaling, 58200	+601110859295
 New Ocean Point 新港城海鲜饭店	11872	39422	95	98	1	51g Jalan Puteri 2/3, Puchong, 47100	+60126397787
@@ -1516,7 +1517,7 @@ Kompleks Puchong Perdana	2532	50339	92	97	0	Kompleks Puchong Perdana, 47100	+601
 Kurnia Academy	11405	35433	50	97	1	40-3 & 42-3, Jalan Puteri 1/4, Puchong, 47100	+60358786855
 Lagoon Perdana Apartment	6894	9934	6	97	0	Jalan PJS 9/1, Subang Jaya, 47500	+601123427749
 Lanson Furniture	53896	60912	86	97	1	45 & 47, Jalan LP 1a/2, Seri Kembangan, 43300	+60166687753
-Lao Peng You Hotpot老朋友火锅	63272	25235	11	97	1	52 Jalan BS 3/2, Seri Kembangan, 43300	+60123601171
+Lao Peng You Hotpot老朋友火锅	63272	25235	11	97	0	52 Jalan BS 3/2, Seri Kembangan, 43300	+60123601171
 Lasercut.my	54800	38922	225	97	1	8 Jalan Puj 3/12, Seri Kembangan, 43300	+60134208021
 Leng Sean Grooming	10467	28720	315	97	1	7-1, Jalan Bandar 14, Puchong, 47100	+60143801441
 Little Master Malaysia	17840	41647	427	97	0	12-3A, 2, Rio Tower, Persiaran Rio, Bandar Puteri Puchong, 47100 Puchong, Selangor	+60143388109
@@ -1673,7 +1674,7 @@ Subway	6149	6571	170	97	1	No. 5 Jalan Lagoon Selatan Ground Floor, Subang Jaya, 
 Subway	10745	8121	170	97	1	No 2, Jalan Taylor's G-5, Grd Floor The Boardwalk, Subang Jaya, 47500	+60356125745
 Subway	12407	36219	170	97	1	G-13 Lot 1, Jalan Puteri 1/1 Bandar Puteri, Puchong, 47100	+60380526176
 Sugar Melon	403	33733	2	97	1	1, Jalan TPP 5/5, Puchong, 47100	+60380684254
-Sun Paradise	2878	1209	239	97	1	Sunway Pyramid, LG1-108, No. 3, Jalan PJS 11/15, Subang Jaya, 46150	+60356366737
+Sun Paradise	2878	1209	239	97	0	Sunway Pyramid, LG1-108, No. 3, Jalan PJS 11/15, Subang Jaya, 46150	+60356366737
 Sun Yun Heong Yun Restaurant	46694	30583	2	97	1	32, Jalan Damai Utama 1, Puchong, 47180	+60123667131
 SunMed Speech & Hearing Centre	6155	6696	868	97	0	5, Jalan Lagoon Selatan, Bandar Sunway, Petaling Jaya, 47500	+60374911280
 Suncity Hair and Beauty Studio	53765	1223	224	97	1	20, Medan Hujan Rahmat, Petaling, 58200	+60379719328
@@ -2287,7 +2288,7 @@ Radical - Luggage Storage Sunway Lagoon	5888	1604	495	95	1	24g Jalan PJS 11/28, 
 Radical - Luggage Storage Sunway Pyramid	3054	1456	495	95	1	3 Jalan PJS 11 15, Subang Jaya, 47500	+447782218080
 Range Rover Workshop (Techtrics Auto)	26948	21185	189	95	1	61, Jalan Tpk 2/8, Puchong, 47180	+60124496696
 RapidKL IOI Puchong Jaya (PH14) LRT Station	14574	20005	4	95	1	Bandar Puchong Jaya	+60378852585
-Reka Setia Industries	2287	34224	27	95	0	26, Jalan Sungai Jeluh 32/192, Nouvelle Kemuning Industrial Park, Bukit Rimau, Seksyen 32, 40460 Shah Alam, Selangor, Puchong	+60351310656
+Reka Setia Industries	2287	34224	27	0	0	26, Jalan Sungai Jeluh 32/192, Nouvelle Kemuning Industrial Park, Bukit Rimau, Seksyen 32, 40460 Shah Alam, Selangor, Puchong	+60351310656
 Residensi Jalilmas	47661	12011	6	95	0	Jalan 17/155c, Petaling, 57000	+60386576088
 Restoran AJ Bistro Elite	56524	39753	60	95	1	127, Jalan PUJ 3/9, Seri Kembangan, 43300	+60389990888
 Restoran Cina Muslim Mohd Adam Ali	9722	45538	11	95	1	74g Jalan Puteri 5/1, Puchong, 47100	+60380612955
@@ -2663,7 +2664,7 @@ Starry Sky Marina Hotpot • Sri Petaling • 星空码头豚骨火锅	62680	489
 Success Vision	17811	34575	258	94	1	No 23, Jalan Wawasan 2/22, Puchong, 47100	+60136148266
 Summer Tots	54863	642	106	94	1	Overseas Union Garden, 5, Jalan Hujan Emas 7, Petaling, 58200	+60126658283
 Sun Inns Puchong	12800	25675	1	94	0	No 46-G, Jalan OP 1/5, Puchong, 47100	+60380765636
-Sunway City	7497	4285	92	94	1	Sunway Pyramid Shopping Mall, 3, Jalan PJS 11/15, Bandar Sunway, Subang Jaya, 46150	
+Sunway City	7497	4285	92	0	0	Sunway Pyramid Shopping Mall, 3, Jalan PJS 11/15, Bandar Sunway, Subang Jaya, 46150	
 Surau Nurul iman	35794	2392	36	94	0	61, Jalan Taman Seri Sentosa, Petaling Jaya, 58000	
 Sushi Zanmai	5461	1274	175	94	1	Sunway Pyramid , Jalan PJS 11/15, Subang Jaya, 46150	+60374923080
 Swich Cafe	3071	1329	442	94	1	LG2.133B, Lower Ground Level Two, Sunway Pyramid Mall, 3 Jalan, Jalan PJS 11/5, Subang Jaya, 47500	+601119377702
@@ -3035,6 +3036,7 @@ superstreet motorsports	751	5626	150	93	1	42 & 44, Jalan PJS 11/7, Subang Jaya, 
 順興燒臘點心面家	57440	57967	121	93	1	20g Jalan Equine 9B, Seri Kembangan, 43300	
 顺乐炭烧脆皮烧鸭	9272	44202	186	93	1	32g Jalan Puteri 5/2, Puchong, 47100	
 鹿角巷 The Alley Malaysia	3287	1944	58	93	1	LG1.112A, Lower Ground Floor, Sunway Pyramid Shopping Mall, 3, Jalan PJS 11/15, Bandar Sunway, 47500 Petaling Jaya, Selangor, Subang Jaya	+601155516846
+Black Cat Tattoo Studio	4044	1542	182	93	0	Sunway Pyramid, Subang Jaya, 47500	+60356129629
 3C Auto	55870	61256	61	92	1	Level P3, Zeva Boulevard, Persiaran Pinggiran Putra Taman Pinggiran Putra, Seri Kembangan, 43300	+60169226425
 778 Kopitiam	38672	837	11	92	1	19, Jalan Seri Sentosa 8a, Petaling, 58000	+60187772778
 AR Rahnu X'change Puchong Utama page	10615	61576	328	92	1	Ar Rahnu X Change Bdr Puchong Utama, 12 Jalan Pu 7/2, 47140	+60380683211
@@ -3086,7 +3088,7 @@ Drs Wong & Partners Dental Clinic Taman Kinrara	33939	8957	35	92	1	47a Jalan TK 
 EK Autospa	14791	22400	274	92	1	25g, Jalan Kenari 3, Puchong, 47100	+60166242943
 East Corner Restaurant	11604	34998	44	92	1	56, Jalan Puteri 1/4, Puchong, 47100	+60162251104
 Eastern Form Machinery	7902	46999	87	92	1	LOT PT 32331, BATU 13, Jln Puchong, 47100	+60380623831
-Eduwis Damai Utama	49942	31624	106	92	1	1, Jalan DU 3/1, Puchong, 47180	+60126606311
+Eduwis Damai Utama	49942	31624	106	92	0	1, Jalan DU 3/1, Puchong, 47180	+60126606311
 Enrich Counselling & Therapy Centre	11713	36314	605	92	1	3 Jalan Puteri 1/1, Puchong, 47100	+60142668803
 Eximius Printstation	51660	57649	222	92	1	10 Jalan Putra Permai 9, Seri Kembangan, 43300	+60102211725
 FZ Auto Pro Servis	6303	57399	150	92	1	4, Jalan Utama 2/12, Puchong, 47100	+60189897935
@@ -3103,7 +3105,6 @@ H. P. Kwok Clinic	38804	547	188	92	1	5, Jalan Seri Sentosa 8a, Petaling, 51000	+
 HairBerry Salon	9836	29327	111	92	1	11A-G, Jalan Bandar 12, Puchong, 47100	+60184004202
 Hairitage House Studio	1228	32166	224	0	0	1 Jalan Bandar 1, Puchong, 47160	+60127893931
 Hankook Truck Masters - LST Tyre Centre Sdn Bhd	2184	35701	104	92	1	Lot 371, Seksyen 5, PT259, Jalan TPP 5/14, Puchong, 47160	+60163379171
-Happi Bunny Infant & Child Care Centre	3703	60638	278	92	0	Tanming Boulevard, Jalan Meranti Jaya 3/1, Puchong, 47120	
 Health Lane Family Pharmacy	35481	7451	181	92	1	8A, Jalan TK 1/11a, Petaling Jaya, 47180	+60103344603
 Herbal Science Sdn Bhd	23114	1296	525	92	1	22 Jalan Medan 29, Petaling Jaya, 46000	+60377830995
 His n Hers Haircut Salon	9227	43304	111	92	1	No.1-17, Jalan Puteri 4/6, Puchong, 47100	+60183676612
@@ -3141,7 +3142,7 @@ Maalini Curry House	10592	39106	60	92	1	1-G, Jalan Puteri 4/1, Puchong, 47100	+6
 Mamma BB Confinement Care Centre	16725	57915	511	92	1	Amanria Residence, 32a, Jalan Aman Ria 2, Puchong, 47100	+60169660189
 Meela Bridal and Beauty Parlor	10546	45617	412	92	1	No. 56-G, Jalan Puteri 5/1, Puchong, 47100	+60127741172
 Mekna Nasi Kerabu	46171	64405	16	92	1	Kiosk, Jalan KP 1/1, Seri Kembangan, 43300	+601111532624
-Michael's Badminton Academy	13323	42662	265	92	1	Dewan Badminton MBA, Level RF, Jalan BP 7/11, Bandar Bukit Puchong, 47120	+60129698101
+Michael's Badminton Academy	13323	42662	265	0	0	Dewan Badminton MBA, Level RF, Jalan BP 7/11, Bandar Bukit Puchong, 47120	+60129698101
 Middle East Wholesale PLT	5552	59215	304	92	0	13, Jalan Utama 2/24, Taman Perindustrian Puchong Utama, 47100	+60182254000
 Mixue Puchong Jaya	15490	20138	6	92	0	4g Jalan Kenari 1, Puchong, 47170	
 Moo Hostel	12140	5843	69	92	1	Block B2, B-0-4, Pangsapuri Mutiara Perdana, Jalan PJS 7/15, Subang Jaya, 46150	+60105083228
@@ -3252,7 +3253,7 @@ WRC Automotive Lighting Car Detailing Centre	739	5241	87	92	1	30, Jalan PJS 11/7
 Wawa Cafe Bk9 长江白咖啡	38912	16367	28	92	1	ZP-G-22, Zest Point, Lebuhraya Puchong Bukit Jalil, BK9 Bandar Kinrara, 47180	+60129500171
 Wing Heong BBQ Meat 永香肉乾	14176	21549	186	92	1	6 Jalan Kenari 6, Puchong, 47170	+60128660075
 World Of Divine	9847	32514	31	92	1	3, Jalan Bandar 6/1, Puchong, 47100	+60166400057
-X CYCLE	47547	10268	49	92	1	C-04-10, Plaza Bukit Jalil (Aurora Place), Petaling, 57000	+60187739377
+X CYCLE	47547	10268	49	0	0	C-04-10, Plaza Bukit Jalil (Aurora Place), Petaling, 57000	+60187739377
 Xclusive Hair Salon	57526	58010	111	92	1	No 2, 1, Jln Equine 1D, Seri Kembangan, 43300	+60165258012
 Y&G Car Aircond and Auto Service	9961	45075	150	92	1	1, Jalan Puteri 5/8, Puchong, 47100	+60123693117
 Yebeng Puchong Kinrara	34008	8739	289	92	1	43 Jalan TK 1/11A, Puchong, 47190	+60380757296
@@ -3438,7 +3439,7 @@ Popular Ioi Mall,puchong	12589	21619	72	91	0	Puchong
 Pos Malaysia Lotus Puchong	10552	29700	82	91	1	148, Jalan Bandar 3, Puchong, 47100	+60380768744
 Posstore Puchong - Bandar Puteri	11002	44634	82	91	1	24g Jalan Puteri 5/12, Puchong, 47100	+60143517876
 Power Line Aircond & Auto Care	56058	55896	45	91	1	Jln Equine 10E, Seri Kembangan, 43300	+60389597777
-Protein Kaw Kaw	60802	7051	28	91	0	A-03-18A, Aurora Place No 1, Persiaran Jalil 1, Petaling, 57000	+60137282672
+Protein Kaw Kaw	50881	15700	28	91	0	A-03-18A, Aurora Place No 1, Persiaran Jalil 1, Petaling, 57000	+60137282672
 Proton Edar Sdn. Bhd	13784	22754	61	91	1	No. 1, Jalan Kenari 1, Bandar Puchong Jaya, 47100	+60380758815
 Puchong Mariamman Temple	13590	55940	264	91	1	Puchong	
 Puchong utama	7441	65504	2	91	1	puchong, 47100	+60192700362
@@ -3629,7 +3630,7 @@ Hakka Passion	12060	29036	11	90	1	21 Jalan Bandar 1, Puchong, 47160	+60175620683
 Hana Garage	55472	42753	104	90	1	No. 33 & 35 Jalan PUJ 3/3 Taman Bukit Jalil, Bandar, Seri Kembangan, 43300	+60164754517
 Hexagold Sdn Bhd	9977	45202	150	90	1	31, Jalan Puteri 5/3, Puchong, 47100	+60380691128
 High Reserve Group	42177	13492	45	90	1	Kinrara Industrial Park, 2, 4, Jalan BK 1/19, Puchong, 47100	+60380761833
-Homme Salon	48247	13892	111	90	1	1-3A ,Residensi Park 2 Bukit Jalil, Persiaran Jalil 5, Bandar Bukit Jalil, Petaling, 57000	+60172325881
+Homme Salon	48247	13892	111	0	0	1-3A ,Residensi Park 2 Bukit Jalil, Persiaran Jalil 5, Bandar Bukit Jalil, Petaling, 57000	+60172325881
 Hong Lap Car Air Conditioning and Auto Accessories	33519	8768	143	90	1	L1-16, Block D, Jalan TK 1/11f, Puchong, 47180	+60380757694
 IK Citi Auto Supply	10860	45083	87	90	1	4, Jalan Puteri 5/12, Puchong, 47100	+60380616313
 Ichiban Ramen	4574	1493	164	90	1	Unit No.LG 2.31, Lower Ground Two, Sunway Pyramid Shopping Mall, 3, Jalan PJS 11/15, Subang Jaya, 47500	+60356314199
@@ -4011,7 +4012,6 @@ V Image Design Academy	14739	21786	807	89	1	B-5-9 IOI Boulevard, Jalan Kenari 5,
 V Pro Automotive	34531	1243	87	89	1	E-G, 7, Jalan PJS 3/48, Petaling Jaya, 46000	+60377731383
 V Pro Car Accessories Puchong Perdana	2349	50668	87	89	1	1, Jalan Perdana 3/4, Puchong, 47100	+601127117564
 VTO Bath	27676	12929	135	89	1	23 Jalan 22, Puchong, 47190	+60380762218
-Vivo Fashion wholesale Subang	12128	23638	412	89	1	F-02-Gf,garden shoppe @one city, jalan USJ25 /1B, Subang Jaya, 47650	+60125688358
 Wah Hin Paint Sdn. Bhd.	4795	57393	360	89	1	72, Jalan Utama 2/12, Puchong, 47100	+60380514888
 Watsons	54988	42199	181	89	0	54 Jalan Puj 3/2, Seri Kembangan, 43300	+60342876654
 Wood and Steel Music	15513	21306	457	89	1	E-1-25, Block E, First, Puchong-ioi Boulevard, Jalan Kenari 6, 47100	+60122387107
@@ -4436,7 +4436,7 @@ Sri Maha Mariamman & Sri Perumal Temple,Puchong Perdana	5990	56081	98	87	1	3 Jal
 Sri Manja Traders (M) SDN. BHD.	31067	237	86	87	1	18 & 20, Jalan PJS 3/36, Petaling Jaya, 46000	+60102796092
 Star S Car Audio Accessories	56029	38478	280	87	1	Pusat, 177 - G, Jalan PUJ 3/9 Taman Puncak Jalil, Seri Kembangan, 43300	+60169018278
 Strength Camp KL	50591	16089	49	87	1	A-LG-20, Aurora Place, Plaza Bukit Jalil, 1, Persiaran Jalil 1, Petaling, 57000	+60124005565
-Sun Paradise	5427	2654	370	87	1	LG1.28, 3, Jalan PJS 11/15, Subang Jaya, 46150	+60356366737
+Sun Paradise	5427	2654	370	0	0	LG1.28, 3, Jalan PJS 11/15, Subang Jaya, 46150	+60356366737
 Swan Puchong	11218	36019	599	87	1	26 Jalan Puteri 1/4, Puchong, 47100	+60380631860
 Synergy Taekwondo Club	50352	58275	317	87	1	1a, Commercial Centre, No. 27-2 Jalan Putra Permai 1A Putra Permai, 27, Jalan Putra Permai 1a, Seri Kembangan, 43300	+60193865304
 Synext Flooring (M) Sdn Bhd	45169	4629	301	87	1	40, Jalan 12/152, Petaling, 58200	+60163230519
@@ -4485,6 +4485,7 @@ strandford industry sdn bhd	16105	26396	227	87	1	Jalan Serindit 2, Puchong, 4710
 眾仙壇 七殿陰府	48389	30066	90	87	1	24 Jalan Du 2/3, Puchong, 47180	+60143253633
 蜀三侠老火锅 Shu San Xia Hotpot	50563	15907	11	87	1	Aurora Place, Plaza Bukit Jalil, A-01-12, No1 , Jalan Persiaran Jalil 1, Petaling, 57000	+60149109808
 金姐水城羊肉粉puchong	12253	39736	2	87	1	70 Jalan Puteri 2/4, Puchong, 47100	+601137991988
+Taipei Walker Cafe Puchong	16651	40276	44	87	0	OP-1F-03A 2 Rio office park, Persiaran Rio, Bandar Puteri, Puchong, 47100	+60386038704
 1D Bayview Court	34912	2270	80	86	1	Jalan Taman Seri Sentosa, Petaling Jaya, 58000	
 247 Mixed Rice • 经济杂饭	53919	12789	2	86	1	10, Jalan Jalil Jaya 1, Petaling, 57000	+601161683599
 50Percent Galere	52445	18818	111	86	1	Lot 2.04.00,level 2 pavilion, Pink Zone、Near Pakson, Level 2, 2, Jalan Bukit Jalil, Petaling, 57000	+60397668233
@@ -5158,7 +5159,7 @@ Green Lagoon Technology	52343	17272	601	84	1	H-3A-01, Pusat Perdagangan Bandar, 
 Guardian Health and Beauty	36226	200	619	84	1	02 & 03, No.1, Jalan PJS 3/61, Taman Sri Manja Batu 6 1/2 Jalan Kelang Lama, Petaling Jaya, 46000	+60377811412
 H&N Rika Sdn Bhd	55466	39563	262	84	1	1-1, Jalan PUJ 3/11, Seri Kembangan, 43300	+60389440707
 HH Hardware Sdn Bhd	14000	4923	441	84	1	Lot 1304-1306, Jalan Puchong, Subang Jaya, 47100	+60380708181
-Happy Nails	55699	56761	224	84	1	10C, 15-1, Jalan Equine 9, Seri Kembangan, 43300	+60389530062
+Happy Nails	55699	56761	224	84	0	10C, 15-1, Jalan Equine 9, Seri Kembangan, 43300	+60389530062
 Hikaru Printing	55301	62026	222	84	1	B-1-1 Jalan PP25,  Taman Pinggiran Putra, Seri Kembangan, 43300	+60103137457
 HomePro Distribution Centre	2742	25064	360	84	1	Lot, C35374, Jalan Perindustrian Puchong, 47100	+60380635179
 Hong Kong Sheng Kee Dessert 香港盛记甜品	12264	23121	11	84	0	IOI Mall, Puchong	
@@ -5357,7 +5358,7 @@ Deemcee Children's Confidence Speaking	10273	38571	287	83	1	22-2, Persiaran Pute
 Differentmotorsport | Puchong	5091	40886	61	83	1	23g jln intan 1/3 tmn puchong intan 47100 puchong sel, 47130	+60196687545
 EB Curtain	50671	16171	431	83	1	D-01-07, Plaza Bukit Jalil (Aurora Place No.1, Persiaran Jalan 1 Bandar Bukit Jalil, Petaling, 57000	+60102133352
 EVG Evergreen Florist Enterprise	13920	62902	73	83	1	23, Jalan Bpu 6, Puchong, 47100	+60122948148
-Eduwis Damai Utama Puchong	46182	29894	106	83	1	No 1, Jalan DU 3/1, Taman Damai Utama, Puchong, 47180	+60126606311
+Eduwis Damai Utama Puchong	46182	29894	106	0	0	No 1, Jalan DU 3/1, Taman Damai Utama, Puchong, 47180	+60126606311
 Efix_sunway	4477	1933	53	83	1	Asian Avenue ,First Floor ,Sunway Pyramid, Subang Jaya, 47500	+60162204043
 Eli Nadiah Kiosk SHOM	57656	45045	135	83	1	52 Jalan Puj 2/14, Seri Kembangan, 43300	+60192400698
 Epay	6667	990	156	83	1	16-18, Jalan PJS 11/28a, Subang Jaya, 47500	+60356236000
@@ -5793,7 +5794,7 @@ MO Sound	41255	5133	362	81	1	C4, 2-38, Jalan 1/152, Petaling, 58200	+60127005343
 MR Backpacker Hostel	53259	2161	69	81	1	9, Jalan Hujan Rahmat 1, Petaling, 58200	+60129028799
 Magision Hair Lounge (Bukit Jalil)	51558	16696	111	81	1	C-3A-3, City, Pavilion 2, Persiaran Jalil Utama, Petaling, 57000	+60179152887
 Mama Ting Sarawak Noodle	15542	22808	399	81	0	107, Jalan Kenari 23, Puchong, 47100	+60124013755
-Marzuq Bayu Sdn. Bhd.	55449	42549	262	81	1	43-1, Jalan PUJ 3/3, Seri Kembangan, 43300	+60146968478
+Marzuq Bayu Sdn. Bhd.	55449	42549	262	81	0	43-1, Jalan PUJ 3/3, Seri Kembangan, 43300	+60146968478
 Masterwork Car Sticker	12094	43498	87	81	1	No 103, Jalan Puteri 5/7, Puchong, 47150	+60147368237
 Maxis Aeon Equine Park	54169	59464	156	81	1	G37, Aeon, Jln Equine, Seri Kembangan, 43300	+60123089933
 Medgeneral Medical Supplies	41079	713	181	81	0	M5-B-11 Jalan 4/1A Pandan Indah, Petaling	+60342969688
@@ -6123,6 +6124,7 @@ surau al-hidayah taman sri endah	64421	8126	90	80	0	Petaling
 开心美食坊	20349	37122	44	80	1	2 Jalan Wawasan 5/2, Puchong, 47160	+60123682087
 我家有面	12584	27677	147	80	0	Jalan Bandar 2, Puchong, 47100	
 高记木桶鱼 IOI Mall	14979	20771	2	80	0	IOI Mall Puchong, ETA3, Third Floor South Court, 47170	+60132921988
+Swarovski	3985	1487	228	80	0	UNIT NO. G1.65, G FLOOR SUNWAY PYRAMID SHOPPING MALL, 46150 PETALING JAYA SELANGOR DARUL EHSAN, Malaysia	
 7-Eleven	57412	47813	31	79	1	Jalan PUJ 3/2, Seri Kembangan	
 ADS International Express	2610	21656	244	79	1	No. 17 & 19, Jalan Industri USJ 1/3, Subang Jaya, 47600	+60380221322
 ADV Network	9830	44652	384	79	1	21, Jalan Puteri 5/6, Puchong, 47100	+60380632880
@@ -6193,7 +6195,7 @@ Kafa Integrasi Pangsa Perdana	597	51295	40	79	1	Jalan Perdana 4/2a, Puchong, 471
 Kedai Gunting Rambut Tambachi	50648	58510	110	79	0	15, Jalan Putra Permai 1a, Seri Kembangan, 43300	
 Kitchenwise Sdn Bhd	10974	45623	449	79	1	Ground Floor, 72 & 74, Jalan Puteri 5/1, Puchong, 47100	+60198583043
 Klinik Famille Oug	52889	236	34	79	1	44 Jalan Hujan Emas 4, Petaling, 58200	+60377822390
-Klinik Medic-Plus	8123	61801	159	79	1	63, Jalan Utama 2/1, Taman Perindustrian Puchong Utama, 47100	+60380626793
+Klinik Medic-Plus	8123	61801	159	79	0	63, Jalan Utama 2/1, Taman Perindustrian Puchong Utama, 47100	+60380626793
 Klinik Mediviron	36920	1361	34	79	0	L1-013A, Jalan Klang Lama, Petaling Jaya, 58000	+60377855206
 Klinik Tan and Mano	63339	21109	34	79	1	Ground Floor, Technology Park Malaysia, S4 Recreation Centre, Petaling, 57000	+601120990409
 Kompleks Komuniti Muhibbah	43155	9103	265	79	0	76 Jalan 4/155, Petaling	
@@ -6360,7 +6362,7 @@ EC Ramen	1086	5432	385	78	1	5, jalan university (Kiosk 1 @ Fresco), Subang Jaya,
 Eco Town Electrical	54653	39240	360	78	1	167, Jalan PUJ 3/3, Seri Kembangan, 43300	+60389991228
 Eduwis Taman OUG 2	58783	6264	106	78	1	32, Jalan Hujan Bubuk, Petaling, 58200	+60106676587
 Elegant Arts Garden	18796	40574	46	78	1	Jalan Laman Puteri 2, MY Selangor Puchong Bandar Puteri Puchong A-1-8, 47100	+60123452398
-Empire Sushi	1143	5858	175	78	1	LG2.51, Lower Ground Two, Sunway Pyramid, No 3, Jalan PJS 11/15, Sunway City, 47500, Selangor, Subang Jaya	+60380800273
+Empire Sushi	1143	5858	175	0	0	LG2.51, Lower Ground Two, Sunway Pyramid, No 3, Jalan PJS 11/15, Sunway City, 47500, Selangor, Subang Jaya	+60380800273
 Excel-Global Network	25730	21515	449	78	1	No 2 , Jalan Tpk 2/ 5, Taman Perindustrian kinrara, 2, Jalan Tpk 2/5, Puchong, 47100	+60380768636
 Family面馆	53242	58455	121	78	1	24, Jalan Equine 9D, Seri Kembangan, 43300	+60176802116
 Feathair Hair Growth Specialist	12100	24860	708	78	1	1-25, Jalan Merbah 3, Puchong, 47170	+60164336838
@@ -6560,11 +6562,11 @@ ziefoodlocker	39731	57387	385	78	0	Taman Lestari Putra, Bandar Putra Permai, Ser
 7-Eleven	2463	14178	31	77	1	6, Jalan USJ 1/1B, Regalia Business Centre, Subang Jaya, 47620	
 7-Eleven	9972	61638	135	77	0	No. 3, Jalan PU 7/4, Taman Puchong Utama, Selangor, 47100	
 7-Eleven	5711	50145	31	77	0	Jalan Puteri 4/1, Puchong, 47100	
-7-Eleven	10382	45520	31	77	1	Jalan Puteri 5/1, Puchong, 47100	
+7-Eleven	10382	45520	31	77	0	Jalan Puteri 5/1, Puchong, 47100	
 7-Eleven	10297	38454	31	77	0	Jalan Puteri 2/1, Subang Jaya, 47100	+60380618140
 7-Eleven	11855	29612	31	77	1	41, Jalan Bandar 1, Puchong, 47100	+60358821456
 7-Eleven	15548	15911	31	77	0	No.5, Bandar Puchong Jaya, 47100	+60380702569
-7-Eleven	15644	43772	31	77	0	54 (GF), Jalan Puteri 5/1, Puchong	
+7-Eleven	15644	43772	31	0	0	54 (GF), Jalan Puteri 5/1, Puchong	
 7-Eleven	16571	40248	31	77	0	IOI Rio, Puchong, 47100	
 7-Eleven (2081)	16492	24207	31	77	0	14 (GF), Puchong, 47100	
 7-Eleven (2344)	15012	56877	31	77	0	1-G Komercial Casa Tropika, Puchong, 47100	
@@ -6635,7 +6637,7 @@ APRESI KL - Aluminium Specialist	9233	49281	86	77	0	5, Jalan PPU 2, Puchong, 471
 APT Salon	51814	17800	111	77	0	Lot 4.12.00, Level 4, Pink Zone, Kuala Lumpur, 57000	+60380820093
 ARORA SKINCARE	51279	17023	403	77	0	Persiaran Jalil 7, Kuala Lumpur, 57000	
 ATHALIA Sunway Pyramid	4568	1450	400	77	0	F1.100A, First Floor, Sunway Pyramid Mall, 3, Jalan PJS 11/15, Bandar Sunway, Subang Jaya, 46150	+60380517352
-AV United Sdn Bhd	16480	26212	684	77	0	3A-09, IOI BUSINESS PARK, Persiaran Puchong Jaya Selatan, Bandar Puchong Jaya, 47100	+60380762389
+AV United Sdn Bhd	16480	26212	684	0	0	3A-09, IOI BUSINESS PARK, Persiaran Puchong Jaya Selatan, Bandar Puchong Jaya, 47100	+60380762389
 Aa Pharmacy Bandar Puchong Utama (Batu 14)	14341	59485	181	77	1	62-G, jalan bpu1, Bandar Puchong Utama, 47100	+60358860092
 Aa Pharmacy Bandar Sunway	6104	1377	181	77	0	17 Jalan PJS 11/28, Petaling Jaya, 46150	
 Access Ideas Malaysia	54414	37018	45	0	0	Pej Pasport Shaftsbury Putrajaya, 09 Jalan Alamanda, 62000	+60122047675
@@ -6867,7 +6869,7 @@ Block D, Anjung Hijau Apartments	54186	13376	123	77	1	Jalan 1/155b, Kuala Lumpur
 Blue Box Asia Sdn Bhd	11355	45322	6	0	0	5 Jalan TPP 1/5, Puchong, 47160	+60380520108
 Blue Ginger Chinese Muslim Restaurant	55062	42973	139	77	0	Jalan PUJ 3/2, Seri Kembangan, 43300	
 Blue Ice Snow Park	51666	17774	271	77	0	Lot 5.01.00, Level 5, Petaling, 57000	
-Bms Organics Vegetarian Cafe @ SetiaWalk	11286	26247	502	77	0	G-06-G, Setia Walk, Jalan Bandar 2, Pusat Bandar Puchong, Puchong, 47160	+60358796420
+Bms Organics Vegetarian Cafe @ SetiaWalk	11286	26247	502	0	0	G-06-G, Setia Walk, Jalan Bandar 2, Pusat Bandar Puchong, Puchong, 47160	+60358796420
 Boardgame Club JoyMove	6348	1622	42	77	1	2 Jalan PJS 8/14, Petaling Jaya, 46150	+60175821875
 Body Busy Fitness & Gym	44356	58107	49	77	0	Jalan BPP 8/1, Seri Kembangan, 43300	+60389442011
 Body Perfect Aesthetic & Wellness	2366	1326	23	77	0	Unit SPWLG1.01 Lower Ground One, West 3, Petaling Jaya, 46150	
@@ -7154,7 +7156,7 @@ Doors Café	52252	2030	28	77	1	51, Jalan Hujan, Kuala Lumpur, 58200	+60379722779
 Double O Plastic Sdn Bhd	10165	43154	848	77	0	No 23 & 25, Jalan Puteri 5/7, Puchong, 47100	
 Double O Plastic Sdn. Bhd.	1069	51539	848	77	0	35, Jalan Perdana 3/4, Puchong, 47150	
 Doza	2844	7322	175	77	0	Jalan Lagoon Selatan, Subang Jaya, 46150	
-Dozo ど一ぞ Sunway Square Mall	6456	9222	164	77	0	L1-41, Level One, Sunway Square Mall, Subang Jaya, 47500	+60376290068
+Dozo ど一ぞ Sunway Square Mall	2952	7353	164	77	0	L1-41, Level One, Sunway Square Mall, Subang Jaya, 47500	+60376290068
 Dr Cermin (Puchong)	10416	28317	150	77	1	No.14G, Jalan Bandar 15, Puchong, 47100	+60122990963
 Dr Wong Chin Yuan	5955	6038	159	77	1	2nd Floor No 5 Jln Lagoon Selatan, Petaling Jaya	+60374919191
 Dr. Carmen & Co. Clinic	17623	41894	159	77	1	13 Jalan Puteri 7/13A, Puchong, 47100	+60126632897
@@ -7217,7 +7219,7 @@ Emico	10717	36708	214	77	0	(Inside AngelBrowArt academy) No. 2-2A Jalan Puteri 1
 Emico	12725	37141	214	77	0	Jalan Puteri 1/1, Puchong, 47100	
 Empire Sushi	52252	18627	175	77	0	Lot 1.69.01, Pavilion Bukit Jalil, 57000	
 Empire Sushi	54516	59830	175	77	0	LG21, AEON Equine Park, Seri Kembangan, 43300	
-Empire Sushi	3237	2044	175	77	0	Sunway Pyramid (LG2.51, Lower Ground 2 Floor), Jalan PJS 11/15, Petaling Jaya, 47500	+60380800237
+Empire Sushi	3237	2044	175	77	1	Sunway Pyramid (LG2.51, Lower Ground 2 Floor), Jalan PJS 11/15, Petaling Jaya, 47500	+60380800237
 Empire Sushi 帝国寿司	12634	21947	32	77	0	IOI MALL, Puchong, 47100	
 En You Chinese Methodist Church	16361	18382	145	77	1	11a, Jalan Kenari 12, Puchong, 47100	+60380824653
 Enak Rasa Food Industries	12849	49596	32	77	1	58 Jalan Industri PBP 3, Puchong, 47100	+60139918008
@@ -7276,7 +7278,7 @@ Fangs By Dekori	1502	3128	229	77	0	3A-A, Nadayu 28 Dagang, Subang Jaya, 47500
 Farmasi Puteri Puchong	11195	37641	181	77	1	45 Jalan Puteri 2/1, Puchong, 47100	+60380668689
 Fast Motorshop	6257	56885	91	77	0	2-30 Jalan Utama 2/1, Puchong, 47100	
 Fatty Lok Lok	17271	39285	74	77	0	Jalan Puteri 1/1, Bandar Puteri, Puchong, 47100	
-Fauzi Resources @ Kompleks Puchong Perdana	5819	54840	105	77	0	Kompleks Puchong Perdana, 47100	
+Fauzi Resources @ Kompleks Puchong Perdana	2662	50440	105	77	0	Kompleks Puchong Perdana, 47100	
 February Bloom Florist	2543	14659	499	77	1	Jalan USJ 1/1A, SUBANG JAYA, 47500	+60165555161
 February Kitchen Supplies	9534	43392	668	77	0	Jalan Puteri 5/5, Puchong, 47100	
 Fei Fei Crab (Sunway Pyramid)	5501	1315	11	77	0	Persiaran Lagoon, Petaling Jaya, 46150	
@@ -7298,7 +7300,7 @@ Flower Girl Coffee	52372	18451	28	77	0	Lot 5.80.00, Pavilion Bukit Jalil, Kuala 
 Fong Hee Kopitiam 冯禧茶铺	35345	8430	11	77	0	1 Jalan Puchong Mesra, 吉隆坡, 58200	
 Food Court BK5	26851	24609	117	77	0	Jalan BK 4/2A, Puchong, 47100	
 Food Republic	51671	18281	117	77	0	Pavilion Bukit Jalil, Kuala Lumpur, 57000	+60397668301
-Foot Nurse Orthopedic	6126	7556	289	77	0	B.02.10, Level 2, Block B, Subang Jaya, 47500	+601114345831
+Foot Nurse Orthopedic	6126	7556	289	77	1	B.02.10, Level 2, Block B, Subang Jaya, 47500	+601114345831
 Ford Service Centre (Stareast)	39748	15106	61	77	0	No 16, Jalan BK 1/13, Puchong, 47180	
 Forever 21	51501	16920	239	77	0	Lot 3.01.01, Level 3, Pavilion Bukit Jalil, Kuala Lumpur, 57000	
 Forever 21	3527	2304	239	77	1	Sunway Pyramid Shopping Center, G1.103, Ground Floor, Jalan PJS 11/15, Subang Jaya, 46150	+60356313324
@@ -7446,7 +7448,7 @@ Hans Jewellery	15120	58995	228	77	0	Jalan BPU 2, Puchong, 47100
 Happy Feet Reflexology And Wellness	13032	36478	23	77	1	24-G, 24-1 & 22-1, Jalan Puteri 1/5, Puchong, 47100	+60380630881
 Happy Kopitiam 快乐茶室	55813	10157	2	77	0	Arked Esplanade, 9-2G, Jalan Jalil Perkasa 15, 吉隆坡, 57000	
 Happy Lemon	4010	1302	58	77	0	NO3 JALAN PJS 11, Damansara, 47500	
-Happy Nails	58607	63214	214	77	0	15-1, Jalan Equine 10C, Seri Kembangan, 43300	+60123377160
+Happy Nails	58607	63214	214	0	0	15-1, Jalan Equine 10C, Seri Kembangan, 43300	+60123377160
 Happy Potato	54198	59718	32	77	0	G40A, Seri Kembangan, 43300	
 Happy wok 台灣好滋味!	15786	22614	11	77	0	15-1 Jalan Kenari 18B, Puchong, 47100	
 HapyKat Wellness	32420	18844	23	77	0	No. 10-0, Jalan BK 5a/3b, Puchong, 47180	
@@ -7699,7 +7701,7 @@ Kaison	4881	1202	351	77	0	Sunway Pyramid Shopping Centre, Subang Jaya, 47500
 Kaizen Dental	4665	7104	35	77	1	E 02-03, Level 2, Block E Sunway Geo Avenue, Jalan Lagoon Selatan Sunway South Quay, Bandar Sunway, Subang Jaya, 47500	+60126600109
 Kakatoo	3106	1952	44	77	0	LG2.137A-2 (Lower Ground 2 Floor), Bandar Sunway, 47500	
 Kakatoo.Go	12612	22099	2	77	0	IOI mall, Puchong, 47100	
-Kalos Baptist Community 佳乐浸信hui	38655	16108	232	77	0	ZP-02-06, The Zest Point, Bandar Kinrara 9, Puchong, 47180	
+Kalos Baptist Community 佳乐浸信hui	38655	16108	232	0	0	ZP-02-06, The Zest Point, Bandar Kinrara 9, Puchong, 47180	
 Kam Kee Cafe 金記冰室	57036	16135	665	77	0	E-G-6, E-1-6, The Tropika, Kuala Lumpur, 57000	+60397644699
 Kamarsul Studio	51188	59108	127	77	0	Jalan 9a, Sri Kembangan, 43300	
 Kampar Hainan Kopitiam	57195	58728	211	77	0	19-G, Jalan Equine 1C, Seri Kembangan, 43300	
@@ -7883,7 +7885,7 @@ Links Engineering Sdn Bhd	10842	44681	150	77	0	No. 8, Puchong Batu Dua Belas, 47
 Little Caesars Pizza	11656	36456	47	77	0	11-G, Jalan Puteri 1/6, Bandar Puteri, Puchong, 47100	
 Little Eden Child Specialist Clinic	13090	62293	555	77	1	50a Jalan BPU 6, Puchong, 47100	+60123001377
 Little Genio - Sri Petaling	63123	4723	106	77	1	15 Jalan 1/149J, Petaling, 57000	+60390540036
-Little PORTMAN @ 16 Sierra	18960	56187	106	77	0	2A-G, Jalan Sierra 10/2, Bandar 16 Sierra, 47120	+60168228297
+Little PORTMAN @ 16 Sierra	18960	56187	106	0	0	2A-G, Jalan Sierra 10/2, Bandar 16 Sierra, 47120	+60168228297
 Little Tots Excel Puncak Jalil	56171	41697	106	77	1	No 1-12 Jalan PUJ 3/7, Seri Kembangan, 43300	+60193315707
 Liverpool FC	4909	1264	246	77	0	Lot LG1.28 Sunway Pyramid, Bandar Sunway, 46150	
 Liza Ikan Bakar	36414	14428	139	77	0	Jalan BK 1/9Axo, Puchong, 47180	
@@ -7913,7 +7915,7 @@ Luxe Snooker & Pool Club	8737	44087	901	77	0	No 1-44, Jalan Putri 4/8, Puchong, 
 Luxe Union	12185	38422	283	77	0	25 Jalan Puteri 2/6, Puchong, 47100	
 L’mincs Communications	13261	22034	26	77	0	Lot : Sk-03A, (2nd Floor Bandar Puchong, 47100	
 M 5 ACADEMY SDN BHD	12140	62374	586	77	0	B-2-8, Block B, PUCHONG, 47140	
-M Square Lifestyle Salon Subang Parade	11349	28175	403	77	0	Subang Parade, Lot F07, 1st Floor, Jalan SS16/1, 48500 Subang Jaya	+60122522830
+M Square Lifestyle Salon Subang Parade	11349	28175	403	0	0	Subang Parade, Lot F07, 1st Floor, Jalan SS16/1, 48500 Subang Jaya	+60122522830
 M Zen Chinese Cuisine 味中膳	60222	2158	11	77	0	7,Jalan 13/149L, Bandar Baru Sri Petaling, Kuala Lumpur, 58200	
 M&G LIFE (九木)	52383	18133	135	77	0	Pavilion Bukit Jalil (Lot 2.11.00, Level 2), Persiaran Jalil 8, 57000	
 M&S Food	3589	1236	13	77	0	Lot G1.68, G1.68A & 1.69, Sunway Pyramid, Bandar Sunway, 47400	
@@ -7990,7 +7992,7 @@ MapKing (M) Sdn. Bhd.	11713	43815	26	77	1	86-96 Jalan Puteri 5/5, Puchong, 47100
 Mapking Malaysia	11730	43807	26	77	1	No.90-1, Jalan Puteri 5/5, Bandar Puteri, Puchong, 47100	+60380627082
 Maru-San Waffle	1223	5153	765	77	0	Jalan PJS 11/9, Petaling Jaya, 46150	
 Marz Computer	2486	50368	144	77	0	No 11, Jln SS15/4c, Subang Jaya, 47100	+60356117095
-Marzuq Bayu Sdn. Bhd.	54715	39358	45	77	1	43-1, JLN PUJ 3/3, TAMAN PUNCAK JALIL, 43300, SERI KEMBANGAN SELANGOR	+60389401722
+Marzuq Bayu Sdn. Bhd.	54715	39358	45	0	0	43-1, JLN PUJ 3/3, TAMAN PUNCAK JALIL, 43300, SERI KEMBANGAN SELANGOR	+60389401722
 Masita Steak House	55603	38648	76	77	0	No. 38, Jalan PUJ 3/13, Seri Kembangan, 43300	
 Masjid Al Imam Al Tirmizi (مسجد اليمام الترمذي)	36431	995	36	77	0	Tmn Sri Sentosa, Kuala Lumpur, 58000	
 Masjid As-Salam (مسجد السلام)	4533	48584	36	77	0	Persiaran Puchong Perdana, Taman Puchong Perdana, 47100	+60380624864
@@ -8121,7 +8123,7 @@ My Fitness Centre	12924	22976	49	77	0	Jalan Sri Puchong 2c, 47100
 My Home Court =)	19587	21569	513	77	0	Jalan Tempua 3, Puchong, 47100	
 My Laser Technology	10165	44961	26	77	1	No. 6, Jalan Puteri 5/8, Bandar Puteri, Puchong, 47100	+60380609316
 My Little Herbal Tea	14051	60762	242	77	0	No 13, Jalan BPU 2, Puchong, 47100	
-My Mixed Rice	13141	24366	44	77	0	F-G-17, Block F, IOI Boulevard, Jalan Kenari 6, Bandar Puchong Jaya, 47100	
+My Mixed Rice	15007	21227	44	77	0	F-G-17, Block F, IOI Boulevard, Jalan Kenari 6, Bandar Puchong Jaya, 47100	
 My Mobile Concept ( U mobile )	4602	1270	53	77	0	F1, 15A First Floor, Sunway Pyramid, Petaling Jaya, 46150	
 My One Shop	35623	678	351	77	0	No. 51-G, Petaling Jaya, 46000	
 My Vegetarian	53162	59084	502	77	1	Jalan Equine 9e, Seri Kembangan, 43300	+60380621777
@@ -8259,7 +8261,7 @@ One Taste Bbq 壹味烧烤 - Oug Parklane	41545	4254	44	77	0	A1-1-13A, Kuala Lum
 Online Car Audio Puchong	15046	20156	150	77	1	No.10,Jalan Kenari 5,Bandar Puchong Jaya, 47100	+60193121416
 Only Green Matcha	2087	12037	242	77	0	Retail 43, Sesame Mart, Edumetro LG2 Podium, Subang Jaya, 47500	
 Only One Malls	10211	35966	92	77	0	No. Gf-5, Ground Floor, Tower 2 @ PFCC, Puchong, 47100	
-Only You @ Kompleks Puchong Perdana	13613	52265	239	77	0	Kompleks Puchong Perdana, 47100	
+Only You @ Kompleks Puchong Perdana	2603	50385	239	77	0	Kompleks Puchong Perdana, 47100	
 Onnly Hair Salon	50994	16136	111	77	0	Persiaran Jalil 2, 吉隆坡, 57000	
 Onward Motor Sport	25161	22631	150	77	1	No.1, Jalan TPK 1/7, Puchong, 47180	+60380759908
 Oppa Toast	51376	17252	28	77	1	Pavilion Bukit Jalil (Lot 5.104.00, Level 5), Persiaran Jalil 8, 57000	+60397667572
@@ -8387,7 +8389,7 @@ Pirate's Revenge @ Sunway Lagoon	2679	2883	271	77	0	Jalan PJS 11/12, Petaling Ja
 Pisang Goreng Kak Mah	32205	21357	74	77	0	47-2, Jalan BK 5a/2, Bandar Kinrara 5, Puchong, 47180	
 Pisang Goreng Yana @ Taman Wawasan	13357	32999	74	77	0	Jalan Wawasan 1/2, Puchong, 47100	
 Pitts Stop Auto Care	18084	34062	150	77	1	No. 4, Jalan Wawasan 2/21, Puchong, 47160	+60163562223
-Pizza Hut	16930	44400	47	77	0	Le Pavilion (Lot C-GF-13 & C-GF-14), Jalan Puteri 7/13, Puchong, 47100	
+Pizza Hut	16930	44400	47	0	0	Le Pavilion (Lot C-GF-13 & C-GF-14), Jalan Puteri 7/13, Puchong, 47100	
 PlayMade	3311	1278	58	77	1	Sunway Pyramid (Lot F1.19C, First Floor), Jalan PJS 11/15, Petaling Jaya, 46150	+60127537388
 Playground @ Taman Lindungan Jaya	20895	736	398	77	0	PJS 4, Taman Lindungan Jaya, Petaling Jaya, 46000	
 Playground Jalan LP 6/2	52206	49029	398	77	0	Jalan LP 6/2, Seri Kembangan, 43300	
@@ -8456,12 +8458,11 @@ Puteri 8/10 Playground	19416	46664	398	77	0	Jalan Puteri 8/10, Puchong, 47100
 Puteri Fresh Food Market	11616	43816	350	77	0	86, Jalan Puteri 5/5, Puchong, 47100	
 Putra Indah Playground	55717	65389	398	77	0	51 Jalan Pp 11, Seri Kembangan, 43300	
 Putra Meehun Sup	50420	13771	409	77	0	Jalan 14/155C, Bukit Jalil, 57000	
-Putra Walk PP25	60734	59328	225	77	0	No.I-8-G,I-9-G putra walk, Bandar putra permai, 43300	
+Putra Walk PP25	60734	59328	225	0	0	No.I-8-G,I-9-G putra walk, Bandar putra permai, 43300	
 Puzzle Planet	51660	17676	356	77	0	2, Persiaran Jalil 8, Kuala Lumpur, 57000	
 Q House Puchong 港湾茶餐厅	14722	20642	11	77	0	Lot A-GF-38, IOI Boulevard, Jalan Kenari 5, Puchong, 47100	+60105028398
 Q House 港湾茶餐厅	55137	9951	44	77	0	Jalan Jalil Perkasa 13, 吉隆坡, 57000	
 Q Nail Studio	54140	57997	400	77	1	No.18, Jalan Equine 9B, Seri Kembangan, 43300	+60389417349
-Q-Q Bite Cottage.	9181	1265	202	77	0	No. 6, Jalan PJS 8/11, Dataran Mentari, Bandar Sunway., Petaling Jaya, 46150	+60356366013
 QR Master	23023	869	26	77	1	Jalan PJS 3/1, Taman Medan	+60162169285
 Qalisya Seafood	56115	60167	16	77	1	B5-G-2, Jalan Pinggiran 1/2, Taman Pinggiran Putra, Seri Kembangan, 43300	+60183212351
 Quality Autocare & Tyre Sdn Bhd	10905	854	150	77	0	No 2A, Petaling Jaya, 46150	+60162678910
@@ -8901,7 +8902,7 @@ Sushiro	4704	1396	175	77	1	F1.75 & F1.76, First Floor, Sunway Pyramid, 3, Jalan 
 Sv Prestige - Subaru Service Centre	16822	26187	150	77	0	13, Jalan Serendit 3, Taman Puchong Jaya, 47100	+60358971138
 Sweet Forest Cafe	9369	42225	28	77	1	3, Jalan Puteri 4/7A, Puchong, 47100	+60166262177
 Swimming Pool @ Kenanga	7110	6978	217	77	0	Jalan Wawasan 2/3,Pusat Bandar Puchong, 47100	
-Swisscorr	15633	24775	403	77	0	B-1-13,IOI Boulevard, Bandar Puchong Jaya, 47100	+60380753052
+Swisscorr	14489	21391	403	77	0	B-1-13,IOI Boulevard, Bandar Puchong Jaya, 47100	+60380753052
 Switch (Apple Premium Reseller)	4448	1543	53	77	0	Sunway Pyramid Shopping Mall, Petaling Jaya, 46150	
 Swoosh Auto Spa	58578	41695	150	77	0	Persiaran Puncak Jalil, Bandar Putra Permai, 43300 Seri Kembangan, Selangor	+60122438255
 Syakiff Mawar Inn Masakan Utara	22465	6673	44	77	0	19-35 Jalan TK 5/3, Puchong, 47100	
@@ -9260,7 +9261,7 @@ WrapX.my	20707	63677	472	77	0	2, Jalan BP 3/11, Bandar Bukit Puchong, 47100
 Wrapx.my	6701	54882	472	77	0	21, Jalan Utama 1/5, Taman Perindustrian Puchong Utama, 47100	
 Wu li Tou Drunken Clam Noodle (Puchong Branch) 无厘头啦啦米(蒲种分行)	9312	30648	2	77	0	11-G, Pusat Bandar Puchong, 47100	+601128732135
 Wylex Enterprise Sdn Bhd	3862	55451	236	77	0	No 25 & 27, Jalan Utama 1/10, Puchong, 47100	
-X Cycle	51063	15426	1122	77	0	Aurora Place, Unit C-04-10, PLaza Bukit Jalil, 1, Persiaran Jalil 1, Bandar Bukit Jalil, Kuala Lumpur, 57000	
+X Cycle	51063	15426	1122	77	1	Aurora Place, Unit C-04-10, PLaza Bukit Jalil, 1, Persiaran Jalil 1, Bandar Bukit Jalil, Kuala Lumpur, 57000	
 X11	51609	17851	356	77	0	Persiaran Jalil 8, Kuala Lumpur, 57000	
 XIYU (囍鱼)	53071	18679	11	77	1	Pavilion Bukit Jalil (Lot 3.31.00, Level 3), Persiaran Jalil 8, 57000	+60123078897
 Xg Coating Signature - Tinted, Polishing, Car Wash & Ppf Bandar Sunway	438	5790	404	77	0	5 Jalan PJS 11/24, Petaling Jaya, 46150	
@@ -9383,10 +9384,10 @@ myNEWS.com	42888	74	31	77	0	Tiara Mutiara 2, Kuala Lumpur, 58200
 myNEWS.com	11400	32548	31	77	0	G-09-G, SetiaWalk, Puchong, 47160	
 myTukar - Puchong Inspection Centre	18926	18082	150	77	1	Lot 5639D, Jalan Bangau 10, Bandar Puchong Jaya, 47100	+60380821610
 myface beauty center	55609	43247	172	77	0	Jalan Puj 3/3, Seri Kembangan, 43300	
-nadeje	53680	3884	242	77	0	SK-09, Mid Valley Megamall, 59200	
+nadeje	53680	3884	242	0	0	SK-09, Mid Valley Megamall, 59200	
 pets.twentyone	54539	60240	273	77	0	G53, AEON Equine Park, Seri Kembangan, 43300	
 pjs3/6 taman medan	24291	720	150	77	0	128, petaling jaya, 46000	+60377858985
-propBUDDIES.com	55153	15408	135	77	0	B-03-23 Plaza Bukit Jalil (Aurora Place), no 1, persiaran jalil 1, Bandar Bukit Jalil 57000 Kuala Lumpur	
+propBUDDIES.com	50687	15448	135	77	0	B-03-23 Plaza Bukit Jalil (Aurora Place), no 1, persiaran jalil 1, Bandar Bukit Jalil 57000 Kuala Lumpur	
 puchong jaya kenari 6 118 durian stall	15126	22143	116	77	1	puchong jaya kenari 6, 47170	+60176356897
 pustaka uni-utama	11030	1245	194	77	0	No 7&9,jln Pjs 7/17,bandar Sunway, Petaling Jaya, 46150	
 red ONE Network	14614	21099	26	77	1	G45, Block A, IOI Boulevard, Jalan Kenari 5, Bandar Puchong Jaya, 47170	+601800110800
@@ -9544,6 +9545,8 @@ weng seng oa sales & services	10786	38957	144	77	1	19-1 Jalan Puteri 2/3, Puchon
 黎明华小贩卖部 Kedai Buku Sjkc Lai Meng	50050	12718	880	77	0	Kuala Lumpur, 57000	+60361577194
 鼎香传统生肉面 Ding Xiang Sang Nyuk Noodles	12293	39360	399	77	0	Jalan Puteri 2/3, Petaling, 47100	
 鼎香海南茶室	53208	22	2	77	0	13, Jalan Hujan Rahmat, 吉隆坡, 58200	
+Crocs	51882	18171	289	77	0	Lot 3.80.00 Pavilion Bukit Jalil, Kuala Lumpur, 57000	
+Dr. Hijama (Bekam Professional)	55210	62312	23	77	0	A-9-1, Blok A, Putra Walk, Seri Kembangan, 43300	+60136245430
 328 Food Trading 新鲜超市	54880	39781	62	76	1	141, Jalan PUJ 3/3, Seri Kembangan, 43300	+60102858018
 AHZ Computer	50323	58246	259	76	1	29-1 Jalan Putra Permai 1A Taman Equine, Seri Kembangan, 43300	+60105570018
 Abdila Car Wash	49197	11067	274	76	1	48, Jalan 17/155c, Petaling, 57000	+60192352434
@@ -9612,7 +9615,7 @@ HES by Access Mobile IOI Mall Puchong	12367	22113	156	76	0	S11, Second Floor, io
 Habib Hadramout.	16571	39497	75	76	0	kitchen chef Sulaiman Garden Plaza Cyberjaya Selangor, 63000	+601162304086
 Happy Happy Bakery Taman Kinrara	35805	5522	68	76	0	18 Jalan TK 2/1A, Puchong, 47180	+60163216482
 Happy Happy Bakery Taman Kinrara	31015	4088	68	0	0	18 Jalan TK 2/1A, Puchong, 47180	+60163216482
-Hashtag Nail	12179	38034	224	76	1	56 Jalan Puteri 2/2, Puchong, 47100	+60177177729
+Hashtag Nail	12179	38034	224	76	0	56 Jalan Puteri 2/2, Puchong, 47100	+60177177729
 Healing Tit Tar	12032	39784	556	76	1	62, Jalan Puteri 2/4, Puchong, 47100	+60123626282
 Hospital KPMC Bandar Puteri	10513	37004	275	76	1	Puchong	
 IOI Mall Jusco Puchong	12850	21406	92	76	0	Lot G40, IOI Mall Batu 9, Jln Puchong , Bandar Puchong Jaya , 47100 Puchong , Selangor Darul Ehsan	+60380701200
@@ -9742,6 +9745,7 @@ sky beauty care salon	12264	29514	224	76	1	36, Jalan Bandar 2, Puchong, 47100	+6
 楓葉FengYe Bakery	20087	36704	68	76	1	40 Jalan Wawasan 5/2, Puchong, 47160	+60163217179
 紫の串烧 - Papuru BBQ	11889	29924	186	76	1	45 Jalan Bandar 1, Puchong, 47160	+60102397289
 饭当家小食館	15855	37115	2	76	1	13 Jalan Puteri 7/10, Puchong, 47100	+60123062923
+Taco Bell Malaysia	4054	1656	32	76	0	Sunway Pyramid, Lot LG2.40, Lower Ground 2, 3, Jalan PJS 11/15, Bandar Sunway, 47500 Petaling Jaya, Selangor, Subang Jaya	+60356135708
 56 Interior Studio	51063	16306	431	75	1	A-3A-07, Aurora SOVO, 1, Persiaran Jalil 1, Petaling, 57000	+60182701138
 AEON Credit Service	12953	21265	178	75	1	IOI Mall, Puchong	+60380700155
 AIS :: Artistry Incubation Stage	8095	58403	362	75	0	Acoustic & Lighting System, No 18 Jalan PPU 2A Taman Perindustrian Puchong Utama 47160 Petaling Selangor Darul Ehsan, 47809	+60162217901
@@ -9828,7 +9832,7 @@ Love For Paws	51871	4742	273	75	1	59A-1, Jln Awan Jawa, Petaling, 58200	+6017626
 Lucky Star Sport	1376	46074	26	75	1	No GS-19, Jalan Indah 3/1, Taman Puchong Indah Puchong Indah, 47120	+60193922269
 M Tree Hotel	16469	18301	1	0	0	PT17404 &17407, Puchong, 47170	+60361423680
 MB Star Dialysis Treatment Puchong Utama	11719	61641	381	75	1	No. 3, 3A - 5, Jalan Pu 7/1, Pusat Bandar Puchong Utama, 47100	+60380628068
-MOST Capital Group Sdn Bhd	47234	7905	507	75	1	D-03-07 Plaza Bukit Jalil (Aurora Place) No.1 Persiaran Jalil 1 Bandar Bukit Jalil, Petaling, 57000	+601126688290
+MOST Capital Group Sdn Bhd	47234	7905	507	0	0	D-03-07 Plaza Bukit Jalil (Aurora Place) No.1 Persiaran Jalil 1 Bandar Bukit Jalil, Petaling, 57000	+601126688290
 MOST Capital Group Sdn Bhd	51069	15920	507	75	1	1 Persiaran Jalil 1, Petaling, 57000	+601126688290
 MR.KAR Puchong /PJ	15092	20175	87	75	1	10 Jalan Kenari 5, Puchong, 47170	+60177266641
 Madrasah Hajra Anwarul Quran	2241	51258	52	75	1	18a Jalan Perdana 2/4, Puchong, 47150	+601137688479
@@ -10121,7 +10125,6 @@ Twinzzo Barbershop	6189	7215	110	74	1	A1-02-3A Sunway Geo Avenue, Subang Jaya, 4
 Two Herbs Herbal Hair Treatment	12930	36803	111	74	1	22-3, Jalan Puteri 1/5, Puchong, 47100	+60380515857
 Tzu Chi University Continuing Education Centre	10968	32319	287	74	1	H-05-3rd Floor & H-05-5th Floor, Block H, Setia Walk, Persiaran Wawasan, Puchong, 47160	+60321100726
 Umobile Sunway Pyramid	4380	1217	262	74	0	Petaling Jaya	
-Uni Car Beauty Centre	63841	24234	274	74	1	23 - G JALAN BS 1/3 Pusat Perniagaan Olive Hill, Seri Kembangan, 43300	+60395438258
 Unity Repair And Remedy	58009	58212	45	74	1	19-2, Jln Equine 1E, Seri Kembangan, 43300	+60389539518
 VSchool Smart Centre Puchong - Bandar Puteri	9375	44642	287	74	1	16-1, Jalan Puteri 5/2, Puchong, 47100	+60163486288
 Vincent Hardware Trading	57486	57820	71	74	1	NO.23-G, JALAN EQUINE 1E, TAMAN EQUINE, Seri Kembangan, 43300	+60122488408
@@ -10173,14 +10176,14 @@ Carega Auto	19120	63966	87	73	1	4 Jalan BP 3/6, Puchong, 47120	+601160686916
 Cekyah Akok	48417	50863	135	73	1	Jalan Putra Permai 8B, Taman Equine, 43300 Seri Kembangan, Selangor	+60176866499
 Celebrity Fitness Sunway Pyramid	4380	1551	188	73	0	LG3.01, Lower Ground 3, Jalan PJS11/15, Bandar Sunway, Subang Jaya, 46150	+60374940220
 Cherie Hearts International Preschool Bukit Jalil (The Earth)	51126	18794	106	73	1	Bumi, 48-G, 48-1, Jalan Jalil 1, Lebuhraya Bukit Jalil, Petaling, 57000	+60129098991
-Christine's Bakery	25150	19168	68	73	1	Lot 3.33.00 & P3.06.01, Level 3 Pavilion Bukit Jalil 2, Puchong, 57000	+60380806199
+Christine's Bakery	25150	19168	68	0	0	Lot 3.33.00 & P3.06.01, Level 3 Pavilion Bukit Jalil 2, Puchong, 57000	+60380806199
 Citi Advisory Team	12003	39781	341	73	1	60-2, Jalan Puteri 2/4, Puchong, 47100	+60380519073
 Clarity Nails and Lashes Studio	9966	43154	214	73	1	No:17-1, Jalan bandar, Jalan Puteri 5/7, Puchong, 47100	+60189538541
 Cooler Engineering Sdn Bhd	6513	53863	233	73	1	No. 16, Jalan Utama 1/3, Taman Perindustrian Puchong Utama, 47100	+60193358627
 Darul Jenazah	16708	18045	483	73	1	No 29-G /29-1, Jalan Kenari 12, Puchong, 47170	+60380829000
 Datta Dental Clinic	38570	1135	35	73	1	33 Jalan Seri Sentosa 8A, Petaling, 58200	+60377854544
 De Manzr Beauty	9170	43743	224	73	1	27, Jalan Puteri 4/6, Puchong, 47100	+60102467509
-Dinas Maju Gadget	36260	10532	105	73	0	PLAZA LOW YAT, Bandar Kuala Lumpur, 55100	
+Dinas Maju Gadget	36260	10532	105	0	0	PLAZA LOW YAT, Bandar Kuala Lumpur, 55100	
 Divony Furniture	19222	18134	86	73	1	Lot 5639 F-J, Jalan Bangau 10, Puchong, 47170	+60380767787
 Dr. Hoody	30486	609	135	73	1	NO. BLOK A 55,, 118, Jalan PJS 3/40, Puchong, 46000	+60123323091
 Dr. Kyo Clinic	14568	21132	460	73	1	D-G-53A, Block D, Ground Floor IOI Boulevard Puchong, Jalan Kenari 5, 47170	+60123873536
@@ -10198,7 +10201,7 @@ FG Generator	2212	20735	45	73	1	24 Jalan Industri USJ 1/1, Subang Jaya, 47600	+6
 Farmasi Tan	10643	37726	181	73	1	6, Jalan Puteri 2/2, Puchong, 47100	+60380607269
 Farrah Instyle Hair Studio	2588	50560	111	73	1	BT13, Kompleks Puchong Perdana, LG-12, 47100	+60125882641
 Fatih MotoGarage	13477	50384	87	73	1	11, Lorong 2A, Batu 13 1/2, Puchong, 47100	+60125547786
-Firstjoy	10933	37652	45	73	0	G-06-38, Sunway Geo Avenue 2, Jalan Lagoon Selatan, Sunway South Quay, Subang Jaya, 47500	+60122232081
+Firstjoy	5658	7033	45	73	0	G-06-38, Sunway Geo Avenue 2, Jalan Lagoon Selatan, Sunway South Quay, Subang Jaya, 47500	+60122232081
 Firziey Kitchen	56171	43529	3	73	1	Bandar Putra Permai, 19, Jalan PUJ 3/1, Seri Kembangan, 43300	+601110045118
 Fitness Studio and Gym	56485	39469	49	73	1	135-1, Jalan PUJ 3/9, Seri Kembangan, 43300	+60167394317
 Flint Group	875	37558	26	73	1	9, Jalan TPP 6/6, Puchong, 47100	+60358776488
@@ -10322,7 +10325,7 @@ iSmartec	12919	25610	53	73	1	No. 36-G, Jalan OP 1/3, Pusat Perdagangan One Pucho
 iTazzo Homestyle Sdn Bhd	8778	43582	604	73	1	26-G, Jalan Puteri 4/8, Puchong, 47100	+60380668687
 上環行华联 Oug Swh	52952	1101	235	73	1	36 Jalan Hujan Rahmat 2, Petaling, 58200	+60162515851
 好运点心【蒲種区分行】	20024	37003	2	73	1	41 Jalan Wawasan 5/1, Puchong, 47160	+60129700893
-彦思学舍 Pusat Jagaan Murni Minda	20053	12320	287	73	1	B-1-16, Kompleks Suria Kinrara, Persiaran Kinrara, Taman Kinrara Sek 3, 47100 Puchong, Selangor.\n	+601127323626
+彦思学舍 Pusat Jagaan Murni Minda	30174	9883	287	73	1	B-1-16, Kompleks Suria Kinrara, Persiaran Kinrara, Taman Kinrara Sek 3, 47100 Puchong, Selangor.\n	+601127323626
 彩虹小屋 Nijiya	55119	3499	28	73	1	No. 2, Jalan Hujan Emas 8, Taman OUG, Petaling, 58200	+601112228663
 树上黄金	9881	31771	45	73	1	34 Jalan Bandar 9 Pusat Bandar Puchong 47100 Puchong\nSelangor Darul Ehsan\nhttps://wa.me/601111702862	+601111702862
 榴莲叔叔	11286	62751	2	73	1	3 Jalan Pu 3/1D, Puchong, 47140	+60149033114
@@ -10330,6 +10333,7 @@ iTazzo Homestyle Sdn Bhd	8778	43582	604	73	1	26-G, Jalan Puteri 4/8, Puchong, 47
 美好冰室 Mei Hou Cafe	14614	21215	573	73	0	A-41-G, IOI Boulevard, Puchong	
 西门町台湾总汇 Xi MenDing Taiwan Cuisine - Seri Kembangan, Taman Equine	56286	52288	551	73	1	13g Jalan Equine, Seri Kembangan, 43300	+60389539094
 青岛医疗中心	15348	23237	188	73	1	53 Jalan Kenari 21, Puchong, 47170	+60380708792
+GFAST Holdings	52633	16457	244	73	1	Unit 2-26, Residensi Park Bukit Jalil, Persiaran Jalil Utama, Bukit Jalil, Petaling, 57000	+60192208882
 10 Kinrara Serviced Apartment	32551	16566	243	72	1	33 Jalan BK 2/9, Puchong, 47180	+60380707300
 ABN Metal	15764	56878	86	72	1	41, Jalan Bunga Raya, Puchong, 47100	+60123828139
 AW Signature 定制橱柜	8004	57066	604	72	1	5 Jalan Utama 2/2, Puchong, 47140	+60162668533
@@ -10414,7 +10418,7 @@ Kedai Motosikal Yu	16270	35959	268	72	1	34, Jalan Puteri 7/7, Puchong, 47100	+60
 Kiddoz Place	50534	17920	50	72	1	82 Jalan Jalil 1, Petaling, 57000	+60162062734
 Kindle Mind Taman Equine	57520	57499	287	72	1	29-1, Jln Equine 1A, Seri Kembangan, 43300	+60197299684
 Klasik Nasi Ayam Restaurant	1297	23793	44	72	0	Taman Perindustrian USJ1, Subang Jaya, 47620	
-Klinik Medic Plus	5711	56938	295	72	1	63, Jalan Utama 2/1, Puchong, 47100	+60380626793
+Klinik Medic Plus	5711	56938	295	0	0	63, Jalan Utama 2/1, Puchong, 47100	+60380626793
 Klinik Medivaron Sri Kembangan	45072	62053	34	72	0	Jalan Kp 1 6, Seri Kembangan	
 Klinilk Lim & Chong	53919	58472	188	72	1	9 Jalan Equine 9C, Seri Kembangan, 43300	+60389581400
 Kolej Kemahiran Regent Puchong Selangor	20241	61442	56	72	1	86 Jalan BP 3/6, Puchong, 47120	+60380663107
@@ -10599,7 +10603,7 @@ GoCar Malaysia	63363	27273	107	71	1	6 Jalan Perindustrian PP 3, Seri Kembangan, 
 Grand Atelier Wedding Gallery	6360	7060	412	71	1	A-07-29, Level 7 , Block A , Sunway Geo Avenue Jalan Lagoon Selatan , Sunway South Quay, Subang Jaya, 47500	+60125228018
 Growing Space Psychology Center	52513	16746	795	71	1	P-5-3 Pusat Bandar, Jalan Jalil Utama 2, Petaling, 57000	+60183760336
 HaloGrocer	15809	20463	13	71	1	11 Jalan Kenari 8, Puchong, 47170	+60380821517
-Hashtag Nail	273	41559	224	71	0	No 56,Jalan Puteri 2/2,Bandar Puteri Puchong, 47100	
+Hashtag Nail	273	41559	224	0	0	No 56,Jalan Puteri 2/2,Bandar Puteri Puchong, 47100	
 Hexagon Concept Sdn bhd	24832	8978	422	71	1	52, Jalan TK 5/41, Puchong, 47100	+60125727253
 Hobbies Sportswear	20036	37103	395	71	1	39 & 41, Jalan Wawasan 5/1, Puchong, 47160	+60162133403
 House of Cakes by Ctie Bakery	5313	33758	68	71	1	No. 19, Jalan Sri Puchong 7B, Taman Sri Puchong, 47100	+60133970684
@@ -10842,7 +10846,7 @@ Quaver Residence Seri Kembangan	51808	18266	592	0	0	Persiaran Serdang Perdana, T
 Rainbow Nano Car Spa	9085	44494	23	70	0	2 Persiaran Puteri, Puchong, 47100	+601126166306
 Raintree home Resort Suites At Bander Sunway Pyramid Hotel Tower - Studio Apartment	3384	1259	70	70	0	Subang Jaya	
 Reconnect Hearing Care Centre	53419	11216	868	70	1	20-1, Jalan Jalil Jaya 6, Jalil Link, Petaling, 57000	+60182355277
-Residensi Laguna Sunway	6604	867	243	70	1	Jalan PJS 9/1 Bandar Sunway, Subang Jaya, 47500	+60356131995
+Residensi Laguna Sunway	6604	867	243	0	0	Jalan PJS 9/1 Bandar Sunway, Subang Jaya, 47500	+60356131995
 Residensi Platinum OUG	44265	10895	243	70	0	Jln 1/152, Bukit OUG, Petaling	
 Restoran Heong Shin	9261	42917	2	70	1	1, Jalan Puteri 4/6, Puchong, 47100	+60173900572
 Restoran Nasi Vanggey, Equine Park	57201	59706	60	70	1	No 1-G, Jalan Tasik Utama 8, Seri Kembangan, 43300	+60389400071
@@ -10917,7 +10921,6 @@ BSMM SMK Seri Saujana	60683	5948	102	69	0	Jalan 2/149, Sri Petaling, 58200
 BUKO Pandan	14023	36226	13	69	0	Jalan Wawasan 2/3, Puchong, 47100	+60127377048
 Ballistic Marketing Sdn Bhd	14916	59203	611	69	0	83, Jalan Bpu 2, Puchong, 47100	+60162237111
 Bandar kinrara 3	26333	17466	289	69	0	bandar kinrara 3/1, Puchong, 47100	+60126349548
-Berfa Shop	54971	52839	360	69	0	South City Plaza, Persiaran Serdang Perdana, Taman Serdang perdana, Seri Kembangan, 43300	+60149661502
 Botak CKT	51137	48642	16	69	0	Kinrara Uptown, Lestari Perdana,Jalan LP 7/2, Seri Kembangan, 43300	+60129121281
 CH Plas Ind Sdn. Bhd.	7588	39095	124	69	0	5, Jalan TPP 1/5, Puchong, 47100	+60380669631
 CNE Stationery	11366	43371	222	69	0	69, Jalan Puteri 5/7, Puchong, 47100	+601116183359
@@ -11134,7 +11137,6 @@ La Boheme @ AEON Taman Equine	54459	59360	68	68	0	Jusco, Seri Kembangan, 43300
 Little Greenland	9579	53643	287	68	0	Jalan Puchong 1, 47100	+60143206759
 Liz Laundry	37608	1940	100	68	0	Jalan Seri Sentosa 11a, Petaling Jaya, 58000	+601110138624
 Lynas Spa	12344	24236	224	68	0	3, Jalan Merbah 3, Puchong, 47170	+60133244988
-MII Toastmasters Club	61730	10675	98	68	0	C-1-3, Kuchai Business Park, Petaling, 58200	+601123264206
 MRS HQ	55113	62442	72	68	0	H-G,, 6, Jalan PP 25, Seri Kembangan, 43300	+60389404045
 MUVBA	11383	35565	257	68	0	38-1, Jalan Puteri 1/4, Puchong, 47100	+60182828893
 MVP Hobbies & Collectibles Sdn Bhd	50198	50039	414	68	0	A-G-17, Ground Floor, Zenopy Shoplex, Jln LP 7/4, Seri Kembangan, 43300	+60163442644
@@ -11185,7 +11187,6 @@ Smart Soleh Puchong	7333	60486	106	68	0	51 Jalan Utama 2/22, Puchong, 47100	+601
 Snowy Flower	16020	21548	73	68	0	02, Jalan Kenari 18, Puchong, 47170	+60107649534
 Songsao Thai Kitchen	41199	5168	3	68	0	C4-0-32, Jalan 1/152, Taman OUG Parklane, Petaling, 58200	+60162100865
 Sonias Bridal and Beauty Salon	12026	28703	224	68	0	First Floor, 9, Jalan Bandar 1, Puchong, 47100	+60193671773
-Staritas Asia Pacific	5364	7079	188	68	0	West Wing, Level 12, Wisma Consplant 2, No. 7, Jalan SS16/1, Subang Jaya, 47500	+60356515500
 Stephen Hansford Petrolub	54107	12707	72	68	0	2A-2, Jalan Jalil Jaya 1, Petaling, 57000	+60389992525
 Straits Index (M) Sdn Bhd	53600	61554	56	68	0	16 Jalan LP 1A/5, Seri Kembangan, 43300	+60173883818
 Sunlight Auto & Tyres Service Center	25139	22010	860	68	0	23 Jalan TPK 1/7, Puchong, 47180	+60123707788
@@ -11433,7 +11434,7 @@ Bengkel Kereta Kawan Baik	52235	59797	61	66	0	No. 24, Jalan LP 2/2, Seri Kembang
 Bobzol Auto Garage	56553	41366	150	66	0	G27, Jalan PUJ 3/8, Seri Kembangan, 43300	+60178248128
 Boost Juice	12640	21087	202	66	0	Ioi Mall, Puchong, 47100	+60137438773
 Brilliant Auto Station	9614	30088	150	66	0	43 G, Jalan Bandar 12, Puchong, 47100	+60358889921
-Butterworth char kuey teow	48270	51297	2	66	0	3 Jalan Lestari Perdana 7/3, Seri Kembangan, 43300	+601139937664
+Butterworth char kuey teow	48270	51297	2	0	0	3 Jalan Lestari Perdana 7/3, Seri Kembangan, 43300	+601139937664
 CIEF Worldwide Sdn Bhd	50721	18187	244	66	0	72-3, Jln Jalil 1, Petaling, 57000	+60123096143
 CareUnit Clinic	5336	56953	188	66	0	79, Jalan Utama 2/1, Puchong, 47100	+60380523741
 CelcomDigi Pavilion Bukit Jalil	57457	16499	452	66	0	1 Persiaran Jalil 1, Petaling, 57000	+60194903008
@@ -11585,7 +11586,6 @@ Yan Car One Stop Center	10854	45056	150	66	0	No. 6, Jalan Puteri 5/12, Puchong, 
 Yxin Malaysia	18181	42484	601	66	0	7-Eleven, 20 Persiaran Puteri, Puchong, 47100	+60102023796
 Ze-De Sdn Bhd	41489	332	6	0	0	38 Jalan 8/119, Kuala Lumpur, 56000	
 iN Dance Studio	10791	26784	443	66	0	23-2, Jalan Bandar Lapan Belas, Puchong, 47160	+60188725069
-หลวงพ่อเหิน ปุญญักเขตโต-Long Phor Heng	54453	60060	45	66	0	36-1,PUSAT PERNIAGAAN OLIVE HILL JLN BS 1/2 TMN BKT SERDANG SEK 1, Seri Kembangan, 43300	+60173867727
 一碟一味 火锅烧烤 Hotpot & BBQ (Sunway Square)	3151	7109	11	66	0	LG1-12A, Jalan Lagoon Selatan, Subang Jaya, 47500	+60123400289
 中正筋骨堂	14381	24003	6	66	0	G2, Lot 5362, Jalan Layang-layang 1, Bandar Puchong Jaya, 47100	+601116095354
 爱美甲沙龙 Love Nail Salon	11565	39497	224	66	0	46 Jalan Puteri 2/4, Puchong, 47100	+60173265661
@@ -11747,7 +11747,6 @@ Super Cs Brother Trading	3043	33418	135	65	0	25, Jalan TPP 5/11, Puchong, 47100	
 Surau Al Munawwarah Bandar Kinrara	35914	16125	98	65	0	Jalan BK 3/1 Bandar Kinrara 47180 Puchong, Selangor, Malaysia	+60192317890
 Surau Khairul Bariah, Pangsapuri Mayang	57332	28479	36	65	0	Pangsapuri Mayang, Puchong, 43300	
 TK Mobile Group	14551	23002	53	65	0	13g Jalan Kenari 6, Puchong, 47170	+601126760667
-TNB Substation	47297	5752	132	65	0	Plaza Berjaya, 12 Jalan Imbi, Bandar Kuala Lumpur, 55100	
 TWOOX Production Malaysia	53253	16724	626	65	0	Lot 3-21, The Park Signature Shop Bukit Jalil, Persiaran Jalil Utama, Bandar Bukit Jalil, Persiaran Jalil Utama, Bandar Bukit Jalil, Petaling, 57000	+60122222519
 TWOOX Production Malaysia	35840	60682	626	0	0	Lot 3-21, The Park Signature Shop Bukit Jalil, Persiaran Jalil Utama, Bandar Bukit Jalil, Persiaran Jalil Utama, Bandar Bukit Jalil, Petaling, 57000	+60122222519
 Tadika Cahaya Hidayah	38376	1540	63	65	0	L2-13,Times 89, Business Plaza, 133, Jalan Seri Sentosa 8a, Petaling, 58000	+60172690401
@@ -11847,7 +11846,7 @@ Hong Leong Bank	12441	21312	178	64	0	IOI Mall, No. EG001A, Ground Floor, Bandar,
 Hospital Kinrara	34275	11919	275	64	0	Hospital Angkatan Tentera Kem Kinrara, 95, 50634 Kuala Lumpur, Wilayah Persekutuan, Puchong, 47180	
 I-Kitchen Cabinet Sdn Bhd	9904	61337	604	64	0	58 Jalan Utama 2/22, Puchong, 47100	+60162100332
 IOI Galleria	16753	42217	77	64	0	Lot 5465, Persiaran Lebuh Puteri, Puchong, 47100	+60380608833
-Ink Integrated	18802	47725	320	64	0	F-2-18, IOI Boulevard, Puchong, 47100	
+Ink Integrated	15308	21633	320	64	0	F-2-18, IOI Boulevard, Puchong, 47100	
 Intech Development	15803	21083	287	64	0	F-3-17, IOI BOULEVARD, Jalan Kenari 5, Puchong, 47170	+60386001746
 Jing Beng Enterprise	2565	50403	241	64	0	47100, 12-18, Jalan Perdana 3/4, Puchong	+601133035318
 KM Concept and Build	5552	60255	227	64	0	6, Jalan Utama 2/34, Puchong, 47100	+60162314314
@@ -11869,7 +11868,7 @@ Lemang Tok Batin	29337	12210	2	64	0	Jalan 10, Puchong, 47100	+60172110115
 Lesh Bridal Beauty and Nail	13733	59408	224	64	0	No 19 A 1st Floor, Puchong, 47100	+60127212916
 Li-Ning	3134	1284	246	64	0	F1.89C & F1.96A First Floor, 3, Jalan PJS 11/15, Subang Jaya, 47500	+60189897026
 Lovely Wellness Center	10388	38027	224	64	0	10, Persiaran Puteri 1, Puchong, 47100	+60123291160
-Loving cafe	64978	2273	28	64	0	Sri petaling loving cafe 23,jalan 13/149L, 57000	+601127799890
+Loving cafe	64978	2273	28	0	0	Sri petaling loving cafe 23,jalan 13/149L, 57000	+601127799890
 Lucky Ace Pitstop Harley Davidson	27693	61237	134	64	0	25, Jalan SP 3/2, Seri Kembangan, 47110	+60175791971
 Luxy Aesthetic	12106	39459	224	64	0	63g Jalan Puteri 2/3, Puchong, 47100	+60194907266
 ML Express Bandar Puteri Puchong	10490	43557	461	64	0	62 Jalan Puteri 5/8, Puchong, 47100	+601110879921
@@ -11878,7 +11877,7 @@ MR DIY	6229	4065	430	64	0	Unit No. D-02-01B, Second Floor, Sunway Geo Avenue, Bl
 MVM Republic	12151	23964	135	64	0	No.1, Jalan Merbah 2, Puchong, 47170	+601116660434
 MVP Auto Sdn Bhd	53430	59120	61	64	0	2 Jalan Equine 9E, Seri Kembangan, 43300	+60132116868
 Maavin Automobile	30577	10551	233	64	0	11, Jalan Ks 3a, Puchong, 47190	+60123331462
-Manzoku Yoga	35072	14236	411	64	0	Block A-1-20, Kompleks Suria Kinrara, Persiaran Kinrara Seksyen 3, Puchong, 47100	+60103830588
+Manzoku Yoga	30115	9828	411	64	0	Block A-1-20, Kompleks Suria Kinrara, Persiaran Kinrara Seksyen 3, Puchong, 47100	+60103830588
 Master SY	11827	35601	188	64	0	37, Jalan Puteri 1/6, Puchong, 47100	+60380609552
 Matt Design Sdn. Bhd	16031	22477	187	64	0	47-03, Jalan Kenari 19a, Puchong, 47100	+60358922200
 Michelin	660	6743	104	64	0	81, Jalan PJS 11/7, Subang Jaya, 46150	+60356348866
@@ -11891,7 +11890,7 @@ Neuronworks International	1786	46822	6	0	0	I-02-05, Block I, Level 5,  SetiaWalk
 OCS Lifestyle Bdr Puteri Puchong	10660	39083	304	64	0	17g Jalan Puteri 2/3, Puchong, 47100	+60189726366
 Oasis Counselling Services	47485	2354	605	64	0	Old Klang Road, No. 10, Jalan Awan Berarak, Petaling, 58200	+60197508927
 Ohh-Hookah	55614	10132	216	64	0	Jalan Jalil Perkasa 13, Petaling, 57000	+60169970228
-Oprint Sdn Bhd	16087	37063	463	64	0	27 Jalan Puteri 7/10, Puchong, 47100	+60380602498
+Oprint Sdn Bhd	16087	37063	463	0	0	27 Jalan Puteri 7/10, Puchong, 47100	+60380602498
 P-CON Building Surveyors Sdn. Bhd.	12402	31613	788	64	0	No. A-2-3, Block A, Setiawalk, Persiaran Wawasan, Selangor, Puchong, 47160	+60376141990
 Pacific Spring Enterprise	7793	60323	124	64	0	64, Jalan Utama 2/22, Puchong, 47100	+60168178223
 Pakopi1969 Puchong Utama	14284	59822	74	64	0	Jalan BPU 1A, Puchong, 47100	+601121808880
@@ -11969,6 +11968,7 @@ octopux concept store	11963	29461	53	64	0	29g Jalan Bandar 1, Puchong, 47160	+60
 مدرسة وثانوية الحكمة الاهلية العراقية	62998	25584	50	64	0	jalan perindustrian pp4, Seri Kembangan	+60389584500
 好学生 补习中心Bright Kids Batu 14 Puchong	14984	59067	50	64	0	89a Jalan BPU 2, Puchong, 47100	+60173879830
 福记海鲜粥 Uncle Fook Seafood Porridge	59358	2482	95	64	0	2 Jalan 16/149L, Petaling, 57000	+60126962833
+Omesti Healthcare	50716	15816	188	64	0	Aurora Place - Ho Hup Tower - 02-09-01 Level 9, Plaza Bukit Jalil, 1 Persiaran Jalil 1, Bandar Bukit Jalil, Cheras (Kuala Lumpur), 57000	+601160860375
 101 Lake View Hotel	11969	23765	1	63	0	16-1, Jalan Merbah 3, Puchong, 47100	+60380703388
 1818 Kopitiam	51428	19215	147	63	0	Ground Floor, 36, Jln Jalil 1, Petaling, 57000	+60122389222
 3Q MRC Bandar Puteri Puchong	11173	35644	106	63	0	31 Jalan Puteri 1/4, Puchong, 47100	+60173340084
@@ -12218,7 +12218,7 @@ Jimmy Mah a.k.a Sunway Medical Centre Cafeteria	5507	6413	211	62	0	LG, 5 Jalan L
 JomSoft Sdn Bhd	40948	4800	426	62	0	11 Jalan Puteri 1/4, Puchong, 47100	+60350203577
 K-Street	4420	2464	177	62	0	F1.AV.197, Floor 1, Jalan PJS11/15, Bandar Sunway, Petaling Jaya, Selangor, Malaysia, Subang Jaya, 46150	+60356321888
 KK Super Mart	6541	10364	31	62	0	No. 19-UG, Jln PJS 9/1A, Subang Jaya, 47500	+60162281822
-KMT Chingu	61877	17344	138	62	0	Block C-07, Level 1, Plaza Bukit Jalil (Aurora Place), No.1, Persiaran Jalil 1, Bandar Bukit Jalil, Petaling, 57000	+60350332422
+KMT Chingu	50657	15761	138	62	0	Block C-07, Level 1, Plaza Bukit Jalil (Aurora Place), No.1, Persiaran Jalil 1, Bandar Bukit Jalil, Petaling, 57000	+60350332422
 Kah Motor Malaysia	12134	28670	61	62	0	5 Jalan Bandar 10, Puchong, 47160	+60358910941
 Kara Malaysia	5416	39452	360	62	0	19 JLN TPP1/1A, Puchong, 47100	+60380611199
 Kedai Komputer Twit Twoo.IT	60159	29098	380	62	0	1 Jalan Putra Permai 8G, Seri Kembangan, 43300	+60126373174
@@ -12332,6 +12332,7 @@ loptako.hq	1382	46471	74	62	0	3 Jalan Indah 3/1, Puchong, 47100	+60172533239
 為食喵	53401	64978	74	62	0	Jalan PP 31 Taman Pinggiran Putra, Seri Kembangan, 43300	+60177028891
 科科肉骨茶	19421	41558	2	62	0	928 food court, puteri mart, Puchong, 47100	+60129955272
 经营塾 Jingying JUKU	8078	38420	554	62	0	Lot S06, Jln TPP 1/1, Taman Perindustrian Puchong, 47100 Puchong, Selangor	+60380664160
+Titan	4129	1431	228	62	0	Lot F1.70, Sunway Pyramid, No.3, Jalan PJS 11/15, Bandar Sunway, 47500 Petaling Jaya, Selangor Darul Ehsan, Subang Jaya	+60193511322
 99 Speedmart Puchong Indah	1394	45905	31	61	0	No.23 & 25(Ground Floor, Jalan Indah 3/1, Puchong, 47100	+60333626863
 A&W at Puchong Permai	2270	49943	32	61	0	Lot PT33427, Persiaran Puchong Perdana, Taman Puchong Permai, 47150	+60380510239
 AGT Shock Malaysia Official Distributor	608	4107	87	61	0	47 Jalan PJS 11/7, Subang Jaya, 47500	+60163237121
@@ -12522,6 +12523,7 @@ Young Kidz Bandar Puteri	9432	39359	287	61	0	32-1, Jalan Puteri 4/2, Puchong, 47
 渔鄉潮州生鍋	9466	29543	6	61	0	28 Jalan Bandar 13, Puchong, 47160	+60162787373
 满棠香神料店 Perniagaan Ming Thong - Praying Business	44914	1079	135	61	0	23 Lorong Kaskas, Kuala Lumpur, 56100	+60123259138
 老妈子Hakka私房菜	4744	38914	304	61	0	3 Jalan Sri Puchong 3A, 47100	+60102615145
+Net Onboard Sdn Bhd	16592	40221	438	61	0	11-4, 2 Rio Office Park, Persiaran Rio, Bandar Puteri, Puchong, 47100	+60382306688
 21 Beauty Bukit Jalil - The Best Nail Salon in Bukit Jalil	51757	18223	214	60	0	LOT 4.12.00, LEVEL 4, PAVILLION BUKIT JALIL 2 Bukit Jalil, 57000 Kuala Lumpur PERSIARAN BUKIT JALIL, 8, BANDAR, Petaling	+60162850727
 ABH Systems Sdn. Bhd.	51052	15385	438	60	0	1-05-05, Aurora Sovo.1, Persiaran Jalil 1 Bandar Bukit Jalil, Petaling, 57000	+60177259573
 ALL ID Asia Sdn Bhd	11457	49891	419	60	0	13a Jalan 3, Puchong, 47100	+60380751888
@@ -12734,7 +12736,7 @@ Alpha Kitchen Cabinet Showroom - Puchong(HQ)	17749	18367	604	59	0	Lot G-4, Jalan
 Anis Coffee Puncak Jalil	54817	41401	10	59	0	Jalan PUJ3/2, Taman Puncak Jalil, Seri Kembangan, 43300	
 Aplus Two	53771	12123	5	59	0	13 Jalan Jalil Jaya 3, Petaling, 57000	+60123145889
 Ara Zainal Wedding Planner	54761	40759	302	59	0	no 114, 1, Jalan PUJ 3/2, Seri Kembangan, 43300	+60182498354
-Artisan Perabot Rumahouse	64159	24764	86	59	0	No 14G, Block F, Jalan 18/14, Taman Sri Serdang, 43300 Seri Kembangan, Selangor.	+60162662380
+Artisan Perabot Rumahouse	64159	24764	86	0	0	No 14G, Block F, Jalan 18/14, Taman Sri Serdang, 43300 Seri Kembangan, Selangor.	+60162662380
 Axa Naga Sdn. Bhd.	48321	31152	233	59	0	22, Jalan Taman Damai Utama 3, Taman Damai Utama,47180 Puchong Selangor	+60380750014
 BD Revolution	6251	1494	411	59	0	7 Jalan PJS 11/28, Subang Jaya, 47500	+60108261268
 BJ tyre services centre	51319	15001	104	59	0	no 31 jalan 16/155c bandar bukit jalil, Petaling, 57000	+60389969799
@@ -12769,7 +12771,6 @@ Eco Nature Group	52269	16996	72	59	0	City, H-9-3, Petaling, 57000	+60192113940
 Elpie Printing Supplies	48782	51622	222	59	0	A-2, Jalan LP 7/3, Seri Kembangan, 43300	+60103608343
 Energy Water Distribution Sdn. Bhd.	44453	4228	260	59	0	50 Jalan 7/152, Petaling, 58200	+60133650885
 Etuners Malaysia	85	5410	407	59	0	22 Jalan PJS 11/22, Subang Jaya, 47500	+60173000997
-Eum Properties	41955	352	485	59	0	Block A9-2-2, Megan Salak Park , Jalan 2/125e, Taman Desa Petaling,57100 Kuala Lumpur	+60142307455
 Eureka Car Audio Accessories	16810	18771	280	59	0	G-7, Jalan Kenari 12B, Bandar Puchong Jaya, Puchong, 47170, Puchong, Selangor, 47100	+60380768178
 Expert Pet Store	53151	59244	273	59	0	7, Jalan Equine 9e, Seri Kembangan, 43300	+60102118419
 Fawziah_VelvetHouse	25310	61722	6	59	0	26 Jalan Indah 1/2, Puchong, 47100	+60129764003
@@ -12777,7 +12778,6 @@ Fino Art Edu	10279	61749	46	59	0	11, Jalan PU 7/4, Puchong, 47100	+60132015341
 G Inspire Car Wash	31818	53	274	59	0	14 Jalan PJS 3/47, Petaling Jaya, 46000	+601128293629
 G7 Auto Care	13915	24245	143	59	0	G7, Jalan Layang - Layang 1, Puchong, 47100	+60109868685
 GD Fruit Musang King	8954	46480	360	59	0	34g Jalan Industri PBP 1/1, Puchong, 47100	+60172828938
-GH Packaging	23284	9359	224	59	0	Platinum Walk Production, 75 Jalan Langkawi, Setapak, 53300	+60192881449
 Gai Flower (ZEFER HILL RESIDENCE PUCHONG)	10314	38631	475	59	0	24-3, Persiaran Puteri 1, Puchong, 47100	+60169407520
 Gereja Jesus My Rock Bahasa	40038	4506	145	59	0	Menara UP level 13A Jalan Puchong, Petaling Jaya, 58200	+60126916167
 Go Go Pet House	20206	37045	579	59	0	31, Jalan Wawasan 5/1, Puchong, 47100	+601133494485
@@ -12931,7 +12931,6 @@ X-trm Badminton Academy Centre	64090	25011	277	59	0	Level 7, Menara milsonland O
 YL & CO (Chartered Accountants) Audit Firm	10939	35392	355	59	0	42-3B, Jalan Puteri 1/2, Puchong, 47100	+60164383897
 Yomi Fashion Pets Boutique	56268	9708	273	59	0	12-12A-1 JALAN 13/155B, AKED ESPLANAD BUKIT JALIL, 57000 WILAYAH PERSEKUTUAN KUALA LUMPUR Aked Esplanad, Petaling	+601126273089
 burger bob semut	2127	33	203	59	0	Jalan PJS 11/10, Subang Jaya, 46100	+601161982725
-شركة أدمكس للخدمات الجامعية في ماليزيا	48196	11051	554	59	0	B-10-7, MEGAN AVENUE 1, Petaling, 50400	+60167771460
 一哥门 Ekodoor and Ekogrille by CSA - Classic . Smart . Astonish	13960	25947	187	59	0	8 Jalan Op 1/3, Puchong, 47160	+60380701295
 一嘉飯堂 Food Delivery	27892	29282	385	59	0	77g Jalan Bandar Kinrara 5B/1, Puchong, 47100	+60199867798
 娘子小厨 Niang Zi Kitchen	51916	19509	11	59	0	20 Jalan Jalil 1, Petaling, 57000	+60380749346
@@ -12941,6 +12940,7 @@ burger bob semut	2127	33	203	59	0	Jalan PJS 11/10, Subang Jaya, 46100	+601161982
 蒲种寿桃包和糕点/Puchong Longevity Buns	3999	50570	68	59	0	1 Jalan Perdana 2/2, Puchong, 47150	+60122896985
 陶煲家 Taobao Pot 1	7640	58724	68	59	0	13 Jalan Utama 2/8, Puchong, 47140	+601111181149
 鱼鲜楼	9187	44117	11	59	0	G-22, Jalan Puteri 4/9, Bandar Puteri, Puchong, 47100	+60123830570
+Waniey bridal	55151	62257	188	59	0	G-11-G Blok G Putra walk jalan PP25 bandar putra permai 43300 Seri Kembangan selangor	+60146405912
 3Q Mrc Junior Pinggiran Putra / Taman Equine	57224	62293	287	58	0	24 Jalan PP 51, Seri Kembangan, 43300	+60199159934
 7-Eleven Jalan Dato Senu 4, Taman Dato Senu	45129	1318	45	0	0	Petaling	+60340439684
 7-Eleven Taman Sri Puchong	4619	35845	45	0	0	Puchong	+60380619461
@@ -13135,7 +13135,7 @@ Venaile Nail Studio	57839	17001	214	58	0	C-8-3,THE LINK, 2, Jalan Jalil Perkasa 
 Wahab rahman muruku	6559	61166	360	58	0	2 Jalan Utama 2/2, Puchong, 47140	+60169152693
 Wahab rahman muruku	7907	56992	360	58	0	9 Jalan Utama 2/1, Puchong, 47140	+60169152693
 Wai Seng Car Service	45983	1514	150	58	0	No 71, OG Business Park, Jalan Taman Tan Yew Lai, Off, Batu 6, Jalan Puchong, Petaling, 58200	+60139689593
-Whoosh Eyewear	847	6350	327	58	0	LG2.70, Lower Ground 2, Sunway Pyramid Shopping Mall, No. 3, Jalan PJS 11/15, Bandar Sunway, 47500 Petaling Jaya, Selangor	+60356210308
+Whoosh Eyewear	847	6350	327	0	0	LG2.70, Lower Ground 2, Sunway Pyramid Shopping Mall, No. 3, Jalan PJS 11/15, Bandar Sunway, 47500 Petaling Jaya, Selangor	+60356210308
 Win Imagination	13391	26064	424	58	0	No. 175, West Industrial Area, 52000, Kepong, W.P. Kuala Lumpur, Puchong	+60192766894
 Windecor Sdn Bhd	57799	59478	430	58	0	32 Jalan Pinggiran 1/3, Seri Kembangan, 43300	+60127288659
 XHK	36010	7896	95	58	0	Jalan Puchong mesra 1 plaza puchong, Petaling Jaya, 58200	+60167379893
@@ -13150,6 +13150,7 @@ Yume Nail and Lashes Studio	33774	20242	214	58	0	97-1, Jalan BK 5a/2, Puchong, 4
 悦花社	12344	48345	73	0	0	16b Jalan IND Pbp 7, Puchong, 47100	+60167133863
 福记烧腊,云吞面,咖喱面家	10211	43611	186	58	0	67，Jalan puteri 5/8 bandar puteri, Puchong, 47100	+60183131989
 美乐舞蹈与歌唱班 Kelas Tarian Dan Nyanyian Merak	37376	13795	232	58	0	3 Jalan BK 1/11, Puchong, 47180	+60173007772
+Best Metro Holidays Sdn Bhd	6195	1547	8	58	0	NO 29 JALAN PJS 11/28B SUNWAY, METRO BANDAR SUNWAY, Petaling Jaya, 46150	+60356389786
 A1&Food Industries Sdn Bhd	24319	20516	360	57	0	8 Jalan TPK 1/3, Puchong, 47180	+60380808460
 ACT Partners	16150	20867	349	57	0	39, Jalan Kenari 17C, Bandar, Puchong, 47100	+60380763063
 Abracadabra Costume Rental | Puchong	21151	13409	633	57	0	No 19-2, Jalan Putri 1/7, Bandar Putri, Puchong, 47100, Selangor	+60380717950
@@ -13205,7 +13206,6 @@ Empire Motor world	17271	17310	61	57	0	Lot 5639, Jalan Bangan Puchong, 47100	+60
 Exclusive By SAARA	54232	58199	239	57	0	6 Jalan Equine 9B, Seri Kembangan, 43300	+60193054700
 Fang Yuan Kitchen	9904	42255	184	57	0	Lot 3, old puchong food Avenue, 1, Lengkok Puteri Utama, 47100	+60182174385
 Filken- Smart and Pure Living	12805	63406	11	57	0	3 Jalan BPU 7, Puchong, 47100	+60138948678
-FinEdge Consultancy	55500	9606	355	57	0	V03-06-18, SUNWAY VELOCITY DESIGNER OFFICE, LINGKARAN SV, OFF JALAN CHERAS, Bandar Kuala Lumpur, 55100	+60139063609
 GCC Bandar Kinrara AG	32460	20186	145	57	0	1 Jalan BK 5A/2, Puchong, 47180	
 GNT Premium	19620	23615	73	57	0	3A-22,FLOOR 3A,IOI BUSINESS PARK,NO.1,PERSIARAN PUCHONG JAYA SELATAN, 47100	+60380707897
 Galaxy Pacific Sdn Bhd	12106	23115	119	57	0	EG12, Ground floor, Ioi Mall, Batu 9, Jalan Puchong, 47100	+60358823641
@@ -13336,7 +13336,7 @@ Voltz Media Sdn Bhd	6536	3288	320	57	0	Suite 20-01 & 20-02B, Level 20, The Pinna
 Warung Viral	34861	14192	16	57	0	Jalan BK 1 Bandar Kinrara, Puchong, 47100	+60192751584
 Waxpertz	19518	20322	224	0	0	1 Jalan Dataran Cheras 1, 43200	+60163340181
 WonderSpeech Therapy Centre	34304	8700	693	57	0	38B, Jalan TK 1/11a, Puchong, 47180	+60173889386
-YUNDA Express - Bukit Jalil	58225	16561	244	57	0	C-1-6, Plaza Bukit Jalil (Aurora Place), No. 1, Jalan Persiaran Jalil 1, Bandar Bukit Jalil, Petaling, 57000	+60350336051
+YUNDA Express - Bukit Jalil	50085	15905	244	57	0	C-1-6, Plaza Bukit Jalil (Aurora Place), No. 1, Jalan Persiaran Jalil 1, Bandar Bukit Jalil, Petaling, 57000	+60350336051
 Yap Mei Restaurant	54892	39782	2	57	0	143-G, 143-G, Jalan PUJ 3/3, Seri Kembangan, 43300	+60122733760
 YumYeah	1757	5678	10	57	0	Jalan University, Sunway University, Subang Jaya, 47500	+601154226237
 ZHONG YI Puncak Jalil	57082	40934	487	57	0	JALAN PUJ 3/9,TAMAN PUNCAK JALIL, Seri Kembangan, 43300	+60380749883
@@ -13557,6 +13557,7 @@ Zonearte Primo Sdn Bhd	3106	14430	338	56	0	32 Jalan USJ 1/1B, Subang Jaya, 47600
 滋味全蛋面 Tasty Wan Tan Mee	52536	1361	11	56	0	37 Jalan Hujan Rahmat 3, Petaling, 58200	+60379876168
 祖傳福建麵	14921	24412	2	56	0	59 Jalan Layang-Layang 2, Puchong, 47160	+60162888814
 米家菜饭馆 Mijia Mixed Rice	63123	4723	291	56	0	15 Jalan 1/149J, Petaling, 57000	+60178806351
+马来西亚第二家园办理 Suria Homes MM2H Sdn Bhd	50726	15930	645	56	0	Plaza Bukit Jalil (Aurora Place), Bandar Kuala Lumpur, 57000	+60197194688
 10 Nail Studio • 十指爱美	18756	51339	224	55	0	Level 8- 12, 2 Rio Office Tower, Persiaran Rio, Bandar Puteri Puchong, 47100	+60126610267
 7Star Plastic Industries Sdn Bhd.	4938	15281	632	55	0	9 Jalan Industri USJ 1/17, Subang Jaya, 47600	+60126046851
 90's Beauty Studio	55580	56524	224	55	0	12 - 2, Jln Equine 10C, Seri Kembangan, 43300	+60129490226
@@ -13707,7 +13708,7 @@ Santrum marketing Roller shutter	7600	57380	650	55	0	20 Jalan Utama 2/22, Puchon
 Sarrajaya Food Industry	45403	3299	291	55	0	36, Jalan 10a, Petaling, 58200	+601127612837
 Seap Seap Thai	16213	25698	3	55	0	24 Jalan Serindit 2, Puchong, 47100	+60143999431
 Season Optical Giant Bandar Kinrara	33689	18235	258	55	0	F10A, Giant Hypermarket Bandar Kinrara, Jalan BK 5A/1, Bandar Kinrara, Puchong, 47810	+60167350667
-Senmu森木心灵咖啡馆	11986	55730	10	55	0	C-1-6, Block C, Dataran Puchong. Jalan PU 7/1A , Taman Puchong Utama, Puchong, 47100	+60103838126
+Senmu森木心灵咖啡馆	11747	62490	10	55	0	C-1-6, Block C, Dataran Puchong. Jalan PU 7/1A , Taman Puchong Utama, Puchong, 47100	+60103838126
 Shekinah HAIR Studio	56911	60031	23	55	0	31 Jalan Pinggiran 1/4, Seri Kembangan, 43300	+60196748041
 Shuyi My 书亦烧仙草	5529	1870	6	55	0	G2.08, Sunway Pyramid, Jalan PJS 11/15, Bandar Sunway, Subang Jaya, 47500	+601161393667
 Signature Pilates Studio	3117	13848	584	55	0	28, Jalan USJ 1/1c, Subang Jaya, 47500	+60122119609
@@ -13936,7 +13937,7 @@ SPG Industrial Supplies	4835	58171	262	54	0	37 Jalan Utama 2/16, Puchong, 47140
 ST Shana maju sdn bhd	47889	23017	491	54	0	18 Jalan BK 8/1, Puchong, 47100	+60103888579
 SURIA Kinrara Homestay	30168	9213	70	54	0	Kompleks Suria Kinrara, Puchong, 47100	+60169371138
 Sajian D Manjoi	55875	61965	16	54	0	Persiaran Pinggiran Putra, Seri Kembangan	+60172541256
-Sartorius Malaysia Sdn Bhd	50238	16946	889	54	0	Lot L3-E-3B Enterprise 4, Technology Park Malaysia, Lebohraya Puchong-Sg Besi, Bukit Jalil, Petaling, 57000	+60389960622
+Sartorius Malaysia Sdn Bhd	50238	16946	889	0	0	Lot L3-E-3B Enterprise 4, Technology Park Malaysia, Lebohraya Puchong-Sg Besi, Bukit Jalil, Petaling, 57000	+60389960622
 Sell & Buy Motorcycle	57753	59486	268	54	0	30 Jalan Pinggiran 1/3, Seri Kembangan, 43300	+60126100776
 Shimo Hair Beauty Saloon	15621	36483	110	54	0	No. 15-1, Jalan Puteri 7/9, Bandar Puteri, Puchong, 47100	+60380626131
 Shira Chong Motor	23460	62009	189	54	0	2 Jalan Utama 2/1, Puchong, 47140	+60173692546
@@ -13970,7 +13971,7 @@ Transpire Bytes Sdn Bhd	55745	56083	426	54	0	No 55, Jln Equine 10F, Seri Kembang
 Trucat	65023	20708	72	54	0	Office #33, 1st Floor, Resource Centre, Petaling, 43300	+60389923145
 Tuisyen Cikgu Laila	37705	56669	287	54	0	Taman Lestari Putra, Seri Kembangan, 43300	+60176695060
 Tukang Jahit Salim	55494	43242	337	54	0	No.15-G Jalan Puj 3/3 Taman Puncak Jalil Seri Kembangan, 43300	+60122802613
-Tutti Frutti Ioi Mall Puchong	25673	53725	229	54	0	IOI Boulevard, Jalan Kenari 5, Bandar Puchong Jaya, Seri Kembangan, 47100	+60380751847
+Tutti Frutti Ioi Mall Puchong	14948	21172	229	54	0	IOI Boulevard, Jalan Kenari 5, Bandar Puchong Jaya, Seri Kembangan, 47100	+60380751847
 Ultranet	65274	21499	410	54	0	L4-i-6, Enterprise 4, Technology Park Malaysia, Bukit Jalil, Petaling, 57000	+60162032000
 Unigreen Chemicals Sdn. Bhd	10433	39019	303	54	0	16-2, Jalan Puteri 2/3, Bandar Puteri, Puchong, 47100	+60380606660
 Universiti Sultan Zainal Abidin	56297	34845	56	0	0	Seri Kembangan	
@@ -14183,7 +14184,7 @@ RicricDiy Tshirt	18062	47957	239	53	0	1 Jalan Limau Kasturi, Kuala Lumpur, 59000
 Riz & Raf Kopi Ais Vietnam - Lestari Putra	37330	60406	10	53	0	Jln LEP1/1B, Tmn, Persiaran Lestari Putra, Seri Kembangan, 43300	+601127607394
 Roti John RockStar	19717	11578	2	53	0	10 Jalan Merbuk 9, Puchong, 47170	+60137117544
 Route Hunters Garage	64972	8994	150	53	0	Lot 234/13, Persiaran Industri, Pju 9, Bandar Sri Damansara, 52200 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Petaling, 46100	
-Rueys Bukit Jalil	47092	19709	28	53	0	A-LG-16, PLAZA BUKIT JALIL (AURORA PLACE), NO 1 PERSIARAN BUKIT JALIL 1, BANDAR BUKIT JALIL, Petaling, 57000	+601170373603
+Rueys Bukit Jalil	50801	15705	28	53	0	A-LG-16, PLAZA BUKIT JALIL (AURORA PLACE), NO 1 PERSIARAN BUKIT JALIL 1, BANDAR BUKIT JALIL, Petaling, 57000	+601170373603
 SC Plus Aesthetic	51877	16396	224	53	0	J-7-02, Pusat Bandar, Jalan Jalil Utama 2, Petaling, 57000	+60182300168
 SHCC Builder Sdn. Bhd.	15985	36661	227	53	0	19-2, Jalan Puteri 7/9, Puchong, 47100	+60163233328
 SME Development Academy	52206	49293	554	53	0	6, Jalan LP 6/4, Seri Kembangan, 43300	+60125059757
@@ -14258,7 +14259,7 @@ AK PANI PURI - Taman Kinrara	26527	8698	60	52	0	43, Jalan TK 3/17, Puchong, 4719
 API Academy	43149	10560	287	52	0	8 Jalan Medan PB 1B, Bandar Baru Bangi, 43650	+60389261034
 AULORA	58657	17197	23	52	0	1 Jalan Jalil Perkasa 1, Petaling, 57000	+60386068500
 AYAM Kampung ABUL	11241	48300	6	52	0	32 Jalan IND Pbp 7, Puchong, 47100	+60176372505
-AYJ Courier Service	33439	19220	244	52	0	12-1 Ground Floor Jalan PJS 3/59 Sri Manja Square 2, Petaling Jaya, 46000	+60377724441
+AYJ Courier Service	33439	19220	244	0	0	12-1 Ground Floor Jalan PJS 3/59 Sri Manja Square 2, Petaling Jaya, 46000	+60377724441
 Ammonite Music Bukit Jalil	53435	11178	266	52	0	22a Jalan Jalil Jaya 6, Petaling, 57000	+60149241343
 Amy Seafood Corner	55074	62939	95	52	0	24, Jalan PP 26, Seri Kembangan, 43300	+60129368524
 AniQ Academy	55688	63406	433	52	0	A-6-1floor, JALAN PP25 PUTRA WALK, Taman Pinggiran Putra, 43300 Seri Kembangan, Selangor	+60149201318

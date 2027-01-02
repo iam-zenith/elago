@@ -99,7 +99,7 @@ El Medina Spa Bekam - Shah Alam	47490	5125	23	99	1	Jalan Plumbum R 7/R, Seksyen 
 Equinox Dancing Studio	12316	27026	443	99	1	20-2A, Pusat Perniagaan, Jalan Raya Barat, Klang, 41100	+60123358884
 Fafa Mie Cafe	19080	39166	2	99	1	12, Jalan Sri Damak 18, Klang, 41200	+60124407229
 Family Kopitiam	18108	23978	2	99	0	1, Jalan Raya Timur, Klang, 41000	+60169142090
-Family Mart	9984	49830	31	99	1	8-00-1, Lorong Batu Nilam 4A, Bandar Bukit Tinggi, Klang, 41200	
+Family Mart	9984	49830	31	99	0	8-00-1, Lorong Batu Nilam 4A, Bandar Bukit Tinggi, Klang, 41200	
 Family Mart	29878	64346	31	99	1	No. M, Lot 133826, Lebuh Sanggul 1/KS7, Bandar Puteri, Klang, 41200	+60351628830
 Family Mart	30031	47919	31	99	1	No. 6, Jalan Dato Yusuf Shabuddin 30, Taman Sentosa, Klang, 41200	
 Family Mart	41273	9203	31	99	0	Lot LG-39, Sentral i-City Shopping Centre, Plot 1, I-City, Persiaran Multimedia, Shah Alam, 40000	
@@ -184,7 +184,7 @@ KFC	16293	18836	32	99	0	24, Jalan Taiping, Kapar, 41400	+60333623036
 KFC	739	23866	32	99	0	No. 3, Off, Jalan Teluk Pulai, Klang, 41100	+60333718189
 KFC i-City Shah Alam	42837	7524	32	99	1	No A1-11-G, Ground Floor and 1st Floor, Jalan Multimedia 7/Ah, Shah Alam, 40000	+60193361629
 KITA Kopitiam 記得咖啡店	31630	7715	121	99	1	35 Jalan Tiara 2C/Ku1, Kapar, 41150	
-KK Dawood Book Store	12356	23819	158	99	1	KS/1, Pusat Perniagaan Raya Barat, 66-G, Jalan Raya Barat, Klang, 41100	+60333747660
+KK Dawood Book Store	12356	23819	158	99	0	KS/1, Pusat Perniagaan Raya Barat, 66-G, Jalan Raya Barat, Klang, 41100	+60333747660
 KPJ Klang Specialist Hospital	27976	9244	275	99	0	102, Persiaran Rajawali/KU1, Kapar, 41150	+60333777888
 KTM Bukit Badak Station	33308	28835	446	99	1	CBPS Jalan Kampung Jawa, Shah Alam, 41000	
 Kambing Bakar Terima Kasih Ibu	12117	10030	186	99	1	Jalan Kapar, 41400	+601129167349
@@ -562,7 +562,7 @@ Aaron's Barbershop	15365	22828	110	98	1	54A, Jalan Raya Barat, Klang, 41000	+601
 Aeon Big Klang	3584	4316	135	98	0	Jalan Harmoni 3, Kapar, 41400	+601300802366
 Aesthetic Beauty Salon (E SENSE DE MEDI)	15689	59837	23	98	1	76 jalan mahogani 1, Kelang, 41200	+60106661216
 Ah Lam Chi Yok Fun	9477	47511	2	98	1	15, Jln Bayu Tinggi 2B, Klang, 41200	+60129986960
-Al Rawsha Restaurant	42968	7227	75	98	1	No. B5-13-G & B5-13-1, Jalan Multimedia 7/AH, City Park, I-City, Shah Alam, 40000	+60355218577
+Al Rawsha Restaurant	42968	7227	75	0	0	No. B5-13-G & B5-13-1, Jalan Multimedia 7/AH, City Park, I-City, Shah Alam, 40000	+60355218577
 Albert & Team Salon	58635	21285	23	98	1	9 Jalan Malung 17/19, Shah Alam, 40200	+60355410719
 Alpha Motor Spa	30737	46292	404	98	1	55G, Jalan Bendahara 3/KS7, Klang, 41200	+601115213668
 Amazon Pool Club	7076	49980	308	98	1	25-31, Jalan Batu Nilam 4, Klang, 41200	+601137420049
@@ -997,7 +997,7 @@ Klang Dharma Vihara	12845	65356	257	97	1	22, Jalan Jasmin 3, Klang, 41200	+60196
 Klang Hock Li Tyre Services	15547	15319	150	97	1	132, Jalan Kapar, 41400	+60333585201
 Klang Parade	20178	8062	910	97	0	2112 Jalan Meru, Klang, 41050	+60333437889
 Klinik AjJazrah Alam Avenue	48781	13237	34	97	1	9 Jalan Serai Wangi G 16/G, Shah Alam, 40000	+60355233205
-Klinik Dr Rosli	53469	58933	188	97	1	29 Jalan Kebun Nenas 7A/Ks8, Klang, 41200	+60351612194
+Klinik Dr Rosli	53469	58933	188	0	0	29 Jalan Kebun Nenas 7A/Ks8, Klang, 41200	+60351612194
 Klinik Haiwan Lian	17652	2123	282	97	1	253, Jalan Sentosa 41, Kapar, 41050	+60333451828
 Klinik Krishna	42091	39896	88	97	1	Lot 239, Batu 3 1/2, Jalan Kampung Jawa, Klang, 41000, Klang, Selangor, Jalan Kebun, Shah Alam	+60333721968
 Klinik Pakar Kanak-Kanak Dr Lee	15109	59757	555	97	1	65, Jalan Mahogani 5, Klang, 41200	+60333262088
@@ -1046,7 +1046,7 @@ Melo View	7082	49837	258	97	1	8-0, Lorong Batu Nilam 3c, Klang, 41200	+603331823
 Messrs. Ashraff Al-Hirzan and Associates	47968	12897	342	97	1	D-8-1 & D-8-2, 2, Jln Serai Wangi M 16/M, Shah Alam, 40000	+60355241844
 Mie Burger	44231	3543	32	97	1	Lot 1, Jalan Plumbum R7/R, Shah Alam, 40000	+601111999262
 Mimosa Coffee	1740	60490	10	97	1	1, Lorong Batu Nilam 34/2, Klang, 41200	+60122866173
-Mister Minit Jusco Aeon Bukit Tinggi	12247	57576	543	97	1	Ground floor, Shop G07 Jusco AEON Bukit Tinggi, 1 Persiaran Batu Nilam 1/KS6, Klang, 41200	+60333262528
+Mister Minit Jusco Aeon Bukit Tinggi	14222	60603	543	97	1	Ground floor, Shop G07 Jusco AEON Bukit Tinggi, 1 Persiaran Batu Nilam 1/KS6, Klang, 41200	+60333262528
 Mobil KS Tyre Aurocare Sdn Bhd	31624	60433	6	97	0	No 18, Lorong Pending 4A, Bandar Puteri, Klang, 41200	+60122899885
 Mokky's Pizza	41534	6934	2	97	1	A-UG-42, Centralwalk I-City, Jalan Multimedia, Shah Alam, 40000	+601154217448
 Morigin Artisan Coffee	29561	13398	10	97	0	24, Lrg Angsa, Kapar, 41150	+60333581360
@@ -1110,7 +1110,7 @@ Rhyme Studio	19814	64453	266	97	1	14-2, Jalan Kasuarina 11, Klang, 41200	+601631
 Royal Gourmet	11070	50552	11	97	1	"Bandar Bukit Tinggi 1 / KS6, Premiere Hotel", Klang, 41200	+60176146589
 Royal Thai Kitchen	9022	48600	3	97	1	MY Selangor Klang, 36, Lorong Batu Nilam 1d, 41200	+60126686839
 SC Audio Automart	13857	2444	87	97	1	204&206, Lengkok Sentosa 41, Kapar, 41050	+60169966962
-SS Solution	620	23925	53	97	1	200-G, Jalan Teluk Pulai, Klang, 41100	+60162348697
+SS Solution	620	23925	53	97	0	200-G, Jalan Teluk Pulai, Klang, 41100	+60162348697
 Sekolah Rendah Agama Batu Belah	12623	1277	50	97	1	42100, 12, Jln Bahagia, Kapar	+60333426040
 Sekolah Rendah Agama Taman Sri Andalas	13582	38625	52	97	0	Persiaran Tengku Ampuan Rahimah, Klang, 41200	+60333742264
 Sekolah Sri Acmar	27829	9891	102	97	0	Sekolah Menengah Sri Acmar, PT21151, Persiaran Rajawali, Kapar, 41150	+60333448045
@@ -2853,7 +2853,7 @@ Bank Rakyat at Klang	31749	7820	178	89	1	No. 28 & 30, Jalan Tiara 2C, Bandar Bar
 Beyond Trading	19057	63771	87	89	1	No.37-39-41-43, Jalan Kasuarina 5 / KS 7, Klang, 41200	+60333252255
 Big Lemon Restaurant	35964	13075	2	89	1	77 Jalan Batai Laut 3, Kapar, 41300	+60333436868
 BlackBall Plus Meru Klang	20855	7151	167	89	1	No 5 Ground Floor , Pelangi Point Lintang Pekan Baru, Off, Jln Meru, Kapar, 41050	+60333586795
-BollyOn Malaysia	39583	6805	443	89	0	BollyOn Studios, Plaza Damas, Taman Sri Hartamas, Kuala Lumpur, 50480	+60182113312
+BollyOn Malaysia	39583	6805	443	0	0	BollyOn Studios, Plaza Damas, Taman Sri Hartamas, Kuala Lumpur, 50480	+60182113312
 Boxer Garage Performance (BGP)	54141	58900	150	89	1	Lot 2906, Jalan Rezab Buang, Off, Jalan Kebun, Shah Alam, 42450	+60195671079
 Burger Botak Mc Boo | Klang	25815	34014	203	89	1	Kg Jawa Klang, 41000	+60123110305
 Child Garten Preschool	6217	48965	106	89	1	37, 1 st floor, Jln Batu Nilam 5, Klang, 41200	+60123799960
@@ -3110,7 +3110,7 @@ MeatMadness Smashed Burger	51803	645	74	88	1	Jalan Baiduri Bulan 7/28, Shah Alam
 Meco Office System	34685	5955	86	88	1	28, Ground Floor, Jalan Keluli AK7/AK, Pusat Perniagaan Bukit Raja, Seksyen 7, Shah Alam, 40000, Shah Alam, Selangor, 30, Jalan Keluli AK7/AK	+60333419929
 Meksu and Paksu Food Restaurant	233	64726	2	88	1	restoran meksu and paksu, Persiaran Kasuarina, Jalan Palma Raja 3, Klang, 41200	
 Meru Talent Music Academy	21014	7173	266	88	1	2nd Floor, 78, Lintang Pekan Baru, Off, Jln Meru, Kapar, 41050	+60139323368
-Muqmeen Group	12418	24127	270	88	1	Level 15 Menara Mercu Maybank, Shah Alam, 40000	+60333775815
+Muqmeen Group	12418	24127	270	0	0	Level 15 Menara Mercu Maybank, Shah Alam, 40000	+60333775815
 Nasi Kak Wok Original	47297	4738	2	88	1	1, Jalan Plumbum Q7/Q, Shah Alam, 40000	+601111862286
 Nasi Kandar Khulafa	48082	5626	60	88	1	Pusat komersial, No 49 blok q, Jalan Plumbum U 7/U, Shah Alam, 40000	+60355235280
 OKT Auto Trading	2298	60785	343	88	1	28, Lorong Batu Nilam 34/3, Klang, 41200	+60163321177
@@ -3566,7 +3566,7 @@ Big Eye Station Optical Shop	705	23912	258	85	1	1 Jalan Sembilang, Klang, 41100	
 Bilik Mesyuarat Kompleks Pembangunan Infrastruktur dan Infostruktur UiTM	56735	3675	56	85	1	Shah Alam, 40450	+60355442544
 BlackBall	7173	48860	229	85	1	42-A, Lorong Batu Nilam 3C, Bandar Bukit Tinggi, Klang, 41200	+60333199318
 BoatYard MY	33950	50118	190	85	1	21 Lorong Dato Yusof Shahbuddin 44B, Klang, 41200	+60192018832
-Boustead Shipping Agencies	2452	35521	8	85	1	Blok B-4-7, Jalan Intan 1/KS1, Intania Klang, Teluk Gadong Besar, 41200	+60333854256
+Boustead Shipping Agencies	2452	35521	8	0	0	Blok B-4-7, Jalan Intan 1/KS1, Intania Klang, Teluk Gadong Besar, 41200	+60333854256
 Brainy Bunch International Islamic Montessori	59585	632	106	85	1	4, Jln. Jati 3/6, Shah Alam, 40000	+60143383173
 Bro's Barber Shop Klang Parade	20241	8535	110	85	0	10a Jalan Kelicap 42, Kapar, 41050	+60122219165
 Bukit Kuda Klang..	26447	22082	64	85	0	Bukit Kuda, Klang	+60193740724
@@ -3613,7 +3613,7 @@ HS Tomyam	10769	26654	3	85	1	4a, Jalan Teluk Pulai, Klang, 41100	+60173151853
 Hai-O Chain Store 海鸥连锁店	11719	9853	188	85	1	Hai-O Raya Berhad (198801001842 (169199-V)) | Wisma Hai-O, Lot 11995, Batu 2 Jalan Kapar, 41400	+60333420617
 Haisha Dewi & Co	3913	18667	6	85	0	No. 59, Lorong Sungai 4A, Off Jalan Tepi Sungai, Klang, 41100	+60333818868
 Han Jer Deng enterprise	31726	54296	807	85	1	55, Jalan Dato Yusuf Shahbudin 12, Klang, 41200	+60162018071
-Hanson Global Freight Sdn Bhd	39748	11391	336	85	1	SUITE 16-05, Level 16, Centro Mall, Kelang, 41300	+60333595549
+Hanson Global Freight Sdn Bhd	39748	11391	336	0	0	SUITE 16-05, Level 16, Centro Mall, Kelang, 41300	+60333595549
 Harmony Day Care and Enrichment Centre	11371	34457	278	85	1	NO 76 & 76A, Jalan Rengas, Klang, 41200	+60162221949
 Hexa Food Sdn Bhd	46825	46388	124	85	1	Sec.36, No.8, Jalan Teluk Batu 9, batu 4 1/2, Jalan Kebun, Shah Alam, 40470	+60351622920
 Hup Lee Chan Sdn Bhd	18625	2650	360	85	1	25 & 27, Jalan Pasar Baru 2, Off Jalan Meru, 41050, Klang, Selangor, Kapar	+60333423353
@@ -3814,7 +3814,7 @@ Dipndip	41682	9443	229	84	1	L3-40 & L3-K01, Level 3, Shah Alam, 40000	+603552361
 Double G Autopart	35345	51878	87	84	1	8, Lrg Laksamana 11, Klang, 41200	+601128722187
 E.W.A Bathroom & Kitchen Accessories	15302	59091	301	84	1	Klang	+60199394303
 Eco-Shop at Bandar Botanic	17635	64234	13	84	0	No. 25 (Grd, 1st & 2nd), No. 27, 29 (Grd & 1st Jalan Kasuarina 2/KS 7, Klang, 41200	+6072830123
-Empayar Kotak	47911	6088	222	84	1	Jalan Pegaga G U12/G, Shah Alam, 40170	+60193954964
+Empayar Kotak	47911	6088	222	0	0	Jalan Pegaga G U12/G, Shah Alam, 40170	+60193954964
 Evergreen E Hair Saloon	6712	48826	111	84	1	43, Lorong Batu Nilam 3A, Klang, 41200	+60333193011
 Expo Klang	15786	19655	192	84	0	Jalan Raja Hassan, Kawasan 18, Kapar, 41400	
 Express Cafe Klang	15018	59441	28	84	1	59 Jalan Mahogani 5, Klang, 41200	+60333181042
@@ -3964,7 +3964,7 @@ Anchor Engineering & Trading	55899	12476	262	83	1	Lot 2, Jalan Lada Hitam Satu 1
 Andalusia Shah Alam - umrah specialist	48270	4708	8	83	1	16 Jalan Plumbum N7/N, Shah Alam, 40000	+60355103844
 Aneka Sup Pantai Timur	52548	18571	20	83	1	G07,Jalan Bayam Merah 24/2,Seksyen 24, Shah Alam, 40300	+60189878623
 Arena Business Solutions Sdn Bhd (619456H)	19626	10566	489	83	1	115 Jalan Meru, Kapar, 41050	+60122103200
-Art hair room	7281	35659	224	83	1	No 18, Jalan Resak 1/KS7, Bandar Botanic, Klang, 41200	+60126262623
+Art hair room	7281	35659	224	0	0	No 18, Jalan Resak 1/KS7, Bandar Botanic, Klang, 41200	+60126262623
 ArtFrame Baby and Family Photo Studio	17954	63128	424	83	1	12-1, 12, Jalan Kasuarina 1, Klang, 41200	+60168880618
 Auditorium FSSR	60967	7188	387	83	1	Shah Alam, 40000	+60125976804
 Ayam Gepuk Tok Mat Shah Alam Seksyen 7	47946	6733	2	83	1	XG 23 Blok J Jalan Plumbum X 7/X Pusat Komersial Seksyen 7 Shah Alam, 40000	+60136215741
@@ -4196,7 +4196,7 @@ Old Town White Coffee	42808	7135	2	82	1	J-31-G, Block J, No. 6, Persiaran Multim
 Padang Kawad UiTM Shah Alam	52582	6510	129	82	1	Universiti Teknologi MARA, Shah Alam, 40450	
 Pasar Malam Seksyen 7 Shah Alam	46319	3021	196	82	1	48, Jalan Plumbum 7/99, Shah Alam, 40000	
 Paws Corner Pet Shop	54772	44998	273	82	1	H, 9, 35/H, Jln Tok Janggut, Shah Alam, 40470	+60137878758
-Poliklinik Lourdes	56957	23181	88	82	1	Jalan Utas D 15/B, Shah Alam, 40200	+60355196543
+Poliklinik Lourdes	56957	23181	88	0	0	Jalan Utas D 15/B, Shah Alam, 40200	+60355196543
 RW Dream Furniture	48708	7124	86	82	1	UNIT 9, Plaza Perabot, PT1511, Persiaran Kayangan, Shah Alam, 40000	+60126732075
 Red Box Karaoke	13829	59297	249	82	1	Lot S33, 2nd Floor, Aeon Bukit Tinggi Shopping Center, No 1, Persiaran Batu Nilam, 1, KS 6, Klang, 41200	+60333262288
 Reliance Agri Supplies Sdn Bhd	47598	12907	131	82	1	F-26-2, JALAN SERAI WANGI N 16/N ALAM AVENUE, 2, Persiaran Selangor, Shah Alam, 40200	+60123342986
@@ -4389,6 +4389,7 @@ qdeesalamavenueshahalam	47996	12560	50	81	1	1 Jalan Serai Wangi M 16/M, Shah Ala
 道记海鲜茶餐室	5990	6181	147	81	1	Batu Belah, Kapar	+60333418706
 马密总大德佛学院 (True Buddha School Malaysia)	4767	39116	6	81	0	1a Jalan Perawas, Klang, 41200	+60333749399
 鸿记海鲜餐室	19888	10426	95	81	1	2096,Jalan Meru,41050 klang,Selangor Daru Ehsan, Kapar	+60173587127
+Kedai Emas Shah Alam	41886	8911	135	81	1	Lot G36 & 36A, Ground Floor, Central I-City, Plot 1, I-City, Persiaran Multimedia, Seksyen 7, 40000 Shah Alam, Selangor	+60125196288
 3K Garment	4739	9210	239	80	1	JALAN DATO MOHD SIDIN, Klang, 41300	+60193358876
 Ace Canning Corporation	38320	3573	55	80	1	Lot 33 - 37, Lengkuk Keluli 1, Kawasan Perindustrian Bukit Raja Selatan, Shah Alam, 40000	+60333622828
 Adidas	13681	58943	246	80	1	1, Persiaran Batu Nilam 1/KS 6 G-67, Bandar Bukit Tinggi 2, Klang, 41200	
@@ -4449,7 +4450,6 @@ GW Motorsports	4289	44754	150	80	1	No. 1 Ground Floor, Jalan Bayu Tinggi 7 Taman
 Gemilang Automobile Enterprise	10501	3493	61	80	1	No 100, Jalan Sungai Putus, Kapar, 42100	+60132933313
 Genting Highland	9858	60626	129	80	1	Jalan Langat, Klang	
 Gerai 149 Nasi Goreng Udang Selambak	36175	14155	108	80	1	Gerai MPK, Kapar, 41300	+60162414836
-Gong Cha	44367	33157	58	80	0	Lot GK-07, Elmina Lakeside Mall 5, Persiaran Garcinia Elmina, West, 40170 Shah Alam, Selangor, Malaysia, Malaysia	
 HDC Data Centre Sdn Bhd	44771	6594	452	80	1	M-04-3A, Block M, No 6, Persiaran Multimedia, i-City, Seksyen 7, 40000, Shah Alam, Selangor	+60355218998
 Hairlex	21271	65243	111	80	1	26, Jalan Ramin 2, Klang, 41200	+60122539899
 Hairtastic Studio	31197	7651	111	80	1	KU 1, G-1-10 , Port Tech Tower, Jalan Tiara 3, Kapar, 41150	+60162184299
@@ -4604,6 +4604,7 @@ ambang botanic 2	22727	65531	80	80	0	Jalan Impian 1J, Klang, 41200
 妈妈厨房海南鸡饭(Botanik)Mama Kitchen Hainan Chicken Rice(Botanik)	15092	59591	2	80	1	RESTORAN 138 KOPITIAM, 59, Jalan Mahogani 5, Klang, 41200	+60179962441
 祥祥茶餐室	27847	12192	11	80	1	19 Lebuh Bangau, Kapar, 41150	+10178855667
 蒸烩煮 (吧生第二分行) Herra Kokki Klang Branch	7008	49638	2	80	1	12, Lorong Batu Nilam 3c, Klang, 41200	+60323306178
+Bata	41827	8856	289	80	1	LOT G-33, GROUND FLOOR CENTRAL I CITY, SHAH ALAM, 40000	
 1219 Hair Studio	3948	45515	111	79	1	20, Jalan Bayu Tinggi 5, Klang, 41200	+60129007787
 68 Auto Spa	20667	64694	404	79	1	3-G, Jalan Ramin 1, Klang, 41200	+60129096806
 ABC Music Academy Sdn. Bhd.	18249	16471	457	79	1	55, Jln Meru, Kapar, 41050	+60192133529
@@ -5041,7 +5042,7 @@ Anita Collection	17277	19855	412	77	1	no 15,tingkat 2,plaza mpk,jalan Pos Baharu
 Anti Blackberry Nest	15496	61446	581	77	0	Jalan langat, Klang, 41200	
 Anytime Fitness Bukit Raja	29707	9057	49	77	0	Persiaran Bukit Raja, Klang, 41150	
 Anytime Fitness i-City	41016	7611	49	77	0	B-01-27 to 33A Level 1 Citywalk, Shah Alam, 40000	
-Ardence International Secondary School	58948	1082	287	77	0	2, Jalan Eco Ardence C U12/36C, Eco Ardence, Setia Alam, Shah Alam, 40170	+60126427996
+Ardence International Secondary School	58948	1082	287	0	0	2, Jalan Eco Ardence C U12/36C, Eco Ardence, Setia Alam, Shah Alam, 40170	+60126427996
 Arr Bistro	44026	14910	16	77	0	30–52 Jalan Lengkuas C 16/C, Shah Alam, 40200	
 Asiaspec Trading	30691	48591	150	77	0	12 - G, Klang, 41200	+60162381918
 Asogo @ Cronus Bicycle Centre	26282	54795	109	77	1	Lot 2757, Jalan Raja Nong, Klang, 41200	+60351621616
@@ -5206,7 +5207,7 @@ ChaTraMue	42427	10027	28	77	0	LG-K02 & 02A, Central I-City Plot 1, I-City, Shah 
 Chachago	41819	9151	58	77	0	L4, Central I-City Shah Alam, 40000	
 Champions Sports Cafe & Lounge	7225	48326	208	77	0	2–16 Lorong Batu Nilam 3D, Klang, 41200	
 Chang Ang Sdn Bhd	50943	50403	301	77	0	Lot 10437-B8, Jalan Sungai Jati, Batu 4 3/4, Off Jalan Kampung Jawa, Klang, 41000, Klang, Selangor, 41200	+60351612011
-Chao Yang Noodle House	27641	12264	2	77	0	G117, Centro Mall, Klang, 41300	+60162115589
+Chao Yang Noodle House	27641	16538	2	77	0	G117, Centro Mall, Klang, 41300	+60162115589
 Char Kuey Teow Cabin	42848	33953	162	77	0	Jalan Sg Kandis, Shah Alam, 40470	
 Charme Aesthetic HQ	13385	64729	224	77	1	15, Jalan Jasmin 3, Klang, 41200	+60189679909
 Chef Amer Academy	30020	38886	68	77	1	No 26 Jalan Raja Nong 1A, Klang	+60196094155
@@ -5362,7 +5363,7 @@ Face To Face (面对面板面专卖店)	7230	48157	11	77	0	18-0, Lorong Batu Nil
 Faculty of Computer and Mathematical Sciences	55426	2448	63	77	0	UiTM Shah Alam, Jalan Ilmu 1/1, 40450	
 Fairy Park Funeral Services	18631	21121	347	77	1	Jalan Bukit Kuda, Klang	+60333439371
 Fakulty of Business Management UiTM	58618	7659	56	77	0	Ss7 UiTM, Shah Alam, 40450	
-Family Mart	13351	57352	31	77	0	8-00-1, Lorong Batu Nilam 4A, Klang, 41200	
+Family Mart	13351	57352	31	0	0	8-00-1, Lorong Batu Nilam 4A, Klang, 41200	
 Family Rice	13357	60251	44	77	0	TB-1-2, The Lamdmark, Jalan Batu Nilam 16, Bandar Bukit Tinggi, 41200, Klang	
 Famous Amos	42148	9242	68	77	0	LG Cental i-City Mall, Shah Alam, 40000	
 Famous Klang Pisang Goreng	3180	38229	74	77	0	Persiaran Pegaga, Klang, 41200	
@@ -5435,7 +5436,7 @@ Golden Bons Frozen	17357	63923	311	77	1	No 7, Jalan Kasuarina 2/KS07, Klang, 412
 Golden Triangle I-City Sdn Bhd	43099	8564	26	77	0	Level 31, Sumurwang Tower, i-City, Selangor Golden Triangle, Shah Alam, 40000	+60355218800
 Golden Villa Apartment	43394	47377	123	77	0	Jalan Temenggung 37/KS07, Klang, 41000	
 Golok Cafe	48116	6659	28	77	0	Pusat Komersial, Shah Alam, 40000	
-Gong Cha	43275	4893	58	77	0	Lot LG-01, Bubble Tea, Central i-City, Shah Alam, 40000	
+Gong Cha	41896	9025	58	77	0	Lot LG-01, Bubble Tea, Central i-City, Shah Alam, 40000	
 Gong Tom Yam	47291	19856	16	77	0	Lot 619 Jalan Kundang, Selangor, 40200	
 Good Fortune Hot Pot	13010	56905	44	77	0	39, Lorong Batu Nilam 21C, Bandar Bukit Tinggi 2, Klang, 41200	+601116632778
 Goreng Pisang BPK	31232	59808	44	77	0	Lebuh Pending 1, Bandar Puteri, Klang	
@@ -5583,7 +5584,7 @@ KEDAI MOTORSIKAL T5 (T5 MOTORS)	36266	49697	268	77	1	39, Jln Laksamana 6, Taman 
 KFitness Gym Klang	16747	62588	49	77	0	Persiaran Kasuarina, Klang, 41200	
 KG Pandan Klang...	21611	28083	64	77	0	Klang	
 KHM Yamaha Service Center	43667	12023	268	77	0	No 4,5,6, Shah Alam, 40200	
-KK Dawood Book Store	12031	26813	194	77	0	66-G Jalan Raya Barat KS/1, Klang, 41100	+60333747660
+KK Dawood Book Store	12031	26813	194	0	0	66-G Jalan Raya Barat KS/1, Klang, 41100	+60333747660
 KK Super Mart	60763	12673	31	77	0	Seksyen 16	+60162281822
 KK Super Mart	30822	64533	31	77	0	21 Lorong Sanggul 1A, Klang, 41200	
 KK Super Mart	25293	13747	31	77	1	No. 17, Jalan Kasawari 5, Klang, 41150	
@@ -5646,7 +5647,7 @@ Kelab Gym	46586	33405	49	77	0	26, Jalan Alisa 36/33, Kampung Sungai Kandis, Shah
 Kelab Sukan	46512	33260	313	77	0	26, Jalan Alisa 36/33, Kampung Sungai Kandis, Shah Alam, 40470	
 Ken Auto Air-Conditioning Service Centre	18699	16578	150	77	1	174Q, Jalan Kepayang, Off, Jln Meru, Kapar, 41050	+60193673993
 Ken Rimba	45152	14714	300	77	0	Jalan Sungai Rasau, Shah Alam, Selangor, 41300	+60166685289
-Kenny Rogers Roasters	51063	2051	364	77	0	Lot LG-063, LG Floor, Mid Valley Megamall, Mid Valley City, 59200	+60322824657
+Kenny Rogers Roasters	51063	2051	364	0	0	Lot LG-063, LG Floor, Mid Valley Megamall, Mid Valley City, 59200	+60322824657
 Kenzo Andest Hair Saloon	47820	6620	111	77	0	Pusat Komersial Seksyen 7, Shah alam, 40000	+601133010670
 Kfc	58504	53461	152	77	0	Jalan Kebun, Shah Alam, 40460	
 Khai Wah Litho Printing	20332	49115	222	77	1	3, Jalan Seruling 57, Kawasan 3, Taman Klang Jaya, Klang, 41200, Klang, Selangor	+60333232868
@@ -5977,7 +5978,7 @@ Peti Sejuk	46700	33192	979	77	0	26 Jalan Alisa 36/33, Shah Alam, 40470
 Petron	48594	6709	122	77	0	Persiaran Kayangan, Shah Alam, 40000	
 Petronas Bandar Klang	21100	19412	122	77	0	Bandar Klang, 41300	
 Petronas Jalan Kim Chuan	563	44257	122	77	0	Jalan Kim Chuan, Klang	+60123176563
-Petronas Seksyen 15 Shah Alam	61291	15208	122	77	0	No.1, Jalan Tukul P15/P, Shah Alam, 40200	+60355241007
+Petronas Seksyen 15 Shah Alam	61291	15208	122	0	0	No.1, Jalan Tukul P15/P, Shah Alam, 40200	+60355241007
 Petronas Tesco Bukit Tinggi	11940	52216	41	77	1	Klang	
 Petzone	8169	50454	142	77	1	No. 66 Lorong Batu Nilam 4B, Klang, 41200	+60333193827
 Pharmacy Manipal Hospital	4516	48233	275	77	0	Manipal Hospital, Klang, 41200	
@@ -6170,7 +6171,7 @@ SMN Hobby Shop	35566	7416	559	77	1	No 39A, First Floor, Jalan Keluli AM7/AM, Sha
 SOX World	41455	8582	239	77	0	L1-37, Sentral I-City, Shah Alam, 40000	
 SPS Corporation Sdn. Bhd.	30207	65069	227	77	1	12 & 14, Lorong Sanggul 1e, Klang, 41200	+60351625771
 SRJK (C) Taman Rashna	35436	14888	102	77	0	Taman Rashna, Klang, 41200	
-SS Solution - Teluk Pulai	5460	32585	53	77	0	200-G, Jalan Teluk Pulai, KLANG, 41100	+60178212900
+SS Solution - Teluk Pulai	5460	32585	53	0	0	200-G, Jalan Teluk Pulai, KLANG, 41100	+60178212900
 SSWP	35146	13248	355	77	0	Level 12 Menara AIA, Klang, 41300	+60333439008
 ST Rosyam Mall	39720	38094	92	77	1	Lot 15749 & Lot 15750, Batu 3 1/2, Jalan Kebun, 41200 Klang, Selangor, 40470	+601122352222
 STG Group	4886	42674	26	77	0	No. 3, Lorong Batu Nilam 9J, Klang, 41200	+60333232188
@@ -6432,7 +6433,7 @@ Waffle Snack Hut	33837	10863	28	77	1	Persiaran Bukit Raja 2, Kapar, 41150	+60178
 Wall Mart DIY	18420	63026	301	77	0	4595-c, jalan telok mengkuang, Telok Panglima Garang, 42500	+60137336033
 Wallace | Burger & Chicken	47792	6008	32	77	0	No. 38, Jalan Plumbum V7/V, Shah Alam, 40000	
 Wallace | Burger & Chicken	35760	13201	203	77	0	69, Jalan Batai Laut 3, Klang, 41300	
-Wan Li Xiang Tea And Teapot 万里香茶艺茗壶	32335	8515	242	77	0	17-2-2,Jalan Setia Prima A, U13/A, Setia Alam, Shah Alam, 40170	+60133333291
+Wan Li Xiang Tea And Teapot 万里香茶艺茗壶	32335	8515	242	0	0	17-2-2,Jalan Setia Prima A, U13/A, Setia Alam, Shah Alam, 40170	+60133333291
 Warisan Asli	9187	47184	16	77	1	2 Jalan Bayu Tinggi 2A, Klang, 41200	+60132929444
 Warong Pokok Ceri	39532	34953	16	77	0	Jalan Sutera Taman Maznah, Klang, 41000	
 Warung Dekat Shell	9028	2059	16	77	0	Jalan Batu Belah, Klang, 41050	
@@ -6595,6 +6596,7 @@ xra printing	63095	314	225	77	0	Lot 4-2B, Aras 4, Shah Alam	+60355191696
 黑石头蛋糕咖啡屋 Black Stone Bakery Cafe	14654	59236	68	77	0	45-1, Bandar Botanic, 41200	+60166537393
 鼎味鸡煲 Botanic	19091	65413	11	77	0	21 Jalan Kasuarina 8, Klang, 41200	
 龙 Long Kei Chee cheong fun & yong tau fu	25406	13010	44	77	0	Taman Eng Ann, Klang	+60122066690
+YONNY 鱼你 Central I-City Mall	41971	8800	11	77	0	LG-58 Central I-City, Shah Alam, 40000	
 Abdary Maju Niaga	52610	18621	522	76	1	645, Jalan Mat Raji, Shah Alam, 40200	+60136291145
 Adam Motor Performance	47234	6957	268	76	1	YG 19, Jalan Plumbum Y7/Y, Pusat komersil Seksyen 7, Shah Alam, 40000	+60172725120
 Affin Hwang Investment Bank	6246	47778	373	76	0	No. 79, 1 & 79, Jln Batu Nilam 5, Klang, 41200	+60333221999
@@ -6785,7 +6787,7 @@ Chen Xin Fresh Market	6349	60698	13	75	0	28, Lorong Batu Nilam 27A, Klang, 41200
 Coffee 1+1	10495	64876	10	75	1	No.38-1, Jalan Kasuarina 11, Bandar Botanik, 41200 Klang, Selangor	+60102289335
 Cool Project Car Aircond	6775	3937	143	75	1	7 jalan harmoni 1b kristal klang commercial centre, Kapar, 41050	+60103899172
 DFFS Halal Frozen Mart Klang	15894	45405	311	75	1	17, Jalan Sri Sarawak 21, Klang, 41200	+601163833099
-Dermalogica Pod Bukit Tinggi	8214	48628	224	75	1	Aeon Bukit Tinggi Shopping Centre, Lot G41 Ground Floor, No 1 Persiaran Batu Nilam 1/KS6, Bandar Bukit Tinggi 2, Selangor, Klang, 41200	+60333262665
+Dermalogica Pod Bukit Tinggi	13983	60019	224	75	1	Aeon Bukit Tinggi Shopping Centre, Lot G41 Ground Floor, No 1 Persiaran Batu Nilam 1/KS6, Bandar Bukit Tinggi 2, Selangor, Klang, 41200	+60333262665
 Dn Advisory (M) Sdn Bhd	30640	8852	507	75	1	NO.32A, 3RD FLOOR, Jalan Tiara 2a/Ku1, Kapar, 41150	+60333582957
 Elshaddai Centre Bhd	7662	44734	98	75	1	86B, Jalan Batu Unjur 1, Taman Bayu Perdana, Klang, 41200	+60333257363
 Enerpro Auto Workshop	46102	46411	150	75	1	PT 11057, Jalan Kebun, Shah Alam, 40470	+60351623551
@@ -6937,6 +6939,7 @@ Zera	16708	62922	310	75	1	Block B: 2F-119, Klang, 41200	+60103668640
 金廷轩 Golden Pavilion	16708	20971	11	75	1	11 Jalan Batu Tiga Lama, Kapar, 41300	+60125032133
 阿娇海鲜肉骨茶(泳乐海鲜饭店)	19336	9498	95	75	0	24 Jalan Prai 2, Kapar, 41050	
 雲氏中醫 (云氏中医)	14921	50555	188	75	1	38 Jalan Selampit 29, Klang, 41200	+60123370529
+GM International Exhibition Malaysia-1341037-H	18084	62401	360	75	0	GM Klang Wholesale City, Jalan Kasuarina 1, Bandar Botanic Capital, 41200	+60168623628
 A Plus Auto Car	13983	11456	61	74	1	Lot 286 Batu 1 3/4 Jalan Kapar, 41400	+60193113311
 About Hair Design Studio	12970	56989	111	74	0	37, Lrg Batu Nilam 21C, Klang, 41200	
 Aeon Wellness	13658	59086	181	74	1	Lot G78-W, Ground Floor, AEON Bukit Tinggi Mall, 1, Persiaran Batu Nilam 1/KS 6, Klang, 41200	+601158594911
@@ -7103,7 +7106,7 @@ ABI Banner and Sticker	42871	40719	222	73	0	LOT 9892 BATU 3, 1/2, Jalan Kampung 
 AIMS Therapy Learning Centre	46825	4573	287	73	1	21, Jalan Plumbum Q7/Q, Shah Alam, 40000	+60103123744
 Afs International Logistics Sdn Bhd	3652	56626	244	73	1	17 Jalan Batu Nilam 34, Klang, 41200	+60333238080
 Ah Yan Hong Ba Bak Kut Teh	9175	62554	2	73	1	NO.9-G,JALAN RAMIN 2/KS7,BANDAR BOTANIC, 41200KLANG,SELANGOR.	+60182373849
-Apc Alam Avenue	42012	15605	106	73	0	Alam Avenue 2, Shah Alam, 40200	
+Apc Alam Avenue	42012	15605	106	0	0	Alam Avenue 2, Shah Alam, 40200	
 Armada Group of Companies	8214	48107	461	73	1	Lorong Batu Nilam 3f, Klang, 41200	+60333268888
 Audiolab Sound Hearing Solution Shah Alam Sdn Bhd	47786	7545	188	73	1	1 Jalan Plumbum N7/N, Shah Alam, 40000	+60355112003
 Awwaly Quranic Centre	57526	21424	287	73	1	11A, 2, Jalan Malung 17/19, Shah Alam, 40000	+60172078619
@@ -7203,7 +7206,7 @@ On Hair Studio	13141	57391	111	73	1	51-1, 21b, Jalan Batu Nilam, Klang, 41200	+6
 One Stop Machinery Services Sdn Bhd	46563	46658	71	73	1	7701 Jalan Teluk Batu 1, Shah Alam, 40470	+60351616146
 One Touch Solution	61314	2723	380	73	1	No. 3A, Jalan Bunga Melur 2/18, Shah Alam, 40000	+60163321416
 Oppo Brand Store	5666	49011	53	73	1	LOT:B4 ,GIANT HYPERMARKET KLANG, PERSIARAN BATU NILAM, BANDAR BUKIT TINGGI, 41200	+601133786776
-Optimum Nutrition	3925	44684	395	73	1	GNC, Lot G01, AEON Bukit Tinggi, Klang, No.1,Persiaran Batu Nilam 1/KS 6,Bandar Bukit Tinggi 2, Klang,41200, Selangor Darul Ehsan	+601800888462
+Optimum Nutrition	14163	60548	395	73	1	GNC, Lot G01, AEON Bukit Tinggi, Klang, No.1,Persiaran Batu Nilam 1/KS 6,Bandar Bukit Tinggi 2, Klang,41200, Selangor Darul Ehsan	+601800888462
 P.S Workshop Services	54106	13057	150	73	1	20, 28, Jalan Jemuju Empat 16/13d, Shah Alam, 40200	+60355483002
 PPKI SMK Sultan Abdul Samad, Klang	24826	21819	261	73	0	Klang	
 Panasonic Production Engineering Office	56018	14963	250	73	1	2 Jalan Jemuju Empat 16/13D, Shah Alam, 40200	
@@ -7929,7 +7932,6 @@ Winland	12948	43118	287	69	0	23, Jalan Tun Abdul Razak, Klang, 41200	+6014665533
 Xin Dai Centre Kitchen	14330	29521	30	0	0	12 Jalan Astana 1E, Kapar, 41050	+60105241319
 Yinpolin Agriculture Sdn Bhd	35595	13308	627	69	0	48, Jalan Batai Laut 3, Kawasan 16, Taman, Kapar, 41300	+60333418055
 Yip Weng Bak Kut Teh	34446	48630	11	69	0	Lorong Bendahara 20b, Taman Sentosa Utama, Klang, 41000	+60123855415
-八方美食坊	31602	62042	11	69	0	No 19-G,Jalan Flora 1/3,Blossom Square,Bandar Rimbayu, Telok Panglima Garang, 42500	+60199222996
 回味小吃舖	14921	18191	11	69	0	96 Jalan Goh Hock Huat, Kapar, 41400	+60173332523
 大伯公坛	8021	5128	145	69	0	14, Jalan Labis 105, Kapar, 41400	+60193226728
 巴生滨海南安会馆 Persatuan Nam Ann Daerah Klang Dan Pantai Selangor	23017	63398	45	69	0	2 Jalan Impian 2A, Klang, 41200	+601131280083
@@ -8484,7 +8486,7 @@ Arrow Vision Sdn. Bhd	15866	19403	135	64	0	No 11, Jalan Raja Hassan, Kapar, 4140
 Asia Renal Care Kl Sdn Bhd	11178	35785	188	64	0	No. 5, Jalan Rengas, Taman Selatan, Klang, 41200	+60333738122
 BONG Barbershop Shah Alam	61616	2998	110	64	0	Medan Selera Prima, 4, Jalan Bunga Tanjung 2/16, Shah Alam, 40000	+60132588660
 Beekay Girls School	24097	22491	50	64	0	Jalan Perak, Klang, 41300	+60333424810
-Bello Fashion House GM Klang	47667	2653	323	64	0	L1-15,central i-city mall,shah alam, 40000	+60163864553
+Bello Fashion House GM Klang	41727	8939	323	64	0	L1-15,central i-city mall,shah alam, 40000	+60163864553
 Bello Fashion House GM Klang	16332	20344	323	0	0	L1-15,central i-city mall,shah alam, 40000	+60163864553
 Best Friend Dim Sum Restaurant	6263	50105	329	64	0	1-0, Jalan Batu Nilam 4, Bandar Bukit Tinggi, Klang, 41200	+60123744406
 Bestco Diesel Injection Pump	14768	12430	150	64	0	91 Jalan Alor Star, Off, Jalan Kapar, 41400	+60333414144
@@ -8732,7 +8734,6 @@ Unit Kawalan Vektor PKD Klang	15018	63278	307	0	0	Unit Kawalan Penyakit Bawaan V
 Urus Maju Ehsan - M Sdn Bhd	47747	5678	243	63	0	30 Jalan Plumbum N7/N, Shah Alam, 40000	+60182278114
 V Badminton Academy	27591	10030	50	63	0	Unnamed Road, Kapar, 41150	+60166107035
 Veens Flowers and Events	10791	29588	73	63	0	48, Persiaran Raja Muda Musa, Klang, 41100	+60338857276
-Wanjia Tea House万家茶莊	15985	25426	242	63	0	F1.12   first floor  south city plaza, Seri Kembangan, 43300	+601112833309
 Warung Lakibini	9653	36368	74	63	0	117 Lebuh Bagor, Klang, 41200	+601123163644
 Xun Tat Hardware & Timber	1148	57530	71	63	0	Jalan Perusahaan 22, Klang, 42000	+60331631183
 Yayasan Bimbingan Insan Murni	16230	18217	50	63	0	Arked MARA Jalan Melayu 41400 Klang Selangor	+601159012289
@@ -8740,7 +8741,7 @@ Yuhan Express 宇瀚快递	14716	63883	244	63	0	8 Jalan Jasmin 8, Klang, 41200	+
 ZN Auto Enterprise	48195	58976	61	63	0	No.5, Jalan Kebun Nenas, Klang, 42200	+60192424313
 Zuura Kay Spa	19233	39530	621	63	0	No 19, 17, Jalan Sri Damak 53, Klang, 41200	+60192771326
 利源茶餐室	19307	19673	2	63	0	7 Lintang Batu Tiga, Kapar, 41300	+60333420181
-小巷子•撸串•烧烤•酒馆•Klang	9722	47845	6	63	0	no25-2,jalan bayu laut 1/KS09,kota bayuemas,pandamaran, Klang, 41200	+601137636678
+小巷子•撸串•烧烤•酒馆•Klang	9722	47845	6	0	0	no25-2,jalan bayu laut 1/KS09,kota bayuemas,pandamaran, Klang, 41200	+601137636678
 巴生木吒公育儿园	21652	19022	98	63	0	Pt 2020 & 2021, Jalan Pasi Off Batu Tiga Lima, Klang, 41300	+601163008819
 康代中医保健治疗中心	21271	7127	6	63	0	4a Jalan Pekan Baru 36, Kapar, 41050	+60122971398
 杨妈砂锅 Malaysia	17669	123	2	63	0	149 Jalan Cokmar 1, Kapar, 41050	+60173405390
@@ -8835,7 +8836,6 @@ Nafihas Enterprise	23819	31446	575	62	0	LOT 4485 JALAN KG SRI PANDAN SHAHBANDARA
 Nan Feng Bak Kut Teh	17078	16906	2	62	0	49, Jalan Raja Bot, Kapar, 41400	+60162785525
 Nanostix service centre	47046	5093	6	62	0	1 Jalan Plumbum R7/R, Shah Alam, 40000	+60355232877
 Nasi Lemak Sempoi	61274	2772	44	62	0	1A, Jalan Bunga Melur 2/18, Shah Alam, 40000	+60173333978
-New York Skin Solution	10985	50176	243	62	0	G86, Ground Floor, Mahkota Parade,1 Jalan Merdeka,Jalan Merdeka, Klang, 75000	+6062816566
 Nirvana Ai Care 富贵爱关怀	12134	30912	483	62	0	PJ8 Office Tower - Block B, 23 Jalan Barat, Petaling Jaya	+60109677293
 Nissan and Renault Service Centre	40505	12266	150	62	0	Lot PT 17246 (Lot Asal 7834), Jalan Batu 3, Off Jalan Sungai Rasah,, Selangor Darul Ehsan, Kapar, 41300	+60333447021
 Pak Mat Western Shah Alam Frozen	44350	3838	135	62	0	seksyen 9, Shah Alam, 40000	+60149513231
@@ -8953,7 +8953,6 @@ Edu Smart DayCare Centre Klang	19962	28315	287	61	0	99 Jalan Kota Raja, Klang, 4
 Effatihah Beauty	47126	7164	96	61	0	NO 13 BLOK F, JALAN PLUMBUM Y7/Y PUSAT KOMERSIAL, Shah Alam, 40000	+60105127007
 English Bakery and Coffee House	23147	47396	68	61	0	Lot 2574, Jalan Seruling 59, Klang, 41200	+60122392911
 ExceLearn Education Sdn Bhd	19228	63159	287	61	0	20, Jalan Kasuarina 6, Klang, 41200	+60166654412
-F-One Freight Forwarding	6581	48828	461	61	0	West Wing, 07-09, 7th Floor, Berjaya Times Square Jalan Imbi, Klang, 55100	+60321428979
 Fafa Mie The Baker	19069	39521	68	61	0	15, Jalan Sri Damak 17, Klang, 41200	+601111424238
 Firdaus & Associates Property Professionals	13118	24859	243	61	0	B-1-3A, First Floor, Jalan Kota, Klang, 41000	+60333746650
 Fixpro Maju Auto	19660	12179	150	61	0	Lot 542, Jalan Murai, Off, Jln Meru, Kapar, 41050	+601133332038
@@ -9202,7 +9201,6 @@ Sri Kalasti Travel & Tour	14557	19291	59	60	0	3-3A, LEVEL 3, KLANG CITY SQUARE, 
 Stitch World Enterprise	27641	8007	239	60	0	12a, Jalan Tiara 4, Kapar, 41150	+60193345323
 Stor TNB Klang	16844	16440	243	60	0	Kapar	
 Sudu Kuning	48366	59411	150	60	0	20 Jalan Kebun Nenas 1D/Ks7, Klang, 41200	+60178559518
-Suit Man	20092	8576	323	60	0	B-G-10, Ground Floor, Sunsuria Forum @ 7th Avenue, Shah Alam, 40170	+60163741113
 Surau Al Hidayah KIPS Kampung Jawa	28251	37314	36	60	0	20, Jln Raja Kota, Klang, 41200	
 Surau Kampung Pandan Lorong Azmi	22573	28778	36	60	0	Klang, 41000	
 Surau Raudhatul Hijrah	59403	56708	98	0	0	5 Jalan 1C/Ku4, Kapar, 42100	
@@ -9545,7 +9543,6 @@ BEST PAY Resources	60103	12241	279	57	0	9a, Jalan Niaga 16/3a, Shah Alam, 40000	
 Bazaar Raya Jalan Taiping	16327	19240	239	57	0	Jalan Taiping, Kapar, 41400	+60193436820
 Bestcell Network M Sdn Bhd	15229	23913	156	57	0	jalan kg jawa, Klang, 41200	+60126159344
 Bilik Mesyuarat JPS Klang	14642	26507	133	57	0	Jalan Taliair, Klang, 41000	+60333755555
-Butik Pengantin & Andaman Faza Halim	64392	64645	127	57	0	Level UG, Utropolis Marketplace, Jalan Kontraktor U1/U14, Seksyen U1, Shah Alam, 40150	+60186667141
 CDA Kitchen	12857	44494	55	57	0	Jalan Sri Sarawak 15, Klang, 41200	+60126528919
 Cerapac Sdn.Bhd.	32671	49084	262	57	0	11 Lorong Dato Yusof Shahbuddin 44C, Klang, 41200	+60128408041
 Chay Sian Wedding Gown Studio	18255	4336	412	0	0	No.207,Batu1 1/2Jalan Meu,41050 Klang,Selangor, Kapar	+60333415598
@@ -9708,7 +9705,7 @@ Zone X Tyre Servicing By Snfd Workshop	8971	1901	150	57	0	1 Jalan Istimewa, Kapa
 1 Maju Indah Enterprise	6234	38318	360	56	0	1, Lorong Pelasari, Klang, 41200	+60173382218
 96 Auto Accessories	30003	46941	105	56	0	23 Jalan Bendahara 2, Klang, 41200	+601188881296
 AMD INDAH Service	55489	22502	799	56	0	14 Jalan Bawal Empat 17/3D, Shah Alam, 40200	+601113398085
-ARG Print	49151	12925	222	56	0	D-3-G, Jalan Serai Wangi H 16/H, Shah Alam, 40200	+60193667418
+ARG Print	49151	12925	222	0	0	D-3-G, Jalan Serai Wangi H 16/H, Shah Alam, 40200	+60193667418
 Accounting Taxation Audit	60882	5020	349	0	0	Lot 7, Ground Floor,  Kompleks KPPMS,  Seksyen 3, Shah Alam, 40000	+60355138000
 Aduh Crazy Chicken Cheese !	58606	59335	152	56	0	Jalan Bukit Naga, Shah Alam, 40460	+60109264693
 Ah Lian Market	14261	49898	62	56	0	Lot 464 Jalan Jering Pasar Pagi Pandamaran, Klang, 42000	+60192263856
@@ -9948,7 +9945,7 @@ Gerai Kak Sal	27522	25012	10	55	0	6, Gerai MPK, Taman, Klang, 41300	+60192784515
 Get•Fit	7014	48838	49	55	0	1 Lorong Batu Nilam 3B, Klang, 41200	+60163674888
 HMS FOOD Corner	1069	29439	2	55	0	70, JALAN HILIR TAMAN GEMBIRA KLANG, 41100	+601111733284
 HOME Woodslab Furniture	37734	49667	86	55	0	60 Jalan Bendahara 38, Klang, 41200	+60167745785
-Hanson Global Freight	27568	16616	244	55	0	SUITE 16-05, Level 16, Centro Mall, No.8, Jalan Batu Tiga Lama, Kapar, 41300	+60333595549
+Hanson Global Freight	27568	16616	244	55	1	SUITE 16-05, Level 16, Centro Mall, No.8, Jalan Batu Tiga Lama, Kapar, 41300	+60333595549
 Hentian Bas 4	51524	6978	388	0	0	UiTM, Shah Alam	
 Homestay Seksyen 19 Shah Alam	58009	15386	70	55	0	No 49, Jalan 19/16, Seksyen 19, Shah Alam, 40300	+60176066884
 Honor Central I-City - HES	42985	7560	144	55	0	1 Jalan Plumbum 7/102, Shah Alam, 40000	

@@ -368,7 +368,7 @@ Ibai Lighting Centre	54363	51041	358	96	1	1114, Jln Tok Adis, Kuala Ibai, 20400	
 Ibu Pejabat Polis Kontinjen IPK Terengganu	33643	19945	48	96	0	20918, Jalan Sultan Omar, Kuala Terengganu, 20300	+6096354722
 Ip Jaya Auto Workshop	9495	31927	150	96	1	Lot 772, Jalan Losong Haji Mat Shafie, 21000	+60139730188
 Jabatan Pengangkutan Jalan	27733	29436	48	96	1	Jalan Bukit Kecil, Cabang Tiga, 21100	+6096221429
-Kedai Jam Yong Seng	28762	17331	92	96	1	Coolblog Ktcc Mall, 42 Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+60199560352
+Kedai Jam Yong Seng	40294	15030	92	96	1	Coolblog Ktcc Mall, 42 Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+60199560352
 Kedai Makan Abg Botak	39037	15073	2	96	1	132-D, Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+60169511010
 Kedai Makan Seri Binjai	27676	16894	16	96	1	8a, Jalan Sultan Ismail, Kuala Terengganu, 20200	+60169980465
 Kedai Ubat Poh Ann	29024	13932	181	96	1	41, Jalan Kampung Cina, Kuala Terengganu, 20100	+6096241448
@@ -1525,7 +1525,7 @@ Warung Suria	39612	19226	2	84	0	Jalan Persinggahan, Kuala Terengganu, 20400
 Yong Tau Fu - Collectors Cafe	38041	13476	28	84	1	Jalan sultan zainal abidin, Kuala Terengganu, 20000	+60139833123
 槟城小食(登嘉楼唐人街)	27448	16122	2	84	0	225 Jalan Kampung Cina, Kuala Terengganu, 20100	
 A&E Berkat Enterprise	36875	38112	222	83	1	Ae Berkat Enterprise, 894B Jalan Panji Alam, Bukit Besar, 21100	+601135442014
-A-LOOK eyewear	31186	12043	258	83	0	Lot G03A , Ground Floor, KTCC MALL, MUARA SELATAN 20000. KUALA TERENGGANU	+60169605032
+A-LOOK eyewear	40235	14975	258	83	0	Lot G03A , Ground Floor, KTCC MALL, MUARA SELATAN 20000. KUALA TERENGGANU	+60169605032
 Akademi Al-Quran Al-Muttaqin	3976	2743	287	83	1	NO 37774 TINGKAT 1, BLOK C, Jalan Gong Pak Damat, Kuala Nerus, 21300	+60139147274
 Amy'S Computer	15126	26788	259	83	1	AMYS COMPUTER, 442, Jalan Bukit Losong, 21000	+60145302279
 Asrul Din Store	23876	26319	559	83	1	Lot 155 jalan hipiran, Cabang Tiga	+601110036290
@@ -1728,7 +1728,7 @@ pusat dialisis PPBPNT,	14177	30356	188	81	1	Losong	+6096252308
 vivoMobileInt	28979	13968	135	81	1	No,43, Tingkat Bawah, Jalan Kampung Dalam, Terengganu, Kuala Terengganu, 20000	+6096285880
 AS Tech Legacy	55495	57748	259	80	1	320 B, Jalan Permin Jaya, Cenering, 21080	+60126060320
 AUTOHAUS PRIMA SDN BHD	51728	60997	61	80	1	Kuala Terengganu, 21080	
-Adidas	33615	17165	246	80	1	Lot GF-01A, Persiaran Mayang, Mayang Mall, Lot GF, 20000	
+Adidas	33615	17165	246	0	0	Lot GF-01A, Persiaran Mayang, Mayang Mall, Lot GF, 20000	
 Adidas	36300	12174	246	80	1	333, Jalan Haji Mat Taukey GF 01A, Kampung Surau Pasir, Kuala Terengganu, 20000	
 Al Khair Street Food	6012	59065	32	80	1	Tok Jamal	+601131373521
 Aminsyah Homestay	20622	7431	70	80	1	10578, Jalan Kampung Batin, Kuala Nerus, 21200	+60139090235
@@ -1805,7 +1805,7 @@ SUPER JIMAT KTCC	40459	15773	13	80	0	G 888 & 1 888, KTCC MALL, MUARA SELATAN, 20
 Sekolah Kebangsaan Ladang	28472	45970	50	0	0	Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+6096221716
 Seroy Garage	38275	37311	144	80	1	Bukit Besar, 21100	+60142943110
 Skechers KTCC	35407	12912	289	80	1	Jalan Sultan Zainal Abidin, Kuala Terengganu, 20200	
-Sports Direct	30196	4479	246	80	1	L1-32 to L1-37, 1st Floor, No: 1, Mayang Mall, Persiaran Mayang, Kuala Terangganu, 20000	
+Sports Direct	36237	12292	246	80	1	L1-32 to L1-37, 1st Floor, No: 1, Mayang Mall, Persiaran Mayang, Kuala Terangganu, 20000	
 Stesen Limau Terengganu	6997	59214	41	80	1	Kuala Terengganu, 20050	
 Surau Al-Muttaqin	52860	51231	36	80	0	Kuala Ibai, 20400	
 Surau Baru	13909	47181	36	80	1	Kg Gong Pauh, Tok Jamal	
@@ -2145,7 +2145,7 @@ Masjid Lama Kg Sungai Rengas	5012	46902	36	77	0	Kg Sungai Rengas, Kuala Terengga
 Masjid Pulau Ketam	17829	18639	36	77	0	Kg Pulau Ketam, Kuala Terengganu, 21300	
 Maxis Dealer Tanjung	38735	14964	53	77	0	201-A, Kuala Terengganu, 20000	+6096239339
 McDonald's & McCafé	26834	30943	32	77	0	Jalan Hiliran, Chabang Tiga, 21100	
-Me'nate Kuala Terengganu	32648	12440	76	77	0	Levis Mayang Mall, 36 Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+60196999321
+Me'nate Kuala Terengganu	32648	12440	76	0	0	Levis Mayang Mall, 36 Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+60196999321
 Medan Selera Batu Burok	44043	24955	117	77	0	Jalan Pantai Batu Burok, Kuala Terengganu, 20400	
 Menara Jam Pasar Payang	29633	12193	324	77	0	Jalan Sultan Zainal Abidin, Kuala Terengganu, 20100	
 Me’nate Kuala Terengganu	37262	12660	2	77	0	Mayang Mall, Kuala Terengganu, 20100	
@@ -2156,7 +2156,7 @@ Mixue	49038	53866	58	77	0	1482–1503 Jalan Tok Adis, Kuala Terengganu, 20400
 Mizi Sports Kuala Terengganu	35208	16790	246	77	0	Jalan Tengku Ampuan Mariam, Kuala Terengganu, 20000	+6096220012
 Mohd Nor Hj Ibrahim, PPA 13, Pasar Payang	34446	15076	25	77	0	PPA 13, Pasar Payang, Kuala Terengganu, 20000	+6096233166
 Momoyo	39304	16369	58	77	0	Jalan Sultan Zainal Abidin, Kuala Terengganu, 20300	
-Mr. Dakgalbi	33552	11256	139	77	0	KTCC Mall, Bandar Kuala Terengganu, 20000	
+Mr. Dakgalbi	40304	15144	139	77	0	KTCC Mall, Bandar Kuala Terengganu, 20000	
 Muara Tomyam	36220	16829	44	77	0	Jalan Sultan Sulaiman, Kuala Terengganu, 20400	
 Muthiah Enterprise	36466	43701	350	77	0	Lot 7149 A Jalan Pasir Panjang, Kuala Terengganu, 21100	
 My Kids Picture Book House	38206	18028	586	77	0	221-D,1st Floor, Kuala Terengganu, 20000	+60179876345
@@ -2943,7 +2943,7 @@ Tembaga Terengganu	29934	13643	522	68	0	PP 49, Tingkat Atas, Pasar Payang, Jalan
 Teratak Bonda Restoran - Branch # Paradise Deluxe rest	34673	31797	2	68	0	559 Jalan Pasir Panjang, Bukit Besar, 21100	+6096311118
 Tetuan Syuhada Zulkifli & Co	21390	3545	342	0	0	2138 E, Kampung Wakaf Beruas, Cabang Tiga, 20050	+60102369918
 Tetuan Syuhada Zulkifli & Co	19461	37719	342	68	0	2138 E, Kampung Wakaf Beruas, Cabang Tiga, 20050	+60102369918
-The ASC- Timberland	29030	17136	475	68	0	Lot G30 &G31, Ground Floor, KTCC Mall, Muara Selatan, Kuala Terengganu, 20000	+6096601137
+The ASC- Timberland	40379	14918	475	68	0	Lot G30 &G31, Ground Floor, KTCC Mall, Muara Selatan, Kuala Terengganu, 20000	+6096601137
 Thong Tuck Auto Part	26624	22873	87	68	0	1I, Jalan Hiliran, Kuala Terengganu, 20300	+6096221870
 Willjess Skin Solution	29536	18911	619	68	0	16-B, Jalan Air Jernih, Kuala Terengganu, 20300	+6096224414
 Z.B.A. Jaya Sdn. Bhd.	7572	57871	449	68	0	Lot 484, Tok Jamal, 20050	+6096309137
@@ -3200,6 +3200,7 @@ Waldan Homestay Pantai	39725	18821	70	63	0	Jalan Pantai, Kuala Terengganu, 20000
 Xiaomi Exclusive Service Center Terengganu	32244	13862	53	63	0	25, Jalan Tok Lam, Kuala Terengganu, 20100	+60125931299
 Yoong Lee Car-Tech	49078	61782	150	63	0	2138K, Kuala Ibai, 21080	+6096171407
 warung sebeloh kubur	38394	17857	28	63	0	JLN SUL ZAINAL ABIDIN ladang, Kuala Terengganu, 20200	+601111065393
+SK Magic Kuala Terengganu	40135	15058	12	63	0	KTCC MALL, Lot PT4191 Muara Selatan, Kuala Terengganu, 20000	+60132646077
 7 Flavours Cafe	38439	17565	2	62	0	221-D Ground Floor, Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+60179579910
 Aiman Alkaff Tailor	39691	17849	6	62	0	PERKEDAIAN LADANG TOK PELAM PT 4072-K5, Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+601113002325
 Aroma Warisan Cafe	27067	15402	44	62	0	N0 181,jalan bandar pulau warisan 20100 kuala terengganu	+6096226228
@@ -3225,7 +3226,7 @@ Kedai Makan Tepi Jalan	50744	62712	16	62	0	Kedai Makan Tepi Jalan, Chendering, C
 Kedai Makan Tepi Jalan	59647	60381	2	62	0	1569, Kampung Masjid Raja, Chendering, Cenering, 21080	+601112161620
 Keropok Lekor N&N Sepakat	14108	47141	2	62	0	Jln Kuala Berang, Tok Jamal, 21070	+60145063540
 LG Subscribe Kuala Terengganu	29928	18984	12	62	0	Lot PT4191 Muara Selatan, 20000 Kuala Terengganu, Terengganu	+601155537782
-Mami Su Kitchen	8897	33998	147	62	0	Coolblog Ktcc Mall, 42 Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+60199130886
+Mami Su Kitchen	40446	15128	147	62	0	Coolblog Ktcc Mall, 42 Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+60199130886
 Masjid Kampung Kubang Durian	17613	64678	36	62	0	Kampung Kubang Durian, Gelugur Kedai, 20050	
 Mazebike Bicycle Shop	46421	34097	91	62	0	Jalan Batu Buruk, 20400	+60184022997
 Ms Citajaya Sdn Bhd	51074	64605	227	62	0	No A37, Kawasan Perindustrian Cendering, Cenering, 21080	
@@ -3859,7 +3860,7 @@ Shaari Engineering	38656	41758	383	53	0	1829D Jalan Panji Alam, Batu Buruk, 2110
 Surau Pantai Pandak	64727	62784	145	0	0	Cenering, 21080	
 Surprise Kuala Terengganu by Rose Bridal House	36249	13062	412	53	0	149 Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+60139192654
 Sympearl ICT	31829	13076	156	53	0	18 Jalan Masjid Abidin, Kuala Terengganu, 20100	+60189130168
-Taibah Homestay	32682	12440	70	53	0	Blok A-12-01, Pangsapuri Ladang Tanjung, Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+60173510225
+Taibah Homestay	38820	14210	70	53	0	Blok A-12-01, Pangsapuri Ladang Tanjung, Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+60173510225
 Terengganu IKEA 2 U	33621	13616	430	53	0	105 Jalan Petani, Kuala Terengganu, 20000	+60129469889
 The TEDDY BEAR Stories	34047	12634	73	53	0	71A Jalan Sultan Zainal Abidin, Kuala Terengganu, 20000	+60109119191
 Tok Ayah Homestay	51615	63937	1	53	0	PT 1964K TAMAN PERMINT JAYA 4, Cenering, 21080	+60199183032

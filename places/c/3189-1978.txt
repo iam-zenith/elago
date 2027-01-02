@@ -1319,7 +1319,7 @@ Continental Tire Zone Sdn. Bhd.	51353	27661	104	85	1	Kompleks Perniagaan Anggeri
 Dataran Masjid Zahir	61781	15474	365	85	0	Alor Setar, 05000	
 Day & Day Bakery	58430	22533	68	85	1	Jalan Pegawai, Alor Setar, 05050	+60125464699
 Dito's Barber	55381	19891	110	85	1	1852-L, Jalan Kota Tanah, Alor Setar, 05050	+60175985011
-F.O.S	62031	11501	310	85	0	Lot G37, Ground Floor, AEON Mall Taiping,Jalan Kamunting, Alor Setar, 34600	+6058048041
+F.O.S	62031	11501	310	0	0	Lot G37, Ground Floor, AEON Mall Taiping,Jalan Kamunting, Alor Setar, 34600	+6058048041
 Floor Depot Alor Setar	60558	51685	360	85	1	1, Taman Gunung Hijau, Batu 3, Jalan Tandop, Alor Setar, 05400	+6047723615
 Generali Insurance Malaysia - Alor Setar (Kawasan Perusahaan Mergong 2) Branch	57952	3932	6	85	0	2nd Floor, Unit 5a, No. 55, Bangunan Emum 55, Jalan Gangsa, Alor Setar, 05150	+6047366088
 GuGu Bird BBQ 66 Empire	54584	12820	226	85	1	66 Jalan Biru 3, Alor Setar, 05150	+60164632626
@@ -1880,7 +1880,7 @@ no 90 taman gunung hijau, tandop	59688	52369	6	78	0	90, Jalan Gunung Hijau 1, Al
 156 HADES	61821	8003	589	77	0	156 Kompleks Alor Setar, Alor Star, 05100	
 25 Studio (Twenty Five Focus Enterprise)	61644	8008	366	77	0	150-B Tingkat Dua, Kompleks Alor Setar, Alor Star, 05100	+60124252507
 3M Car Wash	63607	11683	404	77	0	Jalan Teluk Wanjah, Alor Star	+60174342706
-7+image Photography Studio	61064	11769	366	77	0	12B, 111 Kompleks Perniagaan Ampang, Alor Star, 05050	+60162035431
+7+image Photography Studio	50744	21490	366	77	0	12B, 111 Kompleks Perniagaan Ampang, Alor Star, 05050	+60162035431
 7-Eleven	60216	32662	31	77	1	No.14 (GF) SIMPANG KUALA OFF LEBUHRAYA SULTAN ABDUL HALIM, Alor Star, 05400	
 7-Eleven	61707	31085	31	77	0	114 Jalan Psk Empat, Alor Star, 05400	
 7-Eleven	58327	24807	31	77	0	Persiaran Sultan Abdul Hamid, Alor Star, 05050	
@@ -1978,7 +1978,7 @@ Eng Teng Motor	48327	25262	150	77	0	Jalan Kilang Tebu, Alor Star, 05050
 FA Garage	31670	34718	150	77	0	Jalan Kuala Kedah, Alor Star, 05100	
 FNS Budget Motel	51933	233	83	77	1	No. 235 Tingkat 1 & 2, Jalan Shahab 2, Alor Star, 05350	+60174000463
 FORD 4S ALOR SETAR	58197	3466	150	77	0	NO 221 JALAN GANGSA, Alor Star, 05150	
-Factory Outlet Store (F.O.S)	54584	44663	239	77	0	Lot G.22, Ground Floor, Alor Star Mall, Kawasan Perusahaan Tandop Baru, 05400	
+Factory Outlet Store (F.O.S)	58163	44469	239	77	0	Lot G.22, Ground Floor, Alor Star Mall, Kawasan Perusahaan Tandop Baru, 05400	
 Farmasi Amara	63943	17837	181	77	1	65a Jalan Langgar, Alor Setar, 05460	+60164430030
 Farmasi Mutiara(Kedah)Sdn Bhd	65325	12688	181	77	0	923, Jalan Sultan Badlishah, Alor Setar, 05000	+6047312124
 Foot Locker	61787	11863	289	77	0	Lot G-016/15/16, Aman Central, Alor Setar, 05150	
@@ -3013,6 +3013,7 @@ Xu Jia Tang Sui 徐家糖水	60939	12920	229	66	0	7a MY as Jalan Putra, 415, Jal
 康城参茸保健药行	61519	31358	181	66	0	111 Jalan PSK Dua, Alor Setar, 05400	+60182722608
 旺伯茶餐室	49015	31043	6	66	0	240,TKT.BWH,TMN ANGGERIK, Alor Setar, 05400	+60134044722
 猪肉街咖喱面	59966	17640	74	66	0	127 jalan dato Dr, Jalan Cheah Toon Lok, Alor Setar, 05100	+60143897617
+Coway Alor Star Branding Kiosk, Aman Central Mall	62077	11680	301	66	0	LG FLOOR K20, Aman Central, 1, Darul Aman Highway, 05150 Alor Setar, Kedah, Malaysia	+60124759233
 7 mutiara hall & event	59318	27586	72	65	0	Leagoo M Sdn Bhd, 39 Susuran Sultan Abdul Hamid 1A, Alor Setar, 05050	+60134143445
 ADIEV TECH	64727	17042	259	65	0	3058 Taman PKNK, Jalan Tun Abdul Razak, Alor Setar, 05200	+601158801795
 ANG Overlander Tour	61718	31452	59	0	0	8E,TKT 1 PEKAN SIMPANG EMPAT, Kangkong, 06650	+60188728787
@@ -3219,6 +3220,7 @@ redONE Alor Setar Sales Office	61377	30720	156	62	0	1033-B (First Floor, Komplek
 百味美食坊 Bai Wei Food Court	60694	13913	147	62	0	5D, Jln Tunku Abdul Rahman Putra, Alor Setar, 05150	
 肉碎果条汤	49470	13157	44	62	0	30, Susuran Tuanku Haminah, Alor Setar, 05150	+601113138783
 自助烧烤火锅	55785	12918	186	62	0	32 Jalan Berjaya 6, Alor Setar, 05150	+60127679282
+OWL Eyewear	62018	11625	258	62	0	Lot LG-21, Lower Ground Floor, Aman Central, Jalan Sekerat, Kampung Lubok Peringgi, Alor Setar, 05150	+6047306190
 109 Curry Fish Head Leng Dang Chicken Blue Flower Restaurant	54556	10459	2	61	0	66d, Jalan Gangsa, Alor Setar, 05150	+60124235057
 78 HomeStay Taman Berjaya Alor Setar	53981	29700	70	61	0	4 Jalan Teratai Jingga, Alor Setar, 05050	+60174072228
 AEON Credit Alor Setar	58282	25152	355	61	0	No.89 & 90, Kompleks Perniagaan Sultan Abdul Hamid, Persiaran Sultan Abdul Hamid, Alor Setar, 05050	+6047706888
@@ -3271,7 +3273,7 @@ Sunmax Power Technology	59904	13810	380	61	0	1-01, Tingkat 1, Sentosa Plaza, Jln
 Suruhanjaya Pencegahan Rasuah Malaysia	64158	14913	133	61	0	Jalan Sultan Badlishah, Alor Setar, 05050	+6047001880
 TEN TEN Alor Setar - Mengkudu	44037	9151	239	0	0	NO 1-4, PT8813, Jalan Alor Mengkudu, Alor Setar, 05400	+60122155010
 Tcg Eznice Food Enterprise	62361	31118	311	61	0	226A, Jalan PSK 7, Alor Setar, 05400	+6047715256
-Tealive Asia	60774	20679	58	61	0	Unit 4-K03A-C&D,  No.1, Aman Central, Lebuhraya Darul Aman 05100 Alor Setar, Kedah Darul Aman.	+60361518581
+Tealive Asia	60774	20679	58	0	0	Unit 4-K03A-C&D,  No.1, Aman Central, Lebuhraya Darul Aman 05100 Alor Setar, Kedah Darul Aman.	+60361518581
 Unifi Alor Setar	65188	16415	452	61	0	Jalan Kolam Air, Alor Setar, 05672	+60134579606
 Utagha Proshop	61980	12148	246	61	0	Lot 4, No 4-01A (Aman Bowl, Aman Central), Alor Setar, 05100	+60175542780
 WMM Corporate Consultancy	56086	11848	86	61	0	No. 22, Jalan Putera, Alor Setar, KedahNo. 22, Jalan Putra, 05100	+6047355388
@@ -3396,7 +3398,7 @@ Raztel Sdn. Bhd.	35777	10119	301	59	0	No A113, Taman, Jalan Kebarung 10, Alor Se
 SK TRAC	48201	13684	61	59	0	6 Susuran Tuanku Haminah, Alor Setar, 05150	+60125230838
 Sobri City Corner	64335	16932	16	59	0	Jalan Tunku Ibrahim, Lorong Padi, Alor Setar, 05000	+60174301856
 Surau Kampung Padang Perak	47485	4279	90	0	0	Alor Setar	
-Sushi King	63220	16890	44	59	0	Lot 4-33A & 35, No 1 Aman Central Lebuhraya Darul Aman, Alor Setar, 05150	+6047313715
+Sushi King	63220	16890	44	0	0	Lot 4-33A & 35, No 1 Aman Central Lebuhraya Darul Aman, Alor Setar, 05150	+6047313715
 Tabika Kemas Taman Mergong Jaya	42007	6915	106	59	0	189, Jalan Selendang, Alor Setar, 05150	
 Terminal Bas Bandar Darulaman	57770	40958	388	0	0	Alor Setar	
 Vin Garage	48725	12900	150	59	0	60A, Jalan Tuanku Haminah 2, Alor Setar, 05150	+60104657227
@@ -3465,6 +3467,7 @@ vivoMobileInt	56877	7745	135	58	0	2 Susuran Gangsa, Alor Setar, 05150	+604735323
 春生药行 Choon Seng Kedai Ubat	61200	13930	281	58	0	213, Jln Tunku Abdul Rahman Putra, Alor Setar, 05100	+6047306967
 福华泰 茶餐室	64807	27642	242	58	0	84 Jalan Manggis, Alor Setar, 05400	+6047621929
 霸王盖饭	61019	13061	2	58	0	Jln Tunku Abdul Rahman Putra, Alor Setar, 05150	+60184010503
+LG Rent Up Alor Setar	62087	11795	12	58	0	Aman Central, No.1, Darul Aman Hwy, Kampung Lubok Peringgi, 05100 Alor Setar, Kedah	+60103156797
 90'C Premium Coffee Menara Alor Setar	62868	12263	211	57	0	90' C Premium Coffee Alor Setar, Laman Bunga Raya, 1, Kampung Lubok Peringgi, 05000	+60125594989
 Academy Mattpul barbershop	56023	32660	110	0	0	no-16 Rumah kedai desa kamela mk pengkalan kundur 05400 alor setar kedah	+601155089717
 AlipZai PMH Recond	63567	5613	6	57	0	No. 2118 Lot 2415, Lebuhraya Darul Aman, Kedah, Alor Setar, Alor Setar, Malaysia 05100	+60199159901
@@ -3782,7 +3785,7 @@ The Institution of Engineers Malaysia - Kedah/Perlis Branch	62100	7986	98	53	0	N
 Unit Audit Dalam	62987	15883	133	53	0	Menara Zakat, Aras 3, Jalan Teluk Wanjah, Alor Setar, 05200	+6047331740
 Vapor & Vape	49743	9365	286	53	0	15 Lorong Putih 9, Alor Setar, 05150	+60135987999
 Wonder Glow Alor Star stockist	53549	10652	96	53	0	2A Jalan Putra, Alor Setar, 05150	
-YEES Yogurt Malaysia 啵仔酸奶	46023	35768	28	53	0	Unit No. 4-23 A, Aman Central, Alor Setar, 05100	+60164143545
+YEES Yogurt Malaysia 啵仔酸奶	46023	35768	28	0	0	Unit No. 4-23 A, Aman Central, Alor Setar, 05100	+60164143545
 Zee Optic Eyewear	58375	23177	258	53	0	Lot 45, Ground Floor, Kompleks Perniagaan Sultan Abdul Hamid, Persiaran Sultan Abdul Hamid, Alor Setar, 05050	+6047710957
 jm juara motor sdn bhd	61473	17642	150	53	0	20 Jalan Raja, Alor Setar, 05000	+601137745290
 十全十美 bite village corner	57833	14748	5	53	0	97d jalan Putra taman Mahawangsa, Alor Setar, 05150	+60176585853
@@ -3807,7 +3810,7 @@ IR SMART AUTO Pusat Servis	43855	33352	150	52	0	6 Jalan Kuala Kedah, Alor Setar,
 Ikan Ikan Trading	48884	28375	235	52	0	247, Lorong Peremba 3, Alor Setar, 06600	+601156635242
 Inapan Musafir Masjid Kampung Berjaya	11969	6424	36	52	0	Jalan Putra, Alor Setar, 05150	+60134230790
 JSG MEGA Enterprise	40709	8921	6	52	0	198 Jalan Samarinda 1, Mergong, 05150	+60164940909
-Jati	61371	18070	55	52	0	SERBA WANGI SDN BHD (280872-A/199301026134), Lot T2, No 111, Kompleks Perniagaan Ampang, Lebuhraya Sultanah Bahiyah, Alor Setar, 05050	+6047355620
+Jati	50685	21435	55	52	0	SERBA WANGI SDN BHD (280872-A/199301026134), Lot T2, No 111, Kompleks Perniagaan Ampang, Lebuhraya Sultanah Bahiyah, Alor Setar, 05050	+6047355620
 Kafe Excellence Summer	54818	1094	2	52	0	19, Jalan Kristal, Alor Setar, 05150	+60125866167
 Kedah Wangsa	58572	20858	98	52	0	no 30 tingkat atas medan kota lama , Persiaran Sultan Abdul Hamid, Alor Setar, 05050	+60176134030
 Kedai Komputer Alor Setar	64779	17045	259	52	0	Komplek City Plaza, Jalan Tunku Ibrahim, Alor Setar, 05100	+60174211275

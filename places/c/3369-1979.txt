@@ -76,7 +76,7 @@ Masjid Bandaraya Kota Kinabalu	3373	43188	36	99	1	Jalan Pasir, Jalan Teluk Likas
 Masjid Nural Hidayah	12140	33041	36	99	1	14, Lorong Kitang, Kota Kinabalu, 88400	
 Maybank	17459	45655	328	99	1	Ground Floor, CL 015300713 Batu, 5.5, Jalan Tuaran, Kota Kinabalu, 88540	+6088420425
 McDonald's	30390	10990	32	99	0	Off Jalan Sulaman Highway, Kota Kinabalu, Malaysia, 88450	+60393880845
-McDonald's	8430	26202	32	99	0	Lot G-Ext 1 & Part of Lot G35, Ground Floor, Suria Sabah Shopping Mall, 1, Jalan Tun Fuad Stephens, Kota Kinabalu, 88000	+6088387502
+McDonald's	8430	26202	32	0	0	Lot G-Ext 1 & Part of Lot G35, Ground Floor, Suria Sabah Shopping Mall, 1, Jalan Tun Fuad Stephens, Kota Kinabalu, 88000	+6088387502
 McDonald's	5427	32644	32	99	0	Lot C, Anjung Selera, Tanjung Lipat, Likas, Jalan Tun Fuad Stephens, Kota Kinabalu, 88400	+601596322370
 Meet Coffee Cafe	15673	48115	10	99	1	Lot 3, Lorong Terap, Hai Ou Light Industrial, Kolombong, Tuaran Road, Jln Kolombong, Kota Kinabalu, 88450	+601126681768
 Menara Kastam Sabah	10595	19976	133	99	1	Jalan UMS, Kota Kinabalu, 88400	+6088348100
@@ -337,7 +337,6 @@ Taman Ujana Kingfisher	13852	32482	77	97	1	2A, Lorong Ujana 6, Kota Kinabalu, 88
 Taska Kasih Fitri	14950	30806	106	97	1	No. 1, Taman Kingfisher Fasa 2C, Lorong Kingfisher 12, Kota Kinabalu, 88450	+6088388794
 Treeline Urban Boutique Inn	18227	47283	1	97	1	36A Lorong Inanam Baru, Kota Kinabalu, 88450	+6088381391
 Universiti Malaysia Sabah	11548	12657	56	97	0	Jalan UMS, Kota Kinabalu, 88400	+6088320000
-Vina Bun	15269	50044	28	97	1	No.13, Ground Floor , Bornion Centre, luyang 88300, Kota Kinabalu	+60183938639
 Welcome Seafood Restaurant	19592	39835	95	97	1	Lot 29,30,31 Ground Floor, Block F, Suria, Jalan Tuaran Bypass, Kota Kinabalu, 88400	+6088396641
 YKL Borong Runcit	20286	40311	449	97	1	Lot 71-94 GF, Block J&K Suria Inanam, Jalan Tuaran Bypass, Kota Kinabalu, 88450	+6088795000
 Yoyo Cafe	5666	45730	58	97	1	336, Jalan Tuaran, Kota Kinabalu, 88450	+6088382666
@@ -795,7 +794,6 @@ Plaza Kolombong	14899	46473	92	91	1	Plaza Kolombong Lorong Kelapa Jalan Kolombon
 Pokok Seraya 5E	7435	65353	77	91	1	Tmn Khidmat, Kota Kinabalu, 88450	
 Pusat Service Proton Inanam	18084	44652	150	91	1	Inanam, Kota Kinabalu	+6088431735
 Putri's Kitchen	16907	14491	2	91	1	Lot 9 Block B, Lorong Plaza Utama, 3, Alamesra Plaza Utama, Kota Kinabalu, 88400	+60122596788
-QiUM auto service	43861	8784	150	91	1	SU-7, University Utama Square, Jalan Kayu Madang, Kota Kinabalu, 88450	+60146772778
 Restoran D'Selera Kampung	4198	46084	2	91	1	Kota Kinabalu, 88805	+60178145448
 Restoran Jokowi	13960	27756	2	91	1	7-0 Lrg Plaza Kingfisher 3, Lot 40, Block A, Grd Floor Kuala, Kota Kinabalu, 88400	+60168495989
 Restoran New Wang Seng	23563	47306	2	91	1	Lorong Inanam Sentral 2, Kota Kinabalu, 88450	+60168176889
@@ -1183,7 +1181,6 @@ Iramanis	2821	63965	283	85	1	Tmn Bunga raja, Kota Kinabalu, 88450	+60168060160
 Jawala Inc	2850	64782	912	85	1	Lot F2-10 & F2-11, Pusat Komersil Latitud 6 Lintas, Off, Jalan Lintas, Kota Kinabalu, 88300	+6088395757
 Joyride Metal Iron Fabrication Factory	11241	51740	522	85	1	Lot 15, Sedco Industrial Estate, Mile 5.5, Jalan Mangga, Kota Kinabalu, 88450	+60146791028
 KG Delima	26942	11683	64	85	0	Kota Kinabalu	+60168222243
-Kedai emas wah mei	24689	26246	228	85	0	Centre Point Sabah, 1 Jalan Coastal, Kota Kinabalu, 88000	+6088234185
 Keluarga Timur Sdn Bhd	9722	57114	135	85	1	Lot 46 DBKK, No 12A Jalan Kilang, Kolombong, Kota Kinabalu, 88450	+6088439877
 Kg.delima melayu jalan lurus	25355	11831	80	85	1	jalan lurus, Kota Kinabalu, 88400	+60168222243
 Kian Yap Industerial Kelombong	18437	48864	262	0	0	114 Jalan Bandar Baharu-Kulim, Serdang, 09800	+6088383098
@@ -2143,7 +2140,7 @@ Maahad Tahfiz Sulaimaniyyah	16645	26260	52	74	1	5, Lrg Raja Udang 16, Kota Kinab
 Mazda KSY Auto - Ashleigh Hee	7122	54473	189	74	0	NT215311078, Mile 6.5 Jalan Putatan, Kota Kinabalu, 88200	+60128185117
 Mitsubishi Motors	17914	45567	61	74	1	No 35, Mile 5 1, 2, Jalan Tuaran, Kota Kinabalu, 88450	+6088387898
 Molly Fantasy	19001	13543	398	74	1	s-701, Jalan Sulaman, Kota Kinabalu, 88400	+6088448492
-Nasi Lapar 7Kens	6740	58097	32	74	1	Riverside Plaza Kingfisher, Kota Kinabalu, 88450	+60128336187
+Nasi Lapar 7Kens	13903	27547	32	74	0	Riverside Plaza Kingfisher, Kota Kinabalu, 88450	+60128336187
 One Borneo, Kota Kinabalu	18676	13689	92	74	0	1 Borneo, Kota Kinabalu, 88400	+6088448000
 One Borneo, Kota Kinabalu	3447	60658	92	0	0	1 Borneo, Kota Kinabalu, 88400	+6088448000
 Panda Steel	11173	51493	147	74	1	LORONG TOMATO OFF, JALAN MANGO LIKAS, INANAM INDUSTRIAL ESTATE, Kota Kinabalu, 88450	+601131596018
@@ -2240,7 +2237,6 @@ Crema Café	4340	63093	28	72	1	Lot 29, Ground Floor, Block E, Iramanis Centre, K
 D'Langadoi Villa	48025	60736	80	72	1	Kg. Kiambalang, Jln Kionsom, Inanam, Kota Kinabalu, Sabah, 88450	+60177376529
 DRCA debt management	21919	16197	341	72	1	3 Lorong Plaza Utama, Kota Kinabalu, 88450	+60165096069
 Damiafrotec SPA	21145	16140	281	72	0	DAMIAFROTEC ENTERPRISE, LOT PT 5010 (TINGKAT 1 DAN 2), JALAN BALING, 33100, PENGKALAN HULU, PERAK, Kota Kinabalu	+60143308438
-Davidoff Lounge Kota Kinabalu	17965	55215	21	72	0	Lot 67-0, Ground Floor, Block H, Lorong Plaza 333-5, Kobusak, Commercial Centre Penampang, 89500 Kota Kinabalu, Sabah	+60124700647
 Edge Autospa Alamesra	32785	8229	274	72	1	6 Jalan Sulaman, Kota Kinabalu, 88450	+60168545735
 Estime&Sens Aesthetic Sabah Plaza Kingfisher -Zing Aerobic&Beauty	24126	16352	23	72	1	27 Lorong Kingfisher 7, Kota Kinabalu, 88450	+60168334400
 Filken Sabah	17510	55910	12	72	0	Ground Floor, Lot 18, Block C, Pavilion Bundusan, Kota Kinabalu	+601155019130
@@ -2251,7 +2247,7 @@ Glopec Sdn Bhd	14364	38671	135	72	1	Phase 2 KM 5, Type D Neutron Riverside, Lot 
 Helen Saloon	3982	45513	5	72	0	Wisma Kosan, Kota Kinabalu	
 Insight Resources Sdn Bhd	28501	32601	233	72	1	No 31 Lot 16 Type S1, Bigwheel Industrial Park, Miles 7.5 Menggatal, Kota Kinabalu, 88450	+6088384846
 Instant Exhibitions (Sabah) Sdn. Bhd.	18437	39612	72	72	1	1, Jalan Tuaran Bypass, Kota Kinabalu, 88450	+60162182339
-Institut Kecantikan Nuvis Sabah Rasmi	14773	21273	224	72	0	Unit 6, 7th Floor, Block H (H-07-06), Aeropod Commercial Square, Kota Kinabalu, 88200	+6088230969
+Institut Kecantikan Nuvis Sabah Rasmi	14773	21273	224	0	0	Unit 6, 7th Floor, Block H (H-07-06), Aeropod Commercial Square, Kota Kinabalu, 88200	+6088230969
 Isuzu Sabah Jessica	5819	62243	61	72	1	JESSICA Isuzu Iramanis, Jln Lintas, Kota Kinabalu, 88300	+60165886008
 Jabatan Kemajuan Masyarakat Persekutuan Sabah	10894	18424	133	72	1	kompleks pentadbiran kerajaan persekutuan sabah, aras 5, blok a, jalan ums sulaman likas, Kota Kinabalu, 88450	+6088488408
 Kedai Kopi Kong Tung Chai	29764	36866	28	72	1	Jalan Inanam Laut, Kota Kinabalu, 88400	+60168337977
@@ -2568,7 +2564,6 @@ Komplek Sukan,Universiti Malaysia Sabah	15775	5541	959	66	0	Kota Kinabalu
 Kraftangan Malaysia Cawangan Negeri Sabah	21043	45004	133	66	0	Blok A, Lot 1 & 2, Lorong Buah Salak Pusat Perindustrian Hiong Tiong, KM 11.2, Jalan Tuaran, Kota Kinabalu, 88450	+6088433461
 Lane 15	8328	53279	86	66	0	No. 1, Jalan Limau Manis, Off, Jln Lintas, Kota Kinabalu, 88450	+60178085100
 Little Champions Childcare Center	14369	25493	287	66	0	Lot 3, Lorong Raja Udang 13, Kingfisher Park ., Kota Kinabalu, 88450	+60164285135
-Medisabah Family Clinic	15468	21858	669	66	0	Lot 4, Ground Floor, Block A, Plaza Grand Millennium, Kota Kinabalu, 88300	+60136691002
 Naib Canselor UMS	8936	12737	6	66	0	Jalan UMS, Kota Kinabalu, 88400	+6088320000
 One stop fresh mart	33189	7662	45	66	0	One Stop Fresh Mart, 17 Jalan Sulaman, Kota Kinabalu, 88450	+601155661178
 One stop fresh mart	32398	4808	45	0	0	One Stop Fresh Mart, 17 Jalan Sulaman, Kota Kinabalu, 88450	+601155661178
@@ -2604,7 +2599,7 @@ JW car trading	12311	53156	6	65	0	Jalan Kolombong Inanam, Kota Kinabalu, 88450	+
 Jabatan Orthopedik HUMS - FPSK	20513	1784	862	65	0	Jalan UMS, Kota Kinabalu, 88400	+6088320000
 Jada Linson Enterprise	26919	48805	10	65	0	3 Jalan Bantayan Minintod, Kota Kinabalu, 88600	+60124899282
 Jia Hua Taipan	25805	45491	2	65	0	Vape Boss Inanam, 10 Lorong KK Taipan, Kota Kinabalu, 88600	+60168134584
-K Hotel Plaza 333 Kota Kinabalu	11548	46479	1	65	0	Lot 3, Block A, Lorong Plaza 333-1, Plaza 333, Off Jalan Pintas, Penampang, Kota Kinabalu, 89500	+6088532712
+K Hotel Plaza 333 Kota Kinabalu	11548	46479	1	0	0	Lot 3, Block A, Lorong Plaza 333-1, Plaza 333, Off Jalan Pintas, Penampang, Kota Kinabalu, 89500	+6088532712
 Khaiz Empire	20337	16487	801	65	0	No.78,Tingkat 1,Blok I, Plaza Permai, 5, Jalan UMS, Kota Kinabalu, 88400	+60149018006
 Kolej Sains dan Kesihatan Cyberjaya Sabah	1894	48309	554	65	0	33 Jalan Tuaran Likas, Kota Kinabalu, 88400	+60168343547
 Kota Kinabalu Cornerstone Church	20064	15374	145	65	0	Lor Plaza Permai 2, Kota Kinabalu, 88400	+60124792177
@@ -2645,7 +2640,6 @@ Big Value Store Sdn Bhd	18346	48611	360	64	0	BIG VALUE STORE SDN BHD, Lot90, Lor
 China City Sabah	11440	53467	2	64	0	6 Lorong Mangga 1, Kota Kinabalu, 88450	+6088440889
 City Mall Shopping Centre	10985	46817	135	64	0	Jln Lintas, Kota Kinabalu, 88300	+60198541038
 Continental Haip Loong	7099	60619	104	64	0	LOT NO 3 & 4, PUTATAN LIGHT INDUSTRIAL ESTATE MILE 6, Jalan Putatan, Kota Kinabalu, 89500	+6088762901
-Coway Sepanggar	21106	16848	359	64	0	Coway Sepanggar_MamaLynn @ Sulaman Sentral, Jalan Sepanggar, 88450 Kota Kinabalu, Sabah	+601137052276
 Dewan Kuliah ums	20036	5243	387	64	0	Jalan Universiti, Kota Kinabalu, 88400	+6088320000
 Dr Priscilla Tham Dental Surgery	17869	55177	35	64	0	6 Lorong Nelly Plaza, Kota Kinabalu, 88450	+6088702722
 Enotrans Sdn Bhd	29798	38321	244	0	0	2 Jalan 1A KKIP Selatan, Kota Kinabalu, 88460	+6088412575
@@ -2700,7 +2694,6 @@ Alyah Homestay di 1Borneo Hypermall Kota Kinabalu Sabah	2969	60200	70	63	0	1 Lor
 Anytime Strongman Academy	4949	60498	49	63	0	38, Lorong Iramanis 7, Kota Kinabalu, 88450	+60195881661
 Arm Of Hope Sabah	37649	25992	146	63	0	11, Lorong Albion 2, Kota Kinabalu, 88400	+60164979691
 Bilalrestaurant | Kota Kinabalu	18960	44703	16	63	0	16-0, Lot 41, Block F, Inanam Business Centre, Jalan Inanam, Kota Kinabalu, 88000	+60182610109
-Borneo Tours & Travel	17783	36619	59	63	0	Lot S26, 2nd floor, wisma SEDCO, Lorong plaza wawasan, off coastal highway, Kota Kinabalu, 88823	+60138586018
 Borneo X Combat	22317	32070	49	63	0	28 Lorong Inanam Laut, Kota Kinabalu, 88450	+60178115808
 Bosku James Wong Proton KK Sabah	7691	56405	6	63	0	Jalan Cenderakasih, OFF Jalan Lintas, Inanam, Kota Kinabalu, 88450	+60104640997
 Brothers Auto Parts	36067	23125	87	63	0	Shoplot 2, Jalan Tuaran, Kota Kinabalu, 88400	+6088497616
@@ -2824,6 +2817,7 @@ Tree House	7099	57352	287	61	0	Lot C-1-8 Block C, Metro Town, Jalan Bunga Ulam R
 Water Filter Sabah SK Magic	23489	45430	12	61	0	Inanam Mall (relocate from Suria Sabah Shopping Mall) Jln Nountun, Inanam, 88450 Kota Kinabalu, Sabah	+60137255792
 加隆邦天津锅贴水饺	13914	50416	74	61	0	16 Lorong Sri Kolombong, Kota Kinabalu, 88450	+601131527114
 有间香烛店	18523	47689	90	61	0	Lorong Nountun, Kota Kinabalu, 88450	+60168264357
+Cyber Vision	20781	16137	357	61	0	Lot 7, 2nd Floor, Block A, Alamesra Plaza Permai Utama, Lorong Plaza Utama 3, Jalan UMS/Sulaman, 88400, Kota Kinabalu, Sabah, Malaysia.	+601170761220
 AP Mega Cold Storage	12435	42092	316	60	0	Lot 7, Realton Industrial Park, Jln Burung Keleto, Kota Kinabalu, 88450	+601131725680
 Advance Enterprise Sdn Bhd	22584	43665	87	60	0	No. 11, Ground Floor, Jalan Diwangsa, Kota Kinabalu, 88450	+6088420472
 Alhamdan	10552	37976	135	0	0	One Place Mall, Putatan, 88200	+6088761905
@@ -3197,7 +3191,6 @@ King Barbershop	32893	8054	110	53	0	8 Jalan Sulaman, Kota Kinabalu, 88450	+60114
 London Club - Café Bistro	53458	62097	28	53	0	Plaza Inanam, 88450	+6088904048
 MDC Healthcare and Medical Supplies	15769	48120	651	53	0	3, Lorong Terap 4, Kota Kinabalu, 88450	+6088421363
 Makmal Penyiasatan Kebakaran	9563	48593	326	53	0	Jalan Lintas Likas, Kota Kinabalu, 88990	+6088422871
-Mimie - OGAWA SABAH	477	65220	6	53	0	(OGAWA) HEALTHY WORLD LIFESTYLE SDN. BHD. LOT G64, GROUND FLOOR KOMPLEKS KARAMUNSING., Kota Kinabalu, 88300	+60189705181
 Mohukees Design & Copywriting	26948	48807	509	53	0	2A Lorong Sri Kepayan, Kota Kinabalu, 88600	+60178638610
 New Era Unisex Saloon	24445	46161	111	53	0	Lot 4. Block C, Jalan Kionsom, Kota Kinabalu, 88450	+60149533040
 Olive House Sabah Official	20422	16712	6	53	0	4 Jalan Tuaran, Kota Kinabalu, 88450	
@@ -3219,7 +3212,6 @@ Titan Workshop	13460	42803	150	53	0	Lrg Minyak, Kota Kinabalu, 88400	+6016845012
 Tj Auto Enterprise	41539	14480	61	53	0	Jalan Tuaran, Kota Kinabalu, 88400	+60109523784
 Traditional Nasi Lemak	4232	63344	44	53	0	6 Lorong Lintas Square, Kota Kinabalu, 88300	+60122583529
 Twin Sports Alamesra	17362	14737	265	53	0	2a, Lorong Plaza Utama, Kota Kinabalu, 88400	+60109190655
-Umrah Orang Sabah - Zahra Travel	4300	63109	59	53	0	P1/G/37/1, FIRST FLOOR, BLOCK G, KK TIMES SQUARE, COASTAL HIGHWAY, Kota Kinabalu, 88100	+60106665917
 VB Saloon	25452	44700	111	53	0	1st Floor DBKK D-1-6 Block D, Lot 6, Lorong KK Taipan, Kota Kinabalu, 88450	+60167250395
 Vape Goat UA1	33205	7583	339	53	0	1, Lorong Universiti, Kota Kinabalu, 88450	+60168056507
 Wmk COLD ROOM Refrigeration SDN BHD	13027	49578	835	53	0	3a Lorong Sri Kolombong, Kota Kinabalu, 88450	+60178555517
@@ -3230,7 +3222,7 @@ All About Cars	4505	62945	45	52	0	24 Jalan Lintas, Kota Kinabalu, 88450	+6016818
 CESB	25600	45783	71	52	0	Ground Floor, Lot 17, Jalan Kionsom, Kota Kinabalu, 88450	+60168121318
 CH Auto Repair & Service Centre	11571	43333	150	52	0	LOT 5 BATU 5 1, 2, Jalan Tuaran, Kota Kinabalu, 88450	+60109359391
 Cafe 88	22698	43182	2	52	0	Block G , 88 Market Place.Taman Sri Kepayan, Kota Kinabalu, 88300	+6088318893
-Coway Kota Kinabalu	7224	34285	12	52	0	Block E Lot 146, Plaza Kingfisher Lorong Plaza Kingfisher Kuala, Inanam, 88450 Kota Kinabalu, Sabah	+60133317221
+Coway Kota Kinabalu	13844	27492	12	52	0	Block E Lot 146, Plaza Kingfisher Lorong Plaza Kingfisher Kuala, Inanam, 88450 Kota Kinabalu, Sabah	+60133317221
 Cuti-Cuti Borneo	7566	32732	8	52	0	Lot 9, 1st Floor Likas Square Commercial Centre, Jalan Istiadat, Likas, Kota Kinabalu, 88400	+6088218160
 DRL Corporation Sdn Bhd	22226	44959	560	52	0	GF Lot 1, Jalan Tuaran, Jalan Inanam Baru, Kota Kinabalu, 88855	+60178236360
 Elly Chin - Toyota Borneo Mobility Kota Kinabalu Sabah	35544	52045	61	0	0	3 Jalan Tuaran, Kota Kinabalu, 88450	+60168676961

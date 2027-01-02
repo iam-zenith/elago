@@ -188,7 +188,7 @@ Tadika Krista Enstek	54010	44963	106	96	1	Labu	+60133699606
 Taman Salak Idaman	33598	8257	64	96	0	Bandar Baru Salak Tinggi	
 Tealive • Bandar Enstek	55995	47725	58	96	1	No. 32, Jalan Timur 6, 1A, Mertaco @, Labu, 71760	+6067947903
 Thai Airways	12174	42261	57	96	1	KLIA, Level 4, Main Terminal Building, Jln CTA 2, Kuala Lumpur International Airport, 64000	+60387873522
-The Coffee Bean & Tea Leaf	17607	46302	10	96	0	Lot No. MTB-3-L12, Level 3, Main Terminal Building KL International Airport, 64000 Sepang Selangor Darul Ehsan Sepang, Kuala Lumpur International Airport	+60387871969
+The Coffee Bean & Tea Leaf	17607	46302	10	0	0	Lot No. MTB-3-L12, Level 3, Main Terminal Building KL International Airport, 64000 Sepang Selangor Darul Ehsan Sepang, Kuala Lumpur International Airport	+60387871969
 Tomyam POKSU Maggie Ketam Nipah	44464	14365	2	96	1	QPRX+VJ Sepang, Selangor, Labu, 43900	+601128115757
 UV Kool Kota Warisan	4215	3278	157	96	0	15 Jalan Indah KLIA 2, Labu, 43900	+60165003141
 Wanted Cafe	56360	47008	28	96	1	Labu, 71800	+60192788896
@@ -213,7 +213,7 @@ Masjid Kampung Salak Tinggi	43912	12485	36	95	0	Jalan Jenderam Sepang, Labu, 439
 McDonald's	58180	28220	32	95	1	Lot 21599, Persiaran Seriemas Utama, Kota Seriemas, 71800 Nilai, Negeri Sembilan.	
 Mee Rebus Mr Don	44402	14884	2	95	1	Labu, 43900	+60136178629
 Petronas	20008	3897	41	95	0	Lot PT 10621, HS(D, 4429, Taman Bunga Raya, Bandar Baru Salak Tinggi, 43900	+60387873279
-Plaza Premium Lounge	13647	48096	6	95	0	Level 2M, gateway@klia2, Terminal klia2, KL International Airport (opposite to Aerotel Kuala Lumpur), Kuala Lumpur International Airport, 64000	+60387878396
+Plaza Premium Lounge	13647	48096	6	0	0	Level 2M, gateway@klia2, Terminal klia2, KL International Airport (opposite to Aerotel Kuala Lumpur), Kuala Lumpur International Airport, 64000	+60387878396
 Plaza Premium Lounge	17942	47171	6	95	0	Mezzanine Floor, Level 2, Satellite Terminal, KL International Airport (near Gates C11 - C17), Kuala Lumpur International Airport, 64000	+60387872323
 Pusat Kawalan MERS 999	15223	39457	133	95	1	Jalan Cta 1a, Kuala Lumpur International Airport, 64000	+60387768222
 Q-dees	62003	21328	106	95	1	No.22, Jalan Alamanda 1B, Laman Alamanda, Bandar Baru, Nilai, 71800	+60122958314
@@ -305,7 +305,7 @@ Tiara Heights Security Gate	36386	8592	80	93	1	Jln Tiara Heights, Labu, 43900
 Warung Cikgu Kampung Lanjut	18460	15999	2	93	1	Labu, 43900	+60136106589
 7-Eleven	56069	7239	31	92	1	Persiaran Korporat, Nilai, 71800	+6068502963
 93 Sports	62572	5376	246	92	1	29, Jalan BBN 6/3A, Nilai, 71800	+60179933582
-Aerotel	14933	49855	1	92	1	Level 2M, gateway@klia2, Terminal klia2, KL International Airport, Kuala Lumpur, Malaysia, Kuala Lumpur International Airport, 64000	+60387780888
+Aerotel	14933	49855	1	0	0	Level 2M, gateway@klia2, Terminal klia2, KL International Airport, Kuala Lumpur, Malaysia, Kuala Lumpur International Airport, 64000	+60387780888
 Bahagian Siasatan dan Penguatkuasaan Trafik	37814	4268	48	92	1	Ipd, Bandar Baru Salak Tinggi, 43900	+60387774222
 Bandar Baru Enstek	55762	47394	64	92	0	Labu	
 Burger Longkang Cempaka	56451	7064	74	92	1	PT 10853, Jalan BBN 6/1B, Desa Cempaka, Bandar Baru Nilai, 71800	+60133261112
@@ -331,7 +331,7 @@ Rahimah Satay	57298	6744	74	92	1	11411-11421, Jalan BBN 6/2b, Nilai, 71800	+6016
 Restoran Amy Redland's	50893	17030	44	92	1	10657, Jalan BBN 7b/1c, Nilai, 71800	+60126742475
 Sama Sama Premier Lounge	10888	39865	21	92	0	Kuala Lumpur International Airport	
 Segi Fresh Pekan Salak	46296	19455	13	92	1	Pusat Perniagaan, No.8 & 10, Jalan PPS1, Labu, 43900	+60127936153
-Seng Kong Tyre Auto Service Sdn Bhd	55017	7891	150	92	0	LOT 27445, Jalan BBN 5/1a, Taman Desa Jasmin, 71800 Nilai, Negeri Sembilan	+60182263330
+Seng Kong Tyre Auto Service Sdn Bhd	55017	7891	150	0	0	LOT 27445, Jalan BBN 5/1a, Taman Desa Jasmin, 71800 Nilai, Negeri Sembilan	+60182263330
 Skycity Hotel	26516	3688	1	92	1	58 Jalan 2, Bandar Baru Salak Tinggi, 43900	+60387061188
 Surau Intan Baiduri	12703	6294	232	92	1	5 Jalan Intan Baiduri 1, Labu, 43900	
 Taman Dataran Abadi	17401	19685	243	92	1	Jalan DA 11/1, Labu, 43900	
@@ -642,8 +642,8 @@ Dobi Bubblelab KLIA (Self-service laundry)	54374	30451	100	80	0	KLIA Kuarters, D
 Europcar	5171	64030	107	80	1	KLIA TERMINAL 2 L1 A08 LEVEL 1, SELANGOR, 64000	
 Europcar	8675	42530	107	80	1	KLIA TERMINAL 1 GROUND FLOOR, SELANGOR, 64000	
 Foodcourt Mek Ambo	55847	31650	2	80	1	Foodcourt mek ambo, KUARTERS KLIA BANDAR ENSTEK,NILAI, 71800	+60136575362
-Gong Cha	35345	38194	58	80	1	Lot L2-47, Terminal klia2, KL International Airport, Jalan klia2/1, 64000 KLIA, Sepang, Selangor Darul Ehsan, Malaysia, Malaysia	
-Gong Cha	9409	45879	58	80	1	Lot F06, 1st Floor, Mitsui Outlet Park Persiaran Komersial, KLIA, 64000 Sepang Selangor, Malaysia	
+Gong Cha	35345	38194	58	0	0	Lot L2-47, Terminal klia2, KL International Airport, Jalan klia2/1, 64000 KLIA, Sepang, Selangor Darul Ehsan, Malaysia, Malaysia	
+Gong Cha	9409	45879	58	0	0	Lot F06, 1st Floor, Mitsui Outlet Park Persiaran Komersial, KLIA, 64000 Sepang Selangor, Malaysia	
 Hanizah Optometry Nilai	62708	5194	243	80	1	Persiaran Korporat, Desa Cempaka, Nilai, 71800	
 Hard Rock Cafe Kuala Lumpur Airport	15320	45815	364	80	0	Lot SAT-M-A21, Main Terminal Building, Kuala Lumpur International Airport, Kuala Lumpur, 50250, MY	
 Kedai Baju Sekolah School Planet	55995	47793	239	80	1	85 Jalan Timur 6/1B, Labu, 71760	+60192866329
@@ -1041,7 +1041,7 @@ Terminal Minyak Penerbangan KLIA	25264	65195	8	75	0	Kuala Lumpur International A
 Tudmas Motorworks	27386	7747	189	75	0	19 Jalan Seri Setia, Labu, 43900	+601121269019
 Tudmas Motorworks	38433	16395	189	0	0	19 Jalan Seri Setia, Labu, 43900	+601121269019
 U.N.I Klinik Salak	44373	15593	45	75	1	No. 6, Jalan Baiduri 1, Taman Salak Baiduri, Labu, 43900	+60173410698
-Uncle J Kopitiam Nilai	60467	6047	2	75	0	No 11-G, Jalan BBN 6/3, Taman Desa Cempaka, Nilai, 71800	
+Uncle J Kopitiam Nilai	60467	6047	2	0	0	No 11-G, Jalan BBN 6/3, Taman Desa Cempaka, Nilai, 71800	
 Warung Kita	35737	10593	44	75	0	Jalan Haji Kaspan, Labu, 43900	
 kuaters klia	57474	28871	6	75	0	Pasaraya CS Grocer Nilai, 18 Jalan Pusat Niaga KLIA 2, 71800	+60173179960
 Arya Homestay	60552	44087	1	74	1	116, Jalan Timur 5/1, Labu, 71760	+60126564980
@@ -1058,7 +1058,6 @@ Kuala lumpur aviation fueling system (KAFS)	45493	21419	6	74	0	6 Jalan Sepang-De
 Meong Pet	52018	9929	142	74	1	12 Jalan Cempaka 22, Nilai, 71800	+601157756988
 My Laundry House	55426	7409	100	74	1	No 10866, Jalan BBN 6/1b, Nilai, 71800	+60193722755
 Persada Ikhlas	52587	40941	77	74	0	1 Jalan Enclave M, Persada Ikhlas, Labu	
-Sacoor Brothers	8959	62464	475	74	1	Mitsui Outlet Park KLIA Sepang, Lot G51 Persiaran Komersial, Klia, Sepang, 64000 Selangor, Kuala Lumpur International Airport	+60386602795
 Sia and Sia Pharmacy	53270	42345	181	74	1	No. 17, Lot 28398, Jalan Milenia, Labu, 71760	+6067915003
 Surau Al-Musawwir	17493	7882	36	74	0	Bandar Baru Salak Tinggi, 43900	
 Tadika Pustaka Minda Kindergarden, Taman Desa Cempaka, Nilai	53794	9792	137	74	0	Taman Desa Cempaka 2, 71800 Nilai, Negeri Sembilan	
@@ -1404,7 +1403,7 @@ The M's Steak - Nilai	62065	5464	32	53	0	15 Jalan BBN 6/2C, Nilai, 71800	+601335
 krbon.cafe	63658	21919	28	53	0	A17, HALFTIME , Persiaran Dua , Kota Seriemas, Nilai, 71800	+60105575846
 Aramaiti Seafood Enterprise	42899	6896	55	52	0	No 1, Jalan SM 7/2, Labu, 43900	+60125348172
 Borneo Food	58453	6304	2	52	0	Cempaka Deli, Jalan BBN 6/2b, Desa Cempaka, Nilai, 71800	+60174972287
-Coway Sepang	17817	16253	12	52	0	6 Jalan ST 1C/4, Bandar Baru Salak Tinggi, 43900	+60199635324
+Coway Sepang	17817	16253	12	0	0	6 Jalan ST 1C/4, Bandar Baru Salak Tinggi, 43900	+60199635324
 DenBuwek - Custom MetalWoodworks	61081	5568	86	52	0	490, Jalan Perindustrian 7/10, Nilai 7, 71800	+601126449158
 Faeidh Frozen	56200	7152	311	52	0	PT 10853, Jalan BBN 6/1b, Nilai, 71800	+60193991201
 Harapan Murni	34326	11094	6	52	0	lot 252, lorong hj teguh, Labu, 43900	+601110852206
