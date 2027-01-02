@@ -3085,7 +3085,6 @@
     theme = t;
     const dark = t === "dark";
     document.documentElement.classList.toggle("theme-dark", dark);
-    if (liquid.on) liquid.nodes.forEach(liquidFit);     // the glass is a little darker at night
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.content = ElagoTheme[t].page;
     // The phone's own status bar and the strip behind it
@@ -3108,6 +3107,8 @@
 
   // Apply the Layers choices to the map (also after every style reload)
   function applyMapPrefs() {
+    // Over satellite photos the glass buttons are dark with light words ("over-photo" in app.css)
+    document.documentElement.classList.toggle("over-photo", prefs.type === "satellite");
     if (!styleReady()) return;
     const cycling = (route.open && route.mode === "bike") || (nav.on && nav.mode === "bike");
     // Mountain shading waits until the roads are there: it comes from a slower server
@@ -3170,20 +3171,25 @@
     return !/Android/.test(ua) || store.get("android15", false) === true;
   })();
   const liquidWanted = () => liquidAllowed && store.get("liquidGlass", true) !== false;
+  // "Reduce transparency" on a phone or Mac: frosted glass ("frost" in app.css), unless Liquid Glass was turned on here
+  // by hand. Windows doesn't count: its "Transparency effects" is often off only to make the computer faster.
+  const lessSeeThrough = window.matchMedia("(prefers-reduced-transparency: reduce)");
+  const frosted = () => lessSeeThrough.matches && !/Windows/.test(ua) && store.get("liquidGlass", null) !== true;
+  if (lessSeeThrough.addEventListener) lessSeeThrough.addEventListener("change", () => refreshLiquid());
   function renderLiquidSwitch() {
     $("liquidSwitch").disabled = !liquidAllowed;
-    $("liquidSwitch").checked = liquidWanted() && store.get("plainGlass", false) !== true;
+    $("liquidSwitch").checked = liquidWanted() && store.get("glassTooSlow", false) !== true;
     $("liquidRow").classList.toggle("is-off", !liquidAllowed);
     $("liquidNote").textContent = liquidAllowed ? tr("Clear glass that bends the map at its edges") : tr("Needs Android 15 or newer");
   }
   function refreshLiquid() {
     applyGlass();                                             // first: the shapes differ between the two designs
-    if (liquidWanted()) initLiquid(); else if (liquid.on) liquidOff();
+    if (!glassIsPlain() && !frosted()) initLiquid(); else if (liquid.on) liquidOff();
     renderLiquidSwitch();
   }
   function setLiquid(on) {
     store.set("liquidGlass", on);
-    if (on) store.set("plainGlass", false);                 // try the real glass again, also after it was too slow
+    if (on) store.set("glassTooSlow", false);                 // try the real glass again, also after it was too slow
     refreshLiquid();
   }
   // Android browsers hide the version in their name, but tell it when asked
@@ -3198,26 +3204,28 @@
   }
   // The solid design is also used where the glass turned out to be too slow (liquidGuard)
   function applyGlass() {
-    document.documentElement.classList.toggle("solid", !liquidWanted() || store.get("plainGlass", false) === true);
+    document.documentElement.classList.toggle("solid", !liquidWanted() || store.get("glassTooSlow", false) === true);
+    document.documentElement.classList.toggle("frost", frosted());
     if (map) requestAnimationFrame(updateLayout);
   }
 
   /* ---------- Liquid Glass refraction ----------
-     Like iOS 26: the map bends at the rounded edges of buttons, chips and bars, as if seen through
-     thick clear glass. Each shape gets a small "bend map" (made here, on the device) used by an SVG
-     filter behind it. Only Chrome-based browsers (Android, Windows, Mac) can do this; elsewhere,
-     and on modest phones, the glass looks the same but without the bending. */
-  const LIQUID_SEL = ".glass.round, .glass.chip, .glass.search-bar, .glass.zoom, .nav-side .nav-btn, .nav-speed, .nav-recenter";
-  const liquid = { on: false, defs: null, made: new Map(), blur: 5, ro: null, nodes: new Set(), timer: 0 };
+     Like iOS: thick clear glass bends the light at its rounded edge, so the rim shows the map from further
+     inside, squeezed together, and the middle stays flat. Each shape gets a small "bend map" (made here, on
+     the device) used by an SVG filter behind it. Only Chrome-based browsers (Android, Windows, Mac) can do
+     this; elsewhere, and on modest phones, the glass looks the same but without the bending. */
+  const LIQUID_SMALL = ".glass.round, .glass.chip, .glass.search-bar, .glass.zoom, .nav-side .nav-btn, .nav-speed, .nav-recenter";
+  const LIQUID_BIG = ".glass.card, .glass.panel, .glass.sheet, .glass.notice, .glass.gps-card, .glass.cat-bar, .glass.pick-hint, .ask-card, .toast, .nav-main, .nav-then, .nav-bar, .nav-arrive, .avatar-sheet";
+  const liquid = { on: false, defs: null, made: new Map(), tiles: new Map(), count: 0, ro: null, nodes: new Map(), timer: 0 };
   function liquidSupported() {
     if (/[?&]liquid\b/.test(location.search)) return true;                      // for testing
     return /Chrome\/\d+/.test(ua) && !/CriOS|EdgiOS|FxiOS/.test(ua) && typeof ResizeObserver === "function" &&
       !(navigator.hardwareConcurrency && navigator.hardwareConcurrency < 6) &&
-      !(navigator.deviceMemory && navigator.deviceMemory < 3) &&
-      !(window.matchMedia && window.matchMedia("(prefers-reduced-transparency: reduce)").matches);
+      !(navigator.deviceMemory && navigator.deviceMemory < 3);
   }
-  // If the map stutters while it moves (under 40 frames a second), the bending is switched off for this
-  // visit; if it still stutters, the blur goes too, and that is remembered on this device.
+  // If the map really stutters while it moves (under 25 frames a second), the bending is switched off for this
+  // visit; if it still stutters, the blur goes too, and that is remembered on this device. Not sooner: on many
+  // laptops the map alone draws 30 frames a second, and giving up the glass would change nothing.
   const glassIsPlain = () => document.documentElement.classList.contains("solid");
   function liquidGuard() {
     if (!map) return;
@@ -3228,85 +3236,122 @@
       cancelAnimationFrame(raf);
       const secs = (performance.now() - start) / 1000;
       if (glassIsPlain() || nav.on || secs < 0.5) return;
-      slow = frames / secs < 40 ? slow + 1 : Math.max(0, slow - 1);
+      slow = frames / secs < 25 ? slow + 1 : Math.max(0, slow - 1);
       if (slow < 3) return;
       slow = 0;
       if (liquid.on) liquidOff();
       else {
-        store.set("plainGlass", true);
+        store.set("glassTooSlow", true);
         refreshLiquid();
         toast(tr("Liquid Glass is off now: it was too slow on this device"));
       }
     });
   }
+  function liquidPut(node, v) { node.style.backdropFilter = node.style.webkitBackdropFilter = v; }
   function liquidOff() {
     liquid.on = false;
     document.documentElement.classList.remove("liquid");
     if (liquid.ro) liquid.ro.disconnect();
-    liquid.nodes.forEach((n) => { n.style.backdropFilter = n.style.webkitBackdropFilter = ""; });
+    liquid.nodes.forEach((s, n) => { clearTimeout(s.timer); liquidPut(n, ""); });
     liquid.nodes.clear();
   }
-  // The bend map: red = sideways, green = up and down, 50% = no bend. Strongest at the very edge,
-  // fading to nothing a little way in, so the middle stays clear.
-  function liquidMap(w, h, r, bezel) {
-    const c = document.createElement("canvas");
-    c.width = w; c.height = h;
-    const g = c.getContext("2d"), img = g.createImageData(w, h), d = img.data;
-    const hw = w / 2, hh = h / 2, rr = Math.min(r, hw, hh);
-    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-      const px = x + 0.5 - hw, py = y + 0.5 - hh;
-      const qx = Math.abs(px) - (hw - rr), qy = Math.abs(py) - (hh - rr);
-      const ox = Math.max(qx, 0), oy = Math.max(qy, 0);
-      const depth = rr - (Math.hypot(ox, oy) + Math.min(Math.max(qx, qy), 0));    // distance in from the edge
-      let nx = 0, ny = 0, m = 0;
-      if (depth < bezel) {
-        const t = 1 - Math.max(0, depth) / bezel;
-        m = t * t * (3 - 2 * t);                                                   // smooth, like a rounded glass edge
-        if (ox > 0 && oy > 0) { const L = Math.hypot(ox, oy); nx = ox / L; ny = oy / L; }
-        else if (qx > qy) nx = 1; else ny = 1;
-        nx *= Math.sign(px) || 1; ny *= Math.sign(py) || 1;
-      }
-      const i = (y * w + x) * 4;
-      d[i] = 128 - 127 * nx * m; d[i + 1] = 128 - 127 * ny * m; d[i + 2] = 128; d[i + 3] = 255;
+  // How strongly the light is bent, from the very edge (0) to where the flat part begins (1): Snell's law for
+  // glass with the softly rounded edge y = (1 - (1 - x)^4)^(1/4). 1 = strongest.
+  const LIQUID_BEND = (() => {
+    const out = [];
+    for (let i = 0; i <= 100; i++) {
+      const u = 1 - Math.max(0.02, i / 100), y = 1 - u ** 4;
+      const a = Math.atan(u ** 3 / y ** 0.75);
+      out.push((1 + y ** 0.25) * Math.tan(a - Math.asin(Math.sin(a) / 1.5)));
     }
-    g.putImageData(img, 0, 0);
-    return c.toDataURL();
+    return out.map((v) => v / out[0]);
+  })();
+  // The bend map: red = sideways, green = up and down, 50% = no bend. It is made of small tiles: the corners, worked
+  // out dot by dot, and the straight edges, one row of dots each, stretched. (One big picture would be sent to the
+  // graphics chip again for every frame: much slower.) Returns [picture, x, y, width, height], the corners on top.
+  function liquidTiles(w, h, r, bezel) {
+    const k = Math.ceil(Math.min(Math.max(r, bezel), w / 2, h / 2)), b = Math.min(k, Math.ceil(bezel)), key = r + "/" + bezel + "/" + k;
+    let t = liquid.tiles.get(key);
+    if (!t) {
+      const tile = (tw, th, at) => {
+        const c = document.createElement("canvas"); c.width = tw; c.height = th;
+        const g = c.getContext("2d"), img = g.createImageData(tw, th), d = img.data;
+        for (let y = 0, i = 0; y < th; y++) for (let x = 0; x < tw; x++, i += 4) {
+          const [depth, nx, ny] = at(x + 0.5, y + 0.5), m = depth < bezel ? LIQUID_BEND[Math.round(100 * Math.max(0, depth) / bezel)] : 0;
+          d[i] = 128 - 127 * nx * m; d[i + 1] = 128 - 127 * ny * m; d[i + 2] = 128; d[i + 3] = 255;
+        }
+        g.putImageData(img, 0, 0);
+        return c.toDataURL();
+      };
+      const corner = (sx, sy) => tile(k, k, (x, y) => {
+        const px = sx < 0 ? x : k - x, py = sy < 0 ? y : k - y, ox = r - px, oy = r - py;      // px, py: distance from the two edges
+        if (ox > 0 && oy > 0) { const l = Math.hypot(ox, oy); return [r - l, sx * ox / l, sy * oy / l]; }
+        return px < py ? [px, sx, 0] : [py, 0, sy];
+      });
+      t = { tl: corner(-1, -1), tr: corner(1, -1), bl: corner(-1, 1), br: corner(1, 1),
+        top: tile(1, b, (x, y) => [y, 0, -1]), bottom: tile(1, b, (x, y) => [b - y, 0, 1]),
+        left: tile(b, 1, (x) => [x, -1, 0]), right: tile(b, 1, (x) => [b - x, 1, 0]) };
+      liquid.tiles.set(key, t);
+    }
+    // The edges reach one dot under the corners, so no thin line can show between them
+    const mw = w - 2 * k, mh = h - 2 * k, out = [];
+    if (mw > 0) out.push([t.top, k - 1, 0, mw + 2, b], [t.bottom, k - 1, h - b, mw + 2, b]);
+    if (mh > 0) out.push([t.left, 0, k - 1, b, mh + 2], [t.right, w - b, k - 1, b, mh + 2]);
+    return out.concat([[t.tl, 0, 0, k, k], [t.tr, w - k, 0, k, k], [t.bl, 0, h - k, k, k], [t.br, w - k, h - k, k, k]]);
   }
-  function liquidFilter(w, h, r) {
-    const key = w + "x" + h + "x" + r;
-    let f = liquid.made.get(key);
-    if (f) return f.id;
-    const NS = "http://www.w3.org/2000/svg", id = "lg" + liquid.made.size;
-    const bezel = Math.max(5, Math.min(14, Math.min(w, h) * 0.26));
+  function liquidFilter(w, h, r, big) {
+    const key = w + "x" + h + "x" + r + (big ? "b" : "");
+    let id = liquid.made.get(key);
+    if (id) return id;
+    // Bigger pieces are thicker glass: a wider edge, and more blur so the words on it stay easy to read
+    const half = Math.min(w, h) / 2, bezel = Math.min(half * 0.9, big ? 30 : 24), bend = Math.min(half, big ? 38 : 26);
+    const NS = "http://www.w3.org/2000/svg"; id = "lg" + liquid.count++;
     const el = (name, attrs) => { const n = document.createElementNS(NS, name); for (const k in attrs) n.setAttribute(k, attrs[k]); return n; };
     const filter = el("filter", { id, x: 0, y: 0, width: w, height: h, filterUnits: "userSpaceOnUse", primitiveUnits: "userSpaceOnUse", "color-interpolation-filters": "sRGB" });
-    const blur = el("feGaussianBlur", { in: "SourceGraphic", stdDeviation: (liquid.blur / 2).toFixed(2), edgeMode: "duplicate", result: "b" });
-    filter.appendChild(blur);
-    filter.appendChild(el("feImage", { href: liquidMap(w, h, r, bezel), x: 0, y: 0, width: w, height: h, preserveAspectRatio: "none", result: "m" }));
-    filter.appendChild(el("feDisplacementMap", { in: "b", in2: "m", scale: Math.round(bezel * 1.1), xChannelSelector: "R", yChannelSelector: "G", result: "d" }));
-    filter.appendChild(el("feColorMatrix", { in: "d", type: "saturate", values: "1.35" }));
+    filter.appendChild(el("feGaussianBlur", { in: "SourceGraphic", stdDeviation: big ? 12 : 4, edgeMode: "duplicate", result: "b" }));
+    filter.appendChild(el("feFlood", { "flood-color": "rgb(128,128,128)", result: "t" }));
+    const map = el("feMerge", { result: "m" });
+    map.appendChild(el("feMergeNode", { in: "t" }));
+    liquidTiles(w, h, r, bezel).forEach(([href, x, y, width, height], i) => {
+      filter.appendChild(el("feImage", { href, x, y, width, height, preserveAspectRatio: "none", result: "t" + i }));
+      map.appendChild(el("feMergeNode", { in: "t" + i }));
+    });
+    filter.appendChild(map);
+    filter.appendChild(el("feDisplacementMap", { in: "b", in2: "m", scale: Math.round(bend * 2), xChannelSelector: "R", yChannelSelector: "G" }));
     liquid.defs.appendChild(filter);
-    liquid.made.set(key, { id, blur });
+    liquid.made.set(key, id);
+    if (liquid.made.size > 90) liquidTidy(key);
     return id;
   }
-  function liquidFit(node) {
-    const w = Math.round(node.offsetWidth), h = Math.round(node.offsetHeight);
-    if (!w || !h || w * h > 200000) { node.style.backdropFilter = node.style.webkitBackdropFilter = ""; return; }
+  // Cards come in many sizes: forget the shapes nothing on the screen uses any more
+  function liquidTidy(keep) {
+    const used = new Set([keep]);
+    liquid.nodes.forEach((s) => used.add(s.key));
+    liquid.made.forEach((id, key) => { if (!used.has(key)) { const f = document.getElementById(id); if (f) f.remove(); liquid.made.delete(key); } });
+  }
+  function liquidFit(node, rested) {
+    const s = liquid.nodes.get(node);
+    if (!s) return;
+    const w = Math.round(node.offsetWidth), h = Math.round(node.offsetHeight), big = !node.matches(LIQUID_SMALL);
+    clearTimeout(s.timer);
+    if (!w || !h || node.classList.contains("page")) { s.size = s.key = ""; liquidPut(node, ""); return; }
+    // A card that is still growing or shrinking: plain blur until it stands still
+    if (big && s.size && s.size !== w + "x" + h && rested !== true) { liquidPut(node, ""); s.timer = setTimeout(() => liquidFit(node, true), 140); return; }
     const r = Math.round(Math.min(parseFloat(getComputedStyle(node).borderTopLeftRadius) || 0, w / 2, h / 2));
-    const v = "url(#" + liquidFilter(w, h, r) + ") brightness(" + (theme === "dark" ? 0.92 : 1.05) + ")";
-    node.style.backdropFilter = v;
-    node.style.webkitBackdropFilter = v;
+    s.size = w + "x" + h; s.key = s.size + "x" + r + (big ? "b" : "");
+    liquidPut(node, "url(#" + liquidFilter(w, h, r, big) + ") var(--glass-tone)");
   }
   function liquidWatch() {
     if (!liquid.on) return;
-    document.querySelectorAll(LIQUID_SEL).forEach((n) => {
-      if (liquid.nodes.has(n)) return;
-      liquid.nodes.add(n);
+    document.querySelectorAll(LIQUID_SMALL + ", " + LIQUID_BIG).forEach((n) => {
+      // Buttons lying on a glass card are a plain shade: no glass on glass
+      if (liquid.nodes.has(n) || n.parentElement.closest(".glass, .nav-solid")) return;
+      liquid.nodes.set(n, { size: "", key: "", timer: 0 });
       liquid.ro.observe(n);
     });
   }
   function initLiquid() {
-    if (liquid.on || !liquidWanted() || !liquidSupported()) return;
+    if (liquid.on || glassIsPlain() || frosted() || !liquidSupported()) return;
     liquid.on = true;
     document.documentElement.classList.add("liquid");
     if (liquid.defs) { liquidWatch(); return; }              // switched on again
@@ -3321,6 +3366,46 @@
     // Buttons and chips made later (search results, the Home chip…) get it too
     new MutationObserver(() => { clearTimeout(liquid.timer); liquid.timer = setTimeout(liquidWatch, 400); })
       .observe(document.body, { childList: true, subtree: true });
+  }
+
+  /* ---------- Liquid Glass under your finger ----------
+     Like iOS: a glass button grows a little when you press it, lights up under your finger, follows when you
+     pull it, and springs back when you let go ("gel" in app.css). With Reduce Motion it only lights up. */
+  const GEL_SEL = ".round, .gps-card-close, .glass.chip, .glass.search-bar, .glass.zoom, .nav-btn, .nav-end, .nav-recenter, .btn-small, .btn-blue, .btn-go, .ask-send";
+  function wireGel() {
+    let el = null, id = 0, x = 0, y = 0, box = null, frame = 0;
+    // The further you pull, the less it gives. It grows by the same few pixels, whatever its size
+    const give = (d) => d / (1 + Math.abs(d) / 50);
+    const shape = (dx, dy) => {
+      if (!el || reduceMotion.matches) return;
+      const px = give(dx), py = give(dy);
+      el.style.scale = (1 + (5 + Math.abs(px) * 0.3) / box.width).toFixed(4) + " " + (1 + (5 + Math.abs(py) * 0.3) / box.height).toFixed(4);
+      el.style.translate = (px * 0.2).toFixed(2) + "px " + (py * 0.2).toFixed(2) + "px";
+    };
+    const light = (e) => { el.style.setProperty("--tx", Math.round(e.clientX - box.left) + "px"); el.style.setProperty("--ty", Math.round(e.clientY - box.top) + "px"); };
+    const release = () => {
+      if (!el) return;
+      cancelAnimationFrame(frame);
+      el.classList.remove("gel");
+      el.style.scale = el.style.translate = "";
+      el = null;
+    };
+    document.addEventListener("pointerdown", (e) => {
+      release();
+      if (glassIsPlain() || !e.isPrimary || e.button || !e.target.closest) return;
+      const act = e.target.closest(".pa"), t = act ? act.querySelector(".pa-ic") : e.target.closest(GEL_SEL);
+      if (!t || t.disabled) return;
+      el = t; id = e.pointerId; x = e.clientX; y = e.clientY; box = t.getBoundingClientRect();
+      el.classList.add("gel");
+      light(e); shape(0, 0);
+    }, { capture: true, passive: true });
+    document.addEventListener("pointermove", (e) => {
+      if (!el || e.pointerId !== id) return;
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => { if (el) { light(e); shape(e.clientX - x, e.clientY - y); } });
+    }, { passive: true });
+    ["pointerup", "pointercancel"].forEach((n) => document.addEventListener(n, release, { capture: true, passive: true }));
+    window.addEventListener("blur", release);
   }
 
   function setUnits(value) {
@@ -8941,6 +9026,7 @@
   updateOnline();
   initMap();
   liquidGuard();
+  wireGel();
   updateLayout();
   setLocateState();
   renderHome();

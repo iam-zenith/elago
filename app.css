@@ -45,25 +45,20 @@
   --font-text: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro", "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
   --font-round: ui-rounded, "SF Pro Rounded", "Nunito", -apple-system, "Inter", system-ui, sans-serif;
 
-  /* Liquid Glass: --gk strength, --gt how milky the glass is, --gb its blur */
-  --gk: 1;
-  --gt: 0.16;
-  --gb: 5px;
-  --glass-bg: linear-gradient(150deg, rgba(255,255,255,min(1, calc(var(--gt) + 0.10))) 0%, rgba(255,255,255,var(--gt)) 45%, rgba(255,255,255,min(1, calc(var(--gt) + 0.05))) 100%);
-  --glass-blur: blur(var(--gb)) saturate(150%) brightness(1.05);
-  /* Cards with words in them (place, route, messages) stay milkier so they're easy to read */
-  --card-bg: linear-gradient(150deg, rgba(255,255,255,clamp(0.50, calc(var(--gt) + 0.52), 0.97)) 0%, rgba(255,255,255,clamp(0.42, calc(var(--gt) + 0.44), 0.96)) 100%);
-  --card-blur: blur(calc(var(--gb) + 12px)) saturate(180%);
-  /* The bright rim: strongest top-left and bottom-right, like light caught in the edge of glass */
-  --glass-rim: linear-gradient(135deg, rgba(255,255,255,0.98) 0%, rgba(255,255,255,0.30) 28%, rgba(255,255,255,0.06) 52%, rgba(255,255,255,0.45) 80%, rgba(255,255,255,0.95) 100%);
-  --glass-glow: inset 0 1px 1px rgba(255,255,255,0.75), inset 7px 9px 18px -12px rgba(255,255,255,0.85), inset -7px -9px 18px -12px rgba(255,255,255,0.55);
-  --glass-halo: 0 0 7px rgba(255,255,255,calc(0.95 - var(--gt)));
-  /* Cards with lists and settings stay a little more solid so text is readable */
-  --sheet-bg: linear-gradient(160deg, rgba(255,255,255,clamp(0.55, calc(0.90 * var(--gk)), 0.98)) 0%, rgba(250,252,249,clamp(0.50, calc(0.84 * var(--gk)), 0.97)) 100%);
-  --glass-border: rgba(255,255,255,0.78);
-  --glass-hairline: rgba(14,27,44,0.07);
-  /* Several faint layers, each wider than the last: a soft fall-off without a visible edge */
-  --glass-shadow: 0 1px 2px rgba(14,27,44,0.05), 0 3px 8px rgba(14,27,44,0.06), 0 8px 20px -2px rgba(14,27,44,0.08), 0 18px 44px -6px rgba(14,27,44,0.12);
+  /* Liquid Glass, like iOS: clear in the middle, a crisp line of light round the edge, soft deep shadows.
+     --glass-bg is for small pieces (buttons, bars), --card-bg for pieces with words, --sheet-bg for lists and settings.
+     --glass-tone is what the glass does to the colours of the map behind it. The bending at the edges is in app.js.
+     The solid design (end of this file) replaces all of this. */
+  --glass-tone: saturate(180%) brightness(1.04);
+  --glass-bg: linear-gradient(180deg, rgba(255,255,255,0.40), rgba(255,255,255,0.28) 55%, rgba(255,255,255,0.34));
+  --glass-blur: blur(5px) var(--glass-tone);
+  --card-bg: linear-gradient(180deg, rgba(255,255,255,0.66), rgba(255,255,255,0.56));
+  --card-blur: blur(14px) var(--glass-tone);
+  --sheet-bg: linear-gradient(180deg, rgba(255,255,255,0.78), rgba(255,255,255,0.72));
+  /* The rim: light caught at the top left and the bottom right, and the edge a touch darker inside it */
+  --glass-glow: inset 0 0 0 0.5px rgba(255,255,255,0.55), inset 1.3px 1.3px 0.8px -0.5px #FFFFFF, inset -1.3px -1.3px 0.8px -0.5px rgba(255,255,255,0.90), inset 0 0 7px rgba(40,60,90,0.10);
+  --glass-hairline: rgba(20,36,56,0.17);
+  --glass-shadow: 0 1px 2px rgba(14,27,44,0.06), 0 5px 16px -2px rgba(14,27,44,0.11), 0 16px 42px -6px rgba(14,27,44,0.16);
   --glass-text: var(--ink);
 
   --gap: 10px;
@@ -77,7 +72,7 @@
 }
 
 /* Lighter blur on modest phones keeps scrolling smooth (set by app.js) */
-.lite { --glass-blur: blur(calc(var(--gb) * 0.8)) saturate(170%); --card-blur: blur(calc(var(--gb) * 0.8 + 8px)) saturate(170%); }
+.lite { --glass-blur: blur(4px) var(--glass-tone); --card-blur: blur(12px) var(--glass-tone); }
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -138,25 +133,12 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
   border: 1px solid transparent;
   box-shadow: var(--glass-glow), 0 0 0 0.5px var(--glass-hairline), var(--glass-shadow);
   color: var(--glass-text);
-  text-shadow: var(--glass-halo);
 }
-/* The rim, drawn as a thin ring on top */
-.glass::before {
-  content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit; padding: 1.4px;
-  background: var(--glass-rim); pointer-events: none;
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
-}
-/* Boxes that scroll: the rim would scroll along and cross the text as a line. Their shadow still draws the edge. */
-.panel.glass::before, .ask-card.glass::before { display: none; }
 .card.glass, .toast, .notice, .ask-card, .pick-hint, .cat-bar {
   background: var(--card-bg);
   -webkit-backdrop-filter: var(--card-blur);
   backdrop-filter: var(--card-blur);
-  text-shadow: none;
 }
-.sheet.glass, .panel.glass, .chip[aria-pressed="true"] { text-shadow: none; }
 /* The solid design never blurs: lighter for the phone (see the end of this file) */
 .solid *, .solid *::before, .solid *::after { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
 /* No blur available: use a nearly solid panel so text stays readable */
@@ -205,8 +187,6 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
 }
 .search-bar svg { width: 22px; height: 22px; color: var(--ink); stroke-width: 2.1; }
 .search-bar span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-/* Room for the soft glow round the words, or it is cut into a visible box */
-.search-bar span, .chip-home span { padding: 10px; margin: -10px; }
 .search-bar:active { transform: scale(0.98); }
 
 /* GPS details: opens when you tap your blue dot */
@@ -631,7 +611,7 @@ button:not(.maplibregl-marker) {
 .glass-note { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: -4px; }
 .glass-reset { flex: none; min-height: 44px; padding: 0 6px; font-size: 13.5px; font-weight: 600; color: var(--blue); background: none; }
 .chip-home svg { color: var(--blue); }
-.chip-home span { max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chip-home span { max-width: 140px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .home-row { display: flex; align-items: center; gap: 12px; padding: 4px 4px 10px; }
 .home-icon { width: 40px; height: 40px; border-radius: 13px; display: grid; place-items: center; flex: none;
   background: rgba(10,102,255,0.12); color: var(--blue); }
@@ -1521,7 +1501,7 @@ body.navigating :is(.ask-card, .toast)::before { display: none; }
   width: 40px; height: 40px; border-radius: 50%; border: 0; padding: 0; cursor: pointer; position: relative;
   background: var(--sw); box-shadow: inset 0 0 0 1px rgba(0,0,0,0.18);
 }
-.swatch[aria-checked="true"], .swatch-custom.on { box-shadow: 0 0 0 3px var(--glass-bg, #fff), 0 0 0 5.5px var(--blue); }
+.swatch[aria-checked="true"], .swatch-custom.on { box-shadow: 0 0 0 3px var(--surface, #fff), 0 0 0 5.5px var(--blue); }
 .swatch-custom { background: conic-gradient(#ff3b3b, #ffd23b, #3bd16f, #3bb8ff, #7b3bff, #ff3bc8, #ff3b3b); display: grid; place-items: center; }
 .swatch-custom::after { content: ""; width: 18px; height: 18px; border-radius: 50%; background: var(--sw); box-shadow: 0 0 0 2.5px #fff; }
 .swatch-custom input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; border: 0; padding: 0; }
@@ -1580,65 +1560,52 @@ body.navigating :is(.ask-card, .toast)::before { display: none; }
 }
 
 /* ---------- Navigation in Liquid Glass (Settings → Glass → Liquid Glass on) ----------
-   The panels and buttons above as tinted glass: the map shows softly through them and the edge catches the
-   light. Only a little see-through, so every word stays easy to read while driving, also over white roads and
+   The panels and buttons above as tinted glass: the map shows softly through them and the edge bends and catches
+   the light. Only a little see-through, so every word stays easy to read while driving, also over white roads and
    satellite photos. With Liquid Glass off ("solid" on <html>) none of this applies. Browsers that can't blur
    or mix colours keep the solid panels too. */
 @supports (color: color-mix(in srgb, red 50%, transparent)) and ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   html:not(.solid) {
     /* How much of its own colour each piece keeps. Lower = clearer glass, but harder to read */
-    --ng-card: 82%; --ng-then: 86%; --ng-sheet: 76%; --ng-alert: 92%; --ng-menu: 88%; --ng-btn: 80%;
-    --ng-card-blur: blur(10px) saturate(170%) brightness(0.5);       /* darker behind the white words of the turn card */
-    --ng-blur: blur(12px) saturate(180%) brightness(1.1);
-    --ng-light: linear-gradient(150deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0) 42%, rgba(255,255,255,0.03) 100%);
-    --ng-inner: linear-gradient(150deg, rgba(255,255,255,0.92) 0%, rgba(255,255,255,0.55) 100%);
-    --ng-edge: inset 1px 1px 0.5px -0.5px rgba(255,255,255,0.95), inset -1px -1px 0.5px -0.5px rgba(255,255,255,0.80);
+    --ng-card: 83%; --ng-then: 86%; --ng-sheet: 74%; --ng-alert: 90%; --ng-menu: 88%; --ng-btn: 72%;
+    --ng-tone: saturate(180%) brightness(1.1); --ng-card-tone: saturate(170%) brightness(0.5);      /* darker behind the white words of the turn card */
+    --ng-light: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0) 50%, rgba(255,255,255,0.03));
+    --ng-dark-rim: inset 0 0 0 0.5px rgba(255,255,255,0.14), inset 1.3px 1.3px 0.8px -0.5px rgba(255,255,255,0.58), inset -1.3px -1.3px 0.8px -0.5px rgba(255,255,255,0.38);
     --ng-text-2: #4D5156;
     /* What one piece of glass is made of. Each kind below changes only what differs */
-    --ng-colour: var(--nav-surface); --ng-keep: var(--ng-sheet); --ng-filter: var(--ng-blur); --ng-side: 0 0 0 0 transparent;
+    --ng-colour: var(--nav-surface); --ng-keep: var(--ng-sheet);
   }
   html.theme-dark:not(.solid) {
-    --ng-card: 68%; --ng-then: 74%; --ng-sheet: 68%; --ng-alert: 76%; --ng-menu: 84%; --ng-btn: 62%;
-    --ng-card-blur: blur(10px) saturate(170%) brightness(0.8);
-    --ng-blur: blur(12px) saturate(170%) brightness(0.7);
-    --ng-light: linear-gradient(150deg, rgba(255,255,255,0.11) 0%, rgba(255,255,255,0.01) 42%, rgba(255,255,255,0.05) 100%);
-    --ng-inner: linear-gradient(150deg, rgba(255,255,255,0.17) 0%, rgba(255,255,255,0.06) 100%);
-    --ng-edge: inset 1px 1px 0.5px -0.5px rgba(255,255,255,0.34), inset -1px -1px 0.5px -0.5px rgba(255,255,255,0.20);
+    --ng-card: 66%; --ng-then: 72%; --ng-sheet: 64%; --ng-alert: 76%; --ng-menu: 84%; --ng-btn: 60%;
+    --ng-tone: saturate(170%) brightness(0.7); --ng-card-tone: saturate(170%) brightness(0.8);
     --ng-text-2: #B9BCC1;
   }
-  html.liquid.theme-dark:not(.solid) { --ng-btn: 72%; }      /* the bending (app.js) blurs and darkens less, so a little more colour */
   html:not(.solid) :is(.nav-main, .nav-then, .nav-solid, .nav-side .nav-btn, .nav-recenter), html:not(.solid) body.navigating :is(.ask-card, .toast) {
+    --glass-tone: var(--ng-tone);
     background: var(--ng-light), color-mix(in srgb, var(--ng-colour) var(--ng-keep), transparent); background-origin: border-box;
     border-color: transparent;
-    box-shadow: var(--ng-side), var(--glass-glow), var(--ng-edge), 0 0 0 0.5px var(--glass-hairline), var(--glass-shadow);
-    -webkit-backdrop-filter: var(--ng-filter); backdrop-filter: var(--ng-filter);
+    box-shadow: var(--glass-glow), 0 0 0 0.5px var(--glass-hairline), var(--glass-shadow);
+    -webkit-backdrop-filter: blur(12px) var(--glass-tone); backdrop-filter: blur(12px) var(--glass-tone);
   }
   html:not(.solid) .nav-solid, html:not(.solid) body.navigating :is(.ask-card, .toast) { --ink-2: var(--ng-text-2); --ink-3: var(--ng-text-2); }
-  html:not(.solid) :is(.nav-eta, .nav-speed, .ra-text) { text-shadow: var(--glass-halo); }
   html:not(.solid):not(.theme-dark) #navLeft.slow { color: color-mix(in srgb, var(--eta-slow) 88%, #000); }   /* orange is hard to read on light glass */
+  html:not(.solid):not(.theme-dark) #raSub { color: color-mix(in srgb, var(--ra) 86%, #000); }
   html:not(.solid) :is(.nav-bar.open, .avatar-sheet, .ask-card) { --ng-keep: var(--ng-menu); }                /* lists and longer texts */
-  html:not(.solid) .road-alert { --ng-keep: var(--ng-alert); --ng-side: inset 4px 0 0 var(--ra, #E5383B); }
+  html:not(.solid) .road-alert { --ng-keep: var(--ng-alert); }
   html:not(.solid) :is(.nav-side .nav-btn, .nav-recenter) { --ng-colour: var(--nav-btn); --ng-keep: var(--ng-btn); }
   html:not(.solid) .nav-side .nav-btn { position: relative; }
-  html:not(.solid) :is(.nav-main, .nav-then) {
-    --ng-filter: var(--ng-card-blur); --ng-edge: 0 0 0 0 transparent;
-    --glass-glow: inset 0 1px 1px rgba(255,255,255,0.28), inset 7px 9px 18px -12px rgba(255,255,255,0.40), inset -7px -9px 18px -12px rgba(255,255,255,0.22);
-  }
-  html:not(.solid) .nav-main { --ng-colour: var(--turn-card); --ng-keep: var(--ng-card); }
+  html:not(.solid) .nav-banner > :is(.nav-main, .nav-then) { --glass-tone: var(--ng-card-tone); --glass-glow: var(--ng-dark-rim); }
+  html:not(.solid) .nav-main { --ng-colour: var(--turn-card); --ng-keep: var(--ng-card); border-radius: 30px; }
   /* A pill of its own: two see-through cards can't overlap */
-  html:not(.solid) .nav-then { --ng-colour: var(--nav-then); --ng-keep: var(--ng-then); position: relative; margin-top: 6px; padding: 9px 16px 9px 14px; border-radius: 20px; }
-  /* Buttons lying on a glass panel: a lighter piece of glass, without a blur of their own */
+  html:not(.solid) .nav-then { --ng-colour: var(--nav-then); --ng-keep: var(--ng-then); position: relative; margin-top: 6px; padding: 9px 16px 9px 14px; border-radius: 21px; }
+  html:not(.solid) .nav-bar { border-radius: 34px; }
+  html:not(.solid) :is(.avatar-sheet, .nav-arrive) { border-radius: 34px; }
+  html:not(.solid) .road-alert { border-radius: 32px; }
+  html:not(.solid) .ra-timer { left: 66px; right: 52px; bottom: 5px; border-radius: 2px; }
+  /* Buttons lying on a glass panel: no glass on glass, a plain round shade */
   html:not(.solid) :is(.nav-row .nav-btn, .nav-end, .nav-solid .glass.round), html:not(.solid) body.navigating .ask-card .glass.round {
-    position: relative; background: var(--ng-inner); background-origin: border-box; border-color: transparent;
-    box-shadow: var(--ng-edge), 0 0 0 0.5px var(--glass-hairline), 0 2px 8px rgba(0,0,0,0.10);
+    position: relative; background: var(--fill); border-color: transparent; box-shadow: none;
   }
-  /* The bright rim, the same as on the buttons of the Explore screen. Not on boxes that scroll (it would scroll along) */
-  html:not(.solid) :is(.nav-main, .nav-then, .nav-speed, .nav-side .nav-btn, .nav-recenter)::before {
-    content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.4px; background: var(--glass-rim); pointer-events: none;
-    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
-    mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
-  }
-  html:not(.solid) :is(.nav-speed, .nav-side .nav-btn, .nav-recenter)::before { inset: -1px; }                 /* over their border */
   /* They slide in one by one: glass inside a box that fades can't see the map behind it */
   html:not(.solid) :is(.nav-banner, .nav-side):not([hidden]) { animation: none; }
   html:not(.solid) .nav-banner > :not([hidden]) { animation: notice-in 0.34s var(--ease-out) both; }
@@ -1697,16 +1664,13 @@ g.me-arrow-shape { stroke: none; }
   --ink-3: #8C9BAE;
   --navy: #9DB7D6;
   --land: #1D2C3A;
-  --glass-bg: linear-gradient(150deg, rgba(60,74,96,min(1, calc(var(--gt) + 0.10))) 0%, rgba(16,24,36,min(1, calc(var(--gt) + 0.04))) 45%, rgba(26,36,52,min(1, calc(var(--gt) + 0.08))) 100%);
-  --glass-blur: blur(var(--gb)) saturate(140%) brightness(0.92);
-  --card-bg: linear-gradient(150deg, rgba(30,41,58,clamp(0.55, calc(var(--gt) + 0.55), 0.98)) 0%, rgba(18,26,39,clamp(0.48, calc(var(--gt) + 0.48), 0.97)) 100%);
-  --glass-rim: linear-gradient(135deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.14) 28%, rgba(255,255,255,0.03) 52%, rgba(255,255,255,0.18) 80%, rgba(255,255,255,0.45) 100%);
-  --glass-glow: inset 0 1px 1px rgba(255,255,255,0.22), inset 7px 9px 18px -12px rgba(255,255,255,0.30), inset -7px -9px 18px -12px rgba(255,255,255,0.16);
-  --glass-halo: 0 0 7px rgba(0,0,0,calc(0.85 - var(--gt)));
-  --sheet-bg: linear-gradient(160deg, rgba(30,41,58,clamp(0.58, calc(0.94 * var(--gk)), 0.99)) 0%, rgba(18,26,39,clamp(0.52, calc(0.90 * var(--gk)), 0.98)) 100%);
-  --glass-border: rgba(255,255,255,0.14);
-  --glass-hairline: rgba(0,0,0,0.35);
-  --glass-shadow: 0 1px 2px rgba(0,0,0,0.16), 0 3px 8px rgba(0,0,0,0.16), 0 8px 20px -2px rgba(0,0,0,0.20), 0 18px 44px -6px rgba(0,0,0,0.28);
+  --glass-tone: saturate(170%) brightness(0.95);
+  --glass-bg: linear-gradient(180deg, rgba(74,88,110,0.36), rgba(28,38,52,0.38) 55%, rgba(42,54,72,0.38));
+  --card-bg: linear-gradient(180deg, rgba(38,48,64,0.66), rgba(22,30,42,0.66));
+  --sheet-bg: linear-gradient(180deg, rgba(36,46,62,0.78), rgba(20,28,40,0.78));
+  --glass-glow: inset 0 0 0 0.5px rgba(255,255,255,0.14), inset 1.3px 1.3px 0.8px -0.5px rgba(255,255,255,0.62), inset -1.3px -1.3px 0.8px -0.5px rgba(255,255,255,0.42), inset 0 0 8px rgba(255,255,255,0.06);
+  --glass-hairline: rgba(0,0,0,0.45);
+  --glass-shadow: 0 1px 2px rgba(0,0,0,0.18), 0 5px 16px -2px rgba(0,0,0,0.24), 0 16px 42px -6px rgba(0,0,0,0.32);
   color-scheme: dark;
 }
 
@@ -1716,26 +1680,25 @@ g.me-arrow-shape { stroke: none; }
 .theme-dark #map { background: radial-gradient(120% 90% at 50% 40%, #1A2C44 0%, #0B1422 60%, #060B14 100%); }
 .theme-dark .sheet, .theme-dark .panel { background: var(--sheet-bg); }
 /* On dark glass the violet and blue need to be lighter to stand out */
-.theme-dark .chip-home svg, .over-space .chip-home svg { color: #6FA8FF; }
+.theme-dark .chip-home svg, .over-space .chip-home svg, .over-photo:not(.solid) .chip-home svg { color: #6FA8FF; }
 
-/* Light mode, zoomed out until dark space shows round the Earth (space.js): the buttons on the map
-   turn to night glass with light text. Cards and panels stay light. */
-.over-space:not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .elara-fab, .scale-bar) {
+/* By day over something dark, the glass buttons turn dark with light words, like iOS: over space (zoomed out until
+   it shows round the Earth, space.js) and over satellite photos (app.js). Cards and panels stay light. */
+:is(.over-space, .over-photo:not(.solid)):not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .elara-fab, .scale-bar) {
   --ink: #EAF0F7;
   --ink-2: #C6D0DD;
   --ink-3: #A9B6C6;
   --navy: #DCE6F2;
   --glass-text: #EAF0F7;
-  --glass-bg: linear-gradient(150deg, rgba(52,66,90,min(1, calc(var(--gt) + 0.34))) 0%, rgba(18,27,42,min(1, calc(var(--gt) + 0.34))) 45%, rgba(28,39,58,min(1, calc(var(--gt) + 0.36))) 100%);
-  --glass-rim: linear-gradient(135deg, rgba(255,255,255,0.60) 0%, rgba(255,255,255,0.18) 28%, rgba(255,255,255,0.05) 52%, rgba(255,255,255,0.20) 80%, rgba(255,255,255,0.48) 100%);
-  --glass-glow: inset 0 1px 1px rgba(255,255,255,0.22), inset 7px 9px 18px -12px rgba(255,255,255,0.30), inset -7px -9px 18px -12px rgba(255,255,255,0.16);
-  --glass-halo: 0 0 7px rgba(0,0,0,0.5);
-  --glass-hairline: rgba(0,0,0,0.30);
-  --glass-shadow: 0 1px 2px rgba(0,0,0,0.12), 0 3px 8px rgba(0,0,0,0.12), 0 8px 20px -2px rgba(0,0,0,0.14), 0 18px 44px -6px rgba(0,0,0,0.20);
+  --glass-tone: saturate(160%) brightness(0.80);
+  --glass-bg: linear-gradient(180deg, rgba(60,74,98,0.50), rgba(20,29,44,0.50) 55%, rgba(34,46,66,0.50));
+  --glass-glow: inset 0 0 0 0.5px rgba(255,255,255,0.18), inset 1.3px 1.3px 0.8px -0.5px rgba(255,255,255,0.75), inset -1.3px -1.3px 0.8px -0.5px rgba(255,255,255,0.50), inset 0 0 8px rgba(255,255,255,0.06);
+  --glass-hairline: rgba(0,0,0,0.34);
+  --glass-shadow: 0 1px 2px rgba(0,0,0,0.14), 0 5px 16px -2px rgba(0,0,0,0.18), 0 16px 42px -6px rgba(0,0,0,0.24);
   --scale-halo: rgba(8,14,24,0.9);
 }
-.over-space:not(.theme-dark) { --card-bg: linear-gradient(150deg, rgba(255,255,255,0.92) 0%, rgba(246,249,252,0.86) 100%); }   /* not grey over black space */
-.over-space:not(.theme-dark) .zoom-rule { background: rgba(255,255,255,0.16); }
+:is(.over-space, .over-photo:not(.solid)):not(.theme-dark) { --card-bg: linear-gradient(180deg, rgba(255,255,255,0.88), rgba(248,250,252,0.82)); --sheet-bg: linear-gradient(180deg, rgba(255,255,255,0.90), rgba(250,251,253,0.86)); }   /* not grey over black */
+:is(.over-space, .over-photo:not(.solid)):not(.theme-dark) .zoom-rule { background: rgba(255,255,255,0.16); }
 .theme-dark .btn-small { background: #EAF0F7; color: #0E1B2C; }
 .theme-dark .btn-small.ghost { color: #EAF0F7; }
 .theme-dark .btn-small.ghost,
@@ -1887,6 +1850,170 @@ g.me-arrow-shape { stroke: none; }
 @media (prefers-reduced-motion: reduce) { .nav-more, .nav-menu, .nav-steps, .nav-along { animation: none !important; } }
 .theme-dark .swatch:not([aria-checked="true"]):not(.on) { box-shadow: inset 0 0 0 1.5px rgba(255,255,255,0.28); }
 
+/* ---------- Liquid Glass design (Settings → Glass → Liquid Glass on) ----------
+   iOS shapes and movement, only while "solid" is not on <html>. The glass itself is in the colours at the top of
+   this file; the bending at the edges, and how glass answers to your finger, are in app.js ("Liquid Glass"). */
+:root {
+  --fill: rgba(118,118,128,0.16); --fill-2: rgba(118,118,128,0.10);      /* buttons and fields lying on glass: never glass on glass */
+  --group: rgba(255,255,255,0.50); --sep: rgba(60,60,67,0.14);           /* rows that belong together, and the lines between them */
+  --thumb: #FFFFFF; --thumb-shadow: 0 0 0 0.5px rgba(0,0,0,0.04), 0 2px 8px rgba(20,36,56,0.16);
+  --touch-light: rgba(255,255,255,0.85);
+  --spring: cubic-bezier(.3,1.25,.5,1); --spring-soft: cubic-bezier(.25,1.05,.4,1);
+}
+.theme-dark {
+  --fill: rgba(140,146,164,0.24); --fill-2: rgba(140,146,164,0.15);
+  --group: rgba(255,255,255,0.055); --sep: rgba(235,240,250,0.11);
+  --thumb: rgba(128,137,156,0.32); --thumb-shadow: inset 0 0 0 0.5px rgba(255,255,255,0.16), 0 2px 8px rgba(0,0,0,0.22);
+  --touch-light: rgba(255,255,255,0.28);
+}
+/* A real spring, where the browser can follow a curve of points */
+@supports (transition-timing-function: linear(0, 1)) {
+  :root {
+    --spring: linear(0, 0.093, 0.307, 0.561, 0.795, 0.977, 1.095, 1.152, 1.162, 1.14, 1.102, 1.061, 1.025, 0.998, 0.981, 0.974, 0.974, 0.979, 0.985, 0.992, 0.997, 1.001, 1.003, 1.004, 1);
+    --spring-soft: linear(0, 0.048, 0.162, 0.306, 0.457, 0.598, 0.72, 0.821, 0.898, 0.955, 0.994, 1.019, 1.032, 1.038, 1.038, 1.035, 1.029, 1.024, 1.018, 1.013, 1.009, 1.005, 1.003, 1.001, 1);
+  }
+}
+html:not(.solid) { --navy: var(--ink); --ink-3: #5A6676; }
+html.theme-dark:not(.solid) { --ink-3: #9AA7B8; }
+/* The colour of a kind of place, as words at night: lighter, or it sinks into the dark glass */
+html.theme-dark:not(.solid) :is(.place-sub #placeType, .pa:not(.pa-go, [aria-pressed="true"]) .pa-ic) { color: color-mix(in srgb, var(--c) 52%, #FFFFFF); }
+html.theme-dark:not(.solid) .place-tabs button[aria-selected="true"] { color: color-mix(in srgb, var(--c) 30%, #FFFFFF); }
+
+/* Shapes: round ends, and corners that follow the ones round them */
+html:not(.solid) .card { border-radius: 32px; }
+html:not(.solid) :is(.panel, .gps-card, .notice, .ask-card) { border-radius: 30px; }
+html:not(.solid) .sheet:not(.page) { border-radius: 36px; }
+html:not(.solid) .cat-bar { border-radius: 27px; }
+html:not(.solid) .toast { border-radius: 24px; }
+html:not(.solid) :is(.type-thumb, .row-btn, .select-row, .alt, .avatar-opt, .pp-row, .acct-input, .avatar-preview) { border-radius: 20px; }
+html:not(.solid) :is(.menu-row, .info-row, .result, .toggle) { border-radius: 18px; }
+html:not(.solid) .place-badge { border-radius: 17px; }
+
+/* Lying on glass: a soft shade, no second piece of glass */
+html:not(.solid) :is(.card, .sheet, .ask-card, .avatar-sheet) .glass.round { background: var(--fill); border-color: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+html:not(.solid) :is(.panel-close, .panel-back, .cat-clear, .gps-card-close, .btn-small.ghost) { background: var(--fill); }
+html:not(.solid) :is(.row-btn, .select-row, .acct-input, .pp-row, .profile-stats div, .avatar-opt:not([aria-checked="true"]), .alt:not([aria-checked="true"])) { background: var(--fill-2); }
+html:not(.solid) .search-field:not(:focus-within) { background: var(--fill); box-shadow: none; }
+/* … except over a photo: there the close button is clear glass */
+html:not(.solid) .place:has(.place-hero:not([hidden])) .place-close.glass.round {
+  background: rgba(255,255,255,0.50); color: #0E1B2C; box-shadow: var(--glass-glow); -webkit-backdrop-filter: blur(6px) saturate(160%); backdrop-filter: blur(6px) saturate(160%);
+}
+/* The rim also lies over what fills the place card up to its edge, such as a photo */
+html:not(.solid) .place::after { content: ""; position: absolute; inset: 0; z-index: 4; border-radius: inherit; box-shadow: var(--glass-glow); pointer-events: none; }
+
+/* Blue words on glass: a little deeper by day, and a lighter blue on dark glass */
+html:not(.solid):not(.theme-dark) :is(.row-btn:not(.row-danger), .link-btn, .glass-reset, #placeEdit .info-text, .place-desc a, .credits-text a) { color: #0856D6; }
+html:not(.solid):not(.theme-dark) .search-bar { --ink-3: #4A586B; }
+html.theme-dark:not(.solid) :is(.home-icon, .turn-on-icon) { background: rgba(96,156,255,0.20); }
+html.theme-dark:not(.solid) .turn-on-icon svg { fill: currentColor; }
+html.theme-dark:not(.solid) :is(.home-icon, .turn-on-icon, .locate[data-state="follow"], .locate[data-state="heading"], #placeEdit .info-text, .glass-reset, .place-desc a, .toast-action, .gps-rows dd i),
+:is(.over-space, .over-photo):not(.theme-dark):not(.solid) .locate:is([data-state="follow"], [data-state="heading"]) { color: #6FA8FF; }
+html:not(.solid) .locate:is([data-state="follow"], [data-state="heading"]) svg { fill: currentColor; }
+
+/* Headings as on iOS: no capitals, the letters of the iPhone (or ones very like them) */
+html:not(.solid) :is(.card, .panel, .sheet, .notice, .gps-card, .ask-card, .pick-bar) { --font-round: var(--font-text); }
+html:not(.solid) :is(.place-title h2, .sheet-title, .panel-head h2, .pick-text h2, .profile-name, .route-title h2) { font-weight: 700; letter-spacing: -0.022em; }
+html:not(.solid) :is(.mode-time, .alt strong, .result-dist, .profile-stats strong) { font-weight: 700; letter-spacing: -0.015em; }
+html:not(.solid) :is(.panel-sub, .eyebrow, .result-header, .avatar-h) { text-transform: none; letter-spacing: -0.005em; font-size: 14.5px; font-weight: 600; color: var(--ink-2); }
+html:not(.solid) .eyebrow { font-size: 13px; color: var(--ink-3); }
+
+/* Rows that belong together lie on one soft plate, with thin lines between them */
+html:not(.solid) :is(.toggle-list, .menu-list) { gap: 0; padding: 4px 10px; margin: 0 -2px; border-radius: 24px; background: var(--group); }
+html:not(.solid) .toggle-list .toggle { gap: 11px; }
+html:not(.solid) .menu-list { padding: 4px 6px; margin: 0 4px; }
+html:not(.solid) :is(.toggle-list .toggle, .menu-row) { position: relative; }
+html:not(.solid) :is(.toggle-list > * + .toggle, .menu-row:not([hidden]) ~ .menu-row)::before {
+  content: ""; position: absolute; top: 0; inset-inline: 48px 0; height: 1px; background: var(--sep); transform: scaleY(0.5); pointer-events: none;
+}
+html:not(.solid) .menu-row:not([hidden]) ~ .menu-row::before { inset-inline: 44px 8px; }
+html:not(.solid) .toggle-icon { width: 32px; height: 32px; border-radius: 9px; color: #FFFFFF; background: linear-gradient(180deg, color-mix(in srgb, var(--c) 84%, #FFFFFF), var(--c)); }
+html:not(.solid) .toggle-icon svg { width: 19px; height: 19px; }
+
+/* Switches: a wide thumb that turns into a drop of clear glass while you press it */
+html:not(.solid) .switch { width: 63px; height: 28px; border-radius: 14px; background: var(--fill); transition: background 0.3s; }
+html:not(.solid) .switch::after { width: 39px; height: 24px; border-radius: 12px; box-shadow: 0 1px 4px rgba(14,27,44,0.20); transition: transform 0.5s var(--spring-soft), scale 0.4s var(--spring-soft), background 0.25s, box-shadow 0.25s; }
+html:not(.solid) .toggle input:checked + .switch { background: #34C759; }
+html.theme-dark:not(.solid) .toggle input:checked + .switch { background: #30D158; }
+html:not(.solid) .toggle:not(.is-off):active .switch::after {
+  scale: 1.28 1.42; background: rgba(255,255,255,0.30);
+  box-shadow: inset 0 0 0 0.5px rgba(255,255,255,0.7), inset 1px 1px 1px -0.5px #FFFFFF, inset -1px -1px 1px -0.5px rgba(255,255,255,0.9), 0 3px 12px rgba(0,0,0,0.20);
+}
+html:not(.solid) .toggle.is-off input + .switch { background: #4B5563; }
+html.theme-dark:not(.solid) .toggle.is-off input + .switch { background: #374151; }
+
+/* Choices side by side: one thumb glides to the chosen one (also the ways to travel and the two pages of a place) */
+@supports selector(:has(*)) {
+  html:not(.solid) :is(.seg, .modes, .place-tabs) { position: relative; isolation: isolate; gap: 0; padding: 3px; border-radius: 25px; background: var(--fill-2); --n: 3; --i: 0; --seen: 0; }
+  html:not(.solid) .place-tabs { margin: 0; border: 0; }
+  html:not(.solid) .modes { border-radius: 24px; }
+  html:not(.solid) :is(.seg, .modes, .place-tabs):has(> :nth-child(2):last-child) { --n: 2; }
+  html:not(.solid) :is(.seg, .modes, .place-tabs):has(> :nth-child(4):last-child) { --n: 4; }
+  html:not(.solid) :is(.seg, .modes, .place-tabs):has(> :is([aria-checked="true"], [aria-selected="true"])) { --seen: 1; }
+  html:not(.solid) :is(.seg, .modes, .place-tabs):has(> :nth-child(2):is([aria-checked="true"], [aria-selected="true"])) { --i: 1; }
+  html:not(.solid) :is(.seg, .modes, .place-tabs):has(> :nth-child(3):is([aria-checked="true"], [aria-selected="true"])) { --i: 2; }
+  html:not(.solid) :is(.seg, .modes, .place-tabs):has(> :nth-child(4):is([aria-checked="true"], [aria-selected="true"])) { --i: 3; }
+  html:not(.solid) :is(.seg, .modes, .place-tabs)::before {
+    content: ""; position: absolute; z-index: -1; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / var(--n)); border-radius: 22px;
+    background: var(--thumb); box-shadow: var(--thumb-shadow); opacity: var(--seen); transform: translateX(calc(100% * var(--i)));
+    transition: transform 0.5s var(--spring-soft), scale 0.3s var(--spring-soft), opacity 0.2s;
+  }
+  [dir="rtl"]:not(.solid) :is(.seg, .modes, .place-tabs)::before { left: auto; right: 3px; transform: translateX(calc(-100% * var(--i))); }
+  html:not(.solid) :is(.seg, .modes, .place-tabs):active::before { scale: 1.03 1.06; }
+  html:not(.solid) .modes::before { border-radius: 21px; }
+  html:not(.solid) :is(.seg, .modes, .place-tabs) > button[role] { background: none; box-shadow: none; }
+  html:not(.solid) .seg button { min-height: 40px; border-radius: 22px; }
+  html:not(.solid) .seg button[aria-checked="true"] { color: var(--ink); }
+  html:not(.solid) .place-tabs button { min-height: 38px; }
+  html:not(.solid) .place-tabs button[aria-selected="true"]::after { display: none; }
+}
+html.theme-dark:not(.solid) :is(.mode, .alt)[aria-checked="true"] { --route: #B2D3FF; --ink-2: #CBD5E2; --ink-3: #A9B5C4; }
+html:not(.solid) .mode[aria-checked="true"] :is(.mode-dist, .mode-eta) { color: var(--ink-2); }
+html:not(.solid):not(.theme-dark) .alt .alt-tag.fastest { color: #0A7538; }
+html:not(.solid):not(.theme-dark) .alt .alt-tag.similar { color: #1D58BE; }
+html:not(.solid):not(.theme-dark) .alt .alt-tag.slower { color: #A93A0B; }
+html:not(.solid):not(.theme-dark) .alt[aria-checked="true"] strong { color: #1560C4; }
+
+/* The main buttons are tinted: colour with light caught at its edge */
+html:not(.solid) :is(.btn-go, .btn-blue, .btn-small:not(.ghost), .ask-send, .chip[aria-pressed="true"]) { --tint-rim: inset 0 0 0 0.5px rgba(255,255,255,0.22), inset 1.2px 1.2px 0.8px -0.5px rgba(255,255,255,0.72), inset -1.2px -1.2px 0.8px -0.5px rgba(255,255,255,0.42); }
+html:not(.solid) .btn-go:not(:disabled) { box-shadow: var(--tint-rim), 0 6px 18px -4px rgba(220,38,38,0.55); }
+html:not(.solid) .btn-blue { box-shadow: var(--tint-rim), 0 6px 18px -4px rgba(10,102,255,0.55); }
+html:not(.solid) .btn-small:not(.ghost) { background: var(--blue); color: #FFFFFF; box-shadow: var(--tint-rim); }
+html:not(.solid) .chip[aria-pressed="true"] { box-shadow: var(--tint-rim), var(--glass-shadow); border-color: transparent; }
+
+/* ---- Movement ---- */
+html:not(.solid) button:active:not(.nav-recenter) { transform: none; }              /* glass grows under the finger (app.js) instead of shrinking */
+html:not(.solid) :is(.menu-row, .info-row, .nav-item, .row-btn, .select-row, .result):active { background: var(--fill); }
+html:not(.solid) :is(.round, .gps-card-close, .glass.chip, .glass.search-bar, .glass.zoom, .nav-btn, .nav-end, .nav-recenter, .btn-small, .btn-blue, .btn-go, .pa-ic, .ask-send) {
+  transition: scale 0.7s var(--spring), translate 0.7s var(--spring), background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, opacity 0.2s ease;
+}
+html:not(.solid) .gel:is(button, .glass, .pa-ic) { transition: scale 0.18s var(--ease-out), translate 0.06s linear, background-color 0.25s ease, color 0.25s ease; }
+/* The light under the finger: in the glass, behind the words */
+html:not(.solid) :is(.round, .gps-card-close, .glass.chip, .glass.search-bar, .glass.zoom, .nav-btn, .nav-recenter) { isolation: isolate; }
+html:not(.solid) :is(.panel-close, .panel-back, .cat-clear, .gps-card-close):not(.glass) { position: relative; }
+html:not(.solid) :is(.round, .gps-card-close, .glass.chip, .glass.search-bar, .glass.zoom, .nav-btn, .nav-recenter)::after {
+  content: ""; position: absolute; z-index: -1; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0;
+  background: radial-gradient(circle 84px at var(--tx, 50%) var(--ty, 50%), var(--touch-light), transparent); transition: opacity 0.7s ease-out;
+}
+html:not(.solid) .gel:is(button, .glass, .pa-ic)::after { opacity: 1; transition-duration: 0.1s; }
+/* Panels grow out of the button that opened them; cards and messages come up softly */
+html:not(.solid) .panel:not([hidden]) { animation: glass-grow 0.55s var(--spring-soft) both, glass-show 0.16s ease-out both; transform-origin: -34px 22px; }
+html:not(.solid) .menu-panel:not([hidden]) { transform-origin: 24px -32px; }
+html:not(.solid) .bottom > :is(.card, .cat-bar):not([hidden]) { animation: glass-up 0.55s var(--spring-soft) both, glass-show 0.2s ease-out both; }
+html:not(.solid) .sheet:not(.page):not([hidden]) { animation: glass-up 0.5s var(--spring-soft) both, glass-show 0.18s ease-out both; }
+html:not(.solid) :is(.notice, .gps-card, .ask-card):not([hidden]) { animation: glass-down 0.5s var(--spring-soft) both, glass-show 0.18s ease-out both; }
+@keyframes glass-grow { from { scale: 0.55; } }
+@keyframes glass-show { from { opacity: 0; } }
+@keyframes glass-up { from { translate: 0 44px; } }
+@keyframes glass-down { from { translate: 0 -18px; } }
+
+/* Frosted glass, or more contrast, when the phone asks for it */
+html.frost:not(.solid) { --glass-bg: rgba(248,250,252,0.92); --card-bg: rgba(250,251,253,0.95); --sheet-bg: rgba(250,251,253,0.97); --ng-card: 96%; --ng-then: 96%; --ng-sheet: 96%; --ng-alert: 97%; --ng-menu: 97%; --ng-btn: 95%; }
+html.frost.theme-dark:not(.solid) { --glass-bg: rgba(28,37,51,0.92); --card-bg: rgba(26,34,47,0.95); --sheet-bg: rgba(22,30,42,0.97); }
+@media (prefers-contrast: more) {
+  html:not(.solid) { --glass-bg: rgba(255,255,255,0.95); --card-bg: #FFFFFF; --sheet-bg: #FFFFFF; --glass-hairline: #0E1B2C; --ink-2: #1C2838; --ink-3: #2C3A4C; }
+  html.theme-dark:not(.solid) { --glass-bg: rgba(10,15,23,0.95); --card-bg: #0C121B; --sheet-bg: #0C121B; --glass-hairline: #EAF0F7; --ink-2: #DCE4EE; --ink-3: #CBD5E2; }
+}
+
 /* ---------- Solid design (Settings → Glass → Liquid Glass off, and phones below Android 15) ----------
    Opaque surfaces, squarer corners, colour on what matters. app.js puts "solid" on <html>. */
 html.solid {
@@ -1894,9 +2021,7 @@ html.solid {
   --glass-bg: var(--surface);
   --card-bg: var(--surface);
   --sheet-bg: #FFFFFF;
-  --glass-rim: none;
   --glass-glow: 0 0 0 0 transparent;
-  --glass-halo: none;
   --glass-hairline: rgba(14,27,44,0.14);
   --glass-shadow: 0 1px 2px rgba(14,27,44,0.10), 0 4px 12px rgba(14,27,44,0.13);
 }
@@ -1907,10 +2032,10 @@ html.solid.theme-dark {
   --glass-shadow: 0 1px 2px rgba(0,0,0,0.35), 0 4px 14px rgba(0,0,0,0.38);
 }
 html.solid.over-space:not(.theme-dark) :is(.top > .search-bar, .top > .profile-btn, .chips .chip:not([aria-pressed="true"]), .zoom, .locate, .compass, .elara-fab, .scale-bar) {
-  --surface: #1D2736; --glass-bg: #1D2736; --glass-glow: 0 0 0 0 transparent; --glass-halo: none; --glass-hairline: rgba(255,255,255,0.13);
+  --surface: #1D2736; --glass-bg: #1D2736; --glass-glow: 0 0 0 0 transparent; --glass-hairline: rgba(255,255,255,0.13);
+  --glass-shadow: 0 1px 2px rgba(0,0,0,0.12), 0 3px 8px rgba(0,0,0,0.12), 0 8px 20px -2px rgba(0,0,0,0.14), 0 18px 44px -6px rgba(0,0,0,0.20);
 }
-html.solid.over-space:not(.theme-dark) { --card-bg: #FFFFFF; }
-.solid .glass::before { display: none; }
+html.solid.over-space:not(.theme-dark) { --card-bg: #FFFFFF; --sheet-bg: #FFFFFF; }
 /* Shapes */
 .solid .search-bar, .solid .zoom, .solid .cat-bar { border-radius: 16px; }
 .solid .glass.round:not(.profile-btn, .compass, .nav-btn, .nav-recenter, .ask-close) { border-radius: 16px; }
