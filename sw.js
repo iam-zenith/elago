@@ -4,8 +4,9 @@
    search or directions answers.
 
    When you upload a new version, raise the number below by one. */
-const VERSION = "elago-v188";
+const VERSION = "elago-v189";
 const PLACES = "places-6";                // the extra places: raise the number when the files in places/ change
+const HEIGHTS = "heights-1";              // how high buildings are: raise the number when the files in heights/ change
 const VOICE_ENGINE = "voice-engine-1";   // Elara's voice: see the fetch handler below
 
 const APP_FILES = [
@@ -27,6 +28,7 @@ const APP_FILES = [
   "premium-ui.js",
   "elara-answers.js",
   "map-style.js",
+  "blocks.js",
   "trees.js",
   "trees-my.bin",
   "places-worker.js",
@@ -103,7 +105,7 @@ self.addEventListener("install", (event) => {
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => (k.startsWith("elago-v") && k !== VERSION) || (k.startsWith("places-") && k !== PLACES)).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => (k.startsWith("elago-v") && k !== VERSION) || (k.startsWith("places-") && k !== PLACES) || (k.startsWith("heights-") && k !== HEIGHTS)).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -124,10 +126,11 @@ self.addEventListener("fetch", (event) => {
   if (!isOwnFile) return;
   if (/\/(about|privacy|terms)\.html$/.test(url.pathname)) return;   // pages of their own, always the newest ones
 
-  // The extra places. Inside the Android app they're on the phone already: no second copy of them.
+  // The extra places and the heights of buildings. Inside the Android app they're on the phone already: no second copy of them.
   // On the website each piece is kept once fetched, so it's quick the next time and works offline.
-  if (url.pathname.includes("/places/")) {
-    if (!ALWAYS_LATEST) event.respondWith(caches.open(PLACES).then((cache) => cache.match(req).then((hit) => hit ||
+  const pieces = url.pathname.includes("/places/") ? PLACES : url.pathname.includes("/heights/") ? HEIGHTS : "";
+  if (pieces) {
+    if (!ALWAYS_LATEST) event.respondWith(caches.open(pieces).then((cache) => cache.match(req).then((hit) => hit ||
       fetch(req).then((res) => { if (res.ok) { const copy = res.clone(); event.waitUntil(cache.put(req, copy).catch(() => {})); } return res; }))));
     return;
   }

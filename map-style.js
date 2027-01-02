@@ -169,7 +169,7 @@
   paintWalls();
 
   const shadowAt = (k) => ["interpolate", ["exponential", 1.6], ["zoom"], 15, ["literal", [0.6 * k, 0.8 * k]], 18, ["literal", [2.5 * k, 3.5 * k]], 20, ["literal", [6 * k, 8 * k]]];
-  const SHADOW = shadowAt(1), SHADOW_3D = shadowAt(2.2);
+  const SHADOW = shadowAt(1), SHADOW_3D = shadowAt(2.2), SHADOW_SEEN = fadeIn(15, 16);
 
   // Place types: colour, name shown on the place card, and OpenMapTiles classes
   const FAMILIES = [
@@ -463,7 +463,7 @@
         paint: { "fill-color": C.bShadow,
                  "fill-translate": SHADOW,
                  "fill-translate-anchor": "viewport",
-                 "fill-opacity": fadeIn(15, 16) } },
+                 "fill-opacity": SHADOW_SEEN } },
       { id: "building-flat", type: "fill", source: "omt", "source-layer": "building",
         minzoom: 14,
         paint: { "fill-color": C.building, "fill-outline-color": C.buildEdge,
@@ -655,7 +655,7 @@
     if (!detailsWait) return;
     detailsWait = false;
     for (const id of DETAILS) {
-      if (!map.getLayer(id) || (satOn && SAT_HIDE.includes(id))) continue;
+      if (!map.getLayer(id) || (satOn && SAT_HIDE.includes(id)) || (id === "buildings" && ownBlocks)) continue;
       map.setLayoutProperty(id, "visibility", "visible");
     }
   }
@@ -859,9 +859,18 @@
     if (!map.getLayer("buildings")) return;
     blocksOn = on;
     if (!clearing) map.setPaintProperty("buildings", "fill-extrusion-opacity", on ? 1 : 0);   // else: when the new colours are ready
-    if (map.getLayer("building-flat") && !satOn) map.setPaintProperty("building-flat", "fill-opacity", on ? FLAT_UNDER_3D : FLAT);
+    if (map.getLayer("building-flat") && !satOn) map.setPaintProperty("building-flat", "fill-opacity", on && !ownBlocks ? FLAT_UNDER_3D : FLAT);
     // Under 3D blocks the shadow falls further, so they stand on the ground instead of floating
     if (map.getLayer("building-shadow")) map.setPaintProperty("building-shadow", "fill-translate", on ? SHADOW_3D : SHADOW);
+    if (map.getLayer("building-shadow")) map.setPaintProperty("building-shadow", "fill-opacity", on && ownShadows ? 0 : SHADOW_SEEN);   // blocks.js draws its own
+  }
+  // The app draws its own, better buildings (blocks.js): the plain ones step aside, and come back if that fails
+  let ownBlocks = false, ownShadows = false;
+  function useOwnBlocks(map, on, shadows) {
+    ownBlocks = on; ownShadows = on && !!shadows;
+    if (!map.getLayer("buildings")) return;
+    map.setLayoutProperty("buildings", "visibility", on || detailsWait ? "none" : "visible");
+    setBuildings3D(map, blocksOn);
   }
 
   /* ---------- Drawn map images ---------- */
@@ -990,6 +999,6 @@
     return null;
   }
 
-  window.ElagoStyle = { refreshColors, setNavigating, showDetails, tileUrl: () => tileNow, build, applyTheme, applyLayers, resetLayerState, setBuildings3D, makeImage, familyOf, pinFor, pinPicture, PIN_TIP_LIFT,
+  window.ElagoStyle = { refreshColors, useOwnBlocks, setNavigating, showDetails, tileUrl: () => tileNow, build, applyTheme, applyLayers, resetLayerState, setBuildings3D, makeImage, familyOf, pinFor, pinPicture, PIN_TIP_LIFT,
                         setLabelLanguage, trafficWidth, wideRoads };
 })();

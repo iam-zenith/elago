@@ -228,9 +228,9 @@
       float number() { return fract(sin(dot(a_at, vec2(127.1, 311.7))) * 43758.5453); }
       float crown(vec4 foot) {                             // half the crown's width here and now, metres
         if (foot.w <= 0.0) return 0.0;
-        float near = u_size.y / foot.w / u_size.z, share = min(near * near, 1.0);
+        float near = u_size.y / foot.w / u_size.z, share = min(pow(near, 1.4), 1.0);
         float grown = clamp((share * 1.12 - a_tree.z) / (share * 0.12), 0.0, 1.0) * smoothstep(0.15, 0.26, near);
-        float big = min(pow(max(1.0 / near, 1.0), 0.9), 2.8);
+        float big = min(pow(max(1.0 / near, 1.0), 0.5), 1.7);      // not much bigger than they are: they stand next to real buildings
         return min(a_tree.x * ${CROWN} * big, a_tree.y * ${ROOM} + 1.2) * grown * u_size.w;
       }
       float middle(float r, float n) { return a_tree.w > 0.0 ? r * 0.7 : r * (1.45 + 0.45 * fract(n * 57.3)); }   // height of the crown's middle; bushes have no trunk
@@ -332,6 +332,8 @@
           if (!gl.getProgramParameter(g.p, gl.LINK_STATUS)) throw new Error("tree program: " + gl.getProgramInfoLog(g.p));
           for (let i = gl.getProgramParameter(g.p, gl.ACTIVE_UNIFORMS) - 1; i >= 0; i--) { const n = gl.getActiveUniform(g.p, i).name; g.u[n] = gl.getUniformLocation(g.p, n); }
         }
+        // Values that are the same all over a tree: Windows takes them from its first corner. Asking for the last one costs it a lot of time
+        G.first = gl.getExtension("WEBGL_provoking_vertex");
         G.corners = gl.createBuffer(); G.vao = gl.createVertexArray();
         gl.bindBuffer(gl.ARRAY_BUFFER, G.corners);
         gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
@@ -454,7 +456,7 @@
             if (at && land) { const g = level(q, b, land); at = g && piece(g[0], g[1] + TALLEST); }
             const close = at ? dots / at / full : 0;
             if (close < 0.15) continue;
-            const most = Math.min(1, close * close) * 1.12 * 255;      // the later ones don't show yet from here
+            const most = Math.min(1, close ** 1.4) * 1.12 * 255;      // the later ones don't show yet from here
             if (most < 255) { let lo = from, hi = to; while (lo < hi) { const k = (lo + hi) >> 1; if (q.data[k * 8 + 6] <= most) lo = k + 1; else hi = k; } to = lo; }
             if (to > from) list.push(from, to - from, close * full);
           }
@@ -500,7 +502,9 @@
         gl.uniform2f(G.tree.u.u_dot, 2 / W, 2 / H);
         gl.uniform3fv(G.tree.u.u_light, light);
         gl.uniform3fv(G.tree.u.u_lit, tone("lit")); gl.uniform3fv(G.tree.u.u_shade, tone("shade")); gl.uniform3fv(G.tree.u.u_trunk, tone("trunk"));
+        if (G.first) G.first.provokingVertexWEBGL(G.first.FIRST_VERTEX_CONVENTION_WEBGL);
         run(G.tree, 0);
+        if (G.first) G.first.provokingVertexWEBGL(G.first.LAST_VERTEX_CONVENTION_WEBGL);
         gl.bindVertexArray(null);
       }
       // Greens that go with the map's own: lighter where the sun is, deeper in the shade

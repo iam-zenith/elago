@@ -387,9 +387,29 @@
                   "text-max-width": 9, "text-anchor": "top", "text-offset": [0, 0.5], "text-optional": true },
         paint: { "text-color": ["get", "color"], "text-halo-color": "rgba(255,255,255,0.95)", "text-halo-width": 1.6 } });
     }
+    addBlocks();
     addTrees();
     addRouteLayers();
     add3dLayer();                      // the 3D vehicle, on top of everything
+  }
+
+  // The 3D buildings (blocks.js): real outlines and heights, roofs and shadows. If this device can't draw them,
+  // the map's own plain blocks stay
+  function addBlocks() {
+    if (!window.ElagoBlocks || map.getLayer("blocks")) return;
+    const own = (on, shadows) => window.ElagoStyle.useOwnBlocks(map, on, shadows);
+    try {
+      const layer = ElagoBlocks.layer({
+        show: () => buildings3DOn,
+        shadows: () => prefs.type !== "satellite",
+        look: () => Object.assign({ dark: theme === "dark" }, ElagoTheme[theme].map),
+        still: () => reduceMotion.matches,
+        fewer: isMobile && document.documentElement.classList.contains("lite"),
+        failed: () => own(false)
+      });
+      map.addLayer(layer, "water-name-line");
+      own(!layer.broken, layer.shadows);
+    } catch (e) { console.warn("Buildings:", e.message); own(false); }
   }
 
   // Simple 3D trees (trees.js), among the 3D buildings and under every name. They come and go with the buildings;

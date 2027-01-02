@@ -21,6 +21,7 @@ const ElagoWorld = (() => {
       if (f === 1) return r.part().text();
       if (f === 2) { const v = new DataView(r.b.buffer, r.b.byteOffset + r.p, 4).getFloat32(0, true); return v; }
       if (f === 3) { const v = new DataView(r.b.buffer, r.b.byteOffset + r.p, 8).getFloat64(0, true); return v; }
+      if (f === 6) { const n = r.num(); return n % 2 ? -(n + 1) / 2 : n / 2; }      // whole numbers that may be below 0 are packed like this
       if (f >= 4 && f <= 7) return r.num();
       r.skip(t & 7);
     }
