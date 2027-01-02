@@ -14,9 +14,9 @@ window.ElagoTheme = {
   light: {
     ui: {
       "nav-banner": "#00796B",                                  // mini window (the turn card has its own colours, below)
-      "turn-card": "#18181A",                                   // turn card: charcoal, by day and by night
+      "turn-card": "#2A2A2D",                                   // turn card: charcoal, by day and by night
       "turn-line": "rgba(255,255,255,0.08)",                    // … its thin edge
-      "nav-then": "#121214",                                    // "Then" strip under it: a little darker
+      "nav-then": "#212124",                                    // "Then" strip under it: a little darker
       "nav-on-banner": "#FFFFFF",                               // words and arrows on both
       "nav-surface": "#FFFFFF",                                 // arrival bar, speed, cards
       "nav-text": "#202124",
@@ -55,9 +55,9 @@ window.ElagoTheme = {
   dark: {
     ui: {
       "nav-banner": "#0B4F4A",
-      "turn-card": "#18181A",
+      "turn-card": "#2A2A2D",
       "turn-line": "rgba(255,255,255,0.08)",
-      "nav-then": "#121214",
+      "nav-then": "#212124",
       "nav-on-banner": "#FFFFFF",
       "nav-surface": "#121212",
       "nav-text": "#FFFFFF",
