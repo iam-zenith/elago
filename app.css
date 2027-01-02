@@ -32,7 +32,6 @@
   --accent: #7E2EEE;          /* the violet of Elara's star: main buttons, chosen things */
   --accent-text: #7426E0;
   --accent-press: #651FC8;
-  --go: #DADCE0; --go-press: #C4C7CC; --go-text: #202124;      /* the Go! button: light grey, so its word is dark */
   --blue: #0A66FF;
   --route: #1A73E8;      /* directions line and chosen way of travelling */
   --navy: #17324F;
@@ -438,14 +437,15 @@ button:not(.maplibregl-marker) {
   flex: none;
 }
 .btn-blue { background: var(--blue); box-shadow: 0 6px 16px -6px rgba(10,102,255,0.7); }
+/* Red in every theme: no colour look changes it */
 .btn-go {
-  background: var(--go); color: var(--go-text);
+  background: #DC2626;
   font-family: var(--font-round);
   font-size: 18px;
   font-weight: 800;
-  box-shadow: 0 6px 16px -6px rgba(14,27,44,0.45), inset 0 1px 0 rgba(255,255,255,0.35);
+  box-shadow: 0 8px 18px -6px rgba(220,38,38,0.65), inset 0 1px 0 rgba(255,255,255,0.35);
 }
-.btn-go:active { background: var(--go-press); }
+.btn-go:active { background: #B91C1C; }
 
 /* Place card: photo, name, actions, tabs. Peeks up on phones, a tall panel on computers. */
 .place {
@@ -529,8 +529,9 @@ button:not(.maplibregl-marker) {
 .pa:active .pa-ic { transform: scale(0.92); }
 .pa:focus-visible { outline: none; }
 .pa:focus-visible .pa-ic { outline: 2.5px solid var(--accent-text); outline-offset: 2px; }
-.pa-go .pa-ic { background: var(--accent); color: #fff; box-shadow: 0 6px 14px -6px rgba(126,46,238,0.8); }
-.pa-go .pa-lb { color: var(--accent-text); }
+/* Directions, the main one: light grey with a dark icon. A colour look (premium-looks.js) gives it the look's own colour */
+.pa-go .pa-ic { background: var(--directions, #C8CBD0); color: var(--directions-icon, #202124); box-shadow: 0 6px 14px -6px rgba(14,27,44,0.5); }
+.pa-go .pa-lb { color: var(--directions-text, var(--ink)); }
 .pa[aria-pressed="true"] .pa-ic { background: var(--c); color: #fff; }
 .pa[aria-pressed="true"] .pa-ic svg { fill: currentColor; }
 .pa-home[aria-pressed="true"] .pa-ic svg { fill: none; }
@@ -780,8 +781,7 @@ body.picking .test-panel { display: none !important; }
 .route-sum strong { display: block; font-size: 14px; font-weight: 650; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .route-sum span { display: block; font-size: 12.5px; color: var(--ink-3); }
 .route-go { min-width: 104px; }
-/* No route yet: paler, with a faint word, so it can't be mistaken for the light grey of a ready button */
-.btn-go:disabled { background: rgba(14,27,44,0.06); box-shadow: none; color: rgba(14,27,44,0.36); }
+.btn-go:disabled { background: rgba(14,27,44,0.18); box-shadow: none; color: rgba(255,255,255,0.9); }
 /* While a route is shown, everything else at the bottom steps aside */
 .bottom.has-route .turn-on,
 .bottom.has-route .place, .bottom.has-route .cat-bar { display: none !important; }
@@ -1745,7 +1745,7 @@ g.me-arrow-shape { stroke: none; }
 .theme-dark .needle-s { fill: #8C9BAE; }
 .theme-dark .mode { background: rgba(255,255,255,0.07); }
 .theme-dark .mode[aria-checked="true"] { background: rgba(79,149,255,0.20); --route: #4F95FF; }
-.theme-dark .btn-go:disabled { background: rgba(255,255,255,0.16); color: rgba(255,255,255,0.9); }
+.theme-dark .btn-go:disabled { background: rgba(255,255,255,0.16); }
 .theme-dark .type-thumb { box-shadow: inset 0 0 0 1px rgba(255,255,255,0.12); }
 .theme-dark .thumb-default {
   background:
