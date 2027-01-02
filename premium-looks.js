@@ -12,7 +12,7 @@
   "use strict";
   const T = window.ElagoTheme;
   const ALLOWED = {
-    ui: ["nav-banner", "turn-card", "turn-line", "nav-then", "accent", "accent-text", "accent-press", "directions", "directions-icon", "directions-text"],
+    ui: ["nav-banner", "turn-card", "turn-line", "nav-then", "accent", "accent-text", "accent-press"],
     route: ["line", "casing"],
     map: ["land", "landLow", "residential", "commercial", "industrial", "hospital", "school", "cemetery", "park", "parkEdge", "wood", "grass",
       "farmland", "sand", "wetland", "water", "waterDeep", "shore", "waterLine", "building", "buildEdge", "building3d", "bLow", "bMid", "bTall",
@@ -33,10 +33,10 @@
   const apart = (a, b) => { const p = lab(a), q = lab(b); return Math.hypot(p[0] - q[0], p[1] - q[1], p[2] - q[2]); };   // under about 25: could be mixed up
 
   /* ---------- The looks ---------- */
-  // The turn card and the Directions button take the look's own colour here (normally charcoal with a thin edge, and light grey)
+  // The turn card takes the look's own colour here, without the thin edge of the normal charcoal one
   const ui = (banner, then, accent, press, dBanner, dThen, dAccent, dPress, dText) => ({
-    light: { ui: { "nav-banner": banner, "turn-card": banner, "turn-line": "transparent", "nav-then": then, accent, "accent-text": accent, "accent-press": press, directions: accent, "directions-icon": "#FFFFFF", "directions-text": accent } },
-    dark: { ui: { "nav-banner": dBanner, "turn-card": dBanner, "turn-line": "transparent", "nav-then": dThen, accent: dAccent, "accent-text": dText, "accent-press": dPress, directions: dAccent, "directions-icon": "#FFFFFF", "directions-text": dText } }
+    light: { ui: { "nav-banner": banner, "turn-card": banner, "turn-line": "transparent", "nav-then": then, accent, "accent-text": accent, "accent-press": press } },
+    dark: { ui: { "nav-banner": dBanner, "turn-card": dBanner, "turn-line": "transparent", "nav-then": dThen, accent: dAccent, "accent-text": dText, "accent-press": dPress } }
   });
   const route = (line, casing, dLine, dCasing) => ({ light: { route: { line, casing } }, dark: { route: { line: dLine, casing: dCasing } } });
   const LOOKS = {

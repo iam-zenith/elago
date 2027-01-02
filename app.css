@@ -507,9 +507,10 @@ button:not(.maplibregl-marker) {
 .place-dist { color: var(--ink-2); font-weight: 600; }
 .place-status { margin: -4px 0 0; font-size: 14.5px; color: var(--ink-2); }
 
-/* Round actions with words underneath; they scroll sideways on narrow phones */
+/* Round actions with words underneath; they scroll sideways on narrow phones. What scrolls is cut off at its edge, so
+   there's room above for the glow of Directions (and as much less margin, so nothing moves) */
 .place-acts {
-  display: flex; gap: 6px; margin: 2px -14px 0; padding: 2px 14px 4px;
+  display: flex; gap: 6px; margin: -16px -14px 0; padding: 20px 14px 4px;
   overflow-x: auto; scrollbar-width: none;
 }
 .place-acts::-webkit-scrollbar { display: none; }
@@ -529,9 +530,14 @@ button:not(.maplibregl-marker) {
 .pa:active .pa-ic { transform: scale(0.92); }
 .pa:focus-visible { outline: none; }
 .pa:focus-visible .pa-ic { outline: 2.5px solid var(--accent-text); outline-offset: 2px; }
-/* Directions, the main one: light grey with a dark icon. A colour look (premium-looks.js) gives it the look's own colour */
-.pa-go .pa-ic { background: var(--directions, #C8CBD0); color: var(--directions-icon, #202124); box-shadow: 0 6px 14px -6px rgba(14,27,44,0.5); }
-.pa-go .pa-lb { color: var(--directions-text, var(--ink)); }
+/* Directions, the main one: light grey in every theme, glowing in the colour of the place's category */
+.pa-go .pa-ic {
+  --glow: var(--c);
+  background: #C8CBD0; color: #202124;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--glow) 70%, transparent), 0 0 18px 4px color-mix(in srgb, var(--glow) 80%, transparent);
+}
+.theme-dark .pa-go .pa-ic { --glow: color-mix(in srgb, var(--c) 72%, #fff); }      /* lighter, or the darker colours would vanish on the dark card */
+.pa-go .pa-lb { color: var(--ink); }
 .pa[aria-pressed="true"] .pa-ic { background: var(--c); color: #fff; }
 .pa[aria-pressed="true"] .pa-ic svg { fill: currentColor; }
 .pa-home[aria-pressed="true"] .pa-ic svg { fill: none; }
