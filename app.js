@@ -237,13 +237,15 @@
     });
     map.on("load", () => { mapLoaded = true; hideNotice("mapdown"); updateScale(); });
     map.on("move", updateScale);
-    // Far out, the globe floats in real space (space.js, loaded the first time you zoom out that far)
+    // Far out, the globe floats in real space (space.js, loaded the first time you zoom out that far, or tilt the
+    // map until the Earth's edge shows: that file draws the edge)
     let spaceLoading = null;
     const maybeSpace = () => {
-      if (spaceLoading || CFG.globe === false || map.getZoom() > 5.2) return;
+      if (spaceLoading || CFG.globe === false || !(map.getZoom() <= 5.2 || (map.getZoom() < 11 && map.getPitch() > 40))) return;
       spaceLoading = import("./space.js").then((m) => m.startSpace(map, { tr, store, isDark: () => theme === "dark" })).catch(() => { spaceLoading = null; });
     };
     map.on("zoomend", maybeSpace);
+    map.on("pitchend", maybeSpace);
     map.on("load", maybeSpace);
     map.on("sourcedata", (e) => { if (e.sourceId === "livetraffic" && e.dataType === "source") refreshRouteTraffic(true); });
     map.on("sourcedata", (e) => { if (e.tile && (e.sourceId === "livetraffic" || e.sourceId === "omt")) queueSnap(); });

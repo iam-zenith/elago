@@ -290,31 +290,63 @@ export function startSpace(map, opts) {
   }
 
   // The style itself is in (tiles may still be arriving, which is fine for our own layers)
-  const styleReady = () => !!(map.style && map.style._loaded && map.getStyle());
+  const styleReady = () => !!(map.style && map.style._loaded);
 
   /* ---------- Day and night on the globe, from where the Sun really is ---------- */
   // The night side is shaded pixel by pixel on the graphics chip, so daylight fades into night in one
   // smooth sweep (through twilight, until the Sun is 18° down) with no visible steps.
+  // Then the edge: the map is drawn from flat pieces, and the sea's end a little before the land colour
+  // under it, so a thin bright line used to shine out round the whole Earth. The outermost hair's breadth is
+  // taken away here along the exact circle, softly, which also leaves the edge smooth instead of stepped.
   let normalLight = null, sunLight = null;
   const sunDirGlobe = [0, 0, 1];                               // MapLibre's globe axes, see setDayNight
+  const LOOSE = 0.00065;                                       // how far inside the true edge those flat pieces can end (Earth's radius = 1)
+  // The camera's place and its lines of sight (middle of the screen, and the steps to its right and top edge), from the map's own matrix
+  function sight(M) {
+    const row = (i) => [M[i], M[i + 4], M[i + 8], M[i + 12]], X = row(0), Y = row(1), W = row(3);
+    const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+    const right = cross(Y, W), up = cross(W, X), ahead = cross(X, Y), det = dot(X, right), k = Math.sign(det) / Math.hypot(...ahead);
+    return { eye: [0, 1, 2].map((i) => -(X[3] * right[i] + Y[3] * up[i] + W[3] * ahead[i]) / det),
+             right: right.map((v) => v * k), up: up.map((v) => v * k), ahead: ahead.map((v) => v * k) };
+  }
+  // Is any of the edge on the screen? Not when all four corners look at the ground
+  function edgeShown(s) {
+    return [[-1, -1], [1, -1], [1, 1], [-1, 1]].some(([x, y]) => {
+      const ray = [0, 1, 2].map((i) => s.ahead[i] + x * s.right[i] + y * s.up[i]), len = Math.hypot(...ray), to = -dot(s.eye, ray) / len;
+      return to <= 0 || dot(s.eye, s.eye) - to * to > (1 - 3 * LOOSE) ** 2;
+    });
+  }
   const shade = {
     id: "space-shade", type: "custom", renderingMode: "2d",
     onAdd(m, gl) {
       const make = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; };
-      const p = this.program = gl.createProgram();
-      gl.attachShader(p, make(gl.VERTEX_SHADER, `#version 300 es
-        in vec3 a_pos; uniform mat4 u_matrix; out highp vec3 v_pos;
-        void main() { v_pos = a_pos; gl_Position = u_matrix * vec4(a_pos, 1.0); gl_Position.z = 0.0; }`));
-      gl.attachShader(p, make(gl.FRAGMENT_SHADER, `#version 300 es
-        precision highp float;
-        in highp vec3 v_pos; out vec4 o_color;
-        uniform vec3 u_sun; uniform vec4 u_plane; uniform float u_dark; uniform float u_amount;
+      const program = (what, src, names) => {
+        const p = gl.createProgram();
+        gl.attachShader(p, make(gl.VERTEX_SHADER, `#version 300 es
+          in vec2 a_pos; uniform vec3 u_right, u_up, u_ahead; out highp vec3 v_ray;
+          void main() { v_ray = u_ahead + a_pos.x * u_right + a_pos.y * u_up; gl_Position = vec4(a_pos, 0.0, 1.0); }`));
+        gl.attachShader(p, make(gl.FRAGMENT_SHADER, `#version 300 es
+          precision highp float;
+          in highp vec3 v_ray; out vec4 o_color; uniform vec3 u_eye;
+          ` + src));
+        gl.bindAttribLocation(p, 0, "a_pos");
+        gl.linkProgram(p);
+        if (!gl.getProgramParameter(p, gl.LINK_STATUS)) { console.warn(what + ":", gl.getProgramInfoLog(p)); return null; }
+        const u = {}; ["u_right", "u_up", "u_ahead", "u_eye", ...names].forEach((n) => { u[n] = gl.getUniformLocation(p, n); });
+        return { p, u };
+      };
+      this.shading = program("Space shading", `
+        uniform vec3 u_sun; uniform float u_dark; uniform float u_amount;
         float grain(vec2 p) { return fract(52.9829189 * fract(dot(p, vec2(0.06711056, 0.00583715)))) - 0.5; }
         void main() {
-          vec3 n = normalize(v_pos);
-          float front = dot(u_plane.xyz, n) + u_plane.w;            // 0 at the edge of the Earth, below 0 behind it
-          if (front < 0.0) discard;
-          float edge = 1.0 - clamp(front / (length(u_plane.xyz) + u_plane.w), 0.0, 1.0);
+          vec3 ray = normalize(v_ray);
+          float to = -dot(u_eye, ray);
+          vec3 low = u_eye + ray * to;                              // where this line of sight passes closest to the Earth's middle
+          float in_ = 1.0 - dot(low, low);
+          if (to < 0.0 || in_ < 0.0) discard;                       // it misses the Earth
+          vec3 n = low - ray * sqrt(in_);                           // the point it meets
+          float away = length(u_eye);
+          float edge = 1.0 - clamp((dot(n, u_eye) - 1.0) / (away - 1.0), 0.0, 1.0);   // 0 under the camera, 1 at the edge of the Earth
           float sun = dot(n, u_sun);                                // sine of the Sun's height
           float t = clamp((sun + 0.31) / 0.49, 0.0, 1.0);
           float day = t * t * t * (t * (t * 6.0 - 15.0) + 10.0);
@@ -327,42 +359,48 @@ export function startSpace(map, opts) {
           c = l + c * (1.0 - l.a);
           c += c.a * grain(gl_FragCoord.xy) / 255.0;                // hides banding in the soft fade
           o_color = c * u_amount;
-        }`));
-      gl.linkProgram(p);
-      if (!gl.getProgramParameter(p, gl.LINK_STATUS)) { console.warn("Space shading:", gl.getProgramInfoLog(p)); this.program = null; return; }
-      const W = 128, H = 64, pos = [], idx = [];
-      for (let y = 0; y <= H; y++) for (let x = 0; x <= W; x++) {
-        const la = (y / H - 0.5) * Math.PI, lo = (x / W * 2 - 1) * Math.PI;
-        pos.push(Math.sin(lo) * Math.cos(la), Math.sin(la), Math.cos(lo) * Math.cos(la));
-        if (x < W && y < H) { const i = y * (W + 1) + x, j = i + W + 1; idx.push(i, i + 1, j, j, i + 1, j + 1); }
-      }
-      this.count = idx.length;
+        }`, ["u_sun", "u_dark", "u_amount"]);
+      this.trim = program("The globe's edge", `
+        uniform float u_loose;
+        void main() {
+          vec3 ray = normalize(v_ray);
+          float to = -dot(u_eye, ray), off = length(u_eye + ray * to);
+          float px = length(vec2(dFdx(off), dFdy(off)));            // one pixel, in Earth radii
+          float keep = to < 0.0 ? 0.0 : clamp((1.0 - u_loose - off) / px, 0.0, 1.0);
+          if (keep >= 1.0) discard;
+          o_color = vec4(0.0, 0.0, 0.0, 1.0 - keep);
+        }`, ["u_loose"]);
       this.vao = gl.createVertexArray(); gl.bindVertexArray(this.vao);
-      this.vb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, this.vb); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(pos), gl.STATIC_DRAW);
-      this.ib = gl.createBuffer(); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.ib); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(idx), gl.STATIC_DRAW);
-      const at = gl.getAttribLocation(p, "a_pos");
-      gl.enableVertexAttribArray(at); gl.vertexAttribPointer(at, 3, gl.FLOAT, false, 0, 0);
+      this.vb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, this.vb);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);      // one triangle over the whole screen
+      gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
       gl.bindVertexArray(null);
-      this.u = {}; ["u_matrix", "u_sun", "u_plane", "u_dark", "u_amount"].forEach((n) => { this.u[n] = gl.getUniformLocation(p, n); });
     },
     onRemove(m, gl) {
-      if (this.program) gl.deleteProgram(this.program);
-      if (this.vao) { gl.deleteVertexArray(this.vao); gl.deleteBuffer(this.vb); gl.deleteBuffer(this.ib); }
+      for (const k of ["shading", "trim"]) if (this[k]) gl.deleteProgram(this[k].p);
+      if (this.vao) { gl.deleteVertexArray(this.vao); gl.deleteBuffer(this.vb); }
     },
     render(gl, args) {
-      const k = amount();
-      if (!this.program || k <= 0.01) return;
-      const d = args.defaultProjectionData;
-      gl.useProgram(this.program);
-      gl.uniformMatrix4fv(this.u.u_matrix, false, new Float32Array(d.mainMatrix));
-      gl.uniform3fv(this.u.u_sun, sunDirGlobe);
-      gl.uniform4fv(this.u.u_plane, new Float32Array(d.clippingPlane));
-      gl.uniform1f(this.u.u_dark, opts.isDark && opts.isDark() ? 1 : 0);
-      gl.uniform1f(this.u.u_amount, k);
-      gl.disable(gl.CULL_FACE);                                    // the far side is dropped in the shader
-      gl.bindVertexArray(this.vao);
-      gl.drawElements(gl.TRIANGLES, this.count, gl.UNSIGNED_SHORT, 0);
-      gl.bindVertexArray(null);
+      const d = args.defaultProjectionData, k = amount();
+      if (d.projectionTransition < 1) return;                       // the flat map
+      const s = sight(d.mainMatrix);
+      const paint = (g, more) => {
+        gl.useProgram(g.p);
+        gl.uniform3fv(g.u.u_right, s.right); gl.uniform3fv(g.u.u_up, s.up); gl.uniform3fv(g.u.u_ahead, s.ahead); gl.uniform3fv(g.u.u_eye, s.eye);
+        more(g.u);
+        gl.bindVertexArray(this.vao); gl.drawArrays(gl.TRIANGLES, 0, 3); gl.bindVertexArray(null);
+      };
+      gl.disable(gl.CULL_FACE);
+      if (this.shading && k > 0.01) paint(this.shading, (u) => {
+        gl.uniform3fv(u.u_sun, sunDirGlobe);
+        gl.uniform1f(u.u_dark, opts.isDark && opts.isDark() ? 1 : 0);
+        gl.uniform1f(u.u_amount, k);
+      });
+      // Close up with 3D landscape on, the mountains on the horizon may stand out over the circle
+      if (!this.trim || (k <= 0.01 && map.getTerrain && map.getTerrain()) || !edgeShown(s)) return;
+      gl.blendFunc(gl.ZERO, gl.ONE_MINUS_SRC_ALPHA);                // takes away what is there (space shows through)
+      paint(this.trim, (u) => gl.uniform1f(u.u_loose, LOOSE));
+      gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
     }
   };
   // Is dark space showing round the Earth? Then the buttons over it need light text, in light mode too.
@@ -399,7 +437,8 @@ export function startSpace(map, opts) {
     }
     // 2) The dark side of the Earth (the shading above), under the names on the map
     sunDirGlobe[0] = Math.sin(lonS) * Math.cos(latS); sunDirGlobe[1] = Math.sin(latS); sunDirGlobe[2] = Math.cos(lonS) * Math.cos(latS);
-    if (!on || map.getLayer("space-shade")) return;
+    const horizon = map.getPitch() > 40 && map.getZoom() < 11;     // tilted: the Earth's edge shows close up too
+    if (map.getLayer("space-shade") || !(on || horizon)) return;
     const firstLabel = (map.getStyle().layers || []).find((l) => l.type === "symbol");
     map.addLayer(shade, firstLabel ? firstLabel.id : undefined);
   }
